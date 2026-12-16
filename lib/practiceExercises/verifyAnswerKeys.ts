@@ -30,6 +30,7 @@ export type AnswerClaim = {
 
 type VerifierVerdict = {
   i: number;
+  check?: string;
   ok: boolean;
   reason?: string;
 };
@@ -225,7 +226,8 @@ Mark ok=false when ANY of these apply:
 3. The marked correct option is ungrammatical (wrong gender/number/conjugation/agreement).
 4. isCorrect / correctIndex points to the wrong option (the real correct option is another one, or none are correct).
 5. reverse-translation / sentence-builder target does not mean what the Portuguese prompt says.
-6. error-correction "corrected" sentence is still wrong, or correct_word does not fix the error.
+6. error-correction "corrected" sentence is still wrong, or correct_word does not fix the error. The "wrong:" sentence is SUPPOSED to contain the error — judge ONLY the corrected sentence.
+7. The marked target sentence itself contains Portuguese words (e.g. "crédibilidade" inside a French sentence).
 
 Be conservative: if you are unsure, set ok=true (do not false-drop). If clearly wrong, set ok=false.
 
@@ -236,8 +238,8 @@ ${JSON.stringify(
     2,
   )}
 
-Output JSON array with one object per input item:
-[{ "i": <same index>, "ok": true|false, "reason": "short English reason when ok=false" }]`;
+Output JSON array with one object per input item. Write "check" FIRST (one short English sentence with your analysis), then decide "ok" from it:
+[{ "i": <same index>, "check": "one-sentence analysis", "ok": true|false, "reason": "short English reason when ok=false" }]`;
 
   return { systemPrompt, prompt };
 }
@@ -262,7 +264,7 @@ export async function verifyAnswerKeysWithGemini(
     const verdicts = await callGeminiJSON<VerifierVerdict[]>(
       prompt,
       systemPrompt,
-      1024,
+      2048,
       undefined,
       'lightweight',
     );

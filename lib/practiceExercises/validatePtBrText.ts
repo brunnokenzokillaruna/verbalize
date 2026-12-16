@@ -41,6 +41,24 @@ const PT_BR_SHARED_COGNATES = new Set(
     'video',
     'weekend',
     'week-end',
+    // Same spelling in French and PT-BR (B2 business/argument vocabulary).
+    'animal',
+    'capital',
+    'central',
+    'chance',
+    'crime',
+    'crise',
+    'global',
+    'grave',
+    'ideal',
+    'impasse',
+    'marketing',
+    'menu',
+    'moral',
+    'original',
+    'piano',
+    'stress',
+    'tribunal',
   ].map((w) => normalizeWord(w)),
 );
 
@@ -153,6 +171,34 @@ export function isUnusableLearnerPrompt(text: string): boolean {
   if (/^Traduza\s*:\s*(Ponte\b|Tema\s+\d+)/i.test(t)) return true;
   if (/^Tema\s+\d+\s*:/i.test(t)) return true;
   return false;
+}
+
+/**
+ * Drops answer variants that slipped a Portuguese word in ("Si nous avions plus de
+ * crédibilidade…"): a long word from the PT prompt that the target sentence does not have.
+ */
+export function dropVariantsWithPortugueseWords(
+  variants: string[],
+  portugueseSentence: string,
+  targetSentence: string,
+): string[] {
+  const words = (text: string) =>
+    new Set(
+      normalizeWord(text)
+        .split(/[^a-z0-9-]+/)
+        .filter((token) => token.length >= 6),
+    );
+  const ptWords = words(portugueseSentence);
+  const targetWords = words(targetSentence);
+  return variants.filter((variant) => {
+    for (const token of words(variant)) {
+      if (ptWords.has(token) && !targetWords.has(token)) {
+        console.warn(`[generatePracticeExercises] Dropped answer variant with Portuguese word "${token}": "${variant}"`);
+        return false;
+      }
+    }
+    return true;
+  });
 }
 
 export function isPtBrLearnerTextPure(

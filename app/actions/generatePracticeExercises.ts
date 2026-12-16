@@ -1,7 +1,13 @@
 'use server';
 
 import { callGeminiJSON } from '@/services/gemini';
-import { varietyNeedsRegeneration } from '@/utils/exerciseVariety';
+import {
+  pinProductionOrder,
+  pinTagExclusiveFirst,
+  varietyNeedsRegeneration,
+} from '@/utils/exerciseVariety';
+import { dropOverlappingExercises } from '@/lib/practiceExercises/sessionBalance';
+import { applyExerciseChains } from '@/lib/practiceExercises/chainExercises';
 import type { Exercise } from '@/types';
 import {
   getAllowedExerciseTypes,
@@ -30,6 +36,37 @@ Generate EXACTLY ${PRACTICE_EXERCISE_COUNT} exercises. Use ONLY these types: ${a
 Each exercise must be fully valid — incomplete or disallowed types will be discarded.`;
 }
 
+/**
+ * Adds the valid exercises of a later attempt to the ones already kept, one per type.
+ * Before this, attempt 2 replaced attempt 1 wholesale, so two attempts of 3 good
+ * exercises each still ended as a 3-exercise session.
+ */
+function mergeAttemptExercises(kept: Exercise[], incoming: Exercise[]): Exercise[] {
+  const types = new Set(kept.map((ex) => ex.type));
+  const merged = [...kept];
+  for (const ex of incoming) {
+    if (types.has(ex.type)) continue;
+    types.add(ex.type);
+    // A chain id from another attempt points at a different anchor phrase.
+    const data = { ...(ex.data as unknown as Record<string, unknown>) };
+    delete data.linkedExerciseId;
+    delete data.chainAnchorPhrase;
+    merged.push({ ...ex, data } as unknown as Exercise);
+  }
+  return dropOverlappingExercises(merged);
+}
+
+function orderMergedSession(
+  exercises: Exercise[],
+  tagExclusive: ExerciseTypeId | null,
+  requiredProduction: ExerciseTypeId | null,
+): Exercise[] {
+  let result = pinTagExclusiveFirst(exercises, tagExclusive);
+  result = applyExerciseChains(result);
+  if (requiredProduction) result = pinProductionOrder(result, requiredProduction);
+  return result.slice(0, PRACTICE_EXERCISE_COUNT);
+}
+
 function buildTopUpPrompt(
   params: GeneratePracticeParams,
   missing: number,
@@ -42,13 +79,24 @@ function buildTopUpPrompt(
     .map((t) => `- ${typeDescriptions[t] ?? `type "${t}"`}`)
     .join('\n');
 
+  const formulas = (params.grammarBridge?.structureFormulas ?? [])
+    .map((f) => f.formula)
+    .filter(Boolean);
+  const grammarRule = params.tag === 'GRAM'
+    ? `\n- Every exercise practises the GRAMMAR FOCUS${formulas.length ? ` (${formulas.join(' / ')})` : ''}.`
+    : '';
+
   return `Generate EXACTLY ${missing} additional ${LANG_LABEL[params.language]} practice exercise(s) as a JSON array.
 
 LESSON THEME: ${params.theme ?? params.uiTitle ?? params.grammarFocus}
 GRAMMAR FOCUS: ${params.grammarFocus}
-DIALOGUE (reference only — do NOT copy sentences):
-"${params.dialogue.slice(0, 500)}"
+DIALOGUE:
+"${params.dialogue.slice(0, 1200)}"
 Key vocabulary: ${params.newVocabulary.join(', ')}
+
+RULES:
+- Stay inside the dialogue's situation: reuse its people and at least one content word from the dialogue or the key vocabulary in every sentence. New sentences, not a copy of a whole line.${grammarRule}
+- Any Portuguese field (questionPt, options, explanationPt, portuguese_sentence, translation) is 100% Brazilian Portuguese.
 
 Already included types (do NOT repeat these): ${usedTypes.join(', ') || '(none)'}
 Prefer these unused types:
@@ -187,10 +235,6 @@ export async function generatePracticeExercises(
           tagExclusive,
         );
 
-        if (finalExercises.length > bestEffort.length) {
-          bestEffort = finalExercises;
-        }
-
         if (finalExercises.length >= PRACTICE_EXERCISE_COUNT) {
           if (varietyNeedsRegeneration(finalExercises)) {
             console.warn('[generatePracticeExercises] Variety insufficient after enforcement — returning set anyway');
@@ -201,6 +245,19 @@ export async function generatePracticeExercises(
         console.warn(
           `[generatePracticeExercises] Attempt ${attempt}: only ${finalExercises.length} exercises passed validation`,
         );
+
+        const merged = bestEffort.length === 0
+          ? finalExercises
+          : mergeAttemptExercises(bestEffort, finalExercises);
+        if (merged.length > bestEffort.length) {
+          if (bestEffort.length > 0) {
+            console.warn(
+              `[generatePracticeExercises] Kept valid exercises across attempts (now ${merged.length}/${PRACTICE_EXERCISE_COUNT})`,
+            );
+          }
+          bestEffort = orderMergedSession(merged, tagExclusive, requiredProduction);
+        }
+        if (bestEffort.length >= PRACTICE_EXERCISE_COUNT) return bestEffort;
       } catch (err) {
         // A thrown call (rate limit, invalid JSON) used to abort the whole function
         // and throw away any exercises already composed. Keep trying.

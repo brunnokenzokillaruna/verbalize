@@ -124,6 +124,15 @@ export function imparfaitTranslatedAsPerfective(target: string, portuguese: stri
   return PT_PERFECTIVE_STATE.test(stripHighlights(portuguese));
 }
 
+const A_GENTE_PLURAL =
+  /(?<!\p{L})a gente\s+(?:não\s+)?(?:\p{L}+\s+)?(?:estaria|estava|está|esteja|estivesse|seria|era|é|fosse|ficaria|ficava|ficou|fica)\s+(?:muito\s+|mais\s+|tão\s+)?(?!(?:pel|noss|vari|muit|tod|ess|est|aquel|outr|poucas|poucos|vez)\p{L}*)\p{L}{3,}(?:os|as)(?!\p{L})/iu;
+
+/** "a gente estaria tranquilos": colloquial, wrong in a model translation. */
+export function aGentePluralAgreement(portuguese: string | undefined): boolean {
+  if (!portuguese) return false;
+  return A_GENTE_PLURAL.test(stripHighlights(portuguese));
+}
+
 function collectPairs(bridge: GrammarBridgeResult): Array<{ field: string; target: string; portuguese: string; severity: BridgeIssueSeverity }> {
   const pairs: Array<{ field: string; target: string; portuguese: string; severity: BridgeIssueSeverity }> = [];
   if (bridge.bridge) {
@@ -219,6 +228,17 @@ export function collectTeachingQualityIssues(
           fixHint: 'Translate the imparfait with an imperfective verb: "estava/era/tinha" (j\'étais gêné = eu estava com vergonha).',
         });
       }
+    }
+  }
+
+  for (const pair of collectPairs(bridge)) {
+    if (aGentePluralAgreement(pair.portuguese)) {
+      issues.push({
+        field: pair.field,
+        severity: pair.severity,
+        problem: `${pair.field}: PT-BR "a gente" with a plural adjective/participle ("a gente estaria tranquilos")`,
+        fixHint: 'Change ONLY the "portuguese" field: "a gente estaria tranquilo" or "nós estaríamos tranquilos". Keep the target sentence as it is.',
+      });
     }
   }
 

@@ -32,6 +32,8 @@ import { buildLessonRolePromptGuidance } from '@/lib/curriculum/lessonTopic';
 import {
   buildLevelDepthPromptBlock,
   buildTeachingQualityPromptBlock,
+  buildTopicTrapPromptBlock,
+  buildVisualAidsJsonFields,
   buildVisualAidsPromptBlock,
   isUpperLevel,
 } from '@/lib/grammarBridge/visualPedagogy';
@@ -153,11 +155,13 @@ function buildUserPrompt(params: {
   const isGram = tag === 'GRAM' || !tag;
   const upperLevel = isUpperLevel(level);
   const explanationRange = upperLevel ? '2-4 itens' : '1-2 itens';
-  const visualAidsBlock = buildVisualAidsPromptBlock(
-    [curriculumFocus, grammarFocus].filter(Boolean).join(' — '),
-  );
+  const visualFocus = [curriculumFocus, grammarFocus].filter(Boolean).join(' — ');
+  const visualAidsBlock = buildVisualAidsPromptBlock(visualFocus);
+  const visualAidsJsonFields = buildVisualAidsJsonFields(visualFocus);
   const levelDepthBlock = buildLevelDepthPromptBlock(level);
-  const teachingQualityBlock = buildTeachingQualityPromptBlock(language);
+  const teachingQualityBlock =
+    buildTeachingQualityPromptBlock(language) +
+    buildTopicTrapPromptBlock([curriculumFocus, grammarFocus].filter(Boolean).join(' — '), language);
 
   return `Explique o padrão gramatical "${grammarFocus}" para um brasileiro aprendendo ${LANG_LABEL[language]}.
 ${curriculumFocus && curriculumFocus !== grammarFocus ? `Tema da lição no currículo: "${curriculumFocus}" — ensine TODAS as formas que ele nomeia.
@@ -320,7 +324,7 @@ Output ONLY este JSON (sem markdown):
   "additionalExamples": [
     { "target": "Exemplo extra 1 com vocabulário diferente", "portuguese": "Equivalente PT-BR" },
     { "target": "Exemplo extra 2 com vocabulário diferente", "portuguese": "Equivalente PT-BR" }
-  ]${verbSpotlightBlock}
+  ]${visualAidsJsonFields}${verbSpotlightBlock}
 }
 ${verbRulesBlock}
 
@@ -438,6 +442,7 @@ export async function generateGrammarBridge(
       correctionBlock = `
 ⚠️ CORREÇÃO OBRIGATÓRIA — a versão anterior tinha erros de precisão. Reescreva o JSON completo corrigindo:
 ${formatIssuesForRegen(gate.issues)}
+- Se o erro está só na tradução PT-BR, corrija SÓ o campo "portuguese" e mantenha a frase em ${LANG_LABEL[language]} igual. NUNCA coloque palavras em português dentro de "target".
 
 JSON anterior (corrija o necessário, mantenha o que estiver certo):
 ${JSON.stringify(normalized)}

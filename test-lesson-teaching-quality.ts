@@ -11,6 +11,7 @@ import {
   collectLocalBridgeIssues,
   collectTeachingQualityIssues,
   frenchNegationMissingNe,
+  aGentePluralAgreement,
   imparfaitTranslatedAsPerfective,
   stripSecondaryIssues,
 } from './lib/grammarBridge/verifyGrammarBridge';
@@ -19,6 +20,7 @@ import { buildGrammarSteps } from './lib/grammarBridge/buildGrammarSteps';
 import { slotRole } from './lib/grammarBridge/formulaSlots';
 import {
   buildFormColorMap,
+  buildTopicTrapPromptBlock,
   buildVisualAidsPromptBlock,
   focusNeedsDecisionGuide,
   focusNeedsTimeline,
@@ -26,6 +28,7 @@ import {
 } from './lib/grammarBridge/visualPedagogy';
 import { buildTenseChoiceExerciseGuidance } from './lib/practiceExercises/grammarFocusExerciseGuidance';
 import type { ExerciseTypeId } from './lib/practiceExercises/constants';
+import { dropVariantsWithPortugueseWords, isListeningComprehensionPtBrPure } from './lib/practiceExercises/validatePtBrText';
 
 let failed = 0;
 function assert(condition: boolean, message: string) {
@@ -218,6 +221,36 @@ async function main() {
   assert(slotRole(1, 2, '[participe passé]') === 'verb', 'participle chip is a verb piece');
   assert(slotRole(0, 3, '[Sujeito]') === 'subject', 'subject chip stays subject');
   assert(slotRole(2, 3, '[lieu]') === 'complement', 'unknown chip falls back to its position');
+
+  // ── 5. B2 review (fr-b2-337, condicionais mistas) ─────────────────────────
+  assert(focusNeedsTimeline('Frases Condicionais Mistas (Condition Mixte)'), 'mixed conditionals get a timeline');
+  assert(focusNeedsDecisionGuide('Frases Condicionais Mistas (Condition Mixte)'), 'mixed conditionals get a decision guide');
+  assert(!focusNeedsTimeline('Conditionnel Présent: Conjugação e Uso'), 'politeness conditional gets no timeline');
+  assert(!focusNeedsDecisionGuide('Plus-que-parfait'), 'one named form is not a contrast');
+  assert(buildTopicTrapPromptBlock('Frases Condicionais Mistas', 'fr').includes("Si j'aurais su"), 'conditional topics ask for the si + conditionnel trap');
+  assert(buildTopicTrapPromptBlock('Respondendo com Si a Perguntas Negativas', 'fr') === '', 'answering with si is not a hypothesis');
+  assert(aGentePluralAgreement('Se a gente tivesse assinado, a gente estaria tranquilos.'), 'a gente + plural adjective is flagged');
+  assert(aGentePluralAgreement('a gente não estaria presos'), 'a gente não + plural participle is flagged');
+  assert(!aGentePluralAgreement('Se a gente tivesse assinado, a gente estaria tranquilo.'), 'a gente + singular passes');
+  assert(!aGentePluralAgreement('a gente era pelas ruas'), 'preposition after a gente is not an adjective');
+  assert(
+    dropVariantsWithPortugueseWords(
+      ['Si on avait plus de crédibilité, ils accepteraient.', 'Si nous avions plus de crédibilidade, ils accepteraient.'],
+      'Se nós tivéssemos mais credibilidade, eles aceitariam.',
+      'Si nous avions plus de crédibilité, ils accepteraient.',
+    ).length === 1,
+    'variant with a Portuguese word is dropped, the clean one stays',
+  );
+  assert(
+    isListeningComprehensionPtBrPure({
+      questionPt: 'O que eles concluem sobre a crise?',
+      options: ['Eles estão num impasse.', 'Eles venderam a empresa.'],
+      explanationPt: 'A crise não teria explodido.',
+      lessonVocabulary: ['impasse', 'transparence'],
+      dialogueAudio: "Camille: Si nous étions plus attentifs, cette crise n'aurait pas éclaté.",
+    }),
+    'crise / impasse are Portuguese too, not a leak',
+  );
 
   if (failed > 0) {
     console.error(`\n${failed} check(s) failed`);

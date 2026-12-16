@@ -32,6 +32,12 @@ const TIME_FOCUS_PATTERNS: RegExp[] = [
   /\bwill\b.*going to|going to.*\bwill\b/i,
   /\bused to\b/i,
   /\b(for|since)\b.*\b(for|since)\b/i,
+  // Hypotheses tie a condition and a result to different moments (past → now, always → then).
+  // Only hypotheses whose halves sit at different moments, not "je voudrais" politeness.
+  /condiciona(l|is) mist|condition mixte|mixed conditional/i,
+  /hip[óo]teses? sobre o passado|3[ªa] condicional|third conditional/i,
+  /concord[âa]ncia (dos|de) tempos|concordance des temps/i,
+  /discurso indireto|discours (rapport[ée]|indirect)|reported (speech|statements)/i,
 ];
 
 /** Topics that oppose two or more forms: a decision guide ends the guessing. */
@@ -43,6 +49,8 @@ const CONTRAST_FOCUS_PATTERNS: RegExp[] = [
   /\bou\b.*\?/i,
   /\bx\b/i,
   /×/,
+  /\bmist[ao]s?\b|\bmixed?\b|\bmixte\b/i,
+  /indicati(f|vo).*subjonti(f|vo)|subjonti(f|vo).*indicati(f|vo)|subjonctif.*indicatif|indicatif.*subjonctif/i,
 ];
 
 const FORM_NAME_PATTERNS: RegExp[] = [
@@ -54,6 +62,7 @@ const FORM_NAME_PATTERNS: RegExp[] = [
   /futur ant[ée]rieur/i,
   /conditionnel/i,
   /subjonctif/i,
+  /\bindicatif\b/i,
   /present perfect/i,
   /past simple|simple past/i,
   /past continuous/i,
@@ -122,6 +131,50 @@ export function buildVisualAidsPromptBlock(grammarFocus: string): string {
   return parts.join('\n');
 }
 
+/**
+ * The same fields inside the JSON template. Asking only in the rules block was not
+ * enough: the model fills the template it is shown and skipped both aids.
+ */
+export function buildVisualAidsJsonFields(grammarFocus: string): string {
+  const fields: string[] = [];
+  if (focusNeedsTimeline(grammarFocus)) {
+    fields.push(`  "timeline": {
+    "caption": "o que a linha mostra, 1 frase PT-BR",
+    "events": [
+      { "target": "fato mais antigo", "portuguese": "tradução fiel", "form": "nome da forma", "kind": "point", "start": 2, "note": "por que esta forma" },
+      { "target": "fato seguinte", "portuguese": "tradução fiel", "form": "nome da forma", "kind": "background", "start": 5, "end": 10, "note": "por que esta forma" }
+    ]
+  }`);
+  }
+  if (focusNeedsDecisionGuide(grammarFocus)) {
+    fields.push(`  "decisionGuide": {
+    "title": "Qual forma eu uso?",
+    "questions": [
+      { "question": "pergunta de sim/não", "yesForm": "forma se SIM", "example": { "target": "exemplo", "portuguese": "tradução fiel" } }
+    ],
+    "otherwise": { "form": "forma se todas forem NÃO", "when": "quando", "example": { "target": "exemplo", "portuguese": "tradução fiel" } }
+  }`);
+  }
+  return fields.length ? `,\n${fields.join(',\n')}` : '';
+}
+
+/** The mistake Brazilians really make on a topic, so the error radar and quiz target it. */
+export function buildTopicTrapPromptBlock(grammarFocus: string, language: SupportedLanguage): string {
+  const isHypothesis = /condicion|condition mixte|conditionnel|conditional|hip[óo]tese|\bsi \+|\bif \+/i.test(grammarFocus);
+  if (!isHypothesis) return '';
+  if (language === 'fr') {
+    return `
+⚠️ ERRO Nº 1 DO BRASILEIRO NESTE TEMA ⚠️
+- Depois de "si" o francês NUNCA usa condicional: "Si j'aurais su" e "Si tu serais" estão ERRADOS ("Si j'avais su", "Si tu étais"). O português aceita "se eu saberia" na fala, por isso o erro é comum.
+- brazilianTrap mostra ESTE erro (condicional depois de "si"), como par mínimo da frase certa. retentionCheck tem uma opção errada com condicional depois de "si".
+- Em condicionais mistas, diga sempre QUANDO é cada parte (a condição é passado ou permanente? o resultado é agora ou passado?) — use marcadores como "aujourd'hui", "maintenant", "hier" nos exemplos.`;
+  }
+  return `
+⚠️ ERRO Nº 1 DO BRASILEIRO NESTE TEMA ⚠️
+- In English the "if" clause never takes "would": "If I would have known" is wrong ("If I had known"). Use this as brazilianTrap and as one wrong quiz option.
+- In mixed conditionals, always make WHEN each half happens explicit (past condition vs. present result), with markers like "now", "today", "yesterday".`;
+}
+
 export function buildLevelDepthPromptBlock(level?: ProficiencyLevel): string {
   if (!isUpperLevel(level)) return '';
   return `
@@ -145,6 +198,7 @@ ${registerLine}
       ? 'imparfait → imperfeito ou "estava/era/tinha" ("j\'étais gêné" = "eu estava com vergonha", NUNCA "fiquei"); passé composé → pretérito perfeito; plus-que-parfait → "tinha + particípio".'
       : 'past continuous → "estava + gerúndio"; present perfect → "já fiz / tenho feito" conforme o caso; past perfect → "tinha + particípio".'
   }
+${language === 'fr' ? '- FALSOS COGNATOS: compromis = acordo/meio-termo (NUNCA "compromisso"); prétendre = alegar; actuellement = atualmente; éventuellement = possivelmente.\n' : ''}- PORTUGUÊS CORRETO: com "a gente", verbo e adjetivo ficam no singular ("a gente estaria tranquilo", NUNCA "tranquilos"/"presos"). Se preferir plural, use "nós" ("nós estaríamos tranquilos").
 - RADAR DE ERRO = PAR MÍNIMO: brazilianTrap.wrong e brazilianTrap.right são a MESMA frase, mudando SÓ a forma ensinada. Mesma polaridade (as duas afirmativas ou as duas negativas), mesmo vocabulário. Escolha o erro que brasileiros REALMENTE cometem neste tema (não um erro que o português já evita).
 - TESTE RÁPIDO: retentionCheck tem 3 opções (no máximo 4). As erradas são os erros mais prováveis do brasileiro. A certa NÃO pode ser a única com uma palavra a mais que entrega a resposta (ex: só ela ter "déjà"). Se o tema tem 2+ formas, a pergunta exige escolher entre elas.
 - VARIEDADE: patterns, fórmulas e additionalExamples usam frases DIFERENTES entre si. A frase do diálogo aparece só em dialogueExample (e no máximo mais um campo). Preencha additionalExamples com 2 frases de outro contexto.`;

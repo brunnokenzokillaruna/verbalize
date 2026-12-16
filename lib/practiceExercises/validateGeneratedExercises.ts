@@ -17,6 +17,7 @@ import {
 } from './validateChoiceConsistency';
 import {
   isListeningComprehensionPtBrPure,
+  dropVariantsWithPortugueseWords,
   findLeakedTargetWord,
   isUnusableLearnerPrompt,
 } from './validatePtBrText';
@@ -140,10 +141,13 @@ export async function validateAndSanitizeExercises(
       if (isA2PlusLevel(level)) {
         delete d.hint;
       }
-      if (!Array.isArray(d.acceptable_variants) || d.acceptable_variants.length === 0) {
-        console.warn('[generatePracticeExercises] Dropped reverse-translation with empty acceptable_variants');
-        return false;
-      }
+      // Variants only speed up exact matching; the AI grader accepts other correct
+      // answers. A copy of the target dedupes to [], which is fine — keep the exercise.
+      d.acceptable_variants = dropVariantsWithPortugueseWords(
+        Array.isArray(d.acceptable_variants) ? d.acceptable_variants : [],
+        d.portuguese_sentence,
+        d.target_translation,
+      );
       const leak = findLeakedTargetWord(d.portuguese_sentence, [
         ...lessonVocabulary,
       ]);
