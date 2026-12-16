@@ -31,6 +31,31 @@ import {
 } from './lessonContentAnchor';
 import { sanitizeDualRoleFields } from '@/lib/pedagogy/dialogueRoles';
 
+function sentenceTokens(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[.,!?;:«»"“”()¿¡]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * The model sometimes adds the full target sentence (french_sentence, sentence…)
+ * and then a correctOrder that builds only part of it. Such an item is broken.
+ */
+export function sentenceBuilderContradictsItsSentence(
+  data: Record<string, unknown>,
+  correctOrder: string[],
+): boolean {
+  const built = sentenceTokens(correctOrder.join(' '));
+  for (const [key, value] of Object.entries(data)) {
+    if (typeof value !== 'string') continue;
+    if (!/^(sentence|target|target_sentence|(french|english)_sentence)$/i.test(key)) continue;
+    if (sentenceTokens(value) !== built) return true;
+  }
+  return false;
+}
+
 function bankWithDistractors(correctOrder: string[], words: string[] | undefined): string[] {
   const correct = correctOrder.map((word) => word.trim()).filter(Boolean);
   const remaining = new Map<string, number>();
@@ -168,6 +193,11 @@ export async function validateAndSanitizeExercises(
       const data = ex.data as { words: string[]; correctOrder: string[] };
       if (!data.words?.length || !data.correctOrder?.length) {
         console.warn('[generatePracticeExercises] Dropped malformed sentence-builder exercise');
+        return false;
+      }
+
+      if (sentenceBuilderContradictsItsSentence(ex.data as unknown as Record<string, unknown>, data.correctOrder)) {
+        console.warn('[generatePracticeExercises] Dropped sentence-builder — correctOrder does not build the sentence it shows');
         return false;
       }
 

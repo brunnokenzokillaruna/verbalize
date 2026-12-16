@@ -122,7 +122,8 @@ export function applyPtBrLocalizationFixes(
             shouldFixDuration,
             data.bridge.target,
           ) ?? data.bridge.portuguese,
-        ...(shouldFixDuration
+        // Only talk about "durante" when the example actually uses pendant.
+        ...(shouldFixDuration && /\bpendant\b/i.test(data.bridge.target ?? '')
           ? { difference: enrichPendantDifference(data.bridge.difference) }
           : {}),
       }
