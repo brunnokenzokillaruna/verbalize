@@ -1,4 +1,5 @@
 import { isValidErrorCorrectionExercise, normalizeErrorCorrectionData } from '@/utils/errorCorrection';
+import { concessiveExerciseProblem } from '@/lib/pedagogy/concession';
 import type {
   ConjugationSpeedData,
   ErrorCorrectionData,
@@ -763,7 +764,13 @@ export async function validateAndSanitizeExercises(
   // the whole generation attempt: drop only that exercise.
   const validated = exercises.filter((ex) => {
     try {
-      return isValidExercise(ex);
+      if (!isValidExercise(ex)) return false;
+      const concessive = language === 'fr' ? concessiveExerciseProblem(ex) : null;
+      if (concessive) {
+        console.warn(`[generatePracticeExercises] Dropped ${ex.type} — ${concessive}`);
+        return false;
+      }
+      return true;
     } catch (err) {
       console.warn(`[generatePracticeExercises] Dropped ${ex?.type ?? 'unknown'} — validation threw:`, err);
       return false;

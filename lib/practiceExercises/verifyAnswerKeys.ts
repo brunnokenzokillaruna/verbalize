@@ -228,6 +228,7 @@ Mark ok=false when ANY of these apply:
 5. reverse-translation / sentence-builder target does not mean what the Portuguese prompt says.
 6. error-correction "corrected" sentence is still wrong, or correct_word does not fix the error. The "wrong:" sentence is SUPPOSED to contain the error — judge ONLY the corrected sentence.
 7. The marked target sentence itself contains Portuguese words (e.g. "crédibilidade" inside a French sentence).
+8. grammar-trap / bridge-choice: an option marked "wrong" is ALSO a correct, natural answer to the question (e.g. "Bien que les diplomates négocient, rien ne bouge" marked wrong next to an "avoir beau" answer). Two right answers = ok=false.
 
 Be conservative: if you are unsure, set ok=true (do not false-drop). If clearly wrong, set ok=false.
 

@@ -31,10 +31,25 @@ const formulaExampleSchema = z.object({
   portuguese: z.string(),
 });
 
+/**
+ * The model sometimes copies the prompt's own instructions into a hint:
+ * "QUANDO usar: para …" or "… pede o subjonctif. MAX 20 palavras."
+ */
+export function stripPromptEchoFromHint(hint: string): string {
+  return hint
+    .replace(/^\s*quando usar\s*(?:esta opção)?\s*[:\-—–]\s*/i, '')
+    .replace(/\s*\(?\s*max\.?\s*\d+\s*palavras\s*\)?\.?\s*$/i, '')
+    .replace(/^\p{Ll}/u, (c) => c.toUpperCase())
+    .trim();
+}
+
 const structureFormulaItemSchema = z.object({
   label: z.string(),
   formula: z.string(),
-  hint: wordLimit(20).optional(),
+  hint: z
+    .string()
+    .transform((s) => limitToCompleteSentence(stripPromptEchoFromHint(s), 20))
+    .optional(),
   example: formulaExampleSchema.optional(),
 });
 

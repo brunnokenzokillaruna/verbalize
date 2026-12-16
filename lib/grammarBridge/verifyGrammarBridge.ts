@@ -8,6 +8,13 @@
 
 import type { GrammarBridgeResult, SupportedLanguage } from '@/types';
 import {
+  frenchConcessiveMoodError,
+  claimsConcessiveMoodMatchesPortuguese,
+  isFrenchConcessiveFocus,
+  missingConcessiveEssentials,
+  quandBienMemeTranslatedWithoutImperfectSubjunctive,
+} from '@/lib/pedagogy/concession';
+import {
   looksLikeMetaExplanation,
   looksLikePortugueseInTargetField,
 } from '@/lib/grammarBridgeValidation';
@@ -148,6 +155,12 @@ function collectPairs(bridge: GrammarBridgeResult): Array<{ field: string; targe
   });
   if (bridge.formulaExample) pairs.push({ field: 'formulaExample.target', ...bridge.formulaExample, severity: 'core' });
   bridge.timeline?.events.forEach((e, i) => pairs.push({ field: `timeline.events[${i}]`, target: e.target, portuguese: e.portuguese, severity: 'secondary' }));
+  bridge.decisionGuide?.questions.forEach((q, i) => {
+    if (q.example) pairs.push({ field: `decisionGuide.questions[${i}]`, ...q.example, severity: 'secondary' });
+  });
+  if (bridge.decisionGuide?.otherwise.example) {
+    pairs.push({ field: 'decisionGuide.otherwise', ...bridge.decisionGuide.otherwise.example, severity: 'secondary' });
+  }
   const trap = typeof bridge.brazilianTrap === 'object' ? bridge.brazilianTrap : null;
   if (trap?.right && trap.rightPortuguese) {
     pairs.push({ field: 'brazilianTrap', target: trap.right, portuguese: trap.rightPortuguese, severity: 'core' });
@@ -203,12 +216,27 @@ export function collectTeachingQualityIssues(
         severity: 'secondary' as const,
       })),
       ...(bridge.timeline?.events ?? []).map((e, i) => ({ field: `timeline.events[${i}]`, text: e.target, severity: 'secondary' as const })),
+      ...(bridge.decisionGuide?.questions ?? []).map((q, i) => ({
+        field: `decisionGuide.questions[${i}]`,
+        text: q.example?.target,
+        severity: 'secondary' as const,
+      })),
+      { field: 'decisionGuide.otherwise', text: bridge.decisionGuide?.otherwise.example?.target, severity: 'secondary' as const },
     ];
     const quiz = bridge.retentionCheck;
     if (quiz && quiz.correctIndex >= 0 && quiz.correctIndex < quiz.options.length) {
       modelFields.push({ field: 'retentionCheck', text: quiz.options[quiz.correctIndex], severity: 'core' });
     }
     for (const { field, text, severity } of modelFields) {
+      const concessiveError = frenchConcessiveMoodError(text);
+      if (concessiveError) {
+        issues.push({
+          field,
+          severity,
+          problem: `${field}: ${concessiveError}`,
+          fixHint: 'After même si use the indicative; after quand bien même the conditional; after bien que/quoique the subjunctive.',
+        });
+      }
       if (frenchNegationMissingNe(text)) {
         issues.push({
           field,
@@ -219,7 +247,29 @@ export function collectTeachingQualityIssues(
       }
     }
 
+    const explanationText = [
+      bridge.insight,
+      ...(Array.isArray(bridge.explanation) ? bridge.explanation : [bridge.explanation]),
+      trap?.explanation,
+    ].filter((t): t is string => typeof t === 'string');
+    if (explanationText.some((t) => claimsConcessiveMoodMatchesPortuguese(t))) {
+      issues.push({
+        field: 'explanation',
+        severity: 'core',
+        problem: 'explanation says the French concessive mood works "like Portuguese" — Portuguese uses the subjunctive there, French does not (même si + indicatif, quand bien même + conditionnel)',
+        fixHint: 'Say the opposite: Portuguese puts the subjunctive after "mesmo que / ainda que"; French uses the indicative after même si and the conditional after quand bien même.',
+      });
+    }
+
     for (const pair of collectPairs(bridge)) {
+      if (quandBienMemeTranslatedWithoutImperfectSubjunctive(pair.target, pair.portuguese)) {
+        issues.push({
+          field: pair.field,
+          severity: pair.severity,
+          problem: `${pair.field}: "quand bien même" + conditionnel translated without the Portuguese imperfect subjunctive`,
+          fixHint: 'Change ONLY the "portuguese" field: "ainda que / mesmo que + imperfeito do subjuntivo" (Quand bien même il viendrait = Ainda que ele viesse), never "venha/seja".',
+        });
+      }
       if (imparfaitTranslatedAsPerfective(pair.target, pair.portuguese)) {
         issues.push({
           field: pair.field,
@@ -255,6 +305,18 @@ export function collectLocalBridgeIssues(
   grammarFocus = '',
 ): BridgeIssue[] {
   const issues: BridgeIssue[] = [];
+
+  if (grammarFocus && isFrenchConcessiveFocus(grammarFocus, language)) {
+    const missingTools = missingConcessiveEssentials(bridge);
+    if (missingTools.length) {
+      issues.push({
+        field: 'structureFormulas',
+        severity: 'core',
+        problem: `concessive lesson never teaches: ${missingTools.join(', ')}`,
+        fixHint: 'Every concessive lesson contrasts bien que/quoique + subjonctif with même si + indicatif (structureFormulas or patterns), even if the dialogue uses other structures.',
+      });
+    }
+  }
 
   if (grammarFocus) {
     const missing = findMissingFocusTerms(bridge, grammarFocus);
@@ -696,7 +758,7 @@ Mark ok=false when ANY of these apply:
 4. Quiz correctIndex points to a wrong option, or the marked option teaches bad ${lang}.
 5. insight asserts a false rule about ${lang}.
 6. An additionalExamples pair is clearly about a different grammar topic than the stated focus (when focus is provided).
-7. brazilianTrap wrong/right are not a minimal pair: they must differ ONLY in the taught form (same polarity, same words otherwise).
+7. brazilianTrap wrong/right are not a minimal pair: they must differ ONLY in the taught form (same polarity, same words otherwise). wrongPortuguese and rightPortuguese MAY be identical: when the mistake is a calque of Portuguese (e.g. "Même s'il soit tard" from "mesmo que seja tarde"), both say the same thing in Portuguese — that is fine, never fail it for that.
 8. Focus completeness: when grammarFocus names multiple terms (e.g. "Amener e Emmener", "X VS Y"), teaching content that only covers a subset is FAIL — all named terms must appear.
 
 Be conservative on soft pedagogy wording: if unsure about insight style, ok=true. If clearly wrong grammar OR clearly unfaithful PT translation OR missing a required focus term, ok=false.

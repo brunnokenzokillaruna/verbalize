@@ -5,6 +5,7 @@ import {
   nativeReactionExamples,
 } from '@/lib/pedagogy/nativePhrases';
 import { buildDualRoleHookGuidance } from '@/lib/pedagogy/dialogueRoles';
+import { buildConcessionHookHint } from '@/lib/pedagogy/concession';
 import type { SupportedLanguage, ProficiencyLevel, LessonTag } from '@/types';
 
 /**
@@ -282,6 +283,7 @@ export function buildMinimalHookPrompt(params: HookGenerationParams): {
 Context: ${themeContext}
 Focus: ${grammarFocus}
 ${compactTagInstruction(tag, grammarFocus, uiTitle, theme)}
+${tag === 'GRAM' ? buildConcessionHookHint(grammarFocus, language, level) : ''}
 ${knownBlock}
 ${antiReuse}
 

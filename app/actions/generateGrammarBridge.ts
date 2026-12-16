@@ -21,6 +21,7 @@ import {
 } from '@/lib/grammarBridge/verifyGrammarBridge';
 import { filterUniqueSurvivalTip } from '@/lib/grammarBridgeDedup';
 import { enrichBridgeWithVandertramp } from '@/lib/pedagogy/vandertramp';
+import { buildConcessionBridgeGuidance, repairFrenchConcessiveTerms } from '@/lib/pedagogy/concession';
 import type {
   SupportedLanguage,
   GrammarBridgeResult,
@@ -159,6 +160,7 @@ function buildUserPrompt(params: {
   const visualAidsBlock = buildVisualAidsPromptBlock(visualFocus);
   const visualAidsJsonFields = buildVisualAidsJsonFields(visualFocus);
   const levelDepthBlock = buildLevelDepthPromptBlock(level);
+  const concessionGuidance = buildConcessionBridgeGuidance(visualFocus, language, level);
   const teachingQualityBlock =
     buildTeachingQualityPromptBlock(language) +
     buildTopicTrapPromptBlock([curriculumFocus, grammarFocus].filter(Boolean).join(' — '), language);
@@ -174,6 +176,7 @@ ${tagGuidance}
 ${roleGuidance ? `\nORIENTAÇÃO POR PAPEL PEDAGÓGICO:\n${roleGuidance}\n` : ''}
 ${usageFirstGuidance}
 ${focusGuidance}
+${concessionGuidance}
 ${completenessGuidance}
 ${durationGuidance}
 ${ptBrLocalizationBlock}
@@ -380,7 +383,8 @@ async function finalizeBridge(
 export async function generateGrammarBridge(
   params: GenerateGrammarBridgeParams,
 ): Promise<GrammarBridgeResult | null> {
-  const { dialogue, grammarFocus, language, tag, lessonRole, level, curriculumFocus } = params;
+  const { dialogue, language, tag, lessonRole, level, curriculumFocus } = params;
+  const grammarFocus = repairFrenchConcessiveTerms(params.grammarFocus);
 
   try {
     const systemPrompt = buildSystemPrompt(language);

@@ -10,6 +10,7 @@ import {
 } from '@/lib/hookGeneration/buildHookContext';
 import { filterHookVocabularyForKnownWords } from '@/lib/hookVocabulary';
 import { buildKnownVocabularyMatcher } from '@/lib/vocabCanonical';
+import { buildConcessionHookHint, repairFrenchConcessiveTerms } from '@/lib/pedagogy/concession';
 import { sanitizeDialogueText, sanitizeVocabularyToken, stripMarkdownEmphasis } from '@/lib/hookSanitize';
 import {
   NATURAL_PT_BR_RULE,
@@ -168,6 +169,7 @@ function normalizeHookResult(
 ): HookResult {
   result.dialogue = sanitizeDialogueText(result.dialogue);
   result.dialogue = fixDialogueLabels(result.dialogue, nameA, nameB);
+  if (result.grammarFocus) result.grammarFocus = repairFrenchConcessiveTerms(result.grammarFocus);
 
   result.newVocabulary = [...new Set(
     result.newVocabulary
@@ -348,7 +350,9 @@ export async function generateHook(params: GenerateHookParams): Promise<HookResu
       : `Theme "${theme}"`;
     tagInstruction = `- SCENARIO LOCK: The scene MUST match ${scenarioLock}. The grammar focus '${grammarFocus}' must emerge FROM this scene — never pick a random scene just because it fits the rule.
 - GRAMMAR IN CONTEXT: Introduce only this grammar focus. Keep other structures simple. The learner must SEE the rule in the dialogue: each form named in the focus appears at least 2 times (a focus with 3 tenses → each tense ≥2×), naturally, because the conversation needs it — not as isolated observations. Lines that carry the focus use standard register (French negation keeps "ne").
-- SPEAKERS MUST REACT: Each line responds to the previous one. BAD: "Le hall est sombre." / "La porte est étroite." GOOD: "On va à l'hôtel ? — Oui, mais le hall est un peu sombre, non ?"`;
+- SPEAKERS MUST REACT: Each line responds to the previous one. BAD: "Le hall est sombre." / "La porte est étroite." GOOD: "On va à l'hôtel ? — Oui, mais le hall est un peu sombre, non ?"${
+      buildConcessionHookHint(grammarFocus, language, level) ? `\n- ${buildConcessionHookHint(grammarFocus, language, level)}` : ''
+    }`;
   } else if (tag === 'VOC') {
     tagInstruction = `- VOCABULARY LESSON: The 2 new words must fit naturally in the same scene. Conversation flow is priority #1 — never break the dialogue just to showcase a word.
 - PREFERRED TARGET: If the Pedagogical Focus names a word (e.g. 'Vocabulário: Bon'), prefer it as one of the 2 new words — but if it does not fit the scene without breaking coherence, pick a different word from the same theme instead.

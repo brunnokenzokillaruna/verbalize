@@ -50,6 +50,8 @@ const CONTRAST_FOCUS_PATTERNS: RegExp[] = [
   /\bx\b/i,
   /×/,
   /\bmist[ao]s?\b|\bmixed?\b|\bmixte\b/i,
+  // Several concessive tools, each with its own mood after it (bien que, même si, quand bien même…).
+  /\bconcessiv/i,
   /indicati(f|vo).*subjonti(f|vo)|subjonti(f|vo).*indicati(f|vo)|subjonctif.*indicatif|indicatif.*subjonctif/i,
 ];
 
