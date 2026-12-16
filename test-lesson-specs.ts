@@ -14,7 +14,7 @@ import {
   formKey,
   getLessonSpec,
 } from './lib/lessonSpecs';
-import { collectSpecIssues } from './lib/lessonSpecs/checks';
+import { collectSpecIssues, isInformalRegisterFocus } from './lib/lessonSpecs/checks';
 import { lessonSpecSchema, type LessonSpec } from './lib/lessonSpecs/schema';
 import { collectLocalBridgeIssues } from './lib/grammarBridge/verifyGrammarBridge';
 
@@ -93,5 +93,11 @@ const broken: LessonSpec = {
 const brokenIssues = collectSpecIssues(broken).map((i) => i.problem).join(' | ');
 assert(/without "ne"/.test(brokenIssues), 'missing "ne" in a model sentence is caught');
 assert(/not a minimal pair/.test(brokenIssues), 'non-minimal trap pair is caught');
+assert(
+  !collectSpecIssues(broken, { informalRegister: true }).some((i) => /without "ne"/.test(i.problem)),
+  'informal-register lessons may drop "ne"',
+);
+assert(isInformalRegisterFocus('Francês Informal, Argot e Verlan (Gírias Modernas)'), 'slang lesson is informal register');
+assert(!isInformalRegisterFocus('Subjonctif Présent: Formação e Quando Usar'), 'grammar lesson is standard register');
 
 console.log('\nAll lesson-spec tests passed.');

@@ -30,7 +30,12 @@ function words(text: string): string[] {
 }
 
 /** Deterministic checks on a spec: register, aspect, mood, minimal pairs, false friends. */
-export function collectSpecIssues(spec: LessonSpec): SpecIssue[] {
+/** Lessons whose topic IS spoken/informal register (slang, verlan…): dropping "ne" is the content, not a mistake. */
+export function isInformalRegisterFocus(focus: string): boolean {
+  return /informal|argot|g[ií]ria|verlan|registro (falado|oral)|fala do dia a dia|fran[cç]ais parl[eé]/i.test(focus);
+}
+
+export function collectSpecIssues(spec: LessonSpec, opts: { informalRegister?: boolean } = {}): SpecIssue[] {
   const issues: SpecIssue[] = [];
   const pairs: Array<{ where: string; target: string; pt: string }> = [
     ...spec.forms.map((f, i) => ({ where: `forms[${i}].example`, target: f.example.target, pt: f.example.pt })),
@@ -40,7 +45,7 @@ export function collectSpecIssues(spec: LessonSpec): SpecIssue[] {
 
   if (spec.language === 'fr') {
     for (const { where, text } of modelTargets) {
-      if (frenchNegationMissingNe(text)) issues.push({ where, problem: `negation without "ne" in a model sentence: "${text}"` });
+      if (!opts.informalRegister && frenchNegationMissingNe(text)) issues.push({ where, problem: `negation without "ne" in a model sentence: "${text}"` });
       const mood = frenchConcessiveMoodError(text);
       if (mood) issues.push({ where, problem: `${mood}: "${text}"` });
     }

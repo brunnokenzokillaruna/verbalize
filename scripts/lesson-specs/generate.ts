@@ -7,7 +7,7 @@
  *   npx tsx scripts/lesson-specs/generate.ts --sample tmp-eval/baseline/sample.json [--force] [--concurrency 3]
  *   npx tsx scripts/lesson-specs/generate.ts --ids fr-a1-014,en-b1-236
  */
-import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { LessonDefinition } from '../../types';
 import { callStrongJSON, loadEnv, pool, readJson, STRONG_MODEL, trackGeminiFetch, writeJson, type UsageMap } from '../lesson-eval/common';
@@ -63,6 +63,15 @@ function neighbours(all: LessonDefinition[], lesson: LessonDefinition): { before
   };
 }
 
+/** Standard register for model sentences — unless the lesson is about informal speech. */
+function registerRule(lesson: LessonDefinition): string {
+  const informal = /informal|argot|g[ií]ria|verlan|registro (falado|oral)|fala do dia a dia|fran[cç]ais parl[eé]/i.test(lesson.grammarFocus);
+  if (lesson.language === 'en') return 'inglês americano';
+  return informal
+    ? 'registro informal autêntico é o TEMA desta lição: a queda do "ne" e as gírias são corretas aqui; marque em note quando a frase é só oral'
+    : 'registro padrão, negação com "ne"';
+}
+
 function writerPrompt(lesson: LessonDefinition, all: LessonDefinition[], feedback: string[]): string {
   const n = neighbours(all, lesson);
   return `Escreva a ficha desta lição de ${LANG[lesson.language]} para brasileiros.
@@ -83,7 +92,7 @@ DEPOIS: ${n.after.join(' | ') || '-'}
 
 Regras:
 - Ensine o que o tema exige NESTE nível, de forma completa mas sem invadir o que é de outra lição. Se o título é genérico (ex: "Estruturas Concessivas Avançadas"), escolha as formas essenciais desse tema para o nível e diga o contraste principal.
-- Todas as frases ${lesson.language === 'fr' ? 'em francês' : 'em inglês'} marcadas como corretas são 100% corretas e naturais, no registro padrão${lesson.language === 'fr' ? ' (negação com "ne")' : ''}.${lesson.language === 'en' ? ' Inglês AMERICANO (ortografia e vocabulário dos EUA).' : ''}
+- Todas as frases ${lesson.language === 'fr' ? 'em francês' : 'em inglês'} marcadas como corretas são 100% corretas e naturais, ${registerRule(lesson)}.${lesson.language === 'en' ? ' Inglês AMERICANO (ortografia e vocabulário dos EUA).' : ''}
 - Toda tradução PT-BR é fiel: mesmo tempo, modo, pessoa e sentido; português do Brasil natural (sem "tu" conjugado à portuguesa, sem "a gente estávamos").
 - brazilianTraps: erros que brasileiros cometem DE VERDADE neste tema (calques do português). wrong e right são um par mínimo: a mesma frase, mudando só o ponto ensinado.
 - modelSentences: 10 a 14 frases variadas, cobrindo TODAS as forms (o campo form usa exatamente o name de uma form), vocabulário do nível ${lesson.level}, ligadas ao cenário quando der.
@@ -117,7 +126,7 @@ FICHA:
 ${JSON.stringify(spec, null, 1)}
 
 Verifique, item por item:
-1. Cada frase marcada como correta (forms[].example.target, brazilianTraps[].right, modelSentences[].target) é gramatical e natural${lesson.language === 'fr' ? ' (registro padrão, negação com "ne")' : ' (inglês americano)'}.
+1. Cada frase marcada como correta (forms[].example.target, brazilianTraps[].right, modelSentences[].target) é gramatical e natural (${registerRule(lesson)}).
 2. Cada tradução PT-BR é fiel (tempo, modo, pessoa, sentido) e soa natural no Brasil.
 3. As regras (whenToUse, pattern, ptEquivalent, why, mainContrast) são verdadeiras — nada de regra inventada ou "igual ao português" quando não é.
 4. As forms cobrem o que o tema "${lesson.grammarFocus}" exige no nível ${lesson.level}, sem faltar o essencial e sem invadir outro tema.
@@ -133,7 +142,7 @@ JSON: { "approved": true|false, "problems": [ { "severity": "blocker"|"minor", "
 async function main() {
   const { FRENCH_LESSONS, ENGLISH_LESSONS } = await import('../../lib/curriculum');
   const { lessonSpecSchema } = await import('../../lib/lessonSpecs/schema');
-  const { collectSpecIssues } = await import('../../lib/lessonSpecs/checks');
+  const { collectSpecIssues, isInformalRegisterFocus } = await import('../../lib/lessonSpecs/checks');
   const all = [...FRENCH_LESSONS, ...ENGLISH_LESSONS];
 
   const sample = arg('sample');
@@ -177,7 +186,7 @@ async function main() {
       }
       const spec = parsed.data;
       last = spec;
-      const local = collectSpecIssues(spec).map((i) => `${i.where}: ${i.problem}`);
+      const local = collectSpecIssues(spec, { informalRegister: isInformalRegisterFocus(lesson.grammarFocus) }).map((i) => `${i.where}: ${i.problem}`);
       let review: Review;
       try {
         review = await callStrongJSON<Review>(reviewerPrompt(lesson, spec), SYSTEM_REVIEWER, { temperature: 0.1 });
@@ -189,6 +198,7 @@ async function main() {
       if (!problems.length) {
         writeJson(path, spec);
         delete needsReview[id];
+        rmSync(join(dir, `${id}.needs-review.json`), { force: true });
         console.log(`[spec] ${id} approved on try ${attempt}`);
         return { id, status: 'approved' as const, tries: attempt };
       }
