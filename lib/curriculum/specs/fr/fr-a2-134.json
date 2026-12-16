@@ -1,0 +1,127 @@
+{
+  "lessonId": "fr-a2-134",
+  "language": "fr",
+  "level": "A2",
+  "focusSummary": "O aluno aprenderá a usar os pronomes tônicos (moi, toi, lui, elle, nous, vous, eux, elles) após preposições, para dar ênfase ao sujeito e em respostas curtas isoladas.",
+  "forms": [
+    {
+      "name": "Pronomes tônicos após preposições",
+      "whenToUse": "Sempre que um pronome vier imediatamente após uma preposição (avec, pour, chez, sans, de, à).",
+      "pattern": "[preposição] + [moi, toi, lui, elle, nous, vous, eux, elles]",
+      "ptEquivalent": "Em português, usamos 'mim', 'ti' e os pronomes retos ('ele', 'nós', 'eles'). Em francês, os pronomes de 3ª pessoa mudam (il -> lui, ils -> eux).",
+      "example": {
+        "target": "Ce gâteau est pour lui.",
+        "pt": "Este bolo é para ele."
+      }
+    },
+    {
+      "name": "Pronomes tônicos para ênfase",
+      "whenToUse": "Para destacar ou contrastar quem está realizando a ação, geralmente no início da frase, antes do pronome sujeito.",
+      "pattern": "[Moi/Toi/Lui/Eux], + [pronome sujeito] + [verbo]",
+      "ptEquivalent": "Em português, costumamos usar apenas o pronome reto com entonação forte (ex: 'Eu não gosto'). Em francês, a duplicação é muito comum e natural (Moi, je...).",
+      "example": {
+        "target": "Moi, je prends une petite portion.",
+        "pt": "Eu pego uma porção pequena."
+      }
+    },
+    {
+      "name": "Pronomes tônicos isolados ou compostos",
+      "whenToUse": "Em respostas curtas sem verbo, após 'c'est', ou quando o sujeito é composto por mais de uma pessoa.",
+      "pattern": "[Pronome tônico isolado] ou [Pronome tônico] + et + [Pronome tônico/Nome]",
+      "ptEquivalent": "Semelhante ao português em respostas curtas ('Eu!'), mas obrigatório em sujeitos compostos antes do pronome de resumo ('Meu irmão e eu, nós...').",
+      "example": {
+        "target": "Qui veut plus de soupe ? Moi !",
+        "pt": "Quem quer mais sopa? Eu!"
+      }
+    }
+  ],
+  "mainContrast": "A diferença entre pronomes sujeitos (je, tu, il, ils), que sempre acompanham e conjugam um verbo, e os pronomes tônicos (moi, toi, lui, eux), que são usados de forma independente, para ênfase ou após preposições.",
+  "brazilianTraps": [
+    {
+      "wrong": "Je dîne avec il.",
+      "right": "Je dîne avec lui.",
+      "ptThought": "Eu janto com ele.",
+      "why": "Em francês, não se pode usar o pronome sujeito 'il' após uma preposição. Deve-se usar o pronome tônico 'lui'."
+    },
+    {
+      "wrong": "Ces portions sont pour ils.",
+      "right": "Ces portions sont pour eux.",
+      "ptThought": "Estas porções são para eles.",
+      "why": "Após preposições como 'pour', o pronome masculino plural correto é o tônico 'eux', e não o sujeito 'ils'."
+    },
+    {
+      "wrong": "Qui a préparé ça ? Il !",
+      "right": "Qui a préparé ça ? Lui !",
+      "ptThought": "Quem preparou isso? Ele!",
+      "why": "Quando o pronome está isolado, sem um verbo conjugado logo em seguida, é obrigatório usar o pronome tônico."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "Ce gâteau est pour lui.",
+      "pt": "Este bolo é para ele.",
+      "form": "Pronomes tônicos após preposições"
+    },
+    {
+      "target": "Je dîne au restaurant avec eux.",
+      "pt": "Eu janto no restaurante com eles.",
+      "form": "Pronomes tônicos após preposições"
+    },
+    {
+      "target": "Ce plat est trop épicé pour elle.",
+      "pt": "Este prato é muito apimentado para ela.",
+      "form": "Pronomes tônicos após preposições"
+    },
+    {
+      "target": "Nous cuisinons souvent chez nous.",
+      "pt": "Nós cozinhamos frequentemente na nossa casa.",
+      "form": "Pronomes tônicos após preposições",
+      "note": "'Chez nous' traduz-se como 'na nossa casa' ou 'no nosso lar'."
+    },
+    {
+      "target": "Tu manges le dessert sans moi ?",
+      "pt": "Você come a sobremesa sem mim?",
+      "form": "Pronomes tônicos após preposições"
+    },
+    {
+      "target": "Moi, je prends une petite portion.",
+      "pt": "Eu pego uma porção pequena.",
+      "form": "Pronomes tônicos para ênfase"
+    },
+    {
+      "target": "Lui, il mange beaucoup de viande.",
+      "pt": "Ele come muita carne.",
+      "form": "Pronomes tônicos para ênfase"
+    },
+    {
+      "target": "Eux, ils ne boivent pas de vin.",
+      "pt": "Eles não bebem vinho.",
+      "form": "Pronomes tônicos para ênfase"
+    },
+    {
+      "target": "Elles, elles préfèrent les légumes.",
+      "pt": "Elas preferem os legumes.",
+      "form": "Pronomes tônicos para ênfase"
+    },
+    {
+      "target": "Qui veut plus de soupe ? Moi !",
+      "pt": "Quem quer mais sopa? Eu!",
+      "form": "Pronomes tônicos isolados ou compostos"
+    },
+    {
+      "target": "Mon frère et moi, nous partageons le repas.",
+      "pt": "Meu irmão e eu, nós dividimos a refeição.",
+      "form": "Pronomes tônicos isolados ou compostos"
+    },
+    {
+      "target": "C'est toi qui prépares le dîner ?",
+      "pt": "É você que prepara o jantar?",
+      "form": "Pronomes tônicos isolados ou compostos"
+    }
+  ],
+  "outOfScope": [
+    "Pronomes objetos diretos (le, la, les) e indiretos (lui, leur), que serão ensinados nas lições 135 a 138.",
+    "O uso de pronomes tônicos em estruturas comparativas (ex: il est plus grand que moi), que será abordado na lição 139."
+  ],
+  "visualHint": "table"
+}

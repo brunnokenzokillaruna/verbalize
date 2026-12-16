@@ -1,0 +1,123 @@
+{
+  "lessonId": "fr-c1-385",
+  "language": "fr",
+  "level": "C1",
+  "focusSummary": "O aluno aprenderá a formular hipóteses literárias sobre viagens no tempo usando estruturas avançadas (como 's'il m'était donné de' e 'à supposer que') e vocabulário temporal refinado.",
+  "forms": [
+    {
+      "name": "S'il m'était donné de + infinitif",
+      "whenToUse": "Para expressar uma hipótese literária ou um desejo irrealizável de forma elegante, substituindo o simples 'si je pouvais'.",
+      "pattern": "S'il m'était donné de + [verbo no infinitivo]",
+      "ptEquivalent": "Se me fosse dado / Se eu tivesse a chance de",
+      "example": {
+        "target": "S'il m'était donné de remonter le temps, je choisirais la Renaissance.",
+        "pt": "Se me fosse dado voltar no tempo, eu escolheria a Renascença."
+      }
+    },
+    {
+      "name": "À supposer que / En admettant que + subjonctif",
+      "whenToUse": "Para introduzir uma premissa hipotética forte em um ensaio ou narrativa, elevando o registro do texto.",
+      "pattern": "[À supposer que / En admettant que] + [sujeito] + [verbo no subjuntivo]",
+      "ptEquivalent": "Supondo que / Admitindo que + subjuntivo",
+      "example": {
+        "target": "À supposer que le voyage temporel soit possible, quelles en seraient les conséquences ?",
+        "pt": "Supondo que a viagem no tempo seja possível, quais seriam as consequências disso?"
+      }
+    },
+    {
+      "name": "Et si + imparfait / plus-que-parfait",
+      "whenToUse": "Para criar um cenário alternativo no passado ou presente com um tom narrativo e dramático, muito comum em ganchos literários.",
+      "pattern": "Et si + [sujeito] + [verbo no imparfait ou plus-que-parfait]",
+      "ptEquivalent": "E se + imperfeito / mais-que-perfeito do indicativo ou subjuntivo",
+      "example": {
+        "target": "Et si l'humanité avait découvert cette technologie un siècle plus tôt ?",
+        "pt": "E se a humanidade tivesse descoberto essa tecnologia um século antes?"
+      }
+    },
+    {
+      "name": "Vocabulário de Deslocamento Temporal",
+      "whenToUse": "Para descrever a viagem no tempo com vocabulário rico, evitando repetições de 'voyager dans le temps'.",
+      "pattern": "[remonter le cours du temps / faire un bond dans le futur / une époque révolue]",
+      "ptEquivalent": "voltar no tempo / dar um salto ao futuro / uma época passada",
+      "example": {
+        "target": "Le protagoniste parvient à remonter le cours du temps pour modifier son destin.",
+        "pt": "O protagonista consegue voltar no tempo para modificar seu destino."
+      }
+    }
+  ],
+  "mainContrast": "A transição de hipóteses básicas com 'si + imparfait' para estruturas mais sofisticadas e ensaísticas ('à supposer que + subjonctif', 's'il m'était donné de + infinitif') adequadas à redação literária de nível C1.",
+  "brazilianTraps": [
+    {
+      "wrong": "À supposer que le voyage dans le temps est possible...",
+      "right": "À supposer que le voyage dans le temps soit possible...",
+      "ptThought": "Supondo que a viagem no tempo é possível...",
+      "why": "Em francês, locuções conjuntivas como 'à supposer que' e 'en admettant que' exigem obrigatoriamente o modo subjuntivo, mesmo que em português o indicativo acabe sendo usado na fala coloquial."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "S'il m'était donné de remonter le cours du temps, j'irais à la rencontre de Victor Hugo.",
+      "pt": "Se me fosse dado voltar no tempo, eu iria ao encontro de Victor Hugo.",
+      "form": "S'il m'était donné de + infinitif"
+    },
+    {
+      "target": "À supposer que nous puissions voyager dans le futur, serions-nous prêts à voir notre fin ?",
+      "pt": "Supondo que possamos viajar para o futuro, estaríamos prontos para ver o nosso fim?",
+      "form": "À supposer que / En admettant que + subjonctif"
+    },
+    {
+      "target": "En admettant que cette machine ait existé, où seraient ses plans aujourd'hui ?",
+      "pt": "Admitindo que essa máquina tenha existido, onde estariam seus projetos hoje?",
+      "form": "À supposer que / En admettant que + subjonctif"
+    },
+    {
+      "target": "Et si l'auteur avait imaginé une époque révolue plutôt qu'un futur dystopique ?",
+      "pt": "E se o autor tivesse imaginado uma época passada em vez de um futuro distópico?",
+      "form": "Et si + imparfait / plus-que-parfait"
+    },
+    {
+      "target": "S'il m'était donné de m'affranchir des lois temporelles, je corrigerais mes erreurs passées.",
+      "pt": "Se me fosse dada a chance de me libertar das leis temporais, eu corrigiria meus erros passados.",
+      "form": "S'il m'était donné de + infinitif"
+    },
+    {
+      "target": "Le narrateur fait un bond dans le passé pour comprendre les origines du conflit.",
+      "pt": "O narrador dá um salto ao passado para entender as origens do conflito.",
+      "form": "Vocabulário de Deslocamento Temporal"
+    },
+    {
+      "target": "À supposer qu'il faille sacrifier le présent pour sauver l'avenir, le feriez-vous ?",
+      "pt": "Supondo que seja preciso sacrificar o presente para salvar o futuro, você o faria?",
+      "form": "À supposer que / En admettant que + subjonctif"
+    },
+    {
+      "target": "Et si la véritable aventure n'était pas de remonter le temps, mais de l'arrêter ?",
+      "pt": "E se a verdadeira aventura não fosse voltar no tempo, mas sim pará-lo?",
+      "form": "Et si + imparfait / plus-que-parfait"
+    },
+    {
+      "target": "En admettant que le héros soit bloqué dans une boucle, comment pourrait-il s'en échapper ?",
+      "pt": "Admitindo que o herói esteja preso em um ciclo, como ele poderia escapar disso?",
+      "form": "À supposer que / En admettant que + subjonctif"
+    },
+    {
+      "target": "S'il m'était donné d'explorer une époque révolue, je choisirais l'Antiquité grecque.",
+      "pt": "Se me fosse dada a chance de explorar uma época passada, eu escolheria a Antiguidade grega.",
+      "form": "S'il m'était donné de + infinitif"
+    },
+    {
+      "target": "L'écrivain nous invite à faire un bond dans le futur, là où la nature a repris ses droits.",
+      "pt": "O escritor nos convida a dar um salto ao futuro, lá onde a natureza retomou seus direitos.",
+      "form": "Vocabulário de Deslocamento Temporal"
+    },
+    {
+      "target": "Et si nous avions pu modifier le cours de l'histoire, l'aurions-nous fait sans hésiter ?",
+      "pt": "E se tivéssemos podido modificar o curso da história, nós o teríamos feito sem hesitar?",
+      "form": "Et si + imparfait / plus-que-parfait"
+    }
+  ],
+  "outOfScope": [
+    "Tempos literários estritos como o subjonctif imparfait, plus-que-parfait du subjonctif e a segunda forma do condicional passado (serão abordados na lição fr-c1-387)."
+  ],
+  "visualHint": "decision"
+}

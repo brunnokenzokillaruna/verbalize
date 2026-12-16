@@ -1,0 +1,136 @@
+{
+  "lessonId": "fr-b1-264",
+  "language": "fr",
+  "level": "B1",
+  "focusSummary": "O aluno saberá escolher corretamente entre os verbos 'sortir', 'partir', 'quitter' e 'laisser' ao dar ordens, conselhos e avisos no imperativo.",
+  "forms": [
+    {
+      "name": "Sortir",
+      "whenToUse": "Para mandar alguém sair de um local fechado ou pedir para tirar algo de dentro de um lugar.",
+      "pattern": "[Sortir no imperativo] (+ de / objeto direto)",
+      "ptEquivalent": "Sair (de) / Tirar",
+      "example": {
+        "target": "Sors de cette chambre immédiatement !",
+        "pt": "Saia deste quarto imediatamente!"
+      }
+    },
+    {
+      "name": "Partir",
+      "whenToUse": "Para mandar alguém ir embora ou iniciar uma viagem. É intransitivo (nunca tem objeto direto).",
+      "pattern": "[Partir no imperativo] (+ pour / à / de)",
+      "ptEquivalent": "Partir / Ir embora",
+      "example": {
+        "target": "Pars avant la tempête.",
+        "pt": "Vá embora antes da tempestade."
+      }
+    },
+    {
+      "name": "Quitter",
+      "whenToUse": "Para mandar alguém deixar um lugar específico, uma pessoa ou uma situação. Exige um objeto direto.",
+      "pattern": "[Quitter no imperativo] + [Objeto Direto]",
+      "ptEquivalent": "Deixar / Abandonar",
+      "example": {
+        "target": "Quitte ce travail, il est trop stressant.",
+        "pt": "Deixe esse trabalho, ele é muito estressante."
+      }
+    },
+    {
+      "name": "Laisser",
+      "whenToUse": "Para pedir que alguém deixe um objeto em algum lugar, deixe alguém em paz ou permita algo.",
+      "pattern": "[Laisser no imperativo] + [Objeto Direto]",
+      "ptEquivalent": "Deixar (ficar / para trás / permitir)",
+      "example": {
+        "target": "Laisse tes clés sur la table.",
+        "pt": "Deixe suas chaves sobre a mesa."
+      }
+    }
+  ],
+  "mainContrast": "A diferença de transitividade (precisar ou não de um objeto direto) e o sentido exato de 'deixar' ou 'sair' em francês.",
+  "brazilianTraps": [
+    {
+      "wrong": "Ne pars pas le pays !",
+      "right": "Ne quitte pas le pays !",
+      "ptThought": "Não deixe o país!",
+      "why": "'Partir' é intransitivo, não aceita objeto direto. Para 'deixar um lugar', use 'quitter'."
+    },
+    {
+      "wrong": "Ne quitte pas ton parapluie dans le bus.",
+      "right": "Ne laisse pas ton parapluie dans le bus.",
+      "ptThought": "Não deixe seu guarda-chuva no ônibus.",
+      "why": "'Quitter' é separar-se de um lugar ou pessoa. Para 'esquecer/deixar um objeto em algum lugar', use 'laisser'."
+    },
+    {
+      "wrong": "Sors pour Paris demain matin !",
+      "right": "Pars pour Paris demain matin !",
+      "ptThought": "Saia para Paris amanhã de manhã!",
+      "why": "Para indicar partida em direção a um destino, usamos 'partir', não 'sortir' (que é apenas sair de um espaço fechado)."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "Sors de cette chambre immédiatement !",
+      "pt": "Saia deste quarto imediatamente!",
+      "form": "Sortir"
+    },
+    {
+      "target": "Ne sortez pas vos téléphones pendant le film.",
+      "pt": "Não tirem seus telefones durante o filme.",
+      "form": "Sortir"
+    },
+    {
+      "target": "Pars avant qu'il ne commence à pleuvoir.",
+      "pt": "Vá embora antes que comece a chover.",
+      "form": "Partir"
+    },
+    {
+      "target": "Ne partez pas sans nous !",
+      "pt": "Não partam sem nós!",
+      "form": "Partir"
+    },
+    {
+      "target": "Quitte ce travail, il est trop stressant.",
+      "pt": "Deixe esse trabalho, ele é muito estressante.",
+      "form": "Quitter"
+    },
+    {
+      "target": "Ne quittez pas la réunion avant la fin.",
+      "pt": "Não deixem a reunião antes do fim.",
+      "form": "Quitter"
+    },
+    {
+      "target": "Laisse tes chaussures à l'entrée, s'il te plaît.",
+      "pt": "Deixe seus sapatos na entrada, por favor.",
+      "form": "Laisser"
+    },
+    {
+      "target": "Ne laissons pas les enfants jouer ici.",
+      "pt": "Não deixemos as crianças brincarem aqui.",
+      "form": "Laisser"
+    },
+    {
+      "target": "Sors le chien, il a besoin de marcher.",
+      "pt": "Leve o cachorro para fora, ele precisa andar.",
+      "form": "Sortir"
+    },
+    {
+      "target": "Ne me laisse pas complètement seul dans le noir !",
+      "pt": "Não me deixe completamente sozinho no escuro!",
+      "form": "Laisser"
+    },
+    {
+      "target": "Partez pour l'aéroport maintenant, sinon vous allez rater le vol.",
+      "pt": "Partam para o aeroporto agora, senão vocês vão perder o voo.",
+      "form": "Partir"
+    },
+    {
+      "target": "Quittons cette ville et commençons une nouvelle vie.",
+      "pt": "Deixemos esta cidade e comecemos uma nova vida.",
+      "form": "Quitter"
+    }
+  ],
+  "outOfScope": [
+    "O uso desses verbos no Passé Composé (foco exclusivo no imperativo e avisos).",
+    "Expressões idiomáticas avançadas que não se relacionem diretamente ao sentido literal de movimento ou abandono."
+  ],
+  "visualHint": "decision"
+}

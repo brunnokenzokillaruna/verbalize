@@ -1,0 +1,123 @@
+{
+  "lessonId": "en-a1-023",
+  "language": "en",
+  "level": "A1",
+  "focusSummary": "O aluno aprende a usar o verbo 'to do' como ação principal (fazer) e como verbo auxiliar obrigatório para formar frases negativas e perguntas no presente simples.",
+  "forms": [
+    {
+      "name": "Do / Does (Ação Principal)",
+      "whenToUse": "Para expressar a ação de 'fazer' tarefas, trabalhos ou atividades gerais.",
+      "pattern": "[Sujeito] + do / does + [atividade]",
+      "ptEquivalent": "Traduzido diretamente como o verbo 'fazer' (eu faço, ele faz).",
+      "example": {
+        "target": "I do my work at the hostel.",
+        "pt": "Eu faço meu trabalho no hostel."
+      }
+    },
+    {
+      "name": "Don't / Doesn't (Auxiliar Negativo)",
+      "whenToUse": "Para formar frases negativas no presente com verbos de ação (como pay, want, need, go).",
+      "pattern": "[Sujeito] + don't / doesn't + [verbo base]",
+      "ptEquivalent": "Equivale ao 'não' antes do verbo. O auxiliar 'do/does' em si não tem tradução.",
+      "example": {
+        "target": "I don't pay in cash.",
+        "pt": "Eu não pago em dinheiro vivo."
+      }
+    },
+    {
+      "name": "Do / Does ... ? (Auxiliar Interrogativo)",
+      "whenToUse": "Para fazer perguntas de sim/não no presente com verbos de ação.",
+      "pattern": "Do / Does + [sujeito] + [verbo base] + ?",
+      "ptEquivalent": "Não existe em português. Nós apenas mudamos a entonação, mas em inglês o auxiliar no início é obrigatório.",
+      "example": {
+        "target": "Do you take credit cards?",
+        "pt": "Você aceita cartões de crédito?"
+      }
+    }
+  ],
+  "mainContrast": "A diferença entre 'do' com significado próprio (fazer) e 'do' como ferramenta gramatical invisível (auxiliar) que não tem tradução no português.",
+  "brazilianTraps": [
+    {
+      "wrong": "You need a taxi?",
+      "right": "Do you need a taxi?",
+      "ptThought": "Você precisa de um táxi?",
+      "why": "Em português, basta mudar a entonação para perguntar. Em inglês, é obrigatório usar o auxiliar 'Do' ou 'Does' no início de perguntas no presente simples."
+    },
+    {
+      "wrong": "The bus doesn't stops here.",
+      "right": "The bus doesn't stop here.",
+      "ptThought": "O ônibus não para aqui.",
+      "why": "O auxiliar 'doesn't' já carrega a marcação da terceira pessoa do singular. O verbo principal deve ficar na forma base, sem o 's' no final."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "I do my work at the hostel.",
+      "pt": "Eu faço meu trabalho no hostel.",
+      "form": "Do / Does (Ação Principal)"
+    },
+    {
+      "target": "She does the laundry in the morning.",
+      "pt": "Ela lava a roupa de manhã.",
+      "form": "Do / Does (Ação Principal)",
+      "note": "'Do the laundry' é a expressão natural para 'lavar a roupa'."
+    },
+    {
+      "target": "We do business with that hotel.",
+      "pt": "Nós fazemos negócios com aquele hotel.",
+      "form": "Do / Does (Ação Principal)"
+    },
+    {
+      "target": "I don't pay the fare in cash.",
+      "pt": "Eu não pago a tarifa em dinheiro vivo.",
+      "form": "Don't / Doesn't (Auxiliar Negativo)"
+    },
+    {
+      "target": "The taxi doesn't go to the hostel.",
+      "pt": "O táxi não vai para o hostel.",
+      "form": "Don't / Doesn't (Auxiliar Negativo)"
+    },
+    {
+      "target": "We don't need a ride today.",
+      "pt": "Nós não precisamos de carona hoje.",
+      "form": "Don't / Doesn't (Auxiliar Negativo)"
+    },
+    {
+      "target": "He doesn't want a receipt.",
+      "pt": "Ele não quer um recibo.",
+      "form": "Don't / Doesn't (Auxiliar Negativo)"
+    },
+    {
+      "target": "I don't do the cleaning here.",
+      "pt": "Eu não faço a limpeza aqui.",
+      "form": "Don't / Doesn't (Auxiliar Negativo)",
+      "note": "Uso do 'do' como auxiliar negativo e como verbo principal na mesma frase."
+    },
+    {
+      "target": "Do you take credit cards?",
+      "pt": "Você aceita cartões de crédito?",
+      "form": "Do / Does ... ? (Auxiliar Interrogativo)"
+    },
+    {
+      "target": "Does the bus stop near the hostel?",
+      "pt": "O ônibus para perto do hostel?",
+      "form": "Do / Does ... ? (Auxiliar Interrogativo)"
+    },
+    {
+      "target": "Do they have our bags?",
+      "pt": "Eles têm nossas malas?",
+      "form": "Do / Does ... ? (Auxiliar Interrogativo)"
+    },
+    {
+      "target": "Does she need a ticket?",
+      "pt": "Ela precisa de uma passagem?",
+      "form": "Do / Does ... ? (Auxiliar Interrogativo)"
+    }
+  ],
+  "outOfScope": [
+    "A diferença de vocabulário entre 'make' e 'do' (será visto em lições futuras de vocabulário).",
+    "Perguntas abertas com Wh- words + do/does (ex: Where do you go?), pois o foco aqui é consolidar a estrutura básica de Sim/Não.",
+    "O passado do verbo to do (did/didn't)."
+  ],
+  "visualHint": "table"
+}

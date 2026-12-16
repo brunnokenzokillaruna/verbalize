@@ -1,0 +1,132 @@
+{
+  "lessonId": "fr-b1-309",
+  "language": "fr",
+  "level": "B1",
+  "focusSummary": "O aluno aprende a formar o subjuntivo presente de verbos regulares e a usá-lo após gatilhos essenciais como 'il faut que', 'bien que' e 'pour que'.",
+  "forms": [
+    {
+      "name": "Formation: je, tu, il/elle, ils/elles",
+      "whenToUse": "Para conjugar verbos regulares nas pessoas do singular e na 3ª do plural do subjuntivo.",
+      "pattern": "[Raiz da 3ª pessoa do plural do presente] + [-e, -es, -e, -ent]",
+      "ptEquivalent": "Corresponde ao presente do subjuntivo em português (ex: que eu fale, que ele parta).",
+      "example": {
+        "target": "Il faut que tu finisses le projet.",
+        "pt": "É preciso que você termine o projeto."
+      }
+    },
+    {
+      "name": "Formation: nous, vous",
+      "whenToUse": "Para conjugar verbos regulares na 1ª e 2ª pessoa do plural do subjuntivo.",
+      "pattern": "[Raiz da 1ª pessoa do plural do presente] + [-ions, -iez]",
+      "ptEquivalent": "Corresponde ao presente do subjuntivo em português (ex: que nós falemos, que vós partais).",
+      "example": {
+        "target": "Il faut que nous partions maintenant.",
+        "pt": "É preciso que nós partamos agora."
+      }
+    },
+    {
+      "name": "il faut que + subjonctif",
+      "whenToUse": "Para expressar uma necessidade ou obrigação impessoal.",
+      "pattern": "il faut que + [sujeito] + [verbo no subjuntivo]",
+      "ptEquivalent": "É preciso que / É necessário que + subjuntivo.",
+      "example": {
+        "target": "Il faut que je parle au professeur.",
+        "pt": "É preciso que eu fale com o professor."
+      }
+    },
+    {
+      "name": "bien que / pour que + subjonctif",
+      "whenToUse": "Para expressar concessão (embora) ou finalidade (para que).",
+      "pattern": "bien que / pour que + [sujeito] + [verbo no subjuntivo]",
+      "ptEquivalent": "Embora / Para que + subjuntivo.",
+      "example": {
+        "target": "Je parle fort pour qu'il entende.",
+        "pt": "Eu falo alto para que ele ouça."
+      }
+    }
+  ],
+  "mainContrast": "A diferença entre constatar um fato no indicativo (il part) e expressar uma necessidade, finalidade ou concessão no subjuntivo (il faut qu'il parte), aplicando as terminações corretas.",
+  "brazilianTraps": [
+    {
+      "wrong": "Il faut que tu parler avec lui.",
+      "right": "Il faut que tu parles avec lui.",
+      "ptThought": "É preciso que você falar com ele.",
+      "why": "Em francês, após 'il faut que', o verbo deve ser conjugado no subjuntivo, não no infinitivo."
+    },
+    {
+      "wrong": "Bien qu'il dort, il entend la musique.",
+      "right": "Bien qu'il dorme, il entend la musique.",
+      "ptThought": "Embora ele dorme, ele ouve a música.",
+      "why": "A conjunção 'bien que' exige sempre o uso do subjuntivo, assim como 'embora' em português culto."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "Il faut que je parle avec le directeur.",
+      "pt": "É preciso que eu fale com o diretor.",
+      "form": "il faut que + subjonctif"
+    },
+    {
+      "target": "Il est important que tu finisses ce travail.",
+      "pt": "É importante que você termine este trabalho.",
+      "form": "Formation: je, tu, il/elle, ils/elles"
+    },
+    {
+      "target": "Bien qu'il choisisse cette option, je préfère l'autre.",
+      "pt": "Embora ele escolha esta opção, eu prefiro a outra.",
+      "form": "bien que / pour que + subjonctif"
+    },
+    {
+      "target": "Nous parlons doucement pour qu'elle dorme.",
+      "pt": "Nós falamos baixo para que ela durma.",
+      "form": "bien que / pour que + subjonctif"
+    },
+    {
+      "target": "Il faut que nous partions tôt demain.",
+      "pt": "É preciso que nós partamos cedo amanhã.",
+      "form": "Formation: nous, vous"
+    },
+    {
+      "target": "Je parle lentement pour que vous écoutiez bien.",
+      "pt": "Eu falo lentamente para que vocês escutem bem.",
+      "form": "Formation: nous, vous"
+    },
+    {
+      "target": "Bien que nous habitions loin, nous venons souvent.",
+      "pt": "Embora nós moremos longe, nós vimos frequentemente.",
+      "form": "Formation: nous, vous",
+      "note": "venons = presente do indicativo de venir (nós vimos)"
+    },
+    {
+      "target": "Il faut qu'ils vendent leur voiture.",
+      "pt": "É preciso que eles vendam o carro deles.",
+      "form": "il faut que + subjonctif"
+    },
+    {
+      "target": "Bien qu'elles attendent le bus, il ne vient pas.",
+      "pt": "Embora elas esperem o ônibus, ele não vem.",
+      "form": "Formation: je, tu, il/elle, ils/elles"
+    },
+    {
+      "target": "Il faut que tu répondes à ce message.",
+      "pt": "É preciso que você responda a esta mensagem.",
+      "form": "il faut que + subjonctif"
+    },
+    {
+      "target": "Je travaille beaucoup pour que nous réussissions.",
+      "pt": "Eu trabalho muito para que nós tenhamos sucesso.",
+      "form": "Formation: nous, vous"
+    },
+    {
+      "target": "Bien que vous travailliez dur, c'est difficile.",
+      "pt": "Embora vocês trabalhem duro, é difícil.",
+      "form": "Formation: nous, vous"
+    }
+  ],
+  "outOfScope": [
+    "Verbos irregulares no subjuntivo (faire, aller, savoir, pouvoir, etc.)",
+    "Uso do subjuntivo com verbos de opinião na negativa (je ne pense pas que)",
+    "Ne explétif (ne pleonástico)"
+  ],
+  "visualHint": "table"
+}

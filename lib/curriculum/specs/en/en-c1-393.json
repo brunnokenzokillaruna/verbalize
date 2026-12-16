@@ -1,0 +1,143 @@
+{
+  "lessonId": "en-c1-393",
+  "language": "en",
+  "level": "C1",
+  "focusSummary": "O aluno aprenderá a usar combinações avançadas de adjetivos e preposições (como 'devoid of', 'mindful of' e 'conducive to') para elevar o nível de formalidade e precisão em discursos, debates e textos acadêmicos.",
+  "forms": [
+    {
+      "name": "devoid of",
+      "whenToUse": "Para enfatizar a ausência total de algo (emoção, substância, valor) em um contexto formal.",
+      "pattern": "[be/seem] + devoid of + [substantivo]",
+      "ptEquivalent": "\"desprovido de\", \"totalmente sem\".",
+      "example": {
+        "target": "His speech was completely devoid of emotion.",
+        "pt": "O discurso dele foi completamente desprovido de emoção."
+      }
+    },
+    {
+      "name": "mindful of",
+      "whenToUse": "Para indicar que alguém está consciente, atento ou levando algo em consideração ao agir.",
+      "pattern": "[be/remain] + mindful of + [substantivo / gerúndio]",
+      "ptEquivalent": "\"consciente de\", \"atento a\", \"lembrando-se de\".",
+      "example": {
+        "target": "We must be mindful of the budget constraints.",
+        "pt": "Devemos estar atentos às restrições orçamentárias."
+      }
+    },
+    {
+      "name": "conducive to",
+      "whenToUse": "Para descrever um ambiente ou condição que favorece um resultado ou o torna possível.",
+      "pattern": "[be/prove] + conducive to + [substantivo / gerúndio]",
+      "ptEquivalent": "\"propício a\", \"favorável a\".",
+      "example": {
+        "target": "Such a noisy environment is not conducive to studying.",
+        "pt": "Um ambiente tão barulhento não é propício aos estudos."
+      }
+    },
+    {
+      "name": "contingent on/upon",
+      "whenToUse": "Para expressar que algo depende de uma condição futura ou incerta para acontecer.",
+      "pattern": "[be] + contingent on/upon + [substantivo / gerúndio]",
+      "ptEquivalent": "\"condicionado a\", \"dependente de\".",
+      "example": {
+        "target": "The project's success is contingent upon securing funding.",
+        "pt": "O sucesso do projeto está condicionado à obtenção de financiamento."
+      }
+    },
+    {
+      "name": "tantamount to",
+      "whenToUse": "Para dizer que uma ação tem o mesmo peso, gravidade ou efeito que outra (geralmente negativa).",
+      "pattern": "[be] + tantamount to + [substantivo / gerúndio]",
+      "ptEquivalent": "\"equivalente a\", \"o mesmo que\".",
+      "example": {
+        "target": "Her refusal to answer is tantamount to an admission of guilt.",
+        "pt": "A recusa dela em responder é equivalente a uma confissão de culpa."
+      }
+    }
+  ],
+  "mainContrast": "A escolha entre expressões comuns (como 'without', 'aware of', 'good for') e suas contrapartes estilísticas avançadas ('devoid of', 'mindful of', 'conducive to') para adequar o registro a um contexto de oratória ou escrita formal.",
+  "brazilianTraps": [
+    {
+      "wrong": "The silence was tantamount to admit guilt.",
+      "right": "The silence was tantamount to admitting guilt.",
+      "ptThought": "O silêncio foi equivalente a admitir culpa.",
+      "why": "Em inglês, o 'to' em expressões como 'tantamount to' e 'conducive to' é uma preposição, não a marca do infinitivo. Portanto, se for seguido de verbo, este deve estar no gerúndio (-ing)."
+    },
+    {
+      "wrong": "The deal is contingent of their approval.",
+      "right": "The deal is contingent on their approval.",
+      "ptThought": "O acordo é dependente da aprovação deles.",
+      "why": "Brasileiros costumam traduzir 'dependente de' literalmente para 'of'. No entanto, o adjetivo 'contingent' exige as preposições 'on' ou 'upon'."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "The senator's remarks were entirely devoid of substance.",
+      "pt": "As observações do senador foram inteiramente desprovidas de substância.",
+      "form": "devoid of"
+    },
+    {
+      "target": "We must remain mindful of the historical context when analyzing this text.",
+      "pt": "Devemos permanecer atentos ao contexto histórico ao analisar este texto.",
+      "form": "mindful of"
+    },
+    {
+      "target": "A culture of fear is rarely conducive to innovation.",
+      "pt": "Uma cultura de medo raramente é propícia à inovação.",
+      "form": "conducive to"
+    },
+    {
+      "target": "Our final decision is contingent upon the board's approval.",
+      "pt": "Nossa decisão final está condicionada à aprovação da diretoria.",
+      "form": "contingent on/upon"
+    },
+    {
+      "target": "To ignore these warnings would be tantamount to negligence.",
+      "pt": "Ignorar esses avisos seria equivalente a negligência.",
+      "form": "tantamount to"
+    },
+    {
+      "target": "The landscape was barren and devoid of any signs of life.",
+      "pt": "A paisagem era árida e desprovida de quaisquer sinais de vida.",
+      "form": "devoid of"
+    },
+    {
+      "target": "Mindful of the time, the speaker concluded his presentation early.",
+      "pt": "Consciente do tempo, o palestrante concluiu sua apresentação mais cedo.",
+      "form": "mindful of",
+      "note": "Uso no início da frase como oração reduzida."
+    },
+    {
+      "target": "Dim lighting and soft music are conducive to relaxation.",
+      "pt": "Iluminação fraca e música suave são propícias ao relaxamento.",
+      "form": "conducive to"
+    },
+    {
+      "target": "The expansion of the company is strictly contingent on market trends.",
+      "pt": "A expansão da empresa está estritamente condicionada às tendências de mercado.",
+      "form": "contingent on/upon"
+    },
+    {
+      "target": "Forcing them to resign is tantamount to firing them.",
+      "pt": "Forçá-los a renunciar é o mesmo que demiti-los.",
+      "form": "tantamount to"
+    },
+    {
+      "target": "His apology felt rehearsed and devoid of genuine remorse.",
+      "pt": "O pedido de desculpas dele pareceu ensaiado e desprovido de remorso genuíno.",
+      "form": "devoid of"
+    },
+    {
+      "target": "We are mindful of the fact that resources are limited.",
+      "pt": "Estamos conscientes do fato de que os recursos são limitados.",
+      "form": "mindful of"
+    }
+  ],
+  "outOfScope": [
+    "Preposições básicas com adjetivos (interested in, good at, afraid of).",
+    "Phrasal verbs comuns.",
+    "Marcadores de concessão (notwithstanding, albeit) - já vistos na lição 389.",
+    "Expressões de hedging (arguably, presumably) - serão vistas na lição 395."
+  ],
+  "visualHint": "table"
+}

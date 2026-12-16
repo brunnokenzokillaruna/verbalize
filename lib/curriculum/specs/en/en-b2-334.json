@@ -1,0 +1,131 @@
+{
+  "lessonId": "en-b2-334",
+  "language": "en",
+  "level": "B2",
+  "focusSummary": "O aluno aprenderá a fazer deduções sobre o passado usando 'must have', 'might/may have' e 'can't have', além de expressar possibilidades não realizadas (arrependimentos) com 'could have'.",
+  "forms": [
+    {
+      "name": "Must have + past participle",
+      "whenToUse": "Para expressar quase certeza ou uma forte dedução sobre algo que aconteceu no passado.",
+      "pattern": "[Subject] + must have + [past participle]",
+      "ptEquivalent": "\"Deve ter [particípio]\".",
+      "example": {
+        "target": "She must have been furious.",
+        "pt": "Ela deve ter ficado furiosa."
+      }
+    },
+    {
+      "name": "Might / May have + past participle",
+      "whenToUse": "Para expressar uma possibilidade no passado (algo que talvez tenha acontecido, mas você não tem certeza).",
+      "pattern": "[Subject] + might/may have + [past participle]",
+      "ptEquivalent": "\"Pode ter [particípio]\" ou \"Talvez tenha [particípio]\".",
+      "example": {
+        "target": "He might have misunderstood your feelings.",
+        "pt": "Ele pode ter entendido mal seus sentimentos."
+      }
+    },
+    {
+      "name": "Can't / Couldn't have + past participle",
+      "whenToUse": "Para expressar quase certeza de que algo NÃO aconteceu (dedução negativa ou impossibilidade).",
+      "pattern": "[Subject] + can't/couldn't have + [past participle]",
+      "ptEquivalent": "\"Não pode ter [particípio]\".",
+      "example": {
+        "target": "They can't have broken up already!",
+        "pt": "Eles não podem ter terminado o namoro já!"
+      }
+    },
+    {
+      "name": "Could have + past participle",
+      "whenToUse": "Para falar de algo que era possível no passado, mas não aconteceu (frequentemente usado para arrependimentos ou oportunidades perdidas).",
+      "pattern": "[Subject] + could have + [past participle]",
+      "ptEquivalent": "\"Poderia ter [particípio]\".",
+      "example": {
+        "target": "I could have told her the truth.",
+        "pt": "Eu poderia ter contado a verdade para ela."
+      }
+    }
+  ],
+  "mainContrast": "A diferença entre deduzir o que aconteceu (must have / might have) e falar sobre o que era possível mas não aconteceu na realidade (could have).",
+  "brazilianTraps": [
+    {
+      "wrong": "He should have been devastated when he heard the news.",
+      "right": "He must have been devastated when he heard the news.",
+      "ptThought": "Ele deve ter ficado devastado quando ouviu a notícia.",
+      "why": "Para deduções no passado ('deve ter'), usamos 'must have'. 'Should have' significa 'deveria ter' e é usado para críticas ou conselhos atrasados, não para dedução."
+    },
+    {
+      "wrong": "She must had cried a lot.",
+      "right": "She must have cried a lot.",
+      "ptThought": "Ela deve ter chorado muito.",
+      "why": "Modais são sempre seguidos da forma base do verbo. No passado, usamos 'have + particípio', nunca 'had' ou o verbo no passado simples direto."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "You must have been exhausted after the argument.",
+      "pt": "Você deve ter ficado exausto depois da discussão.",
+      "form": "Must have + past participle"
+    },
+    {
+      "target": "He might have felt rejected when you left.",
+      "pt": "Ele pode ter se sentido rejeitado quando você foi embora.",
+      "form": "Might / May have + past participle"
+    },
+    {
+      "target": "I could have handled the situation better.",
+      "pt": "Eu poderia ter lidado melhor com a situação.",
+      "form": "Could have + past participle",
+      "note": "Expressa um arrependimento."
+    },
+    {
+      "target": "They can't have forgotten our anniversary!",
+      "pt": "Eles não podem ter esquecido nosso aniversário!",
+      "form": "Can't / Couldn't have + past participle"
+    },
+    {
+      "target": "She may have hidden her true emotions.",
+      "pt": "Ela pode ter escondido suas verdadeiras emoções.",
+      "form": "Might / May have + past participle"
+    },
+    {
+      "target": "We could have stayed friends, but we didn't.",
+      "pt": "Nós poderíamos ter continuado amigos, mas não continuamos.",
+      "form": "Could have + past participle"
+    },
+    {
+      "target": "John must have realized his mistake by now.",
+      "pt": "O John já deve ter percebido o erro dele a essa altura.",
+      "form": "Must have + past participle"
+    },
+    {
+      "target": "You couldn't have known she was so sensitive.",
+      "pt": "Você não poderia saber que ela era tão sensível.",
+      "form": "Can't / Couldn't have + past participle"
+    },
+    {
+      "target": "I might have overreacted to his joke.",
+      "pt": "Eu posso ter exagerado na reação à piada dele.",
+      "form": "Might / May have + past participle"
+    },
+    {
+      "target": "She must have been thrilled with the surprise.",
+      "pt": "Ela deve ter ficado emocionada com a surpresa.",
+      "form": "Must have + past participle"
+    },
+    {
+      "target": "We could have avoided this whole conflict.",
+      "pt": "Nós poderíamos ter evitado todo esse conflito.",
+      "form": "Could have + past participle"
+    },
+    {
+      "target": "He can't have meant those cruel words.",
+      "pt": "Ele não pode ter falado aquelas palavras cruéis a sério.",
+      "form": "Can't / Couldn't have + past participle"
+    }
+  ],
+  "outOfScope": [
+    "Should have e Ought to have (críticas e conselhos no passado - serão vistos na próxima lição)",
+    "Third Conditional (If I had known, I would have...)"
+  ],
+  "visualHint": "decision"
+}

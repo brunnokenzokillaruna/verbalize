@@ -1,0 +1,111 @@
+{
+  "lessonId": "fr-b1-267",
+  "language": "fr",
+  "level": "B1",
+  "focusSummary": "O aluno aprenderá a distinguir e usar corretamente as expressões 'avoir mal à' (ter dor física) e 'avoir du mal à' (ter dificuldade para fazer algo).",
+  "forms": [
+    {
+      "name": "avoir mal à",
+      "whenToUse": "Para expressar dor física em alguma parte do corpo.",
+      "pattern": "avoir + mal + à + [artigo definido + parte do corpo]",
+      "ptEquivalent": "estar com dor em / doer",
+      "example": {
+        "target": "Il a mal au dos après le sauvetage.",
+        "pt": "Ele está com dor nas costas após o resgate."
+      }
+    },
+    {
+      "name": "avoir du mal à",
+      "whenToUse": "Para expressar dificuldade em realizar uma ação.",
+      "pattern": "avoir + du mal + à + [verbo no infinitivo]",
+      "ptEquivalent": "ter dificuldade para / custar a",
+      "example": {
+        "target": "J'ai du mal à comprendre son opinion.",
+        "pt": "Eu tenho dificuldade para entender a opinião dele."
+      }
+    }
+  ],
+  "mainContrast": "A escolha entre expressar uma dor física em uma parte do corpo (avoir mal à) e uma dificuldade mental ou prática em realizar uma ação (avoir du mal à).",
+  "brazilianTraps": [
+    {
+      "wrong": "J'ai mal à comprendre ce jugement.",
+      "right": "J'ai du mal à comprendre ce jugement.",
+      "ptThought": "Eu tenho dificuldade (mal) em entender esse julgamento.",
+      "why": "'Avoir mal à' significa sentir dor física. Para expressar dificuldade em fazer algo, usa-se a expressão 'avoir du mal à'."
+    },
+    {
+      "wrong": "Elle a difficulté à parler.",
+      "right": "Elle a du mal à parler.",
+      "ptThought": "Ela tem dificuldade para falar.",
+      "why": "Brasileiros costumam traduzir literalmente omitindo o artigo (ter dificuldade = avoir difficulté). Em francês, a expressão fixa mais natural e comum é avoir du mal à (ou avoir des difficultés à)."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "Le secouriste a mal au dos après le sauvetage.",
+      "pt": "O socorrista está com dor nas costas após o resgate.",
+      "form": "avoir mal à"
+    },
+    {
+      "target": "Le jury a du mal à croire son témoignage.",
+      "pt": "O júri tem dificuldade para acreditar no depoimento dele.",
+      "form": "avoir du mal à"
+    },
+    {
+      "target": "Nous avons du mal à accepter cette opinion.",
+      "pt": "Nós temos dificuldade para aceitar essa opinião.",
+      "form": "avoir du mal à"
+    },
+    {
+      "target": "Elle a mal à la jambe depuis l'accident.",
+      "pt": "Ela está com dor na perna desde o acidente.",
+      "form": "avoir mal à"
+    },
+    {
+      "target": "J'ai du mal à juger cette situation de manière objective.",
+      "pt": "Eu tenho dificuldade para julgar essa situação de maneira objetiva.",
+      "form": "avoir du mal à"
+    },
+    {
+      "target": "Les victimes n'ont pas mal aux bras.",
+      "pt": "As vítimas não estão com dor nos braços.",
+      "form": "avoir mal à"
+    },
+    {
+      "target": "Ils ont du mal à trouver un accord juste.",
+      "pt": "Eles têm dificuldade para encontrar um acordo justo.",
+      "form": "avoir du mal à"
+    },
+    {
+      "target": "Est-ce que tu as mal à la tête à cause du stress ?",
+      "pt": "Você está com dor de cabeça por causa do estresse?",
+      "form": "avoir mal à"
+    },
+    {
+      "target": "Le juge a du mal à prendre une décision.",
+      "pt": "O juiz tem dificuldade para tomar uma decisão.",
+      "form": "avoir du mal à"
+    },
+    {
+      "target": "J'ai tellement marché que j'ai mal aux pieds.",
+      "pt": "Eu andei tanto que estou com dor nos pés.",
+      "form": "avoir mal à"
+    },
+    {
+      "target": "Vous avez du mal à exprimer vos sentiments.",
+      "pt": "Vocês têm dificuldade para expressar seus sentimentos.",
+      "form": "avoir du mal à"
+    },
+    {
+      "target": "Elle a du mal à pardonner cette erreur.",
+      "pt": "Ela tem dificuldade para perdoar esse erro.",
+      "form": "avoir du mal à"
+    }
+  ],
+  "outOfScope": [
+    "A expressão 'faire mal' (machucar/doer em alguém)",
+    "Expressões idiomáticas avançadas com a palavra 'mal' (ex: prendre mal, un mal pour un bien)",
+    "Uso de 'avoir des difficultés à' (focar apenas em 'avoir du mal à' para consolidar a expressão mais comum)"
+  ],
+  "visualHint": "decision"
+}

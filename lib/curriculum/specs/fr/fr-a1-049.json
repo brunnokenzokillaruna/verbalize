@@ -1,0 +1,160 @@
+{
+  "lessonId": "fr-a1-049",
+  "language": "fr",
+  "level": "A1",
+  "focusSummary": "O aluno aprenderá a conjugar o verbo regular 'habiter' (morar) no presente, focando na elisão (j'habite) e nas ligações sonoras (liaisons) obrigatórias.",
+  "forms": [
+    {
+      "name": "j'habite",
+      "whenToUse": "Para dizer onde você mesmo mora (1ª pessoa do singular).",
+      "pattern": "j' + habite",
+      "ptEquivalent": "eu moro",
+      "example": {
+        "target": "J'habite à Paris.",
+        "pt": "Eu moro em Paris."
+      }
+    },
+    {
+      "name": "tu habites",
+      "whenToUse": "Para perguntar ou dizer onde alguém com quem você tem intimidade mora (2ª pessoa do singular).",
+      "pattern": "tu + habites",
+      "ptEquivalent": "você mora / tu moras",
+      "example": {
+        "target": "Tu habites ici ?",
+        "pt": "Você mora aqui?"
+      }
+    },
+    {
+      "name": "il/elle/on habite",
+      "whenToUse": "Para falar sobre onde uma terceira pessoa mora, ou 'a gente' (3ª pessoa do singular).",
+      "pattern": "il/elle/on + habite",
+      "ptEquivalent": "ele/ela/a gente mora",
+      "example": {
+        "target": "Elle habite au centre-ville.",
+        "pt": "Ela mora no centro da cidade."
+      }
+    },
+    {
+      "name": "nous habitons",
+      "whenToUse": "Para dizer onde você e outras pessoas moram (1ª pessoa do plural).",
+      "pattern": "nous + habitons",
+      "ptEquivalent": "nós moramos",
+      "example": {
+        "target": "Nous habitons en France.",
+        "pt": "Nós moramos na França."
+      }
+    },
+    {
+      "name": "vous habitez",
+      "whenToUse": "Para falar com um grupo de pessoas ou com alguém de forma formal (2ª pessoa do plural).",
+      "pattern": "vous + habitez",
+      "ptEquivalent": "vocês moram / o senhor/a senhora mora",
+      "example": {
+        "target": "Vous habitez dans ce quartier ?",
+        "pt": "Vocês moram neste bairro?"
+      }
+    },
+    {
+      "name": "ils/elles habitent",
+      "whenToUse": "Para falar sobre onde outras pessoas moram (3ª pessoa do plural).",
+      "pattern": "ils/elles + habitent",
+      "ptEquivalent": "eles/elas moram",
+      "example": {
+        "target": "Ils habitent loin.",
+        "pt": "Eles moram longe."
+      }
+    }
+  ],
+  "mainContrast": "Atenção ao 'h' mudo: ele exige a elisão do 'je' (j'habite) e força a pronúncia do 's' final dos pronomes no plural (nous, vous, ils, elles) com som de 'Z' (liaison).",
+  "brazilianTraps": [
+    {
+      "wrong": "Je habite à Paris.",
+      "right": "J'habite à Paris.",
+      "ptThought": "Eu moro em Paris.",
+      "why": "Como 'habiter' começa com 'h' mudo, é obrigatório cortar o 'e' de 'je' e juntar com apóstrofo (elisão)."
+    },
+    {
+      "wrong": "J'habite en São Paulo.",
+      "right": "J'habite à São Paulo.",
+      "ptThought": "Eu moro em São Paulo.",
+      "why": "Em francês, usamos a preposição 'à' antes de nomes de cidades, e não 'en' ou 'dans'."
+    },
+    {
+      "wrong": "Ils habitent [a-bi-tã].",
+      "right": "Ils habitent [a-bit].",
+      "ptThought": "Eles moram.",
+      "why": "A terminação '-ent' dos verbos na 3ª pessoa do plural é completamente muda em francês. Pronuncia-se apenas até o 't'."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "J'habite dans un très grand appartement.",
+      "pt": "Eu moro em um apartamento muito grande.",
+      "form": "j'habite",
+      "note": "Uso de vocabulário de tamanho (grand)."
+    },
+    {
+      "target": "Je n'habite pas à Paris.",
+      "pt": "Eu não moro em Paris.",
+      "form": "j'habite"
+    },
+    {
+      "target": "Tu habites près du café ?",
+      "pt": "Você mora perto do café?",
+      "form": "tu habites"
+    },
+    {
+      "target": "Tu n'habites pas ici.",
+      "pt": "Você não mora aqui.",
+      "form": "tu habites"
+    },
+    {
+      "target": "Il habite dans une petite maison.",
+      "pt": "Ele mora em uma casa pequena.",
+      "form": "il/elle/on habite",
+      "note": "Uso de vocabulário de tamanho (petite)."
+    },
+    {
+      "target": "On habite ensemble.",
+      "pt": "A gente mora junto.",
+      "form": "il/elle/on habite"
+    },
+    {
+      "target": "Nous habitons à Lyon.",
+      "pt": "Nós moramos em Lyon.",
+      "form": "nous habitons"
+    },
+    {
+      "target": "Nous n'habitons pas en France.",
+      "pt": "Nós não moramos na França.",
+      "form": "nous habitons"
+    },
+    {
+      "target": "Vous habitez dans un quartier très cher ?",
+      "pt": "Vocês moram em um bairro muito caro?",
+      "form": "vous habitez",
+      "note": "Uso de vocabulário de preço (cher)."
+    },
+    {
+      "target": "Où est-ce que vous habitez ?",
+      "pt": "Onde vocês moram?",
+      "form": "vous habitez"
+    },
+    {
+      "target": "Ils habitent loin du restaurant.",
+      "pt": "Eles moram longe do restaurante.",
+      "form": "ils/elles habitent"
+    },
+    {
+      "target": "Elles n'habitent pas avec nous.",
+      "pt": "Elas não moram com a gente.",
+      "form": "ils/elles habitent"
+    }
+  ],
+  "outOfScope": [
+    "Passado (passé composé) ou futuro do verbo habiter.",
+    "Conjugação de outros verbos em -er (como manger e travailler, que terão lições próprias).",
+    "Regras complexas de preposições geográficas (além do básico à/en já introduzido)."
+  ],
+  "visualHint": "table"
+}

@@ -1,0 +1,117 @@
+{
+  "lessonId": "fr-b2-324",
+  "language": "fr",
+  "level": "B2",
+  "focusSummary": "O aluno aprende a usar a estrutura causativa 'faire + infinitivo' para expressar a ideia de mandar ou fazer alguém fazer algo. Ele também domina a ordem estrita das palavras, o posicionamento dos pronomes e a introdução do agente com 'à' ou 'par'.",
+  "forms": [
+    {
+      "name": "Faire + Infinitif (Ação intransitiva ou sem agente)",
+      "whenToUse": "Quando o sujeito causa uma ação, mas não a executa. Usado quando o verbo no infinitivo não tem objeto direto, ou quando o agente (quem faz a ação) não é mencionado.",
+      "pattern": "[Sujet] + [faire conjugado] + [infinitif] + (COD)",
+      "ptEquivalent": "Fazer/Mandar + infinitivo. Em francês, 'faire' e o infinitivo formam um bloco inseparável.",
+      "example": {
+        "target": "Il fait rire la foule avec ses blagues.",
+        "pt": "Ele faz a multidão rir com suas piadas."
+      }
+    },
+    {
+      "name": "Faire + Infinitif + à/par + Agent",
+      "whenToUse": "Quando o verbo no infinitivo já possui um objeto direto (COD). Para evitar confusão, a pessoa que executa a ação (o agente) deve ser introduzida pelas preposições 'à' ou 'par'.",
+      "pattern": "[Sujet] + [faire conjugado] + [infinitif] + [COD] + à/par + [Agent]",
+      "ptEquivalent": "Fazer/Mandar alguém fazer algo. No francês, o agente vai para o final da frase, após o objeto da ação.",
+      "example": {
+        "target": "Le professeur fait lire le texte classique aux étudiants.",
+        "pt": "O professor faz os estudantes lerem o texto clássico."
+      }
+    },
+    {
+      "name": "Pronoms + Faire + Infinitif",
+      "whenToUse": "Quando substituímos o objeto ou o agente por um pronome (le, la, les, lui, leur, me, te, nous, vous). O pronome deve ser colocado ANTES do verbo 'faire', e nunca entre 'faire' e o infinitivo.",
+      "pattern": "[Sujet] + [pronom] + [faire conjugado] + [infinitif]",
+      "ptEquivalent": "Fazer alguém/algo fazer algo. Em francês, o pronome antecede o verbo causativo.",
+      "example": {
+        "target": "Tu le fais pleurer quand tu utilises cet argot.",
+        "pt": "Você o faz chorar quando usa essa gíria."
+      }
+    }
+  ],
+  "mainContrast": "A ordem das palavras: em português, costumamos colocar a pessoa que faz a ação entre o verbo 'fazer' e o infinitivo (Eu faço o mecânico consertar). Em francês, 'faire' e o infinitivo NUNCA se separam (Je fais réparer... par le mécanicien).",
+  "brazilianTraps": [
+    {
+      "wrong": "Je fais le mécanicien réparer ma voiture.",
+      "right": "Je fais réparer ma voiture par le mécanicien.",
+      "ptThought": "Eu faço o mecânico consertar meu carro.",
+      "why": "Em francês, 'faire' e o infinitivo formam um bloco verbal único e inseparável. O agente da ação deve vir depois do infinitivo e do objeto, introduzido por 'par' ou 'à'."
+    },
+    {
+      "wrong": "Je vais faire le lire.",
+      "right": "Je vais le faire lire.",
+      "ptThought": "Eu vou fazê-lo ler.",
+      "why": "Os pronomes complementos devem ser colocados antes do verbo 'faire', e não antes do infinitivo."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "La grammaire stricte fait fuir beaucoup d'élèves.",
+      "pt": "A gramática estrita faz muitos alunos fugirem.",
+      "form": "Faire + Infinitif (Ação intransitiva ou sem agente)"
+    },
+    {
+      "target": "Nous faisons réparer le microphone avant le discours.",
+      "pt": "Nós mandamos consertar o microfone antes do discurso.",
+      "form": "Faire + Infinitif (Ação intransitiva ou sem agente)"
+    },
+    {
+      "target": "Le réalisateur fait lire le scénario formel aux acteurs.",
+      "pt": "O diretor faz os atores lerem o roteiro formal.",
+      "form": "Faire + Infinitif + à/par + Agent"
+    },
+    {
+      "target": "Je ferai traduire ce document par un traducteur assermenté.",
+      "pt": "Eu mandarei traduzir este documento por um tradutor juramentado.",
+      "form": "Faire + Infinitif + à/par + Agent"
+    },
+    {
+      "target": "Elle a fait répéter la phrase correcte à l'élève.",
+      "pt": "Ela fez o aluno repetir a frase correta.",
+      "form": "Faire + Infinitif + à/par + Agent"
+    },
+    {
+      "target": "Le maire a fait fermer la rue par la police.",
+      "pt": "O prefeito mandou fechar a rua pela polícia.",
+      "form": "Faire + Infinitif + à/par + Agent"
+    },
+    {
+      "target": "Leur langage familier me fait sourire.",
+      "pt": "A linguagem informal deles me faz sorrir.",
+      "form": "Pronoms + Faire + Infinitif"
+    },
+    {
+      "target": "Je leur fais écrire une lettre très formelle.",
+      "pt": "Eu os faço escrever uma carta muito formal.",
+      "form": "Pronoms + Faire + Infinitif",
+      "note": "Usa-se 'leur' (COI) porque o verbo 'écrire' já possui um objeto direto ('une lettre')."
+    },
+    {
+      "target": "Vous ne me ferez pas changer d'avis.",
+      "pt": "Vocês não me farão mudar de ideia.",
+      "form": "Pronoms + Faire + Infinitif"
+    },
+    {
+      "target": "Nous l'avons fait nettoyer avant la réunion.",
+      "pt": "Nós a mandamos limpar antes da reunião.",
+      "form": "Pronoms + Faire + Infinitif",
+      "note": "No passado composto, o particípio 'fait' é invariável quando seguido de um infinitivo."
+    },
+    {
+      "target": "Ils nous font travailler sur les expressions de la rue.",
+      "pt": "Eles nos fazem trabalhar nas expressões da rua.",
+      "form": "Pronoms + Faire + Infinitif"
+    }
+  ],
+  "outOfScope": [
+    "Causativas reflexivas como 'se faire' e 'se laisser' (ex: Je me fais couper les cheveux), que serão abordadas na lição fr-b2-325.",
+    "A estrutura 'laisser + infinitivo', que segue regras semelhantes mas tem um sentido de permissão, não de obrigação/causa."
+  ],
+  "visualHint": "table"
+}
