@@ -71,7 +71,7 @@ export const SEPARATE_PASSIVE_SRS =
 
 export const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'French',
-  en: 'English',
+  en: 'American English',
 };
 
 export const LEVEL_EXERCISE_DESCRIPTORS: Record<ProficiencyLevel, string> = {

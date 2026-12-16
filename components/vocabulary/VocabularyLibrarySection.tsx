@@ -341,7 +341,7 @@ export function VocabularyLibrarySection({
                       isSelected
                         ? {
                             backgroundColor: 'var(--color-vocab)',
-                            boxShadow: '0 2px 0 #b45309',
+                            boxShadow: '0 2px 0 color-mix(in srgb, var(--color-warning) 72%, black)',
                           }
                         : undefined
                     }

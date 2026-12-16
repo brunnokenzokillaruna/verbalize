@@ -1,6450 +1,6309 @@
 import type { LessonDefinition } from "@/types";
 
+/**
+ * Curriculum v5 — generated from the v5 theme plan (docs/curriculo-v5-proposta.md).
+ * 75 themes × 6 lessons. Each theme is one real-life situation; slot 6 is a
+ * mission (odd themes) or a checkpoint reviewing the last 12 lessons (even themes).
+ */
 export const FRENCH_LESSONS: LessonDefinition[] = [
   {
-    "id": "fr-a1-001",
+    "id": "fr-a1-v5-001",
     "language": "fr",
     "level": "A1",
     "tag": "DIAL",
-    "uiTitle": "Chegando no Aeroporto",
-    "grammarFocus": "5 Maneiras de Dizer Bonjour",
+    "uiTitle": "Bonjour, Paris!",
+    "grammarFocus": "Cumprimentos e despedidas: bonjour, bonsoir, salut, au revoir, à bientôt",
     "theme": "Tema 1: Chegada ao aeroporto",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você pousa em Paris; Camille te ajuda a se orientar no aeroporto."
+    "arcSummary": "Você pousa em Paris; Camille te recebe no aeroporto Charles de Gaulle."
   },
   {
-    "id": "fr-a1-002",
+    "id": "fr-a1-v5-002",
     "language": "fr",
     "level": "A1",
     "tag": "GRAM",
-    "uiTitle": "Lendo as Placas de Voo",
-    "grammarFocus": "Pronomes Sujeitos (Singular)",
+    "uiTitle": "Quem é quem",
+    "grammarFocus": "Pronomes sujeito: je, tu, il, elle, on, nous, vous, ils, elles",
     "theme": "Tema 1: Chegada ao aeroporto",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você pousa em Paris; Camille te ajuda a se orientar no aeroporto."
+    "arcSummary": "Você pousa em Paris; Camille te recebe no aeroporto Charles de Gaulle."
   },
   {
-    "id": "fr-a1-003",
+    "id": "fr-a1-v5-003",
     "language": "fr",
     "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Despachando a Bagagem",
-    "grammarFocus": "5 Maneiras de Dizer Merci",
+    "tag": "VOC",
+    "uiTitle": "As placas do aeroporto",
+    "grammarFocus": "Vocabulário do aeroporto: arrivées, départs, bagages, sortie, porte",
     "theme": "Tema 1: Chegada ao aeroporto",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você pousa em Paris; Camille te ajuda a se orientar no aeroporto."
+    "arcSummary": "Você pousa em Paris; Camille te recebe no aeroporto Charles de Gaulle."
   },
   {
-    "id": "fr-a1-004",
+    "id": "fr-a1-v5-004",
     "language": "fr",
     "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "A Sala de Embarque",
-    "grammarFocus": "5 Maneiras de Dizer De Rien",
+    "tag": "VERB",
+    "uiTitle": "Je suis brésilien",
+    "grammarFocus": "Être no presente e nacionalidades no masculino e no feminino (brésilien, brésilienne)",
     "theme": "Tema 1: Chegada ao aeroporto",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você pousa em Paris; Camille te ajuda a se orientar no aeroporto."
+    "arcSummary": "Você pousa em Paris; Camille te recebe no aeroporto Charles de Gaulle."
   },
   {
-    "id": "fr-a1-005",
+    "id": "fr-a1-v5-005",
     "language": "fr",
     "level": "A1",
     "tag": "PRON",
-    "uiTitle": "O Portão Correto",
-    "grammarFocus": "Combinações de Vogais: AI, EI, OU",
+    "uiTitle": "Os sons do francês",
+    "grammarFocus": "Vogais e combinações: ou, u, ai, au, eau",
     "theme": "Tema 1: Chegada ao aeroporto",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você pousa em Paris; Camille te ajuda a se orientar no aeroporto."
+    "arcSummary": "Você pousa em Paris; Camille te recebe no aeroporto Charles de Gaulle."
   },
   {
-    "id": "fr-a1-006",
+    "id": "fr-a1-v5-006",
     "language": "fr",
     "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "A Caminho da Aeronave",
-    "grammarFocus": "5 Maneiras de Dizer Comment ça va",
+    "tag": "MISS",
+    "uiTitle": "Me apresentando no desembarque",
+    "grammarFocus": "Cumprimentar, dizer o nome (je m'appelle, como fórmula) e a nacionalidade",
     "theme": "Tema 1: Chegada ao aeroporto",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você pousa em Paris; Camille te ajuda a se orientar no aeroporto."
+    "arcSummary": "Você pousa em Paris; Camille te recebe no aeroporto Charles de Gaulle."
   },
   {
-    "id": "fr-a1-007",
+    "id": "fr-a1-v5-007",
+    "language": "fr",
+    "level": "A1",
+    "tag": "DIAL",
+    "uiTitle": "Na imigração",
+    "grammarFocus": "Diálogo na imigração: nome, nacionalidade e motivo da viagem",
+    "theme": "Tema 2: Documentos e identidade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Na imigração e no balcão de informações, você mostra seus documentos."
+  },
+  {
+    "id": "fr-a1-v5-008",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VERB",
+    "uiTitle": "J'ai 28 ans",
+    "grammarFocus": "Avoir no presente e a idade (avoir… ans)",
+    "theme": "Tema 2: Documentos e identidade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Na imigração e no balcão de informações, você mostra seus documentos."
+  },
+  {
+    "id": "fr-a1-v5-009",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Números de 0 a 20 e o alfabeto",
+    "grammarFocus": "Números de 0 a 20 e soletrar o nome com o alfabeto francês",
+    "theme": "Tema 2: Documentos e identidade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Na imigração e no balcão de informações, você mostra seus documentos."
+  },
+  {
+    "id": "fr-a1-v5-010",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Je ne suis pas",
+    "grammarFocus": "Negação básica: ne… pas (je ne suis pas, je n'ai pas)",
+    "theme": "Tema 2: Documentos e identidade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Na imigração e no balcão de informações, você mostra seus documentos."
+  },
+  {
+    "id": "fr-a1-v5-011",
     "language": "fr",
     "level": "A1",
     "tag": "PRON",
-    "uiTitle": "Entrada e Recepção",
-    "grammarFocus": "Combinações de Vogais: AU, EAU",
-    "theme": "Tema 2: Controles e bagagem",
+    "uiTitle": "Sons nasais",
+    "grammarFocus": "Sons nasais: an/en, in, on, un",
+    "theme": "Tema 2: Documentos e identidade",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você passa pelo controle e recupera a bagagem com Camille por perto."
+    "arcSummary": "Na imigração e no balcão de informações, você mostra seus documentos."
   },
   {
-    "id": "fr-a1-008",
+    "id": "fr-a1-v5-012",
+    "language": "fr",
+    "level": "A1",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 1 e 2",
+    "grammarFocus": "Lições 1–11: ouvir, produzir e falar",
+    "theme": "Tema 2: Documentos e identidade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Na imigração e no balcão de informações, você mostra seus documentos."
+  },
+  {
+    "id": "fr-a1-v5-013",
     "language": "fr",
     "level": "A1",
     "tag": "DIAL",
-    "uiTitle": "Cumprimentando os Comissários",
-    "grammarFocus": "5 reações positivas: Ça va bien, Ça marche, D'accord, Pas de souci, C'est gentil",
-    "theme": "Tema 2: Controles e bagagem",
+    "uiTitle": "Como chego ao centro?",
+    "grammarFocus": "Pedir informação: Où est…? Comment aller à…?",
+    "theme": "Tema 3: Do aeroporto ao centro",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você passa pelo controle e recupera a bagagem com Camille por perto."
+    "arcSummary": "Camille te ensina a ir do aeroporto até o centro de Paris."
   },
   {
-    "id": "fr-a1-009",
+    "id": "fr-a1-v5-014",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VERB",
+    "uiTitle": "Je vais à Paris",
+    "grammarFocus": "Aller no presente",
+    "theme": "Tema 3: Do aeroporto ao centro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Camille te ensina a ir do aeroporto até o centro de Paris."
+  },
+  {
+    "id": "fr-a1-v5-015",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Au, à la, aux",
+    "grammarFocus": "Contrações com à: au, à la, à l', aux",
+    "theme": "Tema 3: Do aeroporto ao centro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Camille te ensina a ir do aeroporto até o centro de Paris."
+  },
+  {
+    "id": "fr-a1-v5-016",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Os transportes",
+    "grammarFocus": "Vocabulário de transporte: le métro, le RER, le bus, le taxi, le billet",
+    "theme": "Tema 3: Do aeroporto ao centro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Camille te ensina a ir do aeroporto até o centro de Paris."
+  },
+  {
+    "id": "fr-a1-v5-017",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Du, de la, des",
+    "grammarFocus": "Contrações com de: du, de la, de l', des (la gare du Nord, le quai des trains)",
+    "theme": "Tema 3: Do aeroporto ao centro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Camille te ensina a ir do aeroporto até o centro de Paris."
+  },
+  {
+    "id": "fr-a1-v5-018",
+    "language": "fr",
+    "level": "A1",
+    "tag": "MISS",
+    "uiTitle": "Comprar o bilhete do RER",
+    "grammarFocus": "Pedir um bilhete e perguntar onde fica a plataforma",
+    "theme": "Tema 3: Do aeroporto ao centro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Camille te ensina a ir do aeroporto até o centro de Paris."
+  },
+  {
+    "id": "fr-a1-v5-019",
+    "language": "fr",
+    "level": "A1",
+    "tag": "DIAL",
+    "uiTitle": "J'ai une réservation",
+    "grammarFocus": "Diálogo de check-in: réservation, nom, chambre, clé",
+    "theme": "Tema 4: Check-in no hotel",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você chega ao hotel e faz o check-in."
+  },
+  {
+    "id": "fr-a1-v5-020",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Le, la, un, une",
+    "grammarFocus": "Artigos definidos e indefinidos e o gênero dos substantivos",
+    "theme": "Tema 4: Check-in no hotel",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você chega ao hotel e faz o check-in."
+  },
+  {
+    "id": "fr-a1-v5-021",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Números de 21 a 100",
+    "grammarFocus": "Números de 21 a 100 (soixante-dix, quatre-vingts, quatre-vingt-dix)",
+    "theme": "Tema 4: Check-in no hotel",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você chega ao hotel e faz o check-in."
+  },
+  {
+    "id": "fr-a1-v5-022",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Il y a",
+    "grammarFocus": "Il y a e il n'y a pas de: o que tem e o que não tem no hotel",
+    "theme": "Tema 4: Check-in no hotel",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você chega ao hotel e faz o check-in."
+  },
+  {
+    "id": "fr-a1-v5-023",
     "language": "fr",
     "level": "A1",
     "tag": "PRON",
-    "uiTitle": "Guardando a Bagagem de Mão",
-    "grammarFocus": "Sons Nasais: AN, EN, IN",
-    "theme": "Tema 2: Controles e bagagem",
+    "uiTitle": "Letras mudas",
+    "grammarFocus": "Consoantes finais mudas e o e mudo",
+    "theme": "Tema 4: Check-in no hotel",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você passa pelo controle e recupera a bagagem com Camille por perto."
+    "arcSummary": "Você chega ao hotel e faz o check-in."
   },
   {
-    "id": "fr-a1-901",
+    "id": "fr-a1-v5-024",
+    "language": "fr",
+    "level": "A1",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 3 e 4",
+    "grammarFocus": "Lições 13–23: ouvir, produzir e falar",
+    "theme": "Tema 4: Check-in no hotel",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você chega ao hotel e faz o check-in."
+  },
+  {
+    "id": "fr-a1-v5-025",
     "language": "fr",
     "level": "A1",
     "tag": "DIAL",
-    "uiTitle": "Tu ou Tout",
-    "grammarFocus": "Pronúncia: u fechado versus ou (tu / tout)",
-    "theme": "Tema 2: Controles e bagagem",
+    "uiTitle": "Visitando o apartamento",
+    "grammarFocus": "Descrever um apartamento",
+    "theme": "Tema 5: A casa por dentro",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você passa pelo controle e recupera a bagagem com Camille por perto."
+    "arcSummary": "Camille mostra o apartamento onde você vai morar."
   },
   {
-    "id": "fr-a1-902",
+    "id": "fr-a1-v5-026",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Cômodos e móveis",
+    "grammarFocus": "Vocabulário da casa: cômodos e móveis",
+    "theme": "Tema 5: A casa por dentro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Camille mostra o apartamento onde você vai morar."
+  },
+  {
+    "id": "fr-a1-v5-027",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Dans, sur, sous",
+    "grammarFocus": "Preposições de lugar: dans, sur, sous, devant, derrière, entre",
+    "theme": "Tema 5: A casa por dentro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Camille mostra o apartamento onde você vai morar."
+  },
+  {
+    "id": "fr-a1-v5-028",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Les chambres",
+    "grammarFocus": "Plural de substantivos e adjetivos: -s, -x, -aux",
+    "theme": "Tema 5: A casa por dentro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Camille mostra o apartamento onde você vai morar."
+  },
+  {
+    "id": "fr-a1-v5-029",
     "language": "fr",
     "level": "A1",
     "tag": "PRON",
-    "uiTitle": "Feu, Soeur e o E que Some",
-    "grammarFocus": "Pronúncia: eu, œu e o e mudo",
-    "theme": "Tema 2: Controles e bagagem",
+    "uiTitle": "A liaison",
+    "grammarFocus": "Ligação entre palavras: les‿amis, un‿appartement",
+    "theme": "Tema 5: A casa por dentro",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você passa pelo controle e recupera a bagagem com Camille por perto."
+    "arcSummary": "Camille mostra o apartamento onde você vai morar."
   },
   {
-    "id": "fr-a1-010",
+    "id": "fr-a1-v5-030",
+    "language": "fr",
+    "level": "A1",
+    "tag": "MISS",
+    "uiTitle": "Descrever sua casa",
+    "grammarFocus": "Descrever o seu apartamento para um amigo",
+    "theme": "Tema 5: A casa por dentro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Camille mostra o apartamento onde você vai morar."
+  },
+  {
+    "id": "fr-a1-v5-031",
+    "language": "fr",
+    "level": "A1",
+    "tag": "DIAL",
+    "uiTitle": "Fotos da família",
+    "grammarFocus": "Mostrar fotos e apresentar a família",
+    "theme": "Tema 6: Família",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você mostra fotos da sua família para Camille."
+  },
+  {
+    "id": "fr-a1-v5-032",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "A família",
+    "grammarFocus": "Vocabulário da família imediata e estendida",
+    "theme": "Tema 6: Família",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você mostra fotos da sua família para Camille."
+  },
+  {
+    "id": "fr-a1-v5-033",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VERB",
+    "uiTitle": "Verbos em -er",
+    "grammarFocus": "Verbos regulares em -er no presente: parler, habiter, travailler, aimer",
+    "theme": "Tema 6: Família",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você mostra fotos da sua família para Camille."
+  },
+  {
+    "id": "fr-a1-v5-034",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Mon, ma, mes",
+    "grammarFocus": "Adjetivos possessivos singulares: mon/ma/mes, ton/ta/tes, son/sa/ses",
+    "theme": "Tema 6: Família",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você mostra fotos da sua família para Camille."
+  },
+  {
+    "id": "fr-a1-v5-035",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Notre, votre, leur",
+    "grammarFocus": "Adjetivos possessivos plurais: notre/nos, votre/vos, leur/leurs",
+    "theme": "Tema 6: Família",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você mostra fotos da sua família para Camille."
+  },
+  {
+    "id": "fr-a1-v5-036",
     "language": "fr",
     "level": "A1",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 1–12",
-    "grammarFocus": "Revisão: lições 1–12",
-    "theme": "Tema 2: Controles e bagagem",
+    "uiTitle": "Revisão dos temas 5 e 6",
+    "grammarFocus": "Lições 25–35: ouvir, produzir e falar",
+    "theme": "Tema 6: Família",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você passa pelo controle e recupera a bagagem com Camille por perto."
+    "arcSummary": "Você mostra fotos da sua família para Camille."
   },
   {
-    "id": "fr-a1-011",
+    "id": "fr-a1-v5-037",
+    "language": "fr",
+    "level": "A1",
+    "tag": "DIAL",
+    "uiTitle": "Um dia normal",
+    "grammarFocus": "A rotina de manhã à noite",
+    "theme": "Tema 7: Rotina diária",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta para Camille como é o seu dia em Paris."
+  },
+  {
+    "id": "fr-a1-v5-038",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Que horas são?",
+    "grammarFocus": "Horas: il est… heures, et quart, et demie, moins le quart",
+    "theme": "Tema 7: Rotina diária",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta para Camille como é o seu dia em Paris."
+  },
+  {
+    "id": "fr-a1-v5-039",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VERB",
+    "uiTitle": "Je me lève",
+    "grammarFocus": "Verbos pronominais no presente: se lever, se laver, s'habiller, se coucher",
+    "theme": "Tema 7: Rotina diária",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta para Camille como é o seu dia em Paris."
+  },
+  {
+    "id": "fr-a1-v5-040",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Toujours, souvent, jamais",
+    "grammarFocus": "Advérbios de frequência: toujours, souvent, parfois, ne… jamais",
+    "theme": "Tema 7: Rotina diária",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta para Camille como é o seu dia em Paris."
+  },
+  {
+    "id": "fr-a1-v5-041",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VERB",
+    "uiTitle": "Manger, acheter, s'appeler",
+    "grammarFocus": "Verbos em -er com mudança de grafia: manger, commencer, acheter, s'appeler",
+    "theme": "Tema 7: Rotina diária",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta para Camille como é o seu dia em Paris."
+  },
+  {
+    "id": "fr-a1-v5-042",
+    "language": "fr",
+    "level": "A1",
+    "tag": "MISS",
+    "uiTitle": "Minha rotina",
+    "grammarFocus": "Contar sua rotina com horários",
+    "theme": "Tema 7: Rotina diária",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta para Camille como é o seu dia em Paris."
+  },
+  {
+    "id": "fr-a1-v5-043",
+    "language": "fr",
+    "level": "A1",
+    "tag": "DIAL",
+    "uiTitle": "No café da esquina",
+    "grammarFocus": "Diálogo no café: pedir e pagar",
+    "theme": "Tema 8: Café da manhã",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês tomam café da manhã num café do bairro."
+  },
+  {
+    "id": "fr-a1-v5-044",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Du pain, de la confiture",
+    "grammarFocus": "Partitivos: du, de la, de l', des e pas de na negação",
+    "theme": "Tema 8: Café da manhã",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês tomam café da manhã num café do bairro."
+  },
+  {
+    "id": "fr-a1-v5-045",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Comidas e bebidas",
+    "grammarFocus": "Vocabulário do café da manhã e de bebidas",
+    "theme": "Tema 8: Café da manhã",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês tomam café da manhã num café do bairro."
+  },
+  {
+    "id": "fr-a1-v5-046",
+    "language": "fr",
+    "level": "A1",
+    "tag": "EXPR",
+    "uiTitle": "Je voudrais…",
+    "grammarFocus": "Fórmulas de pedido educado: je voudrais, s'il vous plaît, l'addition",
+    "theme": "Tema 8: Café da manhã",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês tomam café da manhã num café do bairro."
+  },
+  {
+    "id": "fr-a1-v5-047",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VERB",
+    "uiTitle": "Prendre e boire",
+    "grammarFocus": "Prendre e boire no presente",
+    "theme": "Tema 8: Café da manhã",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês tomam café da manhã num café do bairro."
+  },
+  {
+    "id": "fr-a1-v5-048",
+    "language": "fr",
+    "level": "A1",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 7 e 8",
+    "grammarFocus": "Lições 37–47: ouvir, produzir e falar",
+    "theme": "Tema 8: Café da manhã",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês tomam café da manhã num café do bairro."
+  },
+  {
+    "id": "fr-a1-v5-049",
+    "language": "fr",
+    "level": "A1",
+    "tag": "DIAL",
+    "uiTitle": "Na feira",
+    "grammarFocus": "Diálogo na feira: perguntar o preço e a quantidade",
+    "theme": "Tema 9: Feira e supermercado",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você faz as compras da semana na feira e no supermercado."
+  },
+  {
+    "id": "fr-a1-v5-050",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Frutas e legumes",
+    "grammarFocus": "Vocabulário de frutas, legumes e embalagens",
+    "theme": "Tema 9: Feira e supermercado",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você faz as compras da semana na feira e no supermercado."
+  },
+  {
+    "id": "fr-a1-v5-051",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Combien?",
+    "grammarFocus": "Quantidades: un kilo de, une bouteille de, beaucoup de, un peu de; Combien?",
+    "theme": "Tema 9: Feira e supermercado",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você faz as compras da semana na feira e no supermercado."
+  },
+  {
+    "id": "fr-a1-v5-052",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Números até 1000 e preços",
+    "grammarFocus": "Números de 100 a 1000 e preços em euros",
+    "theme": "Tema 9: Feira e supermercado",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você faz as compras da semana na feira e no supermercado."
+  },
+  {
+    "id": "fr-a1-v5-053",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VERB",
+    "uiTitle": "Vouloir e payer",
+    "grammarFocus": "Vouloir e payer no presente",
+    "theme": "Tema 9: Feira e supermercado",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você faz as compras da semana na feira e no supermercado."
+  },
+  {
+    "id": "fr-a1-v5-054",
+    "language": "fr",
+    "level": "A1",
+    "tag": "MISS",
+    "uiTitle": "A lista de compras",
+    "grammarFocus": "Comprar tudo da lista na feira",
+    "theme": "Tema 9: Feira e supermercado",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você faz as compras da semana na feira e no supermercado."
+  },
+  {
+    "id": "fr-a1-v5-055",
+    "language": "fr",
+    "level": "A1",
+    "tag": "DIAL",
+    "uiTitle": "Na loja de roupas",
+    "grammarFocus": "Diálogo na loja: tamanho, cor e provador",
+    "theme": "Tema 10: Roupas e compras",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você vai às compras numa loja de departamento."
+  },
+  {
+    "id": "fr-a1-v5-056",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Roupas e cores",
+    "grammarFocus": "Vocabulário de roupas e cores",
+    "theme": "Tema 10: Roupas e compras",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você vai às compras numa loja de departamento."
+  },
+  {
+    "id": "fr-a1-v5-057",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Un pull noir",
+    "grammarFocus": "Adjetivos: concordância em gênero e número",
+    "theme": "Tema 10: Roupas e compras",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você vai às compras numa loja de departamento."
+  },
+  {
+    "id": "fr-a1-v5-058",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Une belle robe",
+    "grammarFocus": "Posição dos adjetivos: depois do nome e a regra BANGS (beau, nouveau, vieux)",
+    "theme": "Tema 10: Roupas e compras",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você vai às compras numa loja de departamento."
+  },
+  {
+    "id": "fr-a1-v5-059",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Ce, cet, cette, ces",
+    "grammarFocus": "Adjetivos demonstrativos: ce, cet, cette, ces",
+    "theme": "Tema 10: Roupas e compras",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você vai às compras numa loja de departamento."
+  },
+  {
+    "id": "fr-a1-v5-060",
+    "language": "fr",
+    "level": "A1",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 9 e 10",
+    "grammarFocus": "Lições 49–59: ouvir, produzir e falar",
+    "theme": "Tema 10: Roupas e compras",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você vai às compras numa loja de departamento."
+  },
+  {
+    "id": "fr-a1-v5-061",
+    "language": "fr",
+    "level": "A1",
+    "tag": "DIAL",
+    "uiTitle": "Marcar um encontro",
+    "grammarFocus": "Combinar dia e horário",
+    "theme": "Tema 11: Calendário e datas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você e Camille combinam encontros e datas."
+  },
+  {
+    "id": "fr-a1-v5-062",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Dias, meses e estações",
+    "grammarFocus": "Dias da semana, meses e estações do ano",
+    "theme": "Tema 11: Calendário e datas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você e Camille combinam encontros e datas."
+  },
+  {
+    "id": "fr-a1-v5-063",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Le 14 juillet",
+    "grammarFocus": "Datas: le + número + mês, en 2025, au printemps, en été",
+    "theme": "Tema 11: Calendário e datas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você e Camille combinam encontros e datas."
+  },
+  {
+    "id": "fr-a1-v5-064",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Quel jour?",
+    "grammarFocus": "Interrogativos quel, quelle, quels, quelles",
+    "theme": "Tema 11: Calendário e datas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você e Camille combinam encontros e datas."
+  },
+  {
+    "id": "fr-a1-v5-065",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Hier, aujourd'hui, demain",
+    "grammarFocus": "Marcadores de tempo: hier, aujourd'hui, demain, la semaine prochaine",
+    "theme": "Tema 11: Calendário e datas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você e Camille combinam encontros e datas."
+  },
+  {
+    "id": "fr-a1-v5-066",
+    "language": "fr",
+    "level": "A1",
+    "tag": "MISS",
+    "uiTitle": "Minha agenda",
+    "grammarFocus": "Organizar a agenda da semana com Camille",
+    "theme": "Tema 11: Calendário e datas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você e Camille combinam encontros e datas."
+  },
+  {
+    "id": "fr-a1-v5-067",
+    "language": "fr",
+    "level": "A1",
+    "tag": "DIAL",
+    "uiTitle": "Que tempo faz?",
+    "grammarFocus": "Falar do tempo",
+    "theme": "Tema 12: Clima e estações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "O tempo em Paris muda e vocês planejam passeios."
+  },
+  {
+    "id": "fr-a1-v5-068",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VERB",
+    "uiTitle": "Faire",
+    "grammarFocus": "Faire no presente e expressões: faire les courses, faire du sport",
+    "theme": "Tema 12: Clima e estações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "O tempo em Paris muda e vocês planejam passeios."
+  },
+  {
+    "id": "fr-a1-v5-069",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Il fait beau",
+    "grammarFocus": "Clima: il fait beau, froid, chaud; il pleut, il neige",
+    "theme": "Tema 12: Clima e estações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "O tempo em Paris muda e vocês planejam passeios."
+  },
+  {
+    "id": "fr-a1-v5-070",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Est-ce que…?",
+    "grammarFocus": "Perguntas sim/não com est-ce que e com entonação",
+    "theme": "Tema 12: Clima e estações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "O tempo em Paris muda e vocês planejam passeios."
+  },
+  {
+    "id": "fr-a1-v5-071",
     "language": "fr",
     "level": "A1",
     "tag": "PRON",
-    "uiTitle": "Pousando em Paris",
-    "grammarFocus": "Sons Nasais: ON, UN",
-    "theme": "Tema 3: Do desembarque ao transporte",
+    "uiTitle": "O R francês",
+    "grammarFocus": "O som do R francês",
+    "theme": "Tema 12: Clima e estações",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você sai do saguão e escolhe como chegar ao bairro."
+    "arcSummary": "O tempo em Paris muda e vocês planejam passeios."
   },
   {
-    "id": "fr-a1-012",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Saindo da Aeronave",
-    "grammarFocus": "Letras mudas e ligação entre palavras",
-    "theme": "Tema 3: Do desembarque ao transporte",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você sai do saguão e escolhe como chegar ao bairro."
-  },
-  {
-    "id": "fr-a1-013",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "O Saguão de Desembarque",
-    "grammarFocus": "Conjugação: Être (ser/estar) — Presente",
-    "theme": "Tema 3: Do desembarque ao transporte",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você sai do saguão e escolhe como chegar ao bairro."
-  },
-  {
-    "id": "fr-a1-014",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Puxando as Malas",
-    "grammarFocus": "Pronomes Sujeitos (Plural)",
-    "theme": "Tema 3: Do desembarque ao transporte",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você sai do saguão e escolhe como chegar ao bairro."
-  },
-  {
-    "id": "fr-a1-015",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Achando a Saída",
-    "grammarFocus": "Números de 0 a 10",
-    "theme": "Tema 3: Do desembarque ao transporte",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você sai do saguão e escolhe como chegar ao bairro."
-  },
-  {
-    "id": "fr-a1-016",
-    "language": "fr",
-    "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "Na Fila do Táxi",
-    "grammarFocus": "Prática: Quem sou eu e o que faço?",
-    "theme": "Tema 3: Do desembarque ao transporte",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você sai do saguão e escolhe como chegar ao bairro."
-  },
-  {
-    "id": "fr-a1-903",
-    "language": "fr",
-    "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "Metrô ou Ônibus",
-    "grammarFocus": "Metrô e ônibus em Paris: linha, estação e baldeação",
-    "theme": "Tema 4: Taxi e GPS até o bairro",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No carro ou no app, você confirma o endereço do hostel."
-  },
-  {
-    "id": "fr-a1-017",
-    "language": "fr",
-    "level": "A1",
-    "tag": "PRON",
-    "uiTitle": "Conversando com o Motorista",
-    "grammarFocus": "Est-ce que e Entonação",
-    "theme": "Tema 4: Taxi e GPS até o bairro",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No carro ou no app, você confirma o endereço do hostel."
-  },
-  {
-    "id": "fr-a1-018",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "Dando a Direção do Bairro",
-    "grammarFocus": "Conjugação: Avoir (ter) — Presente",
-    "theme": "Tema 4: Taxi e GPS até o bairro",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No carro ou no app, você confirma o endereço do hostel."
-  },
-  {
-    "id": "fr-a1-019",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Cortando as Avenidas",
-    "grammarFocus": "Números de 11 a 20",
-    "theme": "Tema 4: Taxi e GPS até o bairro",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No carro ou no app, você confirma o endereço do hostel."
-  },
-  {
-    "id": "fr-a1-020",
+    "id": "fr-a1-v5-072",
     "language": "fr",
     "level": "A1",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 13–24",
-    "grammarFocus": "Revisão: lições 13–24",
-    "theme": "Tema 4: Taxi e GPS até o bairro",
+    "uiTitle": "Revisão dos temas 11 e 12",
+    "grammarFocus": "Lições 61–71: ouvir, produzir e falar",
+    "theme": "Tema 12: Clima e estações",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "No carro ou no app, você confirma o endereço do hostel."
+    "arcSummary": "O tempo em Paris muda e vocês planejam passeios."
   },
   {
-    "id": "fr-a1-021",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "Aproximando do Edifício",
-    "grammarFocus": "Conjugação: Aller (ir) — Deslocamento",
-    "theme": "Tema 4: Taxi e GPS até o bairro",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No carro ou no app, você confirma o endereço do hostel."
-  },
-  {
-    "id": "fr-a1-904",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "O que Você Vai Fazer",
-    "grammarFocus": "Futuro próximo: aller + infinitivo",
-    "theme": "Tema 5: Check-in no hostel",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você chega à recepção e resolve a reserva."
-  },
-  {
-    "id": "fr-a1-905",
-    "language": "fr",
-    "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "Eu Posso",
-    "grammarFocus": "Pouvoir no presente: je peux e je ne peux pas",
-    "theme": "Tema 5: Check-in no hostel",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você chega à recepção e resolve a reserva."
-  },
-  {
-    "id": "fr-a1-906",
+    "id": "fr-a1-v5-073",
     "language": "fr",
     "level": "A1",
     "tag": "DIAL",
-    "uiTitle": "Eu Gostaria",
-    "grammarFocus": "Pedido educado: je voudrais",
-    "theme": "Tema 5: Check-in no hostel",
+    "uiTitle": "Pedindo direções",
+    "grammarFocus": "Pedir e dar direções na rua",
+    "theme": "Tema 13: Cidade e direções",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você chega à recepção e resolve a reserva."
+    "arcSummary": "Você explora o bairro e aprende a se orientar."
   },
   {
-    "id": "fr-a1-022",
+    "id": "fr-a1-v5-074",
     "language": "fr",
     "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "A Corrida Chegou ao Fim",
-    "grammarFocus": "Interrogativa de Tempo: Quand",
-    "theme": "Tema 5: Check-in no hostel",
+    "tag": "VOC",
+    "uiTitle": "Lugares da cidade",
+    "grammarFocus": "Vocabulário da cidade: la boulangerie, la pharmacie, la mairie, le musée",
+    "theme": "Tema 13: Cidade e direções",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você chega à recepção e resolve a reserva."
+    "arcSummary": "Você explora o bairro e aprende a se orientar."
   },
   {
-    "id": "fr-a1-023",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "Pagando a Tarifa",
-    "grammarFocus": "Conjugação: Faire (fazer) — Atividades",
-    "theme": "Tema 5: Check-in no hostel",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você chega à recepção e resolve a reserva."
-  },
-  {
-    "id": "fr-a1-024",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Tirando as Malas do Porta-Malas",
-    "grammarFocus": "Interrogativa de Modo: Comment",
-    "theme": "Tema 5: Check-in no hostel",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você chega à recepção e resolve a reserva."
-  },
-  {
-    "id": "fr-a1-025",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Parado na Calçada",
-    "grammarFocus": "Interrogativa de Causa: Pourquoi",
-    "theme": "Tema 6: Apresentações e quarto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você conhece outros hóspedes e se instala no quarto."
-  },
-  {
-    "id": "fr-a1-026",
-    "language": "fr",
-    "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "Suspirando Fundo",
-    "grammarFocus": "Interrogativas de Identidade: Qui e Que",
-    "theme": "Tema 6: Apresentações e quarto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você conhece outros hóspedes e se instala no quarto."
-  },
-  {
-    "id": "fr-a1-027",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Em Frente",
-    "grammarFocus": "Interrogativa de Quantidade: Combien",
-    "theme": "Tema 6: Apresentações e quarto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você conhece outros hóspedes e se instala no quarto."
-  },
-  {
-    "id": "fr-a1-028",
-    "language": "fr",
-    "level": "A1",
-    "tag": "CULT",
-    "uiTitle": "Admirando a Fachada do Hostel",
-    "grammarFocus": "Prática: A Arte da Pergunta Básica",
-    "theme": "Tema 6: Apresentações e quarto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você conhece outros hóspedes e se instala no quarto."
-  },
-  {
-    "id": "fr-a1-029",
+    "id": "fr-a1-v5-075",
     "language": "fr",
     "level": "A1",
     "tag": "GRAM",
-    "uiTitle": "Entrando no Lobby",
-    "grammarFocus": "Gênero dos Substantivos: Masculino vs Feminino",
-    "theme": "Tema 6: Apresentações e quarto",
+    "uiTitle": "Tournez à gauche",
+    "grammarFocus": "Imperativo afirmativo: tourne, tournez, allons",
+    "theme": "Tema 13: Cidade e direções",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você conhece outros hóspedes e se instala no quarto."
+    "arcSummary": "Você explora o bairro e aprende a se orientar."
   },
   {
-    "id": "fr-a1-030",
+    "id": "fr-a1-v5-076",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "À côté de, en face de",
+    "grammarFocus": "Preposições de lugar com de: près de, loin de, à côté de, en face de",
+    "theme": "Tema 13: Cidade e direções",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você explora o bairro e aprende a se orientar."
+  },
+  {
+    "id": "fr-a1-v5-077",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "La deuxième rue",
+    "grammarFocus": "Números ordinais: premier, deuxième, troisième",
+    "theme": "Tema 13: Cidade e direções",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você explora o bairro e aprende a se orientar."
+  },
+  {
+    "id": "fr-a1-v5-078",
+    "language": "fr",
+    "level": "A1",
+    "tag": "MISS",
+    "uiTitle": "Guiar um turista",
+    "grammarFocus": "Explicar o caminho até um lugar do bairro",
+    "theme": "Tema 13: Cidade e direções",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você explora o bairro e aprende a se orientar."
+  },
+  {
+    "id": "fr-a1-v5-079",
+    "language": "fr",
+    "level": "A1",
+    "tag": "DIAL",
+    "uiTitle": "O que você faz?",
+    "grammarFocus": "Falar da profissão",
+    "theme": "Tema 14: Trabalho e profissões",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conhece os colegas do seu novo trabalho."
+  },
+  {
+    "id": "fr-a1-v5-080",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Profissões",
+    "grammarFocus": "Vocabulário de profissões e locais de trabalho (masculino e feminino)",
+    "theme": "Tema 14: Trabalho e profissões",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conhece os colegas do seu novo trabalho."
+  },
+  {
+    "id": "fr-a1-v5-081",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Qui, quand, pourquoi",
+    "grammarFocus": "Palavras interrogativas: qui, qu'est-ce que, quand, pourquoi, comment, combien",
+    "theme": "Tema 14: Trabalho e profissões",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conhece os colegas do seu novo trabalho."
+  },
+  {
+    "id": "fr-a1-v5-082",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Où travaillez-vous?",
+    "grammarFocus": "Três formas de perguntar: entonação, est-ce que e inversão",
+    "theme": "Tema 14: Trabalho e profissões",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conhece os colegas do seu novo trabalho."
+  },
+  {
+    "id": "fr-a1-v5-083",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VERB",
+    "uiTitle": "Je viens du Brésil",
+    "grammarFocus": "Venir no presente e a origem (je viens du Brésil, de São Paulo)",
+    "theme": "Tema 14: Trabalho e profissões",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conhece os colegas do seu novo trabalho."
+  },
+  {
+    "id": "fr-a1-v5-084",
     "language": "fr",
     "level": "A1",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 25–36",
-    "grammarFocus": "Revisão: lições 25–36",
-    "theme": "Tema 6: Apresentações e quarto",
+    "uiTitle": "Revisão dos temas 13 e 14",
+    "grammarFocus": "Lições 73–83: ouvir, produzir e falar",
+    "theme": "Tema 14: Trabalho e profissões",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você conhece outros hóspedes e se instala no quarto."
+    "arcSummary": "Você conhece os colegas do seu novo trabalho."
   },
   {
-    "id": "fr-a1-031",
+    "id": "fr-a1-v5-085",
+    "language": "fr",
+    "level": "A1",
+    "tag": "DIAL",
+    "uiTitle": "O que você gosta de fazer?",
+    "grammarFocus": "Gostos e hobbies",
+    "theme": "Tema 15: Tempo livre e gostos",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta o que gosta de fazer no tempo livre."
+  },
+  {
+    "id": "fr-a1-v5-086",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "J'aime nager",
+    "grammarFocus": "Aimer, adorer, détester + infinitivo e + artigo definido",
+    "theme": "Tema 15: Tempo livre e gostos",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta o que gosta de fazer no tempo livre."
+  },
+  {
+    "id": "fr-a1-v5-087",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Hobbies e esportes",
+    "grammarFocus": "Vocabulário de hobbies e esportes",
+    "theme": "Tema 15: Tempo livre e gostos",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta o que gosta de fazer no tempo livre."
+  },
+  {
+    "id": "fr-a1-v5-088",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Jouer au foot, faire du vélo",
+    "grammarFocus": "Jouer à / jouer de / faire de",
+    "theme": "Tema 15: Tempo livre e gostos",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta o que gosta de fazer no tempo livre."
+  },
+  {
+    "id": "fr-a1-v5-089",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VERB",
+    "uiTitle": "Pouvoir",
+    "grammarFocus": "Pouvoir no presente: capacidade e permissão",
+    "theme": "Tema 15: Tempo livre e gostos",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta o que gosta de fazer no tempo livre."
+  },
+  {
+    "id": "fr-a1-v5-090",
     "language": "fr",
     "level": "A1",
     "tag": "MISS",
-    "uiTitle": "Aguardando sua Vez",
-    "grammarFocus": "Prática: Descrevendo seu estilo",
-    "theme": "Tema 7: Primeiro café da manhã",
+    "uiTitle": "Encontrar um parceiro de hobby",
+    "grammarFocus": "Descobrir hobbies em comum",
+    "theme": "Tema 15: Tempo livre e gostos",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "No café da esquina, você pede o café da manhã com Camille."
+    "arcSummary": "Você conta o que gosta de fazer no tempo livre."
   },
   {
-    "id": "fr-a1-032",
+    "id": "fr-a1-v5-091",
     "language": "fr",
     "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "O Cumprimento Formal",
-    "grammarFocus": "Cores e Tons Avançados",
-    "theme": "Tema 7: Primeiro café da manhã",
+    "tag": "DIAL",
+    "uiTitle": "Qual é o plano?",
+    "grammarFocus": "Combinar programa do fim de semana",
+    "theme": "Tema 16: Planos do fim de semana",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "No café da esquina, você pede o café da manhã com Camille."
+    "arcSummary": "Vocês combinam o que fazer no fim de semana."
   },
   {
-    "id": "fr-a1-033",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Apresentando seu Documento",
-    "grammarFocus": "Artigos Definidos Singulares: le, la, l'",
-    "theme": "Tema 7: Primeiro café da manhã",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No café da esquina, você pede o café da manhã com Camille."
-  },
-  {
-    "id": "fr-a1-034",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Detalhes da Reserva",
-    "grammarFocus": "Vocabulário: Roupas de Cima",
-    "theme": "Tema 7: Primeiro café da manhã",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No café da esquina, você pede o café da manhã com Camille."
-  },
-  {
-    "id": "fr-a1-035",
+    "id": "fr-a1-v5-092",
     "language": "fr",
     "level": "A1",
     "tag": "GRAM",
-    "uiTitle": "Confirmando Identidade",
-    "grammarFocus": "Artigo Definido Plural: les",
-    "theme": "Tema 7: Primeiro café da manhã",
+    "uiTitle": "Je vais visiter",
+    "grammarFocus": "Futur proche: aller + infinitivo (afirmativo e negativo)",
+    "theme": "Tema 16: Planos do fim de semana",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "No café da esquina, você pede o café da manhã com Camille."
+    "arcSummary": "Vocês combinam o que fazer no fim de semana."
   },
   {
-    "id": "fr-a1-036",
+    "id": "fr-a1-v5-093",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VERB",
+    "uiTitle": "Sortir, partir, dormir",
+    "grammarFocus": "Sortir, partir e dormir no presente",
+    "theme": "Tema 16: Planos do fim de semana",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês combinam o que fazer no fim de semana."
+  },
+  {
+    "id": "fr-a1-v5-094",
     "language": "fr",
     "level": "A1",
     "tag": "VOC",
-    "uiTitle": "Recebendo Orientações",
-    "grammarFocus": "Vocabulário: Roupas de Baixo e Acessórios",
-    "theme": "Tema 7: Primeiro café da manhã",
+    "uiTitle": "Programas na cidade",
+    "grammarFocus": "Vocabulário de lazer: le cinéma, le concert, l'exposition",
+    "theme": "Tema 16: Planos do fim de semana",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "No café da esquina, você pede o café da manhã com Camille."
+    "arcSummary": "Vocês combinam o que fazer no fim de semana."
   },
   {
-    "id": "fr-a1-037",
+    "id": "fr-a1-v5-095",
     "language": "fr",
     "level": "A1",
     "tag": "GRAM",
-    "uiTitle": "A Arte da Boa Vizinhança",
-    "grammarFocus": "Artigos Indefinidos: un, une, des",
-    "theme": "Tema 8: Pedir e pagar no café",
+    "uiTitle": "On y va?",
+    "grammarFocus": "On no lugar de nous no francês falado",
+    "theme": "Tema 16: Planos do fim de semana",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você fecha a conta e entende o ticket."
+    "arcSummary": "Vocês combinam o que fazer no fim de semana."
   },
   {
-    "id": "fr-a1-038",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Pegando a Chave",
-    "grammarFocus": "Vocabulário: Bon",
-    "theme": "Tema 8: Pedir e pagar no café",
-    "topicKey": "bon-bien",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você fecha a conta e entende o ticket."
-  },
-  {
-    "id": "fr-a1-039",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Procurando o Número do Quarto",
-    "grammarFocus": "Concordância dos Adjetivos",
-    "theme": "Tema 8: Pedir e pagar no café",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você fecha a conta e entende o ticket."
-  },
-  {
-    "id": "fr-a1-040",
+    "id": "fr-a1-v5-096",
     "language": "fr",
     "level": "A1",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 37–48",
-    "grammarFocus": "Revisão: lições 37–48",
-    "theme": "Tema 8: Pedir e pagar no café",
+    "uiTitle": "Revisão dos temas 15 e 16",
+    "grammarFocus": "Lições 85–95: ouvir, produzir e falar",
+    "theme": "Tema 16: Planos do fim de semana",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você fecha a conta e entende o ticket."
+    "arcSummary": "Vocês combinam o que fazer no fim de semana."
   },
   {
-    "id": "fr-a1-041",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Conhecendo o Colega de Quarto",
-    "grammarFocus": "Posição dos Adjetivos: A Regra BANGS",
-    "theme": "Tema 8: Pedir e pagar no café",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você fecha a conta e entende o ticket."
-  },
-  {
-    "id": "fr-a1-042",
+    "id": "fr-a1-v5-097",
     "language": "fr",
     "level": "A1",
     "tag": "DIAL",
-    "uiTitle": "Uma Manhã de Sol",
-    "grammarFocus": "Par de Confusão: Bon VS Bien",
-    "theme": "Tema 8: Pedir e pagar no café",
-    "topicKey": "bon-bien",
-    "lessonRole": "contrast",
+    "uiTitle": "Ao telefone",
+    "grammarFocus": "Diálogo ao telefone: Allô? C'est de la part de qui?",
+    "theme": "Tema 17: Telefone e mensagens",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você fecha a conta e entende o ticket."
+    "arcSummary": "Você liga, manda mensagens e conta o que está fazendo."
   },
   {
-    "id": "fr-a1-043",
+    "id": "fr-a1-v5-098",
     "language": "fr",
     "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Passeando pela Calçada",
-    "grammarFocus": "Vocabulário: Muito (Très)",
-    "theme": "Tema 9: Galeries Lafayette — achar o que precisa",
-    "topicKey": "tres-trop",
-    "lessonRole": "introduce",
+    "tag": "GRAM",
+    "uiTitle": "Je suis en train de",
+    "grammarFocus": "Être en train de + infinitivo: ação em andamento",
+    "theme": "Tema 17: Telefone e mensagens",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Vocês entram nas Galeries para achar um presente."
+    "arcSummary": "Você liga, manda mensagens e conta o que está fazendo."
   },
   {
-    "id": "fr-a1-044",
+    "id": "fr-a1-v5-099",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Je viens d'arriver",
+    "grammarFocus": "Passado recente: venir de + infinitivo",
+    "theme": "Tema 17: Telefone e mensagens",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você liga, manda mensagens e conta o que está fazendo."
+  },
+  {
+    "id": "fr-a1-v5-100",
     "language": "fr",
     "level": "A1",
     "tag": "VERB",
-    "uiTitle": "Sentindo o Cheiro de Pão",
-    "grammarFocus": "Conjugação: Aimer",
-    "theme": "Tema 9: Galeries Lafayette — achar o que precisa",
+    "uiTitle": "Dire, lire, écrire",
+    "grammarFocus": "Dire, lire e écrire no presente",
+    "theme": "Tema 17: Telefone e mensagens",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Vocês entram nas Galeries para achar um presente."
+    "arcSummary": "Você liga, manda mensagens e conta o que está fazendo."
   },
   {
-    "id": "fr-a1-045",
+    "id": "fr-a1-v5-101",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Celular e mensagens",
+    "grammarFocus": "Vocabulário de telefone e mensagens",
+    "theme": "Tema 17: Telefone e mensagens",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você liga, manda mensagens e conta o que está fazendo."
+  },
+  {
+    "id": "fr-a1-v5-102",
     "language": "fr",
     "level": "A1",
     "tag": "MISS",
-    "uiTitle": "A Vitrine da Padaria",
-    "grammarFocus": "Prática: Minha vida em casa e no trabalho",
-    "theme": "Tema 9: Galeries Lafayette — achar o que precisa",
+    "uiTitle": "Deixar um recado",
+    "grammarFocus": "Ligar e deixar um recado",
+    "theme": "Tema 17: Telefone e mensagens",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Vocês entram nas Galeries para achar um presente."
+    "arcSummary": "Você liga, manda mensagens e conta o que está fazendo."
   },
   {
-    "id": "fr-a1-046",
+    "id": "fr-a1-v5-103",
     "language": "fr",
     "level": "A1",
     "tag": "DIAL",
-    "uiTitle": "A Escolha Difícil",
-    "grammarFocus": "5 Maneiras de Dizer Oui (Afirmação)",
-    "theme": "Tema 9: Galeries Lafayette — achar o que precisa",
+    "uiTitle": "Não estou bem",
+    "grammarFocus": "Dizer que não se sente bem",
+    "theme": "Tema 18: Corpo e saúde básica",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Vocês entram nas Galeries para achar um presente."
+    "arcSummary": "Você não se sente bem e precisa explicar o que tem."
   },
   {
-    "id": "fr-a1-907",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Um Café ou Café",
-    "grammarFocus": "No café: un café ou du café (partitivos de uso)",
-    "theme": "Tema 9: Galeries Lafayette — achar o que precisa",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês entram nas Galeries para achar um presente."
-  },
-  {
-    "id": "fr-a1-047",
+    "id": "fr-a1-v5-104",
     "language": "fr",
     "level": "A1",
     "tag": "VOC",
-    "uiTitle": "Sentando na Mesa",
-    "grammarFocus": "Vocabulário: Excesso (Trop)",
-    "theme": "Tema 9: Galeries Lafayette — achar o que precisa",
-    "topicKey": "tres-trop",
-    "lessonRole": "introduce",
+    "uiTitle": "O corpo",
+    "grammarFocus": "Vocabulário do corpo humano",
+    "theme": "Tema 18: Corpo e saúde básica",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Vocês entram nas Galeries para achar um presente."
+    "arcSummary": "Você não se sente bem e precisa explicar o que tem."
   },
   {
-    "id": "fr-a1-048",
+    "id": "fr-a1-v5-105",
     "language": "fr",
     "level": "A1",
     "tag": "GRAM",
-    "uiTitle": "Entrando no Bistrôzinho",
-    "grammarFocus": "Par de Confusão: Très VS Trop",
-    "theme": "Tema 10: Provar, tamanho e preço",
-    "topicKey": "tres-trop",
-    "lessonRole": "contrast",
+    "uiTitle": "J'ai mal à la tête",
+    "grammarFocus": "Avoir mal à + contrações: au ventre, à la tête, aux dents",
+    "theme": "Tema 18: Corpo e saúde básica",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Na cabine e no caixa, você negocia tamanho e preço."
+    "arcSummary": "Você não se sente bem e precisa explicar o que tem."
   },
   {
-    "id": "fr-a1-049",
+    "id": "fr-a1-v5-106",
+    "language": "fr",
+    "level": "A1",
+    "tag": "EXPR",
+    "uiTitle": "Au secours!",
+    "grammarFocus": "Frases de emergência: Au secours! Appelez une ambulance!",
+    "theme": "Tema 18: Corpo e saúde básica",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você não se sente bem e precisa explicar o que tem."
+  },
+  {
+    "id": "fr-a1-v5-107",
     "language": "fr",
     "level": "A1",
     "tag": "VERB",
-    "uiTitle": "Lendo as Opções Matinais",
-    "grammarFocus": "Conjugação: Habiter",
-    "theme": "Tema 10: Provar, tamanho e preço",
+    "uiTitle": "Voir e savoir",
+    "grammarFocus": "Voir e savoir no presente",
+    "theme": "Tema 18: Corpo e saúde básica",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Na cabine e no caixa, você negocia tamanho e preço."
+    "arcSummary": "Você não se sente bem e precisa explicar o que tem."
   },
   {
-    "id": "fr-a1-050",
+    "id": "fr-a1-v5-108",
     "language": "fr",
     "level": "A1",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 49–60",
-    "grammarFocus": "Revisão: lições 49–60",
-    "theme": "Tema 10: Provar, tamanho e preço",
+    "uiTitle": "Revisão dos temas 17 e 18",
+    "grammarFocus": "Lições 97–107: ouvir, produzir e falar",
+    "theme": "Tema 18: Corpo e saúde básica",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Na cabine e no caixa, você negocia tamanho e preço."
+    "arcSummary": "Você não se sente bem e precisa explicar o que tem."
   },
   {
-    "id": "fr-a1-051",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "A Bebida Quente e o Suco",
-    "grammarFocus": "Vocabulário: Cuisiner",
-    "theme": "Tema 10: Provar, tamanho e preço",
-    "topicKey": "manger-cuisiner",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na cabine e no caixa, você negocia tamanho e preço."
-  },
-  {
-    "id": "fr-a1-052",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "Começo Forte",
-    "grammarFocus": "Conjugação: Manger",
-    "theme": "Tema 10: Provar, tamanho e preço",
-    "topicKey": "manger-cuisiner",
-    "lessonRole": "practice",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na cabine e no caixa, você negocia tamanho e preço."
-  },
-  {
-    "id": "fr-a1-053",
+    "id": "fr-a1-v5-109",
     "language": "fr",
     "level": "A1",
     "tag": "DIAL",
-    "uiTitle": "A Primeira Mordida",
-    "grammarFocus": "Conjugação: Parler",
-    "theme": "Tema 10: Provar, tamanho e preço",
+    "uiTitle": "Une table pour deux",
+    "grammarFocus": "Diálogo no restaurante: reservar, pedir e pagar",
+    "theme": "Tema 19: No restaurante",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Na cabine e no caixa, você negocia tamanho e preço."
+    "arcSummary": "Vocês jantam num bistrô para comemorar."
   },
   {
-    "id": "fr-a1-054",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Elogiando a Qualidade",
-    "grammarFocus": "Par de Confusão: Manger VS Cuisiner",
-    "theme": "Tema 11: Passeio em família",
-    "topicKey": "manger-cuisiner",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille apresenta a família num passeio pelo parque."
-  },
-  {
-    "id": "fr-a1-055",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "Mais Açúcar",
-    "grammarFocus": "Conjugação: Travailler",
-    "theme": "Tema 11: Passeio em família",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille apresenta a família num passeio pelo parque."
-  },
-  {
-    "id": "fr-a1-056",
+    "id": "fr-a1-v5-110",
     "language": "fr",
     "level": "A1",
     "tag": "GRAM",
-    "uiTitle": "A Conta por Favor",
-    "grammarFocus": "Negação Básica: Ne... pas",
-    "theme": "Tema 11: Passeio em família",
+    "uiTitle": "Tu ou vous?",
+    "grammarFocus": "Tu × vous: quando usar cada um",
+    "theme": "Tema 19: No restaurante",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Camille apresenta a família num passeio pelo parque."
+    "arcSummary": "Vocês jantam num bistrô para comemorar."
   },
   {
-    "id": "fr-a1-057",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "A Grande Vitrine",
-    "grammarFocus": "5 Maneiras de Dizer Non (Negação)",
-    "theme": "Tema 11: Passeio em família",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille apresenta a família num passeio pelo parque."
-  },
-  {
-    "id": "fr-a1-058",
+    "id": "fr-a1-v5-111",
     "language": "fr",
     "level": "A1",
     "tag": "VOC",
-    "uiTitle": "Atravessando as Portas Giratórias",
-    "grammarFocus": "Números de 21 a 50",
-    "theme": "Tema 11: Passeio em família",
+    "uiTitle": "O cardápio",
+    "grammarFocus": "Vocabulário do cardápio: entrée, plat, dessert, cuisson",
+    "theme": "Tema 19: No restaurante",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Camille apresenta a família num passeio pelo parque."
+    "arcSummary": "Vocês jantam num bistrô para comemorar."
   },
   {
-    "id": "fr-a1-059",
+    "id": "fr-a1-v5-112",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VERB",
+    "uiTitle": "Apprendre, comprendre",
+    "grammarFocus": "A família de prendre: apprendre, comprendre, surprendre",
+    "theme": "Tema 19: No restaurante",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês jantam num bistrô para comemorar."
+  },
+  {
+    "id": "fr-a1-v5-113",
+    "language": "fr",
+    "level": "A1",
+    "tag": "EXPR",
+    "uiTitle": "C'est délicieux!",
+    "grammarFocus": "Elogiar e reclamar com educação: c'est délicieux, il manque…",
+    "theme": "Tema 19: No restaurante",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês jantam num bistrô para comemorar."
+  },
+  {
+    "id": "fr-a1-v5-114",
+    "language": "fr",
+    "level": "A1",
+    "tag": "MISS",
+    "uiTitle": "Jantar completo",
+    "grammarFocus": "Pedir um jantar completo e pagar a conta",
+    "theme": "Tema 19: No restaurante",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês jantam num bistrô para comemorar."
+  },
+  {
+    "id": "fr-a1-v5-115",
+    "language": "fr",
+    "level": "A1",
+    "tag": "DIAL",
+    "uiTitle": "Um mês em Paris",
+    "grammarFocus": "Contar a nova vida no presente e com o futur proche",
+    "theme": "Tema 20: Fechamento A1: minha vida nova",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Um mês depois, você conta como está a nova vida em Paris."
+  },
+  {
+    "id": "fr-a1-v5-116",
     "language": "fr",
     "level": "A1",
     "tag": "GRAM",
-    "uiTitle": "O Setor de Descontos",
-    "grammarFocus": "Il y a: Expressando Existência",
-    "theme": "Tema 11: Passeio em família",
+    "uiTitle": "En France, au Brésil",
+    "grammarFocus": "Preposições com países e cidades: en, au, aux, à",
+    "theme": "Tema 20: Fechamento A1: minha vida nova",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Camille apresenta a família num passeio pelo parque."
+    "arcSummary": "Um mês depois, você conta como está a nova vida em Paris."
   },
   {
-    "id": "fr-a1-060",
+    "id": "fr-a1-v5-117",
+    "language": "fr",
+    "level": "A1",
+    "tag": "VOC",
+    "uiTitle": "Países e nacionalidades",
+    "grammarFocus": "Vocabulário de países e nacionalidades",
+    "theme": "Tema 20: Fechamento A1: minha vida nova",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Um mês depois, você conta como está a nova vida em Paris."
+  },
+  {
+    "id": "fr-a1-v5-118",
+    "language": "fr",
+    "level": "A1",
+    "tag": "GRAM",
+    "uiTitle": "Moi, toi, lui",
+    "grammarFocus": "Pronomes tônicos: moi, toi, lui, elle, nous, vous, eux, elles",
+    "theme": "Tema 20: Fechamento A1: minha vida nova",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Um mês depois, você conta como está a nova vida em Paris."
+  },
+  {
+    "id": "fr-a1-v5-119",
+    "language": "fr",
+    "level": "A1",
+    "tag": "MISS",
+    "uiTitle": "Apresentação final A1",
+    "grammarFocus": "Apresentar-se, sua rotina e seus planos",
+    "theme": "Tema 20: Fechamento A1: minha vida nova",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Um mês depois, você conta como está a nova vida em Paris."
+  },
+  {
+    "id": "fr-a1-v5-120",
     "language": "fr",
     "level": "A1",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 61–72",
-    "grammarFocus": "Revisão: lições 61–72",
-    "theme": "Tema 12: Possessivos e o que é meu",
+    "uiTitle": "Revisão dos temas 19 e 20",
+    "grammarFocus": "Lições 109–119: ouvir, produzir e falar",
+    "theme": "Tema 20: Fechamento A1: minha vida nova",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Vocês separam pertences e evitam confusão de “meu/seu”."
+    "arcSummary": "Um mês depois, você conta como está a nova vida em Paris."
   },
   {
-    "id": "fr-a1-061",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Buscando as Peças Clássicas",
-    "grammarFocus": "Números de 51 a 100",
-    "theme": "Tema 12: Possessivos e o que é meu",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês separam pertences e evitam confusão de “meu/seu”."
-  },
-  {
-    "id": "fr-a1-062",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Os Provadores",
-    "grammarFocus": "5 Maneiras de Dizer Pardon e Excusez-moi",
-    "theme": "Tema 12: Possessivos e o que é meu",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês separam pertences e evitam confusão de “meu/seu”."
-  },
-  {
-    "id": "fr-a1-063",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Avaliando o Ajuste",
-    "grammarFocus": "Conectores de Tempo: Hoje, amanhã, ontem",
-    "theme": "Tema 12: Possessivos e o que é meu",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês separam pertences e evitam confusão de “meu/seu”."
-  },
-  {
-    "id": "fr-a1-064",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Qual o Tamanho?",
-    "grammarFocus": "Dias da Semana",
-    "theme": "Tema 12: Possessivos e o que é meu",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês separam pertences e evitam confusão de “meu/seu”."
-  },
-  {
-    "id": "fr-a1-065",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Trocando de Manequim",
-    "grammarFocus": "Meses do Ano",
-    "theme": "Tema 12: Possessivos e o que é meu",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês separam pertences e evitam confusão de “meu/seu”."
-  },
-  {
-    "id": "fr-a1-066",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Verificando os Valores",
-    "grammarFocus": "Estações do Ano",
-    "theme": "Tema 13: Pedidos educados",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Situações do dia a dia em que a educação muda o tom."
-  },
-  {
-    "id": "fr-a1-067",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Comparando os Preços",
-    "grammarFocus": "Horas: Pergunta Principal e Horas Cheias",
-    "theme": "Tema 13: Pedidos educados",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Situações do dia a dia em que a educação muda o tom."
-  },
-  {
-    "id": "fr-a1-068",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Indo Direto ao Caixa",
-    "grammarFocus": "Horas: Minutos e Frações de Tempo",
-    "theme": "Tema 13: Pedidos educados",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Situações do dia a dia em que a educação muda o tom."
-  },
-  {
-    "id": "fr-a1-069",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "A Arte de Pagar",
-    "grammarFocus": "Preposições: Dans, Sur e Sous",
-    "theme": "Tema 13: Pedidos educados",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Situações do dia a dia em que a educação muda o tom."
-  },
-  {
-    "id": "fr-a1-070",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Missão: pedir um favor",
-    "grammarFocus": "Produção: pedido educado completo",
-    "theme": "Tema 13: Pedidos educados",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Situações do dia a dia em que a educação muda o tom."
-  },
-  {
-    "id": "fr-a1-071",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Missão Cumprida",
-    "grammarFocus": "Preposições: Près de e Loin de",
-    "theme": "Tema 13: Pedidos educados",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Situações do dia a dia em que a educação muda o tom."
-  },
-  {
-    "id": "fr-a1-908",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Ao Lado e na Frente",
-    "grammarFocus": "Preposições de lugar: chez, à côté de, en face de",
-    "theme": "Tema 14: Novos contatos e small talk",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você troca contato e mantém uma conversa leve."
-  },
-  {
-    "id": "fr-a1-909",
-    "language": "fr",
-    "level": "A1",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 73–84",
-    "grammarFocus": "Revisão: lições 73–84",
-    "theme": "Tema 14: Novos contatos e small talk",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você troca contato e mantém uma conversa leve."
-  },
-  {
-    "id": "fr-a1-072",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Analisando o Mapa da Cidade",
-    "grammarFocus": "Par de Confusão: Près de VS Proche de",
-    "theme": "Tema 14: Novos contatos e small talk",
-    "topicKey": "pres-de-vs-proche-de",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você troca contato e mantém uma conversa leve."
-  },
-  {
-    "id": "fr-a1-073",
-    "language": "fr",
-    "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "Onde Estamos?",
-    "grammarFocus": "Prática: Localizando-se no espaço",
-    "theme": "Tema 14: Novos contatos e small talk",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você troca contato e mantém uma conversa leve."
-  },
-  {
-    "id": "fr-a1-074",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Marcando no Relógio",
-    "grammarFocus": "Família Imediata",
-    "theme": "Tema 14: Novos contatos e small talk",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você troca contato e mantém uma conversa leve."
-  },
-  {
-    "id": "fr-a1-075",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "Calculando a Distância",
-    "grammarFocus": "Conjugação: Venir",
-    "theme": "Tema 14: Novos contatos e small talk",
-    "topicKey": "conj-venir",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você troca contato e mantém uma conversa leve."
-  },
-  {
-    "id": "fr-a1-076",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Pelas Calçadas Antigas",
-    "grammarFocus": "Par de Confusão: Dans VS En",
-    "theme": "Tema 15: Emergência pequena",
-    "topicKey": "dans-vs-en",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você perde algo ou atrasa — e precisa resolver na hora."
-  },
-  {
-    "id": "fr-a1-077",
-    "language": "fr",
-    "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "Qual é a Direção?",
-    "grammarFocus": "Prática: Minha árvore genealógica",
-    "theme": "Tema 15: Emergência pequena",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você perde algo ou atrasa — e precisa resolver na hora."
-  },
-  {
-    "id": "fr-a1-078",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Andando em Círculos",
-    "grammarFocus": "Parentes e Família Estendida",
-    "theme": "Tema 15: Emergência pequena",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você perde algo ou atrasa — e precisa resolver na hora."
-  },
-  {
-    "id": "fr-a1-079",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "Paragem para um Respiro",
-    "grammarFocus": "Passado Recente: Venir de",
-    "theme": "Tema 15: Emergência pequena",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você perde algo ou atrasa — e precisa resolver na hora."
-  },
-  {
-    "id": "fr-a1-080",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Missão: reportar a perda",
-    "grammarFocus": "Produção: explicar o problema",
-    "theme": "Tema 15: Emergência pequena",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você perde algo ou atrasa — e precisa resolver na hora."
-  },
-  {
-    "id": "fr-a1-081",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Mais Perto do Alvo",
-    "grammarFocus": "Frutas e Vegetais",
-    "theme": "Tema 15: Emergência pequena",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você perde algo ou atrasa — e precisa resolver na hora."
-  },
-  {
-    "id": "fr-a1-910",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "O Meu, a Minha",
-    "grammarFocus": "Possessivos da primeira pessoa: mon, ma, mes",
-    "theme": "Tema 16: Pedir ajuda e resolver",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Do balcão de informações à solução final."
-  },
-  {
-    "id": "fr-a1-911",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Este e Esta",
-    "grammarFocus": "Demonstrativos: ce, cet, cette, ces",
-    "theme": "Tema 16: Pedir ajuda e resolver",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Do balcão de informações à solução final."
-  },
-  {
-    "id": "fr-a1-082",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Observando as Visitas",
-    "grammarFocus": "Posse Singular: Ton, Ta, Tes",
-    "theme": "Tema 16: Pedir ajuda e resolver",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Do balcão de informações à solução final."
-  },
-  {
-    "id": "fr-a1-083",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "A Luz do Fim de Tarde",
-    "grammarFocus": "Posse Singular: Son, Sa, Ses",
-    "theme": "Tema 16: Pedir ajuda e resolver",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Do balcão de informações à solução final."
-  },
-  {
-    "id": "fr-a1-084",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Nas Praças de Paris",
-    "grammarFocus": "Posse Plural: Notre e Nos",
-    "theme": "Tema 16: Pedir ajuda e resolver",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Do balcão de informações à solução final."
-  },
-  {
-    "id": "fr-a1-085",
-    "language": "fr",
-    "level": "A1",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 85–96",
-    "grammarFocus": "Revisão: lições 85–96",
-    "theme": "Tema 16: Pedir ajuda e resolver",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Do balcão de informações à solução final."
-  },
-  {
-    "id": "fr-a1-086",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Próximo Ponto",
-    "grammarFocus": "Posse Plural: Leur e Leurs",
-    "theme": "Tema 17: Minha casa — cômodos",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille te mostra o apartamento e cada cômodo."
-  },
-  {
-    "id": "fr-a1-087",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Uma Pausa no Parque",
-    "grammarFocus": "5 Frases para Pedidos em Lojas",
-    "theme": "Tema 17: Minha casa — cômodos",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille te mostra o apartamento e cada cômodo."
-  },
-  {
-    "id": "fr-a1-088",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Sentando no Banco",
-    "grammarFocus": "Vocabulário: Ici e Là",
-    "theme": "Tema 17: Minha casa — cômodos",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille te mostra o apartamento e cada cômodo."
-  },
-  {
-    "id": "fr-a1-089",
-    "language": "fr",
-    "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "Mostrando Fotos no Celular",
-    "grammarFocus": "Vocabulário: Là-bas",
-    "theme": "Tema 17: Minha casa — cômodos",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille te mostra o apartamento e cada cômodo."
-  },
-  {
-    "id": "fr-a1-090",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Missão: descrever o apê",
-    "grammarFocus": "Produção: descrever sua casa",
-    "theme": "Tema 17: Minha casa — cômodos",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille te mostra o apartamento e cada cômodo."
-  },
-  {
-    "id": "fr-a1-091",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "De Onde Você Vem?",
-    "grammarFocus": "Conjugação: Jouer",
-    "theme": "Tema 17: Minha casa — cômodos",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille te mostra o apartamento e cada cômodo."
-  },
-  {
-    "id": "fr-a1-092",
-    "language": "fr",
-    "level": "A1",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 97–108",
-    "grammarFocus": "Revisão: lições 97–108",
-    "theme": "Tema 18: Rotina da manhã",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês comparam a rotina matinal — horários e hábitos."
-  },
-  {
-    "id": "fr-a1-093",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "As Histórias dos Pais",
-    "grammarFocus": "Par de Confusão: Tu VS Vous",
-    "theme": "Tema 18: Rotina da manhã",
-    "topicKey": "tu-vs-vous",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês comparam a rotina matinal — horários e hábitos."
-  },
-  {
-    "id": "fr-a1-094",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "Fatos da Juventude",
-    "grammarFocus": "Conjugação: Penser",
-    "theme": "Tema 18: Rotina da manhã",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês comparam a rotina matinal — horários e hábitos."
-  },
-  {
-    "id": "fr-a1-095",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Curiosidade Mútua",
-    "grammarFocus": "5 Frases de Recepção e Boas-Vindas",
-    "theme": "Tema 18: Rotina da manhã",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês comparam a rotina matinal — horários e hábitos."
-  },
-  {
-    "id": "fr-a1-096",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "Perguntas Educadas",
-    "grammarFocus": "Par de Confusão: On VS Nous",
-    "theme": "Tema 18: Rotina da manhã",
-    "topicKey": "on-vs-nous",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês comparam a rotina matinal — horários e hábitos."
-  },
-  {
-    "id": "fr-a1-097",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Sorrisos",
-    "grammarFocus": "5 Frases de Gentileza e Agradecimento",
-    "theme": "Tema 18: Rotina da manhã",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês comparam a rotina matinal — horários e hábitos."
-  },
-  {
-    "id": "fr-a1-098",
-    "language": "fr",
-    "level": "A1",
-    "tag": "GRAM",
-    "uiTitle": "O Tempo Passa Rápido",
-    "grammarFocus": "Par de Confusão: Tard VS En retard",
-    "theme": "Tema 19: Mercado e lista",
-    "topicKey": "tard-vs-en-retard",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No marché, vocês montam a lista e perguntam preços."
-  },
-  {
-    "id": "fr-a1-099",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Trocando Contatos",
-    "grammarFocus": "5 Maneiras de Dizer Je ne sais pas",
-    "theme": "Tema 19: Mercado e lista",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No marché, vocês montam a lista e perguntam preços."
-  },
-  {
-    "id": "fr-a1-100",
-    "language": "fr",
-    "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "Na banca de queijos",
-    "grammarFocus": "Diálogo no mercado",
-    "theme": "Tema 19: Mercado e lista",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No marché, vocês montam a lista e perguntam preços."
-  },
-  {
-    "id": "fr-a1-101",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Laços Formados",
-    "grammarFocus": "5 Maneiras de Dizer Félicitations",
-    "theme": "Tema 19: Mercado e lista",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No marché, vocês montam a lista e perguntam preços."
-  },
-  {
-    "id": "fr-a1-102",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Um Mal Estar Súbito",
-    "grammarFocus": "Vocabulário: Corpo Humano Essencial",
-    "theme": "Tema 19: Mercado e lista",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No marché, vocês montam a lista e perguntam preços."
-  },
-  {
-    "id": "fr-a1-103",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Chamando por Ajuda",
-    "grammarFocus": "5 Frases de Emergência: Au secours!",
-    "theme": "Tema 19: Mercado e lista",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "No marché, vocês montam a lista e perguntam preços."
-  },
-  {
-    "id": "fr-a1-104",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "Um Erro de Orientação",
-    "grammarFocus": "Conjugação: Donner",
-    "theme": "Tema 20: Cozinha e preparo simples",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na cozinha, vocês preparam uma refeição simples juntos."
-  },
-  {
-    "id": "fr-a1-105",
-    "language": "fr",
-    "level": "A1",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 109–120",
-    "grammarFocus": "Revisão: lições 109–120",
-    "theme": "Tema 20: Cozinha e preparo simples",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na cozinha, vocês preparam uma refeição simples juntos."
-  },
-  {
-    "id": "fr-a1-106",
-    "language": "fr",
-    "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "O Pedido de Desculpas",
-    "grammarFocus": "Ponte A1 > A2: Preparando o Infinitivo",
-    "theme": "Tema 20: Cozinha e preparo simples",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na cozinha, vocês preparam uma refeição simples juntos."
-  },
-  {
-    "id": "fr-a1-107",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "Retomando o Rumo",
-    "grammarFocus": "Conjugação: Montrer",
-    "theme": "Tema 20: Cozinha e preparo simples",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na cozinha, vocês preparam uma refeição simples juntos."
-  },
-  {
-    "id": "fr-a1-108",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VOC",
-    "uiTitle": "Documentos e Alfândega",
-    "grammarFocus": "Vocabulário: Passaporte, Visto e Aduana",
-    "theme": "Tema 20: Cozinha e preparo simples",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na cozinha, vocês preparam uma refeição simples juntos."
-  },
-  {
-    "id": "fr-a1-109",
-    "language": "fr",
-    "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "Explicando o Mal Entendido",
-    "grammarFocus": "O Grande Evento de Apresentação Final",
-    "theme": "Tema 20: Cozinha e preparo simples",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na cozinha, vocês preparam uma refeição simples juntos."
-  },
-  {
-    "id": "fr-a1-110",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "O que eu já consigo",
-    "grammarFocus": "Can-do A1 em primeira pessoa",
-    "theme": "Tema 21: Fechamento A1 — meu primeiro mês",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você revisita o mês em Paris e conta o que já sabe fazer."
-  },
-  {
-    "id": "fr-a1-111",
-    "language": "fr",
-    "level": "A1",
-    "tag": "MISS",
-    "uiTitle": "Na Farmácia Noturna",
-    "grammarFocus": "5 Frases para Relatar Sintomas Básicos",
-    "theme": "Tema 21: Fechamento A1 — meu primeiro mês",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você revisita o mês em Paris e conta o que já sabe fazer."
-  },
-  {
-    "id": "fr-a1-112",
-    "language": "fr",
-    "level": "A1",
-    "tag": "DIAL",
-    "uiTitle": "Uma Dúvida Persistente",
-    "grammarFocus": "Revisão Geral A1",
-    "theme": "Tema 21: Fechamento A1 — meu primeiro mês",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você revisita o mês em Paris e conta o que já sabe fazer."
-  },
-  {
-    "id": "fr-a1-113",
-    "language": "fr",
-    "level": "A1",
-    "tag": "VERB",
-    "uiTitle": "Solicitação Simples",
-    "grammarFocus": "Conjugação: Payer",
-    "theme": "Tema 21: Fechamento A1 — meu primeiro mês",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você revisita o mês em Paris e conta o que já sabe fazer."
-  },
-  {
-    "id": "fr-a2-114",
+    "id": "fr-a2-v5-121",
     "language": "fr",
     "level": "A2",
     "tag": "DIAL",
-    "uiTitle": "O Despertador Toca",
-    "grammarFocus": "Conjugação: Finir (Grupo -ir)",
-    "theme": "Tema 21: Fechamento A1 — meu primeiro mês",
+    "uiTitle": "O que você fez?",
+    "grammarFocus": "Contar o fim de semana",
+    "theme": "Tema 21: Meu fim de semana",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Você revisita o mês em Paris e conta o que já sabe fazer."
+    "arcSummary": "Na segunda-feira, você conta para Camille o que fez no fim de semana."
   },
   {
-    "id": "fr-a2-115",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "Levantando da Cama",
-    "grammarFocus": "Obrigação Geral: Il faut",
-    "theme": "Tema 21: Fechamento A1 — meu primeiro mês",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você revisita o mês em Paris e conta o que já sabe fazer."
-  },
-  {
-    "id": "fr-a2-116",
-    "language": "fr",
-    "level": "A2",
-    "tag": "MISS",
-    "uiTitle": "A Janela da Manhã",
-    "grammarFocus": "Prática: Na Cozinha e no Supermercado",
-    "theme": "Tema 22: Contando o fim de semana",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Segunda-feira: vocês recontam o weekend."
-  },
-  {
-    "id": "fr-a2-117",
+    "id": "fr-a2-v5-122",
     "language": "fr",
     "level": "A2",
     "tag": "VERB",
-    "uiTitle": "Indo à Luta",
-    "grammarFocus": "Conjugação: Devoir (Dever)",
-    "theme": "Tema 22: Contando o fim de semana",
+    "uiTitle": "J'ai visité",
+    "grammarFocus": "Passé composé com avoir: formação com particípios regulares (-é, -i, -u)",
+    "theme": "Tema 21: Meu fim de semana",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Segunda-feira: vocês recontam o weekend."
+    "arcSummary": "Na segunda-feira, você conta para Camille o que fez no fim de semana."
   },
   {
-    "id": "fr-a2-118",
+    "id": "fr-a2-v5-123",
     "language": "fr",
     "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Preparativos no Banheiro",
-    "grammarFocus": "Conjugação: Choisir",
-    "theme": "Tema 22: Contando o fim de semana",
+    "tag": "VOC",
+    "uiTitle": "Atividades do fim de semana",
+    "grammarFocus": "Vocabulário de lazer e de tarefas de casa",
+    "theme": "Tema 21: Meu fim de semana",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Segunda-feira: vocês recontam o weekend."
+    "arcSummary": "Na segunda-feira, você conta para Camille o que fez no fim de semana."
   },
   {
-    "id": "fr-a2-119",
+    "id": "fr-a2-v5-124",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VERB",
+    "uiTitle": "J'ai fait, j'ai pris",
+    "grammarFocus": "Particípios irregulares: fait, pris, eu, été, vu, bu, dit, mis, lu, écrit",
+    "theme": "Tema 21: Meu fim de semana",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Na segunda-feira, você conta para Camille o que fez no fim de semana."
+  },
+  {
+    "id": "fr-a2-v5-125",
     "language": "fr",
     "level": "A2",
     "tag": "GRAM",
-    "uiTitle": "Organizando as Coisas",
-    "grammarFocus": "Par de Confusão: Devoir VS Falloir",
-    "theme": "Tema 22: Contando o fim de semana",
-    "topicKey": "devoir-vs-falloir",
-    "lessonRole": "contrast",
+    "uiTitle": "Le week-end dernier",
+    "grammarFocus": "Marcadores do passado: hier, la semaine dernière, il y a deux jours",
+    "theme": "Tema 21: Meu fim de semana",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Segunda-feira: vocês recontam o weekend."
+    "arcSummary": "Na segunda-feira, você conta para Camille o que fez no fim de semana."
   },
   {
-    "id": "fr-a2-120",
+    "id": "fr-a2-v5-126",
+    "language": "fr",
+    "level": "A2",
+    "tag": "MISS",
+    "uiTitle": "Contar o fim de semana",
+    "grammarFocus": "Contar cinco coisas que você fez",
+    "theme": "Tema 21: Meu fim de semana",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Na segunda-feira, você conta para Camille o que fez no fim de semana."
+  },
+  {
+    "id": "fr-a2-v5-127",
+    "language": "fr",
+    "level": "A2",
+    "tag": "DIAL",
+    "uiTitle": "Fomos a Lyon",
+    "grammarFocus": "Contar uma viagem",
+    "theme": "Tema 22: Uma viagem passada",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta para Camille a viagem que fez para Lyon."
+  },
+  {
+    "id": "fr-a2-v5-128",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VERB",
+    "uiTitle": "Je suis allé",
+    "grammarFocus": "Passé composé com être: os verbos de movimento (DR MRS VANDERTRAMP)",
+    "theme": "Tema 22: Uma viagem passada",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta para Camille a viagem que fez para Lyon."
+  },
+  {
+    "id": "fr-a2-v5-129",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Elle est partie",
+    "grammarFocus": "Concordância do particípio com être: allé, allée, allés, allées",
+    "theme": "Tema 22: Uma viagem passada",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta para Camille a viagem que fez para Lyon."
+  },
+  {
+    "id": "fr-a2-v5-130",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VERB",
+    "uiTitle": "Avoir ou être?",
+    "grammarFocus": "Avoir × être no passé composé, e os verbos com os dois usos (monter, sortir, passer)",
+    "theme": "Tema 22: Uma viagem passada",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta para Camille a viagem que fez para Lyon."
+  },
+  {
+    "id": "fr-a2-v5-131",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VOC",
+    "uiTitle": "Viagem e hospedagem",
+    "grammarFocus": "Vocabulário de viagem: le séjour, la gare, l'auberge, visiter",
+    "theme": "Tema 22: Uma viagem passada",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta para Camille a viagem que fez para Lyon."
+  },
+  {
+    "id": "fr-a2-v5-132",
     "language": "fr",
     "level": "A2",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 121–132",
-    "grammarFocus": "Revisão: lições 121–132",
-    "theme": "Tema 22: Contando o fim de semana",
+    "uiTitle": "Revisão dos temas 21 e 22",
+    "grammarFocus": "Lições 121–131: ouvir, produzir e falar",
+    "theme": "Tema 22: Uma viagem passada",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Segunda-feira: vocês recontam o weekend."
+    "arcSummary": "Você conta para Camille a viagem que fez para Lyon."
   },
   {
-    "id": "fr-a2-121",
+    "id": "fr-a2-v5-133",
+    "language": "fr",
+    "level": "A2",
+    "tag": "DIAL",
+    "uiTitle": "Você não vai acreditar",
+    "grammarFocus": "Contar um acontecimento",
+    "theme": "Tema 23: Contar o que aconteceu",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Um dia cheio de imprevistos vira uma boa história."
+  },
+  {
+    "id": "fr-a2-v5-134",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Je n'ai pas vu",
+    "grammarFocus": "Negação e perguntas no passé composé (ne… pas, est-ce que, inversão)",
+    "theme": "Tema 23: Contar o que aconteceu",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Um dia cheio de imprevistos vira uma boa história."
+  },
+  {
+    "id": "fr-a2-v5-135",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VERB",
+    "uiTitle": "Je me suis levé",
+    "grammarFocus": "Verbos pronominais no passé composé",
+    "theme": "Tema 23: Contar o que aconteceu",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Um dia cheio de imprevistos vira uma boa história."
+  },
+  {
+    "id": "fr-a2-v5-136",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "D'abord, puis, après",
+    "grammarFocus": "Conectores de narrativa: d'abord, puis, ensuite, après, finalement",
+    "theme": "Tema 23: Contar o que aconteceu",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Um dia cheio de imprevistos vira uma boa história."
+  },
+  {
+    "id": "fr-a2-v5-137",
     "language": "fr",
     "level": "A2",
     "tag": "PRON",
-    "uiTitle": "O R Francês",
-    "grammarFocus": "O som vibrante do R e a ligação entre palavras",
-    "theme": "Tema 22: Contando o fim de semana",
+    "uiTitle": "Je parle ou j'ai parlé?",
+    "grammarFocus": "Distinguir de ouvido o presente e o passé composé",
+    "theme": "Tema 23: Contar o que aconteceu",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Segunda-feira: vocês recontam o weekend."
+    "arcSummary": "Um dia cheio de imprevistos vira uma boa história."
   },
   {
-    "id": "fr-a2-122",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VERB",
-    "uiTitle": "Passando pela Sala",
-    "grammarFocus": "Conjugação: Réussir",
-    "theme": "Tema 23: Ontem vs hoje",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Contrastando rotina atual e o que aconteceu ontem."
-  },
-  {
-    "id": "fr-a2-123",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Hábitos Intocáveis",
-    "grammarFocus": "Partitivos Singulares: Du e De la",
-    "theme": "Tema 23: Ontem vs hoje",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Contrastando rotina atual e o que aconteceu ontem."
-  },
-  {
-    "id": "fr-a2-124",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VERB",
-    "uiTitle": "Cuidados Matinais",
-    "grammarFocus": "Conjugação: Vendre (Grupo -re)",
-    "theme": "Tema 23: Ontem vs hoje",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Contrastando rotina atual e o que aconteceu ontem."
-  },
-  {
-    "id": "fr-a2-125",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Vestiário e Prontidão",
-    "grammarFocus": "Partitivos Plurais e Negativa (Pas de)",
-    "theme": "Tema 23: Ontem vs hoje",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Contrastando rotina atual e o que aconteceu ontem."
-  },
-  {
-    "id": "fr-a2-126",
+    "id": "fr-a2-v5-138",
     "language": "fr",
     "level": "A2",
     "tag": "MISS",
-    "uiTitle": "A Chave na Porta",
-    "grammarFocus": "Conjugação: Attendre",
-    "theme": "Tema 23: Ontem vs hoje",
+    "uiTitle": "Relatar um imprevisto",
+    "grammarFocus": "Contar algo que deu errado",
+    "theme": "Tema 23: Contar o que aconteceu",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Contrastando rotina atual e o que aconteceu ontem."
+    "arcSummary": "Um dia cheio de imprevistos vira uma boa história."
   },
   {
-    "id": "fr-a2-127",
+    "id": "fr-a2-v5-139",
     "language": "fr",
     "level": "A2",
     "tag": "DIAL",
-    "uiTitle": "Começando a Rotina",
-    "grammarFocus": "O pronome En (Substituição de Coisas)",
-    "theme": "Tema 23: Ontem vs hoje",
+    "uiTitle": "Quando eu era criança",
+    "grammarFocus": "Lembranças de infância",
+    "theme": "Tema 24: Infância e lembranças",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Contrastando rotina atual e o que aconteceu ontem."
+    "arcSummary": "Vocês trocam lembranças de infância no Brasil e na França."
   },
   {
-    "id": "fr-a2-912",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "Já Estou Lá",
-    "grammarFocus": "Pronome y: j'y vais e il y a",
-    "theme": "Tema 24: Comparações no dia a dia",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Comparando bairros, preços e hábitos."
-  },
-  {
-    "id": "fr-a2-128",
+    "id": "fr-a2-v5-140",
     "language": "fr",
     "level": "A2",
     "tag": "VERB",
-    "uiTitle": "Responder no Presente",
-    "grammarFocus": "Conjugação: Répondre",
-    "theme": "Tema 24: Comparações no dia a dia",
-    "topicKey": "conj-repondre",
-    "lessonRole": "introduce",
+    "uiTitle": "Je jouais",
+    "grammarFocus": "Imparfait: formação (radical de nous + -ais, -ait…) e être (j'étais)",
+    "theme": "Tema 24: Infância e lembranças",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Comparando bairros, preços e hábitos."
+    "arcSummary": "Vocês trocam lembranças de infância no Brasil e na França."
   },
   {
-    "id": "fr-a2-129",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "O Tempo Voa",
-    "grammarFocus": "Conjugação: Vouloir (Desejo)",
-    "theme": "Tema 24: Comparações no dia a dia",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Comparando bairros, preços e hábitos."
-  },
-  {
-    "id": "fr-a2-130",
-    "language": "fr",
-    "level": "A2",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 133–144",
-    "grammarFocus": "Revisão: lições 133–144",
-    "theme": "Tema 24: Comparações no dia a dia",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Comparando bairros, preços e hábitos."
-  },
-  {
-    "id": "fr-a2-131",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VERB",
-    "uiTitle": "A Necessidade Bate",
-    "grammarFocus": "Verbos Reflexivos: Rotina Diária",
-    "theme": "Tema 24: Comparações no dia a dia",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Comparando bairros, preços e hábitos."
-  },
-  {
-    "id": "fr-a2-132",
-    "language": "fr",
-    "level": "A2",
-    "tag": "MISS",
-    "uiTitle": "Buscando Nutrientes",
-    "grammarFocus": "Prática: Narrando a história de um objeto",
-    "theme": "Tema 24: Comparações no dia a dia",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Comparando bairros, preços e hábitos."
-  },
-  {
-    "id": "fr-a2-133",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VERB",
-    "uiTitle": "O Corredor de Frescos",
-    "grammarFocus": "Verbos Reflexivos: Higiene Pessoal",
-    "theme": "Tema 25: Pares que confundem",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille corrige confusões clássicas de brasileiros."
-  },
-  {
-    "id": "fr-a2-134",
+    "id": "fr-a2-v5-141",
     "language": "fr",
     "level": "A2",
     "tag": "GRAM",
-    "uiTitle": "Pesando as Porções",
-    "grammarFocus": "Pronomes Tônicos: Moi, toi, lui, etc.",
-    "theme": "Tema 25: Pares que confundem",
+    "uiTitle": "Chaque été",
+    "grammarFocus": "Imparfait para hábitos e descrições no passado: chaque été, d'habitude",
+    "theme": "Tema 24: Infância e lembranças",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Camille corrige confusões clássicas de brasileiros."
+    "arcSummary": "Vocês trocam lembranças de infância no Brasil e na França."
   },
   {
-    "id": "fr-a2-913",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "É Isso ou Ele É",
-    "grammarFocus": "C'est versus il est no uso do dia a dia",
-    "theme": "Tema 25: Pares que confundem",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille corrige confusões clássicas de brasileiros."
-  },
-  {
-    "id": "fr-a2-135",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "Lendo Rótulos",
-    "grammarFocus": "COD: O pronome Le (Objeto Direto)",
-    "theme": "Tema 25: Pares que confundem",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille corrige confusões clássicas de brasileiros."
-  },
-  {
-    "id": "fr-a2-136",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Buscando Medidas",
-    "grammarFocus": "COD: Os pronomes La e Les",
-    "theme": "Tema 25: Pares que confundem",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille corrige confusões clássicas de brasileiros."
-  },
-  {
-    "id": "fr-a2-137",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "Estoque Semanal",
-    "grammarFocus": "COI: O pronome Lui (Objeto Indireto)",
-    "theme": "Tema 25: Pares que confundem",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Camille corrige confusões clássicas de brasileiros."
-  },
-  {
-    "id": "fr-a2-138",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "A Passagem do Caixa",
-    "grammarFocus": "COI: O pronome Leur (Objeto Indireto Plural)",
-    "theme": "Tema 26: Correio, encomendas e horários",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você resolve uma encomenda e entende horários de funcionamento."
-  },
-  {
-    "id": "fr-a2-139",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Sacos Cheios",
-    "grammarFocus": "Comparativo de Superioridade e Inferioridade",
-    "theme": "Tema 26: Correio, encomendas e horários",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você resolve uma encomenda e entende horários de funcionamento."
-  },
-  {
-    "id": "fr-a2-140",
-    "language": "fr",
-    "level": "A2",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 145–156",
-    "grammarFocus": "Revisão: lições 145–156",
-    "theme": "Tema 26: Correio, encomendas e horários",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você resolve uma encomenda e entende horários de funcionamento."
-  },
-  {
-    "id": "fr-a2-141",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Guardando na Dispensa",
-    "grammarFocus": "Superlativo: O mais e o menos",
-    "theme": "Tema 26: Correio, encomendas e horários",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você resolve uma encomenda e entende horários de funcionamento."
-  },
-  {
-    "id": "fr-a2-142",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "A Arte de Escolher",
-    "grammarFocus": "Modo Imperativo: Ordens e Instruções",
-    "theme": "Tema 26: Correio, encomendas e horários",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você resolve uma encomenda e entende horários de funcionamento."
-  },
-  {
-    "id": "fr-a2-143",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Organização",
-    "grammarFocus": "Par de Confusão: Vite VS Rapide",
-    "theme": "Tema 26: Correio, encomendas e horários",
-    "topicKey": "vite-vs-rapide",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você resolve uma encomenda e entende horários de funcionamento."
-  },
-  {
-    "id": "fr-a2-144",
-    "language": "fr",
-    "level": "A2",
-    "tag": "MISS",
-    "uiTitle": "A Pergunta da Segunda",
-    "grammarFocus": "Prática: Criando um ranking de favoritos",
-    "theme": "Tema 27: Escritório e cidade",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Um dia de trabalho remoto misturado com recados na cidade."
-  },
-  {
-    "id": "fr-a2-145",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VERB",
-    "uiTitle": "Rebobinando as Férias",
-    "grammarFocus": "O Auxiliar Avoir no Passado",
-    "theme": "Tema 27: Escritório e cidade",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Um dia de trabalho remoto misturado com recados na cidade."
-  },
-  {
-    "id": "fr-a2-146",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "Sábado à Noite",
-    "grammarFocus": "Par de Confusão: Passé Composé VS Passé Récent",
-    "theme": "Tema 27: Escritório e cidade",
-    "topicKey": "passe-compose-vs-passe-recent",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Um dia de trabalho remoto misturado com recados na cidade."
-  },
-  {
-    "id": "fr-a2-147",
+    "id": "fr-a2-v5-142",
     "language": "fr",
     "level": "A2",
     "tag": "VOC",
-    "uiTitle": "Eventos Recentes",
-    "grammarFocus": "Vocabulário de Tempo: Pendant",
-    "theme": "Tema 27: Escritório e cidade",
+    "uiTitle": "Escola e brincadeiras",
+    "grammarFocus": "Vocabulário de infância: l'école, la récré, le jouet, la maîtresse",
+    "theme": "Tema 24: Infância e lembranças",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Um dia de trabalho remoto misturado com recados na cidade."
+    "arcSummary": "Vocês trocam lembranças de infância no Brasil e na França."
   },
   {
-    "id": "fr-a2-148",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Histórias do Chuveiro",
-    "grammarFocus": "Respondendo com Si a Perguntas Negativas",
-    "theme": "Tema 27: Escritório e cidade",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Um dia de trabalho remoto misturado com recados na cidade."
-  },
-  {
-    "id": "fr-a2-149",
-    "language": "fr",
-    "level": "A2",
-    "tag": "MISS",
-    "uiTitle": "Fatos Divertidos",
-    "grammarFocus": "Prática: Contando o que aconteceu no final de semana",
-    "theme": "Tema 27: Escritório e cidade",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Um dia de trabalho remoto misturado com recados na cidade."
-  },
-  {
-    "id": "fr-a2-150",
-    "language": "fr",
-    "level": "A2",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 157–168",
-    "grammarFocus": "Revisão: lições 157–168",
-    "theme": "Tema 28: Reunião curta / status",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Stand-up de 5 minutos: status, bloqueios, próximos passos."
-  },
-  {
-    "id": "fr-a2-151",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VOC",
-    "uiTitle": "As Risadas Mútuas",
-    "grammarFocus": "Vocabulário de Tempo: Depuis",
-    "theme": "Tema 28: Reunião curta / status",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Stand-up de 5 minutos: status, bloqueios, próximos passos."
-  },
-  {
-    "id": "fr-a2-152",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Reações do Amigo",
-    "grammarFocus": "Par de Confusão: Pendant VS Depuis",
-    "theme": "Tema 28: Reunião curta / status",
-    "topicKey": "pendant-vs-depuis",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Stand-up de 5 minutos: status, bloqueios, próximos passos."
-  },
-  {
-    "id": "fr-a2-153",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VERB",
-    "uiTitle": "Detalhes Escondidos",
-    "grammarFocus": "Particípios Passados Irregulares",
-    "theme": "Tema 28: Reunião curta / status",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Stand-up de 5 minutos: status, bloqueios, próximos passos."
-  },
-  {
-    "id": "fr-a2-154",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "O Clímax do Domingo",
-    "grammarFocus": "Negações: Jamais e Plus",
-    "theme": "Tema 28: Reunião curta / status",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Stand-up de 5 minutos: status, bloqueios, próximos passos."
-  },
-  {
-    "id": "fr-a2-155",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Memória Fresca",
-    "grammarFocus": "O Auxiliar Être no Passado (Vandertramp)",
-    "theme": "Tema 28: Reunião curta / status",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Stand-up de 5 minutos: status, bloqueios, próximos passos."
-  },
-  {
-    "id": "fr-a2-156",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Fatos",
-    "grammarFocus": "Inversão Formal em Perguntas (A2)",
-    "theme": "Tema 29: Saúde — sintomas",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você não está bem e descreve sintomas a Camille."
-  },
-  {
-    "id": "fr-a2-157",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VERB",
-    "uiTitle": "Lembranças",
-    "grammarFocus": "Verbos Reflexivos no passado",
-    "theme": "Tema 29: Saúde — sintomas",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você não está bem e descreve sintomas a Camille."
-  },
-  {
-    "id": "fr-a2-158",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "Fim da História",
-    "grammarFocus": "Negação Restritiva: Ne... que (Somente)",
-    "theme": "Tema 29: Saúde — sintomas",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você não está bem e descreve sintomas a Camille."
-  },
-  {
-    "id": "fr-a2-159",
-    "language": "fr",
-    "level": "A2",
-    "tag": "MISS",
-    "uiTitle": "A Diferença é Clara",
-    "grammarFocus": "Prática: Entrevista de Trajetória Pessoal",
-    "theme": "Tema 29: Saúde — sintomas",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você não está bem e descreve sintomas a Camille."
-  },
-  {
-    "id": "fr-a2-160",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Missão: explicar ao médico",
-    "grammarFocus": "Produção: relato de sintomas",
-    "theme": "Tema 29: Saúde — sintomas",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você não está bem e descreve sintomas a Camille."
-  },
-  {
-    "id": "fr-a2-161",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VOC",
-    "uiTitle": "Não Tão Bom Assim",
-    "grammarFocus": "Vocabulário: Connaître",
-    "theme": "Tema 29: Saúde — sintomas",
-    "topicKey": "savoir-connaitre",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você não está bem e descreve sintomas a Camille."
-  },
-  {
-    "id": "fr-a2-162",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "Avaliando o Custo",
-    "grammarFocus": "Par de Confusão: Savoir VS Connaître",
-    "theme": "Tema 30: Farmácia e posologia",
-    "topicKey": "savoir-connaitre",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na farmácia, você entende a posologia e compra o remédio."
-  },
-  {
-    "id": "fr-a2-163",
-    "language": "fr",
-    "level": "A2",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 169–180",
-    "grammarFocus": "Revisão: lições 169–180",
-    "theme": "Tema 30: Farmácia e posologia",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na farmácia, você entende a posologia e compra o remédio."
-  },
-  {
-    "id": "fr-a2-164",
-    "language": "fr",
-    "level": "A2",
-    "tag": "MISS",
-    "uiTitle": "O Crítico de Plantão",
-    "grammarFocus": "Vocabulário: Apporter e Emporter",
-    "theme": "Tema 30: Farmácia e posologia",
-    "topicKey": "apporter-emporter",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na farmácia, você entende a posologia e compra o remédio."
-  },
-  {
-    "id": "fr-a2-165",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "O Degrau Acima",
-    "grammarFocus": "Par de Confusão: Apporter VS Emporter",
-    "theme": "Tema 30: Farmácia e posologia",
-    "topicKey": "apporter-emporter",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na farmácia, você entende a posologia e compra o remédio."
-  },
-  {
-    "id": "fr-a2-166",
+    "id": "fr-a2-v5-143",
     "language": "fr",
     "level": "A2",
     "tag": "EXPR",
-    "uiTitle": "Veredito Pessoal",
-    "grammarFocus": "5 Expressões com o verbo Avoir",
-    "theme": "Tema 30: Farmácia e posologia",
+    "uiTitle": "Avant, maintenant",
+    "grammarFocus": "Contraste entre o passado e o presente: avant × maintenant",
+    "theme": "Tema 24: Infância e lembranças",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Na farmácia, você entende a posologia e compra o remédio."
+    "arcSummary": "Vocês trocam lembranças de infância no Brasil e na França."
   },
   {
-    "id": "fr-a2-167",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VOC",
-    "uiTitle": "O Fim do Jogo",
-    "grammarFocus": "Vocabulário: Amener e Emmener",
-    "theme": "Tema 30: Farmácia e posologia",
-    "topicKey": "amener-emmener",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Na farmácia, você entende a posologia e compra o remédio."
-  },
-  {
-    "id": "fr-a2-168",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "Notas do Avaliador",
-    "grammarFocus": "Par de Confusão: Amener VS Emmener",
-    "theme": "Tema 31: Banco e documentos",
-    "topicKey": "amener-emmener",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você leva documentos para resolver algo no banco."
-  },
-  {
-    "id": "fr-a2-169",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VOC",
-    "uiTitle": "Perspectiva",
-    "grammarFocus": "Vocabulário: Rentrer e Revenir",
-    "theme": "Tema 31: Banco e documentos",
-    "topicKey": "rentrer-revenir-retourner",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você leva documentos para resolver algo no banco."
-  },
-  {
-    "id": "fr-a2-170",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Pronomes relativos qui/que",
-    "grammarFocus": "Qui / que em descrições",
-    "theme": "Tema 31: Banco e documentos",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você leva documentos para resolver algo no banco."
-  },
-  {
-    "id": "fr-a2-171",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "Bancando o Juiz",
-    "grammarFocus": "Par de Confusão: Rentrer VS Revenir VS Retourner",
-    "theme": "Tema 31: Banco e documentos",
-    "topicKey": "rentrer-revenir-retourner",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você leva documentos para resolver algo no banco."
-  },
-  {
-    "id": "fr-a2-172",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Fechamento",
-    "grammarFocus": "Par de Confusão: Entendre VS Écouter",
-    "theme": "Tema 31: Banco e documentos",
-    "topicKey": "entendre-vs-ecouter",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você leva documentos para resolver algo no banco."
-  },
-  {
-    "id": "fr-a2-173",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "Tudo Certo",
-    "grammarFocus": "Par de Confusão: Voir VS Regarder",
-    "theme": "Tema 31: Banco e documentos",
-    "topicKey": "voir-vs-regarder",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você leva documentos para resolver algo no banco."
-  },
-  {
-    "id": "fr-a2-174",
+    "id": "fr-a2-v5-144",
     "language": "fr",
     "level": "A2",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 181–192",
-    "grammarFocus": "Revisão: lições 181–192",
-    "theme": "Tema 32: Abrir conta / reclamar cobrança",
+    "uiTitle": "Revisão dos temas 23 e 24",
+    "grammarFocus": "Lições 133–143: ouvir, produzir e falar",
+    "theme": "Tema 24: Infância e lembranças",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Abrir conta ou contestar uma cobrança indevida."
+    "arcSummary": "Vocês trocam lembranças de infância no Brasil e na França."
   },
   {
-    "id": "fr-a2-915",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VOC",
-    "uiTitle": "Que Tempo Faz",
-    "grammarFocus": "Clima: quel temps fait-il e o vocabulário do tempo",
-    "theme": "Tema 32: Abrir conta / reclamar cobrança",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Abrir conta ou contestar uma cobrança indevida."
-  },
-  {
-    "id": "fr-a2-175",
+    "id": "fr-a2-v5-145",
     "language": "fr",
     "level": "A2",
     "tag": "DIAL",
-    "uiTitle": "Dizendo que Está Cansado",
-    "grammarFocus": "5 maneiras de dizer que está cansado",
-    "theme": "Tema 32: Abrir conta / reclamar cobrança",
+    "uiTitle": "Il faisait nuit quand…",
+    "grammarFocus": "Contar uma história com cenário e acontecimentos",
+    "theme": "Tema 25: Uma história completa",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Abrir conta ou contestar uma cobrança indevida."
+    "arcSummary": "Você aprende a contar uma história com cenário e ação."
   },
   {
-    "id": "fr-a2-176",
+    "id": "fr-a2-v5-146",
     "language": "fr",
     "level": "A2",
     "tag": "GRAM",
-    "uiTitle": "Dor ou Dificuldade",
-    "grammarFocus": "Par de confusão: sentir dor VS ter dificuldade",
-    "theme": "Tema 32: Abrir conta / reclamar cobrança",
-    "topicKey": "avoir-mal",
-    "lessonRole": "contrast",
+    "uiTitle": "Imparfait ou passé composé?",
+    "grammarFocus": "Imparfait (cenário, descrição) × passé composé (ação, evento)",
+    "theme": "Tema 25: Uma história completa",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Abrir conta ou contestar uma cobrança indevida."
+    "arcSummary": "Você aprende a contar uma história com cenário e ação."
   },
   {
-    "id": "fr-a2-914",
+    "id": "fr-a2-v5-147",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Soudain, pendant que",
+    "grammarFocus": "Gatilhos de cada tempo: pendant que, quand, tout à coup, soudain",
+    "theme": "Tema 25: Uma história completa",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você aprende a contar uma história com cenário e ação."
+  },
+  {
+    "id": "fr-a2-v5-148",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VOC",
+    "uiTitle": "Sentimentos",
+    "grammarFocus": "Vocabulário de emoções: content, déçu, surpris, inquiet",
+    "theme": "Tema 25: Uma história completa",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você aprende a contar uma história com cenário e ação."
+  },
+  {
+    "id": "fr-a2-v5-149",
+    "language": "fr",
+    "level": "A2",
+    "tag": "CULT",
+    "uiTitle": "Uma lenda francesa",
+    "grammarFocus": "Uma lenda narrada no passado",
+    "theme": "Tema 25: Uma história completa",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você aprende a contar uma história com cenário e ação."
+  },
+  {
+    "id": "fr-a2-v5-150",
+    "language": "fr",
+    "level": "A2",
+    "tag": "MISS",
+    "uiTitle": "Contar uma história",
+    "grammarFocus": "Narrar um episódio com cenário e acontecimentos",
+    "theme": "Tema 25: Uma história completa",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você aprende a contar uma história com cenário e ação."
+  },
+  {
+    "id": "fr-a2-v5-151",
+    "language": "fr",
+    "level": "A2",
+    "tag": "DIAL",
+    "uiTitle": "Qual é melhor?",
+    "grammarFocus": "Comparar produtos numa loja online",
+    "theme": "Tema 26: Comparar e escolher",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês comparam produtos para comprar pela internet."
+  },
+  {
+    "id": "fr-a2-v5-152",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Plus cher que",
+    "grammarFocus": "Comparativo: plus… que, moins… que, aussi… que",
+    "theme": "Tema 26: Comparar e escolher",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês comparam produtos para comprar pela internet."
+  },
+  {
+    "id": "fr-a2-v5-153",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Le plus cher",
+    "grammarFocus": "Superlativo: le plus, le moins",
+    "theme": "Tema 26: Comparar e escolher",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês comparam produtos para comprar pela internet."
+  },
+  {
+    "id": "fr-a2-v5-154",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Meilleur ou mieux?",
+    "grammarFocus": "Bon, meilleur × bien, mieux",
+    "theme": "Tema 26: Comparar e escolher",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês comparam produtos para comprar pela internet."
+  },
+  {
+    "id": "fr-a2-v5-155",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VOC",
+    "uiTitle": "Compras online",
+    "grammarFocus": "Vocabulário de compras online: la livraison, le panier, le retour",
+    "theme": "Tema 26: Comparar e escolher",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês comparam produtos para comprar pela internet."
+  },
+  {
+    "id": "fr-a2-v5-156",
+    "language": "fr",
+    "level": "A2",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 25 e 26",
+    "grammarFocus": "Lições 145–155: ouvir, produzir e falar",
+    "theme": "Tema 26: Comparar e escolher",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês comparam produtos para comprar pela internet."
+  },
+  {
+    "id": "fr-a2-v5-157",
+    "language": "fr",
+    "level": "A2",
+    "tag": "DIAL",
+    "uiTitle": "O dia da mudança",
+    "grammarFocus": "Organizar uma mudança",
+    "theme": "Tema 27: Mudança de casa",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você se muda para um apartamento maior em outro bairro."
+  },
+  {
+    "id": "fr-a2-v5-158",
     "language": "fr",
     "level": "A2",
     "tag": "VERB",
-    "uiTitle": "Eu Peço",
-    "grammarFocus": "Prendre para pedir: je prends no restaurante",
-    "theme": "Tema 32: Abrir conta / reclamar cobrança",
+    "uiTitle": "Finir, choisir",
+    "grammarFocus": "Verbos em -ir do 2º grupo: finir, choisir, réussir",
+    "theme": "Tema 27: Mudança de casa",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Abrir conta ou contestar uma cobrança indevida."
+    "arcSummary": "Você se muda para um apartamento maior em outro bairro."
   },
   {
-    "id": "fr-a2-177",
+    "id": "fr-a2-v5-159",
     "language": "fr",
     "level": "A2",
-    "tag": "MISS",
-    "uiTitle": "Reserva no Restaurante",
-    "grammarFocus": "No restaurante: reservas e pedidos",
-    "theme": "Tema 32: Abrir conta / reclamar cobrança",
+    "tag": "VERB",
+    "uiTitle": "Vendre, attendre",
+    "grammarFocus": "Verbos em -re: vendre, attendre, répondre, perdre",
+    "theme": "Tema 27: Mudança de casa",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Abrir conta ou contestar uma cobrança indevida."
+    "arcSummary": "Você se muda para um apartamento maior em outro bairro."
   },
   {
-    "id": "fr-a2-178",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Pedindo Desculpas",
-    "grammarFocus": "5 maneiras de se desculpar",
-    "theme": "Tema 33: Infância — lugares e brincadeiras",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês relembram onde brincavam e o que faziam."
-  },
-  {
-    "id": "fr-a2-179",
+    "id": "fr-a2-v5-160",
     "language": "fr",
     "level": "A2",
     "tag": "VOC",
-    "uiTitle": "Números Ordinais",
-    "grammarFocus": "Números ordinais e rankings",
-    "theme": "Tema 33: Infância — lugares e brincadeiras",
+    "uiTitle": "Mudança e bairro",
+    "grammarFocus": "Vocabulário: déménager, le carton, le voisin, le quartier",
+    "theme": "Tema 27: Mudança de casa",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Vocês relembram onde brincavam e o que faziam."
+    "arcSummary": "Você se muda para um apartamento maior em outro bairro."
   },
   {
-    "id": "fr-a2-180",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Contar uma cena",
-    "grammarFocus": "Diálogo nostálgico",
-    "theme": "Tema 33: Infância — lugares e brincadeiras",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês relembram onde brincavam e o que faziam."
-  },
-  {
-    "id": "fr-a2-181",
-    "language": "fr",
-    "level": "A2",
-    "tag": "MISS",
-    "uiTitle": "Na Estação e no Aeroporto",
-    "grammarFocus": "Na estação de trem e no aeroporto",
-    "theme": "Tema 33: Infância — lugares e brincadeiras",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês relembram onde brincavam e o que faziam."
-  },
-  {
-    "id": "fr-a2-182",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VOC",
-    "uiTitle": "Comprando o Bilhete",
-    "grammarFocus": "Bilhetes de transporte e troca de linha",
-    "theme": "Tema 33: Infância — lugares e brincadeiras",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês relembram onde brincavam e o que faziam."
-  },
-  {
-    "id": "fr-a2-183",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Expressando Afeto",
-    "grammarFocus": "5 maneiras de expressar sentimentos e afeto",
-    "theme": "Tema 33: Infância — lugares e brincadeiras",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Vocês relembram onde brincavam e o que faziam."
-  },
-  {
-    "id": "fr-a2-184",
-    "language": "fr",
-    "level": "A2",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 193–204",
-    "grammarFocus": "Revisão: lições 193–204",
-    "theme": "Tema 34: Infância — escola e hábitos",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Escola, professores e hábitos de criança."
-  },
-  {
-    "id": "fr-a2-185",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VOC",
-    "uiTitle": "Instrumentos Musicais",
-    "grammarFocus": "Vocabulário de instrumentos musicais",
-    "theme": "Tema 34: Infância — escola e hábitos",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Escola, professores e hábitos de criança."
-  },
-  {
-    "id": "fr-a2-186",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Cozinha e Quarto",
-    "grammarFocus": "Vocabulário de casa: cozinha e quarto",
-    "theme": "Tema 34: Infância — escola e hábitos",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Escola, professores e hábitos de criança."
-  },
-  {
-    "id": "fr-a2-187",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VOC",
-    "uiTitle": "Sala e Banheiro",
-    "grammarFocus": "Vocabulário de casa: sala e banheiro",
-    "theme": "Tema 34: Infância — escola e hábitos",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Escola, professores e hábitos de criança."
-  },
-  {
-    "id": "fr-a2-188",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Empregos e Profissões",
-    "grammarFocus": "Vocabulário de empregos e profissões",
-    "theme": "Tema 34: Infância — escola e hábitos",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Escola, professores e hábitos de criança."
-  },
-  {
-    "id": "fr-a2-189",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VOC",
-    "uiTitle": "Saúde e Corpo",
-    "grammarFocus": "Saúde e corpo: dores e mal-estar",
-    "theme": "Tema 34: Infância — escola e hábitos",
-    "topicKey": "avoir-mal",
-    "lessonRole": "reinforce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Escola, professores e hábitos de criança."
-  },
-  {
-    "id": "fr-a2-190",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Abrir a história",
-    "grammarFocus": "Estrutura: cenário (imparfait)",
-    "theme": "Tema 35: Contar uma memória",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma história completa: cenário + evento + desfecho."
-  },
-  {
-    "id": "fr-a2-191",
+    "id": "fr-a2-v5-161",
     "language": "fr",
     "level": "A2",
     "tag": "GRAM",
-    "uiTitle": "O Refúgio do Café",
-    "grammarFocus": "Par de Confusão: Encore VS Toujours",
-    "theme": "Tema 35: Contar uma memória",
-    "topicKey": "encore-vs-toujours",
-    "lessonRole": "contrast",
+    "uiTitle": "Tout, toute, tous",
+    "grammarFocus": "Tout como adjetivo: tout, toute, tous, toutes",
+    "theme": "Tema 27: Mudança de casa",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Uma história completa: cenário + evento + desfecho."
+    "arcSummary": "Você se muda para um apartamento maior em outro bairro."
   },
   {
-    "id": "fr-a2-192",
+    "id": "fr-a2-v5-162",
+    "language": "fr",
+    "level": "A2",
+    "tag": "MISS",
+    "uiTitle": "Anunciar o apartamento antigo",
+    "grammarFocus": "Descrever e anunciar um apartamento",
+    "theme": "Tema 27: Mudança de casa",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você se muda para um apartamento maior em outro bairro."
+  },
+  {
+    "id": "fr-a2-v5-163",
+    "language": "fr",
+    "level": "A2",
+    "tag": "DIAL",
+    "uiTitle": "Na estação",
+    "grammarFocus": "Comprar a passagem e achar o trem",
+    "theme": "Tema 28: Na estação de trem",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você viaja de trem para o interior da França."
+  },
+  {
+    "id": "fr-a2-v5-164",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Je le prends",
+    "grammarFocus": "Pronomes COD: le, la, l', les",
+    "theme": "Tema 28: Na estação de trem",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você viaja de trem para o interior da França."
+  },
+  {
+    "id": "fr-a2-v5-165",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Je l'ai prise",
+    "grammarFocus": "COD no passé composé: posição e concordância",
+    "theme": "Tema 28: Na estação de trem",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você viaja de trem para o interior da França."
+  },
+  {
+    "id": "fr-a2-v5-166",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VOC",
+    "uiTitle": "Trem e viagem",
+    "grammarFocus": "Vocabulário: le quai, la voie, le retard, l'aller-retour",
+    "theme": "Tema 28: Na estação de trem",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você viaja de trem para o interior da França."
+  },
+  {
+    "id": "fr-a2-v5-167",
     "language": "fr",
     "level": "A2",
     "tag": "PRON",
-    "uiTitle": "As Metas do Dia",
-    "grammarFocus": "Homófonos: Accro/accroc e Amande/amende",
-    "theme": "Tema 35: Contar uma memória",
+    "uiTitle": "Avisos da estação",
+    "grammarFocus": "Compreender avisos e anúncios de estação",
+    "theme": "Tema 28: Na estação de trem",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Uma história completa: cenário + evento + desfecho."
+    "arcSummary": "Você viaja de trem para o interior da França."
   },
   {
-    "id": "fr-a2-193",
+    "id": "fr-a2-v5-168",
+    "language": "fr",
+    "level": "A2",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 27 e 28",
+    "grammarFocus": "Lições 157–167: ouvir, produzir e falar",
+    "theme": "Tema 28: Na estação de trem",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você viaja de trem para o interior da França."
+  },
+  {
+    "id": "fr-a2-v5-169",
     "language": "fr",
     "level": "A2",
     "tag": "DIAL",
-    "uiTitle": "Ligação entre Palavras",
-    "grammarFocus": "Ligação fonética: quando é obrigatória ou proibida",
-    "theme": "Tema 35: Contar uma memória",
+    "uiTitle": "Um presente para Camille",
+    "grammarFocus": "Escolher e dar um presente",
+    "theme": "Tema 29: Presentes e favores",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Uma história completa: cenário + evento + desfecho."
+    "arcSummary": "É aniversário de Camille e você prepara uma surpresa."
   },
   {
-    "id": "fr-a2-194",
-    "language": "fr",
-    "level": "A2",
-    "tag": "MISS",
-    "uiTitle": "A Tarefa Essencial",
-    "grammarFocus": "Farmácia e Emergência Médica",
-    "theme": "Tema 35: Contar uma memória",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma história completa: cenário + evento + desfecho."
-  },
-  {
-    "id": "fr-a2-195",
+    "id": "fr-a2-v5-170",
     "language": "fr",
     "level": "A2",
     "tag": "GRAM",
-    "uiTitle": "Conversa no Corredor",
-    "grammarFocus": "Par de Confusão: Déjà VS Jamais",
-    "theme": "Tema 35: Contar uma memória",
-    "topicKey": "deja-vs-jamais",
-    "lessonRole": "contrast",
+    "uiTitle": "Je lui donne",
+    "grammarFocus": "Pronomes COI: me, te, lui, nous, vous, leur",
+    "theme": "Tema 29: Presentes e favores",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Uma história completa: cenário + evento + desfecho."
+    "arcSummary": "É aniversário de Camille e você prepara uma surpresa."
   },
   {
-    "id": "fr-a2-196",
+    "id": "fr-a2-v5-171",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Le ou lui?",
+    "grammarFocus": "COD × COI e os verbos com à (téléphoner à, parler à, demander à)",
+    "theme": "Tema 29: Presentes e favores",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "É aniversário de Camille e você prepara uma surpresa."
+  },
+  {
+    "id": "fr-a2-v5-172",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VOC",
+    "uiTitle": "Presentes e ocasiões",
+    "grammarFocus": "Vocabulário de presentes e de festas",
+    "theme": "Tema 29: Presentes e favores",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "É aniversário de Camille e você prepara uma surpresa."
+  },
+  {
+    "id": "fr-a2-v5-173",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VERB",
+    "uiTitle": "Offrir, envoyer",
+    "grammarFocus": "Offrir e envoyer no presente e no passé composé",
+    "theme": "Tema 29: Presentes e favores",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "É aniversário de Camille e você prepara uma surpresa."
+  },
+  {
+    "id": "fr-a2-v5-174",
+    "language": "fr",
+    "level": "A2",
+    "tag": "MISS",
+    "uiTitle": "Pedir um favor",
+    "grammarFocus": "Pedir e oferecer favores",
+    "theme": "Tema 29: Presentes e favores",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "É aniversário de Camille e você prepara uma surpresa."
+  },
+  {
+    "id": "fr-a2-v5-175",
+    "language": "fr",
+    "level": "A2",
+    "tag": "DIAL",
+    "uiTitle": "No consultório",
+    "grammarFocus": "Consulta médica",
+    "theme": "Tema 30: Médico e farmácia",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você pega uma gripe e vai ao médico e à farmácia."
+  },
+  {
+    "id": "fr-a2-v5-176",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VERB",
+    "uiTitle": "Devoir",
+    "grammarFocus": "Devoir no presente: obrigação e probabilidade",
+    "theme": "Tema 30: Médico e farmácia",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você pega uma gripe e vai ao médico e à farmácia."
+  },
+  {
+    "id": "fr-a2-v5-177",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Il faut",
+    "grammarFocus": "Il faut + infinitivo e il ne faut pas",
+    "theme": "Tema 30: Médico e farmácia",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você pega uma gripe e vai ao médico e à farmácia."
+  },
+  {
+    "id": "fr-a2-v5-178",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VOC",
+    "uiTitle": "Sintomas e remédios",
+    "grammarFocus": "Vocabulário: la fièvre, la toux, l'ordonnance, le comprimé",
+    "theme": "Tema 30: Médico e farmácia",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você pega uma gripe e vai ao médico e à farmácia."
+  },
+  {
+    "id": "fr-a2-v5-179",
+    "language": "fr",
+    "level": "A2",
+    "tag": "EXPR",
+    "uiTitle": "Il vaut mieux",
+    "grammarFocus": "Dar conselhos: il vaut mieux, tu devrais (como fórmula)",
+    "theme": "Tema 30: Médico e farmácia",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você pega uma gripe e vai ao médico e à farmácia."
+  },
+  {
+    "id": "fr-a2-v5-180",
+    "language": "fr",
+    "level": "A2",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 29 e 30",
+    "grammarFocus": "Lições 169–179: ouvir, produzir e falar",
+    "theme": "Tema 30: Médico e farmácia",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você pega uma gripe e vai ao médico e à farmácia."
+  },
+  {
+    "id": "fr-a2-v5-181",
+    "language": "fr",
+    "level": "A2",
+    "tag": "DIAL",
+    "uiTitle": "Abrir uma conta",
+    "grammarFocus": "Diálogo no banco",
+    "theme": "Tema 31: Banco e correios",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você abre uma conta e manda um pacote para o Brasil."
+  },
+  {
+    "id": "fr-a2-v5-182",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "J'y vais",
+    "grammarFocus": "Pronome y: lugares e complementos com à",
+    "theme": "Tema 31: Banco e correios",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você abre uma conta e manda um pacote para o Brasil."
+  },
+  {
+    "id": "fr-a2-v5-183",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "J'en ai deux",
+    "grammarFocus": "Pronome en: quantidades e complementos com de",
+    "theme": "Tema 31: Banco e correios",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você abre uma conta e manda um pacote para o Brasil."
+  },
+  {
+    "id": "fr-a2-v5-184",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VOC",
+    "uiTitle": "Banco e correios",
+    "grammarFocus": "Vocabulário: le compte, la carte, le virement, le colis",
+    "theme": "Tema 31: Banco e correios",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você abre uma conta e manda um pacote para o Brasil."
+  },
+  {
+    "id": "fr-a2-v5-185",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Y ou en?",
+    "grammarFocus": "Y × en no dia a dia",
+    "theme": "Tema 31: Banco e correios",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você abre uma conta e manda um pacote para o Brasil."
+  },
+  {
+    "id": "fr-a2-v5-186",
+    "language": "fr",
+    "level": "A2",
+    "tag": "MISS",
+    "uiTitle": "Enviar um pacote",
+    "grammarFocus": "Resolver uma tarefa nos correios",
+    "theme": "Tema 31: Banco e correios",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você abre uma conta e manda um pacote para o Brasil."
+  },
+  {
+    "id": "fr-a2-v5-187",
+    "language": "fr",
+    "level": "A2",
+    "tag": "DIAL",
+    "uiTitle": "Você já…?",
+    "grammarFocus": "Experiências de vida",
+    "theme": "Tema 32: Experiências de vida",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês comparam as experiências mais marcantes da vida."
+  },
+  {
+    "id": "fr-a2-v5-188",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Déjà, jamais, pas encore",
+    "grammarFocus": "Advérbios com passé composé: déjà, jamais, pas encore, toujours",
+    "theme": "Tema 32: Experiências de vida",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês comparam as experiências mais marcantes da vida."
+  },
+  {
+    "id": "fr-a2-v5-189",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Ne… rien, ne… personne",
+    "grammarFocus": "Negações: ne… rien, ne… personne, ne… plus, ne… que",
+    "theme": "Tema 32: Experiências de vida",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês comparam as experiências mais marcantes da vida."
+  },
+  {
+    "id": "fr-a2-v5-190",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VOC",
+    "uiTitle": "Aventuras",
+    "grammarFocus": "Vocabulário de experiências e aventuras",
+    "theme": "Tema 32: Experiências de vida",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês comparam as experiências mais marcantes da vida."
+  },
+  {
+    "id": "fr-a2-v5-191",
+    "language": "fr",
+    "level": "A2",
+    "tag": "EXPR",
+    "uiTitle": "Quelqu'un, quelque chose",
+    "grammarFocus": "Indefinidos: quelqu'un, quelque chose, quelque part",
+    "theme": "Tema 32: Experiências de vida",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês comparam as experiências mais marcantes da vida."
+  },
+  {
+    "id": "fr-a2-v5-192",
+    "language": "fr",
+    "level": "A2",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 31 e 32",
+    "grammarFocus": "Lições 181–191: ouvir, produzir e falar",
+    "theme": "Tema 32: Experiências de vida",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês comparam as experiências mais marcantes da vida."
+  },
+  {
+    "id": "fr-a2-v5-193",
+    "language": "fr",
+    "level": "A2",
+    "tag": "DIAL",
+    "uiTitle": "Desde quando?",
+    "grammarFocus": "Contar novidades",
+    "theme": "Tema 33: Notícias da semana",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta as novidades para um amigo que mora longe."
+  },
+  {
+    "id": "fr-a2-v5-194",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Depuis",
+    "grammarFocus": "Depuis + presente: ação que ainda continua",
+    "theme": "Tema 33: Notícias da semana",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta as novidades para um amigo que mora longe."
+  },
+  {
+    "id": "fr-a2-v5-195",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Pendant, il y a",
+    "grammarFocus": "Pendant (duração) e il y a (há tempo atrás)",
+    "theme": "Tema 33: Notícias da semana",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta as novidades para um amigo que mora longe."
+  },
+  {
+    "id": "fr-a2-v5-196",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VOC",
+    "uiTitle": "Notícias do dia a dia",
+    "grammarFocus": "Vocabulário de acontecimentos e notícias do dia a dia",
+    "theme": "Tema 33: Notícias da semana",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta as novidades para um amigo que mora longe."
+  },
+  {
+    "id": "fr-a2-v5-197",
+    "language": "fr",
+    "level": "A2",
+    "tag": "EXPR",
+    "uiTitle": "Depuis ou pendant?",
+    "grammarFocus": "Contraste: depuis × pendant × il y a",
+    "theme": "Tema 33: Notícias da semana",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta as novidades para um amigo que mora longe."
+  },
+  {
+    "id": "fr-a2-v5-198",
+    "language": "fr",
+    "level": "A2",
+    "tag": "MISS",
+    "uiTitle": "Contar as novidades",
+    "grammarFocus": "Atualizar um amigo sobre a sua semana",
+    "theme": "Tema 33: Notícias da semana",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você conta as novidades para um amigo que mora longe."
+  },
+  {
+    "id": "fr-a2-v5-199",
+    "language": "fr",
+    "level": "A2",
+    "tag": "DIAL",
+    "uiTitle": "Reunião de segunda",
+    "grammarFocus": "Planejar a semana no trabalho",
+    "theme": "Tema 34: O escritório",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você organiza a semana de trabalho com a equipe."
+  },
+  {
+    "id": "fr-a2-v5-200",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VERB",
+    "uiTitle": "Je travaillerai",
+    "grammarFocus": "Futur simple: verbos regulares",
+    "theme": "Tema 34: O escritório",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você organiza a semana de trabalho com a equipe."
+  },
+  {
+    "id": "fr-a2-v5-201",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VERB",
+    "uiTitle": "Je serai, j'irai",
+    "grammarFocus": "Futur simple: irregulares (être, avoir, aller, faire, venir, pouvoir, voir)",
+    "theme": "Tema 34: O escritório",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você organiza a semana de trabalho com a equipe."
+  },
+  {
+    "id": "fr-a2-v5-202",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Futur simple ou futur proche?",
+    "grammarFocus": "Futur simple × futur proche",
+    "theme": "Tema 34: O escritório",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você organiza a semana de trabalho com a equipe."
+  },
+  {
+    "id": "fr-a2-v5-203",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VOC",
+    "uiTitle": "O escritório",
+    "grammarFocus": "Vocabulário do escritório e de reuniões",
+    "theme": "Tema 34: O escritório",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você organiza a semana de trabalho com a equipe."
+  },
+  {
+    "id": "fr-a2-v5-204",
+    "language": "fr",
+    "level": "A2",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 33 e 34",
+    "grammarFocus": "Lições 193–203: ouvir, produzir e falar",
+    "theme": "Tema 34: O escritório",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você organiza a semana de trabalho com a equipe."
+  },
+  {
+    "id": "fr-a2-v5-205",
+    "language": "fr",
+    "level": "A2",
+    "tag": "DIAL",
+    "uiTitle": "Meu celular quebrou",
+    "grammarFocus": "Resolver um problema técnico",
+    "theme": "Tema 35: Tecnologia e celular",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Seu celular dá problema e você precisa resolver."
+  },
+  {
+    "id": "fr-a2-v5-206",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Rapidement",
+    "grammarFocus": "Advérbios em -ment",
+    "theme": "Tema 35: Tecnologia e celular",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Seu celular dá problema e você precisa resolver."
+  },
+  {
+    "id": "fr-a2-v5-207",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VERB",
+    "uiTitle": "Savoir ou connaître?",
+    "grammarFocus": "Connaître no presente e o contraste savoir × connaître",
+    "theme": "Tema 35: Tecnologia e celular",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Seu celular dá problema e você precisa resolver."
+  },
+  {
+    "id": "fr-a2-v5-208",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VOC",
+    "uiTitle": "Tecnologia",
+    "grammarFocus": "Vocabulário: le téléchargement, le mot de passe, l'appli",
+    "theme": "Tema 35: Tecnologia e celular",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Seu celular dá problema e você precisa resolver."
+  },
+  {
+    "id": "fr-a2-v5-209",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Ne touche pas!",
+    "grammarFocus": "Imperativo negativo e imperativo dos pronominais (lève-toi, ne te lève pas)",
+    "theme": "Tema 35: Tecnologia e celular",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Seu celular dá problema e você precisa resolver."
+  },
+  {
+    "id": "fr-a2-v5-210",
+    "language": "fr",
+    "level": "A2",
+    "tag": "MISS",
+    "uiTitle": "Ensinar a usar um app",
+    "grammarFocus": "Dar instruções passo a passo",
+    "theme": "Tema 35: Tecnologia e celular",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Seu celular dá problema e você precisa resolver."
+  },
+  {
+    "id": "fr-a2-v5-211",
+    "language": "fr",
+    "level": "A2",
+    "tag": "DIAL",
+    "uiTitle": "Trilha nos Alpes",
+    "grammarFocus": "Um passeio na natureza",
+    "theme": "Tema 36: Natureza e animais",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês fazem uma trilha nos Alpes."
+  },
+  {
+    "id": "fr-a2-v5-212",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Qui e que",
+    "grammarFocus": "Pronomes relativos qui e que",
+    "theme": "Tema 36: Natureza e animais",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês fazem uma trilha nos Alpes."
+  },
+  {
+    "id": "fr-a2-v5-213",
+    "language": "fr",
+    "level": "A2",
+    "tag": "VOC",
+    "uiTitle": "Natureza e animais",
+    "grammarFocus": "Vocabulário de natureza e animais",
+    "theme": "Tema 36: Natureza e animais",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês fazem uma trilha nos Alpes."
+  },
+  {
+    "id": "fr-a2-v5-214",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "C'est ou il est?",
+    "grammarFocus": "C'est × il est",
+    "theme": "Tema 36: Natureza e animais",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Vocês fazem uma trilha nos Alpes."
+  },
+  {
+    "id": "fr-a2-v5-215",
     "language": "fr",
     "level": "A2",
     "tag": "PRON",
-    "uiTitle": "O E-mail Atrasado",
-    "grammarFocus": "Homófonos: Autel/hôtel e Auteur/hauteur",
-    "theme": "Tema 36: Fofoca leve / disseram que",
+    "uiTitle": "Vert, verre, vers",
+    "grammarFocus": "Homófonos: vert, verre, vers, ver",
+    "theme": "Tema 36: Natureza e animais",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Uma fofoca inocente no café — quem disse o quê."
+    "arcSummary": "Vocês fazem uma trilha nos Alpes."
   },
   {
-    "id": "fr-a2-916",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Ligo de Volta",
-    "grammarFocus": "Telefone e mensagem curta: marcar, desmarcar e rappeler",
-    "theme": "Tema 36: Fofoca leve / disseram que",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma fofoca inocente no café — quem disse o quê."
-  },
-  {
-    "id": "fr-a2-197",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "A Reunião do Projeto",
-    "grammarFocus": "Par de Confusão: Tant pis VS Tant mieux",
-    "theme": "Tema 36: Fofoca leve / disseram que",
-    "topicKey": "tant-pis-vs-tant-mieux",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma fofoca inocente no café — quem disse o quê."
-  },
-  {
-    "id": "fr-a2-198",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Responsabilidade Diária",
-    "grammarFocus": "Par de Confusão: Visiter VS Rendre visite à",
-    "theme": "Tema 36: Fofoca leve / disseram que",
-    "topicKey": "visiter-vs-rendre-visite-a",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma fofoca inocente no café — quem disse o quê."
-  },
-  {
-    "id": "fr-a2-199",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "O Ponto Final",
-    "grammarFocus": "Par de Confusão: Leur VS Leurs",
-    "theme": "Tema 36: Fofoca leve / disseram que",
-    "topicKey": "leur-vs-leurs",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma fofoca inocente no café — quem disse o quê."
-  },
-  {
-    "id": "fr-a2-200",
+    "id": "fr-a2-v5-216",
     "language": "fr",
     "level": "A2",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 205–216",
-    "grammarFocus": "Revisão: lições 205–216",
-    "theme": "Tema 36: Fofoca leve / disseram que",
+    "uiTitle": "Revisão dos temas 35 e 36",
+    "grammarFocus": "Lições 205–215: ouvir, produzir e falar",
+    "theme": "Tema 36: Natureza e animais",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Uma fofoca inocente no café — quem disse o quê."
+    "arcSummary": "Vocês fazem uma trilha nos Alpes."
   },
   {
-    "id": "fr-a2-201",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VERB",
-    "uiTitle": "A Dor Oculta",
-    "grammarFocus": "Conjugação: Mettre",
-    "theme": "Tema 37: Discurso indireto no cotidiano",
-    "topicKey": "conj-mettre",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Mensagens, avisos e o que o chefe pediu."
-  },
-  {
-    "id": "fr-a2-202",
+    "id": "fr-a2-v5-217",
     "language": "fr",
     "level": "A2",
     "tag": "DIAL",
-    "uiTitle": "Na Consulta Médica",
-    "grammarFocus": "5 frases para consulta: marcar horário, sintomas e receita",
-    "theme": "Tema 37: Discurso indireto no cotidiano",
+    "uiTitle": "Você vem à festa?",
+    "grammarFocus": "Convidar e responder",
+    "theme": "Tema 37: Festa e convite",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Mensagens, avisos e o que o chefe pediu."
+    "arcSummary": "Você organiza uma festa no seu apartamento novo."
   },
   {
-    "id": "fr-a2-203",
+    "id": "fr-a2-v5-218",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Pourriez-vous…?",
+    "grammarFocus": "Formas de cortesia: je voudrais, j'aimerais, pourriez-vous (como fórmulas fixas)",
+    "theme": "Tema 37: Festa e convite",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você organiza uma festa no seu apartamento novo."
+  },
+  {
+    "id": "fr-a2-v5-219",
     "language": "fr",
     "level": "A2",
     "tag": "VOC",
-    "uiTitle": "Abrir uma Conta",
-    "grammarFocus": "Vocabulário de banco, conta e documentos administrativos",
-    "theme": "Tema 37: Discurso indireto no cotidiano",
+    "uiTitle": "Festas e celebrações",
+    "grammarFocus": "Vocabulário de festas e datas comemorativas",
+    "theme": "Tema 37: Festa e convite",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Mensagens, avisos e o que o chefe pediu."
+    "arcSummary": "Você organiza uma festa no seu apartamento novo."
   },
   {
-    "id": "fr-a2-204",
+    "id": "fr-a2-v5-220",
+    "language": "fr",
+    "level": "A2",
+    "tag": "EXPR",
+    "uiTitle": "Félicitations!",
+    "grammarFocus": "Parabenizar e desejar: félicitations, bon anniversaire, meilleurs vœux",
+    "theme": "Tema 37: Festa e convite",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você organiza uma festa no seu apartamento novo."
+  },
+  {
+    "id": "fr-a2-v5-221",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Essayer de, commencer à",
+    "grammarFocus": "Verbos com preposição + infinitivo: commencer à, essayer de, oublier de",
+    "theme": "Tema 37: Festa e convite",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você organiza uma festa no seu apartamento novo."
+  },
+  {
+    "id": "fr-a2-v5-222",
     "language": "fr",
     "level": "A2",
     "tag": "MISS",
-    "uiTitle": "Um Mal Estar Repentino",
-    "grammarFocus": "Ponte A2 > B1: O tempo das descrições",
-    "theme": "Tema 37: Discurso indireto no cotidiano",
+    "uiTitle": "Organizar a festa",
+    "grammarFocus": "Convidar e organizar uma festa",
+    "theme": "Tema 37: Festa e convite",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Mensagens, avisos e o que o chefe pediu."
+    "arcSummary": "Você organiza uma festa no seu apartamento novo."
   },
   {
-    "id": "fr-a2-205",
+    "id": "fr-a2-v5-223",
     "language": "fr",
     "level": "A2",
-    "tag": "VERB",
-    "uiTitle": "O Remédio na Dose Certa",
-    "grammarFocus": "Prendre um medicamento: dose e horário",
-    "theme": "Tema 37: Discurso indireto no cotidiano",
-    "topicKey": "conj-prendre",
-    "lessonRole": "introduce",
+    "tag": "DIAL",
+    "uiTitle": "Um dia resolvendo tudo",
+    "grammarFocus": "Um dia inteiro resolvendo coisas na cidade",
+    "theme": "Tema 38: Fechamento A2: já me viro na cidade",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Mensagens, avisos e o que o chefe pediu."
+    "arcSummary": "Você passa um dia inteiro resolvendo coisas sozinho em Paris."
   },
   {
-    "id": "fr-a2-206",
+    "id": "fr-a2-v5-224",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Revisão do passado",
+    "grammarFocus": "Passé composé (avoir e être) × imparfait",
+    "theme": "Tema 38: Fechamento A2: já me viro na cidade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você passa um dia inteiro resolvendo coisas sozinho em Paris."
+  },
+  {
+    "id": "fr-a2-v5-225",
+    "language": "fr",
+    "level": "A2",
+    "tag": "GRAM",
+    "uiTitle": "Revisão dos pronomes",
+    "grammarFocus": "COD, COI, y e en",
+    "theme": "Tema 38: Fechamento A2: já me viro na cidade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você passa um dia inteiro resolvendo coisas sozinho em Paris."
+  },
+  {
+    "id": "fr-a2-v5-226",
+    "language": "fr",
+    "level": "A2",
+    "tag": "CULT",
+    "uiTitle": "O que você já consegue fazer",
+    "grammarFocus": "Tudo o que você já consegue fazer em francês no nível A2",
+    "theme": "Tema 38: Fechamento A2: já me viro na cidade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Camille"
+    },
+    "arcSummary": "Você passa um dia inteiro resolvendo coisas sozinho em Paris."
+  },
+  {
+    "id": "fr-a2-v5-227",
     "language": "fr",
     "level": "A2",
     "tag": "MISS",
-    "uiTitle": "Medicamentos Genéricos",
-    "grammarFocus": "Planejando uma viagem inesquecível (Síntese)",
-    "theme": "Tema 37: Discurso indireto no cotidiano",
+    "uiTitle": "Missão final A2",
+    "grammarFocus": "Contar uma experiência e fazer planos",
+    "theme": "Tema 38: Fechamento A2: já me viro na cidade",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Mensagens, avisos e o que o chefe pediu."
+    "arcSummary": "Você passa um dia inteiro resolvendo coisas sozinho em Paris."
   },
   {
-    "id": "fr-a2-207",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VERB",
-    "uiTitle": "O Remédio Necessário",
-    "grammarFocus": "Conjugação: Lire",
-    "theme": "Tema 38: Planos e hipóteses leves",
-    "topicKey": "conj-lire",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Se chover, se der tempo — planos com condição."
-  },
-  {
-    "id": "fr-a2-208",
+    "id": "fr-a2-v5-228",
     "language": "fr",
     "level": "A2",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 217–228",
-    "grammarFocus": "Revisão: lições 217–228",
-    "theme": "Tema 38: Planos e hipóteses leves",
+    "uiTitle": "Revisão dos temas 37 e 38",
+    "grammarFocus": "Lições 217–227: ouvir, produzir e falar",
+    "theme": "Tema 38: Fechamento A2: já me viro na cidade",
     "arcCharacters": {
       "learner": "Lucas",
       "local": "Camille"
     },
-    "arcSummary": "Se chover, se der tempo — planos com condição."
+    "arcSummary": "Você passa um dia inteiro resolvendo coisas sozinho em Paris."
   },
   {
-    "id": "fr-a2-209",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VERB",
-    "uiTitle": "A Cura Gradual",
-    "grammarFocus": "Conjugação: Écrire",
-    "theme": "Tema 38: Planos e hipóteses leves",
-    "topicKey": "conj-ecrire",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Se chover, se der tempo — planos com condição."
-  },
-  {
-    "id": "fr-a2-210",
-    "language": "fr",
-    "level": "A2",
-    "tag": "DIAL",
-    "uiTitle": "Vouloir / pouvoir no conditionnel",
-    "grammarFocus": "Je voudrais / je pourrais",
-    "theme": "Tema 38: Planos e hipóteses leves",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Se chover, se der tempo — planos com condição."
-  },
-  {
-    "id": "fr-a2-211",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "Ação em Andamento",
-    "grammarFocus": "Gerúndio e 'estar fazendo' + infinitivo",
-    "theme": "Tema 38: Planos e hipóteses leves",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Se chover, se der tempo — planos com condição."
-  },
-  {
-    "id": "fr-a2-212",
-    "language": "fr",
-    "level": "A2",
-    "tag": "VERB",
-    "uiTitle": "Recuperação",
-    "grammarFocus": "Conjugação: Croire",
-    "theme": "Tema 38: Planos e hipóteses leves",
-    "topicKey": "conj-croire",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Se chover, se der tempo — planos com condição."
-  },
-  {
-    "id": "fr-a2-213",
-    "language": "fr",
-    "level": "A2",
-    "tag": "GRAM",
-    "uiTitle": "Força Restabelecida",
-    "grammarFocus": "Imparfait: Formação e Quando Usar",
-    "theme": "Tema 39: Fechamento A2 — já me viro na cidade",
-    "topicKey": "imparfait",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você prova que resolve situações reais sozinho."
-  },
-  {
-    "id": "fr-b1-214",
+    "id": "fr-b1-v5-229",
     "language": "fr",
     "level": "B1",
     "tag": "DIAL",
-    "uiTitle": "Brinquedos Antigos",
-    "grammarFocus": "Imparfait para Descrições e Hábitos",
-    "theme": "Tema 39: Fechamento A2 — já me viro na cidade",
-    "topicKey": "imparfait",
-    "lessonRole": "reinforce",
+    "uiTitle": "A entrevista",
+    "grammarFocus": "Entrevista de emprego",
+    "theme": "Tema 39: Entrevista de emprego",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Você prova que resolve situações reais sozinho."
+    "arcSummary": "Você se candidata a uma vaga; Julien, um colega, te ajuda a se preparar."
   },
   {
-    "id": "fr-b1-215",
-    "language": "fr",
-    "level": "B1",
-    "tag": "PRON",
-    "uiTitle": "Entonação e Ritmo",
-    "grammarFocus": "Intonação em Perguntas, Negação e Ênfase",
-    "theme": "Tema 39: Fechamento A2 — já me viro na cidade",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você prova que resolve situações reais sozinho."
-  },
-  {
-    "id": "fr-b1-216",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Aquele Ano Longe",
-    "grammarFocus": "Narrativa: Imparfait VS Passé Composé (Gatilhos)",
-    "theme": "Tema 39: Fechamento A2 — já me viro na cidade",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você prova que resolve situações reais sozinho."
-  },
-  {
-    "id": "fr-b1-217",
+    "id": "fr-b1-v5-230",
     "language": "fr",
     "level": "B1",
     "tag": "VERB",
-    "uiTitle": "No Tempo da Escola",
-    "grammarFocus": "Futur Simple: Conjugação Regular",
-    "theme": "Tema 39: Fechamento A2 — já me viro na cidade",
+    "uiTitle": "Je travaillerais",
+    "grammarFocus": "Conditionnel présent: formação (radical do futuro + terminações do imparfait)",
+    "theme": "Tema 39: Entrevista de emprego",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Você prova que resolve situações reais sozinho."
+    "arcSummary": "Você se candidata a uma vaga; Julien, um colega, te ajuda a se preparar."
   },
   {
-    "id": "fr-b1-218",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "As Regras de Ouro",
-    "grammarFocus": "Narrativa: Imparfait VS Passé Composé (Contextos)",
-    "theme": "Tema 39: Fechamento A2 — já me viro na cidade",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você prova que resolve situações reais sozinho."
-  },
-  {
-    "id": "fr-b1-219",
-    "language": "fr",
-    "level": "B1",
-    "tag": "VERB",
-    "uiTitle": "Como as Coisas Funcionavam",
-    "grammarFocus": "Futur Simple: Conjugação Irregular",
-    "theme": "Tema 40: Entrevista — se apresentar",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você se prepara para uma entrevista de emprego."
-  },
-  {
-    "id": "fr-b1-220",
-    "language": "fr",
-    "level": "B1",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 229–240",
-    "grammarFocus": "Revisão: lições 229–240",
-    "theme": "Tema 40: Entrevista — se apresentar",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você se prepara para uma entrevista de emprego."
-  },
-  {
-    "id": "fr-b1-221",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Cores do Passado",
-    "grammarFocus": "Conditionnel Présent: Conjugação e Uso",
-    "theme": "Tema 40: Entrevista — se apresentar",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você se prepara para uma entrevista de emprego."
-  },
-  {
-    "id": "fr-b1-222",
+    "id": "fr-b1-v5-231",
     "language": "fr",
     "level": "B1",
     "tag": "GRAM",
-    "uiTitle": "Fim de Tarde Imortal",
-    "grammarFocus": "Pronome Relativo: Que (Objeto)",
-    "theme": "Tema 40: Entrevista — se apresentar",
+    "uiTitle": "Usos do conditionnel",
+    "grammarFocus": "Conditionnel: desejo, conselho, pedido educado e informação não confirmada",
+    "theme": "Tema 39: Entrevista de emprego",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Você se prepara para uma entrevista de emprego."
+    "arcSummary": "Você se candidata a uma vaga; Julien, um colega, te ajuda a se preparar."
   },
   {
-    "id": "fr-b1-223",
+    "id": "fr-b1-v5-232",
     "language": "fr",
     "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Um Conto Rápido",
-    "grammarFocus": "Gerúndio: Ações Simultâneas (Tout en + gerúndio)",
-    "theme": "Tema 40: Entrevista — se apresentar",
+    "tag": "VOC",
+    "uiTitle": "Currículo e carreira",
+    "grammarFocus": "Vocabulário: le CV, l'expérience, les compétences, le poste",
+    "theme": "Tema 39: Entrevista de emprego",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Você se prepara para uma entrevista de emprego."
+    "arcSummary": "Você se candidata a uma vaga; Julien, um colega, te ajuda a se preparar."
   },
   {
-    "id": "fr-b1-224",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Saudades Constantes",
-    "grammarFocus": "Pronome Relativo: Où (Lugar/Tempo)",
-    "theme": "Tema 40: Entrevista — se apresentar",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você se prepara para uma entrevista de emprego."
-  },
-  {
-    "id": "fr-b1-225",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Evolução do Ser",
-    "grammarFocus": "Pronome Relativo: Dont (Posse)",
-    "theme": "Tema 41: Contar experiência profissional",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Detalhar projetos, resultados e aprendizados."
-  },
-  {
-    "id": "fr-b1-226",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Lá e Cá",
-    "grammarFocus": "Par de Confusão: Qui VS Que (Relativos)",
-    "theme": "Tema 41: Contar experiência profissional",
-    "topicKey": "qui-vs-que-relativos",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Detalhar projetos, resultados e aprendizados."
-  },
-  {
-    "id": "fr-b1-227",
-    "language": "fr",
-    "level": "B1",
-    "tag": "MISS",
-    "uiTitle": "Visão do Hoje",
-    "grammarFocus": "Par de Confusão: Lequel, Laquelle, Lesquels, Lesquelles",
-    "theme": "Tema 41: Contar experiência profissional",
-    "topicKey": "lequel-laquelle-lesquels-lesquelles",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Detalhar projetos, resultados e aprendizados."
-  },
-  {
-    "id": "fr-b1-228",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Relato Final",
-    "grammarFocus": "Orações Temporais: Quand e Lorsque",
-    "theme": "Tema 41: Contar experiência profissional",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Detalhar projetos, resultados e aprendizados."
-  },
-  {
-    "id": "fr-b1-229",
-    "language": "fr",
-    "level": "B1",
-    "tag": "MISS",
-    "uiTitle": "Passos da Vida",
-    "grammarFocus": "Estruturas Condicionais (1): Si + Presente",
-    "theme": "Tema 41: Contar experiência profissional",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Detalhar projetos, resultados e aprendizados."
-  },
-  {
-    "id": "fr-b1-230",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Tom de entrevista",
-    "grammarFocus": "Cultura: modestie vs mise en avant",
-    "theme": "Tema 41: Contar experiência profissional",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Detalhar projetos, resultados e aprendizados."
-  },
-  {
-    "id": "fr-b1-231",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "O Último Verão de Criança",
-    "grammarFocus": "Estruturas Condicionais (2): Si + Imperfeito",
-    "theme": "Tema 42: Redes sociais e tom",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Posts, stories e o tom certo em cada rede."
-  },
-  {
-    "id": "fr-b1-232",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "A Caixa de Fotografias",
-    "grammarFocus": "Par de Confusão: Quand VS Lorsque",
-    "theme": "Tema 42: Redes sociais e tom",
-    "topicKey": "quand-vs-lorsque",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Posts, stories e o tom certo em cada rede."
-  },
-  {
-    "id": "fr-b1-233",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Crescendo Aos Poucos",
-    "grammarFocus": "Ordem e Posição de Pronomes Duplos",
-    "theme": "Tema 42: Redes sociais e tom",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Posts, stories e o tom certo em cada rede."
-  },
-  {
-    "id": "fr-b1-234",
-    "language": "fr",
-    "level": "B1",
-    "tag": "VERB",
-    "uiTitle": "Na Fila da Boulangerie",
-    "grammarFocus": "Concordância do Particípio Passado (COD e Relativos)",
-    "theme": "Tema 42: Redes sociais e tom",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Posts, stories e o tom certo em cada rede."
-  },
-  {
-    "id": "fr-b1-235",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "O Balcão Começa a Conversar",
-    "grammarFocus": "Voz Passiva: Uso de Par e De",
-    "theme": "Tema 42: Redes sociais e tom",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Posts, stories e o tom certo em cada rede."
-  },
-  {
-    "id": "fr-b1-236",
-    "language": "fr",
-    "level": "B1",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 241–252",
-    "grammarFocus": "Revisão: lições 241–252",
-    "theme": "Tema 42: Redes sociais e tom",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Posts, stories e o tom certo em cada rede."
-  },
-  {
-    "id": "fr-b1-237",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Trocando Recados no Portão",
-    "grammarFocus": "Conjunções: Mais, ou, et, donc, or, ni, car",
-    "theme": "Tema 43: Expressões da internet",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Chunks nativos que aparecem em chat e memes."
-  },
-  {
-    "id": "fr-b1-238",
+    "id": "fr-b1-v5-233",
     "language": "fr",
     "level": "B1",
     "tag": "EXPR",
-    "uiTitle": "A Panela Fervendo",
-    "grammarFocus": "5 Expressões com o verbo Prendre",
-    "theme": "Tema 43: Expressões da internet",
+    "uiTitle": "Je suis capable de",
+    "grammarFocus": "Expressões para entrevista: je suis capable de, j'ai l'habitude de",
+    "theme": "Tema 39: Entrevista de emprego",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Chunks nativos que aparecem em chat e memes."
+    "arcSummary": "Você se candidata a uma vaga; Julien, um colega, te ajuda a se preparar."
   },
   {
-    "id": "fr-b1-239",
+    "id": "fr-b1-v5-234",
     "language": "fr",
     "level": "B1",
-    "tag": "VERB",
-    "uiTitle": "Entrando na Sala de Estar",
-    "grammarFocus": "Verbos Impessoais: Falloir, neiger e valoir",
-    "theme": "Tema 43: Expressões da internet",
+    "tag": "MISS",
+    "uiTitle": "Responder a uma entrevista",
+    "grammarFocus": "Apresentar sua trajetória profissional",
+    "theme": "Tema 39: Entrevista de emprego",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Chunks nativos que aparecem em chat e memes."
+    "arcSummary": "Você se candidata a uma vaga; Julien, um colega, te ajuda a se preparar."
   },
   {
-    "id": "fr-b1-240",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Missão: soar natural no chat",
-    "grammarFocus": "Produção: 4 respostas nativas",
-    "theme": "Tema 43: Expressões da internet",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Chunks nativos que aparecem em chat e memes."
-  },
-  {
-    "id": "fr-b1-241",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Lembrando do que Ouviu",
-    "grammarFocus": "Conjunções: Parce que, quand, si, comme, puisque",
-    "theme": "Tema 43: Expressões da internet",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Chunks nativos que aparecem em chat e memes."
-  },
-  {
-    "id": "fr-b1-242",
+    "id": "fr-b1-v5-235",
     "language": "fr",
     "level": "B1",
     "tag": "DIAL",
-    "uiTitle": "A Mesa de Domingo",
-    "grammarFocus": "Conjunções Temporais: Dès que e Aussitôt que",
-    "theme": "Tema 43: Expressões da internet",
+    "uiTitle": "Visita com o proprietário",
+    "grammarFocus": "Diálogo com o proprietário",
+    "theme": "Tema 40: Aluguel e moradia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Chunks nativos que aparecem em chat e memes."
+    "arcSummary": "Você procura um apartamento para alugar sozinho."
   },
   {
-    "id": "fr-b1-243",
-    "language": "fr",
-    "level": "B1",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 253–264",
-    "grammarFocus": "Revisão: lições 253–264",
-    "theme": "Tema 44: Emoções no trabalho",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Frustração, alívio e feedback emocional no time."
-  },
-  {
-    "id": "fr-b1-917",
-    "language": "fr",
-    "level": "B1",
-    "tag": "VERB",
-    "uiTitle": "Palavras que Parecem Iguais",
-    "grammarFocus": "Falsos amigos com o português: actuellement, demander, attendre, assister, sensible",
-    "theme": "Tema 44: Emoções no trabalho",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Frustração, alívio e feedback emocional no time."
-  },
-  {
-    "id": "fr-b1-244",
+    "id": "fr-b1-v5-236",
     "language": "fr",
     "level": "B1",
     "tag": "GRAM",
-    "uiTitle": "Concluindo a Fofoca",
-    "grammarFocus": "Par de Confusão: Parce que VS Car",
-    "theme": "Tema 44: Emoções no trabalho",
-    "topicKey": "parce-que-vs-car",
-    "lessonRole": "contrast",
+    "uiTitle": "Le quartier où",
+    "grammarFocus": "Pronome relativo où (lugar e tempo)",
+    "theme": "Tema 40: Aluguel e moradia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Frustração, alívio e feedback emocional no time."
+    "arcSummary": "Você procura um apartamento para alugar sozinho."
   },
   {
-    "id": "fr-b1-245",
+    "id": "fr-b1-v5-237",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Dont",
+    "grammarFocus": "Pronome relativo dont",
+    "theme": "Tema 40: Aluguel e moradia",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Você procura um apartamento para alugar sozinho."
+  },
+  {
+    "id": "fr-b1-v5-238",
     "language": "fr",
     "level": "B1",
     "tag": "VOC",
-    "uiTitle": "Transformando Verbos em Substantivos",
-    "grammarFocus": "Nominalização: Do verbo ao substantivo",
-    "theme": "Tema 44: Emoções no trabalho",
+    "uiTitle": "Contrato de aluguel",
+    "grammarFocus": "Vocabulário: le bail, la caution, les charges, le propriétaire",
+    "theme": "Tema 40: Aluguel e moradia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Frustração, alívio e feedback emocional no time."
+    "arcSummary": "Você procura um apartamento para alugar sozinho."
   },
   {
-    "id": "fr-b1-246",
+    "id": "fr-b1-v5-239",
     "language": "fr",
     "level": "B1",
     "tag": "GRAM",
-    "uiTitle": "A Escolha Certa",
-    "grammarFocus": "Pronomes Demonstrativos: Celui, Celle, Ceux, Celles",
-    "theme": "Tema 44: Emoções no trabalho",
+    "uiTitle": "Qui, que, où, dont",
+    "grammarFocus": "Contraste entre os relativos simples",
+    "theme": "Tema 40: Aluguel e moradia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Frustração, alívio e feedback emocional no time."
+    "arcSummary": "Você procura um apartamento para alugar sozinho."
   },
   {
-    "id": "fr-b1-247",
+    "id": "fr-b1-v5-240",
+    "language": "fr",
+    "level": "B1",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 39 e 40",
+    "grammarFocus": "Lições 229–239: ouvir, produzir e falar",
+    "theme": "Tema 40: Aluguel e moradia",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Você procura um apartamento para alugar sozinho."
+  },
+  {
+    "id": "fr-b1-v5-241",
     "language": "fr",
     "level": "B1",
     "tag": "DIAL",
-    "uiTitle": "Este ou Aquele",
-    "grammarFocus": "Demonstrativos Compostos: Celui-ci VS Celui-là",
-    "theme": "Tema 44: Emoções no trabalho",
+    "uiTitle": "Meus objetivos",
+    "grammarFocus": "Metas para o ano",
+    "theme": "Tema 41: Metas e planos",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Frustração, alívio e feedback emocional no time."
+    "arcSummary": "Julien e você definem metas para o próximo ano."
   },
   {
-    "id": "fr-b1-248",
+    "id": "fr-b1-v5-242",
     "language": "fr",
     "level": "B1",
     "tag": "GRAM",
-    "uiTitle": "Encerrando a Manhã",
-    "grammarFocus": "Par de Confusão: Puisque VS Comme",
-    "theme": "Tema 45: Dar feedback educado",
-    "topicKey": "puisque-vs-comme",
-    "lessonRole": "contrast",
+    "uiTitle": "Si j'ai le temps",
+    "grammarFocus": "Frase condicional real: si + presente, futuro ou imperativo",
+    "theme": "Tema 41: Metas e planos",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Estruturas para criticar sem quebrar a relação."
+    "arcSummary": "Julien e você definem metas para o próximo ano."
   },
   {
-    "id": "fr-b1-249",
+    "id": "fr-b1-v5-243",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Dès que j'aurai…",
+    "grammarFocus": "Quand, dès que, lorsque + futur simple",
+    "theme": "Tema 41: Metas e planos",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Julien e você definem metas para o próximo ano."
+  },
+  {
+    "id": "fr-b1-v5-244",
+    "language": "fr",
+    "level": "B1",
+    "tag": "VOC",
+    "uiTitle": "Metas e hábitos",
+    "grammarFocus": "Vocabulário de metas, estudo e saúde",
+    "theme": "Tema 41: Metas e planos",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Julien e você definem metas para o próximo ano."
+  },
+  {
+    "id": "fr-b1-v5-245",
+    "language": "fr",
+    "level": "B1",
+    "tag": "EXPR",
+    "uiTitle": "J'ai l'intention de",
+    "grammarFocus": "Expressões de intenção: compter, avoir l'intention de, envisager de",
+    "theme": "Tema 41: Metas e planos",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Julien e você definem metas para o próximo ano."
+  },
+  {
+    "id": "fr-b1-v5-246",
     "language": "fr",
     "level": "B1",
     "tag": "MISS",
-    "uiTitle": "Voltando ao Tópico",
-    "grammarFocus": "Par de Confusão: Penser à VS Penser de",
-    "theme": "Tema 45: Dar feedback educado",
-    "topicKey": "penser-a-vs-penser-de",
-    "lessonRole": "contrast",
+    "uiTitle": "Plano de cinco anos",
+    "grammarFocus": "Apresentar seus planos com condições",
+    "theme": "Tema 41: Metas e planos",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Estruturas para criticar sem quebrar a relação."
+    "arcSummary": "Julien e você definem metas para o próximo ano."
   },
   {
-    "id": "fr-b1-250",
+    "id": "fr-b1-v5-247",
     "language": "fr",
     "level": "B1",
     "tag": "DIAL",
-    "uiTitle": "Conditionnel de suavização",
-    "grammarFocus": "Je dirais / on pourrait",
-    "theme": "Tema 45: Dar feedback educado",
+    "uiTitle": "Se eu ganhasse na loteria",
+    "grammarFocus": "Situações imaginárias",
+    "theme": "Tema 42: E se…?",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Estruturas para criticar sem quebrar a relação."
+    "arcSummary": "No bar depois do trabalho, vocês imaginam outras vidas."
   },
   {
-    "id": "fr-b1-251",
+    "id": "fr-b1-v5-248",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Si j'avais…",
+    "grammarFocus": "Frase condicional hipotética: si + imparfait, conditionnel présent",
+    "theme": "Tema 42: E se…?",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "No bar depois do trabalho, vocês imaginam outras vidas."
+  },
+  {
+    "id": "fr-b1-v5-249",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Real ou hipotético?",
+    "grammarFocus": "Si + presente × si + imparfait",
+    "theme": "Tema 42: E se…?",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "No bar depois do trabalho, vocês imaginam outras vidas."
+  },
+  {
+    "id": "fr-b1-v5-250",
+    "language": "fr",
+    "level": "B1",
+    "tag": "VOC",
+    "uiTitle": "Sonhos e desejos",
+    "grammarFocus": "Vocabulário de sonhos e aspirações",
+    "theme": "Tema 42: E se…?",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "No bar depois do trabalho, vocês imaginam outras vidas."
+  },
+  {
+    "id": "fr-b1-v5-251",
+    "language": "fr",
+    "level": "B1",
+    "tag": "EXPR",
+    "uiTitle": "À ta place",
+    "grammarFocus": "Dar conselhos: à ta place, je…; si j'étais toi",
+    "theme": "Tema 42: E se…?",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "No bar depois do trabalho, vocês imaginam outras vidas."
+  },
+  {
+    "id": "fr-b1-v5-252",
+    "language": "fr",
+    "level": "B1",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 41 e 42",
+    "grammarFocus": "Lições 241–251: ouvir, produzir e falar",
+    "theme": "Tema 42: E se…?",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "No bar depois do trabalho, vocês imaginam outras vidas."
+  },
+  {
+    "id": "fr-b1-v5-253",
+    "language": "fr",
+    "level": "B1",
+    "tag": "DIAL",
+    "uiTitle": "Fofoca no escritório",
+    "grammarFocus": "Repassar recados",
+    "theme": "Tema 43: O que me disseram",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "No escritório, os recados e as fofocas circulam."
+  },
+  {
+    "id": "fr-b1-v5-254",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Il dit que",
+    "grammarFocus": "Discurso indireto no presente: dire que, demander si, demander ce que",
+    "theme": "Tema 43: O que me disseram",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "No escritório, os recados e as fofocas circulam."
+  },
+  {
+    "id": "fr-b1-v5-255",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Perguntas indiretas",
+    "grammarFocus": "Perguntas indiretas: si, ce que, ce qui, où, quand",
+    "theme": "Tema 43: O que me disseram",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "No escritório, os recados e as fofocas circulam."
+  },
+  {
+    "id": "fr-b1-v5-256",
+    "language": "fr",
+    "level": "B1",
+    "tag": "VOC",
+    "uiTitle": "Verbos de fala",
+    "grammarFocus": "Verbos introdutores: expliquer, répondre, ajouter, affirmer",
+    "theme": "Tema 43: O que me disseram",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "No escritório, os recados e as fofocas circulam."
+  },
+  {
+    "id": "fr-b1-v5-257",
+    "language": "fr",
+    "level": "B1",
+    "tag": "EXPR",
+    "uiTitle": "Il paraît que",
+    "grammarFocus": "Relatar boatos: il paraît que, on m'a dit que",
+    "theme": "Tema 43: O que me disseram",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "No escritório, os recados e as fofocas circulam."
+  },
+  {
+    "id": "fr-b1-v5-258",
     "language": "fr",
     "level": "B1",
     "tag": "MISS",
-    "uiTitle": "Jantar Reservado",
-    "grammarFocus": "No restaurante: reserva, cardápio, conta e gorjeta",
-    "theme": "Tema 45: Dar feedback educado",
+    "uiTitle": "Passar um recado",
+    "grammarFocus": "Transmitir uma mensagem telefônica",
+    "theme": "Tema 43: O que me disseram",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Estruturas para criticar sem quebrar a relação."
+    "arcSummary": "No escritório, os recados e as fofocas circulam."
   },
   {
-    "id": "fr-b1-252",
+    "id": "fr-b1-v5-259",
+    "language": "fr",
+    "level": "B1",
+    "tag": "DIAL",
+    "uiTitle": "Um bairro mais verde",
+    "grammarFocus": "Reciclagem e ecologia no bairro",
+    "theme": "Tema 44: Meio ambiente",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "O bairro lança um projeto de reciclagem e você participa."
+  },
+  {
+    "id": "fr-b1-v5-260",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "La voix passive",
+    "grammarFocus": "Voz passiva: être + particípio no presente e no passé composé",
+    "theme": "Tema 44: Meio ambiente",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "O bairro lança um projeto de reciclagem e você participa."
+  },
+  {
+    "id": "fr-b1-v5-261",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Par ou de?",
+    "grammarFocus": "O agente da passiva: par × de",
+    "theme": "Tema 44: Meio ambiente",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "O bairro lança um projeto de reciclagem e você participa."
+  },
+  {
+    "id": "fr-b1-v5-262",
+    "language": "fr",
+    "level": "B1",
+    "tag": "VOC",
+    "uiTitle": "Meio ambiente",
+    "grammarFocus": "Vocabulário: le recyclage, les déchets, le réchauffement climatique",
+    "theme": "Tema 44: Meio ambiente",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "O bairro lança um projeto de reciclagem e você participa."
+  },
+  {
+    "id": "fr-b1-v5-263",
+    "language": "fr",
+    "level": "B1",
+    "tag": "EXPR",
+    "uiTitle": "On recycle",
+    "grammarFocus": "Alternativa à passiva: on + verbo",
+    "theme": "Tema 44: Meio ambiente",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "O bairro lança um projeto de reciclagem e você participa."
+  },
+  {
+    "id": "fr-b1-v5-264",
+    "language": "fr",
+    "level": "B1",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 43 e 44",
+    "grammarFocus": "Lições 253–263: ouvir, produzir e falar",
+    "theme": "Tema 44: Meio ambiente",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "O bairro lança um projeto de reciclagem e você participa."
+  },
+  {
+    "id": "fr-b1-v5-265",
+    "language": "fr",
+    "level": "B1",
+    "tag": "DIAL",
+    "uiTitle": "O post viralizou",
+    "grammarFocus": "Redes sociais",
+    "theme": "Tema 45: Redes sociais",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Um post seu viraliza e gera discussão."
+  },
+  {
+    "id": "fr-b1-v5-266",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Celui, celle, ceux",
+    "grammarFocus": "Pronomes demonstrativos: celui, celle, ceux, celles (+ qui, que, de)",
+    "theme": "Tema 45: Redes sociais",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Um post seu viraliza e gera discussão."
+  },
+  {
+    "id": "fr-b1-v5-267",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Celui-ci, celui-là",
+    "grammarFocus": "Demonstrativos com -ci e -là",
+    "theme": "Tema 45: Redes sociais",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Um post seu viraliza e gera discussão."
+  },
+  {
+    "id": "fr-b1-v5-268",
+    "language": "fr",
+    "level": "B1",
+    "tag": "VOC",
+    "uiTitle": "Internet e redes",
+    "grammarFocus": "Vocabulário: partager, publier, un abonné, le fil d'actualité",
+    "theme": "Tema 45: Redes sociais",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Um post seu viraliza e gera discussão."
+  },
+  {
+    "id": "fr-b1-v5-269",
+    "language": "fr",
+    "level": "B1",
+    "tag": "EXPR",
+    "uiTitle": "À mon avis",
+    "grammarFocus": "Dar opinião: à mon avis, je trouve que, selon moi",
+    "theme": "Tema 45: Redes sociais",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Um post seu viraliza e gera discussão."
+  },
+  {
+    "id": "fr-b1-v5-270",
+    "language": "fr",
+    "level": "B1",
+    "tag": "MISS",
+    "uiTitle": "Comentar uma polêmica",
+    "grammarFocus": "Opinar sobre um post",
+    "theme": "Tema 45: Redes sociais",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Um post seu viraliza e gera discussão."
+  },
+  {
+    "id": "fr-b1-v5-271",
+    "language": "fr",
+    "level": "B1",
+    "tag": "DIAL",
+    "uiTitle": "Quero que você venha",
+    "grammarFocus": "Pedidos e sentimentos entre amigos",
+    "theme": "Tema 46: Sentimentos e relações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Amizades, saudades e pedidos entre amigos."
+  },
+  {
+    "id": "fr-b1-v5-272",
+    "language": "fr",
+    "level": "B1",
+    "tag": "VERB",
+    "uiTitle": "Que je parle",
+    "grammarFocus": "Subjonctif présent: formação dos verbos regulares",
+    "theme": "Tema 46: Sentimentos e relações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Amizades, saudades e pedidos entre amigos."
+  },
+  {
+    "id": "fr-b1-v5-273",
+    "language": "fr",
+    "level": "B1",
+    "tag": "VERB",
+    "uiTitle": "Que je sois",
+    "grammarFocus": "Subjonctif présent: irregulares (être, avoir, aller, faire, pouvoir, savoir, vouloir)",
+    "theme": "Tema 46: Sentimentos e relações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Amizades, saudades e pedidos entre amigos."
+  },
+  {
+    "id": "fr-b1-v5-274",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Il faut que",
+    "grammarFocus": "Subjonctif depois de vontade e necessidade: vouloir que, il faut que",
+    "theme": "Tema 46: Sentimentos e relações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Amizades, saudades e pedidos entre amigos."
+  },
+  {
+    "id": "fr-b1-v5-275",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Je suis content que",
+    "grammarFocus": "Subjonctif depois de emoções: être content que, avoir peur que, regretter que",
+    "theme": "Tema 46: Sentimentos e relações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Amizades, saudades e pedidos entre amigos."
+  },
+  {
+    "id": "fr-b1-v5-276",
+    "language": "fr",
+    "level": "B1",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 45 e 46",
+    "grammarFocus": "Lições 265–275: ouvir, produzir e falar",
+    "theme": "Tema 46: Sentimentos e relações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Amizades, saudades e pedidos entre amigos."
+  },
+  {
+    "id": "fr-b1-v5-277",
+    "language": "fr",
+    "level": "B1",
+    "tag": "DIAL",
+    "uiTitle": "Você viu esse filme?",
+    "grammarFocus": "Comentar filmes e séries",
+    "theme": "Tema 47: Cinema e séries",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Vocês discutem filmes e séries franceses."
+  },
+  {
+    "id": "fr-b1-v5-278",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "En regardant",
+    "grammarFocus": "Gérondif: en + particípio presente (simultaneidade e modo)",
+    "theme": "Tema 47: Cinema e séries",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Vocês discutem filmes e séries franceses."
+  },
+  {
+    "id": "fr-b1-v5-279",
+    "language": "fr",
+    "level": "B1",
+    "tag": "VOC",
+    "uiTitle": "Cinema e séries",
+    "grammarFocus": "Vocabulário: le scénario, la bande-annonce, le personnage, l'épisode",
+    "theme": "Tema 47: Cinema e séries",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Vocês discutem filmes e séries franceses."
+  },
+  {
+    "id": "fr-b1-v5-280",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Si, tellement, tant",
+    "grammarFocus": "Intensidade: si, tellement, tant",
+    "theme": "Tema 47: Cinema e séries",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Vocês discutem filmes e séries franceses."
+  },
+  {
+    "id": "fr-b1-v5-281",
+    "language": "fr",
+    "level": "B1",
+    "tag": "EXPR",
+    "uiTitle": "Ça m'a plu",
+    "grammarFocus": "Expressões de crítica: ça vaut le coup, c'est nul, ça m'a plu",
+    "theme": "Tema 47: Cinema e séries",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Vocês discutem filmes e séries franceses."
+  },
+  {
+    "id": "fr-b1-v5-282",
+    "language": "fr",
+    "level": "B1",
+    "tag": "MISS",
+    "uiTitle": "Recomendar uma série",
+    "grammarFocus": "Escrever uma crítica curta",
+    "theme": "Tema 47: Cinema e séries",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Vocês discutem filmes e séries franceses."
+  },
+  {
+    "id": "fr-b1-v5-283",
+    "language": "fr",
+    "level": "B1",
+    "tag": "DIAL",
+    "uiTitle": "Perdi o voo",
+    "grammarFocus": "Resolver imprevistos de viagem",
+    "theme": "Tema 48: Imprevistos de viagem",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Uma viagem de trabalho dá errado do começo ao fim."
+  },
+  {
+    "id": "fr-b1-v5-284",
+    "language": "fr",
+    "level": "B1",
+    "tag": "VERB",
+    "uiTitle": "J'avais réservé",
+    "grammarFocus": "Plus-que-parfait: formação e uso",
+    "theme": "Tema 48: Imprevistos de viagem",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Uma viagem de trabalho dá errado do começo ao fim."
+  },
+  {
+    "id": "fr-b1-v5-285",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Os três tempos do passado",
+    "grammarFocus": "Passé composé, imparfait e plus-que-parfait na mesma narrativa",
+    "theme": "Tema 48: Imprevistos de viagem",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Uma viagem de trabalho dá errado do começo ao fim."
+  },
+  {
+    "id": "fr-b1-v5-286",
+    "language": "fr",
+    "level": "B1",
+    "tag": "VOC",
+    "uiTitle": "Problemas de viagem",
+    "grammarFocus": "Vocabulário: l'annulation, la correspondance, le remboursement",
+    "theme": "Tema 48: Imprevistos de viagem",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Uma viagem de trabalho dá errado do começo ao fim."
+  },
+  {
+    "id": "fr-b1-v5-287",
+    "language": "fr",
+    "level": "B1",
+    "tag": "EXPR",
+    "uiTitle": "Heureusement",
+    "grammarFocus": "Advérbios de comentário: heureusement, malheureusement, finalement",
+    "theme": "Tema 48: Imprevistos de viagem",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Uma viagem de trabalho dá errado do começo ao fim."
+  },
+  {
+    "id": "fr-b1-v5-288",
+    "language": "fr",
+    "level": "B1",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 47 e 48",
+    "grammarFocus": "Lições 277–287: ouvir, produzir e falar",
+    "theme": "Tema 48: Imprevistos de viagem",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Uma viagem de trabalho dá errado do começo ao fim."
+  },
+  {
+    "id": "fr-b1-v5-289",
+    "language": "fr",
+    "level": "B1",
+    "tag": "DIAL",
+    "uiTitle": "Quero um reembolso",
+    "grammarFocus": "Reclamar numa loja",
+    "theme": "Tema 49: Consumo e reclamações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Um produto chega com defeito e você reclama."
+  },
+  {
+    "id": "fr-b1-v5-290",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Je le lui ai rendu",
+    "grammarFocus": "Pronomes duplos: a ordem (me le, le lui, m'en)",
+    "theme": "Tema 49: Consumo e reclamações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Um produto chega com defeito e você reclama."
+  },
+  {
+    "id": "fr-b1-v5-291",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Donne-le-moi",
+    "grammarFocus": "Pronomes duplos no imperativo",
+    "theme": "Tema 49: Consumo e reclamações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Um produto chega com defeito e você reclama."
+  },
+  {
+    "id": "fr-b1-v5-292",
+    "language": "fr",
+    "level": "B1",
+    "tag": "VOC",
+    "uiTitle": "Direitos do consumidor",
+    "grammarFocus": "Vocabulário: la garantie, le ticket de caisse, échanger, rembourser",
+    "theme": "Tema 49: Consumo e reclamações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Um produto chega com defeito e você reclama."
+  },
+  {
+    "id": "fr-b1-v5-293",
+    "language": "fr",
+    "level": "B1",
+    "tag": "EXPR",
+    "uiTitle": "Reclamar com educação",
+    "grammarFocus": "Fórmulas de reclamação formal",
+    "theme": "Tema 49: Consumo e reclamações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Um produto chega com defeito e você reclama."
+  },
+  {
+    "id": "fr-b1-v5-294",
+    "language": "fr",
+    "level": "B1",
+    "tag": "MISS",
+    "uiTitle": "Escrever uma reclamação",
+    "grammarFocus": "E-mail de reclamação",
+    "theme": "Tema 49: Consumo e reclamações",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Um produto chega com defeito e você reclama."
+  },
+  {
+    "id": "fr-b1-v5-295",
+    "language": "fr",
+    "level": "B1",
+    "tag": "DIAL",
+    "uiTitle": "Escolhendo um curso",
+    "grammarFocus": "Estudos e cursos",
+    "theme": "Tema 50: Educação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Você pensa em fazer um curso numa universidade francesa."
+  },
+  {
+    "id": "fr-b1-v5-296",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Je pense que / je ne pense pas que",
+    "grammarFocus": "Indicativo × subjonctif com verbos de opinião",
+    "theme": "Tema 50: Educação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Você pensa em fazer um curso numa universidade francesa."
+  },
+  {
+    "id": "fr-b1-v5-297",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Pour que, avant que",
+    "grammarFocus": "Conjunções com subjonctif: pour que, avant que, à condition que",
+    "theme": "Tema 50: Educação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Você pensa em fazer um curso numa universidade francesa."
+  },
+  {
+    "id": "fr-b1-v5-298",
+    "language": "fr",
+    "level": "B1",
+    "tag": "VOC",
+    "uiTitle": "Estudos",
+    "grammarFocus": "Vocabulário: l'inscription, le diplôme, la licence, le master",
+    "theme": "Tema 50: Educação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Você pensa em fazer um curso numa universidade francesa."
+  },
+  {
+    "id": "fr-b1-v5-299",
     "language": "fr",
     "level": "B1",
     "tag": "CULT",
-    "uiTitle": "Saúde na França",
-    "grammarFocus": "Sistema de saúde francês: cartão de saúde e plano complementar",
-    "theme": "Tema 45: Dar feedback educado",
+    "uiTitle": "O sistema escolar francês",
+    "grammarFocus": "École, collège, lycée e o bac",
+    "theme": "Tema 50: Educação",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Estruturas para criticar sem quebrar a relação."
+    "arcSummary": "Você pensa em fazer um curso numa universidade francesa."
   },
   {
-    "id": "fr-b1-253",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Enfatizando Culpados",
-    "grammarFocus": "Pronomes Enfáticos: Mesmo (Même)",
-    "theme": "Tema 45: Dar feedback educado",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Estruturas para criticar sem quebrar a relação."
-  },
-  {
-    "id": "fr-b1-254",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Palavras Indefinidas",
-    "grammarFocus": "Adjetivos Indefinidos: Chaque, certain, plusieurs, quelque",
-    "theme": "Tema 46: Liderança leve / pedir ação",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Pedir ações claras sem soar autoritário."
-  },
-  {
-    "id": "fr-b1-255",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Antes ou Depois do Substantivo",
-    "grammarFocus": "Adjetivos: Mudança de Sentido pela posição",
-    "theme": "Tema 46: Liderança leve / pedir ação",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Pedir ações claras sem soar autoritário."
-  },
-  {
-    "id": "fr-b1-256",
+    "id": "fr-b1-v5-300",
     "language": "fr",
     "level": "B1",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 265–276",
-    "grammarFocus": "Revisão: lições 265–276",
-    "theme": "Tema 46: Liderança leve / pedir ação",
+    "uiTitle": "Revisão dos temas 49 e 50",
+    "grammarFocus": "Lições 289–299: ouvir, produzir e falar",
+    "theme": "Tema 50: Educação",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Pedir ações claras sem soar autoritário."
+    "arcSummary": "Você pensa em fazer um curso numa universidade francesa."
   },
   {
-    "id": "fr-b1-257",
-    "language": "fr",
-    "level": "B1",
-    "tag": "MISS",
-    "uiTitle": "A Promessa Abstrata",
-    "grammarFocus": "Redação: Descrição de um Lugar Especial",
-    "theme": "Tema 46: Liderança leve / pedir ação",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Pedir ações claras sem soar autoritário."
-  },
-  {
-    "id": "fr-b1-258",
-    "language": "fr",
-    "level": "B1",
-    "tag": "CULT",
-    "uiTitle": "O E Se...",
-    "grammarFocus": "Redação: Redes Sociais e Sociedade",
-    "theme": "Tema 46: Liderança leve / pedir ação",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Pedir ações claras sem soar autoritário."
-  },
-  {
-    "id": "fr-b1-259",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Gatilhos da Imaginação",
-    "grammarFocus": "Vocabulário: Lieu, Endroit e Place",
-    "theme": "Tema 46: Liderança leve / pedir ação",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Pedir ações claras sem soar autoritário."
-  },
-  {
-    "id": "fr-b1-260",
+    "id": "fr-b1-v5-301",
     "language": "fr",
     "level": "B1",
     "tag": "DIAL",
-    "uiTitle": "Avisos na cidade",
-    "grammarFocus": "Imperativo negativo e afirmativo",
-    "theme": "Tema 47: Imperativos e avisos",
+    "uiTitle": "Cuidar de si",
+    "grammarFocus": "Hábitos saudáveis",
+    "theme": "Tema 51: Saúde e bem-estar",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Placas, alertas e instruções de segurança."
+    "arcSummary": "Você muda hábitos para viver melhor."
   },
   {
-    "id": "fr-b1-261",
+    "id": "fr-b1-v5-302",
     "language": "fr",
     "level": "B1",
-    "tag": "EXPR",
-    "uiTitle": "O Fato Condicional",
-    "grammarFocus": "5 Expressões de Amor e Cores",
-    "theme": "Tema 47: Imperativos e avisos",
+    "tag": "GRAM",
+    "uiTitle": "Le mien, la tienne",
+    "grammarFocus": "Pronomes possessivos: le mien, la tienne, les nôtres",
+    "theme": "Tema 51: Saúde e bem-estar",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Placas, alertas e instruções de segurança."
+    "arcSummary": "Você muda hábitos para viver melhor."
   },
   {
-    "id": "fr-b1-262",
+    "id": "fr-b1-v5-303",
     "language": "fr",
     "level": "B1",
-    "tag": "MISS",
-    "uiTitle": "Imaginando Impossíveis",
-    "grammarFocus": "Redação: Planos para o Futuro",
-    "theme": "Tema 47: Imperativos e avisos",
+    "tag": "GRAM",
+    "uiTitle": "Chacun, plusieurs",
+    "grammarFocus": "Indefinidos: chaque, chacun, plusieurs, certains, aucun",
+    "theme": "Tema 51: Saúde e bem-estar",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Placas, alertas e instruções de segurança."
+    "arcSummary": "Você muda hábitos para viver melhor."
   },
   {
-    "id": "fr-b1-263",
+    "id": "fr-b1-v5-304",
     "language": "fr",
     "level": "B1",
     "tag": "VOC",
-    "uiTitle": "Possibilidades Várias",
-    "grammarFocus": "Vocabulário: Sortir, Partir, Quitter e Laisser",
-    "theme": "Tema 47: Imperativos e avisos",
-    "topicKey": "sortir-partir-quitter-laisser",
-    "lessonRole": "introduce",
+    "uiTitle": "Bem-estar",
+    "grammarFocus": "Vocabulário: le sommeil, le stress, la méditation",
+    "theme": "Tema 51: Saúde e bem-estar",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Placas, alertas e instruções de segurança."
+    "arcSummary": "Você muda hábitos para viver melhor."
   },
   {
-    "id": "fr-b1-264",
+    "id": "fr-b1-v5-305",
+    "language": "fr",
+    "level": "B1",
+    "tag": "CULT",
+    "uiTitle": "O sistema de saúde francês",
+    "grammarFocus": "Carte Vitale, médecin traitant, mutuelle",
+    "theme": "Tema 51: Saúde e bem-estar",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Você muda hábitos para viver melhor."
+  },
+  {
+    "id": "fr-b1-v5-306",
+    "language": "fr",
+    "level": "B1",
+    "tag": "MISS",
+    "uiTitle": "Conselhos de bem-estar",
+    "grammarFocus": "Dar e pedir conselhos de saúde",
+    "theme": "Tema 51: Saúde e bem-estar",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Você muda hábitos para viver melhor."
+  },
+  {
+    "id": "fr-b1-v5-307",
+    "language": "fr",
+    "level": "B1",
+    "tag": "DIAL",
+    "uiTitle": "Um ano na França",
+    "grammarFocus": "Balanço de um ano",
+    "theme": "Tema 52: Fechamento B1: me explico com nuance",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Depois de um ano, você faz um balanço da vida na França."
+  },
+  {
+    "id": "fr-b1-v5-308",
     "language": "fr",
     "level": "B1",
     "tag": "GRAM",
-    "uiTitle": "Deixando Voar",
-    "grammarFocus": "Par de Confusão: Sortir VS Partir VS Quitter VS Laisser",
-    "theme": "Tema 47: Imperativos e avisos",
-    "topicKey": "sortir-partir-quitter-laisser",
-    "lessonRole": "contrast",
+    "uiTitle": "Revisão das condições",
+    "grammarFocus": "Si + presente e si + imparfait",
+    "theme": "Tema 52: Fechamento B1: me explico com nuance",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Placas, alertas e instruções de segurança."
+    "arcSummary": "Depois de um ano, você faz um balanço da vida na França."
   },
   {
-    "id": "fr-b1-265",
+    "id": "fr-b1-v5-309",
+    "language": "fr",
+    "level": "B1",
+    "tag": "GRAM",
+    "uiTitle": "Revisão do subjonctif",
+    "grammarFocus": "Revisão do subjonctif: vontade, emoção, opinião e conjunções",
+    "theme": "Tema 52: Fechamento B1: me explico com nuance",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Julien"
+    },
+    "arcSummary": "Depois de um ano, você faz um balanço da vida na França."
+  },
+  {
+    "id": "fr-b1-v5-310",
     "language": "fr",
     "level": "B1",
     "tag": "EXPR",
-    "uiTitle": "Contrato com o Futuro",
-    "grammarFocus": "5 Expressões de Trabalho e Dinheiro",
-    "theme": "Tema 47: Imperativos e avisos",
+    "uiTitle": "Conectores do B1",
+    "grammarFocus": "Conectores: donc, pourtant, car, puisque, alors que",
+    "theme": "Tema 52: Fechamento B1: me explico com nuance",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Placas, alertas e instruções de segurança."
+    "arcSummary": "Depois de um ano, você faz um balanço da vida na França."
   },
   {
-    "id": "fr-b1-266",
+    "id": "fr-b1-v5-311",
     "language": "fr",
     "level": "B1",
     "tag": "MISS",
-    "uiTitle": "As Asas Cortadas",
-    "grammarFocus": "Redação: Uma Lição de Vida Importante",
-    "theme": "Tema 48: Julgamentos e opinião",
+    "uiTitle": "Missão final B1",
+    "grammarFocus": "Argumentar e narrar com nuance",
+    "theme": "Tema 52: Fechamento B1: me explico com nuance",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Opinar sobre notícias e escolhas sem soar absoluto."
+    "arcSummary": "Depois de um ano, você faz um balanço da vida na França."
   },
   {
-    "id": "fr-b1-267",
-    "language": "fr",
-    "level": "B1",
-    "tag": "VOC",
-    "uiTitle": "O Resgate",
-    "grammarFocus": "Vocabulário: Avoir mal à e Avoir du mal à",
-    "theme": "Tema 48: Julgamentos e opinião",
-    "topicKey": "avoir-mal",
-    "lessonRole": "reinforce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Opinar sobre notícias e escolhas sem soar absoluto."
-  },
-  {
-    "id": "fr-b1-268",
-    "language": "fr",
-    "level": "B1",
-    "tag": "EXPR",
-    "uiTitle": "Tudo em Paz",
-    "grammarFocus": "5 Expressões sobre Clima (Météo)",
-    "theme": "Tema 48: Julgamentos e opinião",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Opinar sobre notícias e escolhas sem soar absoluto."
-  },
-  {
-    "id": "fr-b1-269",
-    "language": "fr",
-    "level": "B1",
-    "tag": "MISS",
-    "uiTitle": "Sonhar não Custa",
-    "grammarFocus": "Redação: Uma Viagem Marcante",
-    "theme": "Tema 48: Julgamentos e opinião",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Opinar sobre notícias e escolhas sem soar absoluto."
-  },
-  {
-    "id": "fr-b1-270",
+    "id": "fr-b1-v5-312",
     "language": "fr",
     "level": "B1",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 277–288",
-    "grammarFocus": "Revisão: lições 277–288",
-    "theme": "Tema 48: Julgamentos e opinião",
+    "uiTitle": "Revisão dos temas 51 e 52",
+    "grammarFocus": "Lições 301–311: ouvir, produzir e falar",
+    "theme": "Tema 52: Fechamento B1: me explico com nuance",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Julien"
     },
-    "arcSummary": "Opinar sobre notícias e escolhas sem soar absoluto."
+    "arcSummary": "Depois de um ano, você faz um balanço da vida na França."
   },
   {
-    "id": "fr-b1-271",
-    "language": "fr",
-    "level": "B1",
-    "tag": "MISS",
-    "uiTitle": "Destino",
-    "grammarFocus": "Redação: Desafios Pessoais",
-    "theme": "Tema 48: Julgamentos e opinião",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Opinar sobre notícias e escolhas sem soar absoluto."
-  },
-  {
-    "id": "fr-b1-272",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "O Eco do Destino",
-    "grammarFocus": "5 Expressões com Y: Ça y est, Il y a",
-    "theme": "Tema 49: Cinema / série — opinar",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Depois do episódio, vocês debatem sem spoilers pesados."
-  },
-  {
-    "id": "fr-b1-273",
-    "language": "fr",
-    "level": "B1",
-    "tag": "MISS",
-    "uiTitle": "Destino Traçado",
-    "grammarFocus": "Redação: Uma Pessoa Inspiradora",
-    "theme": "Tema 49: Cinema / série — opinar",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Depois do episódio, vocês debatem sem spoilers pesados."
-  },
-  {
-    "id": "fr-b1-274",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Revisando o Currículo",
-    "grammarFocus": "Par de Confusão: Faire mal à VS Faire du mal",
-    "theme": "Tema 49: Cinema / série — opinar",
-    "topicKey": "faire-mal-a-vs-faire-du-mal",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Depois do episódio, vocês debatem sem spoilers pesados."
-  },
-  {
-    "id": "fr-b1-275",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "A Chamada de Vídeo",
-    "grammarFocus": "5 Maneiras de Dizer Félicitations (B1)",
-    "theme": "Tema 49: Cinema / série — opinar",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Depois do episódio, vocês debatem sem spoilers pesados."
-  },
-  {
-    "id": "fr-b1-276",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "O que Foi Dito na Reunião",
-    "grammarFocus": "Reportar o que disseram: dire que, on m'a dit que",
-    "theme": "Tema 49: Cinema / série — opinar",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Depois do episódio, vocês debatem sem spoilers pesados."
-  },
-  {
-    "id": "fr-b1-277",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Apresentando a Trajetória",
-    "grammarFocus": "Par de Confusão: Souligner VS Surligner",
-    "theme": "Tema 49: Cinema / série — opinar",
-    "topicKey": "souligner-vs-surligner",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Depois do episódio, vocês debatem sem spoilers pesados."
-  },
-  {
-    "id": "fr-b1-278",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "As Perguntas do Recrutador",
-    "grammarFocus": "5 Maneiras de Dizer Au revoir (B1)",
-    "theme": "Tema 50: Hipóteses (e se…)",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Cenários hipotéticos sobre viagem, trabalho e vida."
-  },
-  {
-    "id": "fr-b1-279",
-    "language": "fr",
-    "level": "B1",
-    "tag": "MISS",
-    "uiTitle": "O E-mail Profissional",
-    "grammarFocus": "E-mail profissional: assunto, pedido e fechamento",
-    "theme": "Tema 50: Hipóteses (e se…)",
-    "topicKey": "conj-ecrire",
-    "lessonRole": "reinforce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Cenários hipotéticos sobre viagem, trabalho e vida."
-  },
-  {
-    "id": "fr-b1-280",
-    "language": "fr",
-    "level": "B1",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 289–300",
-    "grammarFocus": "Revisão: lições 289–300",
-    "theme": "Tema 50: Hipóteses (e se…)",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Cenários hipotéticos sobre viagem, trabalho e vida."
-  },
-  {
-    "id": "fr-b1-281",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Lendo o Anúncio",
-    "grammarFocus": "Ler um anúncio de emprego ou uma mensagem de trabalho",
-    "theme": "Tema 50: Hipóteses (e se…)",
-    "topicKey": "conj-lire",
-    "lessonRole": "reinforce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Cenários hipotéticos sobre viagem, trabalho e vida."
-  },
-  {
-    "id": "fr-b1-282",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "A Pergunta Difícil",
-    "grammarFocus": "Par de Confusão: Rappeler VS Se rappeler VS Se souvenir",
-    "theme": "Tema 50: Hipóteses (e se…)",
-    "topicKey": "rappeler-vs-se-rappeler-vs-se-souvenir",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Cenários hipotéticos sobre viagem, trabalho e vida."
-  },
-  {
-    "id": "fr-b1-283",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Respondendo ao Recrutador",
-    "grammarFocus": "Responder numa entrevista: trajetória e exemplo concreto",
-    "theme": "Tema 50: Hipóteses (e se…)",
-    "topicKey": "conj-repondre",
-    "lessonRole": "reinforce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Cenários hipotéticos sobre viagem, trabalho e vida."
-  },
-  {
-    "id": "fr-b1-284",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "O que Eu Faço no Trabalho",
-    "grammarFocus": "Falar do que você faz no trabalho",
-    "theme": "Tema 51: Literatura curta / resumo",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ler um conto curto e resumir sem copiar."
-  },
-  {
-    "id": "fr-b1-285",
-    "language": "fr",
-    "level": "B1",
-    "tag": "MISS",
-    "uiTitle": "Marcando a Próxima Etapa",
-    "grammarFocus": "Marcar um horário e aceitar uma proposta",
-    "theme": "Tema 51: Literatura curta / resumo",
-    "topicKey": "conj-prendre",
-    "lessonRole": "reinforce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ler um conto curto e resumir sem copiar."
-  },
-  {
-    "id": "fr-b1-286",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Colocando a Tarefa de Pé",
-    "grammarFocus": "Organizar uma tarefa: mettre en place e prazo",
-    "theme": "Tema 51: Literatura curta / resumo",
-    "topicKey": "conj-mettre",
-    "lessonRole": "reinforce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ler um conto curto e resumir sem copiar."
-  },
-  {
-    "id": "fr-b1-287",
-    "language": "fr",
-    "level": "B1",
-    "tag": "VERB",
-    "uiTitle": "Aceitando a Proposta",
-    "grammarFocus": "Conjugação: Construire",
-    "theme": "Tema 51: Literatura curta / resumo",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ler um conto curto e resumir sem copiar."
-  },
-  {
-    "id": "fr-b1-288",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "O que Eu Quero no Cargo",
-    "grammarFocus": "Dizer o que você quer no cargo",
-    "theme": "Tema 51: Literatura curta / resumo",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ler um conto curto e resumir sem copiar."
-  },
-  {
-    "id": "fr-b1-289",
-    "language": "fr",
-    "level": "B1",
-    "tag": "MISS",
-    "uiTitle": "O que Dá para Fazer",
-    "grammarFocus": "Negociar o que é possível: je peux e je ne peux pas",
-    "theme": "Tema 51: Literatura curta / resumo",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ler um conto curto e resumir sem copiar."
-  },
-  {
-    "id": "fr-b1-290",
-    "language": "fr",
-    "level": "B1",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 301–312",
-    "grammarFocus": "Revisão: lições 301–312",
-    "theme": "Tema 52: Debate cultural leve",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Tradições, clichês e o que os franceses realmente fazem."
-  },
-  {
-    "id": "fr-b1-291",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "A Obrigação do Trabalho",
-    "grammarFocus": "Obrigação no trabalho: il faut e devoir",
-    "theme": "Tema 52: Debate cultural leve",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Tradições, clichês e o que os franceses realmente fazem."
-  },
-  {
-    "id": "fr-b1-292",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "O que Você Sabe Fazer",
-    "grammarFocus": "Savoir numa conversa: o que você sabe fazer",
-    "theme": "Tema 52: Debate cultural leve",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Tradições, clichês e o que os franceses realmente fazem."
-  },
-  {
-    "id": "fr-b1-293",
-    "language": "fr",
-    "level": "B1",
-    "tag": "MISS",
-    "uiTitle": "O Post Viral",
-    "grammarFocus": "Par de Confusão: Tout à coup VS Tout d'un coup",
-    "theme": "Tema 52: Debate cultural leve",
-    "topicKey": "tout-a-coup-vs-tout-d-un-coup",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Tradições, clichês e o que os franceses realmente fazem."
-  },
-  {
-    "id": "fr-b1-918",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Eu Acho que",
-    "grammarFocus": "Dar opinião antes do subjuntivo: je trouve que, à mon avis, je pense que",
-    "theme": "Tema 52: Debate cultural leve",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Tradições, clichês e o que os franceses realmente fazem."
-  },
-  {
-    "id": "fr-b1-294",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "A Ponte para o Subjuntivo",
-    "grammarFocus": "Ponte B1 > B2: Introdução ao Subjonctif",
-    "theme": "Tema 52: Debate cultural leve",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Tradições, clichês e o que os franceses realmente fazem."
-  },
-  {
-    "id": "fr-b1-295",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Reagindo ao Comentário",
-    "grammarFocus": "Reagir a um comentário: je crois que",
-    "theme": "Tema 53: Cidadania e regras do dia a dia",
-    "topicKey": "conj-croire",
-    "lessonRole": "reinforce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Reciclagem, vizinhos, regras do prédio e da cidade."
-  },
-  {
-    "id": "fr-b1-296",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Tache ou Tâche?",
-    "grammarFocus": "Par de Confusão: Une tâche VS Une tache",
-    "theme": "Tema 53: Cidadania e regras do dia a dia",
-    "topicKey": "une-tache-vs-une-tache",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Reciclagem, vizinhos, regras do prédio e da cidade."
-  },
-  {
-    "id": "fr-b1-297",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "A Revisão da Jornada B1",
-    "grammarFocus": "Revisão Geral B1",
-    "theme": "Tema 53: Cidadania e regras do dia a dia",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Reciclagem, vizinhos, regras do prédio e da cidade."
-  },
-  {
-    "id": "fr-b1-298",
-    "language": "fr",
-    "level": "B1",
-    "tag": "MISS",
-    "uiTitle": "Gente e Lugar que Você Conhece",
-    "grammarFocus": "Connaître numa conversa: pessoas e lugares",
-    "theme": "Tema 53: Cidadania e regras do dia a dia",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Reciclagem, vizinhos, regras do prédio e da cidade."
-  },
-  {
-    "id": "fr-b1-299",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "A Diferença é Fundamental",
-    "grammarFocus": "Par de Confusão: En plus VS De plus",
-    "theme": "Tema 53: Cidadania e regras do dia a dia",
-    "topicKey": "en-plus-vs-de-plus",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Reciclagem, vizinhos, regras do prédio e da cidade."
-  },
-  {
-    "id": "fr-b1-300",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Cultura da coabitação",
-    "grammarFocus": "Vivre ensemble",
-    "theme": "Tema 53: Cidadania e regras do dia a dia",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Reciclagem, vizinhos, regras do prédio e da cidade."
-  },
-  {
-    "id": "fr-b1-301",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "O Comentário Ambíguo",
-    "grammarFocus": "Par de Confusão: Ailleurs VS D'ailleurs",
-    "theme": "Tema 54: Contar um imprevisto longo",
-    "topicKey": "ailleurs-vs-d-ailleurs",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma história longa com reviravoltas e desfecho."
-  },
-  {
-    "id": "fr-b1-302",
-    "language": "fr",
-    "level": "B1",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 313–324",
-    "grammarFocus": "Revisão: lições 313–324",
-    "theme": "Tema 54: Contar um imprevisto longo",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma história longa com reviravoltas e desfecho."
-  },
-  {
-    "id": "fr-b1-303",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Na Minha Opinião",
-    "grammarFocus": "Dar opinião: à mon avis e je trouve que",
-    "theme": "Tema 54: Contar um imprevisto longo",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma história longa com reviravoltas e desfecho."
-  },
-  {
-    "id": "fr-b1-304",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Eu Acho que Não",
-    "grammarFocus": "Dar opinião: je pense que e je ne pense pas que",
-    "theme": "Tema 54: Contar um imprevisto longo",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma história longa com reviravoltas e desfecho."
-  },
-  {
-    "id": "fr-b1-305",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "De Onde Veio a Notícia",
-    "grammarFocus": "Contar de onde veio a ideia ou a notícia",
-    "theme": "Tema 54: Contar um imprevisto longo",
-    "topicKey": "conj-venir",
-    "lessonRole": "reinforce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma história longa com reviravoltas e desfecho."
-  },
-  {
-    "id": "fr-b1-306",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "Sair, Partir ou Deixar",
-    "grammarFocus": "Usar sortir, partir, quitter e laisser numa saída",
-    "theme": "Tema 54: Contar um imprevisto longo",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma história longa com reviravoltas e desfecho."
-  },
-  {
-    "id": "fr-b1-307",
-    "language": "fr",
-    "level": "B1",
-    "tag": "VERB",
-    "uiTitle": "O Plano da Semana",
-    "grammarFocus": "Contar um plano com o futuro próximo",
-    "theme": "Tema 55: Fechamento B1 — me explico com nuance",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você defende ideias com matizes e exemplos."
-  },
-  {
-    "id": "fr-b1-308",
-    "language": "fr",
-    "level": "B1",
-    "tag": "DIAL",
-    "uiTitle": "O Imprevisto",
-    "grammarFocus": "Contar um imprevisto no passado recente",
-    "theme": "Tema 55: Fechamento B1 — me explico com nuance",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você defende ideias com matizes e exemplos."
-  },
-  {
-    "id": "fr-b1-309",
-    "language": "fr",
-    "level": "B1",
-    "tag": "GRAM",
-    "uiTitle": "Inscrevendo-se no Subjuntivo",
-    "grammarFocus": "Subjonctif Présent: Formação e Quando Usar (Regulares)",
-    "theme": "Tema 55: Fechamento B1 — me explico com nuance",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você defende ideias com matizes e exemplos."
-  },
-  {
-    "id": "fr-b1-919",
-    "language": "fr",
-    "level": "B1",
-    "tag": "VERB",
-    "uiTitle": "Vou Fazer Isso",
-    "grammarFocus": "Futuro próximo na vida real: o que você vai fazer",
-    "theme": "Tema 55: Fechamento B1 — me explico com nuance",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Você defende ideias com matizes e exemplos."
-  },
-  {
-    "id": "fr-b2-310",
+    "id": "fr-b2-v5-313",
     "language": "fr",
     "level": "B2",
     "tag": "DIAL",
-    "uiTitle": "Missão: debate com nuance",
-    "grammarFocus": "Produção: tese + concessão",
-    "theme": "Tema 55: Fechamento B1 — me explico com nuance",
+    "uiTitle": "O debate na TV",
+    "grammarFocus": "Debate sobre um tema social",
+    "theme": "Tema 53: Debates na sociedade",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Você defende ideias com matizes e exemplos."
+    "arcSummary": "Hélène, uma jornalista, te convida para um debate."
   },
   {
-    "id": "fr-b2-311",
+    "id": "fr-b2-v5-314",
     "language": "fr",
     "level": "B2",
     "tag": "GRAM",
-    "uiTitle": "O Medo Não Dito",
-    "grammarFocus": "O uso do ne pleonástico (ne explétif)",
-    "theme": "Tema 55: Fechamento B1 — me explico com nuance",
+    "uiTitle": "Bien que",
+    "grammarFocus": "Concessão com subjonctif: bien que, quoique",
+    "theme": "Tema 53: Debates na sociedade",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Você defende ideias com matizes e exemplos."
+    "arcSummary": "Hélène, uma jornalista, te convida para um debate."
   },
   {
-    "id": "fr-b2-312",
-    "language": "fr",
-    "level": "B2",
-    "tag": "VERB",
-    "uiTitle": "A Surpresa no Olhar",
-    "grammarFocus": "Subjonctif Présent: Verbos Irregulares (Faire, Aller, Savoir)",
-    "theme": "Tema 56: Oratória — estruturar um ponto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Montar um ponto oral claro: gancho, tese, prova, fecho."
-  },
-  {
-    "id": "fr-b2-313",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "Opiniões em Conflito",
-    "grammarFocus": "Indicativo VS Subjuntivo: Verbos de Opinião",
-    "theme": "Tema 56: Oratória — estruturar um ponto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Montar um ponto oral claro: gancho, tese, prova, fecho."
-  },
-  {
-    "id": "fr-b2-314",
-    "language": "fr",
-    "level": "B2",
-    "tag": "VERB",
-    "uiTitle": "Vontades Profundas",
-    "grammarFocus": "Subjonctif: Necessidade e Vontade",
-    "theme": "Tema 56: Oratória — estruturar um ponto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Montar um ponto oral claro: gancho, tese, prova, fecho."
-  },
-  {
-    "id": "fr-b2-315",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "Memórias Passadas",
-    "grammarFocus": "Plus-que-parfait: Formação e Quando Usar",
-    "theme": "Tema 56: Oratória — estruturar um ponto",
-    "lessonRole": "introduce",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Montar um ponto oral claro: gancho, tese, prova, fecho."
-  },
-  {
-    "id": "fr-b2-316",
-    "language": "fr",
-    "level": "B2",
-    "tag": "MISS",
-    "uiTitle": "Dúvidas Corrosivas",
-    "grammarFocus": "Subjonctif: Dúvida e Incerteza",
-    "theme": "Tema 56: Oratória — estruturar um ponto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Montar um ponto oral claro: gancho, tese, prova, fecho."
-  },
-  {
-    "id": "fr-b2-317",
-    "language": "fr",
-    "level": "B2",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 325–336",
-    "grammarFocus": "Revisão: lições 325–336",
-    "theme": "Tema 56: Oratória — estruturar um ponto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Montar um ponto oral claro: gancho, tese, prova, fecho."
-  },
-  {
-    "id": "fr-b2-318",
-    "language": "fr",
-    "level": "B2",
-    "tag": "VERB",
-    "uiTitle": "Aceitando Concessões",
-    "grammarFocus": "Subjonctif: Orações Concessivas",
-    "theme": "Tema 57: Expressões elevadas",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Substituir gíria por formulações mais elegantes."
-  },
-  {
-    "id": "fr-b2-319",
-    "language": "fr",
-    "level": "B2",
-    "tag": "MISS",
-    "uiTitle": "Propósitos Secretos",
-    "grammarFocus": "Subjonctif: Finalidade e Negativa (Sans que)",
-    "theme": "Tema 57: Expressões elevadas",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Substituir gíria por formulações mais elegantes."
-  },
-  {
-    "id": "fr-b2-320",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "Nominalização",
-    "grammarFocus": "De verbo a substantivo abstrato",
-    "theme": "Tema 57: Expressões elevadas",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Substituir gíria por formulações mais elegantes."
-  },
-  {
-    "id": "fr-b2-321",
-    "language": "fr",
-    "level": "B2",
-    "tag": "VERB",
-    "uiTitle": "E Se a História Fosse Outra",
-    "grammarFocus": "Hipóteses sobre o Passado (3ª Condicional)",
-    "theme": "Tema 57: Expressões elevadas",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Substituir gíria por formulações mais elegantes."
-  },
-  {
-    "id": "fr-b2-322",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "O Futuro Já Terminou",
-    "grammarFocus": "Futur Antérieur: Formação e Uso",
-    "theme": "Tema 57: Expressões elevadas",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Substituir gíria por formulações mais elegantes."
-  },
-  {
-    "id": "fr-b2-323",
-    "language": "fr",
-    "level": "B2",
-    "tag": "VERB",
-    "uiTitle": "Contando o que Disseram",
-    "grammarFocus": "Discurso Indireto no Passado (B2)",
-    "theme": "Tema 57: Expressões elevadas",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Substituir gíria por formulações mais elegantes."
-  },
-  {
-    "id": "fr-b2-324",
-    "language": "fr",
-    "level": "B2",
-    "tag": "VERB",
-    "uiTitle": "Fazendo Outro Fazer",
-    "grammarFocus": "Construções Causativas: Faire e infinitivo",
-    "theme": "Tema 58: Francês da rua vs formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Mesma ideia, dois registros — e saber trocar."
-  },
-  {
-    "id": "fr-b2-325",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "O Primeiro Dia como Chefe",
-    "grammarFocus": "Causativas Reflexivas: Se fazer e Se deixar",
-    "theme": "Tema 58: Francês da rua vs formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Mesma ideia, dois registros — e saber trocar."
-  },
-  {
-    "id": "fr-b2-326",
-    "language": "fr",
-    "level": "B2",
-    "tag": "MISS",
-    "uiTitle": "Delegando com Clareza",
-    "grammarFocus": "O uso do Infinitivo Passado",
-    "theme": "Tema 58: Francês da rua vs formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Mesma ideia, dois registros — e saber trocar."
-  },
-  {
-    "id": "fr-b2-327",
+    "id": "fr-b2-v5-315",
     "language": "fr",
     "level": "B2",
     "tag": "GRAM",
-    "uiTitle": "Ordens Firmes",
-    "grammarFocus": "Imperativo com Pronomes Duplos",
-    "theme": "Tema 58: Francês da rua vs formal",
+    "uiTitle": "Je doute que",
+    "grammarFocus": "Subjonctif depois de dúvida e possibilidade: douter que, il est possible que, je ne crois pas que",
+    "theme": "Tema 53: Debates na sociedade",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Mesma ideia, dois registros — e saber trocar."
+    "arcSummary": "Hélène, uma jornalista, te convida para um debate."
   },
   {
-    "id": "fr-b2-328",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "Estruturando a Fala",
-    "grammarFocus": "Marcadores Discursivos: Adição e Estruturação",
-    "theme": "Tema 58: Francês da rua vs formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Mesma ideia, dois registros — e saber trocar."
-  },
-  {
-    "id": "fr-b2-329",
-    "language": "fr",
-    "level": "B2",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 337–348",
-    "grammarFocus": "Revisão: lições 337–348",
-    "theme": "Tema 58: Francês da rua vs formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Mesma ideia, dois registros — e saber trocar."
-  },
-  {
-    "id": "fr-b2-330",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "Abrir a negociação",
-    "grammarFocus": "Fórmulas de abertura",
-    "theme": "Tema 59: Negociação / reunião difícil",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma reunião com interesse conflitante."
-  },
-  {
-    "id": "fr-b2-331",
-    "language": "fr",
-    "level": "B2",
-    "tag": "GRAM",
-    "uiTitle": "Enfatizando a Urgência",
-    "grammarFocus": "Par de Confusão: Si VS Tellement VS Tant",
-    "theme": "Tema 59: Negociação / reunião difícil",
-    "topicKey": "si-vs-tellement-vs-tant",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma reunião com interesse conflitante."
-  },
-  {
-    "id": "fr-b2-332",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "Decidindo com Firmeza",
-    "grammarFocus": "Par de Confusão: Décider de VS Se decidir à",
-    "theme": "Tema 59: Negociação / reunião difícil",
-    "topicKey": "decider-de-vs-se-decidir-a",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma reunião com interesse conflitante."
-  },
-  {
-    "id": "fr-b2-333",
-    "language": "fr",
-    "level": "B2",
-    "tag": "GRAM",
-    "uiTitle": "Mudança de Rumo",
-    "grammarFocus": "Par de Confusão: Déménager VS Aménager",
-    "theme": "Tema 59: Negociação / reunião difícil",
-    "topicKey": "demenager-vs-amenager",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma reunião com interesse conflitante."
-  },
-  {
-    "id": "fr-b2-334",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "Fatos Reais vs Aparentes",
-    "grammarFocus": "Par de Confusão: En fait VS Au fait (B2)",
-    "theme": "Tema 59: Negociação / reunião difícil",
-    "topicKey": "en-fait-vs-au-fait-b2",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma reunião com interesse conflitante."
-  },
-  {
-    "id": "fr-b2-335",
-    "language": "fr",
-    "level": "B2",
-    "tag": "GRAM",
-    "uiTitle": "Apontando com Precisão",
-    "grammarFocus": "Par de Confusão: Y VS En (B2)",
-    "theme": "Tema 59: Negociação / reunião difícil",
-    "topicKey": "y-vs-en-b2",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Uma reunião com interesse conflitante."
-  },
-  {
-    "id": "fr-b2-336",
-    "language": "fr",
-    "level": "B2",
-    "tag": "VERB",
-    "uiTitle": "O Relatório de Performance",
-    "grammarFocus": "Voz Passiva Avançada e Passiva Pronominal",
-    "theme": "Tema 60: Argumentar com concessões",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ganhar credibilidade cedendo o que é justo."
-  },
-  {
-    "id": "fr-b2-337",
-    "language": "fr",
-    "level": "B2",
-    "tag": "GRAM",
-    "uiTitle": "A Reunião de Crise",
-    "grammarFocus": "Frases Condicionais Mistas (Condition Mixte)",
-    "theme": "Tema 60: Argumentar com concessões",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ganhar credibilidade cedendo o que é justo."
-  },
-  {
-    "id": "fr-b2-338",
-    "language": "fr",
-    "level": "B2",
-    "tag": "MISS",
-    "uiTitle": "O Discurso de Fim de Ano",
-    "grammarFocus": "Redação: Carta Aberta a Colaboradores",
-    "theme": "Tema 60: Argumentar com concessões",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ganhar credibilidade cedendo o que é justo."
-  },
-  {
-    "id": "fr-b2-339",
-    "language": "fr",
-    "level": "B2",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 349–360",
-    "grammarFocus": "Revisão: lições 349–360",
-    "theme": "Tema 60: Argumentar com concessões",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ganhar credibilidade cedendo o que é justo."
-  },
-  {
-    "id": "fr-b2-340",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "Conectores de contraste",
-    "grammarFocus": "Pourtant, néanmoins, or",
-    "theme": "Tema 60: Argumentar com concessões",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ganhar credibilidade cedendo o que é justo."
-  },
-  {
-    "id": "fr-b2-920",
-    "language": "fr",
-    "level": "B2",
-    "tag": "GRAM",
-    "uiTitle": "Por Outro Lado",
-    "grammarFocus": "Conectores de oposição: cependant, en revanche, toutefois, néanmoins",
-    "theme": "Tema 60: Argumentar com concessões",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ganhar credibilidade cedendo o que é justo."
-  },
-  {
-    "id": "fr-b2-341",
-    "language": "fr",
-    "level": "B2",
-    "tag": "GRAM",
-    "uiTitle": "A Primeira Página",
-    "grammarFocus": "Particípio Presente vs Adjetivo Verbal",
-    "theme": "Tema 61: Mídia e manchetes",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ler manchetes e explicar o que está em jogo."
-  },
-  {
-    "id": "fr-b2-342",
+    "id": "fr-b2-v5-316",
     "language": "fr",
     "level": "B2",
     "tag": "VOC",
-    "uiTitle": "Medidas Precisas",
-    "grammarFocus": "Medidas e Frações (Avançado)",
-    "theme": "Tema 61: Mídia e manchetes",
+    "uiTitle": "Sociedade",
+    "grammarFocus": "Vocabulário: l'inégalité, la réforme, le citoyen",
+    "theme": "Tema 53: Debates na sociedade",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Ler manchetes e explicar o que está em jogo."
+    "arcSummary": "Hélène, uma jornalista, te convida para um debate."
   },
   {
-    "id": "fr-b2-343",
+    "id": "fr-b2-v5-317",
     "language": "fr",
     "level": "B2",
     "tag": "EXPR",
-    "uiTitle": "O Capítulo Misterioso",
-    "grammarFocus": "5 Expressões avançadas com Y",
-    "theme": "Tema 61: Mídia e manchetes",
+    "uiTitle": "Certes… mais",
+    "grammarFocus": "Concessão: certes, il est vrai que, malgré",
+    "theme": "Tema 53: Debates na sociedade",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Ler manchetes e explicar o que está em jogo."
+    "arcSummary": "Hélène, uma jornalista, te convida para um debate."
   },
   {
-    "id": "fr-b2-344",
+    "id": "fr-b2-v5-318",
     "language": "fr",
     "level": "B2",
     "tag": "MISS",
-    "uiTitle": "A Rede Traz Ganhos?",
-    "grammarFocus": "Redação: Prós e Contras das Redes Sociais",
-    "theme": "Tema 61: Mídia e manchetes",
+    "uiTitle": "Defender um ponto de vista",
+    "grammarFocus": "Tese, concessão e conclusão",
+    "theme": "Tema 53: Debates na sociedade",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Ler manchetes e explicar o que está em jogo."
+    "arcSummary": "Hélène, uma jornalista, te convida para um debate."
   },
   {
-    "id": "fr-b2-345",
+    "id": "fr-b2-v5-319",
     "language": "fr",
     "level": "B2",
-    "tag": "CULT",
-    "uiTitle": "A Escola em Questão",
-    "grammarFocus": "Redação: Educação Moderna e Sociedade",
-    "theme": "Tema 61: Mídia e manchetes",
+    "tag": "DIAL",
+    "uiTitle": "A nova descoberta",
+    "grammarFocus": "Comentar uma descoberta científica",
+    "theme": "Tema 54: Ciência e tecnologia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Ler manchetes e explicar o que está em jogo."
+    "arcSummary": "Vocês comentam uma descoberta científica recente."
   },
   {
-    "id": "fr-b2-346",
+    "id": "fr-b2-v5-320",
     "language": "fr",
     "level": "B2",
-    "tag": "EXPR",
-    "uiTitle": "No Salão de Leitura",
-    "grammarFocus": "5 Expressões avançadas com En",
-    "theme": "Tema 61: Mídia e manchetes",
+    "tag": "GRAM",
+    "uiTitle": "Sera construit",
+    "grammarFocus": "Voz passiva no futuro, no conditionnel e com modais",
+    "theme": "Tema 54: Ciência e tecnologia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Ler manchetes e explicar o que está em jogo."
+    "arcSummary": "Vocês comentam uma descoberta científica recente."
   },
   {
-    "id": "fr-b2-347",
+    "id": "fr-b2-v5-321",
     "language": "fr",
     "level": "B2",
-    "tag": "MISS",
-    "uiTitle": "A Ameaça Invisível",
-    "grammarFocus": "Redação: Inteligência Artificial e Futuro",
-    "theme": "Tema 62: Ironia e subtexto",
+    "tag": "GRAM",
+    "uiTitle": "Ça se vend bien",
+    "grammarFocus": "Passiva pronominal (se vendre) e se faire + infinitivo",
+    "theme": "Tema 54: Ciência e tecnologia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Quando o sentido não está na frase literal."
+    "arcSummary": "Vocês comentam uma descoberta científica recente."
   },
   {
-    "id": "fr-b2-348",
+    "id": "fr-b2-v5-322",
     "language": "fr",
     "level": "B2",
-    "tag": "CULT",
-    "uiTitle": "Os Limites do Justo",
-    "grammarFocus": "Redação: Ética e Sociedade",
-    "theme": "Tema 62: Ironia e subtexto",
+    "tag": "VOC",
+    "uiTitle": "Ciência",
+    "grammarFocus": "Vocabulário científico: la recherche, l'expérience, la découverte",
+    "theme": "Tema 54: Ciência e tecnologia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Quando o sentido não está na frase literal."
+    "arcSummary": "Vocês comentam uma descoberta científica recente."
   },
   {
-    "id": "fr-b2-349",
+    "id": "fr-b2-v5-323",
     "language": "fr",
     "level": "B2",
-    "tag": "EXPR",
-    "uiTitle": "O Preço da Página",
-    "grammarFocus": "5 Expressões sobre Dinheiro e Gastos",
-    "theme": "Tema 62: Ironia e subtexto",
+    "tag": "GRAM",
+    "uiTitle": "Découvrir → la découverte",
+    "grammarFocus": "Nominalização: do verbo ao substantivo",
+    "theme": "Tema 54: Ciência e tecnologia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Quando o sentido não está na frase literal."
+    "arcSummary": "Vocês comentam uma descoberta científica recente."
   },
   {
-    "id": "fr-b2-350",
+    "id": "fr-b2-v5-324",
     "language": "fr",
     "level": "B2",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 361–372",
-    "grammarFocus": "Revisão: lições 361–372",
-    "theme": "Tema 62: Ironia e subtexto",
+    "uiTitle": "Revisão dos temas 53 e 54",
+    "grammarFocus": "Lições 313–323: ouvir, produzir e falar",
+    "theme": "Tema 54: Ciência e tecnologia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Quando o sentido não está na frase literal."
+    "arcSummary": "Vocês comentam uma descoberta científica recente."
   },
   {
-    "id": "fr-b2-351",
-    "language": "fr",
-    "level": "B2",
-    "tag": "EXPR",
-    "uiTitle": "O Ofício Escrito",
-    "grammarFocus": "5 Expressões sobre Trabalho e Carreira",
-    "theme": "Tema 62: Ironia e subtexto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Quando o sentido não está na frase literal."
-  },
-  {
-    "id": "fr-b2-352",
+    "id": "fr-b2-v5-325",
     "language": "fr",
     "level": "B2",
     "tag": "DIAL",
-    "uiTitle": "Fábulas Contemporâneas",
-    "grammarFocus": "5 Expressões sobre Animais e Natureza",
-    "theme": "Tema 62: Ironia e subtexto",
+    "uiTitle": "Eu deveria ter…",
+    "grammarFocus": "Arrependimentos",
+    "theme": "Tema 55: Arrependimentos",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Quando o sentido não está na frase literal."
+    "arcSummary": "Hélène fala das escolhas que mudaram a vida dela."
   },
   {
-    "id": "fr-b2-353",
+    "id": "fr-b2-v5-326",
+    "language": "fr",
+    "level": "B2",
+    "tag": "VERB",
+    "uiTitle": "J'aurais dû",
+    "grammarFocus": "Conditionnel passé: formação e uso",
+    "theme": "Tema 55: Arrependimentos",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène fala das escolhas que mudaram a vida dela."
+  },
+  {
+    "id": "fr-b2-v5-327",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Si j'avais su",
+    "grammarFocus": "Si + plus-que-parfait, conditionnel passé",
+    "theme": "Tema 55: Arrependimentos",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène fala das escolhas que mudaram a vida dela."
+  },
+  {
+    "id": "fr-b2-v5-328",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Os três tipos de si",
+    "grammarFocus": "Os três tipos de frase com si",
+    "theme": "Tema 55: Arrependimentos",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène fala das escolhas que mudaram a vida dela."
+  },
+  {
+    "id": "fr-b2-v5-329",
     "language": "fr",
     "level": "B2",
     "tag": "EXPR",
-    "uiTitle": "O Último Verso",
-    "grammarFocus": "5 Expressões de Alta Eloquência",
-    "theme": "Tema 63: Relatar o que foi dito (avançado)",
+    "uiTitle": "Si seulement",
+    "grammarFocus": "Expressões de arrependimento: j'aurais aimé, tant pis, si seulement",
+    "theme": "Tema 55: Arrependimentos",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Atas, rumores e citações fiéis."
+    "arcSummary": "Hélène fala das escolhas que mudaram a vida dela."
   },
   {
-    "id": "fr-b2-354",
+    "id": "fr-b2-v5-330",
     "language": "fr",
     "level": "B2",
     "tag": "MISS",
-    "uiTitle": "Escrevendo a Carta",
-    "grammarFocus": "Redação: Carta de Motivação Formal",
-    "theme": "Tema 63: Relatar o que foi dito (avançado)",
+    "uiTitle": "A escolha que mudou tudo",
+    "grammarFocus": "Narrar uma decisão e imaginar outro caminho",
+    "theme": "Tema 55: Arrependimentos",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Atas, rumores e citações fiéis."
+    "arcSummary": "Hélène fala das escolhas que mudaram a vida dela."
   },
   {
-    "id": "fr-b2-355",
+    "id": "fr-b2-v5-331",
     "language": "fr",
     "level": "B2",
     "tag": "DIAL",
-    "uiTitle": "O Beurre e o Argent",
-    "grammarFocus": "Avoir le beurre et l'argent du beurre",
-    "theme": "Tema 63: Relatar o que foi dito (avançado)",
+    "uiTitle": "O futuro da profissão",
+    "grammarFocus": "Carreira e futuro",
+    "theme": "Tema 56: Mercado de trabalho",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Atas, rumores e citações fiéis."
+    "arcSummary": "Você pensa no futuro da sua carreira."
   },
   {
-    "id": "fr-b2-356",
+    "id": "fr-b2-v5-332",
+    "language": "fr",
+    "level": "B2",
+    "tag": "VERB",
+    "uiTitle": "J'aurai fini",
+    "grammarFocus": "Futur antérieur: formação e uso",
+    "theme": "Tema 56: Mercado de trabalho",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você pensa no futuro da sua carreira."
+  },
+  {
+    "id": "fr-b2-v5-333",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Quand j'aurai fini",
+    "grammarFocus": "Futur antérieur com quand, dès que, après que",
+    "theme": "Tema 56: Mercado de trabalho",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você pensa no futuro da sua carreira."
+  },
+  {
+    "id": "fr-b2-v5-334",
+    "language": "fr",
+    "level": "B2",
+    "tag": "VOC",
+    "uiTitle": "Mercado de trabalho",
+    "grammarFocus": "Vocabulário: le chômage, l'embauche, le télétravail",
+    "theme": "Tema 56: Mercado de trabalho",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você pensa no futuro da sua carreira."
+  },
+  {
+    "id": "fr-b2-v5-335",
+    "language": "fr",
+    "level": "B2",
+    "tag": "VERB",
+    "uiTitle": "Après avoir fini",
+    "grammarFocus": "Infinitivo passado: après avoir fait, après être parti",
+    "theme": "Tema 56: Mercado de trabalho",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você pensa no futuro da sua carreira."
+  },
+  {
+    "id": "fr-b2-v5-336",
+    "language": "fr",
+    "level": "B2",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 55 e 56",
+    "grammarFocus": "Lições 325–335: ouvir, produzir e falar",
+    "theme": "Tema 56: Mercado de trabalho",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você pensa no futuro da sua carreira."
+  },
+  {
+    "id": "fr-b2-v5-337",
+    "language": "fr",
+    "level": "B2",
+    "tag": "DIAL",
+    "uiTitle": "Fechar o acordo",
+    "grammarFocus": "Negociação com um cliente",
+    "theme": "Tema 57: Negociação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você negocia um contrato com um cliente difícil."
+  },
+  {
+    "id": "fr-b2-v5-338",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Il a dit qu'il viendrait",
+    "grammarFocus": "Discurso indireto no passado: concordância dos tempos",
+    "theme": "Tema 57: Negociação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você negocia um contrato com um cliente difícil."
+  },
+  {
+    "id": "fr-b2-v5-339",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Il m'a demandé de…",
+    "grammarFocus": "Ordens e pedidos no discurso indireto",
+    "theme": "Tema 57: Negociação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você negocia um contrato com um cliente difícil."
+  },
+  {
+    "id": "fr-b2-v5-340",
+    "language": "fr",
+    "level": "B2",
+    "tag": "VOC",
+    "uiTitle": "Negócios",
+    "grammarFocus": "Vocabulário: le devis, le contrat, la remise, l'échéance",
+    "theme": "Tema 57: Negociação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você negocia um contrato com um cliente difícil."
+  },
+  {
+    "id": "fr-b2-v5-341",
     "language": "fr",
     "level": "B2",
     "tag": "EXPR",
-    "uiTitle": "Pedalando na Choucroute",
-    "grammarFocus": "Pédaler dans la choucroute (Expressões Idiomáticas)",
-    "theme": "Tema 63: Relatar o que foi dito (avançado)",
+    "uiTitle": "On pourrait envisager",
+    "grammarFocus": "Expressões de negociação: on pourrait envisager, sous réserve de",
+    "theme": "Tema 57: Negociação",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Atas, rumores e citações fiéis."
+    "arcSummary": "Você negocia um contrato com um cliente difícil."
   },
   {
-    "id": "fr-b2-357",
+    "id": "fr-b2-v5-342",
+    "language": "fr",
+    "level": "B2",
+    "tag": "MISS",
+    "uiTitle": "Negociar um prazo",
+    "grammarFocus": "Negociar condições por e-mail",
+    "theme": "Tema 57: Negociação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você negocia um contrato com um cliente difícil."
+  },
+  {
+    "id": "fr-b2-v5-343",
+    "language": "fr",
+    "level": "B2",
+    "tag": "DIAL",
+    "uiTitle": "Você leu a manchete?",
+    "grammarFocus": "Comentar notícias",
+    "theme": "Tema 58: Mídia e manchetes",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène te mostra como uma notícia é construída."
+  },
+  {
+    "id": "fr-b2-v5-344",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Faire réparer",
+    "grammarFocus": "Construções causativas: faire + infinitivo, laisser + infinitivo",
+    "theme": "Tema 58: Mídia e manchetes",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène te mostra como uma notícia é construída."
+  },
+  {
+    "id": "fr-b2-v5-345",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Manchetes nominais",
+    "grammarFocus": "Estilo de manchete: nominalização e passiva",
+    "theme": "Tema 58: Mídia e manchetes",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène te mostra como uma notícia é construída."
+  },
+  {
+    "id": "fr-b2-v5-346",
+    "language": "fr",
+    "level": "B2",
+    "tag": "VOC",
+    "uiTitle": "Imprensa",
+    "grammarFocus": "Vocabulário: le journal, l'éditorial, la source, le fait divers",
+    "theme": "Tema 58: Mídia e manchetes",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène te mostra como uma notícia é construída."
+  },
+  {
+    "id": "fr-b2-v5-347",
+    "language": "fr",
+    "level": "B2",
+    "tag": "EXPR",
+    "uiTitle": "Selon les sources",
+    "grammarFocus": "Relatar com distância: selon, d'après, il semblerait que",
+    "theme": "Tema 58: Mídia e manchetes",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène te mostra como uma notícia é construída."
+  },
+  {
+    "id": "fr-b2-v5-348",
+    "language": "fr",
+    "level": "B2",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 57 e 58",
+    "grammarFocus": "Lições 337–347: ouvir, produzir e falar",
+    "theme": "Tema 58: Mídia e manchetes",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène te mostra como uma notícia é construída."
+  },
+  {
+    "id": "fr-b2-v5-349",
+    "language": "fr",
+    "level": "B2",
+    "tag": "DIAL",
+    "uiTitle": "Choque cultural",
+    "grammarFocus": "Diferenças culturais",
+    "theme": "Tema 59: Viagens e culturas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Uma viagem pela francofonia mostra outras culturas."
+  },
+  {
+    "id": "fr-b2-v5-350",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Lequel, laquelle",
+    "grammarFocus": "Relativos compostos com preposição: avec lequel, pour laquelle",
+    "theme": "Tema 59: Viagens e culturas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Uma viagem pela francofonia mostra outras culturas."
+  },
+  {
+    "id": "fr-b2-v5-351",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Auquel, duquel",
+    "grammarFocus": "Auquel, duquel, à côté duquel",
+    "theme": "Tema 59: Viagens e culturas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Uma viagem pela francofonia mostra outras culturas."
+  },
+  {
+    "id": "fr-b2-v5-352",
+    "language": "fr",
+    "level": "B2",
+    "tag": "VOC",
+    "uiTitle": "Culturas e costumes",
+    "grammarFocus": "Vocabulário de culturas e tradições",
+    "theme": "Tema 59: Viagens e culturas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Uma viagem pela francofonia mostra outras culturas."
+  },
+  {
+    "id": "fr-b2-v5-353",
+    "language": "fr",
+    "level": "B2",
+    "tag": "CULT",
+    "uiTitle": "A francofonia",
+    "grammarFocus": "O francês no Québec, na Bélgica e na África",
+    "theme": "Tema 59: Viagens e culturas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Uma viagem pela francofonia mostra outras culturas."
+  },
+  {
+    "id": "fr-b2-v5-354",
+    "language": "fr",
+    "level": "B2",
+    "tag": "MISS",
+    "uiTitle": "Comparar culturas",
+    "grammarFocus": "Comparar costumes do Brasil e da França",
+    "theme": "Tema 59: Viagens e culturas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Uma viagem pela francofonia mostra outras culturas."
+  },
+  {
+    "id": "fr-b2-v5-355",
+    "language": "fr",
+    "level": "B2",
+    "tag": "DIAL",
+    "uiTitle": "No museu",
+    "grammarFocus": "Visita a uma exposição",
+    "theme": "Tema 60: Arte e criatividade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Vocês visitam uma exposição no Centre Pompidou."
+  },
+  {
+    "id": "fr-b2-v5-356",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Fatigant ou fatiguant?",
+    "grammarFocus": "Particípio presente × adjetivo verbal",
+    "theme": "Tema 60: Arte e criatividade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Vocês visitam uma exposição no Centre Pompidou."
+  },
+  {
+    "id": "fr-b2-v5-357",
+    "language": "fr",
+    "level": "B2",
+    "tag": "VOC",
+    "uiTitle": "Arte",
+    "grammarFocus": "Vocabulário: le tableau, l'œuvre, le peintre, la sculpture",
+    "theme": "Tema 60: Arte e criatividade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Vocês visitam uma exposição no Centre Pompidou."
+  },
+  {
+    "id": "fr-b2-v5-358",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Ayant fini",
+    "grammarFocus": "Particípio composto: ayant fait, étant parti",
+    "theme": "Tema 60: Arte e criatividade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Vocês visitam uma exposição no Centre Pompidou."
+  },
+  {
+    "id": "fr-b2-v5-359",
+    "language": "fr",
+    "level": "B2",
+    "tag": "EXPR",
+    "uiTitle": "Descrever uma obra",
+    "grammarFocus": "Expressões para descrever e interpretar uma obra",
+    "theme": "Tema 60: Arte e criatividade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Vocês visitam uma exposição no Centre Pompidou."
+  },
+  {
+    "id": "fr-b2-v5-360",
+    "language": "fr",
+    "level": "B2",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 59 e 60",
+    "grammarFocus": "Lições 349–359: ouvir, produzir e falar",
+    "theme": "Tema 60: Arte e criatividade",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Vocês visitam uma exposição no Centre Pompidou."
+  },
+  {
+    "id": "fr-b2-v5-361",
+    "language": "fr",
+    "level": "B2",
+    "tag": "DIAL",
+    "uiTitle": "Eleições",
+    "grammarFocus": "Conversa sobre eleições",
+    "theme": "Tema 61: Política e cidadania",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "É época de eleições na França."
+  },
+  {
+    "id": "fr-b2-v5-362",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Condicionais mistas",
+    "grammarFocus": "Si + plus-que-parfait com conditionnel présent",
+    "theme": "Tema 61: Política e cidadania",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "É época de eleições na França."
+  },
+  {
+    "id": "fr-b2-v5-363",
+    "language": "fr",
+    "level": "B2",
+    "tag": "VOC",
+    "uiTitle": "Política",
+    "grammarFocus": "Vocabulário: le vote, le gouvernement, l'élu, le droit",
+    "theme": "Tema 61: Política e cidadania",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "É época de eleições na França."
+  },
+  {
+    "id": "fr-b2-v5-364",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Cependant, en revanche",
+    "grammarFocus": "Conectores de oposição: cependant, toutefois, en revanche, néanmoins",
+    "theme": "Tema 61: Política e cidadania",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "É época de eleições na França."
+  },
+  {
+    "id": "fr-b2-v5-365",
+    "language": "fr",
+    "level": "B2",
+    "tag": "EXPR",
+    "uiTitle": "D'une part… d'autre part",
+    "grammarFocus": "Estruturar argumentos: d'une part… d'autre part, d'ailleurs",
+    "theme": "Tema 61: Política e cidadania",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "É época de eleições na França."
+  },
+  {
+    "id": "fr-b2-v5-366",
+    "language": "fr",
+    "level": "B2",
+    "tag": "MISS",
+    "uiTitle": "Um discurso curto",
+    "grammarFocus": "Propor uma melhoria para o bairro",
+    "theme": "Tema 61: Política e cidadania",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "É época de eleições na França."
+  },
+  {
+    "id": "fr-b2-v5-367",
+    "language": "fr",
+    "level": "B2",
+    "tag": "DIAL",
+    "uiTitle": "Por que fazemos isso?",
+    "grammarFocus": "Hábitos e comportamento",
+    "theme": "Tema 62: Psicologia e comportamento",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Por que fazemos o que fazemos?"
+  },
+  {
+    "id": "fr-b2-v5-368",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "C'est lui qui",
+    "grammarFocus": "Mise en relief: c'est… qui, c'est… que",
+    "theme": "Tema 62: Psicologia e comportamento",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Por que fazemos o que fazemos?"
+  },
+  {
+    "id": "fr-b2-v5-369",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Ce qui, ce que, ce dont",
+    "grammarFocus": "Relativos neutros: ce qui, ce que, ce dont",
+    "theme": "Tema 62: Psicologia e comportamento",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Por que fazemos o que fazemos?"
+  },
+  {
+    "id": "fr-b2-v5-370",
+    "language": "fr",
+    "level": "B2",
+    "tag": "VOC",
+    "uiTitle": "Psicologia",
+    "grammarFocus": "Vocabulário: la motivation, l'angoisse, le comportement",
+    "theme": "Tema 62: Psicologia e comportamento",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Por que fazemos o que fazemos?"
+  },
+  {
+    "id": "fr-b2-v5-371",
+    "language": "fr",
+    "level": "B2",
+    "tag": "EXPR",
+    "uiTitle": "Avant qu'il ne parte",
+    "grammarFocus": "Ne explétif: avant qu'il ne parte, j'ai peur qu'il ne pleuve",
+    "theme": "Tema 62: Psicologia e comportamento",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Por que fazemos o que fazemos?"
+  },
+  {
+    "id": "fr-b2-v5-372",
+    "language": "fr",
+    "level": "B2",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 61 e 62",
+    "grammarFocus": "Lições 361–371: ouvir, produzir e falar",
+    "theme": "Tema 62: Psicologia e comportamento",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Por que fazemos o que fazemos?"
+  },
+  {
+    "id": "fr-b2-v5-373",
+    "language": "fr",
+    "level": "B2",
+    "tag": "DIAL",
+    "uiTitle": "Não leve a sério!",
+    "grammarFocus": "Piadas e mal-entendidos",
+    "theme": "Tema 63: Humor e expressões idiomáticas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Piadas e expressões que só um francês entende."
+  },
+  {
+    "id": "fr-b2-v5-374",
+    "language": "fr",
+    "level": "B2",
+    "tag": "EXPR",
+    "uiTitle": "Poser un lapin",
+    "grammarFocus": "Expressões idiomáticas com animais: poser un lapin, avoir un chat dans la gorge",
+    "theme": "Tema 63: Humor e expressões idiomáticas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Piadas e expressões que só um francês entende."
+  },
+  {
+    "id": "fr-b2-v5-375",
+    "language": "fr",
+    "level": "B2",
+    "tag": "EXPR",
+    "uiTitle": "Les carottes sont cuites",
+    "grammarFocus": "Expressões idiomáticas com comida: les carottes sont cuites, raconter des salades",
+    "theme": "Tema 63: Humor e expressões idiomáticas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Piadas e expressões que só um francês entende."
+  },
+  {
+    "id": "fr-b2-v5-376",
+    "language": "fr",
+    "level": "B2",
+    "tag": "VOC",
+    "uiTitle": "Bouquin, boulot, bagnole",
+    "grammarFocus": "Registro familiar × padrão no vocabulário",
+    "theme": "Tema 63: Humor e expressões idiomáticas",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Piadas e expressões que só um francês entende."
+  },
+  {
+    "id": "fr-b2-v5-377",
     "language": "fr",
     "level": "B2",
     "tag": "PRON",
-    "uiTitle": "Palavras que Soam Igual",
-    "grammarFocus": "Homófonos B2: Bar/barre, Celle/sel/selle",
-    "theme": "Tema 63: Relatar o que foi dito (avançado)",
+    "uiTitle": "Compte, conte, comte",
+    "grammarFocus": "Homófonos e trocadilhos: compte, conte, comte; mer, mère, maire",
+    "theme": "Tema 63: Humor e expressões idiomáticas",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Atas, rumores e citações fiéis."
+    "arcSummary": "Piadas e expressões que só um francês entende."
   },
   {
-    "id": "fr-b2-358",
-    "language": "fr",
-    "level": "B2",
-    "tag": "GRAM",
-    "uiTitle": "C'est ou Il est?",
-    "grammarFocus": "C'est VS Il est (Refino B2)",
-    "theme": "Tema 63: Relatar o que foi dito (avançado)",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Atas, rumores e citações fiéis."
-  },
-  {
-    "id": "fr-b2-359",
+    "id": "fr-b2-v5-378",
     "language": "fr",
     "level": "B2",
     "tag": "MISS",
-    "uiTitle": "A Ponte para o C1",
-    "grammarFocus": "Ponte B2 > C1: Inversão Estilística",
-    "theme": "Tema 64: Escrever e-mail formal",
+    "uiTitle": "Explicar uma expressão",
+    "grammarFocus": "Explicar uma expressão francesa para um brasileiro",
+    "theme": "Tema 63: Humor e expressões idiomáticas",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Do objeto à fórmula de polidez final."
+    "arcSummary": "Piadas e expressões que só um francês entende."
   },
   {
-    "id": "fr-b2-360",
+    "id": "fr-b2-v5-379",
+    "language": "fr",
+    "level": "B2",
+    "tag": "DIAL",
+    "uiTitle": "Mesa-redonda",
+    "grammarFocus": "Debate com vários pontos de vista",
+    "theme": "Tema 64: Fechamento B2: registro sob controle",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você participa de uma mesa-redonda."
+  },
+  {
+    "id": "fr-b2-v5-380",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Revisão dos modos",
+    "grammarFocus": "Subjonctif × indicativo",
+    "theme": "Tema 64: Fechamento B2: registro sob controle",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você participa de uma mesa-redonda."
+  },
+  {
+    "id": "fr-b2-v5-381",
+    "language": "fr",
+    "level": "B2",
+    "tag": "GRAM",
+    "uiTitle": "Revisão dos tempos compostos",
+    "grammarFocus": "Plus-que-parfait, futur antérieur, conditionnel passé",
+    "theme": "Tema 64: Fechamento B2: registro sob controle",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você participa de uma mesa-redonda."
+  },
+  {
+    "id": "fr-b2-v5-382",
+    "language": "fr",
+    "level": "B2",
+    "tag": "EXPR",
+    "uiTitle": "Do familiar ao formal",
+    "grammarFocus": "Passar do registro familiar ao formal",
+    "theme": "Tema 64: Fechamento B2: registro sob controle",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você participa de uma mesa-redonda."
+  },
+  {
+    "id": "fr-b2-v5-383",
+    "language": "fr",
+    "level": "B2",
+    "tag": "MISS",
+    "uiTitle": "Missão final B2",
+    "grammarFocus": "Ensaio argumentativo curto",
+    "theme": "Tema 64: Fechamento B2: registro sob controle",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você participa de uma mesa-redonda."
+  },
+  {
+    "id": "fr-b2-v5-384",
     "language": "fr",
     "level": "B2",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 373–384",
-    "grammarFocus": "Revisão: lições 373–384",
-    "theme": "Tema 64: Escrever e-mail formal",
+    "uiTitle": "Revisão dos temas 63 e 64",
+    "grammarFocus": "Lições 373–383: ouvir, produzir e falar",
+    "theme": "Tema 64: Fechamento B2: registro sob controle",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Do objeto à fórmula de polidez final."
+    "arcSummary": "Você participa de uma mesa-redonda."
   },
   {
-    "id": "fr-b2-361",
-    "language": "fr",
-    "level": "B2",
-    "tag": "PRON",
-    "uiTitle": "Mais Homófonos da Polêmica",
-    "grammarFocus": "Homófonos B2: Conte/compte, Maire/mer/mère",
-    "theme": "Tema 64: Escrever e-mail formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Do objeto à fórmula de polidez final."
-  },
-  {
-    "id": "fr-b2-362",
-    "language": "fr",
-    "level": "B2",
-    "tag": "GRAM",
-    "uiTitle": "On ou L'on?",
-    "grammarFocus": "On VS L'on (Variação Estilística)",
-    "theme": "Tema 64: Escrever e-mail formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Do objeto à fórmula de polidez final."
-  },
-  {
-    "id": "fr-b2-363",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "Revisão Geral B2",
-    "grammarFocus": "Revisão Geral B2",
-    "theme": "Tema 64: Escrever e-mail formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Do objeto à fórmula de polidez final."
-  },
-  {
-    "id": "fr-b2-364",
-    "language": "fr",
-    "level": "B2",
-    "tag": "MISS",
-    "uiTitle": "O Cansaço Elevado",
-    "grammarFocus": "5 Maneiras de Dizer Je suis fatigué (Registro Soutenu)",
-    "theme": "Tema 64: Escrever e-mail formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Do objeto à fórmula de polidez final."
-  },
-  {
-    "id": "fr-b2-365",
-    "language": "fr",
-    "level": "B2",
-    "tag": "GRAM",
-    "uiTitle": "Os Verbos com S'en",
-    "grammarFocus": "Verbos com S'en (s'en sortir, s'en vouloir)",
-    "theme": "Tema 65: Fechamento B2 — registro sob controle",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Trocar de registro conforme o interlocutor."
-  },
-  {
-    "id": "fr-b2-366",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "Inversão com Ênfase",
-    "grammarFocus": "Inversão Estilística para Ênfase e Foco",
-    "theme": "Tema 65: Fechamento B2 — registro sob controle",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Trocar de registro conforme o interlocutor."
-  },
-  {
-    "id": "fr-b2-367",
-    "language": "fr",
-    "level": "B2",
-    "tag": "GRAM",
-    "uiTitle": "C'est... qui/que",
-    "grammarFocus": "Orações Clivadas: C'est... qui/que",
-    "theme": "Tema 65: Fechamento B2 — registro sob controle",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Trocar de registro conforme o interlocutor."
-  },
-  {
-    "id": "fr-b2-368",
-    "language": "fr",
-    "level": "B2",
-    "tag": "DIAL",
-    "uiTitle": "Ce qui, Ce que, Ce dont",
-    "grammarFocus": "Orações Clivadas: Ce qui / Ce que / Ce dont",
-    "theme": "Tema 65: Fechamento B2 — registro sob controle",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Trocar de registro conforme o interlocutor."
-  },
-  {
-    "id": "fr-c1-369",
-    "language": "fr",
-    "level": "C1",
-    "tag": "PRON",
-    "uiTitle": "Subindo ao Pódio",
-    "grammarFocus": "Entonação vs Inversão em Fala Formal",
-    "theme": "Tema 65: Fechamento B2 — registro sob controle",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Trocar de registro conforme o interlocutor."
-  },
-  {
-    "id": "fr-c1-370",
+    "id": "fr-c1-v5-385",
     "language": "fr",
     "level": "C1",
     "tag": "DIAL",
-    "uiTitle": "Chunks de controle",
-    "grammarFocus": "Expressões para modular o tom",
-    "theme": "Tema 65: Fechamento B2 — registro sob controle",
+    "uiTitle": "A crise",
+    "grammarFocus": "Economia e consumo",
+    "theme": "Tema 65: Economia e finanças",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Trocar de registro conforme o interlocutor."
+    "arcSummary": "Hélène te chama para analisar a economia francesa."
   },
   {
-    "id": "fr-c1-371",
+    "id": "fr-c1-v5-386",
     "language": "fr",
     "level": "C1",
     "tag": "VERB",
-    "uiTitle": "O Subjuntivo do Passado",
-    "grammarFocus": "O Subjonctif Passé",
-    "theme": "Tema 66: Geopolítica em conversa",
+    "uiTitle": "Qu'il ait fait",
+    "grammarFocus": "Subjonctif passé: formação e uso",
+    "theme": "Tema 65: Economia e finanças",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Conversar sobre atualidades internacionais com precisão."
+    "arcSummary": "Hélène te chama para analisar a economia francesa."
   },
   {
-    "id": "fr-c1-372",
+    "id": "fr-c1-v5-387",
     "language": "fr",
     "level": "C1",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 385–396",
-    "grammarFocus": "Revisão: lições 385–396",
-    "theme": "Tema 66: Geopolítica em conversa",
+    "tag": "GRAM",
+    "uiTitle": "Anterioridade com subjonctif",
+    "grammarFocus": "Subjonctif passé × subjonctif présent",
+    "theme": "Tema 65: Economia e finanças",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Conversar sobre atualidades internacionais com precisão."
+    "arcSummary": "Hélène te chama para analisar a economia francesa."
   },
   {
-    "id": "fr-c1-373",
+    "id": "fr-c1-v5-388",
+    "language": "fr",
+    "level": "C1",
+    "tag": "VOC",
+    "uiTitle": "Economia",
+    "grammarFocus": "Vocabulário: l'inflation, la croissance, le pouvoir d'achat",
+    "theme": "Tema 65: Economia e finanças",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène te chama para analisar a economia francesa."
+  },
+  {
+    "id": "fr-c1-v5-389",
     "language": "fr",
     "level": "C1",
     "tag": "EXPR",
-    "uiTitle": "Da Causa à Consequência",
-    "grammarFocus": "Expressões de Causa e Consequência Complexas",
-    "theme": "Tema 66: Geopolítica em conversa",
+    "uiTitle": "Si bien que",
+    "grammarFocus": "Causa e consequência: en raison de, d'où, si bien que, faute de",
+    "theme": "Tema 65: Economia e finanças",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Conversar sobre atualidades internacionais com precisão."
+    "arcSummary": "Hélène te chama para analisar a economia francesa."
   },
   {
-    "id": "fr-c1-374",
+    "id": "fr-c1-v5-390",
+    "language": "fr",
+    "level": "C1",
+    "tag": "MISS",
+    "uiTitle": "Analisar um gráfico",
+    "grammarFocus": "Comentar dados econômicos",
+    "theme": "Tema 65: Economia e finanças",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène te chama para analisar a economia francesa."
+  },
+  {
+    "id": "fr-c1-v5-391",
     "language": "fr",
     "level": "C1",
     "tag": "DIAL",
-    "uiTitle": "A Voz do Papel e da Rua",
-    "grammarFocus": "Contrastes de Registro: Escrito vs Falado",
-    "theme": "Tema 66: Geopolítica em conversa",
+    "uiTitle": "Os limites da ciência",
+    "grammarFocus": "Debate ético",
+    "theme": "Tema 66: Ciência e ética",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Conversar sobre atualidades internacionais com precisão."
+    "arcSummary": "Um debate sobre os limites da ciência."
   },
   {
-    "id": "fr-c1-375",
+    "id": "fr-c1-v5-392",
     "language": "fr",
     "level": "C1",
     "tag": "GRAM",
-    "uiTitle": "Concessões Eloquentes",
-    "grammarFocus": "Estruturas Concessivas Avançadas",
-    "theme": "Tema 66: Geopolítica em conversa",
+    "uiTitle": "Peut-être viendra-t-il",
+    "grammarFocus": "Inversão estilística: peut-être, sans doute, aussi + inversão",
+    "theme": "Tema 66: Ciência e ética",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Conversar sobre atualidades internacionais com precisão."
+    "arcSummary": "Um debate sobre os limites da ciência."
   },
   {
-    "id": "fr-c1-376",
+    "id": "fr-c1-v5-393",
     "language": "fr",
     "level": "C1",
-    "tag": "VERB",
-    "uiTitle": "O Ne Explétif Avançado",
-    "grammarFocus": "Subjonctif com ne explétif avançado",
-    "theme": "Tema 66: Geopolítica em conversa",
+    "tag": "GRAM",
+    "uiTitle": "Il semblerait que",
+    "grammarFocus": "Atenuar uma afirmação: il semblerait que, dans une certaine mesure",
+    "theme": "Tema 66: Ciência e ética",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Conversar sobre atualidades internacionais com precisão."
+    "arcSummary": "Um debate sobre os limites da ciência."
   },
   {
-    "id": "fr-c1-377",
+    "id": "fr-c1-v5-394",
     "language": "fr",
     "level": "C1",
     "tag": "VOC",
-    "uiTitle": "O Francês Truncado",
-    "grammarFocus": "Apócope e Truncamento no Francês Falado",
-    "theme": "Tema 67: Filosofia no café",
+    "uiTitle": "Ética",
+    "grammarFocus": "Vocabulário de ética e bioética",
+    "theme": "Tema 66: Ciência e ética",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Uma conversa filosófica acessível, sem jargão vazio."
+    "arcSummary": "Um debate sobre os limites da ciência."
   },
   {
-    "id": "fr-c1-378",
+    "id": "fr-c1-v5-395",
     "language": "fr",
     "level": "C1",
     "tag": "EXPR",
-    "uiTitle": "A Mesa Metafórica",
-    "grammarFocus": "5 Expressões sobre Comida e Bebida (Metafóricas)",
-    "theme": "Tema 67: Filosofia no café",
+    "uiTitle": "Quoi qu'il en soit",
+    "grammarFocus": "Concessão avançada: quoi que, qui que, où que, si… que",
+    "theme": "Tema 66: Ciência e ética",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Uma conversa filosófica acessível, sem jargão vazio."
+    "arcSummary": "Um debate sobre os limites da ciência."
   },
   {
-    "id": "fr-c1-379",
+    "id": "fr-c1-v5-396",
     "language": "fr",
     "level": "C1",
-    "tag": "GRAM",
-    "uiTitle": "Preposições de Estilo",
-    "grammarFocus": "Preposições Estilísticas e Adverbiais",
-    "theme": "Tema 67: Filosofia no café",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 65 e 66",
+    "grammarFocus": "Lições 385–395: ouvir, produzir e falar",
+    "theme": "Tema 66: Ciência e ética",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Uma conversa filosófica acessível, sem jargão vazio."
+    "arcSummary": "Um debate sobre os limites da ciência."
   },
   {
-    "id": "fr-c1-380",
+    "id": "fr-c1-v5-397",
     "language": "fr",
     "level": "C1",
     "tag": "DIAL",
-    "uiTitle": "Verbos de reflexão",
-    "grammarFocus": "Remettre en cause, postuler",
-    "theme": "Tema 67: Filosofia no café",
+    "uiTitle": "Reunião formal",
+    "grammarFocus": "Abrir, discordar e fechar uma reunião",
+    "theme": "Tema 67: Comunicação profissional",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Uma conversa filosófica acessível, sem jargão vazio."
+    "arcSummary": "Você conduz reuniões e apresentações formais."
   },
   {
-    "id": "fr-c1-381",
+    "id": "fr-c1-v5-398",
     "language": "fr",
     "level": "C1",
     "tag": "GRAM",
-    "uiTitle": "Formas Arcaicas",
-    "grammarFocus": "Formas Verbais Arcaicas e Clássicas",
-    "theme": "Tema 67: Filosofia no café",
+    "uiTitle": "Soutenu, courant, familier",
+    "grammarFocus": "Os registros: soutenu × courant × familier",
+    "theme": "Tema 67: Comunicação profissional",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Uma conversa filosófica acessível, sem jargão vazio."
+    "arcSummary": "Você conduz reuniões e apresentações formais."
   },
   {
-    "id": "fr-c1-382",
+    "id": "fr-c1-v5-399",
+    "language": "fr",
+    "level": "C1",
+    "tag": "VOC",
+    "uiTitle": "Mundo corporativo",
+    "grammarFocus": "Vocabulário: la stratégie, l'enjeu, la feuille de route",
+    "theme": "Tema 67: Comunicação profissional",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você conduz reuniões e apresentações formais."
+  },
+  {
+    "id": "fr-c1-v5-400",
+    "language": "fr",
+    "level": "C1",
+    "tag": "EXPR",
+    "uiTitle": "Veuillez agréer",
+    "grammarFocus": "Fórmulas de e-mail e de carta formal",
+    "theme": "Tema 67: Comunicação profissional",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você conduz reuniões e apresentações formais."
+  },
+  {
+    "id": "fr-c1-v5-401",
+    "language": "fr",
+    "level": "C1",
+    "tag": "GRAM",
+    "uiTitle": "Autrement dit",
+    "grammarFocus": "Reformular e resumir: autrement dit, en d'autres termes, bref",
+    "theme": "Tema 67: Comunicação profissional",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você conduz reuniões e apresentações formais."
+  },
+  {
+    "id": "fr-c1-v5-402",
+    "language": "fr",
+    "level": "C1",
+    "tag": "MISS",
+    "uiTitle": "Apresentar um projeto",
+    "grammarFocus": "Apresentar um projeto profissional",
+    "theme": "Tema 67: Comunicação profissional",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você conduz reuniões e apresentações formais."
+  },
+  {
+    "id": "fr-c1-v5-403",
+    "language": "fr",
+    "level": "C1",
+    "tag": "DIAL",
+    "uiTitle": "O julgamento",
+    "grammarFocus": "Um caso na justiça",
+    "theme": "Tema 68: Imprensa e direito",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène cobre um julgamento e você acompanha."
+  },
+  {
+    "id": "fr-c1-v5-404",
+    "language": "fr",
+    "level": "C1",
+    "tag": "VOC",
+    "uiTitle": "Direito",
+    "grammarFocus": "Vocabulário jurídico: le tribunal, la plainte, l'avocat",
+    "theme": "Tema 68: Imprensa e direito",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène cobre um julgamento e você acompanha."
+  },
+  {
+    "id": "fr-c1-v5-405",
+    "language": "fr",
+    "level": "C1",
+    "tag": "GRAM",
+    "uiTitle": "Sous réserve de",
+    "grammarFocus": "Estruturas de textos jurídicos: sous réserve de, nonobstant, en vertu de",
+    "theme": "Tema 68: Imprensa e direito",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène cobre um julgamento e você acompanha."
+  },
+  {
+    "id": "fr-c1-v5-406",
+    "language": "fr",
+    "level": "C1",
+    "tag": "CULT",
+    "uiTitle": "Leitura de imprensa",
+    "grammarFocus": "Ler a imprensa: manchete, fato e viés",
+    "theme": "Tema 68: Imprensa e direito",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène cobre um julgamento e você acompanha."
+  },
+  {
+    "id": "fr-c1-v5-407",
+    "language": "fr",
+    "level": "C1",
+    "tag": "EXPR",
+    "uiTitle": "Marcadores de posição",
+    "grammarFocus": "Marcadores de posicionamento e de crítica",
+    "theme": "Tema 68: Imprensa e direito",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène cobre um julgamento e você acompanha."
+  },
+  {
+    "id": "fr-c1-v5-408",
+    "language": "fr",
+    "level": "C1",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 67 e 68",
+    "grammarFocus": "Lições 397–407: ouvir, produzir e falar",
+    "theme": "Tema 68: Imprensa e direito",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Hélène cobre um julgamento e você acompanha."
+  },
+  {
+    "id": "fr-c1-v5-409",
+    "language": "fr",
+    "level": "C1",
+    "tag": "DIAL",
+    "uiTitle": "Clube do livro",
+    "grammarFocus": "Discutir um romance",
+    "theme": "Tema 69: Literatura e cinema",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você entra num clube do livro em Paris."
+  },
+  {
+    "id": "fr-c1-v5-410",
     "language": "fr",
     "level": "C1",
     "tag": "VERB",
-    "uiTitle": "Pronominais Recíprocos",
-    "grammarFocus": "Verbos Pronominais: Usos Recíprocos e Passivos",
-    "theme": "Tema 67: Filosofia no café",
+    "uiTitle": "Il fut, il alla",
+    "grammarFocus": "Passé simple: reconhecimento na leitura",
+    "theme": "Tema 69: Literatura e cinema",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Uma conversa filosófica acessível, sem jargão vazio."
+    "arcSummary": "Você entra num clube do livro em Paris."
   },
   {
-    "id": "fr-c1-383",
-    "language": "fr",
-    "level": "C1",
-    "tag": "GRAM",
-    "uiTitle": "Quand ou Quant?",
-    "grammarFocus": "Quand VS Quant (Refinamento Final)",
-    "theme": "Tema 68: Análise de texto curto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ler um trecho e extrair tese, tom e procedimentos."
-  },
-  {
-    "id": "fr-c1-384",
-    "language": "fr",
-    "level": "C1",
-    "tag": "VOC",
-    "uiTitle": "A Crítica de Alto Nível",
-    "grammarFocus": "Marcadores de Posicionamento e Crítica de Alto Nível",
-    "theme": "Tema 68: Análise de texto curto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ler um trecho e extrair tese, tom e procedimentos."
-  },
-  {
-    "id": "fr-c1-385",
+    "id": "fr-c1-v5-411",
     "language": "fr",
     "level": "C1",
     "tag": "CULT",
-    "uiTitle": "Uma Viagem no Tempo",
-    "grammarFocus": "Redação: Viagem no Tempo (Hipotético Literário)",
-    "theme": "Tema 68: Análise de texto curto",
+    "uiTitle": "O romance francês",
+    "grammarFocus": "Um trecho narrado no passé simple",
+    "theme": "Tema 69: Literatura e cinema",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Ler um trecho e extrair tese, tom e procedimentos."
+    "arcSummary": "Você entra num clube do livro em Paris."
   },
   {
-    "id": "fr-c1-386",
+    "id": "fr-c1-v5-412",
+    "language": "fr",
+    "level": "C1",
+    "tag": "VOC",
+    "uiTitle": "Análise literária",
+    "grammarFocus": "Vocabulário: le narrateur, l'intrigue, le style",
+    "theme": "Tema 69: Literatura e cinema",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você entra num clube do livro em Paris."
+  },
+  {
+    "id": "fr-c1-v5-413",
+    "language": "fr",
+    "level": "C1",
+    "tag": "EXPR",
+    "uiTitle": "Le resto, l'appart",
+    "grammarFocus": "Francês falado: truncamento (resto, appart) e verlan básico",
+    "theme": "Tema 69: Literatura e cinema",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você entra num clube do livro em Paris."
+  },
+  {
+    "id": "fr-c1-v5-414",
+    "language": "fr",
+    "level": "C1",
+    "tag": "MISS",
+    "uiTitle": "Uma resenha",
+    "grammarFocus": "Resenhar um livro ou um filme",
+    "theme": "Tema 69: Literatura e cinema",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você entra num clube do livro em Paris."
+  },
+  {
+    "id": "fr-c1-v5-415",
+    "language": "fr",
+    "level": "C1",
+    "tag": "DIAL",
+    "uiTitle": "Debate formal",
+    "grammarFocus": "Debate estruturado",
+    "theme": "Tema 70: Fechamento C1: argumentação e registro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você participa de um debate formal estruturado."
+  },
+  {
+    "id": "fr-c1-v5-416",
+    "language": "fr",
+    "level": "C1",
+    "tag": "GRAM",
+    "uiTitle": "Revisão de estilo",
+    "grammarFocus": "Inversão, mise en relief e subjonctif passé",
+    "theme": "Tema 70: Fechamento C1: argumentação e registro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você participa de um debate formal estruturado."
+  },
+  {
+    "id": "fr-c1-v5-417",
+    "language": "fr",
+    "level": "C1",
+    "tag": "EXPR",
+    "uiTitle": "Argumentação superior",
+    "grammarFocus": "Conexão e lógica na argumentação",
+    "theme": "Tema 70: Fechamento C1: argumentação e registro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você participa de um debate formal estruturado."
+  },
+  {
+    "id": "fr-c1-v5-418",
+    "language": "fr",
+    "level": "C1",
+    "tag": "CULT",
+    "uiTitle": "O que você consegue fazer no C1",
+    "grammarFocus": "Tudo o que você já consegue fazer em francês no nível C1",
+    "theme": "Tema 70: Fechamento C1: argumentação e registro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você participa de um debate formal estruturado."
+  },
+  {
+    "id": "fr-c1-v5-419",
+    "language": "fr",
+    "level": "C1",
+    "tag": "MISS",
+    "uiTitle": "Missão final C1",
+    "grammarFocus": "Apresentação argumentativa",
+    "theme": "Tema 70: Fechamento C1: argumentação e registro",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Você participa de um debate formal estruturado."
+  },
+  {
+    "id": "fr-c1-v5-420",
     "language": "fr",
     "level": "C1",
     "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 397–408",
-    "grammarFocus": "Revisão: lições 397–408",
-    "theme": "Tema 68: Análise de texto curto",
+    "uiTitle": "Revisão dos temas 69 e 70",
+    "grammarFocus": "Lições 409–419: ouvir, produzir e falar",
+    "theme": "Tema 70: Fechamento C1: argumentação e registro",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Ler um trecho e extrair tese, tom e procedimentos."
+    "arcSummary": "Você participa de um debate formal estruturado."
   },
   {
-    "id": "fr-c1-387",
+    "id": "fr-c2-v5-421",
     "language": "fr",
-    "level": "C1",
+    "level": "C2",
+    "tag": "DIAL",
+    "uiTitle": "Filosofia no café",
+    "grammarFocus": "Discussão filosófica",
+    "theme": "Tema 71: Filosofia",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "Conversas filosóficas num café de Saint-Germain."
+  },
+  {
+    "id": "fr-c2-v5-422",
+    "language": "fr",
+    "level": "C2",
     "tag": "VERB",
-    "uiTitle": "Formas que Só se Reconhece",
-    "grammarFocus": "Reconhecimento literário: subjuntivo imperfeito, plus-que-parfait do subjuntivo, segunda forma do condicional e verbos arcaicos",
-    "theme": "Tema 68: Análise de texto curto",
+    "uiTitle": "Qu'il fût",
+    "grammarFocus": "Subjonctif imparfait e plus-que-parfait: reconhecimento literário",
+    "theme": "Tema 71: Filosofia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Ler um trecho e extrair tese, tom e procedimentos."
+    "arcSummary": "Conversas filosóficas num café de Saint-Germain."
   },
   {
-    "id": "fr-c1-388",
-    "language": "fr",
-    "level": "C1",
-    "tag": "DIAL",
-    "uiTitle": "Soutenu ou Courant?",
-    "grammarFocus": "Registro Soutenu vs Registro Courant (Contraste)",
-    "theme": "Tema 68: Análise de texto curto",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Ler um trecho e extrair tese, tom e procedimentos."
-  },
-  {
-    "id": "fr-c1-389",
-    "language": "fr",
-    "level": "C1",
-    "tag": "GRAM",
-    "uiTitle": "Même ou Si",
-    "grammarFocus": "Par de Confusão: Même VS Si",
-    "theme": "Tema 69: Debate formal",
-    "topicKey": "meme-vs-si",
-    "lessonRole": "contrast",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Regras de debate: tempo, réplica, síntese."
-  },
-  {
-    "id": "fr-c1-390",
-    "language": "fr",
-    "level": "C1",
-    "tag": "DIAL",
-    "uiTitle": "Armas retóricas",
-    "grammarFocus": "Vocabulário de debate",
-    "theme": "Tema 69: Debate formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Regras de debate: tempo, réplica, síntese."
-  },
-  {
-    "id": "fr-c1-391",
-    "language": "fr",
-    "level": "C1",
-    "tag": "MISS",
-    "uiTitle": "Reescrita Elegante",
-    "grammarFocus": "Reescrita Estrutural para Aprimoramento Estilístico",
-    "theme": "Tema 69: Debate formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Regras de debate: tempo, réplica, síntese."
-  },
-  {
-    "id": "fr-c1-392",
-    "language": "fr",
-    "level": "C1",
-    "tag": "DIAL",
-    "uiTitle": "A Reunião Formal",
-    "grammarFocus": "Reunião formal: abrir, discordar e fechar",
-    "theme": "Tema 69: Debate formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Regras de debate: tempo, réplica, síntese."
-  },
-  {
-    "id": "fr-c1-393",
-    "language": "fr",
-    "level": "C1",
-    "tag": "GRAM",
-    "uiTitle": "Negações Literárias",
-    "grammarFocus": "Negação Literária e Formas de Elipse",
-    "theme": "Tema 69: Debate formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Regras de debate: tempo, réplica, síntese."
-  },
-  {
-    "id": "fr-c1-394",
-    "language": "fr",
-    "level": "C1",
-    "tag": "CULT",
-    "uiTitle": "Textos Jornalísticos",
-    "grammarFocus": "Decodificação de Textos Jornalísticos e Legais",
-    "theme": "Tema 69: Debate formal",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Regras de debate: tempo, réplica, síntese."
-  },
-  {
-    "id": "fr-c1-395",
-    "language": "fr",
-    "level": "C1",
-    "tag": "CULT",
-    "uiTitle": "A Manchete do Dia",
-    "grammarFocus": "Leitura de imprensa: manchete, fato e viés",
-    "theme": "Tema 70: Retórica e persuasão",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Convencer com ethos, pathos e logos — em francês."
-  },
-  {
-    "id": "fr-c1-396",
-    "language": "fr",
-    "level": "C1",
-    "tag": "DIAL",
-    "uiTitle": "Argot e Verlan",
-    "grammarFocus": "Francês Informal, Argot e Verlan (Gírias Modernas)",
-    "theme": "Tema 70: Retórica e persuasão",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Convencer com ethos, pathos e logos — em francês."
-  },
-  {
-    "id": "fr-c1-397",
-    "language": "fr",
-    "level": "C1",
-    "tag": "CULT",
-    "uiTitle": "A Arte da Argumentação",
-    "grammarFocus": "A Arte da Argumentação Superior: Conexão e Lógica",
-    "theme": "Tema 70: Retórica e persuasão",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Convencer com ethos, pathos e logos — em francês."
-  },
-  {
-    "id": "fr-c2-398",
-    "language": "fr",
-    "level": "C2",
-    "tag": "GRAM",
-    "uiTitle": "O Mapa Geopolítico",
-    "grammarFocus": "Redução Sintática no Francês Literário",
-    "theme": "Tema 70: Retórica e persuasão",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Convencer com ethos, pathos e logos — em francês."
-  },
-  {
-    "id": "fr-c2-399",
-    "language": "fr",
-    "level": "C2",
-    "tag": "DIAL",
-    "uiTitle": "Mudando de Registro",
-    "grammarFocus": "Mudança Consciente de Registro e Harmonia Estilística",
-    "theme": "Tema 70: Retórica e persuasão",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Convencer com ethos, pathos e logos — em francês."
-  },
-  {
-    "id": "fr-c2-400",
-    "language": "fr",
-    "level": "C2",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 409–420",
-    "grammarFocus": "Revisão: lições 409–420",
-    "theme": "Tema 70: Retórica e persuasão",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Convencer com ethos, pathos e logos — em francês."
-  },
-  {
-    "id": "fr-c2-401",
+    "id": "fr-c2-v5-423",
     "language": "fr",
     "level": "C2",
     "tag": "VOC",
-    "uiTitle": "À l'instar de...",
-    "grammarFocus": "Il sied de, À l'instar de e Expressões de Alta Classe",
-    "theme": "Tema 71: Estilo e voz do falante",
+    "uiTitle": "Filosofia",
+    "grammarFocus": "Campos lexicais da filosofia e da ética",
+    "theme": "Tema 71: Filosofia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Reconhecer e imitar estilos sem virar pastiche."
+    "arcSummary": "Conversas filosóficas num café de Saint-Germain."
   },
   {
-    "id": "fr-c2-402",
+    "id": "fr-c2-v5-424",
     "language": "fr",
     "level": "C2",
     "tag": "CULT",
-    "uiTitle": "O Debate Geopolítico",
-    "grammarFocus": "Argumentação sobre Geopolítica e Cultura",
-    "theme": "Tema 71: Estilo e voz do falante",
+    "uiTitle": "Sartre e Camus",
+    "grammarFocus": "O existencialismo",
+    "theme": "Tema 71: Filosofia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Reconhecer e imitar estilos sem virar pastiche."
+    "arcSummary": "Conversas filosóficas num café de Saint-Germain."
   },
   {
-    "id": "fr-c2-403",
-    "language": "fr",
-    "level": "C2",
-    "tag": "GRAM",
-    "uiTitle": "Ativa vs Passiva Literária",
-    "grammarFocus": "Estrutura de Frase: Voz Ativa vs Passiva (C1/C2)",
-    "theme": "Tema 71: Estilo e voz do falante",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Reconhecer e imitar estilos sem virar pastiche."
-  },
-  {
-    "id": "fr-c2-404",
-    "language": "fr",
-    "level": "C2",
-    "tag": "VOC",
-    "uiTitle": "Dialetos Franceses no Mundo",
-    "grammarFocus": "O Francês no Mundo: Variações Regionais e Dialetos",
-    "theme": "Tema 71: Estilo e voz do falante",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Reconhecer e imitar estilos sem virar pastiche."
-  },
-  {
-    "id": "fr-c2-405",
-    "language": "fr",
-    "level": "C2",
-    "tag": "MISS",
-    "uiTitle": "Escrita Criativa",
-    "grammarFocus": "Escrita Criativa: Estilo e Fluidez Superior",
-    "theme": "Tema 71: Estilo e voz do falante",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Reconhecer e imitar estilos sem virar pastiche."
-  },
-  {
-    "id": "fr-c2-406",
-    "language": "fr",
-    "level": "C2",
-    "tag": "CULT",
-    "uiTitle": "O Ensaio Literário",
-    "grammarFocus": "Ensaio Literário e Persuasão C2",
-    "theme": "Tema 71: Estilo e voz do falante",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Reconhecer e imitar estilos sem virar pastiche."
-  },
-  {
-    "id": "fr-c2-407",
-    "language": "fr",
-    "level": "C2",
-    "tag": "GRAM",
-    "uiTitle": "Ênfase na Frase",
-    "grammarFocus": "Ênfase e deslocamento estilístico na frase",
-    "theme": "Tema 72: Ambiguidade e implicatura",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Quando a frase permite duas leituras — e como escolher."
-  },
-  {
-    "id": "fr-c2-408",
-    "language": "fr",
-    "level": "C2",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 421–432",
-    "grammarFocus": "Revisão: lições 421–432",
-    "theme": "Tema 72: Ambiguidade e implicatura",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Quando a frase permite duas leituras — e como escolher."
-  },
-  {
-    "id": "fr-c2-409",
-    "language": "fr",
-    "level": "C2",
-    "tag": "MISS",
-    "uiTitle": "Oratória Final C2",
-    "grammarFocus": "Técnicas de Oratória e Debate Final C2",
-    "theme": "Tema 72: Ambiguidade e implicatura",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Quando a frase permite duas leituras — e como escolher."
-  },
-  {
-    "id": "fr-c2-410",
-    "language": "fr",
-    "level": "C2",
-    "tag": "DIAL",
-    "uiTitle": "Missão: desfazer ambiguidade",
-    "grammarFocus": "Produção: clarificação C2",
-    "theme": "Tema 72: Ambiguidade e implicatura",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Quando a frase permite duas leituras — e como escolher."
-  },
-  {
-    "id": "fr-c2-411",
-    "language": "fr",
-    "level": "C2",
-    "tag": "GRAM",
-    "uiTitle": "A Arquitetura da Frase",
-    "grammarFocus": "Período Composto: Subordinadas Encaixadas e Hiperbaton",
-    "theme": "Tema 72: Ambiguidade e implicatura",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Quando a frase permite duas leituras — e como escolher."
-  },
-  {
-    "id": "fr-c2-412",
-    "language": "fr",
-    "level": "C2",
-    "tag": "VOC",
-    "uiTitle": "Vocabulário Culto",
-    "grammarFocus": "Campos Lexicais da Filosofia e da Ética",
-    "theme": "Tema 72: Ambiguidade e implicatura",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Quando a frase permite duas leituras — e como escolher."
-  },
-  {
-    "id": "fr-c2-413",
-    "language": "fr",
-    "level": "C2",
-    "tag": "CULT",
-    "uiTitle": "O Existencialismo no Café",
-    "grammarFocus": "Leitura Analítica: Jean-Paul Sartre e o Ser-para-si",
-    "theme": "Tema 73: Crítica literária oral",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Criticar uma obra com critérios explícitos."
-  },
-  {
-    "id": "fr-c2-414",
+    "id": "fr-c2-v5-425",
     "language": "fr",
     "level": "C2",
     "tag": "EXPR",
-    "uiTitle": "Figuras de Linguagem na Poesia",
-    "grammarFocus": "5 Figuras de Linguagem em Baudelaire e Rimbaud",
-    "theme": "Tema 73: Crítica literária oral",
+    "uiTitle": "Densidade abstrata",
+    "grammarFocus": "Nominalização abstrata e densidade de estilo",
+    "theme": "Tema 71: Filosofia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Criticar uma obra com critérios explícitos."
+    "arcSummary": "Conversas filosóficas num café de Saint-Germain."
   },
   {
-    "id": "fr-c2-415",
-    "language": "fr",
-    "level": "C2",
-    "tag": "GRAM",
-    "uiTitle": "Densidade e Elipse",
-    "grammarFocus": "Omissão Poética e Densidade Semântica",
-    "theme": "Tema 73: Crítica literária oral",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Criticar uma obra com critérios explícitos."
-  },
-  {
-    "id": "fr-c2-416",
-    "language": "fr",
-    "level": "C2",
-    "tag": "CULT",
-    "uiTitle": "A Nouvelle Vague",
-    "grammarFocus": "Leitura Analítica: Crítica Cinematográfica de François Truffaut",
-    "theme": "Tema 73: Crítica literária oral",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Criticar uma obra com critérios explícitos."
-  },
-  {
-    "id": "fr-c2-417",
+    "id": "fr-c2-v5-426",
     "language": "fr",
     "level": "C2",
     "tag": "MISS",
-    "uiTitle": "Dissertação Literária",
-    "grammarFocus": "Redação: Comentário Dissertativo (Style Bac de Français)",
-    "theme": "Tema 73: Crítica literária oral",
+    "uiTitle": "Defender uma tese",
+    "grammarFocus": "Uma tese filosófica curta",
+    "theme": "Tema 71: Filosofia",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Criticar uma obra com critérios explícitos."
+    "arcSummary": "Conversas filosóficas num café de Saint-Germain."
   },
   {
-    "id": "fr-c2-418",
+    "id": "fr-c2-v5-427",
+    "language": "fr",
+    "level": "C2",
+    "tag": "DIAL",
+    "uiTitle": "A arte de convencer",
+    "grammarFocus": "Discurso persuasivo",
+    "theme": "Tema 72: Retórica e argumentação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "A arte de convencer em francês."
+  },
+  {
+    "id": "fr-c2-v5-428",
+    "language": "fr",
+    "level": "C2",
+    "tag": "GRAM",
+    "uiTitle": "Plano dialético",
+    "grammarFocus": "Tese, antítese e síntese",
+    "theme": "Tema 72: Retórica e argumentação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "A arte de convencer em francês."
+  },
+  {
+    "id": "fr-c2-v5-429",
+    "language": "fr",
+    "level": "C2",
+    "tag": "EXPR",
+    "uiTitle": "Conectores de persuasão",
+    "grammarFocus": "Conectores de alto nível para persuadir",
+    "theme": "Tema 72: Retórica e argumentação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "A arte de convencer em francês."
+  },
+  {
+    "id": "fr-c2-v5-430",
+    "language": "fr",
+    "level": "C2",
+    "tag": "GRAM",
+    "uiTitle": "Ce livre, je l'adore",
+    "grammarFocus": "Ênfase e deslocamento: deslocamento à esquerda e à direita",
+    "theme": "Tema 72: Retórica e argumentação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "A arte de convencer em francês."
+  },
+  {
+    "id": "fr-c2-v5-431",
     "language": "fr",
     "level": "C2",
     "tag": "CULT",
-    "uiTitle": "Camus e o Absurdo",
-    "grammarFocus": "Leitura Analítica: L'Étranger (Análise de Estilo)",
-    "theme": "Tema 73: Crítica literária oral",
+    "uiTitle": "O debate cartesiano",
+    "grammarFocus": "A argumentação cartesiana no debate francês",
+    "theme": "Tema 72: Retórica e argumentação",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Criticar uma obra com critérios explícitos."
+    "arcSummary": "A arte de convencer em francês."
   },
   {
-    "id": "fr-c2-419",
+    "id": "fr-c2-v5-432",
     "language": "fr",
     "level": "C2",
-    "tag": "CULT",
-    "uiTitle": "Comentário de uma Cena",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 71 e 72",
+    "grammarFocus": "Lições 421–431: ouvir, produzir e falar",
+    "theme": "Tema 72: Retórica e argumentação",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "A arte de convencer em francês."
+  },
+  {
+    "id": "fr-c2-v5-433",
+    "language": "fr",
+    "level": "C2",
+    "tag": "DIAL",
+    "uiTitle": "Comentário de texto",
     "grammarFocus": "Comentário oral de uma cena literária",
-    "theme": "Tema 74: Mediação — explicar X para Y",
+    "theme": "Tema 73: Literatura clássica",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Traduzir ideias entre públicos diferentes."
+    "arcSummary": "Você analisa grandes textos da literatura francesa."
   },
   {
-    "id": "fr-c2-420",
-    "language": "fr",
-    "level": "C2",
-    "tag": "REVIEW",
-    "uiTitle": "Checkpoint — lições 433–444",
-    "grammarFocus": "Revisão: lições 433–444",
-    "theme": "Tema 74: Mediação — explicar X para Y",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Traduzir ideias entre públicos diferentes."
-  },
-  {
-    "id": "fr-c2-421",
-    "language": "fr",
-    "level": "C2",
-    "tag": "GRAM",
-    "uiTitle": "Ensaio Crítico",
-    "grammarFocus": "Redação: Análise Comparativa entre Duas Obras",
-    "theme": "Tema 74: Mediação — explicar X para Y",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Traduzir ideias entre públicos diferentes."
-  },
-  {
-    "id": "fr-c2-422",
-    "language": "fr",
-    "level": "C2",
-    "tag": "DIAL",
-    "uiTitle": "A Mesa de Negociação",
-    "grammarFocus": "Abrindo um Debate Formal e Protocolos",
-    "theme": "Tema 74: Mediação — explicar X para Y",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Traduzir ideias entre públicos diferentes."
-  },
-  {
-    "id": "fr-c2-423",
+    "id": "fr-c2-v5-434",
     "language": "fr",
     "level": "C2",
     "tag": "EXPR",
-    "uiTitle": "Expressões da Retórica",
-    "grammarFocus": "Conectores de Alto Nível para Persuasão",
-    "theme": "Tema 74: Mediação — explicar X para Y",
+    "uiTitle": "Figuras de linguagem",
+    "grammarFocus": "Metáfora, metonímia, antítese, litote",
+    "theme": "Tema 73: Literatura clássica",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Traduzir ideias entre públicos diferentes."
+    "arcSummary": "Você analisa grandes textos da literatura francesa."
   },
   {
-    "id": "fr-c2-424",
-    "language": "fr",
-    "level": "C2",
-    "tag": "GRAM",
-    "uiTitle": "A Refutação Elegante",
-    "grammarFocus": "Estruturas Concessivas Avançadas (Bien que e Quoique)",
-    "theme": "Tema 74: Mediação — explicar X para Y",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Traduzir ideias entre públicos diferentes."
-  },
-  {
-    "id": "fr-c2-425",
-    "language": "fr",
-    "level": "C2",
-    "tag": "MISS",
-    "uiTitle": "Construindo o Argumento",
-    "grammarFocus": "Redação: Plano Dialético (Tese, Antítese, Síntese)",
-    "theme": "Tema 75: Domínio — qualquer registro, qualquer tema",
-    "arcCharacters": {
-      "learner": "Lucas",
-      "local": "Camille"
-    },
-    "arcSummary": "Último arco: improvisar com controle total."
-  },
-  {
-    "id": "fr-c2-426",
+    "id": "fr-c2-v5-435",
     "language": "fr",
     "level": "C2",
     "tag": "CULT",
-    "uiTitle": "A Tradição Cartesiana",
-    "grammarFocus": "Argumentação Cartesiana no Debate Francês",
-    "theme": "Tema 75: Domínio — qualquer registro, qualquer tema",
+    "uiTitle": "Baudelaire e Rimbaud",
+    "grammarFocus": "A poesia de Baudelaire e de Rimbaud",
+    "theme": "Tema 73: Literatura clássica",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Último arco: improvisar com controle total."
+    "arcSummary": "Você analisa grandes textos da literatura francesa."
   },
   {
-    "id": "fr-c2-427",
+    "id": "fr-c2-v5-436",
     "language": "fr",
     "level": "C2",
-    "tag": "DIAL",
-    "uiTitle": "Sustentando Sua Tese",
-    "grammarFocus": "Transições e Sinalização Discursiva Formal",
-    "theme": "Tema 75: Domínio — qualquer registro, qualquer tema",
+    "tag": "CULT",
+    "uiTitle": "L'Étranger",
+    "grammarFocus": "Análise de estilo em L'Étranger, de Camus",
+    "theme": "Tema 73: Literatura clássica",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Último arco: improvisar com controle total."
+    "arcSummary": "Você analisa grandes textos da literatura francesa."
   },
   {
-    "id": "fr-c2-428",
+    "id": "fr-c2-v5-437",
     "language": "fr",
     "level": "C2",
-    "tag": "EXPR",
-    "uiTitle": "Ironia e Sarcasmo",
-    "grammarFocus": "Subtexto e Crítica Velada no Francês Formal",
-    "theme": "Tema 75: Domínio — qualquer registro, qualquer tema",
+    "tag": "GRAM",
+    "uiTitle": "Sintaxe literária",
+    "grammarFocus": "Período composto, subordinadas encaixadas e hipérbato",
+    "theme": "Tema 73: Literatura clássica",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Último arco: improvisar com controle total."
+    "arcSummary": "Você analisa grandes textos da literatura francesa."
   },
   {
-    "id": "fr-c2-429",
+    "id": "fr-c2-v5-438",
     "language": "fr",
     "level": "C2",
     "tag": "MISS",
-    "uiTitle": "A Conclusão Impecável",
-    "grammarFocus": "Redação: Fechamento Persuasivo e Apelo Final",
-    "theme": "Tema 75: Domínio — qualquer registro, qualquer tema",
+    "uiTitle": "Comentário literário",
+    "grammarFocus": "Comentário dissertativo (estilo bac de français)",
+    "theme": "Tema 73: Literatura clássica",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Último arco: improvisar com controle total."
+    "arcSummary": "Você analisa grandes textos da literatura francesa."
   },
   {
-    "id": "fr-c2-430",
+    "id": "fr-c2-v5-439",
     "language": "fr",
     "level": "C2",
     "tag": "DIAL",
-    "uiTitle": "Selo de domínio",
-    "grammarFocus": "Expressões de fechamento C2",
-    "theme": "Tema 75: Domínio — qualquer registro, qualquer tema",
+    "uiTitle": "Sotaques",
+    "grammarFocus": "O francês de Paris, de Marselha e do Québec",
+    "theme": "Tema 74: Variações da língua",
     "arcCharacters": {
       "learner": "Lucas",
-      "local": "Camille"
+      "local": "Hélène"
     },
-    "arcSummary": "Último arco: improvisar com controle total."
+    "arcSummary": "O francês muda de Paris a Marselha, do Québec a Dakar."
+  },
+  {
+    "id": "fr-c2-v5-440",
+    "language": "fr",
+    "level": "C2",
+    "tag": "VOC",
+    "uiTitle": "O francês no mundo",
+    "grammarFocus": "Variações regionais e francofonia",
+    "theme": "Tema 74: Variações da língua",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "O francês muda de Paris a Marselha, do Québec a Dakar."
+  },
+  {
+    "id": "fr-c2-v5-441",
+    "language": "fr",
+    "level": "C2",
+    "tag": "VOC",
+    "uiTitle": "Argot e verlan",
+    "grammarFocus": "Gírias, argot e verlan modernos",
+    "theme": "Tema 74: Variações da língua",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "O francês muda de Paris a Marselha, do Québec a Dakar."
+  },
+  {
+    "id": "fr-c2-v5-442",
+    "language": "fr",
+    "level": "C2",
+    "tag": "GRAM",
+    "uiTitle": "Mudar de registro",
+    "grammarFocus": "Mudança consciente de registro e harmonia de estilo",
+    "theme": "Tema 74: Variações da língua",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "O francês muda de Paris a Marselha, do Québec a Dakar."
+  },
+  {
+    "id": "fr-c2-v5-443",
+    "language": "fr",
+    "level": "C2",
+    "tag": "EXPR",
+    "uiTitle": "Ler nas entrelinhas",
+    "grammarFocus": "Subtexto: ironia, litote e crítica velada",
+    "theme": "Tema 74: Variações da língua",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "O francês muda de Paris a Marselha, do Québec a Dakar."
+  },
+  {
+    "id": "fr-c2-v5-444",
+    "language": "fr",
+    "level": "C2",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão dos temas 73 e 74",
+    "grammarFocus": "Lições 433–443: ouvir, produzir e falar",
+    "theme": "Tema 74: Variações da língua",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "O francês muda de Paris a Marselha, do Québec a Dakar."
+  },
+  {
+    "id": "fr-c2-v5-445",
+    "language": "fr",
+    "level": "C2",
+    "tag": "DIAL",
+    "uiTitle": "Abrir um debate formal",
+    "grammarFocus": "Protocolos de um debate formal",
+    "theme": "Tema 75: Avaliação final C2",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "A prova final: você debate e defende suas ideias em francês."
+  },
+  {
+    "id": "fr-c2-v5-446",
+    "language": "fr",
+    "level": "C2",
+    "tag": "EXPR",
+    "uiTitle": "Clarificar e reformular",
+    "grammarFocus": "Clarificação e precisão",
+    "theme": "Tema 75: Avaliação final C2",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "A prova final: você debate e defende suas ideias em francês."
+  },
+  {
+    "id": "fr-c2-v5-447",
+    "language": "fr",
+    "level": "C2",
+    "tag": "GRAM",
+    "uiTitle": "Síntese gramatical C2",
+    "grammarFocus": "Revisão das estruturas avançadas",
+    "theme": "Tema 75: Avaliação final C2",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "A prova final: você debate e defende suas ideias em francês."
+  },
+  {
+    "id": "fr-c2-v5-448",
+    "language": "fr",
+    "level": "C2",
+    "tag": "MISS",
+    "uiTitle": "Redação final",
+    "grammarFocus": "Fechamento persuasivo e apelo final",
+    "theme": "Tema 75: Avaliação final C2",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "A prova final: você debate e defende suas ideias em francês."
+  },
+  {
+    "id": "fr-c2-v5-449",
+    "language": "fr",
+    "level": "C2",
+    "tag": "MISS",
+    "uiTitle": "Apresentação final",
+    "grammarFocus": "Apresentação oral e defesa",
+    "theme": "Tema 75: Avaliação final C2",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "A prova final: você debate e defende suas ideias em francês."
+  },
+  {
+    "id": "fr-c2-v5-450",
+    "language": "fr",
+    "level": "C2",
+    "tag": "REVIEW",
+    "uiTitle": "Revisão final",
+    "grammarFocus": "Lições 439–449: ouvir, produzir e falar",
+    "theme": "Tema 75: Avaliação final C2",
+    "arcCharacters": {
+      "learner": "Lucas",
+      "local": "Hélène"
+    },
+    "arcSummary": "A prova final: você debate e defende suas ideias em francês."
   }
 ];

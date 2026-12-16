@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useRef, useCallback } from 'react';
-import { Loader2, Languages, AlertCircle } from 'lucide-react';
+import { Loader2, Languages, AlertCircle, BookMarked } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
 import { getVerbConjugation } from '@/app/actions/getVerbConjugation';
 import { getUserVocabulary, updateVocabTranslation } from '@/services/firestore';
@@ -17,7 +17,7 @@ import { translateWordsBatch } from '@/app/actions/translateWord';
 import { pickBatchTranslation } from '@/lib/vocabTranslation';
 import { isMissingTranslation } from '@/utils/vocabHelpers';
 import { VerbTabNav, type VerbTab } from '@/components/verbs/VerbTabNav';
-import { LanguageFlag } from '@/components/LanguageFlag';
+import { PassportDesk, PassportPageHeader, PassportSheet } from '@/components/ui/PassportDesk';
 import {
   readVerbFromCache,
   writeVerbToCache,
@@ -239,36 +239,16 @@ export default function VerbsPage() {
   }
 
   return (
-    <div className="min-h-dvh pb-24 md:pb-10 animate-fade-in" style={{ backgroundColor: 'var(--color-bg)' }}>
-      <header
-        className="sticky top-0 z-10 px-5 pt-6 pb-4"
-        style={{
-          backgroundColor: 'var(--color-bg)',
-          borderBottom: '1px solid var(--color-border)',
-          backdropFilter: 'blur(12px)',
-          WebkitBackdropFilter: 'blur(12px)',
-        }}
-      >
-        <div className="mx-auto max-w-lg md:max-w-2xl lg:max-w-4xl">
-          <div className="flex items-center gap-2 mb-0.5">
-            <LanguageFlag language={language} size="lg" />
-            <span
-              className="text-xs font-bold uppercase tracking-widest"
-              style={{ color: 'var(--color-text-muted)' }}
-            >
-              {langMeta.label}
-            </span>
-          </div>
-          <h1
-            className="font-display text-2xl font-bold"
-            style={{ color: 'var(--color-text-primary)' }}
-          >
-            Meus Verbos
-          </h1>
-        </div>
-      </header>
+    <PassportDesk language={language} className="pb-[calc(6.5rem+env(safe-area-inset-bottom,0px))] md:pb-12 animate-fade-in">
+      <PassportPageHeader
+        Icon={BookMarked}
+        language={language}
+        title="Verbos"
+        subtitle="As conjugações dos verbos que você já viu, com um treino rápido."
+      />
 
-      <main className="mx-auto max-w-lg md:max-w-2xl lg:max-w-4xl px-5 pt-5 flex flex-col gap-5">
+      <main className="px-2.5 sm:px-5">
+        <PassportSheet className="px-0 sm:px-0" innerClassName="px-4 py-5 sm:px-6 sm:py-6 flex flex-col gap-5">
         {verbsLoading ? (
           <div className="flex flex-col items-center gap-3 py-16 text-center">
             <Loader2 size={18} className="animate-spin" style={{ color: 'var(--color-primary)' }} />
@@ -404,6 +384,7 @@ export default function VerbsPage() {
             />
           </div>
         )}
+        </PassportSheet>
       </main>
 
       {/* ── Drill Session Overlay ── */}
@@ -416,7 +397,7 @@ export default function VerbsPage() {
           onReviewVerb={handleReviewFromDrill}
         />
       )}
-    </div>
+    </PassportDesk>
   );
 }
 

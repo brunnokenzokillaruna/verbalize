@@ -17,7 +17,7 @@ export function VerbChallengeCard({
       style={{
         background: 'linear-gradient(135deg, var(--color-verb-bg) 0%, var(--color-surface) 55%)',
         borderColor: 'var(--color-verb)',
-        boxShadow: '0 4px 0 rgba(109, 40, 217, 0.25), 0 8px 20px rgba(124, 58, 237, 0.08)',
+        boxShadow: '0 4px 0 color-mix(in srgb, var(--color-verb) 25%, transparent), 0 8px 20px color-mix(in srgb, var(--color-verb) 8%, transparent)',
       }}
     >
       <div className="flex items-start gap-4">
@@ -25,7 +25,7 @@ export function VerbChallengeCard({
           className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-white"
           style={{
             backgroundColor: 'var(--color-verb)',
-            boxShadow: '0 3px 0 #6d28d9',
+            boxShadow: '0 3px 0 color-mix(in srgb, var(--color-verb) 72%, black)',
           }}
         >
           <Zap size={22} fill="currentColor" />
@@ -56,7 +56,7 @@ export function VerbChallengeCard({
         className="w-full flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-bold transition-all active:scale-95 text-white active:translate-y-[2px] disabled:opacity-70 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verb"
         style={{
           backgroundColor: 'var(--color-verb)',
-          boxShadow: loading ? 'none' : '0 3px 0 #6d28d9',
+          boxShadow: loading ? 'none' : '0 3px 0 color-mix(in srgb, var(--color-verb) 72%, black)',
         }}
       >
         {loading ? (

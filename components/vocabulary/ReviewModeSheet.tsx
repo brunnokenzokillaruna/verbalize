@@ -117,12 +117,12 @@ export function ReviewModeSheet({
           style={{
             backgroundColor: 'var(--color-surface)',
             borderColor: 'var(--color-verb)',
-            boxShadow: '0 4px 0 rgba(124, 58, 237, 0.15)',
+            boxShadow: '0 4px 0 color-mix(in srgb, var(--color-verb) 15%, transparent)',
           }}
         >
           <div
             className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl"
-            style={{ backgroundColor: 'rgba(124, 58, 237, 0.12)', color: 'var(--color-verb)' }}
+            style={{ backgroundColor: 'color-mix(in srgb, var(--color-verb) 12%, transparent)', color: 'var(--color-verb)' }}
           >
             <Brain size={24} />
           </div>
@@ -136,7 +136,7 @@ export function ReviewModeSheet({
             <div className="flex items-center gap-2 mt-3">
               <span
                 className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] font-bold"
-                style={{ backgroundColor: 'rgba(124, 58, 237, 0.12)', color: 'var(--color-verb)' }}
+                style={{ backgroundColor: 'color-mix(in srgb, var(--color-verb) 12%, transparent)', color: 'var(--color-verb)' }}
               >
                 {sessionCount} palavras
               </span>
@@ -157,7 +157,7 @@ export function ReviewModeSheet({
           style={{
             backgroundColor: 'var(--color-surface)',
             borderColor: 'var(--color-warning)',
-            boxShadow: '0 4px 0 rgba(245, 158, 11, 0.15)',
+            boxShadow: '0 4px 0 color-mix(in srgb, var(--color-warning) 15%, transparent)',
           }}
         >
           <div

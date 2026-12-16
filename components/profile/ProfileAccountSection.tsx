@@ -37,7 +37,7 @@ export function ProfileAccountSection({ onLogout, onDelete }: ProfileAccountSect
         className="rounded-2xl border p-5 flex flex-col gap-2"
         style={{
           backgroundColor: 'var(--color-error-bg)',
-          borderColor: 'rgba(220, 38, 38, 0.2)',
+          borderColor: 'color-mix(in srgb, var(--color-error) 20%, transparent)',
         }}
       >
         <SectionLabel>Zona de perigo</SectionLabel>
@@ -51,12 +51,12 @@ export function ProfileAccountSection({ onLogout, onDelete }: ProfileAccountSect
           className="flex items-center gap-3 rounded-xl px-4 py-3.5 text-left transition-all active:scale-[0.98] cursor-pointer border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-error"
           style={{
             backgroundColor: 'var(--color-surface)',
-            borderColor: 'rgba(220, 38, 38, 0.3)',
+            borderColor: 'color-mix(in srgb, var(--color-error) 30%, transparent)',
           }}
         >
           <span
             className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl"
-            style={{ backgroundColor: 'rgba(220, 38, 38, 0.12)' }}
+            style={{ backgroundColor: 'color-mix(in srgb, var(--color-error) 12%, transparent)' }}
           >
             <Trash2 size={16} className="text-error" />
           </span>

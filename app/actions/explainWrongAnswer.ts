@@ -5,7 +5,7 @@ import type { Exercise, SupportedLanguage } from '@/types';
 
 const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'francês',
-  en: 'inglês',
+  en: 'inglês americano',
 };
 
 /**

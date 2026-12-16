@@ -2,12 +2,62 @@ import type { SupportedLanguage, UserDocument } from '@/types';
 import type { CurriculumSyncNotice, CurriculumSyncReport } from '@/types/curriculumSync';
 import { getLessonsForLanguage } from '@/lib/curriculum';
 import { INITIAL_LESSON_PROGRESS } from '@/lib/curriculum/lessonProgress';
+import { levelFromLessonId } from '@/lib/curriculum/levelFromLessonId';
+import { V4_ENGLISH_LESSON_IDS, V4_FRENCH_LESSON_IDS } from '@/lib/curriculum/legacy/v4LessonIds';
 
 /**
  * Bump when lesson IDs or order change in a breaking way.
  * v4: French catalog retagged/rethemed (IDs preserved; local REVIEW swaps only).
+ * v5: both catalogs rebuilt (75 themes × 6 lessons, new `xx-a1-v5-001` ids).
+ *     Saved v1–v4 ids are first resolved to a v4 id, then mapped to v5 by their
+ *     relative position inside the same CEFR level (never changes level).
  */
-export const CURRICULUM_VERSION = 4;
+export const CURRICULUM_VERSION = 5;
+
+const V4_IDS: Record<SupportedLanguage, readonly string[]> = {
+  fr: V4_FRENCH_LESSON_IDS,
+  en: V4_ENGLISH_LESSON_IDS,
+};
+
+/** Lessons per theme in v5; frontier migration snaps to the start of a theme. */
+const V5_THEME_SIZE = 6;
+
+/**
+ * For each v5 theme (1–75): the 1-based v4 position where its main structure was
+ * taught, or null when v4 never taught it (then a proportional position is used).
+ * A learner whose v4 frontier is at position k has "covered" a theme when its
+ * anchor < k. Their v5 frontier is the first uncovered theme of the same level.
+ */
+const V5_THEME_ANCHORS: Record<SupportedLanguage, ReadonlyArray<number | null>> = {
+  fr: [
+    // A1
+    15, 21, 24, 43, 76, 91, 74, 53, 65, 45, 71, 29, 78, 32, 50, 25, 88, 113, 104, 120,
+    // A2
+    158, 168, 170, 229, 232, 152, 125, 148, 150, 128, 138, 167, 165, 233, 174, 183, 226, 229,
+    // B1
+    237, 241, 245, 247, 293, 251, 263, 327, 239, 334, 249, 332, null, 328,
+    // B2
+    337, 355, 340, 341, 342, 343, 243, 361, 356, 387, 376, 388,
+    // C1
+    391, 395, 412, 414, 407, 417,
+    // C2
+    433, 445, 434, 424, 450,
+  ],
+  en: [
+    // A1
+    13, 18, 82, 59, 69, 44, 49, 29, 61, 56, 65, 96, 71, 26, 113, 79, 219, 102, 91, 112,
+    // A2
+    121, 127, 131, 157, 152, 138, 84, 115, 136, 118, 221, 246, 312, 229, null, 232, 303, 222,
+    // B1
+    324, 237, 241, 243, 252, 247, 304, 158, 163, 326, 333, 339, 335, 323,
+    // B2
+    null, null, null, null, null, null, null, null, null, null, null, null,
+    // C1
+    null, null, null, null, null, null,
+    // C2
+    null, null, null, null, null,
+  ],
+};
 
 const V1_LESSON_COUNT = 418;
 const V2_LESSON_COUNT = 430;
@@ -81,8 +131,9 @@ export function parseLegacyLessonIndex(id: string): number | null {
   return parsed.index;
 }
 
-function lessonIdAtIndex(language: SupportedLanguage, index: number): string | null {
-  const lessons = getLessonsForLanguage(language);
+/** Resolves a pre-v4 sequence index to its id in the frozen v4 catalog. */
+function v4IdAtIndex(language: SupportedLanguage, index: number): string | null {
+  const lessons = V4_IDS[language].map((id) => ({ id }));
   // French keeps historical ids (001–430) and inserts new lessons with 9xx ids.
   // Migration must resolve the pre-insert sequence, not the shifted array index.
   if (language === 'fr') {
@@ -126,23 +177,91 @@ function applyAnchorChain(
   return index;
 }
 
+/** Resolves any stored v1–v4 id to an id of the frozen v4 catalog. */
+function resolveV4LessonId(
+  language: SupportedLanguage,
+  storedId: string,
+  fromVersion: number,
+  mode: 'frontier' | 'content',
+): string | null {
+  if (fromVersion >= 4 && V4_IDS[language].includes(storedId)) return storedId;
+
+  const parsed = parseLessonSequenceIndex(storedId);
+  if (!parsed || parsed.language !== language) return null;
+
+  // A v4 id stored without a version (or with a stale one) is still a v4 id.
+  if (V4_IDS[language].includes(storedId) && fromVersion >= 3) return storedId;
+
+  const v4Index = applyAnchorChain(language, parsed.index, Math.min(fromVersion, 3), mode);
+  if (v4Index === null) return null;
+  return v4IdAtIndex(language, v4Index);
+}
+
+/**
+ * Maps a v4 id to the current catalog by its relative position inside the same
+ * CEFR level. Frontier ids snap back to the start of their theme, so a learner
+ * may revisit a little, but never skips unseen lessons or changes level.
+ */
+function mapV4IdToCurrent(
+  language: SupportedLanguage,
+  v4Id: string,
+  mode: 'frontier' | 'content',
+): string | null {
+  const v4Ids = V4_IDS[language];
+  const v4Index = v4Ids.indexOf(v4Id);
+  const level = levelFromLessonId(v4Id);
+  if (v4Index < 0 || !level) return null;
+
+  const v4LevelIdx = v4Ids
+    .map((id, i) => (levelFromLessonId(id) === level ? i : -1))
+    .filter((i) => i >= 0);
+  const lessons = getLessonsForLanguage(language);
+  const levelIdx = lessons
+    .map((lesson, i) => (lesson.level === level ? i : -1))
+    .filter((i) => i >= 0);
+  if (v4LevelIdx.length === 0 || levelIdx.length === 0) return null;
+
+  const fraction = v4LevelIdx.indexOf(v4Index) / v4LevelIdx.length;
+  if (mode === 'content') {
+    const target = Math.min(levelIdx[0]! + Math.floor(fraction * levelIdx.length), levelIdx[levelIdx.length - 1]!);
+    return lessons[target]?.id ?? null;
+  }
+
+  // Frontier: first theme of this level whose main structure the learner has not reached yet.
+  const position = v4Index + 1;
+  const firstTheme = levelIdx[0]! / V5_THEME_SIZE;
+  const themeCount = levelIdx.length / V5_THEME_SIZE;
+  const v4LevelStart = v4LevelIdx[0]! + 1;
+  for (let t = 0; t < themeCount; t += 1) {
+    const anchor =
+      V5_THEME_ANCHORS[language][firstTheme + t] ??
+      v4LevelStart + Math.floor((t / themeCount) * v4LevelIdx.length);
+    if (anchor >= position) return lessons[(firstTheme + t) * V5_THEME_SIZE]?.id ?? null;
+  }
+  // Everything in this level was covered: resume at the level's closing theme.
+  return lessons[(firstTheme + themeCount - 1) * V5_THEME_SIZE]?.id ?? null;
+}
+
+function migrateLessonId(
+  language: SupportedLanguage,
+  storedId: string,
+  fromVersion: number,
+  mode: 'frontier' | 'content',
+): string | null {
+  const lessons = getLessonsForLanguage(language);
+  if (lessons.some((lesson) => lesson.id === storedId)) return storedId;
+
+  const v4Id = resolveV4LessonId(language, storedId, fromVersion, mode);
+  if (!v4Id) return null;
+  return mapV4IdToCurrent(language, v4Id, mode);
+}
+
 export function migrateFrontierLessonId(
   language: SupportedLanguage,
   storedId: string,
   fromVersion = 1,
 ): string | null {
-  const lessons = getLessonsForLanguage(language);
-  if (fromVersion >= CURRICULUM_VERSION && lessons.some((lesson) => lesson.id === storedId)) {
-    return storedId;
-  }
-
-  const parsed = parseLessonSequenceIndex(storedId);
-  if (!parsed || parsed.language !== language) return null;
-
-  const newIndex = applyAnchorChain(language, parsed.index, fromVersion, 'frontier');
-  if (newIndex === null) return null;
-
-  return lessonIdAtIndex(language, newIndex);
+  return migrateLessonId(language, storedId, fromVersion, 'frontier');
 }
 
 export function migrateContentLessonId(
@@ -150,18 +269,7 @@ export function migrateContentLessonId(
   storedId: string,
   fromVersion = 1,
 ): string | null {
-  const lessons = getLessonsForLanguage(language);
-  if (fromVersion >= CURRICULUM_VERSION && lessons.some((lesson) => lesson.id === storedId)) {
-    return storedId;
-  }
-
-  const parsed = parseLessonSequenceIndex(storedId);
-  if (!parsed || parsed.language !== language) return null;
-
-  const newIndex = applyAnchorChain(language, parsed.index, fromVersion, 'content');
-  if (newIndex === null) return null;
-
-  return lessonIdAtIndex(language, newIndex);
+  return migrateLessonId(language, storedId, fromVersion, 'content');
 }
 
 export function getStoredCurriculumVersion(profile: Pick<UserDocument, 'curriculumVersion'>): number {
@@ -237,7 +345,11 @@ export function buildCurriculumSyncNotice(report: CurriculumSyncReport): Curricu
     'Corrigimos referências de lições inválidas no seu perfil para evitar bugs no caminho de estudo.';
 
   if (report.migrated) {
-    if (englishV3Migration) {
+    if (report.toVersion === 5) {
+      title = 'Currículo novo';
+      message =
+        'Reorganizamos todas as lições em 75 temas do dia a dia, sem repetições e sem lacunas. Você continua no seu nível, no início do tema equivalente ao ponto onde parou.';
+    } else if (englishV3Migration) {
       title = 'Currículo de inglês atualizado';
       message =
         'Seu progresso em inglês foi ajustado para incluir 14 novas lições (collocations, phrasal verbs e conversação). Nada foi perdido.';
@@ -289,6 +401,8 @@ export function shouldClearPregenCacheOnMigration(
   if (fromVersion >= CURRICULUM_VERSION) return false;
 
   if (fromVersion < 2) return true;
+  // v5 rebuilt every lesson in both languages: cached lesson content is stale.
+  if (fromVersion < 5) return true;
 
   return progressChanges.some((change) => change.language === 'en');
 }

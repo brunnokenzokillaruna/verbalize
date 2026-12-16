@@ -62,7 +62,7 @@ function buildTagBridgeGuidance(tag: LessonTag | undefined): string {
 
 const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'French',
-  en: 'English',
+  en: 'American English',
 };
 
 interface GenerateGrammarBridgeParams {

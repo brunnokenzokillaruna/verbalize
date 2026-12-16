@@ -59,9 +59,9 @@ const MODES: ModeConfig[] = [
     description: 'Complete frases em situações reais com ajuda da IA.',
     icon: <Brain size={22} />,
     borderColor: 'var(--color-verb)',
-    iconBg: 'rgba(124, 58, 237, 0.12)',
+    iconBg: 'color-mix(in srgb, var(--color-verb) 12%, transparent)',
     iconColor: 'var(--color-verb)',
-    shadow: '0 4px 0 rgba(124, 58, 237, 0.15)',
+    shadow: '0 4px 0 color-mix(in srgb, var(--color-verb) 15%, transparent)',
     estimate: '~5 min',
   },
   {
@@ -72,7 +72,7 @@ const MODES: ModeConfig[] = [
     borderColor: 'var(--color-warning)',
     iconBg: 'var(--color-warning-bg)',
     iconColor: 'var(--color-warning)',
-    shadow: '0 4px 0 rgba(245, 158, 11, 0.15)',
+    shadow: '0 4px 0 color-mix(in srgb, var(--color-warning) 15%, transparent)',
     estimate: '~4 min',
   },
 ];
@@ -193,7 +193,7 @@ export function VocabularyReviewHub({
         style={{
           background: 'linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-surface) 60%)',
           borderColor: 'var(--color-primary)',
-          boxShadow: '0 4px 0 rgba(29, 94, 212, 0.12)',
+          boxShadow: '0 4px 0 color-mix(in srgb, var(--color-primary) 12%, transparent)',
         }}
       >
         <ReviewProgressRing done={reviewedToday} total={totalToday} />

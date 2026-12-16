@@ -1,154 +1,159 @@
 /**
- * Validates curriculum migration mappings (v1→v2 and v2→v3 EN).
+ * Validates the v5 curriculum and the migration of saved progress (v1–v4 → v5).
  * Run: npx tsx scripts/validate-lesson-migration.ts
+ *
+ * Checks:
+ *  1. Structure: 75 themes × 6 lessons per language, levels in order, unique ids,
+ *     checkpoints closing every even theme.
+ *  2. Prerequisites: each structure is taught after what it depends on.
+ *  3. Migration: every v4 id maps to a valid v5 id in the same CEFR level, at the
+ *     start of a theme, in non-decreasing order; older v1–v3 ids still resolve.
  */
 import { FRENCH_LESSONS } from '../lib/curriculum/french';
 import { ENGLISH_LESSONS } from '../lib/curriculum/english';
-import { getNextLessonId } from '../lib/curriculum';
+import type { LessonDefinition, SupportedLanguage } from '../types';
 import {
   CURRICULUM_VERSION,
   migrateContentLessonId,
   migrateFrontierLessonId,
-  V2_EN_INSERTION_ANCHORS,
 } from '../lib/curriculum/lessonIdMigration';
+import { levelFromLessonId } from '../lib/curriculum/levelFromLessonId';
+import { V4_ENGLISH_LESSON_IDS, V4_FRENCH_LESSON_IDS } from '../lib/curriculum/legacy/v4LessonIds';
 
-const GAP_V2_MARKERS = [
-  'Vogais Fechadas: EU e U',
-  'O som vibrante do R',
-  'Números grandes: cem',
-  'Bilhetes de transporte e troca de linha',
-  'Ligação fonética: quando é obrigatória',
-  '5 frases para consulta',
-  'Vocabulário de banco, conta',
-  "Gerúndio e 'estar fazendo'",
-  'Intonação em Perguntas',
-  '5 frases para telefone',
-  'No restaurante: reserva',
-  'Sistema de saúde francês',
+let failures = 0;
+function check(ok: boolean, message: string): void {
+  if (!ok) {
+    failures += 1;
+    console.error(`✗ ${message}`);
+  }
+}
+
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const CATALOGS: Record<SupportedLanguage, LessonDefinition[]> = { fr: FRENCH_LESSONS, en: ENGLISH_LESSONS };
+const V4: Record<SupportedLanguage, readonly string[]> = { fr: V4_FRENCH_LESSON_IDS, en: V4_ENGLISH_LESSON_IDS };
+
+check(CURRICULUM_VERSION === 5, `CURRICULUM_VERSION should be 5 (got ${CURRICULUM_VERSION})`);
+
+// ── 1. Structure ──────────────────────────────────────────────────────────────
+for (const [language, lessons] of Object.entries(CATALOGS) as [SupportedLanguage, LessonDefinition[]][]) {
+  check(lessons.length === 450, `${language}: expected 450 lessons, got ${lessons.length}`);
+  check(new Set(lessons.map((l) => l.id)).size === lessons.length, `${language}: duplicate ids`);
+
+  const themes = new Map<string, LessonDefinition[]>();
+  for (const lesson of lessons) {
+    check(levelFromLessonId(lesson.id) === lesson.level, `${language}: id/level mismatch on ${lesson.id}`);
+    themes.set(lesson.theme, [...(themes.get(lesson.theme) ?? []), lesson]);
+  }
+  check(themes.size === 75, `${language}: expected 75 themes, got ${themes.size}`);
+
+  let n = 0;
+  let lastLevel = 0;
+  for (const [theme, items] of themes) {
+    n += 1;
+    check(items.length === 6, `${language}: "${theme}" has ${items.length} lessons`);
+    check(theme.startsWith(`Tema ${n}: `), `${language}: theme ${n} is out of order ("${theme}")`);
+    const levels = new Set(items.map((l) => l.level));
+    check(levels.size === 1, `${language}: "${theme}" mixes levels`);
+    const level = LEVELS.indexOf(items[0]!.level);
+    check(level >= lastLevel, `${language}: "${theme}" goes back a level`);
+    lastLevel = level;
+    if (n % 2 === 0) check(items[5]!.tag === 'REVIEW', `${language}: "${theme}" should end with a checkpoint`);
+  }
+}
+
+// ── 2. Prerequisites: [language, later structure, must come after] ────────────
+const PREREQS: Array<[SupportedLanguage, RegExp, RegExp]> = [
+  ['fr', /Passé composé com être/, /Passé composé com avoir/],
+  ['fr', /Concordância do particípio com être/, /Passé composé com être/],
+  ['fr', /pronominais no passé composé/, /Passé composé com être/],
+  ['fr', /Imparfait \(cenário/, /Imparfait: formação/],
+  ['fr', /Imparfait: formação/, /Passé composé com avoir/],
+  ['fr', /COD no passé composé/, /Pronomes COD/],
+  ['fr', /Pronomes duplos: a ordem/, /Pronomes COI/],
+  ['fr', /Conditionnel présent: formação/, /Futur simple: verbos regulares/],
+  ['fr', /si \+ presente, futuro/, /Futur simple: irregulares/],
+  ['fr', /si \+ imparfait, conditionnel présent/, /Conditionnel présent: formação/],
+  ['fr', /Indicativo × subjonctif com verbos de opinião/, /Subjonctif présent: formação/],
+  ['fr', /Concessão com subjonctif/, /Subjonctif présent: irregulares/],
+  ['fr', /Plus-que-parfait: formação/, /Imparfait: formação/],
+  ['fr', /Si \+ plus-que-parfait, conditionnel passé/, /Plus-que-parfait: formação/],
+  ['fr', /Conditionnel passé: formação/, /Conditionnel présent: formação/],
+  ['fr', /Discurso indireto no passado/, /Conditionnel présent: formação/],
+  ['fr', /Subjonctif passé/, /Subjonctif présent: formação/],
+  ['fr', /Pronome y:/, /Contrações com à/],
+  ['fr', /Avoir mal à/, /Contrações com à/],
+  ['en', /Present continuous: negativo/, /Present continuous: afirmativo/],
+  ['en', /Simple present × present continuous/, /Present continuous: afirmativo/],
+  ['en', /Simple present: perguntas com do\/does/, /Simple present com I, you, we, they/],
+  ['en', /Simple past: negativo e perguntas/, /Simple past dos verbos regulares/],
+  ['en', /Past continuous: formação/, /Simple past de to be/],
+  ['en', /Present perfect com for e since/, /Present perfect: formação/],
+  ['en', /Present perfect × simple past/, /Present perfect: formação/],
+  ['en', /Present perfect continuous/, /Present perfect com for e since/],
+  ['en', /Past perfect: formação/, /Past continuous: formação/],
+  ['en', /Second conditional/, /First conditional/],
+  ['en', /Third conditional/, /Past perfect: formação/],
+  ['en', /Condicionais mistas/, /Third conditional/],
+  ['en', /Reported speech: perguntas/, /Reported speech: afirmações/],
+  ['en', /Voz passiva: simple past/, /Voz passiva: simple present/],
+  ['en', /Voz passiva: present perfect/, /Present perfect: formação/],
+  ['en', /Modais de dedução no passado/, /Modais de dedução no presente/],
+  ['en', /Will × going to/, /Be going to para planos/],
+  ['en', /Pronomes objeto/, /Pronomes sujeito/],
 ];
+for (const [language, later, earlier] of PREREQS) {
+  const lessons = CATALOGS[language];
+  const laterIdx = lessons.findIndex((l) => later.test(l.grammarFocus));
+  const earlierIdx = lessons.findIndex((l) => earlier.test(l.grammarFocus));
+  check(laterIdx >= 0, `${language}: no lesson teaches ${later}`);
+  check(earlierIdx >= 0, `${language}: no lesson teaches ${earlier}`);
+  check(laterIdx > earlierIdx, `${language}: ${later} (#${laterIdx + 1}) comes before ${earlier} (#${earlierIdx + 1})`);
+}
 
-const GAP_V3_EN_MARKERS = [
-  'Phrasal Verbs: Check in, Pick up, Drop off',
-  'Collocations: Make vs Do',
-  'Linking Sounds and Weak Forms',
-  'Job Interview: Tell me about yourself',
+// ── 3. Migration ──────────────────────────────────────────────────────────────
+for (const language of ['fr', 'en'] as SupportedLanguage[]) {
+  const lessons = CATALOGS[language];
+  const ids = lessons.map((l) => l.id);
+  let lastIndex = -1;
+  for (const v4Id of V4[language]) {
+    const migrated = migrateFrontierLessonId(language, v4Id, 4);
+    check(!!migrated && ids.includes(migrated), `${language}: ${v4Id} did not migrate`);
+    if (!migrated) continue;
+    const index = ids.indexOf(migrated);
+    check(levelFromLessonId(migrated) === levelFromLessonId(v4Id), `${language}: ${v4Id} → ${migrated} changed level`);
+    check(index % 6 === 0, `${language}: ${v4Id} → ${migrated} is not the start of a theme`);
+    check(index >= lastIndex, `${language}: ${v4Id} → ${migrated} goes backwards`);
+    lastIndex = index;
+
+    const content = migrateContentLessonId(language, v4Id, 4);
+    check(!!content && levelFromLessonId(content) === levelFromLessonId(v4Id), `${language}: content ${v4Id} → ${content}`);
+  }
+
+  // Current ids are kept; the first lesson stays the first lesson.
+  check(migrateFrontierLessonId(language, ids[10]!, 5) === ids[10], `${language}: v5 id was changed`);
+  check(migrateFrontierLessonId(language, V4[language][0]!, 4) === ids[0], `${language}: first lesson should map to first lesson`);
+  // Older ids (v1) still resolve to something valid.
+  const legacy = `${language}-a2-150`;
+  const fromV1 = migrateFrontierLessonId(language, legacy, 1);
+  check(!!fromV1 && ids.includes(fromV1), `${language}: v1 id ${legacy} did not migrate (${fromV1})`);
+}
+
+// Known cases (1-based v4 catalog positions): where a v4 learner should resume in v5.
+const EXPECTED: Array<[SupportedLanguage, number, string]> = [
+  ['fr', 21, 'Tema 2: Documentos e identidade'], // v4 position 21: about to learn avoir
+  ['fr', 168, 'Tema 22: Uma viagem passada'], // about to learn the passé composé with être
+  ['fr', 170, 'Tema 23: Contar o que aconteceu'],
+  ['en', 152, 'Tema 24: Infância e lembranças'], // has not reached used to (157) yet
 ];
-
-function isV2GapLesson(grammarFocus: string): boolean {
-  return GAP_V2_MARKERS.some((marker) => grammarFocus.includes(marker));
+for (const [language, position, theme] of EXPECTED) {
+  const v4Id = V4[language][position - 1]!;
+  const migrated = migrateFrontierLessonId(language, v4Id, 4);
+  const got = CATALOGS[language].find((l) => l.id === migrated)?.theme;
+  check(got === theme, `${language}: ${v4Id} should resume at "${theme}", got "${got}"`);
 }
 
-function isV3EnGapLesson(grammarFocus: string): boolean {
-  return GAP_V3_EN_MARKERS.some((marker) => grammarFocus.includes(marker));
-}
-
-function legacyId(language: 'fr' | 'en', index: number, level: string): string {
-  return `${language}-${level.toLowerCase()}-${String(index + 1).padStart(3, '0')}`;
-}
-
-const checks: Array<{ label: string; pass: boolean }> = [];
-
-// ── v1→v2 FR ───────────────────────────────────────────────────────────────────
-{
-  const stableLessons = FRENCH_LESSONS.filter((l) => !isV2GapLesson(l.grammarFocus));
-  checks.push({
-    label: `French stable lessons keep the v1 base plus later inserts (got ${stableLessons.length})`,
-    pass: stableLessons.length === 440,
-  });
-
-  // Shift at this index is 0, so the stored id must stay the same lesson
-  // even after 9xx lessons were inserted earlier in the array.
-  const oldNext = legacyId('fr', 119, 'A2');
-  const migrated = migrateFrontierLessonId('fr', oldNext, 1);
-  checks.push({
-    label: 'FR v1→v2 frontier fr-a2-120 stays on that id after later inserts',
-    pass: migrated === 'fr-a2-120',
-  });
-
-  checks.push({
-    label: 'FR current id fr-b1-220 is unchanged for a v3 profile',
-    pass: migrateFrontierLessonId('fr', 'fr-b1-220', 3) === 'fr-b1-220',
-  });
-
-  checks.push({
-    label: 'FR current id fr-a1-001 is unchanged for a v4 profile',
-    pass: migrateFrontierLessonId('fr', 'fr-a1-001', 4) === 'fr-a1-001',
-  });
-
-  checks.push({
-    label: 'Futuro próximo sits immediately after aller',
-    pass: getNextLessonId('fr', 'fr-a1-021') === 'fr-a1-904',
-  });
-
-  checks.push({
-    label: 'B1 futuro próximo sits after the last B1 lesson and before B2',
-    pass:
-      getNextLessonId('fr', 'fr-b1-309') === 'fr-b1-919' &&
-      getNextLessonId('fr', 'fr-b1-919') === 'fr-b2-310',
-  });
-
-  const reviewCount = FRENCH_LESSONS.filter((lesson) => lesson.tag === 'REVIEW').length;
-  checks.push({
-    label: `French checkpoints stay at 37 (got ${reviewCount})`,
-    pass: reviewCount === 37,
-  });
-}
-
-// ── v2→v3 EN ─────────────────────────────────────────────────────────────────
-{
-  checks.push({
-    label: `English catalog has 444 lessons (got ${ENGLISH_LESSONS.length})`,
-    pass: ENGLISH_LESSONS.length === 444,
-  });
-
-  checks.push({
-    label: `French catalog has 450 lessons (got ${FRENCH_LESSONS.length})`,
-    pass: FRENCH_LESSONS.length === 450,
-  });
-
-  checks.push({
-    label: `Curriculum version is ${CURRICULUM_VERSION}`,
-    pass: CURRICULUM_VERSION === 4,
-  });
-
-  // User finished en-a2-114 (v2 index 113), next was v2 en-a2-115 (index 114)
-  const v2Next = legacyId('en', 114, 'A2');
-  const v3Frontier = migrateFrontierLessonId('en', v2Next, 2);
-  const checkInLesson = ENGLISH_LESSONS.find((l) =>
-    l.grammarFocus.includes('Phrasal Verbs: Check in'),
-  )?.id;
-  checks.push({
-    label: 'EN v2→v3 frontier after en-a2-114 → Check-in phrasal lesson',
-    pass: v3Frontier === checkInLesson,
-  });
-
-  // v2 en-a2-115 content should map to renumbered lesson (shift +3 from insert at 113)
-  const v2Content = legacyId('en', 114, 'A2');
-  const v3Content = migrateContentLessonId('en', v2Content, 2);
-  checks.push({
-    label: 'EN v2→v3 content id resolves to valid lesson',
-    pass: Boolean(v3Content && ENGLISH_LESSONS.some((l) => l.id === v3Content)),
-  });
-
-  // FR v2→v3 should not change valid ids
-  checks.push({
-    label: 'FR v2→v3 keeps fr-a1-001 unchanged',
-    pass: migrateFrontierLessonId('fr', 'fr-a1-001', 2) === 'fr-a1-001',
-  });
-
-  // Anchor sum
-  const totalV3Inserts = V2_EN_INSERTION_ANCHORS.reduce((sum, anchor) => sum + anchor.count, 0);
-  checks.push({
-    label: `V2 EN insertion anchors sum to 14 (got ${totalV3Inserts})`,
-    pass: totalV3Inserts === 14,
-  });
-}
-
-const failed = checks.filter((check) => !check.pass);
-console.log(`Migration validation: ${checks.length - failed.length}/${checks.length} passed`);
-if (failed.length) {
-  console.error('Failures:');
-  failed.forEach((check) => console.error('  ✗', check.label));
+if (failures > 0) {
+  console.error(`\n${failures} check(s) failed.`);
   process.exit(1);
 }
-console.log('All migration checks passed.');
+console.log('✓ Curriculum v5 structure, prerequisites and migration are valid.');

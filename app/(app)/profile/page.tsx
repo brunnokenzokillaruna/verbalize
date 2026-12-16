@@ -12,10 +12,12 @@ import type { ImmersionMode } from '@/lib/immersion';
 
 import { ADMIN_EMAIL, PROFESSIONS } from '@/components/profile/constants';
 import { ProfileHeader } from '@/components/profile/ProfileHeader';
+import { PassportDesk, PassportSheet } from '@/components/ui/PassportDesk';
 import { ProfileTabNav, type ProfileTab } from '@/components/profile/ProfileTabNav';
 import { ProfileHero } from '@/components/profile/ProfileHero';
 import { ProfileLearningSection } from '@/components/profile/ProfileLearningSection';
 import { ProfileAccountSection } from '@/components/profile/ProfileAccountSection';
+import { ProfilePreferencesSection } from '@/components/profile/ProfilePreferencesSection';
 import { MistakesSection } from '@/components/profile/MistakesSection';
 import { DeleteAccountSheet } from '@/components/profile/DeleteAccountSheet';
 import { SectionLabel } from '@/components/profile/SectionLabel';
@@ -99,10 +101,11 @@ export default function ProfilePage() {
   }
 
   return (
-    <div className="min-h-dvh pb-28 md:pb-16" style={{ backgroundColor: 'var(--color-bg)' }}>
+    <PassportDesk language={profile.currentTargetLanguage} className="pb-[calc(7.5rem+env(safe-area-inset-bottom,0px))] md:pb-20 animate-fade-in">
       <ProfileHeader language={language} />
 
-      <main className="mx-auto max-w-lg md:max-w-2xl lg:max-w-4xl px-5 pt-5 flex flex-col gap-5">
+      <main className="px-2.5 sm:px-5">
+        <PassportSheet className="px-0 sm:px-0" innerClassName="px-4 py-5 sm:px-6 sm:py-6 flex flex-col gap-5">
         <ProfileTabNav
           activeTab={activeTab}
           mistakeCount={mistakeCount}
@@ -145,6 +148,7 @@ export default function ProfilePage() {
 
         {activeTab === 'account' && (
           <div className="flex flex-col gap-5">
+            <ProfilePreferencesSection />
             <ProfileAccountSection
               onLogout={handleLogout}
               onDelete={() => setShowDeleteSheet(true)}
@@ -160,11 +164,12 @@ export default function ProfilePage() {
             )}
           </div>
         )}
+        </PassportSheet>
       </main>
 
       {activeTab === 'learning' && (
         <div
-          className="fixed bottom-16 md:bottom-0 left-0 md:left-56 right-0 z-10 px-5 pb-3 pt-2 border-t border-border transition-all duration-300"
+          className="fixed bottom-[calc(4.625rem+env(safe-area-inset-bottom,0px))] md:bottom-0 left-0 md:left-60 right-0 z-20 px-5 pb-3 pt-2 md:border-t border-border transition-all duration-300"
           style={{
             backgroundColor: 'var(--color-bg)',
             opacity: isDirty || saving || saveSuccess ? 1 : 0,
@@ -209,6 +214,6 @@ export default function ProfilePage() {
           onReset={reset}
         />
       )}
-    </div>
+    </PassportDesk>
   );
 }

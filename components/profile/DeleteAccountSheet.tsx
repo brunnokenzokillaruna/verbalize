@@ -57,7 +57,7 @@ export function DeleteAccountSheet({ user, onClose, onReset }: DeleteAccountShee
 
         <div
           className="flex h-14 w-14 items-center justify-center rounded-2xl"
-          style={{ backgroundColor: 'var(--color-error-bg)', border: '1.5px solid rgba(220,38,38,0.2)' }}
+          style={{ backgroundColor: 'var(--color-error-bg)', border: '1.5px solid color-mix(in srgb, var(--color-error) 20%, transparent)' }}
         >
           <Trash2 size={24} style={{ color: 'var(--color-error)' }} />
         </div>
@@ -74,7 +74,7 @@ export function DeleteAccountSheet({ user, onClose, onReset }: DeleteAccountShee
         {deleteError && (
           <div
             className="flex items-center gap-2 rounded-2xl px-4 py-3 text-sm animate-scale-in"
-            style={{ backgroundColor: 'var(--color-error-bg)', color: 'var(--color-error)', border: '1px solid rgba(220,38,38,0.2)' }}
+            style={{ backgroundColor: 'var(--color-error-bg)', color: 'var(--color-error)', border: '1px solid color-mix(in srgb, var(--color-error) 20%, transparent)' }}
           >
             <AlertCircle size={15} className="shrink-0" />
             {deleteError}
@@ -86,7 +86,7 @@ export function DeleteAccountSheet({ user, onClose, onReset }: DeleteAccountShee
           disabled={deleting}
           onClick={handleDeleteAccount}
           className="w-full rounded-2xl py-3.5 text-sm font-bold text-white transition-all active:scale-[0.98] disabled:opacity-60 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-offset-2 focus-visible:ring-[#f59e0b]"
-          style={{ background: 'linear-gradient(135deg, #dc2626, #ef4444)', boxShadow: '0 6px 20px rgba(220,38,38,0.3)' }}
+          style={{ background: 'linear-gradient(135deg, #dc2626, #ef4444)', boxShadow: '0 6px 20px color-mix(in srgb, var(--color-error) 30%, transparent)' }}
         >
           {deleting ? (
             <span className="flex items-center justify-center gap-2">

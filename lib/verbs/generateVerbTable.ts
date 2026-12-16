@@ -4,7 +4,7 @@ import { VERB_TABLE_VERSION } from './tenseKeys';
 
 const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'French',
-  en: 'English',
+  en: 'American English',
 };
 
 function pronounBlock(language: SupportedLanguage): string {

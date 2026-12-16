@@ -11,7 +11,7 @@ import type { HookResult, LessonTag, ProficiencyLevel, SupportedLanguage } from 
 
 const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'French',
-  en: 'English',
+  en: 'American English',
 };
 
 export interface EnrichHookMetadataParams {

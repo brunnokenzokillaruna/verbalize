@@ -4,7 +4,11 @@ import { Lock } from 'lucide-react';
 import { TAG_LABELS, THEME_COLORS } from '@/components/dashboard/constants';
 import { LessonNodePopover } from '@/components/dashboard/LessonNodePopover';
 import { LessonStamp } from '@/components/dashboard/LessonStamp';
-import { STAMP_CURRENT_COLOR, STAMP_STYLES } from '@/components/dashboard/lessonStampConfig';
+import {
+  STAMP_CURRENT_COLOR,
+  STAMP_VARIANTS,
+  stampVariantIndex,
+} from '@/components/dashboard/lessonStampConfig';
 import { getPathOffset } from '@/components/dashboard/utils';
 import type { LessonModalState } from '@/components/dashboard/types';
 import type { LessonDefinition, LessonTag } from '@/types';
@@ -103,7 +107,8 @@ export function LessonPath({
                 const isLocked = globalIdx > frontierIndex;
                 const isMission = lesson.tag === 'MISS';
                 const tag = (lesson.tag ?? 'GRAM') as LessonTag;
-                const stampMeta = STAMP_STYLES[tag] ?? STAMP_STYLES.GRAM;
+                const variantIdx = stampVariantIndex(tag);
+                const stampColor = STAMP_VARIANTS[variantIdx].color;
 
                 const offset = getPathOffset(localIdx, isMobile);
                 const nodeSize = isMobile ? 74 : 84;
@@ -117,7 +122,7 @@ export function LessonPath({
                   ? 'var(--color-text-muted)'
                   : isCurrent
                     ? STAMP_CURRENT_COLOR
-                    : stampMeta.color;
+                    : stampColor;
 
                 return (
                   <div
@@ -155,12 +160,12 @@ export function LessonPath({
                         style={{
                           width: nodeSizeActual,
                           height: nodeSizeActual,
-                          marginBottom: isCurrent ? 10 : 0,
                         }}
                       >
                         <LessonStamp
                           tag={tag}
                           status={status}
+                          variant={variantIdx}
                           size={nodeSizeActual}
                           lessonNumber={localIdx + 1}
                           seed={lesson.id}

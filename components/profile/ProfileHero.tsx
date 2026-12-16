@@ -108,20 +108,20 @@ export function ProfileHero({ profile, mistakeCount = 0 }: ProfileHeroProps) {
                 Produção esta semana
               </p>
               {weeklyProduction.oralEcho > 0 && (
-                <span className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold bg-[rgba(225,29,72,0.08)] text-[#e11d48] border border-[rgba(225,29,72,0.2)]">
+                <span className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold bg-error-bg text-error border border-[color-mix(in_srgb,var(--color-error)_25%,transparent)]">
                   <Mic size={12} />
                   {weeklyProduction.oralEcho} eco
                 </span>
               )}
               {weeklyProduction.oralSpontaneous > 0 && (
-                <span className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold bg-[rgba(124,58,237,0.08)] text-[#7c3aed] border border-[rgba(124,58,237,0.2)]">
+                <span className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold bg-verb-bg text-verb border border-[color-mix(in_srgb,var(--color-verb)_25%,transparent)]">
                   <MessageCircle size={12} />
                   {weeklyProduction.oralSpontaneous}{' '}
                   {weeklyProduction.oralSpontaneous === 1 ? 'espontânea' : 'espontâneas'}
                 </span>
               )}
               {weeklyProduction.written > 0 && (
-                <span className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold bg-[rgba(13,148,136,0.08)] text-[#0d9488] border border-[rgba(13,148,136,0.2)]">
+                <span className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold bg-success-bg text-success border border-[color-mix(in_srgb,var(--color-success)_25%,transparent)]">
                   <PenLine size={12} />
                   {weeklyProduction.written}{' '}
                   {weeklyProduction.written === 1 ? 'escrita' : 'escritas'}

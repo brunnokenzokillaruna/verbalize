@@ -18,7 +18,7 @@ const KNOWN_WORDS_IN_PROMPT = 150;
 
 const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'French',
-  en: 'English',
+  en: 'American English',
 };
 
 export const DIALOGUE_LINE_RANGES: Record<ProficiencyLevel, { min: number; max: number }> = {

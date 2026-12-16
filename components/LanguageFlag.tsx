@@ -2,7 +2,7 @@ import type { SupportedLanguage } from '@/types';
 
 export const LANGUAGE_COUNTRY_CODE: Record<SupportedLanguage, string> = {
   fr: 'fr',
-  en: 'gb',
+  en: 'us',
 };
 
 const SIZE_CLASS = {
@@ -59,7 +59,7 @@ export function LanguageFlag({
       countryCode={countryCode}
       size={size}
       className={className}
-      alt={alt ?? (language === 'fr' ? 'Bandeira da França' : 'Bandeira do Reino Unido')}
+      alt={alt ?? (language === 'fr' ? 'Bandeira da França' : 'Bandeira dos Estados Unidos')}
     />
   );
 }

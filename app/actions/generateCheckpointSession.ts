@@ -23,7 +23,7 @@ import type {
 
 const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'French',
-  en: 'English',
+  en: 'American English',
 };
 
 interface GenerateCheckpointSessionParams {
@@ -84,7 +84,7 @@ function buildFallbackReverseTranslation(theme: string, language: SupportedLangu
 export async function generateCheckpointSession(
   params: GenerateCheckpointSessionParams,
 ): Promise<CheckpointSessionResult | null> {
-  const window = getCheckpointWindow(params.language, params.lessonId, 10);
+  const window = getCheckpointWindow(params.language, params.lessonId, 11);
   if (window.length === 0) return null;
 
   const assessed = sampleAssessedTopics(window, Math.min(5, window.length));

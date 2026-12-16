@@ -2,7 +2,7 @@ import type { ProficiencyLevel } from '@/types';
 
 export const LANG_LABEL: Record<string, { name: string; flag: string; countryCode: string }> = {
   fr: { name: 'Francês', flag: '🇫🇷', countryCode: 'fr' },
-  en: { name: 'Inglês', flag: '🇬🇧', countryCode: 'gb' },
+  en: { name: 'Inglês', flag: '🇺🇸', countryCode: 'us' },
 };
 
 export const ALL_LEVELS: ProficiencyLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
