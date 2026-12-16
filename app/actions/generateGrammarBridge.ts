@@ -414,8 +414,10 @@ export async function generateGrammarBridge(
         prompt,
         systemPrompt,
         3500,
-        undefined,
-        'standard',
+        // The rule is what the learner studies: write it with the stronger
+        // model, and cap its thinking so the cost per lesson stays small.
+        2048,
+        'critical',
       );
       lastRaw = raw;
 

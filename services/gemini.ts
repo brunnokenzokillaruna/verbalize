@@ -13,9 +13,10 @@ import {
 export type { GeminiTier } from '@/lib/geminiQuota';
 
 const MODEL_CHAINS: Record<GeminiTier, readonly string[]> = {
-  // Hooks / critical content: prefer 3.8 quality; lite if overloaded or soft budget out.
+  // Hooks, the grammar bridge and its verifier: prefer 3.8 quality for what the
+  // learner studies; lite if overloaded or the soft daily budget runs out.
   critical: ['gemini-3.8-flash', 'gemini-3.5-flash-lite'],
-  // Grammar, exercises, bridges: lite first — cheaper, faster JSON, fewer timeouts.
+  // Exercises and other bulk JSON: lite first — cheaper, faster JSON, fewer timeouts.
   // (Putting primary flash on standard burned ~CA$0.20+/lesson and raised practice failure rate.)
   standard: ['gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'],
   // Vocab translate / image keyword: keep a second lite so one overloaded model

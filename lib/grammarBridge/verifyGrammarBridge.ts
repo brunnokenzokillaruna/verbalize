@@ -732,8 +732,10 @@ export async function verifyBridgeClaimsWithGemini(
       prompt,
       systemPrompt,
       1200,
-      undefined,
-      'lightweight',
+      // A different, stronger model checks the rule than the cheap one that
+      // used to write and verify it.
+      1024,
+      'critical',
     );
 
     if (!Array.isArray(verdicts) || verdicts.length === 0) {
