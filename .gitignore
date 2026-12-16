@@ -61,3 +61,6 @@ docs/superpowers/
 # Local build / smoke logs
 build-*.log
 *.log
+
+# lesson evaluation battery output
+tmp-eval/

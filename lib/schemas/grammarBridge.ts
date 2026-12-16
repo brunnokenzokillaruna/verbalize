@@ -4,6 +4,7 @@ import { sanitizeBridgeExample } from '@/lib/grammarBridgeValidation';
 import { applyPtBrLocalizationFixes } from '@/lib/grammarBridge/ptBrLocalization';
 import { stripUndefinedDeep } from '@/utils/stripUndefined';
 import { limitToCompleteSentence } from '@/lib/grammarBridge/textClamp';
+import { sanitizeDecisionGuide, sanitizeTimeline } from '@/lib/grammarBridge/visualPedagogy';
 
 const wordLimit = (max: number) => z.string().transform((s) => limitToCompleteSentence(s, max));
 
@@ -30,10 +31,25 @@ const formulaExampleSchema = z.object({
   portuguese: z.string(),
 });
 
+/**
+ * The model sometimes copies the prompt's own instructions into a hint:
+ * "QUANDO usar: para …" or "… pede o subjonctif. MAX 20 palavras."
+ */
+export function stripPromptEchoFromHint(hint: string): string {
+  return hint
+    .replace(/^\s*quando usar\s*(?:esta opção)?\s*[:\-—–]\s*/i, '')
+    .replace(/\s*\(?\s*max\.?\s*\d+\s*palavras\s*\)?\.?\s*$/i, '')
+    .replace(/^\p{Ll}/u, (c) => c.toUpperCase())
+    .trim();
+}
+
 const structureFormulaItemSchema = z.object({
   label: z.string(),
   formula: z.string(),
-  hint: wordLimit(20).optional(),
+  hint: z
+    .string()
+    .transform((s) => limitToCompleteSentence(stripPromptEchoFromHint(s), 20))
+    .optional(),
   example: formulaExampleSchema.optional(),
 });
 
@@ -113,14 +129,14 @@ function toExplanationArray(
 ): string[] | null {
   if (!explanation) return null;
   if (Array.isArray(explanation)) {
-    return explanation.map((s) => s.trim()).filter(Boolean).slice(0, 2);
+    return explanation.map((s) => s.trim()).filter(Boolean).slice(0, 4);
   }
   const sentences = explanation
     .split(/(?<=[.!?])\s+/)
     .map((s) => s.trim())
     .filter(Boolean);
   if (sentences.length <= 1) return [explanation.trim()];
-  return sentences.slice(0, 2);
+  return sentences.slice(0, 4);
 }
 
 function normalizeTrap(
@@ -210,6 +226,8 @@ export function normalizeGrammarBridgeResult(
     patterns: data.patterns?.slice(0, 3),
     verbSpotlight: data.verbSpotlight,
     retentionCheck: safeRetention,
+    timeline: sanitizeTimeline((data as { timeline?: unknown }).timeline),
+    decisionGuide: sanitizeDecisionGuide((data as { decisionGuide?: unknown }).decisionGuide),
   }) as GrammarBridgeResult;
 
   normalized.bridge = sanitizeBridgeExample(normalized, language);

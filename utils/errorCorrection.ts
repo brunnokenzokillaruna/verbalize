@@ -322,6 +322,20 @@ export function shouldHighlightErrorSpan(data: ErrorCorrectionData): boolean {
   return !isDisplacementCorrection(normalized);
 }
 
+/**
+ * In replace mode the learner only types correct_word, so swapping it in must give
+ * the corrected sentence ("ils ont douter" + "ont"→"ont eu" ≠ "ils ont eu des doutes").
+ */
+function replacementMatchesCorrectedSentence(data: ErrorCorrectionData): boolean {
+  const corrected = data.corrected_sentence?.trim();
+  if (!corrected) return true;
+  const squash = (t: string) => normalizeErrorText(t).replace(/\s+/g, '');
+  const target = squash(corrected);
+  return findAllWholeWordIndices(data.sentence_with_error, data.error_word).some(
+    (index) => squash(applyCorrectionAtIndex(data.sentence_with_error, data.error_word, data.correct_word, index)) === target,
+  );
+}
+
 export function isValidErrorCorrectionExercise(data: ErrorCorrectionData): boolean {
   if (!data.sentence_with_error?.trim() || !data.error_word?.trim()) return false;
   if (data.correct_word == null || !data.translation?.trim()) return false;
@@ -340,7 +354,8 @@ export function isValidErrorCorrectionExercise(data: ErrorCorrectionData): boole
   if (isReplace) {
     return (
       !isDeletionCorrection(data.correct_word) &&
-      data.error_word.toLowerCase() !== data.correct_word.trim().toLowerCase()
+      data.error_word.toLowerCase() !== data.correct_word.trim().toLowerCase() &&
+      replacementMatchesCorrectedSentence(data)
     );
   }
 

@@ -10,7 +10,10 @@ import {
 } from './constants';
 import { buildTypeDescriptions } from './exerciseTypeDescriptions';
 import { buildTagGuidance } from './tagGuidance';
-import { buildGrammarFocusExerciseGuidance } from './grammarFocusExerciseGuidance';
+import {
+  buildGrammarFocusExerciseGuidance,
+  buildTenseChoiceExerciseGuidance,
+} from './grammarFocusExerciseGuidance';
 import { REVERSE_TRANSLATION_PT_ADVERB_PROMPT_RULE } from '@/lib/reverseTranslationPtAdverb';
 import { FILL_GAP_DIRECTIONAL_PROMPT_RULE } from '@/lib/fillGapDirectionalSanitize';
 import { buildChainPromptBlock } from './chainExercises';
@@ -21,6 +24,8 @@ import { buildPtBrVocabRule } from './validatePtBrText';
 import { buildLessonRolePromptGuidance } from '@/lib/curriculum/lessonTopic';
 import { buildNativePhraseExerciseGuidance } from '@/lib/pedagogy/nativePhrases';
 import { buildDualRolePracticeGuidance } from '@/lib/pedagogy/dialogueRoles';
+import { buildConcessionExerciseGuidance } from '@/lib/pedagogy/concession';
+import { buildSpecPracticeBlock, getLessonSpec } from '@/lib/lessonSpecs';
 
 export function buildDialogueAnchorBlock(): string {
   return `
@@ -128,7 +133,11 @@ export function buildPracticeExercisePrompt(params: GeneratePracticeParams): {
   const poolSection = poolTypes.map((t, i) => `${i + 1}. ${typeDescriptions[t]}`).join('\n\n');
   const tagGuidance = buildTagGuidance(tag, allowedSet, level, knownVocabulary.length);
   const roleGuidance = buildLessonRolePromptGuidance(lessonRole);
-  const grammarFocusGuidance = buildGrammarFocusExerciseGuidance(grammarFocus, language);
+  const grammarFocusGuidance =
+    buildGrammarFocusExerciseGuidance(grammarFocus, language) +
+    buildTenseChoiceExerciseGuidance(grammarFocus, language) +
+    buildConcessionExerciseGuidance(grammarFocus, language, level) +
+    buildSpecPracticeBlock(getLessonSpec(params.lessonId));
   const nativePhraseGuidance = buildNativePhraseExerciseGuidance({
     language,
     level,

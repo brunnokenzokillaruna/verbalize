@@ -1,0 +1,135 @@
+{
+  "lessonId": "fr-a1-014",
+  "language": "fr",
+  "level": "A1",
+  "focusSummary": "O aluno aprenderá a usar os pronomes sujeitos no plural (nous, vous, ils, elles), compreendendo a regra de gênero para grupos e o uso do 'vous' como singular formal.",
+  "forms": [
+    {
+      "name": "Nous",
+      "whenToUse": "Para indicar a 1ª pessoa do plural (nós).",
+      "pattern": "Nous + verbo",
+      "ptEquivalent": "Nós",
+      "example": {
+        "target": "Nous sommes à l'aéroport.",
+        "pt": "Nós estamos no aeroporto."
+      }
+    },
+    {
+      "name": "Vous",
+      "whenToUse": "Para indicar a 2ª pessoa do plural (vocês) OU a 2ª pessoa do singular formal (o senhor / a senhora).",
+      "pattern": "Vous + verbo",
+      "ptEquivalent": "Vocês / O senhor / A senhora",
+      "example": {
+        "target": "Vous êtes le chauffeur ?",
+        "pt": "O senhor é o motorista?"
+      }
+    },
+    {
+      "name": "Ils",
+      "whenToUse": "Para indicar a 3ª pessoa do plural masculino, grupos mistos (homens e mulheres) ou objetos masculinos no plural.",
+      "pattern": "Ils + verbo",
+      "ptEquivalent": "Eles",
+      "example": {
+        "target": "Ils sont dans le métro.",
+        "pt": "Eles estão no metrô."
+      }
+    },
+    {
+      "name": "Elles",
+      "whenToUse": "Para indicar a 3ª pessoa do plural exclusivamente feminino (pessoas ou objetos).",
+      "pattern": "Elles + verbo",
+      "ptEquivalent": "Elas",
+      "example": {
+        "target": "Elles sont lourdes.",
+        "pt": "Elas são pesadas."
+      }
+    }
+  ],
+  "mainContrast": "A diferença entre 'ils' (masculino ou grupo misto) e 'elles' (exclusivamente feminino), e o uso duplo de 'vous' (plural familiar ou singular formal).",
+  "brazilianTraps": [
+    {
+      "wrong": "Tu es le chauffeur de taxi ?",
+      "right": "Vous êtes le chauffeur de taxi ?",
+      "ptThought": "Você é o motorista de táxi?",
+      "why": "Em francês, usa-se 'vous' (e não 'tu') para falar com desconhecidos, prestadores de serviço ou pessoas mais velhas, como sinal de respeito e distanciamento."
+    },
+    {
+      "wrong": "Les bagages ? Elles sont ici.",
+      "right": "Les bagages ? Ils sont ici.",
+      "ptThought": "As bagagens? Elas estão aqui.",
+      "why": "A palavra 'bagage' em francês é masculina (le bagage). Portanto, ao substituí-la por um pronome no plural, deve-se usar 'ils', e não 'elles', independentemente do gênero em português."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "Nous sommes à l'aéroport.",
+      "pt": "Nós estamos no aeroporto.",
+      "form": "Nous"
+    },
+    {
+      "target": "Nous sommes des touristes brésiliens.",
+      "pt": "Nós somos turistas brasileiros.",
+      "form": "Nous"
+    },
+    {
+      "target": "Vous êtes le chauffeur de taxi ?",
+      "pt": "O senhor é o motorista de táxi?",
+      "form": "Vous",
+      "note": "Uso formal singular (o senhor)."
+    },
+    {
+      "target": "Madame, vous êtes de Paris ?",
+      "pt": "Senhora, a senhora é de Paris?",
+      "form": "Vous",
+      "note": "Uso formal singular (a senhora)."
+    },
+    {
+      "target": "Vous êtes avec les bagages ?",
+      "pt": "Vocês estão com as bagagens?",
+      "form": "Vous",
+      "note": "Uso plural (vocês)."
+    },
+    {
+      "target": "Ils sont dans le métro.",
+      "pt": "Eles estão no metrô.",
+      "form": "Ils"
+    },
+    {
+      "target": "Les passeports ? Ils sont dans le sac.",
+      "pt": "Os passaportes? Eles estão na bolsa.",
+      "form": "Ils"
+    },
+    {
+      "target": "Paul et Marie, ils sont à la gare.",
+      "pt": "Paul e Marie, eles estão na estação de trem.",
+      "form": "Ils",
+      "note": "Grupo misto exige o pronome masculino 'ils'."
+    },
+    {
+      "target": "Elles sont prêtes pour le voyage.",
+      "pt": "Elas estão prontas para a viagem.",
+      "form": "Elles"
+    },
+    {
+      "target": "Les valises ? Elles sont lourdes.",
+      "pt": "As malas? Elas são pesadas.",
+      "form": "Elles"
+    },
+    {
+      "target": "Nous ne sommes pas fatigués.",
+      "pt": "Nós não estamos cansados.",
+      "form": "Nous"
+    },
+    {
+      "target": "Vous n'êtes pas au bon terminal.",
+      "pt": "Vocês não estão no terminal certo.",
+      "form": "Vous"
+    }
+  ],
+  "outOfScope": [
+    "O pronome 'on' com sentido de 'nós' (será aprofundado em lições futuras)",
+    "Conjugação de outros verbos no plural além de 'être' (já visto na lição anterior)",
+    "Pronomes tônicos (nous, vous, eux, elles)"
+  ],
+  "visualHint": "table"
+}

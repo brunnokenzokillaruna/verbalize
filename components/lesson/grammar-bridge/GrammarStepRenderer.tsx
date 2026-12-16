@@ -1,6 +1,8 @@
 'use client';
 
 import { RegraStepView } from './steps/RegraStepView';
+import { TimelineStepView } from './steps/TimelineStepView';
+import { DecisionStepView } from './steps/DecisionStepView';
 import { CuidadoStepView } from './steps/CuidadoStepView';
 import { FormulaStepView } from './steps/FormulaStepView';
 import { CompareStepView } from './steps/CompareStepView';
@@ -61,6 +63,10 @@ export function GrammarStepRenderer({
           onWordClick={onWordClick}
         />
       );
+    case 'timeline':
+      return <TimelineStepView step={step} language={language} />;
+    case 'decision':
+      return <DecisionStepView step={step} language={language} />;
     case 'cuidado':
       return <CuidadoStepView step={step} hideSurvivalTip={hideSurvivalTip} />;
     case 'formula':

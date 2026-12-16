@@ -357,6 +357,7 @@ export function useLessonBootstrap({
               knownVocabulary,
               arcCharacters: lesson.arcCharacters,
               arcSummary: lesson.arcSummary,
+              lessonId: lesson.id,
               lastScenarioSummary: profile.lastScenarioSummary,
             });
             if (!hook) {
@@ -372,6 +373,7 @@ export function useLessonBootstrap({
                 knownVocabulary,
                 arcCharacters: lesson.arcCharacters,
                 arcSummary: lesson.arcSummary,
+                lessonId: lesson.id,
                 lastScenarioSummary: profile.lastScenarioSummary,
               });
             }
@@ -554,6 +556,9 @@ export function useLessonBootstrap({
           language,
           tag: lesson.tag,
           lessonRole: lesson.lessonRole,
+          level: lesson.level,
+          curriculumFocus: lesson.grammarFocus,
+          lessonId: lesson.id,
         })
           .then((result) => {
             devLog(`[Timing] ✅ Prefetch grammar bridge terminou: ${(performance.now() - tBridge).toFixed(0)}ms`);
@@ -591,6 +596,7 @@ export function useLessonBootstrap({
               knownVocabulary: store.knownVocabulary,
               masteredVocabulary: store.masteredVocabulary,
               previousTopics: getPreviousTopics(language, lesson.id),
+              lessonId: lesson.id,
               grammarBridge: bridge ?? hook.grammarBridge ?? null,
               openMistakes: openMistakesRef.current,
             });
@@ -625,6 +631,7 @@ export function useLessonBootstrap({
               knownVocabulary: store.knownVocabulary,
               masteredVocabulary: store.masteredVocabulary,
               previousTopics: getPreviousTopics(language, lesson.id),
+              lessonId: lesson.id,
               openMistakes: openMistakesRef.current,
             }),
           ).then((result) => {

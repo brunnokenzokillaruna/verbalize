@@ -1,0 +1,124 @@
+{
+  "spec": {
+    "lessonId": "fr-c1-396",
+    "language": "fr",
+    "level": "C1",
+    "focusSummary": "O aluno aprenderá a usar gírias modernas (argot) e verlan para persuadir, enfatizar argumentos e criar proximidade com o interlocutor em contextos informais.",
+    "forms": [
+      {
+        "name": "Verlan (ouf, relou, chelou)",
+        "whenToUse": "Para expressar opiniões fortes de forma coloquial e criar empatia em um discurso persuasivo informal.",
+        "pattern": "[C'est / Il est] + [adjetivo em verlan]",
+        "ptEquivalent": "Uso de gírias como 'louco', 'chato', 'esquisito'.",
+        "example": {
+          "target": "Ce projet est un truc de ouf.",
+          "pt": "Esse projeto é uma coisa de louco."
+        }
+      },
+      {
+        "name": "Verbos em Argot (kiffer, gérer, galérer)",
+        "whenToUse": "Para descrever ações e sentimentos com um tom descontraído, ideal para convencer pares ou equipes jovens.",
+        "pattern": "[Sujeito] + [verbo em argot conjugado]",
+        "ptEquivalent": "Verbos informais como 'curtir', 'mandar bem', 'ralar'.",
+        "example": {
+          "target": "Ne t'inquiète pas, on gère la situation.",
+          "pt": "Não se preocupe, nós mandamos bem na situação."
+        }
+      },
+      {
+        "name": "Intensificadores informais (grave, de ouf)",
+        "whenToUse": "Para dar peso retórico a um argumento, substituindo 'très' ou 'beaucoup' no registro informal.",
+        "pattern": "[Verbo/Adjetivo] + [grave / de ouf]",
+        "ptEquivalent": "Uso de 'pra caramba', 'muito' (informal).",
+        "example": {
+          "target": "Je suis grave d'accord avec toi.",
+          "pt": "Eu concordo pra caramba com você."
+        }
+      }
+    ],
+    "mainContrast": "A escolha entre o registro padrão (para debates formais) e o registro informal/argot (para persuasão entre pares, onde a informalidade gera confiança).",
+    "brazilianTraps": [
+      {
+        "wrong": "Je kiffe très cette idée.",
+        "right": "Je kiffe grave cette idée.",
+        "ptThought": "Eu curto muito essa ideia.",
+        "why": "Em francês informal, não se usa 'très' para intensificar o verbo 'kiffer'. Usa-se 'grave', 'trop' ou 'à mort'."
+      }
+    ],
+    "modelSentences": [
+      {
+        "target": "On ne va pas se mentir, ce projet est un truc de ouf.",
+        "pt": "Não vamos mentir para nós mesmos, esse projeto é uma coisa de louco.",
+        "form": "Verlan (ouf, relou, chelou)",
+        "note": "Expressão retórica comum seguida de verlan para impacto."
+      },
+      {
+        "target": "Si on ne change pas de stratégie, ça va être super relou.",
+        "pt": "Se não mudarmos de estratégia, vai ser super chato.",
+        "form": "Verlan (ouf, relou, chelou)"
+      },
+      {
+        "target": "Franchement, cette proposition est chanmé, tu dois l'accepter.",
+        "pt": "Sinceramente, essa proposta é irada, você tem que aceitá-la.",
+        "form": "Verlan (ouf, relou, chelou)"
+      },
+      {
+        "target": "Ce mec est un peu chelou, mais son plan tient la route.",
+        "pt": "Esse cara é um pouco esquisito, mas o plano dele faz sentido.",
+        "form": "Verlan (ouf, relou, chelou)"
+      },
+      {
+        "target": "Tu sais que je kiffe grave cette approche marketing.",
+        "pt": "Você sabe que eu curto pra caramba essa abordagem de marketing.",
+        "form": "Verbos em Argot (kiffer, gérer, galérer)"
+      },
+      {
+        "target": "T'inquiète pas, on va gérer la présentation de demain.",
+        "pt": "Não se preocupe, nós vamos mandar bem na apresentação de amanhã.",
+        "form": "Verbos em Argot (kiffer, gérer, galérer)"
+      },
+      {
+        "target": "On a trop galéré pour abandonner les négociations maintenant.",
+        "pt": "Nós ralamos demais para abandonar as negociações agora.",
+        "form": "Verbos em Argot (kiffer, gérer, galérer)"
+      },
+      {
+        "target": "Arrête de te prendre la tête, on gère le budget.",
+        "pt": "Para de esquentar a cabeça, nós controlamos o orçamento.",
+        "form": "Verbos em Argot (kiffer, gérer, galérer)"
+      },
+      {
+        "target": "C'est mort, ils ne vont jamais valider ces chiffres.",
+        "pt": "Sem chance, eles nunca vão aprovar esses números.",
+        "form": "Intensificadores informais (grave, de ouf)",
+        "note": "'C'est mort' é uma expressão coloquial para 'é impossível'."
+      },
+      {
+        "target": "Je suis grave d'accord avec toi sur ce point précis.",
+        "pt": "Eu concordo pra caramba com você sobre esse ponto específico.",
+        "form": "Intensificadores informais (grave, de ouf)"
+      },
+      {
+        "target": "C'est un argument de ouf, utilise-le pendant la réunion !",
+        "pt": "É um argumento incrível, use-o durante a reunião!",
+        "form": "Intensificadores informais (grave, de ouf)"
+      },
+      {
+        "target": "C'est grave important de les convaincre aujourd'hui.",
+        "pt": "É muito importante convencê-los hoje.",
+        "form": "Intensificadores informais (grave, de ouf)"
+      }
+    ],
+    "outOfScope": [
+      "Vocabulário de debate formal e conectores lógicos complexos (já vistos na lição 390).",
+      "Gírias regionais muito específicas ou vulgares (foco no argot de uso geral e aceitável em ambientes informais)."
+    ],
+    "visualHint": "decision"
+  },
+  "problems": [
+    "modelSentences[5]: negation without \"ne\" in a model sentence: \"T'inquiète pas, on va gérer la présentation de demain.\"",
+    "forms[1].example.pt: A tradução 'nós mandamos bem na situação' soa antinatural em português para 'on gère la situation'. O verbo 'gérer' neste contexto significa 'dar conta' ou 'lidar com'. → Alterar para 'Não se preocupe, nós damos conta da situação.' ou 'nós resolvemos a situação.'",
+    "modelSentences[5].target: A frase 'T'inquiète pas' omite a partícula 'ne' da negação. A instrução do sistema exige explicitamente o uso da negação completa com 'ne' em todas as frases corretas. → Alterar para 'Ne t'inquiète pas, on va gérer la présentation de demain.'",
+    "modelSentences[8]: A frase 'C'est mort, ils ne vont jamais valider ces chiffres.' está classificada na forma 'Intensificadores informais (grave, de ouf)', mas não contém nenhum desses intensificadores. → Incluir um intensificador na frase, por exemplo: 'C'est grave mort, ils ne vont jamais valider ces chiffres.' ou substituir por outra frase que utilize 'grave' ou 'de ouf'."
+  ]
+}

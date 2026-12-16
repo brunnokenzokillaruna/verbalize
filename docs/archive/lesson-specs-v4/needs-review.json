@@ -1,0 +1,11 @@
+{
+  "fr-c1-396": {
+    "tries": 3,
+    "problems": [
+      "modelSentences[5]: negation without \"ne\" in a model sentence: \"T'inquiète pas, on va gérer la présentation de demain.\"",
+      "forms[1].example.pt: A tradução 'nós mandamos bem na situação' soa antinatural em português para 'on gère la situation'. O verbo 'gérer' neste contexto significa 'dar conta' ou 'lidar com'. → Alterar para 'Não se preocupe, nós damos conta da situação.' ou 'nós resolvemos a situação.'",
+      "modelSentences[5].target: A frase 'T'inquiète pas' omite a partícula 'ne' da negação. A instrução do sistema exige explicitamente o uso da negação completa com 'ne' em todas as frases corretas. → Alterar para 'Ne t'inquiète pas, on va gérer la présentation de demain.'",
+      "modelSentences[8]: A frase 'C'est mort, ils ne vont jamais valider ces chiffres.' está classificada na forma 'Intensificadores informais (grave, de ouf)', mas não contém nenhum desses intensificadores. → Incluir um intensificador na frase, por exemplo: 'C'est grave mort, ils ne vont jamais valider ces chiffres.' ou substituir por outra frase que utilize 'grave' ou 'de ouf'."
+    ]
+  }
+}

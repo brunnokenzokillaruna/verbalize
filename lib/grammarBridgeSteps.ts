@@ -3,6 +3,8 @@ export type {
   GrammarStepType,
   GrammarStepBase,
   RegraStep,
+  TimelineStep,
+  DecisionStep,
   CuidadoStep,
   FormulaExample,
   FormulaStep,

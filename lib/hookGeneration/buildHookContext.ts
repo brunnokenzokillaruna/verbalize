@@ -1,10 +1,12 @@
 import { NATURAL_PT_BR_RULE_COMPACT } from '@/lib/naturalPtBr';
+import { buildSpecHookBlock, getLessonSpec } from '@/lib/lessonSpecs';
 import { buildKnownVocabularyMatcher } from '@/lib/vocabCanonical';
 import {
   buildNativePhraseHookGuidance,
   nativeReactionExamples,
 } from '@/lib/pedagogy/nativePhrases';
 import { buildDualRoleHookGuidance } from '@/lib/pedagogy/dialogueRoles';
+import { buildConcessionHookHint } from '@/lib/pedagogy/concession';
 import type { SupportedLanguage, ProficiencyLevel, LessonTag } from '@/types';
 
 /**
@@ -130,6 +132,8 @@ export interface HookGenerationParams {
   arcCharacters?: { learner?: string; local?: string };
   arcSummary?: string;
   lastScenarioSummary?: string;
+  /** Curriculum lesson id — loads the reviewed lesson spec when one exists. */
+  lessonId?: string;
 }
 
 export function pickHookNames(
@@ -185,7 +189,7 @@ function compactTagInstruction(tag: LessonTag, grammarFocus: string, uiTitle?: s
     case 'VERB':
       return `VERB: use target verb from "${grammarFocus}" at most 1–2 times naturally.`;
     case 'GRAM':
-      return `GRAM: grammar "${grammarFocus}" emerges naturally from scene "${uiTitle ?? theme ?? ''}".`;
+      return `GRAM: grammar "${grammarFocus}" emerges naturally from scene "${uiTitle ?? theme ?? ''}". The learner must SEE the rule: use each form named in the focus at least 2 times (e.g. focus with 3 tenses → each tense ≥2×), in standard register for those lines (French negation keeps "ne").`;
     case 'EXPR':
       return `EXPR: use ≥2 expressions from "${grammarFocus}" in context.`;
     case 'CULT':
@@ -217,6 +221,7 @@ export function buildMinimalHookPrompt(params: HookGenerationParams): {
     arcSummary,
     lastScenarioSummary,
     arcCharacters,
+    lessonId,
   } = params;
 
   const lang = LANG_LABEL[language];
@@ -282,6 +287,8 @@ export function buildMinimalHookPrompt(params: HookGenerationParams): {
 Context: ${themeContext}
 Focus: ${grammarFocus}
 ${compactTagInstruction(tag, grammarFocus, uiTitle, theme)}
+${tag === 'GRAM' ? buildConcessionHookHint(grammarFocus, language, level) : ''}
+${buildSpecHookBlock(getLessonSpec(lessonId))}
 ${knownBlock}
 ${antiReuse}
 

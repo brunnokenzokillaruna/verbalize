@@ -1,0 +1,121 @@
+{
+  "lessonId": "fr-b2-333",
+  "language": "fr",
+  "level": "B2",
+  "focusSummary": "Distinguir e utilizar corretamente os verbos 'déménager' (mudar de endereço/sede) e 'aménager' (organizar, equipar um espaço ou adaptar horários), essenciais no ambiente corporativo.",
+  "forms": [
+    {
+      "name": "déménager",
+      "whenToUse": "Para expressar a ação de mudar de residência, de sede ou transferir algo/alguém para outro endereço.",
+      "pattern": "[Sujet] + déménager (+ [C.O.D. opcional])",
+      "ptEquivalent": "mudar-se, mudar (de endereço)",
+      "example": {
+        "target": "L'entreprise va déménager l'année prochaine.",
+        "pt": "A empresa vai se mudar no ano que vem."
+      }
+    },
+    {
+      "name": "aménager (un espace)",
+      "whenToUse": "Para expressar a ação de organizar, equipar, reformar ou preparar um espaço físico para um uso específico.",
+      "pattern": "[Sujet] + aménager + [C.O.D. (espace)]",
+      "ptEquivalent": "organizar, equipar, reformar, montar (um espaço)",
+      "example": {
+        "target": "Nous devons aménager ce bureau pour la nouvelle équipe.",
+        "pt": "Nós devemos organizar este escritório para a nova equipe."
+      }
+    },
+    {
+      "name": "aménager (un emploi du temps)",
+      "whenToUse": "Para expressar a ação de adaptar ou ajustar horários, rotinas ou condições de trabalho.",
+      "pattern": "[Sujet] + aménager + [C.O.D. (horaires / conditions)]",
+      "ptEquivalent": "adaptar, ajustar, flexibilizar (horários/condições)",
+      "example": {
+        "target": "La direction refuse d'aménager les horaires de travail.",
+        "pt": "A diretoria se recusa a adaptar os horários de trabalho."
+      }
+    }
+  ],
+  "mainContrast": "A escolha entre mudar fisicamente de um local para outro (déménager) e organizar, equipar ou adaptar um espaço ou rotina existente (aménager).",
+  "brazilianTraps": [
+    {
+      "wrong": "Nous allons nous déménager le mois prochain.",
+      "right": "Nous allons déménager le mois prochain.",
+      "ptThought": "Nós vamos nos mudar no mês que vem.",
+      "why": "Em francês, o verbo 'déménager' não é pronominal. Não se usa pronome reflexivo (me, te, se, nous, vous) com ele."
+    },
+    {
+      "wrong": "Nous allons déménager la salle de réunion.",
+      "right": "Nous allons aménager la salle de réunion.",
+      "ptThought": "Nós vamos arrumar/montar a sala de reunião.",
+      "why": "Brasileiros às vezes usam 'déménager' achando que significa 'mudar as coisas de lugar' ou 'arrumar'. Para organizar, equipar ou montar um espaço, o verbo correto é 'aménager'."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "Nous ne voulons pas déménager, les coûts sont trop élevés.",
+      "pt": "Nós não queremos nos mudar, os custos são altos demais.",
+      "form": "déménager"
+    },
+    {
+      "target": "La direction a décidé de déménager le siège social à Lyon.",
+      "pt": "A diretoria decidiu mudar a sede social para Lyon.",
+      "form": "déménager"
+    },
+    {
+      "target": "Si nous restons ici, il faudra aménager cet espace de travail.",
+      "pt": "Se nós ficarmos aqui, será preciso organizar este espaço de trabalho.",
+      "form": "aménager (un espace)"
+    },
+    {
+      "target": "Les syndicats exigent que l'entreprise aménage les horaires.",
+      "pt": "Os sindicatos exigem que a empresa adapte os horários.",
+      "form": "aménager (un emploi du temps)",
+      "note": "Uso do subjuntivo após 'exiger que'."
+    },
+    {
+      "target": "Avant de déménager, nous devons renégocier le bail actuel.",
+      "pt": "Antes de nos mudarmos, nós devemos renegociar o contrato de aluguel atual.",
+      "form": "déménager"
+    },
+    {
+      "target": "Le budget pour aménager la nouvelle salle de réunion est insuffisant.",
+      "pt": "O orçamento para equipar a nova sala de reunião é insuficiente.",
+      "form": "aménager (un espace)"
+    },
+    {
+      "target": "Je refuse de déménager mon équipe dans ce petit bureau.",
+      "pt": "Eu me recuso a mudar minha equipe para este escritório pequeno.",
+      "form": "déménager"
+    },
+    {
+      "target": "Nous pouvons aménager vos conditions de travail pour éviter un conflit.",
+      "pt": "Nós podemos adaptar suas condições de trabalho para evitar um conflito.",
+      "form": "aménager (un emploi du temps)"
+    },
+    {
+      "target": "Ils ont déménagé sans prévenir les partenaires sociaux.",
+      "pt": "Eles se mudaram sem avisar os parceiros sociais.",
+      "form": "déménager"
+    },
+    {
+      "target": "Il est urgent d'aménager un espace de détente pour les employés.",
+      "pt": "É urgente montar um espaço de descanso para os funcionários.",
+      "form": "aménager (un espace)"
+    },
+    {
+      "target": "Vous ne pouvez pas aménager ces locaux sans l'accord du propriétaire.",
+      "pt": "Vocês não podem reformar estas instalações sem o acordo do proprietário.",
+      "form": "aménager (un espace)"
+    },
+    {
+      "target": "Déménager l'usine maintenant serait une erreur stratégique.",
+      "pt": "Mudar a fábrica agora seria um erro estratégico.",
+      "form": "déménager"
+    }
+  ],
+  "outOfScope": [
+    "O verbo 'emménager' (mudar-se para dentro de um novo local), que será abordado em outro momento.",
+    "Vocabulário básico de mobília residencial (o foco aqui é o contexto B2 de negócios e negociações)."
+  ],
+  "visualHint": "decision"
+}

@@ -12,6 +12,8 @@ export const GRAMMAR_PHASE_LABELS: Record<GrammarPhase, string> = {
 
 export type GrammarStepType =
   | 'regra'
+  | 'timeline'
+  | 'decision'
   | 'cuidado'
   | 'formula'
   | 'compare'
@@ -44,6 +46,21 @@ export interface RegraStep extends GrammarStepBase {
     culturalNote?: string;
     bridge?: NonNullable<GrammarBridgeResult['bridge']>;
     explanationItems: string[];
+  };
+}
+
+export interface TimelineStep extends GrammarStepBase {
+  type: 'timeline';
+  data: NonNullable<GrammarBridgeResult['timeline']> & {
+    /** Colour slot per form key (see visualPedagogy.buildFormColorMap). */
+    formColors: Record<string, number>;
+  };
+}
+
+export interface DecisionStep extends GrammarStepBase {
+  type: 'decision';
+  data: NonNullable<GrammarBridgeResult['decisionGuide']> & {
+    formColors: Record<string, number>;
   };
 }
 
@@ -159,6 +176,8 @@ export interface QuizStep extends GrammarStepBase {
 
 export type GrammarStep =
   | RegraStep
+  | TimelineStep
+  | DecisionStep
   | CuidadoStep
   | FormulaStep
   | CompareStep

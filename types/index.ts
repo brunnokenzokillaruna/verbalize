@@ -382,6 +382,38 @@ export interface GrammarBridgeResult {
     portuguese: string;
   }>;
 
+  // ── Recursos visuais (desenhados pelo app em SVG) ─────────────────────────
+  /** Linha do tempo para temas de tempo verbal / referência temporal. */
+  timeline?: {
+    caption?: string;
+    events: Array<{
+      target: string;
+      portuguese: string;
+      /** Nome da forma (ex.: "imparfait"); a mesma forma tem sempre a mesma cor. */
+      form: string;
+      /** point = fato pontual · span = duração com começo e fim · background = cenário/hábito/em andamento */
+      kind: 'point' | 'span' | 'background';
+      /** Posição relativa 0 (mais antigo) – 10 (mais recente). */
+      start: number;
+      end?: number;
+      note?: string;
+    }>;
+  };
+  /** Fluxograma "qual eu uso?" para temas que opõem 2+ formas. */
+  decisionGuide?: {
+    title?: string;
+    questions: Array<{
+      question: string;
+      yesForm: string;
+      example?: { target: string; portuguese: string };
+    }>;
+    otherwise: {
+      form: string;
+      when?: string;
+      example?: { target: string; portuguese: string };
+    };
+  };
+
   // ── Verb Spotlight (apenas para lições de tag VERB) ───────────────────────
   verbSpotlight?: {
     infinitive: string;          // ex: "être"

@@ -17,7 +17,28 @@ export function formulaParts(formula: string): string[] {
     .filter(Boolean);
 }
 
-export function slotRole(index: number, total: number): SlotRole {
+const SUBJECT_SLOT =
+  /^(sujeito|subject|suj|subj|pronome( sujeito| pessoal)?|pessoa|algu[eé]m|quem|je|j'|tu|il|elle|on|nous|vous|ils|elles|i|you|he|she|it|we|they)$/i;
+const VERB_SLOT =
+  /(verbo|\bverb|auxiliar|\baux\b|avoir|\b[êe]tre\b|conjug|partic|infinit|radical|termina|ending|imparfait|pr[ée]sent|futur|pass[ée]|subjonctif|conditionnel|\bhave\b|\bhas\b|\bhad\b|\bbe\b|\bwill\b|\bwould\b|\bdid\b|\bdo\b|\bdoes\b|-ing\b|-ed\b)/i;
+
+/** Role read from the chip's own words ("[avoir/être imparfait]" is a verb piece wherever it sits). */
+export function inferSlotRole(part: string): SlotRole | null {
+  const trimmed = part.trim();
+  const inner = (trimmed.startsWith('[') && trimmed.endsWith(']') ? trimmed.slice(1, -1) : trimmed).trim();
+  if (!inner) return null;
+  if (SUBJECT_SLOT.test(inner)) return 'subject';
+  if (VERB_SLOT.test(inner)) return 'verb';
+  return null;
+}
+
+/**
+ * Colour role of a formula chip. When the chip's text names its job (subject,
+ * auxiliary, participle…) that wins; otherwise fall back to its position.
+ */
+export function slotRole(index: number, total: number, part?: string): SlotRole {
+  const inferred = part ? inferSlotRole(part) : null;
+  if (inferred) return inferred;
   if (total <= 1) return 'verb';
   if (index === 0) return 'subject';
   if (index === total - 1) return 'complement';
@@ -41,7 +62,7 @@ export function colorizeExample(formula: string, example: string): ColoredChunk[
 
   const segmented = segmentExample(formula, example);
   if (segmented && segmented.length === parts.length) {
-    return segmented.map((text, index) => ({ text, role: slotRole(index, parts.length) }));
+    return segmented.map((text, index) => ({ text, role: slotRole(index, parts.length, parts[index]) }));
   }
 
   const allSlots = parts.every((part) => chipNeedles(part).length === 0);
@@ -51,8 +72,8 @@ export function colorizeExample(formula: string, example: string): ColoredChunk[
   if (words.length < parts.length) return null;
   if (parts.length === 2) {
     return [
-      { text: words[0], role: slotRole(0, 2) },
-      { text: words.slice(1).join(' '), role: slotRole(1, 2) },
+      { text: words[0], role: slotRole(0, 2, parts[0]) },
+      { text: words.slice(1).join(' '), role: slotRole(1, 2, parts[1]) },
     ];
   }
   return [

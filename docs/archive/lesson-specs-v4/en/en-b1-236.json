@@ -1,0 +1,113 @@
+{
+  "lessonId": "en-b1-236",
+  "language": "en",
+  "level": "B1",
+  "focusSummary": "O aluno aprenderá a usar o pronome relativo 'where' para conectar ideias sobre lugares, e saberá quando usar 'that/which' em vez de 'where'.",
+  "forms": [
+    {
+      "name": "where (Lugar da ação)",
+      "whenToUse": "Quando queremos descrever o lugar onde uma ação acontece ou aconteceu.",
+      "pattern": "[Lugar] + where + [Sujeito] + [Verbo]",
+      "ptEquivalent": "onde, em que",
+      "example": {
+        "target": "This is the house where I grew up.",
+        "pt": "Esta é a casa onde eu cresci."
+      }
+    },
+    {
+      "name": "that / which (Lugar como objeto)",
+      "whenToUse": "Quando o lugar não é o cenário de uma ação, mas sim a coisa que sofre a ação (ex: foi comprado, construído, visitado) ou o sujeito que faz algo.",
+      "pattern": "[Lugar] + that/which + [Sujeito/Verbo]",
+      "ptEquivalent": "que",
+      "example": {
+        "target": "I miss the house that my father built.",
+        "pt": "Sinto falta da casa que meu pai construiu."
+      }
+    }
+  ],
+  "mainContrast": "A escolha entre 'where' (quando algo acontece DENTRO do lugar) e 'that/which' (quando o lugar é apenas a COISA sobre a qual falamos ou que sofre a ação).",
+  "brazilianTraps": [
+    {
+      "wrong": "I miss the house where my father bought.",
+      "right": "I miss the house that my father bought.",
+      "ptThought": "Sinto falta da casa que meu pai comprou.",
+      "why": "Em português, usamos 'que' para tudo. Em inglês, se o lugar sofre a ação (foi comprado), usamos 'that' ou 'which'. 'Where' é apenas para o local onde uma ação ocorre."
+    },
+    {
+      "wrong": "The city where I live in is very small.",
+      "right": "The city where I live is very small.",
+      "ptThought": "A cidade onde eu moro é muito pequena.",
+      "why": "Quando usamos 'where', a ideia de preposição (in, at) já está incluída. Não devemos colocar a preposição no final da frase."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "This is the house where I grew up.",
+      "pt": "Esta é a casa onde eu cresci.",
+      "form": "where (Lugar da ação)"
+    },
+    {
+      "target": "I miss the park where we used to play.",
+      "pt": "Sinto falta do parque onde costumávamos brincar.",
+      "form": "where (Lugar da ação)"
+    },
+    {
+      "target": "Do you remember the town where we met?",
+      "pt": "Você se lembra da cidade onde nos conhecemos?",
+      "form": "where (Lugar da ação)"
+    },
+    {
+      "target": "We visited the school where my mother taught.",
+      "pt": "Nós visitamos a escola onde minha mãe ensinava.",
+      "form": "where (Lugar da ação)"
+    },
+    {
+      "target": "The neighborhood where I lived was very quiet.",
+      "pt": "O bairro onde eu morava era muito tranquilo.",
+      "form": "where (Lugar da ação)"
+    },
+    {
+      "target": "I want to see the street where you rode your bike.",
+      "pt": "Eu quero ver a rua onde você andava de bicicleta.",
+      "form": "where (Lugar da ação)"
+    },
+    {
+      "target": "The treehouse where we hid is still there.",
+      "pt": "A casa na árvore onde nos escondíamos ainda está lá.",
+      "form": "where (Lugar da ação)"
+    },
+    {
+      "target": "That is the lake where we swam every summer.",
+      "pt": "Aquele é o lago onde nadávamos todo verão.",
+      "form": "where (Lugar da ação)"
+    },
+    {
+      "target": "The house that my grandfather built is beautiful.",
+      "pt": "A casa que meu avô construiu é linda.",
+      "form": "that / which (Lugar como objeto)",
+      "note": "A casa sofreu a ação de ser construída."
+    },
+    {
+      "target": "I loved the park that had the big slide.",
+      "pt": "Eu amava o parque que tinha o escorregador grande.",
+      "form": "that / which (Lugar como objeto)",
+      "note": "O parque é o sujeito do verbo 'had'."
+    },
+    {
+      "target": "The city where she was born is very small.",
+      "pt": "A cidade onde ela nasceu é muito pequena.",
+      "form": "where (Lugar da ação)"
+    },
+    {
+      "target": "We went back to the restaurant where we had our first pizza.",
+      "pt": "Nós voltamos ao restaurante onde comemos nossa primeira pizza.",
+      "form": "where (Lugar da ação)"
+    }
+  ],
+  "outOfScope": [
+    "Orações relativas não restritivas (com vírgulas, ex: 'Paris, where I met you, is beautiful') - será visto na lição 239.",
+    "O pronome 'whose' (posse) - será visto na lição 237.",
+    "Estruturas formais com 'in which' ou 'at which'."
+  ],
+  "visualHint": "decision"
+}

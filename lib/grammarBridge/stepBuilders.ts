@@ -14,6 +14,7 @@ import {
 } from '@/lib/grammarBridge/helpers';
 import { resolveRegraContent } from '@/lib/grammarBridge/regraContent';
 import type { StepDraft } from '@/lib/grammarBridge/types';
+import { buildFormColorMap } from '@/lib/grammarBridge/visualPedagogy';
 
 export function pushRegraStep(
   drafts: StepDraft[],
@@ -263,4 +264,30 @@ export function pushFixarSteps(
       data: { culturalNote: bridge.culturalNote },
     });
   }
+}
+
+/**
+ * Visual aids: the timeline is part of the mental model (compreender), the
+ * "which one do I use?" guide structures the choice before the formulas.
+ */
+export function pushTimelineStep(drafts: StepDraft[], bridge: GrammarBridgeResult): void {
+  if (!bridge.timeline || bridge.timeline.events.length < 2) return;
+  drafts.push({
+    id: 'timeline',
+    type: 'timeline',
+    label: 'Linha do tempo',
+    phase: 'compreender',
+    data: { ...bridge.timeline, formColors: Object.fromEntries(buildFormColorMap(bridge)) },
+  });
+}
+
+export function pushDecisionStep(drafts: StepDraft[], bridge: GrammarBridgeResult): void {
+  if (!bridge.decisionGuide || bridge.decisionGuide.questions.length === 0) return;
+  drafts.push({
+    id: 'decision',
+    type: 'decision',
+    label: 'Qual eu uso?',
+    phase: 'estruturar',
+    data: { ...bridge.decisionGuide, formColors: Object.fromEntries(buildFormColorMap(bridge)) },
+  });
 }

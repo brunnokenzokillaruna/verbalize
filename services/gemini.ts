@@ -13,9 +13,10 @@ import {
 export type { GeminiTier } from '@/lib/geminiQuota';
 
 const MODEL_CHAINS: Record<GeminiTier, readonly string[]> = {
-  // Hooks / critical content: prefer 3.8 quality; lite if overloaded or soft budget out.
+  // Hooks and the grammar bridge: prefer 3.8 quality for what the
+  // learner studies; lite if overloaded or the soft daily budget runs out.
   critical: ['gemini-3.8-flash', 'gemini-3.5-flash-lite'],
-  // Grammar, exercises, bridges: lite first — cheaper, faster JSON, fewer timeouts.
+  // Exercises and other bulk JSON: lite first — cheaper, faster JSON, fewer timeouts.
   // (Putting primary flash on standard burned ~CA$0.20+/lesson and raised practice failure rate.)
   standard: ['gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'],
   // Vocab translate / image keyword: keep a second lite so one overloaded model
@@ -229,9 +230,14 @@ export async function callGemini(
   systemPrompt?: string,
   maxOutputTokens = 1024,
   thinkingBudget?: number,
-  tier: GeminiTier = 'standard',
+  requestedTier: GeminiTier = 'standard',
 ): Promise<string> {
   let lastError: Error | null = null;
+  // Offline content generation (scripts/lesson-content) runs every call on the
+  // stronger chain; the app never sets this.
+  const forced = process.env.GEMINI_FORCE_TIER;
+  const tier: GeminiTier =
+    forced === 'critical' || forced === 'standard' || forced === 'lightweight' ? forced : requestedTier;
   const modelChain = getActiveModelChain(tier);
 
   if (modelChain[0] !== MODEL_CHAINS[tier][0]) {
@@ -240,8 +246,9 @@ export async function callGemini(
 
   for (let modelIndex = 0; modelIndex < modelChain.length; modelIndex++) {
     const model = modelChain[modelIndex];
-    const effectiveThinking =
-      thinkingBudget ?? (model.includes('flash-lite') ? 0 : undefined);
+    // Flash-Lite never thinks (cost): a budget only caps the primary Flash models,
+    // so a critical call that falls back to Lite stays as cheap as before.
+    const effectiveThinking = model.includes('flash-lite') ? 0 : thinkingBudget;
     const config = buildGenerationConfig(model, systemPrompt, maxOutputTokens, effectiveThinking);
     let attempt = 0;
     let maxRetries = 2;

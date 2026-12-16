@@ -7,12 +7,14 @@ import {
   buildPtBrLocalizationPromptBlock,
 } from '@/lib/grammarBridge/ptBrLocalization';
 import { buildFocusCompletenessPromptBlock } from '@/lib/grammarBridge/focusCompleteness';
+import { buildSpecBridgeBlock, getLessonSpec, type LessonSpec } from '@/lib/lessonSpecs';
 import {
   buildGrammarFocusGuidance,
   buildUsageFirstPromptBlock,
   resolveConjugationPreviewTense,
 } from '@/lib/grammarBridge/usagePedagogy';
 import { hydrateConjugationPreview } from '@/lib/grammarBridge/hydrateConjugationPreview';
+import { getPreparedGrammarBridge } from '@/lib/lessonContent';
 import {
   formatIssuesForRegen,
   gateGrammarBridge,
@@ -21,8 +23,23 @@ import {
 } from '@/lib/grammarBridge/verifyGrammarBridge';
 import { filterUniqueSurvivalTip } from '@/lib/grammarBridgeDedup';
 import { enrichBridgeWithVandertramp } from '@/lib/pedagogy/vandertramp';
-import type { SupportedLanguage, GrammarBridgeResult, LessonTag, LessonRole } from '@/types';
+import { buildConcessionBridgeGuidance, repairFrenchConcessiveTerms } from '@/lib/pedagogy/concession';
+import type {
+  SupportedLanguage,
+  GrammarBridgeResult,
+  LessonTag,
+  LessonRole,
+  ProficiencyLevel,
+} from '@/types';
 import { buildLessonRolePromptGuidance } from '@/lib/curriculum/lessonTopic';
+import {
+  buildLevelDepthPromptBlock,
+  buildTeachingQualityPromptBlock,
+  buildTopicTrapPromptBlock,
+  buildVisualAidsJsonFields,
+  buildVisualAidsPromptBlock,
+  isUpperLevel,
+} from '@/lib/grammarBridge/visualPedagogy';
 
 const MAX_REGEN_ATTEMPTS = 2;
 
@@ -54,6 +71,16 @@ interface GenerateGrammarBridgeParams {
   language: SupportedLanguage;
   tag?: LessonTag;
   lessonRole?: LessonRole;
+  /** CEFR level of the lesson: B1+ gets deeper explanations. */
+  level?: ProficiencyLevel;
+  /** The curriculum's grammarFocus (grammarFocus may be the hook's paraphrase). */
+  curriculumFocus?: string;
+  /** Curriculum lesson id — loads the reviewed lesson spec when one exists. */
+  lessonId?: string;
+  /** Offline generator only: write a fresh bridge even when reviewed content exists. */
+  ignorePreparedContent?: boolean;
+  /** Offline generator only: a reviewer's objections to the previous draft, fixed on the first try. */
+  reviewerCorrections?: string[];
 }
 
 function buildSystemPrompt(language: SupportedLanguage): string {
@@ -108,6 +135,9 @@ function buildUserPrompt(params: {
   language: SupportedLanguage;
   tag?: LessonTag;
   lessonRole?: LessonRole;
+  level?: ProficiencyLevel;
+  curriculumFocus?: string;
+  spec?: LessonSpec | null;
   verbSpotlightBlock: string;
   verbRulesBlock: string;
   correctionBlock?: string;
@@ -118,6 +148,9 @@ function buildUserPrompt(params: {
     language,
     tag,
     lessonRole,
+    level,
+    curriculumFocus,
+    spec,
     verbSpotlightBlock,
     verbRulesBlock,
     correctionBlock,
@@ -131,9 +164,20 @@ function buildUserPrompt(params: {
   const completenessGuidance = buildFocusCompletenessPromptBlock(grammarFocus);
   const ptBrLocalizationBlock = buildPtBrLocalizationPromptBlock();
   const isGram = tag === 'GRAM' || !tag;
+  const upperLevel = isUpperLevel(level);
+  const explanationRange = upperLevel ? '2-4 itens' : '1-2 itens';
+  const visualFocus = [curriculumFocus, grammarFocus].filter(Boolean).join(' — ');
+  const visualAidsBlock = buildVisualAidsPromptBlock(visualFocus);
+  const visualAidsJsonFields = buildVisualAidsJsonFields(visualFocus);
+  const levelDepthBlock = buildLevelDepthPromptBlock(level);
+  const concessionGuidance = buildConcessionBridgeGuidance(visualFocus, language, level);
+  const teachingQualityBlock =
+    buildTeachingQualityPromptBlock(language) +
+    buildTopicTrapPromptBlock([curriculumFocus, grammarFocus].filter(Boolean).join(' — '), language);
 
   return `Explique o padrão gramatical "${grammarFocus}" para um brasileiro aprendendo ${LANG_LABEL[language]}.
-
+${curriculumFocus && curriculumFocus !== grammarFocus ? `Tema da lição no currículo: "${curriculumFocus}" — ensine TODAS as formas que ele nomeia.
+` : ''}
 Contexto do diálogo:
 "${dialogue}"
 
@@ -142,9 +186,14 @@ ${tagGuidance}
 ${roleGuidance ? `\nORIENTAÇÃO POR PAPEL PEDAGÓGICO:\n${roleGuidance}\n` : ''}
 ${usageFirstGuidance}
 ${focusGuidance}
+${concessionGuidance}
 ${completenessGuidance}
 ${durationGuidance}
 ${ptBrLocalizationBlock}
+${teachingQualityBlock}
+${levelDepthBlock}
+${visualAidsBlock}
+${buildSpecBridgeBlock(spec ?? null)}
 ${correctionBlock ?? ''}
 
 Você está falando com um falante nativo de português brasileiro. Use isso a seu favor: compare diretamente com o português, aponte os erros clássicos que brasileiros cometem e explique POR QUÊ a estrutura funciona diferente e QUANDO usar na vida real.
@@ -170,7 +219,7 @@ Cada campo do JSON tem uma FUNÇÃO COGNITIVA distinta. NÃO repita a mesma saca
 - insight = modelo mental (1 ideia de impacto)
 - analogy = opcional, 1 frase "pensa assim…" (analogia do dia a dia) — NÃO repita o insight
 - bridge.difference = diferença estrutural do exemplo principal (1 frase)
-- explanation = mecanismo/como montar + por quê${isGram ? ' — OBRIGATÓRIO em lições GRAM (1-2 itens)' : ' — omita se redundante'}
+- explanation = mecanismo/como montar + por quê${isGram ? ` — OBRIGATÓRIO em lições GRAM (${explanationRange})` : ' — omita se redundante'}
 - patterns = 2-3 variações (contraste quando possível: Afirmação/Negação etc.)
 - dialogueExample = frase verbatim do diálogo acima
 - additionalExamples = até 2 itens, vocabulário DIFERENTE dos patterns, para generalização
@@ -217,7 +266,7 @@ PALAVRAS E EXPRESSÕES PROIBIDAS (substitua por alternativas simples):
 - "conjugado", "flexionado" → "do jeito certo pra cada pessoa (eu, você, ele...)"
 
 ESTILO OBRIGATÓRIO:
-- Frases curtas: máximo 15 palavras cada.
+- Frases curtas: máximo 15 palavras cada${upperLevel ? ' (no nível B1+ vale o limite do bloco de PROFUNDIDADE acima)' : ''}.
 - Palavras simples: se tem uma palavra de 4 sílabas quando uma de 2 serve, troque.
 - Exemplos concretos > descrições abstratas.
 - Tom de amigo: "você", "a gente", "tipo", "né", "sacou".
@@ -266,7 +315,7 @@ Output ONLY este JSON (sem markdown):
   },
   "retentionCheck": {
     "question": "Prefira 'Como você diria X?' em PT-BR",
-    "options": ["opção errada plausível", "opção correta"],
+    "options": ["erro provável 1", "opção correta", "erro provável 2"],
     "correctIndex": 1
   },
   "patterns": [
@@ -289,7 +338,7 @@ Output ONLY este JSON (sem markdown):
   "additionalExamples": [
     { "target": "Exemplo extra 1 com vocabulário diferente", "portuguese": "Equivalente PT-BR" },
     { "target": "Exemplo extra 2 com vocabulário diferente", "portuguese": "Equivalente PT-BR" }
-  ]${verbSpotlightBlock}
+  ]${visualAidsJsonFields}${verbSpotlightBlock}
 }
 ${verbRulesBlock}
 
@@ -298,7 +347,7 @@ Regras Cruciais:
 2. Se o tema for uma LISTA de expressões, preencha 'items' (máx. 3). Deixe 'bridge' e 'patterns' como null.
 3. brazilianTrap: FOQUE no erro clássico DESTE ponto. wrongPortuguese é o pensamento em português natural e gramatical ("Eu leio o livro"), NUNCA português quebrado ("Eu ler o livro"). wrong é a frase errada na língua-alvo ("Je lire le livre"). right DEVE estar correto na língua-alvo. SEMPRE preencha wrongPortuguese e rightPortuguese.
 4. Destaque Visual: Use ^^ em bridge.target e bridge.portuguese.
-5. explanation: array de 1-2 strings em GRAM. Nunca repita insight nem bridge.difference.
+5. explanation: array de ${explanationRange.replace(' itens', '')} strings em GRAM. Nunca repita insight nem bridge.difference.
 5b. structureFormulas: use quando a regra tiver 2+ construções OU 2+ gatilhos de uso. Cada item com label + hint (QUANDO usar) + formula + example. Hint nunca pode ser vazio.
 5b2. formulaExample: quando usar structureFormula única, inclua 1 frase real + tradução PT-BR.
 5c. retentionCheck: prefira "Como você diria X?". correctIndex aponta para a opção certa de verdade.
@@ -345,7 +394,15 @@ async function finalizeBridge(
 export async function generateGrammarBridge(
   params: GenerateGrammarBridgeParams,
 ): Promise<GrammarBridgeResult | null> {
-  const { dialogue, grammarFocus, language, tag, lessonRole } = params;
+  const { dialogue, language, tag, lessonRole, level, curriculumFocus } = params;
+  const spec = getLessonSpec(params.lessonId);
+  const grammarFocus = repairFrenchConcessiveTerms(params.grammarFocus);
+
+  // Reviewed content: every learner gets the same checked rule, with no live call.
+  const prepared = params.ignorePreparedContent ? null : getPreparedGrammarBridge(params.lessonId);
+  if (prepared) {
+    return hydrateConjugationPreview(prepared, language, grammarFocus);
+  }
 
   try {
     const systemPrompt = buildSystemPrompt(language);
@@ -356,7 +413,12 @@ export async function generateGrammarBridge(
       isVerbLesson,
     );
 
-    let correctionBlock: string | undefined;
+    let correctionBlock: string | undefined = params.reviewerCorrections?.length
+      ? `
+⚠️ CORREÇÃO OBRIGATÓRIA — um revisor reprovou a versão anterior. Corrija TODOS estes pontos:
+${params.reviewerCorrections.map((c) => `- ${c}`).join('\n')}
+`
+      : undefined;
     let lastRaw: GrammarBridgeResult | null = null;
     let lastNormalized: GrammarBridgeResult | null = null;
     let lastIssues: BridgeIssue[] = [];
@@ -368,6 +430,9 @@ export async function generateGrammarBridge(
         language,
         tag,
         lessonRole,
+        level,
+        curriculumFocus,
+        spec,
         verbSpotlightBlock,
         verbRulesBlock,
         correctionBlock,
@@ -377,8 +442,10 @@ export async function generateGrammarBridge(
         prompt,
         systemPrompt,
         3500,
-        undefined,
-        'standard',
+        // The rule is what the learner studies: write it with the stronger
+        // model, and cap its thinking so the cost per lesson stays small.
+        2048,
+        'critical',
       );
       lastRaw = raw;
 
@@ -386,7 +453,7 @@ export async function generateGrammarBridge(
       if (!normalized) continue;
       lastNormalized = normalized;
 
-      const gate = await gateGrammarBridge(normalized, language, grammarFocus);
+      const gate = await gateGrammarBridge(normalized, language, grammarFocus, spec);
 
       if (gate.ok) {
         // Re-hydrate after sanitize in case salvage stripped preview mid-gate.
@@ -405,6 +472,7 @@ export async function generateGrammarBridge(
       correctionBlock = `
 ⚠️ CORREÇÃO OBRIGATÓRIA — a versão anterior tinha erros de precisão. Reescreva o JSON completo corrigindo:
 ${formatIssuesForRegen(gate.issues)}
+- Se o erro está só na tradução PT-BR, corrija SÓ o campo "portuguese" e mantenha a frase em ${LANG_LABEL[language]} igual. NUNCA coloque palavras em português dentro de "target".
 
 JSON anterior (corrija o necessário, mantenha o que estiver certo):
 ${JSON.stringify(normalized)}

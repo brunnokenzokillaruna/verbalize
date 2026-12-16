@@ -149,7 +149,7 @@ export function FormulaLine({
   return (
     <div className="flex flex-wrap items-center justify-center gap-2">
       {parts.map((part, i) => {
-        const role = slotRole(i, parts.length);
+        const role = slotRole(i, parts.length, part);
         const selected = activeIndex === i;
         const className = [
           'px-2.5 py-1.5 rounded-xl text-xs font-bold shadow-sm',
@@ -316,7 +316,7 @@ function FormulaBuild({ formula, portuguese }: { formula: string; portuguese: st
       <p className="text-sm text-center text-text-secondary">{portuguese}</p>
       <div className="flex flex-wrap justify-center gap-2 min-h-[44px]">
         {picked.map((index) => (
-          <span key={index} className={`px-2.5 py-1.5 rounded-xl text-xs font-bold ${SLOT_CLASS[slotRole(index, parts.length)]}`}>
+          <span key={index} className={`px-2.5 py-1.5 rounded-xl text-xs font-bold ${SLOT_CLASS[slotRole(index, parts.length, parts[index])]}`}>
             {chipLabel(parts[index])}
           </span>
         ))}
@@ -327,7 +327,7 @@ function FormulaBuild({ formula, portuguese }: { formula: string; portuguese: st
             key={index}
             type="button"
             onClick={() => tap(index)}
-            className={`px-2.5 py-2 rounded-xl text-xs font-bold min-h-[44px] ${SLOT_CLASS[slotRole(index, parts.length)]}`}
+            className={`px-2.5 py-2 rounded-xl text-xs font-bold min-h-[44px] ${SLOT_CLASS[slotRole(index, parts.length, parts[index])]}`}
           >
             {chipLabel(parts[index])}
           </button>

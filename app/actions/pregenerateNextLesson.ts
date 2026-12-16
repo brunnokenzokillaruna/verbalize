@@ -72,6 +72,7 @@ async function runPregenerateNextLesson(
     uiTitle: lesson.uiTitle,
     grammarFocus: lesson.grammarFocus,
     knownVocabulary,
+    lessonId: lesson.id,
   });
   if (!hook) {
     await abortPregeneratedLesson(uid, lesson.id).catch(() => {});
@@ -89,6 +90,9 @@ async function runPregenerateNextLesson(
       language: lesson.language,
       tag: lesson.tag,
       lessonRole: lesson.lessonRole,
+      level: lesson.level,
+      curriculumFocus: lesson.grammarFocus,
+      lessonId: lesson.id,
     }).catch((err) => {
       console.error('[pregenerateNextLesson] grammar bridge error:', err);
       return null;
@@ -123,6 +127,7 @@ async function runPregenerateNextLesson(
     knownVocabulary,
     masteredVocabulary,
     previousTopics: getPreviousTopics(lesson.language, lesson.id),
+    lessonId: lesson.id,
     grammarBridge,
     maxAttempts: 1,
   }).catch((err) => {
