@@ -357,7 +357,7 @@ export function VerbDrillSession({
               type="button"
               onClick={resetRound}
               className="w-full py-4 rounded-2xl text-white font-extrabold text-base transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verb"
-              style={{ backgroundColor: 'var(--color-verb)', boxShadow: '0 4px 0 #6d28d9' }}
+              style={{ backgroundColor: 'var(--color-verb)', boxShadow: '0 4px 0 color-mix(in srgb, var(--color-verb) 72%, black)' }}
             >
               Sprint de novo
             </button>

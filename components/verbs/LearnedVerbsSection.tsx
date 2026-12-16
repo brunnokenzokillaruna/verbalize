@@ -321,7 +321,7 @@ export function LearnedVerbsSection({
                       isSelected
                         ? {
                             backgroundColor: 'var(--color-verb)',
-                            boxShadow: '0 2px 0 #6d28d9',
+                            boxShadow: '0 2px 0 color-mix(in srgb, var(--color-verb) 72%, black)',
                           }
                         : undefined
                     }

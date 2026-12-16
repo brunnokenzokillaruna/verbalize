@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { generateRoleplayDebrief } from '@/app/actions/generateRoleplayDebrief';
 import { useAuthStore } from '@/store/authStore';
+import { PassportDesk, PassportPageHeader } from '@/components/ui/PassportDesk';
 import { useLiveRoleplaySession } from '@/hooks/useLiveRoleplaySession';
 import { ChatTranscript } from '@/features/roleplay-chat/components/ChatTranscript';
 import { CustomScenarioSetup } from '@/features/roleplay-chat/components/CustomScenarioSetup';
@@ -199,43 +200,25 @@ export function RoleplayChatPage() {
     await reset();
   }
 
-  // Mobile BottomNav is fixed (~4rem + safe-area). Keep CTAs and session controls above it.
+  // The mobile dock covers the bottom ~4.625rem (incl. its margin). Keep CTAs and
+  // session controls above it.
   const mobileNavClearance =
-    'pb-[calc(4rem+env(safe-area-inset-bottom,0px))] md:pb-4';
+    'pb-[calc(6rem+env(safe-area-inset-bottom,0px))] md:pb-8';
   const stickyAboveNav =
-    'bottom-[calc(4rem+env(safe-area-inset-bottom,0px))] md:bottom-0';
+    'bottom-[calc(4.625rem+env(safe-area-inset-bottom,0px))] md:bottom-0';
 
   return (
-    <div
-      className={`mx-auto flex min-h-dvh w-full max-w-[600px] flex-col ${mobileNavClearance}`}
-    >
-      <header
-        className="sticky top-0 z-10 px-4 py-3"
-        style={{
-          backgroundColor: 'var(--color-bg)',
-          borderBottom: '2px solid var(--color-border)',
-        }}
-      >
-        <div className="flex items-center gap-2.5">
-          <div
-            className="flex h-9 w-9 items-center justify-center rounded-xl"
-            style={{
-              backgroundColor: 'var(--color-primary-light)',
-              color: 'var(--color-primary)',
-            }}
-          >
-            <Headphones size={18} />
-          </div>
-          <div className="min-w-0 flex-1">
-            <h1 className="font-display text-lg font-bold text-text-primary truncate">
-              Roleplay ao vivo
-            </h1>
-            <p className="text-[11px] text-text-muted truncate">
-              Conversa por voz com correção na tela
-            </p>
-          </div>
-        </div>
-      </header>
+    <PassportDesk language={language} className={mobileNavClearance}>
+      <PassportPageHeader
+        Icon={Headphones}
+        language={language}
+        widthClass="max-w-[600px]"
+        title="Conversar"
+        subtitle="Escolha uma cena e converse por voz. As correções aparecem na tela."
+      />
+    <div className="mx-auto w-full max-w-[600px] px-2.5 sm:px-0">
+    <div className="vz-sheet">
+    <div className="vz-sheet-paper flex min-h-[60dvh] flex-col">
 
       {showSetup ? (
         <>
@@ -482,5 +465,8 @@ export function RoleplayChatPage() {
         onChangeScenario={() => void handleChangeScenario()}
       />
     </div>
+    </div>
+    </div>
+    </PassportDesk>
   );
 }

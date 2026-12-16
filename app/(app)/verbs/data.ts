@@ -20,5 +20,5 @@ export const TENSE_ORDER = [
 
 export const LANG_META: Record<SupportedLanguage, { label: string; flag: string; placeholder: string }> = {
   fr: { label: 'Francês', flag: '🇫🇷', placeholder: 'ex: être, avoir, aller…' },
-  en: { label: 'Inglês',  flag: '🇬🇧', placeholder: 'ex: to be, to have, to go…' },
+  en: { label: 'Inglês',  flag: '🇺🇸', placeholder: 'ex: to be, to have, to go…' },
 };

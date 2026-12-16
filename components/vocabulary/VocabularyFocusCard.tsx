@@ -28,7 +28,7 @@ export function VocabularyFocusCard({
       className="col-span-2 md:col-span-3 lg:col-span-4 rounded-2xl overflow-hidden border-2 border-primary-light p-6 flex flex-col md:flex-row items-center gap-6 animate-slide-up-spring relative"
       style={{
         background: 'linear-gradient(to right, var(--color-surface), var(--color-surface-raised))',
-        boxShadow: '0 8px 24px rgba(29, 94, 212, 0.05)',
+        boxShadow: '0 8px 24px color-mix(in srgb, var(--color-primary) 5%, transparent)',
       }}
     >
       <div className="absolute top-0 right-0 h-32 w-32 bg-primary/5 rounded-full blur-3xl pointer-events-none" />
@@ -57,7 +57,7 @@ export function VocabularyFocusCard({
           <div
             className="flex h-full w-full flex-col items-center justify-center gap-2 p-4 select-none"
             style={{
-              background: `linear-gradient(90deg, transparent 31px, rgba(220, 38, 38, 0.15) 31px, rgba(220, 38, 38, 0.15) 32px, transparent 32px), 
+              background: `linear-gradient(90deg, transparent 31px, color-mix(in srgb, var(--color-error) 15%, transparent) 31px, color-mix(in srgb, var(--color-error) 15%, transparent) 32px, transparent 32px), 
                                repeating-linear-gradient(var(--color-surface) 0px, var(--color-surface) 23px, var(--color-border) 23px, var(--color-border) 24px)`,
               backgroundSize: '100% 100%, 100% 24px',
             }}

@@ -25,7 +25,7 @@ export function SessionControls({
 
   return (
     <div
-      className="sticky z-20 flex items-center justify-center gap-4 px-4 py-4 bottom-[calc(4rem+env(safe-area-inset-bottom,0px))] md:bottom-0"
+      className="sticky z-20 flex items-center justify-center gap-4 px-4 py-4 bottom-[calc(4.625rem+env(safe-area-inset-bottom,0px))] md:bottom-0"
       style={{
         borderTop: '2px solid var(--color-border)',
         backgroundColor: 'var(--color-bg)',

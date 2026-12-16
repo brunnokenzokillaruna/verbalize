@@ -32,7 +32,7 @@ export function VerbAuxiliaryHint({ infinitive, language }: VerbAuxiliaryHintPro
     <div
       className="rounded-2xl border px-4 py-3.5 animate-slide-up-spring"
       style={{
-        borderColor: 'rgba(124, 58, 237, 0.22)',
+        borderColor: 'color-mix(in srgb, var(--color-verb) 22%, transparent)',
         backgroundColor: 'color-mix(in srgb, var(--color-verb-bg) 65%, transparent)',
       }}
     >

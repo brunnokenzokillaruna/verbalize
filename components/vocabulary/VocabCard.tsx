@@ -73,7 +73,7 @@ export function VocabCard({
           <div
             className="flex h-full w-full flex-col items-center justify-center gap-1 p-4 relative select-none"
             style={{
-              background: `linear-gradient(90deg, transparent 31px, rgba(220, 38, 38, 0.2) 31px, rgba(220, 38, 38, 0.2) 32px, transparent 32px), 
+              background: `linear-gradient(90deg, transparent 31px, color-mix(in srgb, var(--color-error) 20%, transparent) 31px, color-mix(in srgb, var(--color-error) 20%, transparent) 32px, transparent 32px), 
                            repeating-linear-gradient(var(--color-surface) 0px, var(--color-surface) 23px, var(--color-border) 23px, var(--color-border) 24px)`,
               backgroundSize: '100% 100%, 100% 24px',
             }}

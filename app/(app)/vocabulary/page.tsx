@@ -9,6 +9,7 @@ import type { UserVocabularyDocument, SupportedLanguage } from '@/types';
 
 import { LANG_LABEL } from '@/components/vocabulary/constants';
 import { VocabularyHeader } from '@/components/vocabulary/VocabularyHeader';
+import { PassportDesk, PassportSheet } from '@/components/ui/PassportDesk';
 import { VocabularyTabNav, type VocabularyTab } from '@/components/vocabulary/VocabularyTabNav';
 import { VocabularyReviewHub } from '@/components/vocabulary/VocabularyReviewHub';
 import { VocabularyNoResults } from '@/components/vocabulary/VocabularyNoResults';
@@ -179,10 +180,11 @@ export default function VocabularyPage() {
 
   return (
     <>
-      <div className="min-h-dvh pb-24 md:pb-10 animate-fade-in" style={{ backgroundColor: 'var(--color-bg)' }}>
+      <PassportDesk language={language} className="pb-[calc(6.5rem+env(safe-area-inset-bottom,0px))] md:pb-12 animate-fade-in">
         <VocabularyHeader language={language} langLabel={lang.label} />
 
-        <main className="mx-auto max-w-lg md:max-w-2xl lg:max-w-4xl px-5 pt-5 flex flex-col gap-5">
+        <main className="px-2.5 sm:px-5">
+          <PassportSheet className="px-0 sm:px-0" innerClassName="px-4 py-5 sm:px-6 sm:py-6 flex flex-col gap-5">
           <VocabularyTabNav
             activeTab={activeTab}
             dueCount={rawDueToday.length}
@@ -239,8 +241,9 @@ export default function VocabularyPage() {
               )}
             </div>
           )}
+          </PassportSheet>
         </main>
-      </div>
+      </PassportDesk>
 
       {contextLoading && (
         <ContextReviewLoading

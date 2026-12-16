@@ -52,7 +52,7 @@ export function MistakesSection({
     return (
       <div
         className="flex items-center gap-3 rounded-2xl px-4 py-4 border border-border bg-surface animate-slide-up-spring delay-75"
-        style={{ borderColor: 'rgba(5,150,105,0.2)', backgroundColor: 'var(--color-success-bg)' }}
+        style={{ borderColor: 'color-mix(in srgb, var(--color-success) 20%, transparent)', backgroundColor: 'var(--color-success-bg)' }}
       >
         <span
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-white"
@@ -78,7 +78,7 @@ export function MistakesSection({
         style={{
           borderColor: MISTAKE_THEME.accent,
           backgroundColor: 'var(--color-surface)',
-          boxShadow: '0 3px 0 rgba(220, 38, 38, 0.12)',
+          boxShadow: '0 3px 0 color-mix(in srgb, var(--color-error) 14%, transparent)',
         }}
       >
         <div className="p-5 flex flex-col gap-4">
