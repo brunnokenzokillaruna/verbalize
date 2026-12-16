@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { ContextChoiceExercise } from './ContextChoiceExercise';
 import { SentenceBuilder } from './SentenceBuilder';
 import { ReverseTranslationInput } from './ReverseTranslationInput';
@@ -31,6 +31,9 @@ import { ConnectedSpeechExercise } from './ConnectedSpeechExercise';
 import { StoryContinuationExercise } from './StoryContinuationExercise';
 import { SpotTheRegisterExercise } from './SpotTheRegisterExercise';
 import { PromptedMonologueExercise } from './PromptedMonologueExercise';
+import { SpeakingDisabledNotice } from './SpeakingDisabledNotice';
+import { SpeakingToggleContext } from './SpeakingToggleContext';
+import { isSpeakingExerciseType } from '@/lib/practiceExercises/speakingExercises';
 import {
   ExerciseSessionHeader,
   ExerciseTypeShell,
@@ -54,6 +57,10 @@ interface LessonPracticeScreenProps {
   onAnswer: OnExerciseAnswer;
   setIsExerciseReady: (ready: boolean) => void;
   submitTrigger: number;
+  /** Learner said they can't speak in this lesson — speaking items become a skip notice. */
+  speakingDisabled?: boolean;
+  /** Shows the crossed-out mic button on speaking exercises when set. */
+  onDisableSpeaking?: () => void;
 }
 
 const sharedProps = (
@@ -82,7 +89,24 @@ export function LessonPracticeScreen({
   setIsExerciseReady,
   submitTrigger,
   exerciseRetryKey = 0,
+  speakingDisabled = false,
+  onDisableSpeaking,
 }: LessonPracticeScreenProps) {
+  const exerciseKey = `${exerciseIndex}-${exerciseRetryKey}`;
+  // The exercise where the learner tapped the button keeps its own answered UI.
+  const [disabledAtKey, setDisabledAtKey] = useState<string | null>(null);
+  const showSpeakingNotice =
+    speakingDisabled &&
+    isSpeakingExerciseType(currentExercise.type) &&
+    disabledAtKey !== exerciseKey;
+
+  const disableSpeaking = onDisableSpeaking
+    ? () => {
+        setDisabledAtKey(exerciseKey);
+        onDisableSpeaking();
+      }
+    : null;
+
   const common = sharedProps(
     exerciseAnswer,
     setIsExerciseReady,
@@ -91,6 +115,9 @@ export function LessonPracticeScreen({
   );
 
   function renderExerciseBody() {
+    if (showSpeakingNotice) {
+      return <SpeakingDisabledNotice {...common} />;
+    }
     switch (currentExercise.type) {
       case 'context-choice':
         return <ContextChoiceExercise data={currentExercise.data} {...common} />;
@@ -308,7 +335,7 @@ export function LessonPracticeScreen({
   }
 
   return (
-    <div key={`${exerciseIndex}-${exerciseRetryKey}`} className="flex flex-col gap-6 animate-slide-up-spring">
+    <div key={exerciseKey} className="flex flex-col gap-6 animate-slide-up-spring">
       <ExerciseSessionHeader
         type={currentExercise.type}
         exerciseIndex={exerciseIndex}
@@ -325,7 +352,9 @@ export function LessonPracticeScreen({
         level={level}
         immersionMode={immersionMode}
       >
-        {renderExerciseBody()}
+        <SpeakingToggleContext.Provider value={speakingDisabled ? null : disableSpeaking}>
+          {renderExerciseBody()}
+        </SpeakingToggleContext.Provider>
       </ExerciseTypeShell>
     </div>
   );

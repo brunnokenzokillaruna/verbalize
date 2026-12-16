@@ -1,6 +1,8 @@
 'use client';
 
 import { useState } from 'react';
+import { MicOff } from 'lucide-react';
+import { SpeakingToggleContext } from '@/components/lesson/SpeakingToggleContext';
 import {
   LessonVocabularyScreen,
   LessonHookScreen,
@@ -177,6 +179,8 @@ export function LessonPhaseContent({
           setIsExerciseReady={setIsExerciseReady}
           submitTrigger={submitTrigger}
           exerciseRetryKey={exerciseRetryKey}
+          speakingDisabled={store.speakingDisabled}
+          onDisableSpeaking={store.disableSpeaking}
         />
       )}
 
@@ -219,41 +223,59 @@ export function LessonPhaseContent({
         />
       )}
 
-      {phase === 'role-play' && store.hook && store.lesson && store.missionBriefing && useLive && (
-        <LessonMissionLiveRolePlay
-          briefing={store.missionBriefing}
-          dialogue={store.hook.dialogue}
-          language={store.lesson.language}
-          level={store.lesson.level}
-          lessonTitlePt={store.lesson.uiTitle}
-          onFallbackToScripted={() => setForceScripted(true)}
-          onComplete={({ userTurns, debrief, completedGoalIndexes }) => {
-            store.completeLiveRolePlay({
-              spoken: userTurns,
-              totalSpeakable: Math.max(store.missionBriefing!.objectives.length, 1),
-              completedGoalIndexes,
-              debrief,
-            });
-          }}
-        />
+      {phase === 'role-play' && store.speakingDisabled && (
+        <div className="flex flex-col items-center gap-3 rounded-2xl border border-border bg-surface p-6 text-center animate-fade-in">
+          <MicOff size={28} className="text-text-muted" />
+          <p className="text-base font-bold text-text-primary">Fala desativada nesta lição</p>
+          <p className="text-sm text-text-muted">
+            Sem problema! Pulamos o role-play e os exercícios de fala. Continue para praticar o
+            resto da lição.
+          </p>
+        </div>
       )}
 
-      {phase === 'role-play' && store.hook && store.lesson && (!useLive || forceScripted) && (
-        <LessonMissionRolePlay
-          dialogue={store.hook.dialogue}
-          dialogueTranslations={store.hook.dialogueTranslations}
-          language={store.lesson.language}
-          briefing={store.missionBriefing}
-          intentMode={['B1', 'B2', 'C1', 'C2'].includes(store.lesson.level)}
-          rolePlayConsequences={store.hook.rolePlayConsequences}
-          sceneHints={{
-            theme: store.lesson.theme,
-            uiTitle: store.lesson.uiTitle,
-            grammarFocus: store.lesson.grammarFocus,
-          }}
-          onComplete={(spoken, total) => store.completeRolePlay(spoken, total)}
-        />
-      )}
+      <SpeakingToggleContext.Provider value={store.disableSpeaking}>
+        {phase === 'role-play' &&
+        !store.speakingDisabled &&
+        store.hook &&
+        store.lesson &&
+        store.missionBriefing &&
+        useLive && (
+          <LessonMissionLiveRolePlay
+            briefing={store.missionBriefing}
+            dialogue={store.hook.dialogue}
+            language={store.lesson.language}
+            level={store.lesson.level}
+            lessonTitlePt={store.lesson.uiTitle}
+            onFallbackToScripted={() => setForceScripted(true)}
+            onComplete={({ userTurns, debrief, completedGoalIndexes }) => {
+              store.completeLiveRolePlay({
+                spoken: userTurns,
+                totalSpeakable: Math.max(store.missionBriefing!.objectives.length, 1),
+                completedGoalIndexes,
+                debrief,
+              });
+            }}
+          />
+        )}
+
+        {phase === 'role-play' && !store.speakingDisabled && store.hook && store.lesson && (!useLive || forceScripted) && (
+          <LessonMissionRolePlay
+            dialogue={store.hook.dialogue}
+            dialogueTranslations={store.hook.dialogueTranslations}
+            language={store.lesson.language}
+            briefing={store.missionBriefing}
+            intentMode={['B1', 'B2', 'C1', 'C2'].includes(store.lesson.level)}
+            rolePlayConsequences={store.hook.rolePlayConsequences}
+            sceneHints={{
+              theme: store.lesson.theme,
+              uiTitle: store.lesson.uiTitle,
+              grammarFocus: store.lesson.grammarFocus,
+            }}
+            onComplete={(spoken, total) => store.completeRolePlay(spoken, total)}
+          />
+        )}
+      </SpeakingToggleContext.Provider>
 
       {phase === 'phonetics' && store.hook?.phoneticsTip && store.lesson && (
         <LessonPhoneticsScreen
@@ -278,6 +300,8 @@ export function LessonPhaseContent({
           setIsExerciseReady={setIsExerciseReady}
           submitTrigger={submitTrigger}
           exerciseRetryKey={exerciseRetryKey}
+          speakingDisabled={store.speakingDisabled}
+          onDisableSpeaking={store.disableSpeaking}
         />
       )}
 
@@ -295,6 +319,8 @@ export function LessonPhaseContent({
           setIsExerciseReady={setIsExerciseReady}
           submitTrigger={submitTrigger}
           exerciseRetryKey={exerciseRetryKey}
+          speakingDisabled={store.speakingDisabled}
+          onDisableSpeaking={store.disableSpeaking}
         />
       )}
     </>

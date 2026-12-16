@@ -9,6 +9,7 @@ import {
   RefreshCw,
   SkipForward,
 } from 'lucide-react';
+import { CantSpeakNowButton } from './CantSpeakNowButton';
 import type { UseOralProductionReturn } from '@/hooks/useOralProduction';
 
 interface OralProductionShellProps {
@@ -69,6 +70,8 @@ export function OralProductionShell({
             {recordLabel}
           </button>
         )}
+
+        {phase === 'idle' && hasSpeechAPI && <CantSpeakNowButton onSkip={skip} />}
 
         {phase === 'requesting-mic' && (
           <div className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-semibold bg-[var(--color-surface-raised)] text-[var(--color-text-secondary)]">

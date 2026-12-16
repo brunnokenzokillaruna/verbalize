@@ -23,6 +23,7 @@ import {
   mergeLessonImagesIntoPool,
 } from '@/utils/imageMatchBuilder';
 import { trackExercisesPrefetch } from '@/lib/practiceExercises/trackExercisesPrefetch';
+import { withoutSpeakingExercises } from '@/lib/practiceExercises/speakingExercises';
 import { collectLessonVisualReviews } from '@/utils/lessonVisualReviews';
 import { evaluateCheckpointPass } from '@/lib/curriculum/checkpointAssessment';
 import type { GrammarBridgeResult, Exercise, LessonTag } from '@/types';
@@ -194,6 +195,11 @@ export function useLessonFlow({
 
       if (!sessionHasProduction(merged)) {
         devLog('[useLessonFlow] Warning: practice session has no production exercise after assembly');
+      }
+
+      // "Não posso falar agora" during role-play carries over to practice.
+      if (useLessonStore.getState().speakingDisabled) {
+        merged = withoutSpeakingExercises(merged);
       }
 
       snapshot.setExercises(merged);

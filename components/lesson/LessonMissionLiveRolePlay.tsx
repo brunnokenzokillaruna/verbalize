@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef } from 'react';
 import { generateRoleplayDebrief } from '@/app/actions/generateRoleplayDebrief';
+import { CantSpeakNowButton } from '@/components/lesson/CantSpeakNowButton';
 import { MissionContextBar } from '@/components/lesson/mission-roleplay/MissionContextBar';
 import { MissionRolePlayHeader } from '@/components/lesson/mission-roleplay/MissionRolePlayHeader';
 import {
@@ -127,6 +128,16 @@ export function LessonMissionLiveRolePlay({
     // eslint-disable-next-line react-hooks/exhaustive-deps -- connect-time fallback once
   }, [session.status, spokenCount, onFallbackToScripted]);
 
+  // "Não posso falar agora": end without a debrief; the parent swaps this screen out.
+  function cantSpeakNow() {
+    if (finishedRef.current) return;
+    finishedRef.current = true;
+    void session.stop().catch((err) =>
+      console.error('[LessonMissionLiveRolePlay] stop on cant-speak failed', err),
+    );
+    onComplete({ userTurns: spokenCount, debrief: null, completedGoalIndexes: [] });
+  }
+
   async function finishSession() {
     // Fallback owns connect-time errors; don't complete into live debrief
     if (finishedRef.current || fallbackRef.current) return;
@@ -246,6 +257,10 @@ export function LessonMissionLiveRolePlay({
         onEnd={() => void finishSession()}
         endDisabled={connectFailure}
       />
+
+      <div className="flex justify-center">
+        <CantSpeakNowButton onSkip={cantSpeakNow} />
+      </div>
 
       {session.status === 'connecting' && (
         <p className="text-center text-sm text-text-muted">Conectando a conversa ao vivo…</p>

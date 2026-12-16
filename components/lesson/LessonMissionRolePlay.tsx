@@ -144,6 +144,10 @@ export function LessonMissionRolePlay({
                 recordOralExerciseOutcome(user?.uid, 'skipped');
                 advance(false);
               }}
+              onCantSpeak={() => {
+                recordOralExerciseOutcome(user?.uid, 'skipped');
+                onComplete(spokenCount, totalSpeakable);
+              }}
               onConfirm={() => {
                 recordOralExerciseOutcome(user?.uid, 'completed');
                 advance(recState === 'review-correct');
