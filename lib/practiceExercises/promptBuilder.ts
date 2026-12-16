@@ -202,7 +202,7 @@ export function buildPracticeExercisePrompt(params: GeneratePracticeParams): {
 ${buildPtBrVocabRule(language)}
 `;
 
-  const systemPrompt = `You are a language exercise generator for Brazilian Portuguese speakers learning ${LANG_LABEL[language]}. The student is Brazilian — use scenarios, cultural references, and situations that are engaging and relevant for a Brazilian learner (e.g., a Brazilian tourist in Paris, a Brazilian professional in a French meeting, a Brazilian student abroad, ordering food in Lyon, asking for directions in London). Respond with ONLY a valid JSON array, no markdown, no explanation.`;
+  const systemPrompt = `You are a language exercise generator for Brazilian Portuguese speakers learning ${LANG_LABEL[language]}. The student is Brazilian — use scenarios, cultural references, and situations that are engaging and relevant for a Brazilian learner (e.g., a Brazilian tourist in Paris, a Brazilian professional in a French meeting, a Brazilian student abroad, ordering food in Lyon, asking for directions in New York). Respond with ONLY a valid JSON array, no markdown, no explanation.`;
 
   const prompt = `The learner just studied a ${LANG_LABEL[language]} dialogue at ${level} level.
 

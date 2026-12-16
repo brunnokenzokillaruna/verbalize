@@ -34,7 +34,7 @@ const PT_SCENE_PHRASES: Array<[RegExp, string]> = [
   [/amigo|amizade|conversa|bate.?papo|contando/i, 'friends talking outdoors'],
   [/rua|cidade|passeio|caminhada|bairro/i, 'city street walk'],
   [/Paris|Fran[cç]a/i, 'Paris France street'],
-  [/Londres|Inglaterra/i, 'London city street'],
+  [/Nova York|Nova Iorque|New York|Estados Unidos|EUA/i, 'New York city street'],
 ];
 
 /** Single PT tokens → English for fallback keyword assembly. */

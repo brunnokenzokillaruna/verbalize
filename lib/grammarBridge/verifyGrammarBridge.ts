@@ -50,7 +50,7 @@ type VerifierVerdict = {
 
 const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'French',
-  en: 'English',
+  en: 'American English',
 };
 
 function stripHighlights(text: string): string {
