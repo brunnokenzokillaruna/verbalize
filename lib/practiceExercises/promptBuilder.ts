@@ -10,7 +10,10 @@ import {
 } from './constants';
 import { buildTypeDescriptions } from './exerciseTypeDescriptions';
 import { buildTagGuidance } from './tagGuidance';
-import { buildGrammarFocusExerciseGuidance } from './grammarFocusExerciseGuidance';
+import {
+  buildGrammarFocusExerciseGuidance,
+  buildTenseChoiceExerciseGuidance,
+} from './grammarFocusExerciseGuidance';
 import { REVERSE_TRANSLATION_PT_ADVERB_PROMPT_RULE } from '@/lib/reverseTranslationPtAdverb';
 import { FILL_GAP_DIRECTIONAL_PROMPT_RULE } from '@/lib/fillGapDirectionalSanitize';
 import { buildChainPromptBlock } from './chainExercises';
@@ -128,7 +131,9 @@ export function buildPracticeExercisePrompt(params: GeneratePracticeParams): {
   const poolSection = poolTypes.map((t, i) => `${i + 1}. ${typeDescriptions[t]}`).join('\n\n');
   const tagGuidance = buildTagGuidance(tag, allowedSet, level, knownVocabulary.length);
   const roleGuidance = buildLessonRolePromptGuidance(lessonRole);
-  const grammarFocusGuidance = buildGrammarFocusExerciseGuidance(grammarFocus, language);
+  const grammarFocusGuidance =
+    buildGrammarFocusExerciseGuidance(grammarFocus, language) +
+    buildTenseChoiceExerciseGuidance(grammarFocus, language);
   const nativePhraseGuidance = buildNativePhraseExerciseGuidance({
     language,
     level,

@@ -4,6 +4,7 @@ import { sanitizeBridgeExample } from '@/lib/grammarBridgeValidation';
 import { applyPtBrLocalizationFixes } from '@/lib/grammarBridge/ptBrLocalization';
 import { stripUndefinedDeep } from '@/utils/stripUndefined';
 import { limitToCompleteSentence } from '@/lib/grammarBridge/textClamp';
+import { sanitizeDecisionGuide, sanitizeTimeline } from '@/lib/grammarBridge/visualPedagogy';
 
 const wordLimit = (max: number) => z.string().transform((s) => limitToCompleteSentence(s, max));
 
@@ -113,14 +114,14 @@ function toExplanationArray(
 ): string[] | null {
   if (!explanation) return null;
   if (Array.isArray(explanation)) {
-    return explanation.map((s) => s.trim()).filter(Boolean).slice(0, 2);
+    return explanation.map((s) => s.trim()).filter(Boolean).slice(0, 4);
   }
   const sentences = explanation
     .split(/(?<=[.!?])\s+/)
     .map((s) => s.trim())
     .filter(Boolean);
   if (sentences.length <= 1) return [explanation.trim()];
-  return sentences.slice(0, 2);
+  return sentences.slice(0, 4);
 }
 
 function normalizeTrap(
@@ -210,6 +211,8 @@ export function normalizeGrammarBridgeResult(
     patterns: data.patterns?.slice(0, 3),
     verbSpotlight: data.verbSpotlight,
     retentionCheck: safeRetention,
+    timeline: sanitizeTimeline((data as { timeline?: unknown }).timeline),
+    decisionGuide: sanitizeDecisionGuide((data as { decisionGuide?: unknown }).decisionGuide),
   }) as GrammarBridgeResult;
 
   normalized.bridge = sanitizeBridgeExample(normalized, language);

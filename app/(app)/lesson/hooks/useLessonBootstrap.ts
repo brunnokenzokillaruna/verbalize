@@ -554,6 +554,8 @@ export function useLessonBootstrap({
           language,
           tag: lesson.tag,
           lessonRole: lesson.lessonRole,
+          level: lesson.level,
+          curriculumFocus: lesson.grammarFocus,
         })
           .then((result) => {
             devLog(`[Timing] ✅ Prefetch grammar bridge terminou: ${(performance.now() - tBridge).toFixed(0)}ms`);

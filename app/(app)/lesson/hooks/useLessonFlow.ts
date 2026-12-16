@@ -300,6 +300,8 @@ export function useLessonFlow({
           language: store.lesson.language,
           tag: store.lesson.tag,
           lessonRole: store.lesson.lessonRole,
+          level: store.lesson.level,
+          curriculumFocus: store.lesson.grammarFocus,
         })
       );
       devLog(`[Timing] Grammar bridge (${fromCache ? 'do cache' : 'gerado agora'}): ${(performance.now() - tBridge).toFixed(0)}ms`);

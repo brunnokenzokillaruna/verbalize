@@ -185,7 +185,7 @@ function compactTagInstruction(tag: LessonTag, grammarFocus: string, uiTitle?: s
     case 'VERB':
       return `VERB: use target verb from "${grammarFocus}" at most 1–2 times naturally.`;
     case 'GRAM':
-      return `GRAM: grammar "${grammarFocus}" emerges naturally from scene "${uiTitle ?? theme ?? ''}".`;
+      return `GRAM: grammar "${grammarFocus}" emerges naturally from scene "${uiTitle ?? theme ?? ''}". The learner must SEE the rule: use each form named in the focus at least 2 times (e.g. focus with 3 tenses → each tense ≥2×), in standard register for those lines (French negation keeps "ne").`;
     case 'EXPR':
       return `EXPR: use ≥2 expressions from "${grammarFocus}" in context.`;
     case 'CULT':

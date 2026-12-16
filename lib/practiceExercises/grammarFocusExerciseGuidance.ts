@@ -1,4 +1,5 @@
 import type { SupportedLanguage } from '@/types';
+import { focusNeedsDecisionGuide, focusNeedsTimeline } from '@/lib/grammarBridge/visualPedagogy';
 import {
   isVandertrampFocus,
   VANDERTRAMP_ACRONYM,
@@ -98,4 +99,30 @@ export function buildGrammarFocusExerciseGuidance(
   }
 
   return '';
+}
+
+/**
+ * Tense / time-reference lessons: the practice must make the learner pick the
+ * tense from the story's logic, not only recognise one form.
+ */
+export function buildTenseChoiceExerciseGuidance(
+  grammarFocus: string,
+  language: SupportedLanguage,
+): string {
+  if (!focusNeedsTimeline(grammarFocus)) return '';
+  const contrast = focusNeedsDecisionGuide(grammarFocus);
+  const aspectLine =
+    language === 'fr'
+      ? 'PT-BR translations keep the aspect: imparfait → "estava/era/tinha" or -ava/-ia (never "fiquei/foi" for an imparfait), passé composé → pretérito perfeito, plus-que-parfait → "tinha + particípio".'
+      : 'PT-BR translations keep the aspect: past continuous → "estava + gerúndio", past perfect → "tinha + particípio".';
+  return `
+⚠️ TEMPO VERBAL — PRÁTICA DE ESCOLHA ⚠️
+- ${aspectLine}
+- Prefer "fill-gap-production" as a mini-story: the blank is the VERB, and the sentence gives the infinitive in parentheses, e.g. "Quand je ___ (arriver) à la gare, il pleuvait." blankWord: "suis arrivé".${
+    contrast
+      ? `
+- At least one item must contrast the SAME verb in two tenses decided by its role in the story (e.g. "j'ai attendu deux heures" = bounded block that moves the story vs. "pendant que j'attendais, …" = background).`
+      : ''
+  }
+- In every explanation, name the trigger that decided the tense (déjà, pendant que, soudain, depuis, tous les jours, une heure…).`;
 }

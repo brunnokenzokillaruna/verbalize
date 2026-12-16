@@ -43,6 +43,8 @@ export function buildTagGuidance(
     ]);
     return [
       `- The FIRST exercise (index 0) MUST be of type 'grammar-trap'. This is mandatory for GRAM lessons.`,
+      `- FOCUS FIRST: at least 3 of the 5 exercises must make the learner CHOOSE or PRODUCE the form(s) named in the GRAMMAR FOCUS (the blank, the word order, the correction or the translation must hinge on that form). Testing a vocabulary word (e.g. a noun from the dialogue) does NOT count. When the focus opposes 2+ forms (e.g. tenses), the items must force a choice between them.`,
+      `- grammar-trap options: 4 sentences that are a minimal set — same sentence, only the taught form changes. Correct option in standard register (French negation keeps "ne"). Translations keep the tense/aspect of each sentence.`,
       `- For pronoun placement, negation order, or adverb position: NEVER use 'error-correction'. Use 'sentence-builder', 'grammar-trap', 'bridge-choice', or 'context-choice' with a blank BEFORE the verb.`,
       types.length ? `- The remaining exercises should focus on ${list(types)}. Do NOT also include 'bridge-choice' — grammar-trap already tests the same trap.` : '',
       productionLine,

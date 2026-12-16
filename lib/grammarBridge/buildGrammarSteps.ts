@@ -5,17 +5,20 @@ import { attachPhaseIndices } from '@/lib/grammarBridge/helpers';
 import {
   pushApplyBlocks,
   pushCuidadoStep,
+  pushDecisionStep,
   pushFixarSteps,
   pushFormulaStep,
   pushRegraStep,
+  pushTimelineStep,
 } from '@/lib/grammarBridge/stepBuilders';
 import { enrichBridgeWithVandertramp } from '@/lib/pedagogy/vandertramp';
 import type { GrammarStep, StepDraft } from '@/lib/grammarBridge/types';
 
 /**
- * Pedagogical journey v3:
- * regra → formula → aplicar* → cuidado → âncora → quiz
- * (Understand → structure → apply → avoid error → anchor → produce)
+ * Pedagogical journey v4:
+ * regra → linha do tempo → qual eu uso? → formula → aplicar* → cuidado → âncora → quiz
+ * (Understand → see it → choose → structure → apply → avoid error → anchor → produce)
+ * The two visual steps only appear when the bridge carries their data.
  */
 export function buildGrammarSteps(
   raw: GrammarBridgeResult,
@@ -39,6 +42,7 @@ export function buildGrammarSteps(
   const isVerb = tag === 'VERB';
 
   pushRegraStep(drafts, bridge, tag);
+  pushTimelineStep(drafts, bridge);
 
   // Verb intro stays in compreender (mental model) before structuring
   if (isVerb && bridge.verbSpotlight?.infinitive) {
@@ -51,6 +55,7 @@ export function buildGrammarSteps(
     });
   }
 
+  pushDecisionStep(drafts, bridge);
   pushFormulaStep(drafts, bridge, tag);
   pushApplyBlocks(drafts, bridge, language, tag);
   pushCuidadoStep(drafts, bridge);

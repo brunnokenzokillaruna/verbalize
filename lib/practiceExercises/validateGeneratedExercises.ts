@@ -76,7 +76,7 @@ export async function validateAndSanitizeExercises(
   const lessonDialogue = options.lessonDialogue ?? '';
   const level = options.level;
   const requireAnchor = lessonVocabulary.length > 0 || lessonDialogue.trim().length > 0;
-  const validated = exercises.filter((ex) => {
+  const isValidExercise = (ex: Exercise): boolean => {
     if (!allowedSet.has(ex.type as ExerciseTypeId)) {
       console.warn(`[generatePracticeExercises] Dropped ${ex.type} — not allowed at this level/progress`);
       return false;
@@ -753,6 +753,17 @@ export async function validateAndSanitizeExercises(
       return true;
     }
     return true;
+  };
+
+  // One malformed exercise (e.g. an option sent as an object) must not throw away
+  // the whole generation attempt: drop only that exercise.
+  const validated = exercises.filter((ex) => {
+    try {
+      return isValidExercise(ex);
+    } catch (err) {
+      console.warn(`[generatePracticeExercises] Dropped ${ex?.type ?? 'unknown'} — validation threw:`, err);
+      return false;
+    }
   });
 
   const dedupedValidated: Exercise[] = [];

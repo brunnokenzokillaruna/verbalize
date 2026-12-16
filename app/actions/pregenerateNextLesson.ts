@@ -89,6 +89,8 @@ async function runPregenerateNextLesson(
       language: lesson.language,
       tag: lesson.tag,
       lessonRole: lesson.lessonRole,
+      level: lesson.level,
+      curriculumFocus: lesson.grammarFocus,
     }).catch((err) => {
       console.error('[pregenerateNextLesson] grammar bridge error:', err);
       return null;
