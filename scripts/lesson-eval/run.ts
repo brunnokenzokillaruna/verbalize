@@ -7,7 +7,7 @@
  *                                      [--concurrency 3] [--judge-only]
  */
 import { spawn } from 'node:child_process';
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { LessonDefinition, ProficiencyLevel } from '../../types';
 import { judgeLesson, type Judgement } from './judge';
@@ -132,16 +132,26 @@ async function main() {
   trackGeminiFetch(judgeUsage);
 
   if (!JUDGE_ONLY) {
+    let rateLimited = false;
     await pool(ONLY ? ids.filter((id) => ONLY.includes(id)) : ids, CONCURRENCY, async (id, i) => {
+      if (rateLimited) return;
       const dir = join(OUT, 'lessons', id);
       mkdirSync(dir, { recursive: true });
       const t = Date.now();
       const code = await runChild(id, dir);
       console.log(`[eval] ${i + 1}/${ids.length} ${id} generated (exit ${code}, ${Math.round((Date.now() - t) / 1000)}s)`);
+      // A spending-cap 429 means every later lesson fails too: stop generating, keep what we have.
+      const logPath = join(dir, 'log.txt');
+      if (existsSync(logPath) && /spending cap|RESOURCE_EXHAUSTED/.test(readFileSync(logPath, 'utf8'))) {
+        rateLimited = true;
+        console.log('[eval] Gemini rate-limited (429) — stopping generation; already generated lessons are still graded.');
+      }
     });
+    if (rateLimited) console.log('[eval] WARNING: run stopped early because of a 429.');
   }
   const generationSeconds = Math.round((Date.now() - started) / 1000);
 
+  let judgeBlocked = false;
   const rows: Row[] = await pool(ids, CONCURRENCY, async (id) => {
     const dir = join(OUT, 'lessons', id);
     const path = join(dir, 'artifacts.json');
@@ -178,12 +188,15 @@ async function main() {
     if (!a.hook) return { ...row, fatal: row.fatal ?? 'hook failed' };
     const judgedPath = join(dir, 'judgement.json');
     if (ONLY && !ONLY.includes(id) && existsSync(judgedPath)) return { ...row, judgement: readJson<Judgement>(judgedPath) };
+    if (judgeBlocked) return { ...row, judgeError: 'skipped: Gemini rate-limited' };
     try {
       const judgement = await judgeLesson(a);
       writeJson(judgedPath, judgement);
       return { ...row, judgement };
     } catch (e) {
-      return { ...row, judgeError: e instanceof Error ? e.message : String(e) };
+      const message = e instanceof Error ? e.message : String(e);
+      if (/\b429\b|spending cap/.test(message)) judgeBlocked = true;
+      return { ...row, judgeError: message };
     }
   });
 
