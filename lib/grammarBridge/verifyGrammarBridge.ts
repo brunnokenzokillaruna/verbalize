@@ -324,7 +324,9 @@ export function collectLocalBridgeIssues(
     const missingForms = findMissingSpecForms(bridge, spec);
     if (missingForms.length) {
       issues.push({
-        field: 'focusCompleteness',
+        // Own field: regenerate for it, but a last-resort salvage keeps the rest of the
+        // rule (a keyword miss must not delete the whole grammar screen).
+        field: 'specCompleteness',
         severity: 'core',
         problem: `Lesson omits form(s) from the lesson spec: ${missingForms.join(', ')}`,
         fixHint: `Teach EVERY form of the lesson spec (structureFormulas / patterns / insight). Missing: ${missingForms.join(', ')}.`,

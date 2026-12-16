@@ -103,7 +103,7 @@ Every exercise must have exactly ONE correct answer: if a distractor would also 
 /** Spec forms the Grammar Bridge never mentions (completeness check). */
 export function findMissingSpecForms(bridge: GrammarBridgeResult, spec: LessonSpec | null): string[] {
   if (!spec) return [];
-  const corpus = collectBridgeTeachingCorpus(bridge);
+  const corpus = collectBridgeTeachingCorpus(bridge).replace(/[‘’]/g, "'");
   return spec.forms
     .filter((f) => {
       const key = formKey(f.name);
@@ -119,7 +119,9 @@ export function findMissingSpecForms(bridge: GrammarBridgeResult, spec: LessonSp
 export function formKey(name: string): string {
   return name
     .split(/\s[+(—–-]\s?|\(|:/)[0]
-    .replace(/[[\]"'«»]/g, '')
+    // Keep apostrophes: "can't" must not become "cant".
+    .replace(/[[\]"«»]/g, '')
+    .replace(/[‘’]/g, "'")
     .trim()
     .toLowerCase();
 }

@@ -16,7 +16,7 @@ import {
 } from './lib/lessonSpecs';
 import { collectSpecIssues, isInformalRegisterFocus } from './lib/lessonSpecs/checks';
 import { lessonSpecSchema, type LessonSpec } from './lib/lessonSpecs/schema';
-import { collectLocalBridgeIssues } from './lib/grammarBridge/verifyGrammarBridge';
+import { collectLocalBridgeIssues, salvageRejectedBridge } from './lib/grammarBridge/verifyGrammarBridge';
 
 function assert(condition: boolean, message: string) {
   if (!condition) {
@@ -79,7 +79,14 @@ const bridgeOnlyBienQue = {
 } as unknown as GrammarBridgeResult;
 assert(findMissingSpecForms(bridgeOnlyBienQue, spec).join() === 'même si + indicatif', 'missing spec form is detected');
 const issues = collectLocalBridgeIssues(bridgeOnlyBienQue, 'fr', 'concessão', spec);
-assert(issues.some((i) => i.field === 'focusCompleteness' && i.severity === 'core' && /même si/.test(i.problem)), 'bridge gate flags the missing spec form as core');
+assert(issues.some((i) => i.field === 'specCompleteness' && i.severity === 'core' && /même si/.test(i.problem)), 'bridge gate flags the missing spec form as core');
+assert(salvageRejectedBridge(bridgeOnlyBienQue, issues.filter((i) => i.field === 'specCompleteness')) !== null, 'salvage keeps the rule when only a spec form is missing');
+assert(formKey("Can't / Couldn't have + past participle") === "can't / couldn't have", 'formKey keeps apostrophes');
+const modals = { ...spec, forms: [{ ...spec.forms[0], name: "Can't / Couldn't have + past participle" }] } as LessonSpec;
+assert(
+  findMissingSpecForms({ insight: 'Use can’t/couldn’t have + particípio para dizer que é impossível.' } as unknown as GrammarBridgeResult, modals).length === 0,
+  'curly apostrophes and slashes still match the form',
+);
 
 const bridgeBoth = { ...bridgeOnlyBienQue, insight: "Bien que + subjonctif; même si + indicatif." } as GrammarBridgeResult;
 assert(findMissingSpecForms(bridgeBoth, spec).length === 0, 'complete bridge passes the spec check');
