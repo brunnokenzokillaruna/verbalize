@@ -1,6 +1,7 @@
 /**
  * Creates the local admin Auth user and Firestore profile if missing.
- * Password is read from .cursor/rules/admin-login.mdc (gitignored).
+ * Email/password come from DEV_LOGIN_EMAIL / DEV_LOGIN_PASSWORD in .env.local,
+ * falling back to admin@gmail.com and .cursor/rules/admin-login.mdc (both gitignored).
  * Run: npx tsx scripts/ensure-admin-account.ts
  */
 import fs from 'fs';
@@ -15,7 +16,7 @@ import { doc, getDoc, getFirestore, serverTimestamp, setDoc } from 'firebase/fir
 import { CURRICULUM_VERSION } from '../lib/curriculum/lessonIdMigration';
 import { INITIAL_LESSON_PROGRESS } from '../lib/curriculum/lessonProgress';
 
-const EMAIL = 'admin@gmail.com';
+const DEFAULT_EMAIL = 'admin@gmail.com';
 
 function loadEnv(filePath: string): Record<string, string> {
   const env: Record<string, string> = {};
@@ -38,7 +39,8 @@ function loadEnv(filePath: string): Record<string, string> {
   return env;
 }
 
-function readPassword(): string {
+function readPassword(env: Record<string, string>): string {
+  if (env.DEV_LOGIN_PASSWORD) return env.DEV_LOGIN_PASSWORD;
   const rulePath = path.resolve('.cursor/rules/admin-login.mdc');
   const text = fs.readFileSync(rulePath, 'utf8');
   const match = text.match(/Senha:\s*(\S+)/);
@@ -69,7 +71,8 @@ async function main() {
   });
   const auth = getAuth(app);
   const db = getFirestore(app);
-  const password = readPassword();
+  const password = readPassword(env);
+  const EMAIL = env.DEV_LOGIN_EMAIL || DEFAULT_EMAIL;
 
   let created = false;
   try {
