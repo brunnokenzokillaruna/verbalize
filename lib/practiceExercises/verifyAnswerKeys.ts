@@ -262,12 +262,14 @@ export async function verifyAnswerKeysWithGemini(
   try {
     const { callGeminiJSON } = await import('@/services/gemini');
     const { systemPrompt, prompt } = buildVerifierPrompt(claims, language);
+    // Flash-Lite let through items with two right answers (met / place);
+    // the answer key is checked by the primary Flash, with reasoning capped.
     const verdicts = await callGeminiJSON<VerifierVerdict[]>(
       prompt,
       systemPrompt,
       2048,
-      undefined,
-      'lightweight',
+      1024,
+      'critical',
     );
 
     if (!Array.isArray(verdicts) || verdicts.length === 0) {
