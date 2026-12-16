@@ -58,8 +58,8 @@ async function main() {
 
   // End to end: with content in the registry, the server actions serve it with no Gemini call.
   const { LESSON_CONTENT_DATA } = await import('./lib/curriculum/content/registry');
-  const { getLessonById } = await import('./lib/curriculum');
-  const lesson = getLessonById('fr-b1-309');
+  const { FRENCH_LESSONS } = await import('./lib/curriculum');
+  const lesson = FRENCH_LESSONS.find((l) => l.tag === 'GRAM' && l.level === 'B1');
   if (lesson) {
     const bridge = { bridge: { target: 'Il faut que tu viennes.', portuguese: 'É preciso que você venha.' }, explanation: ['x'] };
     LESSON_CONTENT_DATA[lesson.id] = {
@@ -80,7 +80,7 @@ async function main() {
     });
     check('practice action serves 5 reviewed exercises', practice?.length === 5 && practice.every((e) => bank.some((b) => b.type === e.type)));
   } else {
-    check('lesson fr-b1-309 exists for the end-to-end check', false);
+    check('a French B1 grammar lesson exists for the end-to-end check', false);
   }
 
   if (failures) {
