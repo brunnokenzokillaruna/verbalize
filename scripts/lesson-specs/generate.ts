@@ -10,7 +10,7 @@
 import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { LessonDefinition } from '../../types';
-import { callStrongJSON, loadEnv, pool, readJson, STRONG_MODEL, trackGeminiFetch, writeJson, type UsageMap } from '../lesson-eval/common';
+import { callStrongJSON, loadEnv, pool, preflightGemini, readJson, STRONG_MODEL, trackGeminiFetch, writeJson, type UsageMap } from '../lesson-eval/common';
 
 loadEnv();
 
@@ -152,6 +152,7 @@ async function main() {
   const force = arg('force') === 'true';
   const concurrency = Number(arg('concurrency') ?? '3');
 
+  await preflightGemini([STRONG_MODEL]);
   const usage: UsageMap = {};
   trackGeminiFetch(usage);
   const started = Date.now();

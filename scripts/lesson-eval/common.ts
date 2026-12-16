@@ -90,6 +90,26 @@ export function trackGeminiFetch(usage: UsageMap, rawLogPath?: string): void {
   }) as typeof fetch;
 }
 
+/**
+ * One tiny call per model before a run: a 429 here (quota or spending cap) means
+ * every lesson would fail, so the run stops instead of burning the remaining budget.
+ */
+export async function preflightGemini(models: string[]): Promise<void> {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) throw new Error('GEMINI_API_KEY missing');
+  for (const model of models) {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ contents: [{ parts: [{ text: 'ok' }] }], generationConfig: { maxOutputTokens: 5 } }),
+    });
+    if (res.status === 429) {
+      const j = (await res.json().catch(() => ({}))) as { error?: { message?: string } };
+      throw new Error(`Gemini is rate-limited for ${model} (${j.error?.message ?? '429'}). Not starting the run.`);
+    }
+  }
+}
+
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** Calls the strong model and parses a JSON answer. Retries on overload / bad JSON. */

@@ -15,6 +15,7 @@ import {
   loadEnv,
   mergeUsage,
   pool,
+  preflightGemini,
   readJson,
   seededRandom,
   STRONG_MODEL,
@@ -125,6 +126,7 @@ async function main() {
     return;
   }
 
+  await preflightGemini(JUDGE_ONLY ? [STRONG_MODEL] : ['gemini-3.5-flash-lite', STRONG_MODEL]);
   const started = Date.now();
   const judgeUsage: UsageMap = {};
   trackGeminiFetch(judgeUsage);
