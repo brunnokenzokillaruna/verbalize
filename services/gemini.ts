@@ -241,8 +241,9 @@ export async function callGemini(
 
   for (let modelIndex = 0; modelIndex < modelChain.length; modelIndex++) {
     const model = modelChain[modelIndex];
-    const effectiveThinking =
-      thinkingBudget ?? (model.includes('flash-lite') ? 0 : undefined);
+    // Flash-Lite never thinks (cost): a budget only caps the primary Flash models,
+    // so a critical call that falls back to Lite stays as cheap as before.
+    const effectiveThinking = model.includes('flash-lite') ? 0 : thinkingBudget;
     const config = buildGenerationConfig(model, systemPrompt, maxOutputTokens, effectiveThinking);
     let attempt = 0;
     let maxRetries = 2;
