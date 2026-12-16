@@ -25,6 +25,7 @@ import { normalizeExerciseArray } from '@/lib/practiceExercises/normalizeExercis
 import { validateAndSanitizeExercises } from '@/lib/practiceExercises/validateGeneratedExercises';
 import { gateExerciseAnswerKeys } from '@/lib/practiceExercises/verifyAnswerKeys';
 import { buildTypeDescriptions } from '@/lib/practiceExercises/exerciseTypeDescriptions';
+import { getLessonContent, pickPreparedExercises } from '@/lib/lessonContent';
 
 const MAX_GENERATION_ATTEMPTS_LIVE = 2;
 
@@ -197,6 +198,17 @@ export async function generatePracticeExercises(
     true,
     params.masteredVocabulary?.length ?? 0,
   );
+
+  // Reviewed exercise bank: pick a session from it, with no live call.
+  const bank = params.ignorePreparedContent ? [] : getLessonContent(params.lessonId)?.exercises ?? [];
+  if (bank.length > 0) {
+    const prepared = pickPreparedExercises(bank, allowedSet, { tagExclusive, requiredProduction });
+    if (prepared.length >= PRACTICE_EXERCISE_COUNT) return prepared;
+    console.warn(
+      `[generatePracticeExercises] ${params.lessonId}: reviewed bank cannot fill a session for this learner — generating live`,
+    );
+  }
+
   const { systemPrompt, prompt: basePrompt } = buildPracticeExercisePrompt(params);
 
   try {

@@ -28,4 +28,6 @@ export interface GeneratePracticeParams {
   openMistakes?: Array<{ grammarFocus: string; mistakeContext: string }>;
   /** Curriculum lesson id — loads the reviewed lesson spec when one exists. */
   lessonId?: string;
+  /** Offline generator only: write fresh exercises even when reviewed ones exist. */
+  ignorePreparedContent?: boolean;
 }

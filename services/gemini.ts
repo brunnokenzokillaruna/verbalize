@@ -230,9 +230,14 @@ export async function callGemini(
   systemPrompt?: string,
   maxOutputTokens = 1024,
   thinkingBudget?: number,
-  tier: GeminiTier = 'standard',
+  requestedTier: GeminiTier = 'standard',
 ): Promise<string> {
   let lastError: Error | null = null;
+  // Offline content generation (scripts/lesson-content) runs every call on the
+  // stronger chain; the app never sets this.
+  const forced = process.env.GEMINI_FORCE_TIER;
+  const tier: GeminiTier =
+    forced === 'critical' || forced === 'standard' || forced === 'lightweight' ? forced : requestedTier;
   const modelChain = getActiveModelChain(tier);
 
   if (modelChain[0] !== MODEL_CHAINS[tier][0]) {

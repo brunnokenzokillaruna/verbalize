@@ -14,6 +14,7 @@ import {
   resolveConjugationPreviewTense,
 } from '@/lib/grammarBridge/usagePedagogy';
 import { hydrateConjugationPreview } from '@/lib/grammarBridge/hydrateConjugationPreview';
+import { getPreparedGrammarBridge } from '@/lib/lessonContent';
 import {
   formatIssuesForRegen,
   gateGrammarBridge,
@@ -76,6 +77,10 @@ interface GenerateGrammarBridgeParams {
   curriculumFocus?: string;
   /** Curriculum lesson id — loads the reviewed lesson spec when one exists. */
   lessonId?: string;
+  /** Offline generator only: write a fresh bridge even when reviewed content exists. */
+  ignorePreparedContent?: boolean;
+  /** Offline generator only: a reviewer's objections to the previous draft, fixed on the first try. */
+  reviewerCorrections?: string[];
 }
 
 function buildSystemPrompt(language: SupportedLanguage): string {
@@ -393,6 +398,12 @@ export async function generateGrammarBridge(
   const spec = getLessonSpec(params.lessonId);
   const grammarFocus = repairFrenchConcessiveTerms(params.grammarFocus);
 
+  // Reviewed content: every learner gets the same checked rule, with no live call.
+  const prepared = params.ignorePreparedContent ? null : getPreparedGrammarBridge(params.lessonId);
+  if (prepared) {
+    return hydrateConjugationPreview(prepared, language, grammarFocus);
+  }
+
   try {
     const systemPrompt = buildSystemPrompt(language);
     const isVerbLesson = tag === 'VERB';
@@ -402,7 +413,12 @@ export async function generateGrammarBridge(
       isVerbLesson,
     );
 
-    let correctionBlock: string | undefined;
+    let correctionBlock: string | undefined = params.reviewerCorrections?.length
+      ? `
+⚠️ CORREÇÃO OBRIGATÓRIA — um revisor reprovou a versão anterior. Corrija TODOS estes pontos:
+${params.reviewerCorrections.map((c) => `- ${c}`).join('\n')}
+`
+      : undefined;
     let lastRaw: GrammarBridgeResult | null = null;
     let lastNormalized: GrammarBridgeResult | null = null;
     let lastIssues: BridgeIssue[] = [];
