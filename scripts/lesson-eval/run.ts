@@ -14,6 +14,7 @@ import { judgeLesson, type Judgement } from './judge';
 import {
   loadEnv,
   mergeUsage,
+  estimateUsd,
   pool,
   preflightGemini,
   readJson,
@@ -40,6 +41,10 @@ const CONCURRENCY = Number(arg('concurrency', '3'));
 const JUDGE_ONLY = arg('judge-only') === 'true';
 /** Regenerate (and re-judge) only these lessons; the others keep their artifacts and grades. */
 const ONLY = arg('only')?.split(',');
+/** Hard spend limit (US$, estimated from tokens): lessons run one at a time, generate then grade, and the run stops before passing it. */
+const MAX_USD = arg('max-usd') ? Number(arg('max-usd')) : undefined;
+/** Expected cost of one more lesson (generation + grading), used to stop before the limit. */
+const NEXT_LESSON_USD = Number(arg('lesson-usd') ?? '0.16');
 if (arg('no-specs') === 'true') process.env.LESSON_SPECS_DISABLED = '1';
 const OUT = join(process.cwd(), 'tmp-eval', NAME);
 mkdirSync(OUT, { recursive: true });
@@ -131,7 +136,7 @@ async function main() {
   const judgeUsage: UsageMap = {};
   trackGeminiFetch(judgeUsage);
 
-  if (!JUDGE_ONLY) {
+  if (!JUDGE_ONLY && MAX_USD === undefined) {
     let rateLimited = false;
     await pool(ONLY ? ids.filter((id) => ONLY.includes(id)) : ids, CONCURRENCY, async (id, i) => {
       if (rateLimited) return;
@@ -152,7 +157,7 @@ async function main() {
   const generationSeconds = Math.round((Date.now() - started) / 1000);
 
   let judgeBlocked = false;
-  const rows: Row[] = await pool(ids, CONCURRENCY, async (id) => {
+  const buildRow = async (id: string): Promise<Row> => {
     const dir = join(OUT, 'lessons', id);
     const path = join(dir, 'artifacts.json');
     const lesson = all.find((l) => l.id === id)!;
@@ -198,7 +203,53 @@ async function main() {
       if (/\b429\b|spending cap/.test(message)) judgeBlocked = true;
       return { ...row, judgeError: message };
     }
-  });
+  };
+
+  // Budgeted mode: one lesson at a time, generate then grade, stop before the limit.
+  const budgetRows: Row[] = [];
+  const spentSoFar = () => {
+    const u: UsageMap = {};
+    budgetRows.forEach((row) => mergeUsage(u, row.usage));
+    mergeUsage(u, judgeUsage);
+    return estimateUsd(u);
+  };
+  if (MAX_USD !== undefined) {
+    console.log(`[eval] budget mode: max US${MAX_USD}`);
+    const toRun = ONLY ? ids.filter((id) => ONLY.includes(id)) : ids;
+    let stop: string | undefined;
+    for (const id of ids) {
+      if (!toRun.includes(id)) {
+        budgetRows.push(await buildRow(id));
+        continue;
+      }
+      if (!stop && spentSoFar() + NEXT_LESSON_USD > MAX_USD) {
+        stop = `budget: ~US${spentSoFar().toFixed(2)} spent, one more lesson would pass US${MAX_USD}`;
+        console.log(`[eval] ${stop} — stopping.`);
+      }
+      if (stop) {
+        const lesson = all.find((l) => l.id === id)!;
+        budgetRows.push({
+          id, level: lesson.level, tag: lesson.tag, language: lesson.language, focus: lesson.grammarFocus,
+          hasBridge: false, exerciseCount: 0, judgement: null, warnings: [], localIssues: [], seconds: 0, usage: {},
+          fatal: `not run (${stop})`,
+        });
+        continue;
+      }
+      const dir = join(OUT, 'lessons', id);
+      mkdirSync(dir, { recursive: true });
+      const t = Date.now();
+      const code = JUDGE_ONLY ? 0 : await runChild(id, dir);
+      const row = await buildRow(id);
+      budgetRows.push(row);
+      console.log(`[eval] ${id} done (exit ${code}, ${Math.round((Date.now() - t) / 1000)}s, score ${row.judgement?.score ?? '—'}, ~US${spentSoFar().toFixed(2)} spent)`);
+      const logPath = join(dir, 'log.txt');
+      if (judgeBlocked || (existsSync(logPath) && /spending cap|RESOURCE_EXHAUSTED/.test(readFileSync(logPath, 'utf8')))) {
+        stop = 'Gemini rate-limited (429)';
+        console.log('[eval] Gemini rate-limited (429) — stopping.');
+      }
+    }
+  }
+  const rows: Row[] = MAX_USD === undefined ? await pool(ids, CONCURRENCY, buildRow) : budgetRows;
 
   const appUsage: UsageMap = {};
   rows.forEach((r) => mergeUsage(appUsage, r.usage));
@@ -254,6 +305,7 @@ async function main() {
     totalSeconds,
     appUsage,
     judgeUsage,
+    estimatedUsd: +estimateUsd((() => { const u: UsageMap = {}; mergeUsage(u, appUsage); mergeUsage(u, judgeUsage); return u; })()).toFixed(2),
     rates,
     rows,
   };
@@ -264,7 +316,7 @@ async function main() {
     `# Bateria de lições — ${NAME}`,
     '',
     `Data: ${report.date} · Avaliador: ${STRONG_MODEL} · Lições: ${rows.length} (avaliadas ${judged.length}, falharam ao gerar ${rates.failedToGenerate})`,
-    `Tempo: geração ${generationSeconds}s · total ${totalSeconds}s`,
+    `Tempo: geração ${generationSeconds}s · total ${totalSeconds}s · custo estimado ~US${report.estimatedUsd}`,
     '',
     '## Taxas por critério',
     '',

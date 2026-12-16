@@ -110,6 +110,23 @@ export async function preflightGemini(models: string[]): Promise<void> {
   }
 }
 
+/** Rough spend in US$ from token counts (input, output incl. thinking, per 1M). Conservative for unknown models. */
+export function estimateUsd(usage: UsageMap): number {
+  const doubled = new Date() >= new Date('2027-01-01T00:00:00Z');
+  const table: Record<string, [number, number]> = {
+    'gemini-3.8-flash': doubled ? [1.5, 7.5] : [0.75, 3.75],
+    'gemini-3.5-flash-lite': [0.3, 2.5],
+    'gemini-2.5-flash-lite': [0.1, 0.4],
+    [STRONG_MODEL]: [2.5, 15],
+  };
+  let usd = 0;
+  for (const u of Object.values(usage)) {
+    const [pin, pout] = table[u.model] ?? [2.5, 15];
+    usd += (u.promptTokens * pin + (u.outputTokens + u.thoughtTokens) * pout) / 1e6;
+  }
+  return usd;
+}
+
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** Calls the strong model and parses a JSON answer. Retries on overload / bad JSON. */
