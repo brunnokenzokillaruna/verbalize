@@ -7,6 +7,7 @@ import {
   buildPtBrLocalizationPromptBlock,
 } from '@/lib/grammarBridge/ptBrLocalization';
 import { buildFocusCompletenessPromptBlock } from '@/lib/grammarBridge/focusCompleteness';
+import { buildSpecBridgeBlock, getLessonSpec, type LessonSpec } from '@/lib/lessonSpecs';
 import {
   buildGrammarFocusGuidance,
   buildUsageFirstPromptBlock,
@@ -73,6 +74,8 @@ interface GenerateGrammarBridgeParams {
   level?: ProficiencyLevel;
   /** The curriculum's grammarFocus (grammarFocus may be the hook's paraphrase). */
   curriculumFocus?: string;
+  /** Curriculum lesson id — loads the reviewed lesson spec when one exists. */
+  lessonId?: string;
 }
 
 function buildSystemPrompt(language: SupportedLanguage): string {
@@ -129,6 +132,7 @@ function buildUserPrompt(params: {
   lessonRole?: LessonRole;
   level?: ProficiencyLevel;
   curriculumFocus?: string;
+  spec?: LessonSpec | null;
   verbSpotlightBlock: string;
   verbRulesBlock: string;
   correctionBlock?: string;
@@ -141,6 +145,7 @@ function buildUserPrompt(params: {
     lessonRole,
     level,
     curriculumFocus,
+    spec,
     verbSpotlightBlock,
     verbRulesBlock,
     correctionBlock,
@@ -183,6 +188,7 @@ ${ptBrLocalizationBlock}
 ${teachingQualityBlock}
 ${levelDepthBlock}
 ${visualAidsBlock}
+${buildSpecBridgeBlock(spec ?? null)}
 ${correctionBlock ?? ''}
 
 Você está falando com um falante nativo de português brasileiro. Use isso a seu favor: compare diretamente com o português, aponte os erros clássicos que brasileiros cometem e explique POR QUÊ a estrutura funciona diferente e QUANDO usar na vida real.
@@ -384,6 +390,7 @@ export async function generateGrammarBridge(
   params: GenerateGrammarBridgeParams,
 ): Promise<GrammarBridgeResult | null> {
   const { dialogue, language, tag, lessonRole, level, curriculumFocus } = params;
+  const spec = getLessonSpec(params.lessonId);
   const grammarFocus = repairFrenchConcessiveTerms(params.grammarFocus);
 
   try {
@@ -409,6 +416,7 @@ export async function generateGrammarBridge(
         lessonRole,
         level,
         curriculumFocus,
+        spec,
         verbSpotlightBlock,
         verbRulesBlock,
         correctionBlock,
@@ -429,7 +437,7 @@ export async function generateGrammarBridge(
       if (!normalized) continue;
       lastNormalized = normalized;
 
-      const gate = await gateGrammarBridge(normalized, language, grammarFocus);
+      const gate = await gateGrammarBridge(normalized, language, grammarFocus, spec);
 
       if (gate.ok) {
         // Re-hydrate after sanitize in case salvage stripped preview mid-gate.

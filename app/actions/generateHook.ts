@@ -11,6 +11,7 @@ import {
 import { filterHookVocabularyForKnownWords } from '@/lib/hookVocabulary';
 import { buildKnownVocabularyMatcher } from '@/lib/vocabCanonical';
 import { buildConcessionHookHint, repairFrenchConcessiveTerms } from '@/lib/pedagogy/concession';
+import { buildSpecHookBlock, getLessonSpec } from '@/lib/lessonSpecs';
 import { sanitizeDialogueText, sanitizeVocabularyToken, stripMarkdownEmphasis } from '@/lib/hookSanitize';
 import {
   NATURAL_PT_BR_RULE,
@@ -325,6 +326,7 @@ export async function generateHook(params: GenerateHookParams): Promise<HookResu
     arcCharacters,
     arcSummary,
     lastScenarioSummary,
+    lessonId,
   } = params;
   const { nameA, nameB } = pickNames(language, tag, arcCharacters);
 
@@ -456,6 +458,7 @@ Context:
 - ${themeContext}
 - Pedagogical Focus: ${grammarFocus}
 ${tagInstruction}
+${buildSpecHookBlock(getLessonSpec(lessonId))}
 
 Format:
 - Between ${minLines} and ${maxLines} lines, alternating speakers

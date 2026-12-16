@@ -19,6 +19,7 @@ import {
   looksLikePortugueseInTargetField,
 } from '@/lib/grammarBridgeValidation';
 import { findMissingFocusTerms } from '@/lib/grammarBridge/focusCompleteness';
+import { findMissingSpecForms, type LessonSpec } from '@/lib/lessonSpecs';
 import { regraTeachingGap } from '@/lib/grammarBridge/regraContent';
 import {
   insightLooksLikeMorphologyOnly,
@@ -303,6 +304,7 @@ export function collectLocalBridgeIssues(
   bridge: GrammarBridgeResult,
   language: SupportedLanguage,
   grammarFocus = '',
+  spec: LessonSpec | null = null,
 ): BridgeIssue[] {
   const issues: BridgeIssue[] = [];
 
@@ -318,7 +320,17 @@ export function collectLocalBridgeIssues(
     }
   }
 
-  if (grammarFocus) {
+  if (spec) {
+    const missingForms = findMissingSpecForms(bridge, spec);
+    if (missingForms.length) {
+      issues.push({
+        field: 'focusCompleteness',
+        severity: 'core',
+        problem: `Lesson omits form(s) from the lesson spec: ${missingForms.join(', ')}`,
+        fixHint: `Teach EVERY form of the lesson spec (structureFormulas / patterns / insight). Missing: ${missingForms.join(', ')}.`,
+      });
+    }
+  } else if (grammarFocus) {
     const missing = findMissingFocusTerms(bridge, grammarFocus);
     if (missing) {
       issues.push({
@@ -840,8 +852,9 @@ export async function gateGrammarBridge(
   bridge: GrammarBridgeResult,
   language: SupportedLanguage,
   grammarFocus: string,
+  spec: LessonSpec | null = null,
 ): Promise<BridgeVerificationResult> {
-  const localIssues = collectLocalBridgeIssues(bridge, language, grammarFocus);
+  const localIssues = collectLocalBridgeIssues(bridge, language, grammarFocus, spec);
   const geminiIssues = await verifyBridgeClaimsWithGemini(bridge, language, grammarFocus);
 
   if (geminiIssues === null) {

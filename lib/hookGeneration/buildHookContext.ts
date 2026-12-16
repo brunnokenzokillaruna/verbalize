@@ -1,4 +1,5 @@
 import { NATURAL_PT_BR_RULE_COMPACT } from '@/lib/naturalPtBr';
+import { buildSpecHookBlock, getLessonSpec } from '@/lib/lessonSpecs';
 import { buildKnownVocabularyMatcher } from '@/lib/vocabCanonical';
 import {
   buildNativePhraseHookGuidance,
@@ -131,6 +132,8 @@ export interface HookGenerationParams {
   arcCharacters?: { learner?: string; local?: string };
   arcSummary?: string;
   lastScenarioSummary?: string;
+  /** Curriculum lesson id — loads the reviewed lesson spec when one exists. */
+  lessonId?: string;
 }
 
 export function pickHookNames(
@@ -218,6 +221,7 @@ export function buildMinimalHookPrompt(params: HookGenerationParams): {
     arcSummary,
     lastScenarioSummary,
     arcCharacters,
+    lessonId,
   } = params;
 
   const lang = LANG_LABEL[language];
@@ -284,6 +288,7 @@ Context: ${themeContext}
 Focus: ${grammarFocus}
 ${compactTagInstruction(tag, grammarFocus, uiTitle, theme)}
 ${tag === 'GRAM' ? buildConcessionHookHint(grammarFocus, language, level) : ''}
+${buildSpecHookBlock(getLessonSpec(lessonId))}
 ${knownBlock}
 ${antiReuse}
 

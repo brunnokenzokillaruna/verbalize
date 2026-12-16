@@ -25,6 +25,7 @@ import { buildLessonRolePromptGuidance } from '@/lib/curriculum/lessonTopic';
 import { buildNativePhraseExerciseGuidance } from '@/lib/pedagogy/nativePhrases';
 import { buildDualRolePracticeGuidance } from '@/lib/pedagogy/dialogueRoles';
 import { buildConcessionExerciseGuidance } from '@/lib/pedagogy/concession';
+import { buildSpecPracticeBlock, getLessonSpec } from '@/lib/lessonSpecs';
 
 export function buildDialogueAnchorBlock(): string {
   return `
@@ -135,7 +136,8 @@ export function buildPracticeExercisePrompt(params: GeneratePracticeParams): {
   const grammarFocusGuidance =
     buildGrammarFocusExerciseGuidance(grammarFocus, language) +
     buildTenseChoiceExerciseGuidance(grammarFocus, language) +
-    buildConcessionExerciseGuidance(grammarFocus, language, level);
+    buildConcessionExerciseGuidance(grammarFocus, language, level) +
+    buildSpecPracticeBlock(getLessonSpec(params.lessonId));
   const nativePhraseGuidance = buildNativePhraseExerciseGuidance({
     language,
     level,

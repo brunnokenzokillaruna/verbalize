@@ -26,4 +26,6 @@ export interface GeneratePracticeParams {
   masteredVocabulary?: string[];
   /** Up to 3 open grammar mistakes for this learner/language — soft prompt bias. */
   openMistakes?: Array<{ grammarFocus: string; mistakeContext: string }>;
+  /** Curriculum lesson id — loads the reviewed lesson spec when one exists. */
+  lessonId?: string;
 }
