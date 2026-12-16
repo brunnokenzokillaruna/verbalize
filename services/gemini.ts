@@ -13,7 +13,7 @@ import {
 export type { GeminiTier } from '@/lib/geminiQuota';
 
 const MODEL_CHAINS: Record<GeminiTier, readonly string[]> = {
-  // Hooks, the grammar bridge and its verifier: prefer 3.8 quality for what the
+  // Hooks and the grammar bridge: prefer 3.8 quality for what the
   // learner studies; lite if overloaded or the soft daily budget runs out.
   critical: ['gemini-3.8-flash', 'gemini-3.5-flash-lite'],
   // Exercises and other bulk JSON: lite first — cheaper, faster JSON, fewer timeouts.
