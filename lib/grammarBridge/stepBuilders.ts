@@ -138,6 +138,7 @@ export function pushApplyBlocks(
   bridge: GrammarBridgeResult,
   language: SupportedLanguage,
   tag?: LessonTag,
+  tenseLabel?: string,
 ): void {
   const isVerb = tag === 'VERB';
 
@@ -154,10 +155,23 @@ export function pushApplyBlocks(
           type: 'conjugation',
           label: part.partLabel ? `Conjugação — ${part.partLabel}` : 'Conjugação',
           phase: 'aplicar',
-          data: part,
+          data: { ...part, tenseLabel },
         });
       },
     );
+
+    // "Prendre e boire": every verb the lesson names gets its table, not only the first.
+    bridge.verbSpotlight.extraConjugations?.forEach((extra, i) => {
+      const forms = normalizeConjugationPreview(extra.forms, language);
+      if (forms.length === 0) return;
+      drafts.push({
+        id: `conjugation-extra-${i}`,
+        type: 'conjugation',
+        label: `Conjugação — ${extra.infinitive}`,
+        phase: 'aplicar',
+        data: { infinitive: extra.infinitive, forms, tenseLabel },
+      });
+    });
 
     if (bridge.verbSpotlight.idiomaticExpressions?.length) {
       drafts.push({

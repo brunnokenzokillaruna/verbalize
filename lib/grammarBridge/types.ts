@@ -122,6 +122,8 @@ export interface ConjugationStep extends GrammarStepBase {
     infinitive: string;
     forms: Array<{ pronoun: string; form: string }>;
     partLabel?: string;
+    /** Tense shown in the label ("présent", "futur simple"…). */
+    tenseLabel?: string;
   };
 }
 

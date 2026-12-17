@@ -118,6 +118,15 @@ export const grammarBridgeSchema = z
         conjugationPreview: z
           .array(z.object({ pronoun: z.string(), form: z.string() }))
           .optional(),
+        alsoVerbs: z.array(z.string()).max(4).optional(),
+        extraConjugations: z
+          .array(
+            z.object({
+              infinitive: z.string(),
+              forms: z.array(z.object({ pronoun: z.string(), form: z.string() })),
+            }),
+          )
+          .optional(),
       })
       .optional(),
     retentionCheck: retentionCheckSchema.optional(),

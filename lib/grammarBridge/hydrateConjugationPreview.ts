@@ -35,13 +35,48 @@ export async function hydrateConjugationPreview(
   const preview = buildConjugationPreviewFromVerbDoc(verbDoc, tenseKey, language);
   if (preview.length === 0) return bridge;
 
+  const extraConjugations = await hydrateAlsoVerbs(
+    spotlight.alsoVerbs,
+    spotlight.infinitive,
+    mapped,
+    language,
+  );
+
   return {
     ...bridge,
     verbSpotlight: {
       ...spotlight,
       conjugationPreview: preview,
+      ...(extraConjugations.length ? { extraConjugations } : {}),
     },
   };
+}
+
+/** Tables for the other verbs a lesson names ("Prendre e boire"), from the same bank. */
+async function hydrateAlsoVerbs(
+  alsoVerbs: string[] | undefined,
+  mainInfinitive: string,
+  mapped: NonNullable<ReturnType<typeof mapPreviewTenseToVerbKey>>,
+  language: SupportedLanguage,
+): Promise<Array<{ infinitive: string; forms: Array<{ pronoun: string; form: string }> }>> {
+  const wanted = [...new Set((alsoVerbs ?? []).map((v) => v.trim()).filter(Boolean))]
+    .filter((v) => v.toLowerCase() !== mainInfinitive.trim().toLowerCase())
+    .slice(0, 3);
+  const tables = await Promise.all(
+    wanted.map(async (infinitive) => {
+      try {
+        const doc = await getVerbConjugation(infinitive, language);
+        if (!doc?.conjugations) return null;
+        const key = pickAvailableTense(doc.conjugations, mapped, { allowFallback: false });
+        if (!key) return null;
+        const forms = buildConjugationPreviewFromVerbDoc(doc, key, language);
+        return forms.length ? { infinitive, forms } : null;
+      } catch {
+        return null;
+      }
+    }),
+  );
+  return tables.filter((t): t is NonNullable<typeof t> => t !== null);
 }
 
 /**

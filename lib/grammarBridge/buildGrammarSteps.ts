@@ -15,6 +15,7 @@ import {
 import { enrichBridgeWithVandertramp } from '@/lib/pedagogy/vandertramp';
 import type { GrammarStep, StepDraft } from '@/lib/grammarBridge/types';
 import { formationAlsoTeachesUsage } from '@/lib/grammarBridge/bridgeKind';
+import { resolveConjugationPreviewTense } from '@/lib/grammarBridge/usagePedagogy';
 
 /**
  * Pedagogical journey v4:
@@ -71,7 +72,13 @@ export function buildGrammarSteps(
 
   pushDecisionStep(drafts, bridge);
   pushFormulaStep(drafts, bridge, tag);
-  pushApplyBlocks(drafts, bridge, language, tag);
+  pushApplyBlocks(
+    drafts,
+    bridge,
+    language,
+    tag,
+    grammarFocus ? resolveConjugationPreviewTense(grammarFocus, language) : undefined,
+  );
   pushCuidadoStep(drafts, bridge);
 
   const includeSynthesis = shouldIncludeSynthesis(bridge);

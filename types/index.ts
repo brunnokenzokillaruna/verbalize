@@ -429,6 +429,10 @@ export interface GrammarBridgeResult {
     frequencyNote?: string;      // ex: "3º verbo mais usado em francês", ≤12 palavras
     idiomaticExpressions?: Array<{ target: string; portuguese: string }>; // 1-2 expressões fixas
     conjugationPreview?: Array<{ pronoun: string; form: string }>; // 3-6 conjugações principais no presente
+    /** Outros verbos que o tema nomeia ("Prendre e boire"): cada um ganha a sua tabela. */
+    alsoVerbs?: string[];
+    /** Tabelas dos alsoVerbs, preenchidas pelo servidor a partir do banco de conjugações. */
+    extraConjugations?: Array<{ infinitive: string; forms: Array<{ pronoun: string; form: string }> }>;
   };
 
   // ── Campos legados (backward compat com lessons cacheadas no Firestore) ───
