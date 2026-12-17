@@ -3,7 +3,6 @@
  * gate and screens. No Gemini call.
  * Run: npx tsx test-formation-bridge.ts
  */
-import { readFileSync } from 'node:fs';
 import { resolveBridgeKind, isCachedBridgeCurrent } from './lib/grammarBridge/bridgeKind';
 import { buildFormationUserPrompt } from './lib/grammarBridge/prompts/formationPrompt';
 import { normalizeGrammarBridgeResult } from './lib/schemas/grammarBridge';
@@ -17,6 +16,7 @@ import { buildGrammarSteps } from './lib/grammarBridge/buildGrammarSteps';
 import { mergeFormationTable, sanitizeFormation } from './lib/grammarBridge/formation';
 import { resolveConjugationPreviewTense } from './lib/grammarBridge/usagePedagogy';
 import { FORMATION_BRIDGE_230, FORMATION_FOCUS_230 } from './test-fixtures/formationBridge230';
+import { buildGrammarBridgeExerciseBlock } from './lib/practiceExercises/promptBuilder';
 
 let failed = 0;
 function assert(condition: boolean, message: string) {
@@ -116,10 +116,13 @@ assert(steps.length <= 11, `formation journey is short (${steps.length} screens,
 const usage = steps.find((s) => s.type === 'formation-usage');
 assert(usage?.type === 'formation-usage' && usage.data.preview === true, 'usage screen is a preview in a formation-only lesson');
 
+// Practice after a formation bridge drills building the form.
+const exerciseBlock = buildGrammarBridgeExerciseBlock(normalized);
+assert(exerciseBlock.includes('BUILD the conditionnel présent') && exerciseBlock.includes('je pourrais'), 'practice exercises get the recipe, look-alike and irregulars');
+
 // Older cached bridge without the block → regenerate.
 assert(!isCachedBridgeCurrent({}, { tag: 'VERB', grammarFocus: FORMATION_FOCUS_230 }), 'cached pre-template bridge of 230 is regenerated');
 assert(isCachedBridgeCurrent({}, { tag: 'GRAM', grammarFocus: 'Pronomes relativos qui e que' }), 'other cached bridges stay');
-void readFileSync;
 
 if (failed) {
   console.error(`\n${failed} check(s) failed`);
