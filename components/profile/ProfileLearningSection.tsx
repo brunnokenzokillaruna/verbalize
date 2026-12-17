@@ -1,12 +1,10 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Check, ChevronDown, ChevronUp } from 'lucide-react';
 import { Input } from '@/components/ui/Input';
-import { LanguageFlag } from '@/components/LanguageFlag';
 import { SectionLabel } from '@/components/profile/SectionLabel';
 import { PROFESSIONS, GOALS, INTERESTS } from '@/components/profile/constants';
-import type { SupportedLanguage } from '@/types';
 import type { ImmersionMode } from '@/lib/immersion';
 
 function SelectPill({
@@ -35,19 +33,21 @@ function SelectPill({
   );
 }
 
+function FieldHint({ children }: { children: ReactNode }) {
+  return <p className="text-xs text-text-muted mt-1 leading-snug">{children}</p>;
+}
+
 type ProfileLearningSectionProps = {
   name: string;
   professionPill: string;
   customProfession: string;
   goal: string;
   interests: string[];
-  language: SupportedLanguage;
   onNameChange: (value: string) => void;
   onProfessionPillChange: (value: string) => void;
   onCustomProfessionChange: (value: string) => void;
   onGoalChange: (value: string) => void;
   onToggleInterest: (label: string) => void;
-  onLanguageChange: (lang: SupportedLanguage) => void;
   immersionMode: ImmersionMode;
   onImmersionModeChange: (mode: ImmersionMode) => void;
 };
@@ -58,13 +58,11 @@ export function ProfileLearningSection({
   customProfession,
   goal,
   interests,
-  language,
   onNameChange,
   onProfessionPillChange,
   onCustomProfessionChange,
   onGoalChange,
   onToggleInterest,
-  onLanguageChange,
   immersionMode,
   onImmersionModeChange,
 }: ProfileLearningSectionProps) {
@@ -76,7 +74,10 @@ export function ProfileLearningSection({
     <div className="flex flex-col gap-5 animate-slide-up-spring">
       {/* Identity */}
       <div className="rounded-2xl border border-border bg-surface p-5 flex flex-col gap-4">
-        <SectionLabel>Identidade</SectionLabel>
+        <div>
+          <SectionLabel>Identidade</SectionLabel>
+          <FieldHint>Aparece na página de identificação do seu passaporte.</FieldHint>
+        </div>
         <Input
           label="Nome"
           type="text"
@@ -100,6 +101,7 @@ export function ProfileLearningSection({
                 ? customProfession || 'Defina sua profissão'
                 : professionPill || 'Selecione uma opção'}
             </p>
+            <FieldHint>As cenas das lições podem trazer detalhes do seu trabalho.</FieldHint>
           </div>
           {showProfessions ? (
             <ChevronUp size={18} className="text-text-muted shrink-0" />
@@ -147,6 +149,7 @@ export function ProfileLearningSection({
             <p className="text-sm font-semibold text-text-primary mt-1 truncate">
               {goal || 'O que você quer alcançar?'}
             </p>
+            <FieldHint>Também guia pequenos detalhes das cenas, como uma viagem ou uma reunião.</FieldHint>
           </div>
           {showGoals ? (
             <ChevronUp size={18} className="text-text-muted shrink-0" />
@@ -190,6 +193,7 @@ export function ProfileLearningSection({
                 {interests.join(' · ')}
               </p>
             )}
+            <FieldHint>Os personagens das lições podem citar esses assuntos.</FieldHint>
           </div>
           {showInterests ? (
             <ChevronUp size={18} className="text-text-muted shrink-0" />
@@ -234,49 +238,6 @@ export function ProfileLearningSection({
             })}
           </div>
         )}
-      </div>
-
-      {/* Language */}
-      <div className="rounded-2xl border border-border bg-surface p-5 flex flex-col gap-3">
-        <SectionLabel>Idioma em aprendizado</SectionLabel>
-        <p className="text-xs text-text-muted -mt-2">
-          Lições, vocabulário e revisões seguem este idioma.
-        </p>
-        <div className="flex flex-col sm:flex-row gap-3">
-          {([
-            { lang: 'fr' as const, title: 'Francês', sub: 'Français' },
-            { lang: 'en' as const, title: 'Inglês', sub: 'English' },
-          ]).map(({ lang, title, sub }) => {
-            const selected = language === lang;
-            return (
-              <button
-                key={lang}
-                type="button"
-                onClick={() => onLanguageChange(lang)}
-                className="flex flex-1 items-center gap-3 rounded-xl p-4 text-left transition-all active:scale-[0.98] cursor-pointer border-2"
-                style={{
-                  backgroundColor: selected ? 'var(--color-primary-light)' : 'var(--color-bg)',
-                  borderColor: selected ? 'var(--color-primary)' : 'var(--color-border)',
-                  boxShadow: selected ? '0 2px 0 var(--color-primary-dark)' : 'none',
-                }}
-              >
-                <LanguageFlag language={lang} size="xl" />
-                <div className="flex-1 min-w-0">
-                  <p className="font-bold text-sm text-text-primary">{title}</p>
-                  <p className="text-xs text-text-muted">{sub}</p>
-                </div>
-                {selected && (
-                  <span
-                    className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full"
-                    style={{ backgroundColor: 'var(--color-primary)' }}
-                  >
-                    <Check size={12} color="white" strokeWidth={3} />
-                  </span>
-                )}
-              </button>
-            );
-          })}
-        </div>
       </div>
 
       <div className="rounded-2xl border border-border bg-surface p-5 flex flex-col gap-3">

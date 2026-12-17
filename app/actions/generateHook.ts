@@ -3,6 +3,7 @@
 import { callGeminiJSON } from '@/services/gemini';
 import { validateDialogueCoherence } from '@/lib/validateDialogueCoherence';
 import {
+  buildLearnerProfileLine,
   buildMinimalHookPrompt,
   DIALOGUE_LINE_RANGES,
   spokenDialogueGuidance,
@@ -327,6 +328,7 @@ export async function generateHook(params: GenerateHookParams): Promise<HookResu
     arcSummary,
     lastScenarioSummary,
     lessonId,
+    learnerProfile,
   } = params;
   const { nameA, nameB } = pickNames(language, tag, arcCharacters);
 
@@ -457,6 +459,7 @@ ${NATURAL_PT_BR_RULE}`;
 Context:
 - ${themeContext}
 - Pedagogical Focus: ${grammarFocus}
+${buildLearnerProfileLine(learnerProfile, interests)}
 ${tagInstruction}
 ${buildSpecHookBlock(getLessonSpec(lessonId))}
 

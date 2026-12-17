@@ -1,26 +1,34 @@
 'use client';
 
-import { useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { Check, Loader2 } from 'lucide-react';
+import { AlertCircle, Check, Loader2 } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
 import { updateUser } from '@/services/firestore';
 import { logOut } from '@/services/auth';
 import { ImageCacheManager } from '@/components/admin/ImageCacheManager';
-import type { SupportedLanguage } from '@/types';
+import { LanguageSwitcherSheet } from '@/components/dashboard/LanguageSwitcherSheet';
+import type { SupportedLanguage, UserDocument } from '@/types';
 import type { ImmersionMode } from '@/lib/immersion';
 
 import { ADMIN_EMAIL, PROFESSIONS } from '@/components/profile/constants';
 import { ProfileHeader } from '@/components/profile/ProfileHeader';
 import { PassportDesk, PassportSheet } from '@/components/ui/PassportDesk';
 import { ProfileTabNav, type ProfileTab } from '@/components/profile/ProfileTabNav';
-import { ProfileHero } from '@/components/profile/ProfileHero';
+import { ProfileIdentityPage } from '@/components/profile/ProfileIdentityPage';
+import { ProductionStats } from '@/components/profile/ProductionStats';
 import { ProfileLearningSection } from '@/components/profile/ProfileLearningSection';
 import { ProfileAccountSection } from '@/components/profile/ProfileAccountSection';
-import { ProfilePreferencesSection } from '@/components/profile/ProfilePreferencesSection';
 import { MistakesSection } from '@/components/profile/MistakesSection';
 import { DeleteAccountSheet } from '@/components/profile/DeleteAccountSheet';
 import { SectionLabel } from '@/components/profile/SectionLabel';
+
+type SaveStatus = 'idle' | 'saving' | 'saved' | 'error';
+
+/** Typing pauses this long before a field is saved. */
+const AUTOSAVE_DELAY_MS = 700;
+
+const STANDARD_PROFESSIONS = PROFESSIONS.slice(0, -1);
 
 export default function ProfilePage() {
   const router = useRouter();
@@ -29,7 +37,6 @@ export default function ProfilePage() {
   const [activeTab, setActiveTab] = useState<ProfileTab>('overview');
   const [name, setName] = useState(profile?.name ?? '');
 
-  const STANDARD_PROFESSIONS = PROFESSIONS.slice(0, -1);
   const initialProfessionPill = STANDARD_PROFESSIONS.includes(profile?.profession ?? '')
     ? (profile?.profession ?? '')
     : profile?.profession
@@ -43,28 +50,92 @@ export default function ProfilePage() {
 
   const [goal, setGoal] = useState(profile?.languageGoals ?? '');
   const [interests, setInterests] = useState<string[]>(profile?.interests ?? []);
-  const [language, setLanguage] = useState<SupportedLanguage>(
-    profile?.currentTargetLanguage ?? 'fr',
-  );
   const [immersionMode, setImmersionMode] = useState<ImmersionMode>(
     profile?.immersionMode ?? 'auto',
   );
 
-  const [saving, setSaving] = useState(false);
-  const [saveSuccess, setSaveSuccess] = useState(false);
+  const [saveStatus, setSaveStatus] = useState<SaveStatus>('idle');
+  /** Edits whose last save failed: not retried on their own, only by "Tentar de novo" or a new edit. */
+  const [failedKey, setFailedKey] = useState<string | null>(null);
   const [showDeleteSheet, setShowDeleteSheet] = useState(false);
+  const [showLangSheet, setShowLangSheet] = useState(false);
+  const [switchingLang, setSwitchingLang] = useState(false);
+  const [pendingLanguage, setPendingLanguage] = useState<SupportedLanguage | null>(null);
   const [mistakeCount, setMistakeCount] = useState(0);
 
-  if (!profile || !user) return null;
+  // Fields edited on this page that differ from the stored profile.
+  const pendingUpdates: Partial<UserDocument> = {};
+  if (profile) {
+    const trimmedName = name.trim();
+    if (trimmedName && trimmedName !== profile.name) pendingUpdates.name = trimmedName;
+    // "Outro" with an empty box is still being typed: keep the stored value.
+    if (profession && profession !== profile.profession) pendingUpdates.profession = profession;
+    if (goal !== profile.languageGoals) pendingUpdates.languageGoals = goal;
+    if (immersionMode !== (profile.immersionMode ?? 'auto')) pendingUpdates.immersionMode = immersionMode;
+    if (
+      JSON.stringify([...interests].sort()) !==
+      JSON.stringify([...(profile.interests ?? [])].sort())
+    ) {
+      pendingUpdates.interests = interests;
+    }
+  }
+  const pendingKey = JSON.stringify(pendingUpdates);
 
-  const isDirty =
-    name.trim() !== profile.name ||
-    profession !== profile.profession ||
-    goal !== profile.languageGoals ||
-    language !== profile.currentTargetLanguage ||
-    immersionMode !== (profile.immersionMode ?? 'auto') ||
-    JSON.stringify([...interests].sort()) !==
-      JSON.stringify([...(profile.interests ?? [])].sort());
+  const savingRef = useRef(false);
+  const savedTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const saveNow = useCallback(
+    async (updates: Partial<UserDocument>) => {
+      if (!user || !profile || savingRef.current) return;
+      savingRef.current = true;
+      setSaveStatus('saving');
+      try {
+        await updateUser(user.uid, updates);
+        setProfile({ ...useAuthStore.getState().profile!, ...updates });
+        setFailedKey(null);
+        setSaveStatus('saved');
+        if (savedTimerRef.current) clearTimeout(savedTimerRef.current);
+        savedTimerRef.current = setTimeout(() => setSaveStatus('idle'), 2200);
+      } catch (err) {
+        console.error('[Profile] Error saving:', err);
+        setFailedKey(JSON.stringify(updates));
+        setSaveStatus('error');
+      } finally {
+        savingRef.current = false;
+      }
+    },
+    [user, profile, setProfile],
+  );
+
+  // Autosave: once edits settle, write whatever still differs from the profile.
+  // A save updates the profile, which re-runs this effect and picks up any edit
+  // made while the previous save was in flight.
+  useEffect(() => {
+    if (pendingKey === '{}' || saveStatus === 'saving' || pendingKey === failedKey) return;
+    const timer = setTimeout(() => {
+      void saveNow(JSON.parse(pendingKey) as Partial<UserDocument>);
+    }, AUTOSAVE_DELAY_MS);
+    return () => clearTimeout(timer);
+  }, [pendingKey, saveStatus, failedKey, saveNow]);
+
+  useEffect(
+    () => () => {
+      if (savedTimerRef.current) clearTimeout(savedTimerRef.current);
+    },
+    [],
+  );
+
+  // Leaving with an unsaved edit (inside the autosave pause): warn like any form.
+  useEffect(() => {
+    if (pendingKey === '{}') return;
+    const onBeforeUnload = (e: BeforeUnloadEvent) => {
+      e.preventDefault();
+    };
+    window.addEventListener('beforeunload', onBeforeUnload);
+    return () => window.removeEventListener('beforeunload', onBeforeUnload);
+  }, [pendingKey]);
+
+  if (!profile || !user) return null;
 
   function toggleInterest(label: string) {
     setInterests((prev) =>
@@ -72,25 +143,19 @@ export default function ProfilePage() {
     );
   }
 
-  async function handleSave() {
-    if (!user || !profile || !isDirty || saving) return;
-    setSaving(true);
-    setSaveSuccess(false);
+  async function handleSwitchLanguage(lang: SupportedLanguage) {
+    if (!user || !profile || lang === profile.currentTargetLanguage || switchingLang) return;
+    setSwitchingLang(true);
+    setPendingLanguage(lang);
     try {
-      const updates = {
-        name: name.trim(),
-        profession,
-        languageGoals: goal,
-        interests,
-        currentTargetLanguage: language,
-        immersionMode,
-      };
-      await updateUser(user.uid, updates);
-      setProfile({ ...profile, ...updates });
-      setSaveSuccess(true);
-      setTimeout(() => setSaveSuccess(false), 2500);
+      await updateUser(user.uid, { currentTargetLanguage: lang });
+      setProfile({ ...useAuthStore.getState().profile!, currentTargetLanguage: lang });
+      setShowLangSheet(false);
+    } catch (err) {
+      console.error('[Profile] Error switching language:', err);
     } finally {
-      setSaving(false);
+      setSwitchingLang(false);
+      setPendingLanguage(null);
     }
   }
 
@@ -100,111 +165,82 @@ export default function ProfilePage() {
     router.replace('/');
   }
 
+  const language = profile.currentTargetLanguage as SupportedLanguage;
+
   return (
-    <PassportDesk language={profile.currentTargetLanguage} className="pb-[calc(7.5rem+env(safe-area-inset-bottom,0px))] md:pb-20 animate-fade-in">
+    <PassportDesk language={language} className="pb-[calc(7.5rem+env(safe-area-inset-bottom,0px))] md:pb-20 animate-fade-in">
       <ProfileHeader language={language} />
 
       <main className="px-2.5 sm:px-5">
         <PassportSheet className="px-0 sm:px-0" innerClassName="px-4 py-5 sm:px-6 sm:py-6 flex flex-col gap-5">
-        <ProfileTabNav
-          activeTab={activeTab}
-          mistakeCount={mistakeCount}
-          onTabChange={setActiveTab}
-        />
-
-        {activeTab === 'overview' && (
-          <div className="flex flex-col gap-5">
-            <ProfileHero
-              profile={{
-                ...profile,
-                languageGoals: goal || profile.languageGoals,
-                interests,
-                currentTargetLanguage: language,
-              }}
-              mistakeCount={mistakeCount}
-            />
-            <MistakesSection uid={user.uid} onCountChange={setMistakeCount} />
-          </div>
-        )}
-
-        {activeTab === 'learning' && (
-          <ProfileLearningSection
-            name={name}
-            professionPill={professionPill}
-            customProfession={customProfession}
-            goal={goal}
-            interests={interests}
-            language={language}
-            onNameChange={setName}
-            onProfessionPillChange={setProfessionPill}
-            onCustomProfessionChange={setCustomProfession}
-            onGoalChange={setGoal}
-            onToggleInterest={toggleInterest}
-            onLanguageChange={setLanguage}
-            immersionMode={immersionMode}
-            onImmersionModeChange={setImmersionMode}
+          <ProfileTabNav
+            activeTab={activeTab}
+            mistakeCount={mistakeCount}
+            onTabChange={setActiveTab}
           />
-        )}
 
-        {activeTab === 'account' && (
-          <div className="flex flex-col gap-5">
-            <ProfilePreferencesSection />
-            <ProfileAccountSection
-              onLogout={handleLogout}
-              onDelete={() => setShowDeleteSheet(true)}
-            />
-            {profile.email === ADMIN_EMAIL && (
-              <section className="rounded-2xl border border-border bg-surface p-5 flex flex-col gap-3">
-              <SectionLabel>Admin · revisar imagens</SectionLabel>
-              <p className="text-sm text-text-muted">
-                Percorra cada foto do vocabulário. Boa fica disponível para os alunos. Não combina tira a foto do ar e abre outras opções.
-              </p>
-              <ImageCacheManager />
-            </section>
-            )}
-          </div>
-        )}
+          {activeTab === 'overview' && (
+            <div className="flex flex-col gap-5">
+              <ProfileIdentityPage profile={profile} onOpenLanguageSheet={() => setShowLangSheet(true)} />
+              <MistakesSection uid={user.uid} language={language} onCountChange={setMistakeCount} />
+              <ProductionStats profile={profile} />
+            </div>
+          )}
+
+          {activeTab === 'learning' && (
+            <div className="flex flex-col gap-3">
+              <SaveIndicator
+                status={pendingKey === failedKey ? 'error' : saveStatus === 'error' ? 'idle' : saveStatus}
+                pending={pendingKey !== '{}'}
+                onRetry={() => saveNow(pendingUpdates)}
+              />
+              <ProfileLearningSection
+                name={name}
+                professionPill={professionPill}
+                customProfession={customProfession}
+                goal={goal}
+                interests={interests}
+                onNameChange={setName}
+                onProfessionPillChange={setProfessionPill}
+                onCustomProfessionChange={setCustomProfession}
+                onGoalChange={setGoal}
+                onToggleInterest={toggleInterest}
+                immersionMode={immersionMode}
+                onImmersionModeChange={setImmersionMode}
+              />
+            </div>
+          )}
+
+          {activeTab === 'account' && (
+            <div className="flex flex-col gap-5">
+              <ProfileAccountSection
+                email={profile.email}
+                onLogout={handleLogout}
+                onDelete={() => setShowDeleteSheet(true)}
+              />
+              {profile.email === ADMIN_EMAIL && (
+                <section className="rounded-2xl border border-border bg-surface p-5 flex flex-col gap-3">
+                  <SectionLabel>Admin · revisar imagens</SectionLabel>
+                  <p className="text-sm text-text-muted">
+                    Percorra cada foto do vocabulário. Boa fica disponível para os alunos. Não combina tira a foto do ar e abre outras opções.
+                  </p>
+                  <ImageCacheManager />
+                </section>
+              )}
+            </div>
+          )}
         </PassportSheet>
       </main>
 
-      {activeTab === 'learning' && (
-        <div
-          className="fixed bottom-[calc(4.625rem+env(safe-area-inset-bottom,0px))] md:bottom-0 left-0 md:left-60 right-0 z-20 px-5 pb-3 pt-2 md:border-t border-border transition-all duration-300"
-          style={{
-            backgroundColor: 'var(--color-bg)',
-            opacity: isDirty || saving || saveSuccess ? 1 : 0,
-            pointerEvents: isDirty || saving || saveSuccess ? 'auto' : 'none',
-            transform: isDirty || saving || saveSuccess ? 'translateY(0)' : 'translateY(100%)',
-          }}
-        >
-          <div className="max-w-lg md:max-w-2xl mx-auto">
-            <button
-              type="button"
-              disabled={!isDirty || saving}
-              onClick={handleSave}
-              className="cta-shimmer relative w-full overflow-hidden rounded-2xl py-3.5 text-sm font-bold transition-all duration-150 active:scale-[0.98] disabled:cursor-not-allowed cursor-pointer active:translate-y-[2px] text-white"
-              style={{
-                background: isDirty ? 'var(--color-primary)' : 'var(--color-surface-raised)',
-                color: isDirty ? '#fff' : 'var(--color-text-muted)',
-                boxShadow: isDirty ? '0 3px 0 var(--color-primary-dark)' : 'none',
-              }}
-            >
-              {saving ? (
-                <span className="flex items-center justify-center gap-2">
-                  <Loader2 size={16} className="animate-spin" />
-                  Salvando…
-                </span>
-              ) : saveSuccess ? (
-                <span className="flex items-center justify-center gap-2 animate-scale-in">
-                  <Check size={16} strokeWidth={3} />
-                  Salvo com sucesso
-                </span>
-              ) : (
-                'Salvar alterações'
-              )}
-            </button>
-          </div>
-        </div>
+      {showLangSheet && (
+        <LanguageSwitcherSheet
+          currentTargetLanguage={language}
+          lessonProgress={profile.lessonProgress}
+          switchingLang={switchingLang}
+          pendingLanguage={pendingLanguage}
+          onSwitchLanguage={handleSwitchLanguage}
+          onClose={() => setShowLangSheet(false)}
+        />
       )}
 
       {showDeleteSheet && (
@@ -215,5 +251,49 @@ export default function ProfilePage() {
         />
       )}
     </PassportDesk>
+  );
+}
+
+function SaveIndicator({
+  status,
+  pending,
+  onRetry,
+}: {
+  status: SaveStatus;
+  pending: boolean;
+  onRetry: () => void;
+}) {
+  let content;
+  if (status === 'error') {
+    content = (
+      <span className="inline-flex items-center gap-1.5 text-error">
+        <AlertCircle size={13} />
+        Não foi possível salvar.
+        <button type="button" onClick={onRetry} className="underline font-bold cursor-pointer">
+          Tentar de novo
+        </button>
+      </span>
+    );
+  } else if (status === 'saving' || pending) {
+    content = (
+      <span className="inline-flex items-center gap-1.5 text-text-muted">
+        <Loader2 size={13} className="animate-spin" />
+        Salvando…
+      </span>
+    );
+  } else if (status === 'saved') {
+    content = (
+      <span className="inline-flex items-center gap-1.5 text-success animate-scale-in">
+        <Check size={13} strokeWidth={3} />
+        Salvo
+      </span>
+    );
+  } else {
+    content = <span className="text-text-muted">As alterações são salvas automaticamente.</span>;
+  }
+  return (
+    <p className="min-h-5 text-xs font-semibold" role="status" aria-live="polite">
+      {content}
+    </p>
   );
 }

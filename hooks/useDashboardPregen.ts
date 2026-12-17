@@ -90,6 +90,7 @@ export function useDashboardPregen(
             profile.interests ?? [],
             knownVocabulary,
             masteredVocabulary,
+            { profession: profile.profession, goal: profile.languageGoals },
           );
           if (ok) {
             devLog(`[Dashboard Pregen] ✅ Active lesson ${lessonId} pregeneration complete.`);
