@@ -1,37 +1,29 @@
 'use client';
 
+import { SectionHeading } from '@/components/ui/SectionHeading';
 import type { RoleplayScenario } from '@/features/roleplay-chat/types';
 
-/** Compact mission strip for the selected scene — sits under the picker, not as another heavy card. */
+/** The chosen scene's mission: what to achieve, then the steps as a short numbered list. */
 export function ScenarioBrief({ scenario }: { scenario: RoleplayScenario }) {
   return (
-    <div className="px-0.5">
-      <p className="text-[11px] font-bold uppercase tracking-wide text-text-muted">
-        Sua missão
-      </p>
-      <p className="mt-1 text-sm font-semibold text-text-primary leading-snug">
-        {scenario.objectivePt}
-      </p>
-
+    <section aria-labelledby="mission-heading" className="flex flex-col gap-3">
+      <SectionHeading id="mission-heading" title="Sua missão" description={scenario.objectivePt} />
       {scenario.goalsPt.length > 0 && (
-        <ul className="mt-2.5 flex flex-wrap gap-1.5">
+        <ol className="flex flex-col gap-1.5">
           {scenario.goalsPt.map((goal, index) => (
-            <li
-              key={goal}
-              className="rounded-lg px-2 py-1 text-[11px] leading-snug text-text-secondary"
-              style={{
-                backgroundColor: 'var(--color-surface)',
-                border: '1px solid var(--color-border)',
-              }}
-            >
-              <span className="font-bold" style={{ color: 'var(--color-primary)' }}>
-                {index + 1}.
-              </span>{' '}
+            <li key={goal} className="flex items-start gap-2.5 text-[15px] leading-snug text-text-primary">
+              <span
+                className="mt-px flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[12px] font-bold tabular-nums"
+                style={{ backgroundColor: 'var(--color-primary-light)', color: 'var(--color-primary)' }}
+                aria-hidden
+              >
+                {index + 1}
+              </span>
               {goal}
             </li>
           ))}
-        </ul>
+        </ol>
       )}
-    </div>
+    </section>
   );
 }

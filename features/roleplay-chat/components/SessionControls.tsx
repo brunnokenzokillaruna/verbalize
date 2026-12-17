@@ -28,7 +28,7 @@ export function SessionControls({
       className="sticky z-20 flex items-center justify-center gap-4 px-4 py-4 bottom-[calc(4.625rem+env(safe-area-inset-bottom,0px))] md:bottom-0"
       style={{
         borderTop: '2px solid var(--color-border)',
-        backgroundColor: 'var(--color-bg)',
+        backgroundColor: 'var(--vz-paper-2)',
       }}
     >
       <button
@@ -38,8 +38,10 @@ export function SessionControls({
         aria-label={micEnabled ? 'Desativar microfone' : 'Ativar microfone'}
         className="flex h-14 w-14 items-center justify-center rounded-full transition-transform active:scale-95 disabled:opacity-40 cursor-pointer"
         style={{
-          backgroundColor: micEnabled ? 'var(--color-primary)' : 'var(--color-surface-raised)',
-          color: micEnabled ? '#fff' : 'var(--color-text-secondary)',
+          background: micEnabled
+            ? 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)'
+            : 'var(--color-surface-raised)',
+          color: micEnabled ? '#F3E7C3' : 'var(--color-text-secondary)',
           border: '1.5px solid var(--color-border)',
           boxShadow: '0 3px 0 var(--color-border)',
         }}
@@ -49,12 +51,12 @@ export function SessionControls({
 
       <div className="min-w-[7rem] text-center">
         {status === 'connecting' && (
-          <p className="flex items-center justify-center gap-1.5 text-xs font-semibold text-text-muted">
+          <p className="flex items-center justify-center gap-1.5 text-[15px] font-semibold text-text-muted">
             <Loader2 size={14} className="animate-spin" /> Conectando…
           </p>
         )}
         {live && (
-          <p className="text-xs font-semibold text-text-secondary">
+          <p className="text-[15px] font-semibold text-text-primary">
             {isAssistantSpeaking
               ? 'Falando…'
               : micEnabled
@@ -63,7 +65,7 @@ export function SessionControls({
           </p>
         )}
         {(status === 'ended' || status === 'error') && (
-          <p className="text-xs font-semibold text-text-muted">Sessão encerrada</p>
+          <p className="text-[15px] font-semibold text-text-muted">Conversa encerrada</p>
         )}
       </div>
 

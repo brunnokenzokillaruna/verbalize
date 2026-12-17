@@ -18,40 +18,43 @@ export function ThemeSceneCard({
       type="button"
       aria-pressed={active}
       onClick={onSelect}
-      className="relative w-full rounded-2xl px-3.5 py-3 text-left transition-all active:scale-[0.99] cursor-pointer"
+      className="relative w-full rounded-2xl p-4 text-left transition-colors active:translate-y-px cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
       style={{
         backgroundColor: active ? 'var(--color-primary-light)' : 'var(--color-surface)',
-        border: active ? '2px solid var(--color-primary)' : '1.5px solid var(--color-border)',
-        boxShadow: active ? 'none' : '0 2px 0 var(--color-border)',
+        border: active ? '2px solid var(--color-primary)' : '1px solid var(--color-border)',
+        padding: active ? 'calc(1rem - 1px)' : undefined,
       }}
     >
-      <div className="flex items-start gap-2.5">
+      <div className="flex items-start gap-3">
         <span
-          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg"
-          style={{ backgroundColor: 'var(--color-primary-light)', color: 'var(--color-primary)' }}
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full"
+          style={{
+            color: '#F3E7C3',
+            background: 'linear-gradient(160deg, var(--vz-cover) 0%, var(--vz-cover-deep) 100%)',
+          }}
+          aria-hidden
         >
-          <BookOpen size={16} />
+          <BookOpen size={18} />
         </span>
         <span className="min-w-0 flex-1">
-          <span className="block text-[10px] font-bold uppercase tracking-wide text-text-muted">
-            Pratique o que você está estudando
+          <span className="block text-[13px] font-semibold" style={{ color: 'var(--color-verb)' }}>
+            Do seu tema atual
           </span>
-          <span className="mt-0.5 block text-sm font-bold text-text-primary leading-snug">
+          <span className="mt-0.5 block font-display text-[19px] font-bold leading-tight text-text-primary">
             {scenario.titlePt}
           </span>
-          <span className="mt-0.5 block text-xs text-text-secondary leading-snug">
-            {scenario.descriptionPt}
-          </span>
-          <span className="mt-1.5 block text-[10px] font-semibold uppercase tracking-wide text-text-muted">
-            Com {scenario.characterName} · só com o que você já estudou
+          <span className="mt-1 block text-sm leading-snug text-text-secondary">{scenario.descriptionPt}</span>
+          <span className="mt-2 block text-[13px] text-text-muted">
+            Com {scenario.characterName}, só com o que você já estudou.
           </span>
         </span>
         {active && (
           <span
-            className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full"
-            style={{ backgroundColor: 'var(--color-primary)', color: '#fff' }}
+            className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full"
+            style={{ backgroundColor: 'var(--color-primary)', color: '#F3E7C3' }}
+            aria-hidden
           >
-            <Check size={13} />
+            <Check size={14} />
           </span>
         )}
       </div>

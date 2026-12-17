@@ -80,12 +80,12 @@ export function RoleplayDebrief({
         </button>
 
         <div className="pr-12">
-          <p className="text-[10px] font-bold uppercase tracking-widest text-text-muted">
+          <p className="text-[13px] font-semibold text-text-muted">
             Sessão concluída
           </p>
           <h2
             id="roleplay-summary-title"
-            className="mt-1 font-display text-xl font-bold text-text-primary"
+            className="mt-0.5 font-display text-[22px] font-bold leading-tight text-text-primary"
           >
             Resumo da conversa
           </h2>
@@ -140,10 +140,10 @@ export function RoleplayDebrief({
                 border: '1px solid var(--color-border)',
               }}
             >
-              <p className="text-[10px] font-bold uppercase tracking-wide text-text-muted">
+              <p className="text-[13px] font-semibold text-text-muted">
                 O que funcionou
               </p>
-              <p className="mt-1 text-sm text-text-primary leading-snug">
+              <p className="mt-1 text-[15px] text-text-primary leading-snug">
                 {debrief.whatWorkedPt}
               </p>
             </li>
@@ -154,10 +154,10 @@ export function RoleplayDebrief({
                 border: '1px solid var(--color-border)',
               }}
             >
-              <p className="text-[10px] font-bold uppercase tracking-wide text-text-muted">
+              <p className="text-[13px] font-semibold text-text-muted">
                 Para melhorar
               </p>
-              <p className="mt-1 text-sm text-text-primary leading-snug">
+              <p className="mt-1 text-[15px] text-text-primary leading-snug">
                 {debrief.recurringIssuePt}
               </p>
               {debrief.reviewLesson ? (
@@ -185,7 +185,7 @@ export function RoleplayDebrief({
                   border: '1px solid var(--color-border)',
                 }}
               >
-                <p className="text-[10px] font-bold uppercase tracking-wide text-text-muted">
+                <p className="text-[13px] font-semibold text-text-muted">
                   Frase para repetir
                 </p>
                 <p className="mt-1 text-sm font-bold text-text-primary leading-snug">

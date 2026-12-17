@@ -11,7 +11,7 @@ export function GrammarHint({
 }) {
   if (loading) {
     return (
-      <p className="mt-1.5 text-[11px] text-text-muted animate-pulse">
+      <p className="mt-1.5 text-[13px] text-text-muted animate-pulse">
         Analisando gramática…
       </p>
     );
@@ -21,7 +21,7 @@ export function GrammarHint({
 
   return (
     <div
-      className="mt-2 rounded-xl px-2.5 py-2 text-left"
+      className="mt-2 rounded-xl px-3 py-2.5 text-left"
       style={{
         backgroundColor: grammar.hasIssues
           ? 'color-mix(in srgb, var(--color-warning, #eab308) 12%, transparent)'
@@ -34,7 +34,7 @@ export function GrammarHint({
           {grammar.issueTags.map((tag) => (
             <span
               key={tag}
-              className="rounded-md px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide"
+              className="rounded-md px-1.5 py-0.5 text-[12px] font-semibold"
               style={{
                 color: 'var(--color-text-secondary)',
                 backgroundColor: 'var(--color-surface-raised)',
@@ -46,12 +46,12 @@ export function GrammarHint({
         </div>
       )}
       {grammar.hasIssues && grammar.correctedSentence && (
-        <p className="text-xs font-semibold text-text-primary leading-snug">
+        <p className="text-sm font-semibold text-text-primary leading-snug">
           <span className="text-text-muted font-medium">Melhor: </span>
           <span style={{ color: 'var(--color-primary)' }}>{grammar.correctedSentence}</span>
         </p>
       )}
-      <p className="mt-0.5 text-[11px] text-text-secondary leading-snug">{grammar.feedbackPt}</p>
+      <p className="mt-1 text-[13px] text-text-secondary leading-snug">{grammar.feedbackPt}</p>
     </div>
   );
 }
