@@ -4,7 +4,7 @@ import type { ReactNode } from 'react';
 import { ChevronRight, LogOut, Mail, Moon, Sun, Trash2, Volume2, VolumeX } from 'lucide-react';
 import { useTheme } from '@/components/ThemeProvider';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
-import { SectionHeading } from '@/components/profile/SectionHeading';
+import { SectionHeading } from '@/components/ui/SectionHeading';
 
 function PreferenceSwitch({
   icon,

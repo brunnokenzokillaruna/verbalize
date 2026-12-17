@@ -4,7 +4,7 @@ import {
   getCumulativeProductionBreakdown,
   getWeeklyProductionBreakdown,
 } from '@/lib/productionStatsHelpers';
-import { SectionHeading } from '@/components/profile/SectionHeading';
+import { SectionHeading } from '@/components/ui/SectionHeading';
 import type { UserDocument } from '@/types';
 
 type Row = {

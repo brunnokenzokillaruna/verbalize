@@ -7,7 +7,7 @@ import { getUserMistakes } from '@/services/firestore';
 import { LanguageFlag } from '@/components/LanguageFlag';
 import { MistakeListSheet } from '@/components/mistakes/MistakeListSheet';
 import { MISTAKE_THEME } from '@/components/mistakes/mistakeTheme';
-import { SectionHeading } from '@/components/profile/SectionHeading';
+import { SectionHeading } from '@/components/ui/SectionHeading';
 import type { LessonMistakeDocument, SupportedLanguage } from '@/types';
 
 const LANGUAGE_NAMES: Record<SupportedLanguage, string> = { fr: 'Francês', en: 'Inglês' };
