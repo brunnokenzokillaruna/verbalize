@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect } from 'react';
-import { Check, Circle, Flame, Loader2, X } from 'lucide-react';
+import Link from 'next/link';
+import { BookOpen, Check, ChevronRight, Circle, Flame, Loader2, X } from 'lucide-react';
 import type { RoleplayDebriefResult } from '@/features/roleplay-chat/types';
 
 export function RoleplayDebrief({
@@ -159,6 +160,22 @@ export function RoleplayDebrief({
               <p className="mt-1 text-sm text-text-primary leading-snug">
                 {debrief.recurringIssuePt}
               </p>
+              {debrief.reviewLesson ? (
+                <Link
+                  href={`/lesson?id=${encodeURIComponent(debrief.reviewLesson.id)}`}
+                  className="mt-2.5 flex items-center gap-2 rounded-xl px-3 py-2 text-xs font-bold"
+                  style={{
+                    backgroundColor: 'var(--color-primary-light)',
+                    color: 'var(--color-primary)',
+                  }}
+                >
+                  <BookOpen size={14} className="shrink-0" />
+                  <span className="min-w-0 flex-1 leading-snug">
+                    Revisar a lição: {debrief.reviewLesson.titlePt}
+                  </span>
+                  <ChevronRight size={14} className="shrink-0" />
+                </Link>
+              ) : null}
             </li>
             {debrief.phraseToPractice ? (
               <li

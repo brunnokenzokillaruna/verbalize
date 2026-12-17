@@ -2,6 +2,11 @@
 
 import { callGeminiJSON } from '@/services/gemini';
 import { LANG_LABEL } from '@/lib/practiceExercises/constants';
+import {
+  buildCurriculumCoachPromptSection,
+  curriculumAppliesToLevel,
+} from '@/features/roleplay-chat/curriculumContext';
+import { getLearnerCurriculumContext } from '@/features/roleplay-chat/learnerCurriculum';
 import type {
   CorrectRoleplayGrammarParams,
   CorrectRoleplayGrammarResult,
@@ -16,6 +21,7 @@ Rules:
 - If the utterance is already natural for the level, set hasIssues=false and give brief praise.
 - correctedSentence must stay in the TARGET language and preserve the learner's meaning.
 - issueTags: 0-3 short PT-BR labels (e.g. "concordância", "artigo", "tempo verbal").
+- When a "Course context" is given: mistakes in recently studied structures matter most, so always flag them. A structure listed as "not taught yet" (or clearly beyond it) is not a mistake to flag unless the meaning breaks. Keep correctedSentence within studied structures whenever possible.
 
 Return ONLY valid JSON:
 { "hasIssues": boolean, "correctedSentence": string (optional), "feedbackPt": string, "issueTags": string[] (optional) }`;
@@ -38,10 +44,14 @@ export async function correctRoleplayGrammar(
         ? params.recentContext.slice(-6).map((l) => `- ${l}`).join('\n')
         : '(início da conversa)';
 
+    const curriculum = getLearnerCurriculumContext(params.language, params.curriculumLessonId);
+    const courseBlock = curriculumAppliesToLevel(curriculum, params.level)
+      ? `${buildCurriculumCoachPromptSection(curriculum)}\n`
+      : '';
     const prompt = `Target language: ${lang}
 CEFR level: ${params.level}
 Scenario: ${params.scenarioTitle}
-
+${courseBlock}
 Recent dialogue:
 ${context}
 

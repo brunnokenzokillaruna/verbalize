@@ -23,9 +23,13 @@ import { SegmentedControl } from '@/features/roleplay-chat/components/SegmentedC
 import { SessionContextBar } from '@/features/roleplay-chat/components/SessionContextBar';
 import { SessionControls } from '@/features/roleplay-chat/components/SessionControls';
 import { SupportButtons } from '@/features/roleplay-chat/components/SupportButtons';
+import { ThemeSceneCard } from '@/features/roleplay-chat/components/ThemeSceneCard';
+import { buildThemeScenario } from '@/features/roleplay-chat/curriculumContext';
+import { getLearnerCurriculumContext } from '@/features/roleplay-chat/learnerCurriculum';
 import {
-  getDefaultScenarioForLevel,
   getScenarioById,
+  getScenariosForLevel,
+  sortScenariosForLearner,
 } from '@/features/roleplay-chat/scenarios';
 import type {
   CorrectionMode,
@@ -38,6 +42,13 @@ import { levelFromLessonId } from '@/lib/curriculum/levelFromLessonId';
 import type { ProficiencyLevel } from '@/types';
 
 type SetupMode = 'presets' | 'custom';
+
+function defaultPresetFor(
+  level: ProficiencyLevel,
+  learnerTheme: number | null,
+): RoleplayScenario | null {
+  return sortScenariosForLearner(getScenariosForLevel(level), learnerTheme)[0] ?? null;
+}
 
 const CORRECTION_OPTIONS = [
   { value: 'fluency' as CorrectionMode, labelPt: 'Fluência' },
@@ -71,15 +82,31 @@ export function RoleplayChatPage() {
     return levelFromLessonId(profile.lessonProgress?.[lang]);
   }, [profile]);
 
+  // Curriculum v5 context: current theme, studied grammar, and the theme scene.
+  const frontierLessonId = profile?.lessonProgress?.[language];
+  const curriculum = useMemo(
+    () => getLearnerCurriculumContext(language, frontierLessonId),
+    [language, frontierLessonId],
+  );
+  const themeScenario = useMemo(
+    () => (curriculum ? buildThemeScenario(curriculum) : null),
+    [curriculum],
+  );
+  const learnerTheme = curriculum?.themeNumber ?? null;
+
   const [level, setLevel] = useState<ProficiencyLevel>(profileLevel ?? 'A1');
   const levelTouchedRef = useRef(false);
+  const scenarioTouchedRef = useRef(false);
   const [intensity, setIntensity] = useState<RoleplayIntensity>('normal');
   const [correctionMode, setCorrectionMode] = useState<CorrectionMode>('study');
   const [showSettings, setShowSettings] = useState(false);
   const [setupMode, setSetupMode] = useState<SetupMode>('presets');
-  const [scenario, setScenario] = useState<RoleplayScenario | null>(
-    () => getDefaultScenarioForLevel(profileLevel ?? 'A1') ?? null,
+  const [scenario, setScenario] = useState<RoleplayScenario | null>(() =>
+    themeScenario && themeScenario.level === (profileLevel ?? 'A1')
+      ? themeScenario
+      : defaultPresetFor(profileLevel ?? 'A1', learnerTheme),
   );
+  const themeFitsLevel = themeScenario && themeScenario.level === level ? themeScenario : null;
   const [debrief, setDebrief] = useState<RoleplayDebriefResult | null>(null);
   const [debriefLoading, setDebriefLoading] = useState(false);
   const [showDebrief, setShowDebrief] = useState(false);
@@ -107,6 +134,7 @@ export function RoleplayChatPage() {
     objectivePt: scenario?.objectivePt,
     intensity,
     correctionMode,
+    curriculumLessonId: curriculum?.frontierLessonId,
   });
 
   const sessionFinished = status === 'ended' || status === 'error';
@@ -120,13 +148,18 @@ export function RoleplayChatPage() {
   }, [profileLevel]);
 
   // Presets are level-exclusive, so keep the selection valid for the current level.
+  // Until the learner picks a scene, the theme scene leads when it fits the level.
   useEffect(() => {
     setScenario((current) => {
       if (current?.id === 'custom') return current;
+      if (current?.id === 'theme') {
+        return themeFitsLevel ?? defaultPresetFor(level, learnerTheme);
+      }
+      if (!scenarioTouchedRef.current && themeFitsLevel) return themeFitsLevel;
       if (current && current.level === level) return current;
-      return getDefaultScenarioForLevel(level) ?? null;
+      return themeFitsLevel ?? defaultPresetFor(level, learnerTheme);
     });
-  }, [level]);
+  }, [level, learnerTheme, themeFitsLevel]);
 
   // Fluency mode holds feedback back — fill it in once the scene is over.
   const reviewRequestedRef = useRef(false);
@@ -160,6 +193,7 @@ export function RoleplayChatPage() {
       userRolePt: scenario.userRolePt,
       objectivePt: scenario.objectivePt,
       goalsPt: scenario.goalsPt,
+      curriculumLessonId: curriculum?.frontierLessonId,
       lines: messages
         .filter((m) => m.role === 'user' || m.role === 'assistant')
         .map((m) => ({
@@ -178,11 +212,20 @@ export function RoleplayChatPage() {
   }
 
   function handlePresetSelect(id: PresetScenarioId) {
+    scenarioTouchedRef.current = true;
     setSetupMode('presets');
     setScenario(getScenarioById(id) ?? null);
   }
 
+  function handleThemeSelect() {
+    if (!themeFitsLevel) return;
+    scenarioTouchedRef.current = true;
+    setSetupMode('presets');
+    setScenario(themeFitsLevel);
+  }
+
   function handleCustomReady(next: RoleplayScenario) {
+    scenarioTouchedRef.current = true;
     setSetupMode('presets');
     setScenario(next);
   }
@@ -244,9 +287,17 @@ export function RoleplayChatPage() {
                     </h2>
                     <span className="text-[11px] text-text-muted">{level}</span>
                   </div>
+                  {themeFitsLevel && (
+                    <ThemeSceneCard
+                      scenario={themeFitsLevel}
+                      active={scenario?.id === 'theme'}
+                      onSelect={handleThemeSelect}
+                    />
+                  )}
                   <ScenarioPicker
                     level={level}
                     selectedId={scenario?.id ?? null}
+                    learnerTheme={learnerTheme}
                     onSelect={handlePresetSelect}
                     onCreateCustom={() => setSetupMode('custom')}
                   />

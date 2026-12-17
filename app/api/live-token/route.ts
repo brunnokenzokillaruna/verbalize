@@ -13,6 +13,8 @@ import {
   getScenarioById,
   isPresetScenarioId,
 } from '@/features/roleplay-chat/scenarios';
+import { curriculumAppliesToLevel } from '@/features/roleplay-chat/curriculumContext';
+import { getLearnerCurriculumContext } from '@/features/roleplay-chat/learnerCurriculum';
 import type {
   LiveMissionConstraintsPayload,
   LiveTokenResponse,
@@ -58,6 +60,7 @@ const BodySchema = z
     userRolePt: z.string().max(CUSTOM_SCENARIO_LIMITS.userRolePt).optional(),
     objectivePt: z.string().max(CUSTOM_SCENARIO_LIMITS.objectivePt).optional(),
     customScenario: CustomScenarioSchema.optional(),
+    curriculumLessonId: z.string().max(48).optional(),
   })
   .refine((b) => Boolean(b.scenarioId) !== Boolean(b.customScenario), {
     message: 'Provide exactly one of scenarioId or customScenario',
@@ -85,8 +88,16 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'Invalid request body' }, { status: 400 });
     }
 
-    const { language, level, intensity, scenarioId, userRolePt, objectivePt, customScenario } =
-      parsed.data;
+    const {
+      language,
+      level,
+      intensity,
+      scenarioId,
+      userRolePt,
+      objectivePt,
+      customScenario,
+      curriculumLessonId,
+    } = parsed.data;
 
     let scenario: RoleplayScenario;
     let missionConstraints: LiveMissionConstraintsPayload | undefined;
@@ -107,6 +118,10 @@ export async function POST(request: Request) {
       scenario = found;
     }
 
+    // Presets own their CEFR level; only custom scenes follow the client's pick.
+    const effectiveLevel = customScenario ? level : scenario.level;
+    const curriculum = getLearnerCurriculumContext(language, curriculumLessonId);
+
     const systemInstruction = missionConstraints
       ? buildMissionLiveSystemInstruction({
           language,
@@ -119,12 +134,12 @@ export async function POST(request: Request) {
         })
       : buildRoleplaySystemInstruction({
           language,
-          // Presets own their CEFR level; only custom scenes follow the client's pick.
-          level: customScenario ? level : scenario.level,
+          level: effectiveLevel,
           scenario,
           userRolePt: customScenario ? scenario.userRolePt : userRolePt,
           objectivePt: customScenario ? scenario.objectivePt : objectivePt,
           intensity,
+          curriculum: curriculumAppliesToLevel(curriculum, effectiveLevel) ? curriculum : null,
         });
 
     const apiKey = getGeminiKey();

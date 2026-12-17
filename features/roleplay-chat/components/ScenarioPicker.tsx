@@ -1,27 +1,59 @@
 'use client';
 
 import { Check, Sparkles } from 'lucide-react';
-import { getScenariosForLevel } from '@/features/roleplay-chat/scenarios';
+import {
+  getScenariosForLevel,
+  scenarioThemeStatus,
+  sortScenariosForLearner,
+  type ScenarioThemeStatus,
+} from '@/features/roleplay-chat/scenarios';
 import type { PresetScenarioId, RoleplayScenarioId } from '@/features/roleplay-chat/types';
 import type { ProficiencyLevel } from '@/types';
+
+function ThemeBadge({ status, theme }: { status: ScenarioThemeStatus; theme: number }) {
+  const label =
+    status === 'studied' ? 'Já estudado' : status === 'current' ? 'Tema atual' : `Tema ${theme}`;
+  const reached = status !== 'upcoming';
+  return (
+    <span
+      className="mt-2 inline-block rounded-md px-1.5 py-0.5 text-[10px] font-bold leading-none"
+      style={{
+        backgroundColor: reached ? 'var(--color-success-bg)' : 'var(--color-bg)',
+        color: reached ? 'var(--color-success)' : 'var(--color-text-muted)',
+        border: reached ? 'none' : '1px solid var(--color-border)',
+      }}
+      title={
+        reached
+          ? 'Você já estudou o conteúdo desta cena nas lições.'
+          : `O conteúdo desta cena é ensinado no Tema ${theme}.`
+      }
+    >
+      {label}
+    </span>
+  );
+}
 
 export function ScenarioPicker({
   level,
   selectedId,
+  learnerTheme = null,
   onSelect,
   onCreateCustom,
 }: {
   level: ProficiencyLevel;
   selectedId: RoleplayScenarioId | null;
+  /** Learner's current curriculum theme (1–75), when known. */
+  learnerTheme?: number | null;
   onSelect: (id: PresetScenarioId) => void;
   onCreateCustom: () => void;
 }) {
-  const scenarios = getScenariosForLevel(level);
+  const scenarios = sortScenariosForLearner(getScenariosForLevel(level), learnerTheme);
 
   return (
     <div className="grid grid-cols-2 gap-2.5">
       {scenarios.map((scenario) => {
         const active = selectedId === scenario.id;
+        const themeStatus = scenarioThemeStatus(scenario, learnerTheme);
         return (
           <button
             key={scenario.id}
@@ -56,6 +88,9 @@ export function ScenarioPicker({
             <p className="mt-2 text-[10px] font-semibold uppercase tracking-wide text-text-muted">
               Você: {scenario.userRolePt} · IA: {scenario.characterRolePt}
             </p>
+            {themeStatus && scenario.curriculumTheme != null && (
+              <ThemeBadge status={themeStatus} theme={scenario.curriculumTheme} />
+            )}
           </button>
         );
       })}
