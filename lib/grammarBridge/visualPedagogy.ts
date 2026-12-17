@@ -89,8 +89,11 @@ export function isUpperLevel(level?: ProficiencyLevel): boolean {
   return level === 'B1' || level === 'B2' || level === 'C1' || level === 'C2';
 }
 
-export function buildVisualAidsPromptBlock(grammarFocus: string): string {
-  const wantsTimeline = focusNeedsTimeline(grammarFocus);
+export function buildVisualAidsPromptBlock(
+  grammarFocus: string,
+  opts: { timeline?: boolean } = {},
+): string {
+  const wantsTimeline = (opts.timeline ?? true) && focusNeedsTimeline(grammarFocus);
   const wantsDecision = focusNeedsDecisionGuide(grammarFocus);
   if (!wantsTimeline && !wantsDecision) return '';
 
@@ -137,9 +140,12 @@ export function buildVisualAidsPromptBlock(grammarFocus: string): string {
  * The same fields inside the JSON template. Asking only in the rules block was not
  * enough: the model fills the template it is shown and skipped both aids.
  */
-export function buildVisualAidsJsonFields(grammarFocus: string): string {
+export function buildVisualAidsJsonFields(
+  grammarFocus: string,
+  opts: { timeline?: boolean } = {},
+): string {
   const fields: string[] = [];
-  if (focusNeedsTimeline(grammarFocus)) {
+  if ((opts.timeline ?? true) && focusNeedsTimeline(grammarFocus)) {
     fields.push(`  "timeline": {
     "caption": "o que a linha mostra, 1 frase PT-BR",
     "events": [

@@ -91,7 +91,7 @@ export const grammarBridgeSchema = z
           logic: z.string().optional(),
         }),
       )
-      .max(3)
+      .max(5)
       .optional(),
     brazilianTrap: brazilianTrapSchema.optional(),
     usageContext: z.string().optional(),
@@ -227,7 +227,7 @@ export function normalizeGrammarBridgeResult(
     bridge: data.bridge,
     dialogueExample: data.dialogueExample,
     additionalExamples: (data.additionalExamples ?? []).slice(0, 2),
-    items: data.items?.slice(0, 3)?.map((item) =>
+    items: data.items?.slice(0, 5)?.map((item) =>
       stripUndefinedDeep({
         target: item.target,
         portuguese: item.portuguese,

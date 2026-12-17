@@ -191,7 +191,8 @@ export function pushApplyBlocks(
     pushPatternSteps(drafts, bridge);
   }
 
-  const items = bridge.items?.slice(0, 3) ?? [];
+  // Up to 5: a vocabulary lesson can name 4-5 terms and each one needs its screen.
+  const items = bridge.items?.slice(0, 5) ?? [];
   items.forEach((item, i) => {
     drafts.push({
       id: `item-${i}`,

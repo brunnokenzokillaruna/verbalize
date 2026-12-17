@@ -156,8 +156,32 @@ export const FIELDS_BY_KIND: Record<StandardBridgeKind, JsonField[]> = {
   usage: ALL_FIELDS,
   // One verb: the spotlight, its patterns and formulas; never a list of items.
   verb: ALL_FIELDS.filter((f) => f !== 'items'),
-  lexical: ALL_FIELDS,
-  social: ALL_FIELDS,
+  // Words and expressions: one item per term, no grammar formula screens.
+  lexical: [
+    'insight',
+    'analogy',
+    'survivalTip',
+    'culturalNote',
+    'usageContext',
+    'brazilianTrap',
+    'retentionCheck',
+    'items',
+    'dialogueExample',
+    'additionalExamples',
+  ],
+  // What to say in a situation and how it sounds; the bridge row compares the Brazilian way with the native one.
+  social: [
+    'insight',
+    'survivalTip',
+    'culturalNote',
+    'usageContext',
+    'brazilianTrap',
+    'retentionCheck',
+    'bridge',
+    'items',
+    'dialogueExample',
+    'additionalExamples',
+  ],
 };
 
 function jsonField(field: JsonField, grammarFocus: string): string {
@@ -316,19 +340,24 @@ export function buildStandardUserPrompt(params: {
 
   const tagGuidance = buildTagBridgeGuidance(tag);
   const roleGuidance = buildLessonRolePromptGuidance(lessonRole);
-  const focusGuidance = buildGrammarFocusGuidance(grammarFocus, language);
-  const usageFirstGuidance = buildUsageFirstPromptBlock();
-  const durationGuidance = buildDurationGrammarFocusGuidance(grammarFocus, language);
+  const ruleKind = kind === 'usage' || kind === 'verb';
+  const focusGuidance = ruleKind ? buildGrammarFocusGuidance(grammarFocus, language) : '';
+  const usageFirstGuidance = ruleKind ? buildUsageFirstPromptBlock() : '';
+  const durationGuidance = ruleKind ? buildDurationGrammarFocusGuidance(grammarFocus, language) : '';
   const completenessGuidance = buildFocusCompletenessPromptBlock(grammarFocus);
   const ptBrLocalizationBlock = buildPtBrLocalizationPromptBlock();
   const isGram = tag === 'GRAM' || !tag;
   const upperLevel = isUpperLevel(level);
   const explanationRange = upperLevel ? '2-4 itens' : '1-2 itens';
   const visualFocus = [curriculumFocus, grammarFocus].filter(Boolean).join(' — ');
-  const visualAidsBlock = buildVisualAidsPromptBlock(visualFocus);
-  const visualAidsJsonFields = buildVisualAidsJsonFields(visualFocus);
-  const levelDepthBlock = buildLevelDepthPromptBlock(level);
-  const concessionGuidance = buildConcessionBridgeGuidance(visualFocus, language, level);
+  // Grammar-rule blocks only where the kind has rule screens; a word list or a
+  // social situation never gets a timeline, a formula or the usage-first rules.
+  const visualOpts = { timeline: ruleKind };
+  const visualAidsBlock = kind === 'social' ? '' : buildVisualAidsPromptBlock(visualFocus, visualOpts);
+  const visualAidsJsonFields = kind === 'social' ? '' : buildVisualAidsJsonFields(visualFocus, visualOpts);
+  const levelDepthBlock = ruleKind ? buildLevelDepthPromptBlock(level) : '';
+  const concessionGuidance = ruleKind ? buildConcessionBridgeGuidance(visualFocus, language, level) : '';
+  const kindRules = buildKindRules(kind, lang);
   const teachingQualityBlock =
     buildTeachingQualityPromptBlock(language) +
     buildTopicTrapPromptBlock([curriculumFocus, grammarFocus].filter(Boolean).join(' — '), language);
@@ -409,10 +438,35 @@ ${buildAccessibleLanguagePromptBlock(upperLevel)}
 
 Output ONLY este JSON (sem markdown):
 ${json}
-${verbRulesBlock}
+${verbRulesBlock}${kindRules}
 
 Regras Cruciais:
 ${rules}`;
+}
+
+/** Rules only one kind needs (lexical / social). Usage and verb keep the shared ones. */
+function buildKindRules(kind: StandardBridgeKind, lang: string): string {
+  if (kind === 'lexical') {
+    return `
+REGRAS DESTA LIÇÃO (VOCABULÁRIO / EXPRESSÕES):
+- items: UM item por termo que o tema nomeia (até 5), na ordem do tema. target = o termo em ${lang} dentro de uma frase curta e real (ex.: "J'ai ^^le CV^^ ici."), portuguese = tradução fiel.
+- items[].logic: OBRIGATÓRIO. QUANDO usar este termo e não o outro (MAX 15 palavras). Em par de confusão, cada logic diz a diferença ("amener: levar alguém e ficar junto").
+- insight: a ideia que organiza a lista ou o par (ex.: "amener e emmener: o que muda é se você fica ou vai embora").
+- brazilianTrap: o termo trocado ou a tradução ao pé da letra que o brasileiro faz com ESTE vocabulário.
+- retentionCheck: "Como você diria X?" com os termos do tema como opções.
+- NÃO envie bridge, patterns, explanation nem fórmulas nesta lição.`;
+  }
+  if (kind === 'social') {
+    return `
+REGRAS DESTA LIÇÃO (SITUAÇÃO SOCIAL / CULTURA):
+- insight: o que muda nessa situação em relação ao Brasil (tom, formalidade, o que se espera dizer).
+- items: 2-3 frases-chave da situação, prontas para usar. logic = QUANDO e com QUEM usar (formal/informal), MAX 15 palavras.
+- bridge: como o brasileiro diria (tradução literal do português) × como o nativo diz. difference = por que a versão nativa soa melhor.
+- culturalNote: OBRIGATÓRIO, um costume real ligado à situação.
+- brazilianTrap: o erro de tom ou a tradução literal que soa estranha para o nativo.
+- NÃO envie patterns, explanation nem fórmulas nesta lição.`;
+  }
+  return '';
 }
 
 function buildCrucialRules(
