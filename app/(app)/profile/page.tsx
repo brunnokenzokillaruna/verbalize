@@ -15,13 +15,13 @@ import { ADMIN_EMAIL, PROFESSIONS } from '@/components/profile/constants';
 import { ProfileHeader } from '@/components/profile/ProfileHeader';
 import { PassportDesk, PassportSheet } from '@/components/ui/PassportDesk';
 import { ProfileTabNav, type ProfileTab } from '@/components/profile/ProfileTabNav';
-import { ProfileIdentityPage } from '@/components/profile/ProfileIdentityPage';
+import { ProfileIdentityCard, ProfileMrz, ProfileVisas } from '@/components/profile/ProfileIdentityPage';
 import { ProductionStats } from '@/components/profile/ProductionStats';
 import { ProfileLearningSection } from '@/components/profile/ProfileLearningSection';
 import { ProfileAccountSection } from '@/components/profile/ProfileAccountSection';
 import { MistakesSection } from '@/components/profile/MistakesSection';
 import { DeleteAccountSheet } from '@/components/profile/DeleteAccountSheet';
-import { SectionLabel } from '@/components/profile/SectionLabel';
+import { SectionHeading } from '@/components/profile/SectionHeading';
 
 type SaveStatus = 'idle' | 'saving' | 'saved' | 'error';
 
@@ -180,15 +180,18 @@ export default function ProfilePage() {
           />
 
           {activeTab === 'overview' && (
-            <div className="flex flex-col gap-5">
-              <ProfileIdentityPage profile={profile} onOpenLanguageSheet={() => setShowLangSheet(true)} />
+            <div className="flex flex-col gap-8">
+              <ProfileIdentityCard profile={profile} onOpenLanguageSheet={() => setShowLangSheet(true)} />
               <MistakesSection uid={user.uid} language={language} onCountChange={setMistakeCount} />
+              <ProfileVisas profile={profile} onOpenLanguageSheet={() => setShowLangSheet(true)} />
               <ProductionStats profile={profile} />
+              <ProfileMrz profile={profile} />
             </div>
           )}
 
           {activeTab === 'learning' && (
-            <div className="flex flex-col gap-3">
+            <div className="flex flex-col gap-4">
+              <p className="text-[13px] text-text-muted">Tudo o que você muda aqui é salvo na hora.</p>
               <SaveIndicator
                 status={pendingKey === failedKey ? 'error' : saveStatus === 'error' ? 'idle' : saveStatus}
                 pending={pendingKey !== '{}'}
@@ -212,19 +215,21 @@ export default function ProfilePage() {
           )}
 
           {activeTab === 'account' && (
-            <div className="flex flex-col gap-5">
+            <div className="flex flex-col gap-7">
               <ProfileAccountSection
                 email={profile.email}
                 onLogout={handleLogout}
                 onDelete={() => setShowDeleteSheet(true)}
               />
               {profile.email === ADMIN_EMAIL && (
-                <section className="rounded-2xl border border-border bg-surface p-5 flex flex-col gap-3">
-                  <SectionLabel>Admin · revisar imagens</SectionLabel>
-                  <p className="text-sm text-text-muted">
-                    Percorra cada foto do vocabulário. Boa fica disponível para os alunos. Não combina tira a foto do ar e abre outras opções.
-                  </p>
-                  <ImageCacheManager />
+                <section className="flex flex-col gap-3">
+                  <SectionHeading
+                    title="Admin · revisar imagens"
+                    description="Percorra cada foto do vocabulário. Boa fica disponível para os alunos. Não combina tira a foto do ar e abre outras opções."
+                  />
+                  <div className="rounded-2xl border border-border bg-surface p-4 sm:p-5">
+                    <ImageCacheManager />
+                  </div>
                 </section>
               )}
             </div>
@@ -288,12 +293,19 @@ function SaveIndicator({
         Salvo
       </span>
     );
-  } else {
-    content = <span className="text-text-muted">As alterações são salvas automaticamente.</span>;
   }
+  if (status === 'idle' && !pending) return null;
   return (
-    <p className="min-h-5 text-xs font-semibold" role="status" aria-live="polite">
-      {content}
-    </p>
+    <div
+      className="pointer-events-none fixed inset-x-0 z-30 flex justify-center px-4 bottom-[calc(5.5rem+env(safe-area-inset-bottom,0px))] md:bottom-6 md:left-60"
+    >
+      <p
+        className="pointer-events-auto rounded-full border border-border bg-surface px-4 py-2 text-[13px] font-semibold shadow-lg animate-scale-in"
+        role="status"
+        aria-live="polite"
+      >
+        {content}
+      </p>
+    </div>
   );
 }

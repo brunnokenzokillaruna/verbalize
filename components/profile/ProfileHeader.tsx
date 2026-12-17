@@ -12,7 +12,7 @@ export function ProfileHeader({ language }: ProfileHeaderProps) {
       Icon={User}
       language={language}
       title="Perfil"
-      subtitle="Seus dados, suas preferências de estudo e os erros que vale revisar."
+      subtitle="Seu passaporte, o que personaliza suas lições e sua conta."
     />
   );
 }
