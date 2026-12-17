@@ -29,7 +29,7 @@ export function ThemeSceneCard({
         <span
           className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full"
           style={{
-            color: '#F3E7C3',
+            color: 'var(--color-on-cover)',
             background: 'linear-gradient(160deg, var(--vz-cover) 0%, var(--vz-cover-deep) 100%)',
           }}
           aria-hidden
@@ -51,7 +51,7 @@ export function ThemeSceneCard({
         {active && (
           <span
             className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full"
-            style={{ backgroundColor: 'var(--color-primary)', color: '#F3E7C3' }}
+            style={{ backgroundColor: 'var(--color-primary)', color: 'var(--color-on-cover)' }}
             aria-hidden
           >
             <Check size={14} />

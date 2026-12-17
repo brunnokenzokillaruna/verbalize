@@ -42,7 +42,7 @@ interface LessonHookScreenProps {
 
 const SPEAKER_COLORS = {
   first: 'var(--color-primary)',
-  second: '#ec4899',
+  second: 'var(--color-info)',
 } as const;
 
 type SpeakerAvatarProps = {
@@ -69,7 +69,7 @@ function SpeakerAvatar({
       className="relative mt-0.5 flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-b-[3px] bg-surface-raised text-xs font-bold shadow-sm transition-all duration-300"
       style={{
         borderColor: isActive ? speakerColor : 'var(--color-border)',
-        boxShadow: isActive ? `0 5px 18px ${speakerColor}35` : undefined,
+        boxShadow: isActive ? `0 5px 18px color-mix(in srgb, ${speakerColor} 21%, transparent)` : undefined,
         color: 'var(--color-text-muted)',
         transform: isActive ? 'translateY(-2px) scale(1.04)' : undefined,
       }}
@@ -205,7 +205,7 @@ export function LessonHookScreen({
               ? 'cursor-not-allowed opacity-50 border border-border bg-surface'
               : 'cursor-pointer border border-b-[3px]',
             isPlaying
-              ? 'bg-primary border-primary text-white shadow-md shadow-primary/15'
+              ? 'bg-primary border-primary text-on-accent shadow-md shadow-primary/15'
               : 'bg-surface text-text-primary border-border hover:bg-surface-raised',
           ]
             .filter(Boolean)
@@ -322,8 +322,8 @@ export function LessonHookScreen({
                       borderRightColor: isSecondSpeaker ? speakerColor : undefined,
                       ...(isActive
                         ? {
-                            boxShadow: `0 4px 16px ${speakerColor}18`,
-                            ringColor: `${speakerColor}33`,
+                            boxShadow: `0 4px 16px color-mix(in srgb, ${speakerColor} 9%, transparent)`,
+                            ringColor: `color-mix(in srgb, ${speakerColor} 20%, transparent)`,
                           }
                         : {}),
                     }}

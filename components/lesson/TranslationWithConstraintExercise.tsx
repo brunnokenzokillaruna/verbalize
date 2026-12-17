@@ -163,13 +163,13 @@ export function TranslationWithConstraintExercise({
         <div
           className="flex items-start gap-3 rounded-xl px-4 py-3"
           style={{
-            backgroundColor: 'rgba(124, 58, 237, 0.08)',
-            border: '1px solid rgba(124, 58, 237, 0.25)',
+            backgroundColor: 'color-mix(in srgb, var(--color-verb) 8%, transparent)',
+            border: '1px solid color-mix(in srgb, var(--color-verb) 25%, transparent)',
           }}
         >
-          <Link2 size={16} className="text-[#7c3aed] shrink-0 mt-0.5" />
+          <Link2 size={16} className="text-verb shrink-0 mt-0.5" />
           <div>
-            <p className="text-[10px] font-black uppercase tracking-widest text-[#7c3aed] mb-1">
+            <p className="text-[10px] font-black uppercase tracking-widest text-verb mb-1">
               Obrigatório na resposta
             </p>
             <p className="text-base font-bold text-[var(--color-text-primary)]">{data.required_chunk}</p>
@@ -200,7 +200,7 @@ export function TranslationWithConstraintExercise({
               answerStatus === 'correct'
                 ? 'var(--color-success)'
                 : answerStatus === 'accent-warning'
-                  ? '#d97706'
+                  ? 'var(--color-vocab)'
                   : answerStatus === 'wrong'
                     ? 'var(--color-error)'
                     : 'var(--color-border)',
@@ -218,7 +218,7 @@ export function TranslationWithConstraintExercise({
         {isSubmitting && (
           <div className="absolute inset-x-0 bottom-4 flex justify-center">
             <div
-              className="flex items-center gap-2 rounded-full px-3.5 py-1 shadow-sm ring-1 ring-black/5"
+              className="flex items-center gap-2 rounded-full px-3.5 py-1 shadow-sm ring-1 ring-text-primary/5"
               style={{ backgroundColor: 'var(--color-surface)' }}
             >
               <Loader2 size={12} className="animate-spin text-[var(--color-primary)]" />
@@ -246,7 +246,7 @@ export function TranslationWithConstraintExercise({
       )}
 
       {isAnswered && answerStatus === 'accent-warning' && (
-        <div className="p-4.5 rounded-xl bg-amber-500/10 border border-amber-500/20">
+        <div className="p-4.5 rounded-xl bg-warning/10 border border-warning/20">
           <p className="text-sm font-bold text-[var(--color-text-primary)] italic">
             {data.target_translation}
           </p>
@@ -255,8 +255,8 @@ export function TranslationWithConstraintExercise({
 
       {isAnswered && answerStatus === 'soft' && (
         <div className="flex flex-col gap-3 animate-in fade-in slide-in-from-top-2 duration-400">
-          <div className="p-4.5 rounded-xl bg-amber-500/10 border border-amber-500/20">
-            <p className="text-[10px] font-black uppercase tracking-wider text-amber-600 mb-1.5">
+          <div className="p-4.5 rounded-xl bg-warning/10 border border-warning/20">
+            <p className="text-[10px] font-black uppercase tracking-wider text-warning mb-1.5">
               Aceita — com correções na sua frase
             </p>
             {aiNote && (
@@ -269,7 +269,7 @@ export function TranslationWithConstraintExercise({
                 <TranslationCorrectionList corrections={corrections} />
               </div>
             )}
-            <p className="text-[10px] font-black uppercase tracking-wider text-amber-600/80 mb-1">
+            <p className="text-[10px] font-black uppercase tracking-wider text-warning/80 mb-1">
               Sua frase corrigida
             </p>
             <p className="text-sm font-semibold text-[var(--color-text-primary)] italic leading-relaxed">
@@ -303,11 +303,11 @@ export function TranslationWithConstraintExercise({
 
           {(aiNote || corrections.length > 0) && (
             <div
-              className="rounded-xl p-4.5 border-l-4 border-amber-500/40"
+              className="rounded-xl p-4.5 border-l-4 border-warning/40"
               style={{ backgroundColor: 'var(--color-surface-raised)' }}
             >
               <div className="flex items-center gap-2 mb-2">
-                <Lightbulb size={15} className="text-amber-500" />
+                <Lightbulb size={15} className="text-warning" />
                 <span className="text-[10px] font-black uppercase tracking-wider text-[var(--color-text-muted)]">
                   Análise gramatical
                 </span>

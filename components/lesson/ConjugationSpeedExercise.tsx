@@ -82,11 +82,11 @@ export function ConjugationSpeedExercise({
   }
 
   const isDrill = variant === 'drill';
-  const accent = isDrill ? 'var(--color-verb)' : '#6366f1';
-  const accentBg = isDrill ? 'var(--color-verb-bg)' : 'rgba(99,102,241,0.08)';
-  const accentBorder = isDrill ? 'rgba(124, 58, 237, 0.25)' : 'rgba(99,102,241,0.25)';
-  const accentSoft = isDrill ? 'rgba(124, 58, 237, 0.08)' : 'rgba(99,102,241,0.06)';
-  const accentSoftEnd = isDrill ? 'rgba(124, 58, 237, 0.04)' : 'rgba(139,92,246,0.06)';
+  const accent = isDrill ? 'var(--color-verb)' : 'var(--color-verb)';
+  const accentBg = isDrill ? 'var(--color-verb-bg)' : 'color-mix(in srgb, var(--color-verb) 8%, transparent)';
+  const accentBorder = isDrill ? 'color-mix(in srgb, var(--color-verb) 25%, transparent)' : 'color-mix(in srgb, var(--color-verb) 25%, transparent)';
+  const accentSoft = isDrill ? 'color-mix(in srgb, var(--color-verb) 8%, transparent)' : 'color-mix(in srgb, var(--color-verb) 6%, transparent)';
+  const accentSoftEnd = isDrill ? 'color-mix(in srgb, var(--color-verb) 4%, transparent)' : 'color-mix(in srgb, var(--color-verb) 6%, transparent)';
 
   return (
     <div className="flex flex-col gap-7">
@@ -100,7 +100,7 @@ export function ConjugationSpeedExercise({
         >
           <div
             className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-base"
-            style={{ backgroundColor: isDrill ? 'rgba(124,58,237,0.15)' : 'rgba(99,102,241,0.15)' }}
+            style={{ backgroundColor: isDrill ? 'color-mix(in srgb, var(--color-verb) 15%, transparent)' : 'color-mix(in srgb, var(--color-verb) 15%, transparent)' }}
           >
             ⚡
           </div>

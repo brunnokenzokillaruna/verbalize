@@ -178,7 +178,7 @@ export function SpeakRepeatExercise({
           <button
             type="button"
             onClick={startRecording}
-            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-white transition-all duration-300 active:scale-95 shadow-sm"
+            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-on-accent transition-all duration-300 active:scale-95 shadow-sm"
             style={{ backgroundColor: 'var(--color-primary)' }}
           >
             <Mic size={16} />
@@ -200,10 +200,10 @@ export function SpeakRepeatExercise({
           <button
             type="button"
             onClick={stopRecording}
-            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-white transition-all duration-300 active:scale-95 shadow-sm"
+            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-on-accent transition-all duration-300 active:scale-95 shadow-sm"
             style={{ backgroundColor: 'var(--color-error)' }}
           >
-            <span className="h-2 w-2 rounded-full bg-white animate-pulse" />
+            <span className="h-2 w-2 rounded-full bg-light animate-pulse" />
             <span>Gravando</span>
             <Square size={12} fill="currentColor" />
             <span>Parar</span>
@@ -223,8 +223,8 @@ export function SpeakRepeatExercise({
 
       {/* Record error */}
       {recordError && (
-        <div className="p-3 rounded-lg bg-red-50 border border-red-100 animate-in fade-in duration-300">
-          <p className="text-[11px] font-medium text-red-600">
+        <div className="p-3 rounded-lg bg-error-bg border border-error/30 animate-in fade-in duration-300">
+          <p className="text-[11px] font-medium text-error">
             {recordError}
           </p>
         </div>

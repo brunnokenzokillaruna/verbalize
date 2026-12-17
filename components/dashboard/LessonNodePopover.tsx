@@ -109,7 +109,7 @@ export function LessonNodePopover({
           : { top: `calc(100% + ${POPOVER_GAP_PX}px)` }),
         backgroundColor: 'var(--color-surface)',
         borderColor: 'var(--color-border)',
-        boxShadow: '0 8px 24px rgba(0, 0, 0, 0.15)',
+        boxShadow: '0 8px 24px color-mix(in srgb, var(--color-shadow) 15%, transparent)',
         cursor: 'default',
         // Keep clear of the fixed BottomNav if layout still clips the last node.
         maxHeight: `calc(100dvh - ${isAbove ? '2rem' : MOBILE_BOTTOM_CLEARANCE} - 2rem)`,
@@ -140,9 +140,9 @@ export function LessonNodePopover({
           isLocked ? 'opacity-85 cursor-not-allowed' : 'active:scale-95'
         }`}
         style={{
-          backgroundColor: isLocked ? 'var(--color-surface-raised)' : isMission ? 'var(--color-vocab)' : isCheckpoint ? '#0d9488' : 'var(--color-primary)',
+          backgroundColor: isLocked ? 'var(--color-surface-raised)' : isMission ? 'var(--color-vocab)' : isCheckpoint ? 'var(--color-success)' : 'var(--color-primary)',
           color: isLocked ? 'var(--color-text-muted)' : 'var(--color-on-accent)',
-          boxShadow: isLocked ? 'none' : isMission ? '0 3px 0 var(--color-warning)' : isCheckpoint ? '0 3px 0 #0f766e' : '0 3px 0 var(--color-primary-dark)',
+          boxShadow: isLocked ? 'none' : isMission ? '0 3px 0 var(--color-warning)' : isCheckpoint ? '0 3px 0 var(--color-success)' : '0 3px 0 var(--color-primary-dark)',
         }}
       >
         {startLabel}

@@ -106,7 +106,7 @@ export function DecisionStepView({ step, language }: DecisionStepViewProps) {
                       aria-pressed={answered === true}
                       className={`min-h-[36px] rounded-lg px-3 text-xs font-bold border ${
                         answered === true
-                          ? 'bg-[var(--color-primary)] text-white border-[var(--color-primary)]'
+                          ? 'bg-[var(--color-primary)] text-on-accent border-[var(--color-primary)]'
                           : 'bg-surface text-text-primary border-border'
                       }`}
                     >
@@ -118,7 +118,7 @@ export function DecisionStepView({ step, language }: DecisionStepViewProps) {
                       aria-pressed={answered === false}
                       className={`min-h-[36px] rounded-lg px-3 text-xs font-bold border ${
                         answered === false
-                          ? 'bg-[var(--color-text-secondary)] text-white border-[var(--color-text-secondary)]'
+                          ? 'bg-[var(--color-text-secondary)] text-on-accent border-[var(--color-text-secondary)]'
                           : 'bg-surface text-text-primary border-border'
                       }`}
                     >

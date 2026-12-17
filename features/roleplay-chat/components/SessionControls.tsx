@@ -41,7 +41,7 @@ export function SessionControls({
           background: micEnabled
             ? 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)'
             : 'var(--color-surface-raised)',
-          color: micEnabled ? '#F3E7C3' : 'var(--color-text-secondary)',
+          color: micEnabled ? 'var(--color-on-cover)' : 'var(--color-text-secondary)',
           border: '1.5px solid var(--color-border)',
           boxShadow: '0 3px 0 var(--color-border)',
         }}
@@ -76,8 +76,8 @@ export function SessionControls({
         aria-label="Encerrar conversa"
         className="flex h-14 w-14 items-center justify-center rounded-full transition-transform active:scale-95 disabled:opacity-40 cursor-pointer"
         style={{
-          backgroundColor: 'color-mix(in srgb, var(--color-error, #ef4444) 15%, transparent)',
-          color: 'var(--color-error, #ef4444)',
+          backgroundColor: 'color-mix(in srgb, var(--color-error, var(--color-error)) 15%, transparent)',
+          color: 'var(--color-error, var(--color-error))',
           border: '1.5px solid var(--color-border)',
           boxShadow: '0 3px 0 var(--color-border)',
         }}

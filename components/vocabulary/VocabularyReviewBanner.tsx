@@ -21,8 +21,8 @@ export function VocabularyReviewBanner({ dueCount, onStartReview }: VocabularyRe
           className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl"
           style={{
             backgroundColor: 'var(--color-error)',
-            color: '#fff',
-            boxShadow: '0 3px 0 color-mix(in srgb, var(--color-error) 72%, black)',
+            color: 'var(--color-light)',
+            boxShadow: '0 3px 0 color-mix(in srgb, var(--color-error) 72%, var(--color-shadow))',
           }}
         >
           <Zap size={22} className="animate-float" />
@@ -43,8 +43,8 @@ export function VocabularyReviewBanner({ dueCount, onStartReview }: VocabularyRe
         <button
           type="button"
           onClick={onStartReview}
-          className="w-full md:w-auto flex justify-center items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold transition-all active:scale-95 cursor-pointer bg-error text-white shadow-sm hover:brightness-105 active:translate-y-[2px]"
-          style={{ boxShadow: '0 3px 0 color-mix(in srgb, var(--color-error) 72%, black)' }}
+          className="w-full md:w-auto flex justify-center items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold transition-all active:scale-95 cursor-pointer bg-error text-on-accent shadow-sm hover:brightness-105 active:translate-y-[2px]"
+          style={{ boxShadow: '0 3px 0 color-mix(in srgb, var(--color-error) 72%, var(--color-shadow))' }}
         >
           Revisar agora
           <ChevronRight size={16} />

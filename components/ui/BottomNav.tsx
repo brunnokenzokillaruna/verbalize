@@ -52,5 +52,5 @@ export function BottomNav() {
 }
 
 const DOCK_CSS = `
-.vz-dock { box-shadow: 0 14px 30px -12px rgba(0,0,0,0.55), 0 3px 0 var(--nav-cover-deep); }
+.vz-dock { box-shadow: 0 14px 30px -12px color-mix(in srgb, var(--color-shadow) 55%, transparent), 0 3px 0 var(--nav-cover-deep); }
 `;

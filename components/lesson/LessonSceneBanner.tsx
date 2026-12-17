@@ -63,19 +63,19 @@ export function LessonSceneBanner({
         className="absolute inset-0"
         style={{
           background:
-            'linear-gradient(to top, rgba(12,10,9,0.72) 0%, rgba(12,10,9,0.15) 55%, transparent 100%)',
+            'linear-gradient(to top, color-mix(in srgb, var(--color-shadow) 72%, transparent) 0%, color-mix(in srgb, var(--color-shadow) 15%, transparent) 55%, transparent 100%)',
         }}
       />
 
       {(title || subtitle) && (
         <div className="absolute inset-x-0 bottom-0 z-10 px-4 pb-3.5 pt-8">
           {title && (
-            <p className="font-display text-lg sm:text-xl font-black italic tracking-tight text-white leading-tight">
+            <p className="font-display text-lg sm:text-xl font-black italic tracking-tight text-on-accent leading-tight">
               {title}
             </p>
           )}
           {subtitle && (
-            <p className="mt-0.5 text-xs font-semibold text-white/75">{subtitle}</p>
+            <p className="mt-0.5 text-xs font-semibold text-on-accent/75">{subtitle}</p>
           )}
         </div>
       )}

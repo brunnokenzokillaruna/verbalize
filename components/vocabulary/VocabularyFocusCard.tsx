@@ -49,7 +49,7 @@ export function VocabularyFocusCard({
             <div
               className="absolute inset-0"
               style={{
-                background: 'linear-gradient(to top, rgba(0,0,0,0.5) 0%, transparent 60%)',
+                background: 'linear-gradient(to top, color-mix(in srgb, var(--color-shadow) 50%, transparent) 0%, transparent 60%)',
               }}
             />
           </>
@@ -84,8 +84,8 @@ export function VocabularyFocusCard({
         <span
           className="absolute top-3 right-3 rounded-full px-2.5 py-0.5 text-[10px] font-bold shadow-sm"
           style={{
-            backgroundColor: item.imageUrl ? 'rgba(0,0,0,0.6)' : 'var(--color-surface)',
-            color: item.imageUrl ? '#fff' : 'var(--color-text-primary)',
+            backgroundColor: item.imageUrl ? 'color-mix(in srgb, var(--color-shadow) 60%, transparent)' : 'var(--color-surface)',
+            color: item.imageUrl ? 'var(--color-light)' : 'var(--color-text-primary)',
             backdropFilter: item.imageUrl ? 'blur(4px)' : undefined,
           }}
         >

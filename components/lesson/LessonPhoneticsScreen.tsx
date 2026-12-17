@@ -49,7 +49,7 @@ export function LessonPhoneticsScreen({ tip, language, grammarFocus }: LessonPho
           opacity: 0.95
         }}
       >
-        <div className="shrink-0 flex items-center justify-center w-10 h-10 rounded-xl bg-white/20">
+        <div className="shrink-0 flex items-center justify-center w-10 h-10 rounded-xl bg-on-accent/20">
           <AlertTriangle size={22} style={{ color: 'var(--color-vocab)' }} />
         </div>
         <div>

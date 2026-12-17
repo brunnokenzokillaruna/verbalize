@@ -82,18 +82,18 @@ export function ConnectedSpeechExercise({
       <div
         className="flex items-start gap-3 rounded-xl p-4 border"
         style={{
-          backgroundColor: 'rgba(13, 148, 136, 0.08)',
-          borderColor: 'rgba(13, 148, 136, 0.25)',
+          backgroundColor: 'color-mix(in srgb, var(--color-success) 8%, transparent)',
+          borderColor: 'color-mix(in srgb, var(--color-success) 25%, transparent)',
         }}
       >
         <div
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg"
-          style={{ backgroundColor: 'rgba(13, 148, 136, 0.15)', color: '#0d9488' }}
+          style={{ backgroundColor: 'color-mix(in srgb, var(--color-success) 15%, transparent)', color: 'var(--color-success)' }}
         >
           <Waves size={18} />
         </div>
         <div>
-          <p className="text-[10px] font-black uppercase tracking-widest text-[#0d9488] mb-1">
+          <p className="text-[10px] font-black uppercase tracking-widest text-success mb-1">
             Fala conectada
           </p>
           <p className="text-sm font-medium leading-relaxed text-[var(--color-text-primary)] mb-1">
@@ -128,7 +128,7 @@ export function ConnectedSpeechExercise({
               : answerStatus === 'correct'
                 ? 'var(--color-success)'
                 : answerStatus === 'accent-warning'
-                  ? '#d97706'
+                  ? 'var(--color-vocab)'
                   : 'var(--color-error)',
             color: 'var(--color-text-primary)',
             caretColor: 'var(--color-primary)',
@@ -143,11 +143,11 @@ export function ConnectedSpeechExercise({
       </div>
 
       {isAnswered && answerStatus === 'accent-warning' && (
-        <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 animate-in fade-in zoom-in-95 duration-300">
-          <p className="text-[11px] font-bold uppercase tracking-wider text-amber-700 mb-1 opacity-80">
+        <div className="p-4 rounded-xl bg-warning-bg border border-warning/30 animate-in fade-in zoom-in-95 duration-300">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-warning mb-1 opacity-80">
             Quase lá! Atenção aos acentos:
           </p>
-          <p className="text-sm font-semibold text-amber-900 italic">{data.expected_transcription}</p>
+          <p className="text-sm font-semibold text-warning italic">{data.expected_transcription}</p>
         </div>
       )}
 
@@ -169,11 +169,11 @@ export function ConnectedSpeechExercise({
         <div
           className="p-4 rounded-xl border animate-in fade-in slide-in-from-top-2 duration-400"
           style={{
-            backgroundColor: 'rgba(13, 148, 136, 0.08)',
-            borderColor: 'rgba(13, 148, 136, 0.25)',
+            backgroundColor: 'color-mix(in srgb, var(--color-success) 8%, transparent)',
+            borderColor: 'color-mix(in srgb, var(--color-success) 25%, transparent)',
           }}
         >
-          <p className="text-[11px] font-bold uppercase tracking-wider text-[#0d9488] mb-1">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-success mb-1">
             Por que funciona
           </p>
           <p className="text-sm leading-relaxed text-[var(--color-text-primary)]">{data.explanationPt}</p>

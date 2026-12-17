@@ -70,8 +70,8 @@ export function BridgeChoiceExercise({
 
           let styles = 'border border-[var(--color-border)] bg-[var(--color-surface)] hover:border-[var(--color-primary)]/30';
           if (answered) {
-            if (isCorrect) styles = 'border-emerald-500/40 bg-emerald-500/10';
-            else if (isSelected) styles = 'border-red-500/40 bg-red-500/10';
+            if (isCorrect) styles = 'border-success/40 bg-success/10';
+            else if (isSelected) styles = 'border-error/40 bg-error/10';
             else styles = 'opacity-40 border-[var(--color-border)]';
           } else if (isSelected) {
             styles = 'border-[var(--color-primary)] bg-[var(--color-primary-light)]';
@@ -87,8 +87,8 @@ export function BridgeChoiceExercise({
             >
               <span className="flex items-center justify-between gap-2">
                 {option.text}
-                {answered && isCorrect && <CheckCircle2 size={16} className="text-emerald-500 shrink-0" />}
-                {answered && isSelected && !isCorrect && <XCircle size={16} className="text-red-500 shrink-0" />}
+                {answered && isCorrect && <CheckCircle2 size={16} className="text-success shrink-0" />}
+                {answered && isSelected && !isCorrect && <XCircle size={16} className="text-error shrink-0" />}
               </span>
             </button>
           );

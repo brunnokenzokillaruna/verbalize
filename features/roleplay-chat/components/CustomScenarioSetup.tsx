@@ -181,10 +181,10 @@ export function CustomScenarioSetup({
             type="button"
             disabled={!aiRole || !userRole || objective.trim().length < 4}
             onClick={confirm}
-            className="w-full rounded-2xl py-3.5 text-sm font-extrabold text-white cursor-pointer disabled:opacity-40"
+            className="w-full rounded-2xl py-3.5 text-sm font-extrabold text-on-accent cursor-pointer disabled:opacity-40"
             style={{
               backgroundColor: 'var(--color-primary)',
-              boxShadow: '0 4px 0 color-mix(in srgb, var(--color-primary) 70%, black)',
+              boxShadow: '0 4px 0 color-mix(in srgb, var(--color-primary) 70%, var(--color-shadow))',
             }}
           >
             Usar este cenário

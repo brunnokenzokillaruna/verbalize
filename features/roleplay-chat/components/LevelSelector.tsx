@@ -69,7 +69,7 @@ export function LevelSelector({
                 style={
                   active
                     ? {
-                        color: '#F3E7C3',
+                        color: 'var(--color-on-cover)',
                         background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
                       }
                     : undefined

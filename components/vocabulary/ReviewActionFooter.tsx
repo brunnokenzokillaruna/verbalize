@@ -77,7 +77,7 @@ export function ReviewActionFooter({
               : lastCorrect
                 ? 'var(--color-success)'
                 : theme.accent,
-            color: !answered && !isExerciseReady ? 'var(--color-text-muted)' : '#fff',
+            color: !answered && !isExerciseReady ? 'var(--color-text-muted)' : 'var(--color-light)',
             boxShadow:
               answered || isExerciseReady ? `0 3px 0 ${theme.accentDark}` : 'none',
           }}

@@ -13,13 +13,13 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantStyles: Record<Variant, string> = {
   primary:
-    'text-white font-semibold shadow-sm active:scale-95',
+    'text-on-accent font-semibold shadow-sm active:scale-95',
   secondary:
     'font-medium border active:scale-95',
   ghost:
     'font-medium active:scale-95',
   danger:
-    'text-white font-semibold active:scale-95',
+    'text-on-accent font-semibold active:scale-95',
   google:
     'font-medium border shadow-sm active:scale-95 flex items-center justify-center gap-3',
 };

@@ -121,8 +121,8 @@ function LanguageCard({
         borderColor: selected ? 'var(--color-primary)' : 'var(--color-border)',
         transform: selected ? 'scale(1.01)' : 'scale(1)',
         boxShadow: selected
-          ? '0 12px 24px rgba(29, 94, 212, 0.1)'
-          : '0 2px 8px rgba(0,0,0,0.02)',
+          ? '0 12px 24px color-mix(in srgb, var(--color-primary) 10%, transparent)'
+          : '0 2px 8px color-mix(in srgb, var(--color-shadow) 2%, transparent)',
       }}
     >
       <div className="flex items-center justify-between mb-3">
@@ -134,7 +134,7 @@ function LanguageCard({
               background: 'linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))',
             }}
           >
-            <Check size={14} color="white" strokeWidth={3} />
+            <Check size={14} color="var(--color-light)" strokeWidth={3} />
           </div>
         )}
       </div>
@@ -151,7 +151,7 @@ function LanguageCard({
       <div 
         className="mt-3 inline-flex items-center gap-1.5 self-start rounded-full px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider transition-opacity duration-300"
         style={{ 
-          backgroundColor: selected ? 'rgba(29, 94, 212, 0.1)' : 'var(--color-surface-raised)',
+          backgroundColor: selected ? 'color-mix(in srgb, var(--color-primary) 10%, transparent)' : 'var(--color-surface-raised)',
           color: selected ? 'var(--color-primary)' : 'var(--color-text-muted)',
           opacity: selected ? 1 : 0.7
         }}
@@ -276,7 +276,7 @@ export default function OnboardingPage() {
       <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
         <div
           className="absolute -top-32 -right-32 h-64 w-64 rounded-full blur-[80px]"
-          style={{ background: 'radial-gradient(circle, rgba(29,94,212,0.1) 0%, transparent 70%)' }}
+          style={{ background: 'radial-gradient(circle, color-mix(in srgb, var(--color-primary) 10%, transparent) 0%, transparent 70%)' }}
         />
       </div>
 
@@ -314,7 +314,7 @@ export default function OnboardingPage() {
         {/* ── Step 0: Name ── */}
         {step === 0 && (
           <div className="flex flex-col animate-slide-up-spring">
-            <HeroIcon gradient="linear-gradient(135deg, #ebf3ff, #d1e3ff)" icon={User}>
+            <HeroIcon gradient="linear-gradient(135deg, var(--color-primary-light), var(--color-primary-light))" icon={User}>
               👋
             </HeroIcon>
             <h2
@@ -344,7 +344,7 @@ export default function OnboardingPage() {
         {/* ── Step 1: Profession + Goal ── */}
         {step === 1 && (
           <div className="flex flex-col animate-slide-up-spring">
-            <HeroIcon gradient="linear-gradient(135deg, #fffbeb, #fef3c7)" icon={Target}>
+            <HeroIcon gradient="linear-gradient(135deg, var(--color-vocab-bg), var(--color-vocab-bg))" icon={Target}>
               🎯
             </HeroIcon>
             <h2
@@ -396,7 +396,7 @@ export default function OnboardingPage() {
         {/* ── Step 2: Interests ── */}
         {step === 2 && (
           <div className="flex flex-col animate-slide-up-spring">
-            <HeroIcon gradient="linear-gradient(135deg, #f0fdf4, #dcfce7)" icon={Sparkles}>
+            <HeroIcon gradient="linear-gradient(135deg, var(--color-success-bg), var(--color-success-bg))" icon={Sparkles}>
               ✨
             </HeroIcon>
             <h2
@@ -449,7 +449,7 @@ export default function OnboardingPage() {
         {/* ── Step 3: Language selection ── */}
         {step === 3 && (
           <div className="flex flex-col animate-slide-up-spring">
-            <HeroIcon gradient="linear-gradient(135deg, #eff6ff, #dbeafe)" icon={Globe2}>
+            <HeroIcon gradient="linear-gradient(135deg, var(--color-info-bg), var(--color-info-bg))" icon={Globe2}>
               🌍
             </HeroIcon>
             <h2
@@ -495,7 +495,7 @@ export default function OnboardingPage() {
             onClick={handleNext}
             className="flex items-center justify-center gap-2 py-3.5 rounded-xl shadow-md transition-all duration-300"
             style={{ 
-              boxShadow: canAdvance() ? '0 8px 16px rgba(29, 94, 212, 0.2)' : 'none',
+              boxShadow: canAdvance() ? '0 8px 16px color-mix(in srgb, var(--color-primary) 20%, transparent)' : 'none',
             }}
           >
             {step === TOTAL_STEPS - 1 ? (

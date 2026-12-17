@@ -53,11 +53,11 @@ export function InferenceToneExercise({
       <div
         className="rounded-xl p-4 border"
         style={{
-          backgroundColor: 'rgba(99, 102, 241, 0.08)',
-          borderColor: 'rgba(99, 102, 241, 0.25)',
+          backgroundColor: 'color-mix(in srgb, var(--color-verb) 8%, transparent)',
+          borderColor: 'color-mix(in srgb, var(--color-verb) 25%, transparent)',
         }}
       >
-        <p className="text-[10px] font-black uppercase tracking-widest text-[#6366f1] mb-2">
+        <p className="text-[10px] font-black uppercase tracking-widest text-verb mb-2">
           Tom da fala
         </p>
         <p className="text-sm text-[var(--color-text-secondary)] mb-3">{data.contextPt}</p>
@@ -118,7 +118,7 @@ export function InferenceToneExercise({
       </div>
 
       {answered && (
-        <div className="px-1 border-l-2 border-[#6366f1]/30 pl-4 py-2">
+        <div className="px-1 border-l-2 border-verb/30 pl-4 py-2">
           <p className="text-sm italic leading-relaxed text-[var(--color-text-muted)]">
             {data.explanationPt}
           </p>

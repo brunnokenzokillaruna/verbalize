@@ -24,7 +24,7 @@ export default function Error({
         className="flex h-20 w-20 items-center justify-center rounded-3xl text-4xl"
         style={{
           backgroundColor: 'var(--color-error-bg)',
-          border: '1.5px solid rgba(220,38,38,0.2)',
+          border: '1.5px solid color-mix(in srgb, var(--color-error) 20%, transparent)',
         }}
         aria-hidden="true"
       >
@@ -42,7 +42,7 @@ export default function Error({
         <button
           type="button"
           onClick={reset}
-          className="w-full rounded-2xl px-6 py-3.5 text-base font-semibold text-white transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          className="w-full rounded-2xl px-6 py-3.5 text-base font-semibold text-on-accent transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           style={{ backgroundColor: 'var(--color-primary)' }}
         >
           Tentar novamente

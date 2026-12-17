@@ -15,7 +15,7 @@ export function LessonErrorScreen({ onRetry, onExit }: LessonErrorScreenProps) {
         className="flex h-20 w-20 items-center justify-center rounded-3xl text-4xl animate-scale-in"
         style={{
           backgroundColor: 'var(--color-error-bg)',
-          border: '1.5px solid rgba(220,38,38,0.2)',
+          border: '1.5px solid color-mix(in srgb, var(--color-error) 20%, transparent)',
         }}
       >
         ⚠️
@@ -32,10 +32,10 @@ export function LessonErrorScreen({ onRetry, onExit }: LessonErrorScreenProps) {
         <button
           type="button"
           onClick={onRetry}
-          className="cta-shimmer relative w-full overflow-hidden rounded-2xl px-8 py-4 text-base font-bold text-white transition-all active:scale-95"
+          className="cta-shimmer relative w-full overflow-hidden rounded-2xl px-8 py-4 text-base font-bold text-on-accent transition-all active:scale-95"
           style={{
-            background: 'linear-gradient(135deg, var(--color-primary) 0%, #2563eb 100%)',
-            boxShadow: '0 6px 20px rgba(29,94,212,0.3)',
+            background: 'linear-gradient(135deg, var(--color-primary) 0%, var(--color-info) 100%)',
+            boxShadow: '0 6px 20px color-mix(in srgb, var(--color-primary) 30%, transparent)',
           }}
         >
           Tentar novamente

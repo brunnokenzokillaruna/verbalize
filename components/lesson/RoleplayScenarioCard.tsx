@@ -61,10 +61,10 @@ export function RoleplayScenarioCard({
 
       <div className="flex items-start gap-3 mt-1">
         <div
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-bold text-lg shadow-md ring-2 ring-white/10"
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-bold text-lg shadow-md ring-2 ring-text-primary/10"
           style={{
-            background: 'linear-gradient(135deg, #a78bfa 0%, #7c3aed 100%)',
-            color: '#fff',
+            background: 'linear-gradient(135deg, var(--color-verb) 0%, var(--color-verb) 100%)',
+            color: 'var(--color-light)',
           }}
         >
           {inferred.avatar}
@@ -74,7 +74,7 @@ export function RoleplayScenarioCard({
             {interlocutorLabel}
           </span>
           <div
-            className="rounded-2xl rounded-tl-none px-4.5 py-3 border border-white/5 shadow-lg relative animate-slide-up-spring"
+            className="rounded-2xl rounded-tl-none px-4.5 py-3 border border-text-primary/5 shadow-lg relative animate-slide-up-spring"
             style={{ backgroundColor: 'var(--color-surface-raised)' }}
           >
             <p className="text-base font-semibold text-[var(--color-text-primary)] leading-relaxed">

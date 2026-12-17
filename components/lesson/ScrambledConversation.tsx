@@ -45,17 +45,17 @@ function LineCard({
       style={{
         backgroundColor:
           tone === 'correct'
-            ? 'rgba(16,185,129,0.08)'
+            ? 'color-mix(in srgb, var(--color-success) 8%, transparent)'
             : tone === 'wrong'
-              ? 'rgba(239,68,68,0.08)'
+              ? 'color-mix(in srgb, var(--color-error) 8%, transparent)'
               : selected
                 ? 'var(--color-primary-light)'
                 : 'var(--color-surface)',
         borderColor:
           tone === 'correct'
-            ? 'rgba(16,185,129,0.45)'
+            ? 'color-mix(in srgb, var(--color-success) 45%, transparent)'
             : tone === 'wrong'
-              ? 'rgba(239,68,68,0.45)'
+              ? 'color-mix(in srgb, var(--color-error) 45%, transparent)'
               : selected
                 ? 'var(--color-primary)'
                 : 'var(--color-border)',
@@ -68,8 +68,8 @@ function LineCard({
         </span>
       )}
       <span className="text-[15px] font-semibold leading-relaxed text-[var(--color-text-primary)]">{text}</span>
-      {tone === 'correct' && <CheckCircle2 size={18} className="ml-auto shrink-0 text-emerald-500" />}
-      {tone === 'wrong' && <XCircle size={18} className="ml-auto shrink-0 text-red-500" />}
+      {tone === 'correct' && <CheckCircle2 size={18} className="ml-auto shrink-0 text-success" />}
+      {tone === 'wrong' && <XCircle size={18} className="ml-auto shrink-0 text-error" />}
     </button>
   );
 }

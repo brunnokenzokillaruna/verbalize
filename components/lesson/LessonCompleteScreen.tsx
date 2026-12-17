@@ -30,12 +30,12 @@ export function LessonCompleteScreen({
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         <div
           className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 h-72 w-72 rounded-full blur-3xl opacity-30"
-          style={{ background: 'radial-gradient(circle, rgba(29,94,212,0.4) 0%, transparent 70%)' }}
+          style={{ background: 'radial-gradient(circle, color-mix(in srgb, var(--color-primary) 40%, transparent) 0%, transparent 70%)' }}
         />
         {isPerfect && (
           <div
             className="absolute bottom-1/4 left-1/2 -translate-x-1/2 h-48 w-48 rounded-full blur-3xl opacity-25"
-            style={{ background: 'radial-gradient(circle, rgba(217,119,6,0.5) 0%, transparent 70%)' }}
+            style={{ background: 'radial-gradient(circle, color-mix(in srgb, var(--color-vocab) 50%, transparent) 0%, transparent 70%)' }}
           />
         )}
       </div>
@@ -46,16 +46,16 @@ export function LessonCompleteScreen({
           className="flex h-28 w-28 items-center justify-center rounded-3xl border-2 border-b-[6px] shadow-lg"
           style={{
             background: isPerfect
-              ? 'linear-gradient(135deg, #f59e0b, #d97706)'
-              : 'linear-gradient(135deg, var(--color-primary), #2563eb)',
-            borderColor: isPerfect ? '#f59e0b' : '#3b82f6',
-            borderBottomColor: 'rgba(0, 0, 0, 0.35)',
+              ? 'linear-gradient(135deg, var(--color-highlight), var(--color-vocab))'
+              : 'linear-gradient(135deg, var(--color-primary), var(--color-info))',
+            borderColor: isPerfect ? 'var(--color-highlight)' : 'var(--color-primary)',
+            borderBottomColor: 'color-mix(in srgb, var(--color-shadow) 35%, transparent)',
             boxShadow: isPerfect
-              ? '0 12px 40px rgba(217,119,6,0.3)'
-              : '0 12px 40px rgba(29,94,212,0.3)',
+              ? '0 12px 40px color-mix(in srgb, var(--color-vocab) 30%, transparent)'
+              : '0 12px 40px color-mix(in srgb, var(--color-primary) 30%, transparent)',
           }}
         >
-          <Trophy size={48} color="white" />
+          <Trophy size={48} color="var(--color-light)" />
         </div>
         {isPerfect && (
           <span className="absolute -top-2 -right-2 text-2xl animate-bounce">⭐</span>
@@ -86,9 +86,9 @@ export function LessonCompleteScreen({
           <div
             className="mt-5 inline-flex items-center gap-2 rounded-xl px-4 py-2 text-[10px] font-black uppercase tracking-widest border animate-slide-up"
             style={{
-              backgroundColor: 'rgba(16,185,129,0.06)',
+              backgroundColor: 'color-mix(in srgb, var(--color-success) 6%, transparent)',
               color: 'var(--color-success)',
-              borderColor: 'rgba(16,185,129,0.2)',
+              borderColor: 'color-mix(in srgb, var(--color-success) 20%, transparent)',
               borderBottomWidth: '3px',
               borderBottomColor: 'var(--color-success)',
               animationDelay: '400ms',
@@ -102,15 +102,15 @@ export function LessonCompleteScreen({
       </div>
 
       {/* Score bar */}
-      <div className="w-full max-w-xs animate-slide-up delay-150 rounded-full border border-[var(--color-border)] p-[3px] bg-[var(--color-surface-raised)] shadow-[inset_0_1px_3px_rgba(0,0,0,0.05)]">
-        <div className="h-3 w-full rounded-full overflow-hidden bg-black/5 dark:bg-white/5">
+      <div className="w-full max-w-xs animate-slide-up delay-150 rounded-full border border-[var(--color-border)] p-[3px] bg-[var(--color-surface-raised)] shadow-[inset_0_1px_3px_color-mix(in_srgb,var(--color-shadow)_5%,transparent)]">
+        <div className="h-3 w-full rounded-full overflow-hidden bg-text-primary/5">
           <div
             className="h-full rounded-full transition-all duration-1000 ease-[cubic-bezier(0.34,1.56,0.64,1)]"
             style={{
               width: `${pct}%`,
               background: isPerfect
-                ? 'linear-gradient(90deg, #f59e0b, #fbbf24)'
-                : 'linear-gradient(90deg, var(--color-primary), #60a5fa)',
+                ? 'linear-gradient(90deg, var(--color-highlight), var(--color-highlight))'
+                : 'linear-gradient(90deg, var(--color-primary), var(--color-primary-dark))',
             }}
           />
         </div>
@@ -134,7 +134,7 @@ export function LessonCompleteScreen({
                 className="rounded-xl px-3 py-1.5 text-sm font-bold border border-b-[2px] transition-all hover:scale-105"
                 style={{
                   backgroundColor: 'var(--color-vocab-bg)',
-                  borderColor: 'rgba(217,119,6,0.25)',
+                  borderColor: 'color-mix(in srgb, var(--color-vocab) 25%, transparent)',
                   borderBottomColor: 'var(--color-vocab)',
                   color: 'var(--color-vocab)',
                 }}
@@ -151,11 +151,11 @@ export function LessonCompleteScreen({
         <button
           type="button"
           onClick={onExit}
-          className="cta-shimmer relative flex w-full items-center justify-center rounded-2xl py-4 text-base font-bold text-white transition-all duration-100 active:translate-y-[2px] active:border-b-[2px] border border-b-[4px]"
+          className="cta-shimmer relative flex w-full items-center justify-center rounded-2xl py-4 text-base font-bold text-on-accent transition-all duration-100 active:translate-y-[2px] active:border-b-[2px] border border-b-[4px]"
           style={{
-            background: 'linear-gradient(135deg, var(--color-primary) 0%, #2563eb 100%)',
-            borderBottomColor: 'rgba(0, 0, 0, 0.35)',
-            boxShadow: '0 8px 24px rgba(29,94,212,0.3)',
+            background: 'linear-gradient(135deg, var(--color-primary) 0%, var(--color-info) 100%)',
+            borderBottomColor: 'color-mix(in srgb, var(--color-shadow) 35%, transparent)',
+            boxShadow: '0 8px 24px color-mix(in srgb, var(--color-primary) 30%, transparent)',
           }}
         >
           Retornar ao Painel

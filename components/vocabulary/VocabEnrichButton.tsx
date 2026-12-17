@@ -51,7 +51,7 @@ export function VocabEnrichButton({
       className="flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-bold transition-all active:scale-95 disabled:opacity-60"
       style={{
         backgroundColor: 'var(--color-primary)',
-        color: '#fff',
+        color: 'var(--color-light)',
         boxShadow: '0 2px 0 color-mix(in srgb, var(--color-primary) 35%, transparent)',
         cursor: loading ? 'wait' : 'pointer',
       }}

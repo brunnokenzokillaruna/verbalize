@@ -20,7 +20,7 @@ export function VerbSprintCard({ verbCount, bestScore, loading, onStart }: VerbS
         <span
           className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full"
           style={{
-            color: '#F3E7C3',
+            color: 'var(--color-on-cover)',
             background: 'linear-gradient(160deg, var(--vz-cover) 0%, var(--vz-cover-deep) 100%)',
           }}
           aria-hidden
@@ -45,7 +45,7 @@ export function VerbSprintCard({ verbCount, bestScore, loading, onStart }: VerbS
           disabled={loading}
           className="flex h-12 flex-1 items-center justify-center gap-2 rounded-xl px-5 text-[15px] font-bold transition-transform active:translate-y-0.5 disabled:opacity-70 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           style={{
-            color: '#F3E7C3',
+            color: 'var(--color-on-cover)',
             background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
             boxShadow: loading ? 'none' : '0 3px 0 var(--color-primary-dark)',
           }}

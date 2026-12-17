@@ -170,18 +170,18 @@ export function ShadowingExercise({
       <div
         className="flex items-start gap-3 rounded-xl p-4"
         style={{
-          backgroundColor: 'rgba(219, 39, 119, 0.08)',
-          border: '1px solid rgba(219, 39, 119, 0.25)',
+          backgroundColor: 'color-mix(in srgb, var(--color-info) 8%, transparent)',
+          border: '1px solid color-mix(in srgb, var(--color-info) 25%, transparent)',
         }}
       >
         <div
           className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg"
-          style={{ backgroundColor: 'rgba(219, 39, 119, 0.15)', color: '#db2777' }}
+          style={{ backgroundColor: 'color-mix(in srgb, var(--color-info) 15%, transparent)', color: 'var(--color-info)' }}
         >
           <Volume2 size={18} />
         </div>
         <div className="flex flex-col gap-1">
-          <span className="text-[9px] font-black uppercase tracking-[0.2em] text-[#db2777]">
+          <span className="text-[9px] font-black uppercase tracking-[0.2em] text-info">
             Shadowing
           </span>
           <p className="text-sm font-medium leading-relaxed text-[var(--color-text-primary)]">
@@ -194,7 +194,7 @@ export function ShadowingExercise({
         <p className="font-display text-2xl font-bold leading-relaxed text-[var(--color-text-primary)]">
           {data.text}
         </p>
-        <p className="text-xs font-medium italic text-[var(--color-text-muted)] opacity-70 border-l-2 border-[#db2777]/30 pl-4">
+        <p className="text-xs font-medium italic text-[var(--color-text-muted)] opacity-70 border-l-2 border-info/30 pl-4">
           {data.translation}
         </p>
         {data.tip && (
@@ -207,8 +207,8 @@ export function ShadowingExercise({
           <button
             type="button"
             onClick={startShadowing}
-            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-white transition-all duration-300 active:scale-95 shadow-sm"
-            style={{ backgroundColor: '#db2777' }}
+            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-on-accent transition-all duration-300 active:scale-95 shadow-sm"
+            style={{ backgroundColor: 'var(--color-info)' }}
           >
             <Mic size={16} />
             <span>Iniciar shadowing</span>
@@ -228,10 +228,10 @@ export function ShadowingExercise({
         {phase === 'shadowing' && (
           <>
             <div
-              className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-white"
-              style={{ backgroundColor: '#db2777' }}
+              className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-on-accent"
+              style={{ backgroundColor: 'var(--color-info)' }}
             >
-              <span className="h-2 w-2 rounded-full bg-white animate-pulse" />
+              <span className="h-2 w-2 rounded-full bg-light animate-pulse" />
               <span>{isPlaying ? 'Fale junto com o áudio' : 'Finalizando…'}</span>
             </div>
             <button
@@ -257,8 +257,8 @@ export function ShadowingExercise({
       </div>
 
       {recordError && (
-        <div className="p-3 rounded-lg bg-red-50 border border-red-100">
-          <p className="text-[11px] font-medium text-red-600">{recordError}</p>
+        <div className="p-3 rounded-lg bg-error-bg border border-error/30">
+          <p className="text-[11px] font-medium text-error">{recordError}</p>
         </div>
       )}
 
@@ -291,7 +291,7 @@ export function ShadowingExercise({
             <button
               type="button"
               onClick={() => submit(isCorrect ?? false, false)}
-              className="flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold bg-[#db2777] text-white"
+              className="flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold bg-info text-on-accent"
             >
               <Send size={16} />
               Enviar resposta
@@ -322,7 +322,7 @@ export function ShadowingExercise({
         <button
           type="button"
           onClick={() => submit(true, true)}
-          className="flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold bg-[#db2777] text-white"
+          className="flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold bg-info text-on-accent"
         >
           <Send size={16} />
           Continuar sem áudio

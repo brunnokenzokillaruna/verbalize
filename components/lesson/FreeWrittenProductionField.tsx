@@ -138,7 +138,7 @@ export function FreeWrittenProductionField({
             <button
               type="button"
               onClick={onContinueAnyway}
-              className="flex items-center justify-center gap-1.5 rounded-xl py-3 text-xs font-bold text-white bg-[var(--color-primary)]"
+              className="flex items-center justify-center gap-1.5 rounded-xl py-3 text-xs font-bold text-on-accent bg-[var(--color-primary)]"
             >
               Continuar
               <SkipForward size={14} />

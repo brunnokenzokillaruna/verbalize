@@ -11,7 +11,7 @@ export function FallbackNoMic({ onSkip }: FallbackNoMicProps) {
       <button
         type="button"
         onClick={onSkip}
-        className="flex w-full items-center justify-center gap-2 rounded-2xl py-3.5 text-sm font-bold text-white transition active:scale-[0.98] min-h-[48px] bg-primary"
+        className="flex w-full items-center justify-center gap-2 rounded-2xl py-3.5 text-sm font-bold text-on-accent transition active:scale-[0.98] min-h-[48px] bg-primary"
       >
         Li em voz alta — continuar
       </button>

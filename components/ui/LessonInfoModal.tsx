@@ -32,7 +32,7 @@ export function LessonInfoModal({
   return (
     <div
       className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 animate-fade-in"
-      style={{ backgroundColor: 'rgba(0,0,0,0.5)', backdropFilter: 'blur(8px)' }}
+      style={{ backgroundColor: 'color-mix(in srgb, var(--color-shadow) 50%, transparent)', backdropFilter: 'blur(8px)' }}
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
@@ -72,9 +72,9 @@ export function LessonInfoModal({
           <button
             onClick={onStart}
             disabled={isLocked}
-            className={`relative flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-2xl py-4 text-sm font-black uppercase tracking-widest text-white transition-all ${isLocked ? 'bg-gray-400 opacity-50 cursor-not-allowed hidden' : 'bg-primary active:scale-[0.98] cta-shimmer'}`}
+            className={`relative flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-2xl py-4 text-sm font-black uppercase tracking-widest text-on-accent transition-all ${isLocked ? 'bg-text-muted opacity-50 cursor-not-allowed hidden' : 'bg-primary active:scale-[0.98] cta-shimmer'}`}
             style={{
-               boxShadow: isLocked ? 'none' : '0 8px 20px rgba(29, 94, 212, 0.3)',
+               boxShadow: isLocked ? 'none' : '0 8px 20px color-mix(in srgb, var(--color-primary) 30%, transparent)',
                display: isLocked ? 'none' : 'flex'
             }}
           >

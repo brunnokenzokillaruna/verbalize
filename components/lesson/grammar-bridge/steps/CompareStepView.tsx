@@ -41,7 +41,7 @@ function SpotSentence({
         newVerbs={newVerbs}
         onWordClick={onWordClick}
         className="text-sm sm:text-base font-black text-text-primary text-center leading-snug"
-        highlightClassName="bg-[var(--color-primary)] text-white px-1 py-0.5 rounded font-bold"
+        highlightClassName="bg-[var(--color-primary)] text-on-accent px-1 py-0.5 rounded font-bold"
       />
     );
   }
@@ -55,7 +55,7 @@ function SpotSentence({
             key={index}
             type="button"
             onClick={onSpot}
-            className="rounded bg-[var(--color-primary)] px-1 py-0.5 font-bold text-white"
+            className="rounded bg-[var(--color-primary)] px-1 py-0.5 font-bold text-on-accent"
             aria-label="É aqui que muda"
           >
             {part}

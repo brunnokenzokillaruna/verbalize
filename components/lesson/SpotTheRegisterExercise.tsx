@@ -81,8 +81,8 @@ export function SpotTheRegisterExercise({
               style={
                 isWrong
                   ? {
-                      backgroundColor: 'rgba(124, 58, 237, 0.1)',
-                      borderColor: 'rgba(124, 58, 237, 0.35)',
+                      backgroundColor: 'color-mix(in srgb, var(--color-verb) 10%, transparent)',
+                      borderColor: 'color-mix(in srgb, var(--color-verb) 35%, transparent)',
                     }
                   : {
                       backgroundColor: 'var(--color-surface-raised)',
@@ -93,19 +93,19 @@ export function SpotTheRegisterExercise({
               <div className="flex items-start gap-2">
                 <span
                   className="text-[10px] font-black uppercase tracking-wider shrink-0 mt-0.5"
-                  style={{ color: isWrong ? '#7c3aed' : 'var(--color-text-muted)' }}
+                  style={{ color: isWrong ? 'var(--color-verb)' : 'var(--color-text-muted)' }}
                 >
                   {index + 1}.
                 </span>
                 <p
                   className="text-sm font-semibold leading-relaxed"
-                  style={{ color: isWrong ? '#5b21b6' : 'var(--color-text-primary)' }}
+                  style={{ color: isWrong ? 'var(--color-verb)' : 'var(--color-text-primary)' }}
                 >
                   {line}
                 </p>
               </div>
               {isWrong && (
-                <div className="mt-2 flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-[#7c3aed]">
+                <div className="mt-2 flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-verb">
                   <AlertTriangle size={12} />
                   Registro inadequado
                 </div>
@@ -118,18 +118,18 @@ export function SpotTheRegisterExercise({
       <div
         className="flex items-start gap-3 rounded-xl p-4 border"
         style={{
-          backgroundColor: 'rgba(124, 58, 237, 0.08)',
-          borderColor: 'rgba(124, 58, 237, 0.25)',
+          backgroundColor: 'color-mix(in srgb, var(--color-verb) 8%, transparent)',
+          borderColor: 'color-mix(in srgb, var(--color-verb) 25%, transparent)',
         }}
       >
         <div
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg"
-          style={{ backgroundColor: 'rgba(124, 58, 237, 0.15)', color: '#7c3aed' }}
+          style={{ backgroundColor: 'color-mix(in srgb, var(--color-verb) 15%, transparent)', color: 'var(--color-verb)' }}
         >
           <UserCog size={18} />
         </div>
         <div>
-          <p className="text-[10px] font-black uppercase tracking-widest text-[#7c3aed] mb-1">
+          <p className="text-[10px] font-black uppercase tracking-widest text-verb mb-1">
             O que corrigir
           </p>
           <p className="text-sm text-[var(--color-text-primary)] mb-1">{data.registerIssuePt}</p>
@@ -157,11 +157,11 @@ export function SpotTheRegisterExercise({
 
       {answered && (
         <div
-          className="rounded-xl p-4.5 border-l-4 border-[#7c3aed]"
+          className="rounded-xl p-4.5 border-l-4 border-verb"
           style={{ backgroundColor: 'var(--color-surface-raised)' }}
         >
           <div className="flex items-center gap-2 mb-2">
-            <Lightbulb size={15} className="text-[#7c3aed]" />
+            <Lightbulb size={15} className="text-verb" />
             <span className="text-[10px] font-black uppercase tracking-wider text-[var(--color-text-muted)]">
               Uma correção modelo
             </span>

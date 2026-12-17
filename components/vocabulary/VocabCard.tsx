@@ -59,12 +59,12 @@ export function VocabCard({
             <div
               className="absolute inset-0"
               style={{
-                background: 'linear-gradient(to top, rgba(0,0,0,0.45) 0%, transparent 55%)',
+                background: 'linear-gradient(to top, color-mix(in srgb, var(--color-shadow) 45%, transparent) 0%, transparent 55%)',
               }}
             />
             <p
               className="absolute bottom-2 left-2.5 font-display text-lg font-bold leading-tight drop-shadow-sm"
-              style={{ color: '#fff' }}
+              style={{ color: 'var(--color-light)' }}
             >
               {item.word}
             </p>
@@ -79,7 +79,7 @@ export function VocabCard({
             }}
           >
             <span
-              className="filter drop-shadow-[0_2px_3px_rgba(0,0,0,0.1)] relative z-10 animate-float"
+              className="filter drop-shadow-[0_2px_3px_color-mix(in_srgb,var(--color-shadow)_10%,transparent)] relative z-10 animate-float"
               style={{
                 color: 'var(--color-vocab)',
                 animationDelay: '0.2s',
@@ -93,7 +93,7 @@ export function VocabCard({
               style={{
                 color: 'var(--color-vocab)',
                 textShadow:
-                  '0.5px 0.5px 0px var(--color-surface), -0.5px -0.5px 0px rgba(0,0,0,0.15)',
+                  '0.5px 0.5px 0px var(--color-surface), -0.5px -0.5px 0px color-mix(in srgb, var(--color-shadow) 15%, transparent)',
               }}
             >
               {item.word}
@@ -115,10 +115,10 @@ export function VocabCard({
         <span
           className="absolute top-2 right-2 rounded-full px-2 py-0.5 text-[11px] font-bold shadow-sm"
           style={{
-            backgroundColor: imageUrl ? 'rgba(0,0,0,0.55)' : 'var(--color-surface)',
-            color: imageUrl ? '#fff' : barColor,
+            backgroundColor: imageUrl ? 'color-mix(in srgb, var(--color-shadow) 55%, transparent)' : 'var(--color-surface)',
+            color: imageUrl ? 'var(--color-light)' : barColor,
             backdropFilter: imageUrl ? 'blur(4px)' : undefined,
-            border: imageUrl ? undefined : `1px solid ${barColor}30`,
+            border: imageUrl ? undefined : `1px solid color-mix(in srgb, ${barColor} 19%, transparent)`,
           }}
         >
           {SRS_LABELS[level]}

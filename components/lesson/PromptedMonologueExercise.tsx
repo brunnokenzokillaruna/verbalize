@@ -93,18 +93,18 @@ export function PromptedMonologueExercise({
       <div
         className="flex items-start gap-3 rounded-xl p-4 border"
         style={{
-          backgroundColor: 'rgba(225, 29, 72, 0.08)',
-          borderColor: 'rgba(225, 29, 72, 0.25)',
+          backgroundColor: 'color-mix(in srgb, var(--color-vocab) 8%, transparent)',
+          borderColor: 'color-mix(in srgb, var(--color-vocab) 25%, transparent)',
         }}
       >
         <div
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg"
-          style={{ backgroundColor: 'rgba(225, 29, 72, 0.15)', color: '#e11d48' }}
+          style={{ backgroundColor: 'color-mix(in srgb, var(--color-vocab) 15%, transparent)', color: 'var(--color-vocab)' }}
         >
           <Podcast size={18} />
         </div>
         <div>
-          <p className="text-[10px] font-black uppercase tracking-widest text-[#e11d48] mb-1">
+          <p className="text-[10px] font-black uppercase tracking-widest text-vocab mb-1">
             Mini-monólogo
           </p>
           <p className="text-sm font-medium leading-relaxed text-[var(--color-text-primary)]">
@@ -121,7 +121,7 @@ export function PromptedMonologueExercise({
           {data.promptPt}
         </p>
         <p className="text-sm text-[var(--color-text-secondary)] flex items-center gap-2">
-          <Mic size={14} className="text-[#e11d48] shrink-0" />
+          <Mic size={14} className="text-vocab shrink-0" />
           {data.speakingGoalPt}
         </p>
       </div>
@@ -130,12 +130,12 @@ export function PromptedMonologueExercise({
         <div
           className="rounded-xl p-4 border border-dashed"
           style={{
-            backgroundColor: 'rgba(225, 29, 72, 0.04)',
-            borderColor: 'rgba(225, 29, 72, 0.2)',
+            backgroundColor: 'color-mix(in srgb, var(--color-vocab) 4%, transparent)',
+            borderColor: 'color-mix(in srgb, var(--color-vocab) 20%, transparent)',
           }}
         >
           <div className="flex items-center gap-2 mb-2">
-            <ListChecks size={14} className="text-[#e11d48]" />
+            <ListChecks size={14} className="text-vocab" />
             <p className="text-[10px] font-black uppercase tracking-widest text-[var(--color-text-muted)]">
               Pontos para abordar
             </p>
@@ -146,7 +146,7 @@ export function PromptedMonologueExercise({
                 key={point}
                 className="text-sm text-[var(--color-text-secondary)] leading-relaxed flex gap-2"
               >
-                <span className="text-[#e11d48] font-bold">•</span>
+                <span className="text-vocab font-bold">•</span>
                 {point}
               </li>
             ))}

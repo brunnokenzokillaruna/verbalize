@@ -70,14 +70,14 @@ export function LessonContinueButton({
             : phase === 'role-play'
               ? 'var(--color-success)'
               : 'linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
-          color: disabled ? 'var(--color-text-muted)' : '#fff',
+          color: disabled ? 'var(--color-text-muted)' : 'var(--color-light)',
           borderBottomWidth: disabled ? '1px' : '4px',
-          borderBottomColor: disabled ? 'var(--color-border)' : 'rgba(0, 0, 0, 0.35)',
+          borderBottomColor: disabled ? 'var(--color-border)' : 'color-mix(in srgb, var(--color-shadow) 35%, transparent)',
           boxShadow: disabled
             ? 'none'
             : phase === 'role-play'
-              ? '0 6px 16px rgba(16,185,129,0.3)'
-              : '0 6px 16px rgba(29,94,212,0.25)',
+              ? '0 6px 16px color-mix(in srgb, var(--color-success) 30%, transparent)'
+              : '0 6px 16px color-mix(in srgb, var(--color-primary) 25%, transparent)',
         }}
       >
         {isLoading ? (

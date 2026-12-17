@@ -20,7 +20,7 @@ export default function LandingPage() {
         <AuthModalFromQuery />
       </Suspense>
       <div
-        className="relative min-h-dvh overflow-x-hidden flex flex-col items-center selection:bg-[var(--color-primary)] selection:text-white"
+        className="relative min-h-dvh overflow-x-hidden flex flex-col items-center selection:bg-[var(--color-primary)] selection:text-on-accent"
         style={{
           backgroundColor: 'var(--color-bg)',
           color: 'var(--color-text-primary)',

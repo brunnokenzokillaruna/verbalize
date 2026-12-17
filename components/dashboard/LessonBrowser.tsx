@@ -124,13 +124,13 @@ export function LessonBrowser({
                     ? 'var(--color-surface)'
                     : 'var(--color-surface-raised)',
                 color: isSelected
-                  ? '#fff'
+                  ? 'var(--color-light)'
                   : hasLessons
                     ? 'var(--color-text-primary)'
                     : 'var(--color-text-muted)',
                 border: `1.5px solid ${isSelected ? 'var(--color-primary)' : 'var(--color-border)'}`,
                 opacity: !hasLessons ? 0.5 : 1,
-                boxShadow: isSelected ? '0 4px 12px rgba(29,94,212,0.25)' : 'none',
+                boxShadow: isSelected ? '0 4px 12px color-mix(in srgb, var(--color-primary) 25%, transparent)' : 'none',
               }}
             >
               {level}
@@ -199,15 +199,15 @@ export function LessonBrowser({
                     className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-xs font-bold${isCurrent ? ' lesson-current-dot' : ''}`}
                     style={{
                       background: isCompleted
-                        ? 'linear-gradient(135deg, #059669, #10b981)'
+                        ? 'linear-gradient(135deg, var(--color-success), var(--color-success))'
                         : isCurrent
                           ? 'var(--color-primary)'
                           : 'var(--color-surface-raised)',
-                      color: isCompleted || isCurrent ? '#fff' : 'var(--color-text-muted)',
+                      color: isCompleted || isCurrent ? 'var(--color-light)' : 'var(--color-text-muted)',
                       boxShadow: isCompleted
-                        ? '0 2px 8px rgba(5,150,105,0.3)'
+                        ? '0 2px 8px color-mix(in srgb, var(--color-success) 30%, transparent)'
                         : isCurrent
-                          ? '0 2px 8px rgba(29,94,212,0.3)'
+                          ? '0 2px 8px color-mix(in srgb, var(--color-primary) 30%, transparent)'
                           : 'none',
                     }}
                   >

@@ -44,7 +44,7 @@ export function SegmentedControl<T extends string>({
                 background: active
                   ? 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)'
                   : 'transparent',
-                color: active ? '#F3E7C3' : 'var(--color-text-secondary)',
+                color: active ? 'var(--color-on-cover)' : 'var(--color-text-secondary)',
               }}
             >
               {option.labelPt}

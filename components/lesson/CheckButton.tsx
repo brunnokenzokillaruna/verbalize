@@ -44,10 +44,10 @@ export function CheckButton({
     <div className="fixed bottom-0 left-0 right-0 z-20 mx-auto max-w-lg md:max-w-2xl lg:max-w-4xl">
       {retryNotice && !isResult && (
         <div
-          className="border-t-4 border-amber-500 px-5 py-3"
+          className="border-t-4 border-warning px-5 py-3"
           style={{ backgroundColor: 'var(--color-warning-bg)' }}
         >
-          <p className="text-sm font-semibold text-amber-700">{retryNotice}</p>
+          <p className="text-sm font-semibold text-warning">{retryNotice}</p>
         </div>
       )}
 
@@ -110,14 +110,14 @@ export function CheckButton({
                     : 'var(--color-primary)',
             color: state === 'disabled' ? 'var(--color-text-muted)' : 'var(--color-text-inverse)',
             borderBottomWidth: state === 'disabled' ? '1px' : '4px',
-            borderBottomColor: state === 'disabled' ? 'var(--color-border)' : 'rgba(0, 0, 0, 0.35)',
+            borderBottomColor: state === 'disabled' ? 'var(--color-border)' : 'color-mix(in srgb, var(--color-shadow) 35%, transparent)',
             boxShadow:
               state !== 'disabled'
                 ? isCorrect
-                  ? '0 6px 16px rgba(16, 185, 129, 0.25)'
+                  ? '0 6px 16px color-mix(in srgb, var(--color-success) 25%, transparent)'
                   : state === 'incorrect'
-                    ? '0 6px 16px rgba(220, 38, 38, 0.25)'
-                    : '0 6px 16px rgba(29, 94, 212, 0.25)'
+                    ? '0 6px 16px color-mix(in srgb, var(--color-error) 25%, transparent)'
+                    : '0 6px 16px color-mix(in srgb, var(--color-primary) 25%, transparent)'
                 : 'none',
           }}
         >

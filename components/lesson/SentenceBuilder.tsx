@@ -108,8 +108,8 @@ export function SentenceBuilder({
           backgroundColor: 'var(--color-surface-raised)',
           border: `1.5px solid ${answered ? (isCorrect ? 'var(--color-success)' : 'var(--color-error)') : 'var(--color-border)'}`,
           boxShadow: answered 
-            ? (isCorrect ? '0 0 20px rgba(16, 185, 129, 0.05)' : '0 0 20px rgba(239, 68, 68, 0.05)')
-            : 'inset 0 2px 8px rgba(0,0,0,0.06)'
+            ? (isCorrect ? '0 0 20px color-mix(in srgb, var(--color-success) 5%, transparent)' : '0 0 20px color-mix(in srgb, var(--color-error) 5%, transparent)')
+            : 'inset 0 2px 8px color-mix(in srgb, var(--color-shadow) 6%, transparent)'
         }}
       >
         {selectedIndices.length === 0 ? (
@@ -145,7 +145,7 @@ export function SentenceBuilder({
                 >
                   {word}
                   {!answered && (
-                    <div className="absolute inset-0 bg-white/5 opacity-0 group-hover:opacity-100 transition-opacity rounded-xl" />
+                    <div className="absolute inset-0 bg-text-primary/5 opacity-0 group-hover:opacity-100 transition-opacity rounded-xl" />
                   )}
                 </button>
               );
@@ -197,9 +197,9 @@ export function SentenceBuilder({
             return (
               <div
                 key={index}
-                className="rounded-xl px-4 py-2.5 text-sm font-semibold select-none border border-dashed border-white/5 text-transparent pointer-events-none"
+                className="rounded-xl px-4 py-2.5 text-sm font-semibold select-none border border-dashed border-text-primary/5 text-transparent pointer-events-none"
                 style={{
-                  backgroundColor: 'rgba(255, 255, 255, 0.015)',
+                  backgroundColor: 'color-mix(in srgb, var(--color-light) 1.5%, transparent)',
                   userSelect: 'none',
                 }}
               >
@@ -214,18 +214,18 @@ export function SentenceBuilder({
               type="button"
               disabled={answered}
               onClick={() => handleWordClick(index)}
-              className="group relative rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-300 active:scale-95 shadow-sm border border-white/5"
+              className="group relative rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-300 active:scale-95 shadow-sm border border-text-primary/5"
               style={{
                 backgroundColor: 'var(--color-surface)',
                 color: 'var(--color-text-primary)',
                 borderColor: 'var(--color-border)',
                 cursor: answered ? 'default' : 'pointer',
-                boxShadow: '0 2px 4px rgba(0,0,0,0.03)',
+                boxShadow: '0 2px 4px color-mix(in srgb, var(--color-shadow) 3%, transparent)',
               }}
             >
               {word}
               {!answered && (
-                <div className="absolute inset-0 bg-white/5 opacity-0 group-hover:opacity-100 transition-opacity rounded-xl" />
+                <div className="absolute inset-0 bg-text-primary/5 opacity-0 group-hover:opacity-100 transition-opacity rounded-xl" />
               )}
             </button>
           );

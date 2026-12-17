@@ -142,7 +142,7 @@ export function VerbTenseList({ verb, selectedTense, onSelectTense, language }: 
                       style={
                         isActive
                           ? {
-                              color: '#F3E7C3',
+                              color: 'var(--color-on-cover)',
                               background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
                               boxShadow: '0 2px 0 var(--color-primary-dark)',
                             }
@@ -219,7 +219,7 @@ export function VerbTenseList({ verb, selectedTense, onSelectTense, language }: 
             onClick={() => onSelectTense(nextTense)}
             className="flex h-12 min-w-0 flex-1 items-center justify-center gap-2 rounded-xl px-4 text-[15px] font-bold transition-transform active:translate-y-0.5 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
             style={{
-              color: '#F3E7C3',
+              color: 'var(--color-on-cover)',
               background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
               boxShadow: '0 3px 0 var(--color-primary-dark)',
             }}

@@ -28,7 +28,7 @@ function SelectPill({
       style={{
         backgroundColor: selected ? 'var(--color-primary)' : 'var(--color-surface)',
         borderColor: selected ? 'var(--color-primary)' : 'var(--color-border-strong)',
-        color: selected ? '#FBF3DC' : 'var(--color-text-secondary)',
+        color: selected ? 'var(--color-gold-light)' : 'var(--color-text-secondary)',
         boxShadow: selected ? '0 2px 0 var(--color-primary-dark)' : '0 2px 0 var(--color-border)',
       }}
     >
@@ -206,7 +206,7 @@ export function ProfileLearningSection({
                         style={{ backgroundColor: 'var(--color-primary)' }}
                         aria-hidden="true"
                       >
-                        <Check size={11} color="white" strokeWidth={3} />
+                        <Check size={11} color="var(--color-light)" strokeWidth={3} />
                       </span>
                     )}
                   </button>

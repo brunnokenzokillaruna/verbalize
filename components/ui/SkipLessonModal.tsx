@@ -22,7 +22,7 @@ export function SkipLessonModal({
   return (
     <div
       className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 animate-fade-in"
-      style={{ backgroundColor: 'rgba(0,0,0,0.5)', backdropFilter: 'blur(8px)' }}
+      style={{ backgroundColor: 'color-mix(in srgb, var(--color-shadow) 50%, transparent)', backdropFilter: 'blur(8px)' }}
       onClick={(e) => {
         if (e.target === e.currentTarget && !isLoading) onClose();
       }}
@@ -49,7 +49,7 @@ export function SkipLessonModal({
           style={{
             background: 'var(--color-primary-light)',
             border: '2px solid var(--color-primary)',
-            boxShadow: '0 8px 24px rgba(29, 94, 212, 0.15)',
+            boxShadow: '0 8px 24px color-mix(in srgb, var(--color-primary) 15%, transparent)',
           }}
         >
           <FastForward size={36} className="text-primary ml-1" strokeWidth={2.5} />
@@ -74,9 +74,9 @@ export function SkipLessonModal({
           <button
             onClick={onConfirm}
             disabled={isLoading}
-            className="cta-shimmer relative flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-2xl bg-primary py-4 text-sm font-black uppercase tracking-widest text-white transition-all active:scale-[0.98] disabled:opacity-70"
+            className="cta-shimmer relative flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-2xl bg-primary py-4 text-sm font-black uppercase tracking-widest text-on-accent transition-all active:scale-[0.98] disabled:opacity-70"
             style={{
-              boxShadow: '0 8px 20px rgba(29, 94, 212, 0.3)',
+              boxShadow: '0 8px 20px color-mix(in srgb, var(--color-primary) 30%, transparent)',
             }}
           >
             {isLoading ? 'Sincronizando...' : 'Confirmar e Pular'}

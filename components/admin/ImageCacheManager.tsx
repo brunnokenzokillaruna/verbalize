@@ -372,8 +372,8 @@ export function ImageCacheManager() {
           <span
             className="inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium"
             style={{
-              backgroundColor: current.approved ? 'var(--color-success-bg, #f0fdf4)' : 'var(--color-surface-raised)',
-              color: current.approved ? 'var(--color-success, #16a34a)' : 'var(--color-text-muted)',
+              backgroundColor: current.approved ? 'var(--color-success-bg, var(--color-success-bg))' : 'var(--color-surface-raised)',
+              color: current.approved ? 'var(--color-success, var(--color-success))' : 'var(--color-text-muted)',
             }}
           >
             {current.approved ? 'Boa' : 'Pendente'}
@@ -414,17 +414,17 @@ export function ImageCacheManager() {
           {/* Word + credit overlay */}
           <div
             className="absolute bottom-0 left-0 right-0 px-4 py-3"
-            style={{ background: 'linear-gradient(transparent, rgba(0,0,0,0.72))' }}
+            style={{ background: 'linear-gradient(transparent, color-mix(in srgb, var(--color-shadow) 72%, transparent))' }}
           >
-            <p className="font-display text-lg font-bold text-white">
+            <p className="font-display text-lg font-bold text-on-accent">
               {wordDisplay}
               {current.translation && (
-                <span className="ml-2 text-sm font-normal text-white/75">
+                <span className="ml-2 text-sm font-normal text-on-accent/75">
                   — {current.translation}
                 </span>
               )}
             </p>
-            <p className="text-xs text-white/70">📷 {current.photographer}</p>
+            <p className="text-xs text-on-accent/70">📷 {current.photographer}</p>
           </div>
         </div>
 
@@ -434,7 +434,7 @@ export function ImageCacheManager() {
           onClick={prev}
           aria-label="Anterior"
           className="absolute left-2 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full transition-opacity active:opacity-60"
-          style={{ backgroundColor: 'rgba(0,0,0,0.45)', color: 'white' }}
+          style={{ backgroundColor: 'color-mix(in srgb, var(--color-shadow) 45%, transparent)', color: 'var(--color-light)' }}
         >
           <ChevronLeft size={20} />
         </button>
@@ -445,7 +445,7 @@ export function ImageCacheManager() {
           onClick={next}
           aria-label="Próxima"
           className="absolute right-2 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full transition-opacity active:opacity-60"
-          style={{ backgroundColor: 'rgba(0,0,0,0.45)', color: 'white' }}
+          style={{ backgroundColor: 'color-mix(in srgb, var(--color-shadow) 45%, transparent)', color: 'var(--color-light)' }}
         >
           <ChevronRight size={20} />
         </button>
@@ -461,15 +461,15 @@ export function ImageCacheManager() {
             disabled={approving || rejecting}
             className="flex items-center justify-center gap-2 rounded-2xl border px-4 py-3 text-sm font-semibold transition-all active:scale-95 disabled:opacity-50"
             style={{
-              backgroundColor: 'var(--color-success-bg, #f0fdf4)',
-              borderColor: 'var(--color-success, #16a34a)',
-              color: 'var(--color-success, #16a34a)',
+              backgroundColor: 'var(--color-success-bg, var(--color-success-bg))',
+              borderColor: 'var(--color-success, var(--color-success))',
+              color: 'var(--color-success, var(--color-success))',
             }}
           >
             {approving ? (
               <div
                 className="h-4 w-4 rounded-full border-2 animate-spin"
-                style={{ borderColor: 'rgba(22,163,74,0.3)', borderTopColor: 'var(--color-success, #16a34a)' }}
+                style={{ borderColor: 'color-mix(in srgb, var(--color-success) 30%, transparent)', borderTopColor: 'var(--color-success, var(--color-success))' }}
               />
             ) : (
               <Check size={18} strokeWidth={2.5} />
@@ -563,19 +563,19 @@ export function ImageCacheManager() {
                   {saving === alt.imageUrl && (
                     <div
                       className="absolute inset-0 flex items-center justify-center"
-                      style={{ backgroundColor: 'rgba(0,0,0,0.4)' }}
+                      style={{ backgroundColor: 'color-mix(in srgb, var(--color-shadow) 40%, transparent)' }}
                     >
                       <div
                         className="h-5 w-5 rounded-full border-2 animate-spin"
-                        style={{ borderColor: 'rgba(255,255,255,0.4)', borderTopColor: 'white' }}
+                        style={{ borderColor: 'color-mix(in srgb, var(--color-light) 40%, transparent)', borderTopColor: 'var(--color-light)' }}
                       />
                     </div>
                   )}
                   <div
                     className="absolute bottom-0 left-0 right-0 px-2 py-1"
-                    style={{ background: 'linear-gradient(transparent, rgba(0,0,0,0.6))' }}
+                    style={{ background: 'linear-gradient(transparent, color-mix(in srgb, var(--color-shadow) 60%, transparent))' }}
                   >
-                    <p className="truncate text-[10px] text-white/70">📷 {alt.photographer}</p>
+                    <p className="truncate text-[10px] text-on-accent/70">📷 {alt.photographer}</p>
                   </div>
                 </button>
               ))}
@@ -622,7 +622,7 @@ export function ImageCacheManager() {
                   {loadingCustom ? (
                     <div
                       className="h-4 w-4 rounded-full border-2 animate-spin"
-                      style={{ borderColor: 'rgba(0,0,0,0.15)', borderTopColor: 'var(--color-primary)' }}
+                      style={{ borderColor: 'color-mix(in srgb, var(--color-shadow) 15%, transparent)', borderTopColor: 'var(--color-primary)' }}
                     />
                   ) : (
                     <Search size={15} />

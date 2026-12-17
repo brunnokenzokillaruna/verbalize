@@ -482,8 +482,8 @@ export function LessonStamp({
 
       {status === 'current' && (
         <span
-          className="pointer-events-none absolute left-1/2 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 rounded-full px-3 py-1 text-[10px] font-black uppercase tracking-wider text-white shadow-sm"
-          style={{ backgroundColor: '#A88412' }}
+          className="pointer-events-none absolute left-1/2 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 rounded-full px-3 py-1 text-[10px] font-black uppercase tracking-wider text-on-accent shadow-sm"
+          style={{ backgroundColor: 'var(--color-gold-dark)' }}
         >
           Começar
         </span>

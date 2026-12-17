@@ -57,7 +57,7 @@ export function UserTurn({
 
   return (
     <div className="flex items-start gap-2.5 sm:gap-3 animate-slide-up">
-      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-black text-white shadow-sm">
+      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-black text-on-accent shadow-sm">
         V
       </div>
 
@@ -152,7 +152,7 @@ export function UserTurn({
               <button
                 type="button"
                 onClick={onRecord}
-                className="flex w-full items-center justify-center gap-2.5 rounded-2xl py-3.5 text-sm font-bold text-white transition active:scale-[0.98] min-h-[48px] bg-success shadow-md"
+                className="flex w-full items-center justify-center gap-2.5 rounded-2xl py-3.5 text-sm font-bold text-on-accent transition active:scale-[0.98] min-h-[48px] bg-success shadow-md"
               >
                 <Mic size={18} />
                 Gravar minha fala
@@ -179,10 +179,10 @@ export function UserTurn({
             <button
               type="button"
               onClick={onStopRecord}
-              className="flex w-full items-center justify-center gap-3 rounded-2xl py-4 text-sm font-bold text-white transition active:scale-[0.98] min-h-[52px] bg-error shadow-md"
+              className="flex w-full items-center justify-center gap-3 rounded-2xl py-4 text-sm font-bold text-on-accent transition active:scale-[0.98] min-h-[52px] bg-error shadow-md"
             >
               <span className="flex items-center gap-1.5">
-                <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-white" />
+                <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-light" />
                 Gravando
               </span>
               <Square size={14} fill="currentColor" />
@@ -222,7 +222,7 @@ export function UserTurn({
               <button
                 type="button"
                 onClick={onConfirm}
-                className="flex w-full items-center justify-center gap-2 rounded-2xl py-3.5 text-sm font-bold text-white min-h-[48px] bg-success active:scale-[0.98]"
+                className="flex w-full items-center justify-center gap-2 rounded-2xl py-3.5 text-sm font-bold text-on-accent min-h-[48px] bg-success active:scale-[0.98]"
               >
                 Continuar
               </button>
@@ -263,7 +263,7 @@ export function UserTurn({
                 <button
                   type="button"
                   onClick={onConfirm}
-                  className="flex items-center justify-center gap-1.5 rounded-xl py-3 text-sm font-bold text-white bg-primary min-h-[48px] active:scale-95"
+                  className="flex items-center justify-center gap-1.5 rounded-xl py-3 text-sm font-bold text-on-accent bg-primary min-h-[48px] active:scale-95"
                 >
                   Continuar mesmo assim
                   <SkipForward size={14} />
