@@ -134,6 +134,30 @@ export interface HookGenerationParams {
   lastScenarioSummary?: string;
   /** Curriculum lesson id — loads the reviewed lesson spec when one exists. */
   lessonId?: string;
+  /** Profession and goal from the learner's profile (light flavour only). */
+  learnerProfile?: LearnerProfileHint;
+}
+
+export interface LearnerProfileHint {
+  profession?: string;
+  goal?: string;
+}
+
+/**
+ * One line of learner context for the hook prompt. It only flavours the scene:
+ * theme, scenario, grammar focus and vocabulary rules always win.
+ */
+export function buildLearnerProfileLine(
+  learnerProfile: LearnerProfileHint | undefined,
+  interests: string[],
+): string {
+  const parts = [
+    learnerProfile?.profession?.trim() ? `works in: ${learnerProfile.profession.trim()}` : '',
+    learnerProfile?.goal?.trim() ? `goal: ${learnerProfile.goal.trim()}` : '',
+    interests.length > 0 ? `likes: ${interests.slice(0, 4).join(', ')}` : '',
+  ].filter(Boolean);
+  if (parts.length === 0) return '';
+  return `LEARNER (light flavour only, written in PT-BR): ${parts.join('; ')}. If it fits the scene naturally, one small detail may nod to this (a job, a plan, a hobby). Never change the theme, scenario, grammar focus or vocabulary rules for it; otherwise ignore it.`;
 }
 
 export function pickHookNames(
@@ -222,6 +246,7 @@ export function buildMinimalHookPrompt(params: HookGenerationParams): {
     lastScenarioSummary,
     arcCharacters,
     lessonId,
+    learnerProfile,
   } = params;
 
   const lang = LANG_LABEL[language];
@@ -286,6 +311,7 @@ export function buildMinimalHookPrompt(params: HookGenerationParams): {
 
 Context: ${themeContext}
 Focus: ${grammarFocus}
+${buildLearnerProfileLine(learnerProfile, interests)}
 ${compactTagInstruction(tag, grammarFocus, uiTitle, theme)}
 ${tag === 'GRAM' ? buildConcessionHookHint(grammarFocus, language, level) : ''}
 ${buildSpecHookBlock(getLessonSpec(lessonId))}

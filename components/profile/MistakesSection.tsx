@@ -7,17 +7,23 @@ import { getUserMistakes } from '@/services/firestore';
 import { LanguageFlag } from '@/components/LanguageFlag';
 import { MistakeListSheet } from '@/components/mistakes/MistakeListSheet';
 import { MISTAKE_THEME } from '@/components/mistakes/mistakeTheme';
-import type { LessonMistakeDocument } from '@/types';
+import type { LessonMistakeDocument, SupportedLanguage } from '@/types';
+
+const LANGUAGE_NAMES: Record<SupportedLanguage, string> = { fr: 'Francês', en: 'Inglês' };
 
 export function MistakesSection({
   uid,
+  language,
   onCountChange,
 }: {
   uid: string;
+  /** Language in use: its mistakes are shown first. */
+  language: SupportedLanguage;
   onCountChange?: (count: number) => void;
 }) {
   const router = useRouter();
-  const [mistakes, setMistakes] = useState<LessonMistakeDocument[]>([]);
+  const [allMistakes, setAllMistakes] = useState<LessonMistakeDocument[]>([]);
+  const [viewLanguage, setViewLanguage] = useState<SupportedLanguage>(language);
   const [mistakesLoading, setMistakesLoading] = useState(true);
   const [showList, setShowList] = useState(false);
 
@@ -25,15 +31,54 @@ export function MistakesSection({
     setMistakesLoading(true);
     getUserMistakes(uid)
       .then((list) => {
-        setMistakes(list);
-        onCountChange?.(list.length);
+        setAllMistakes(list);
         setMistakesLoading(false);
       })
       .catch(() => {
-        onCountChange?.(0);
+        setAllMistakes([]);
         setMistakesLoading(false);
       });
-  }, [uid, onCountChange]);
+  }, [uid]);
+
+  useEffect(() => setViewLanguage(language), [language]);
+
+  const counts = {
+    fr: allMistakes.filter((m) => m.language === 'fr').length,
+    en: allMistakes.filter((m) => m.language === 'en').length,
+  } satisfies Record<SupportedLanguage, number>;
+  const mistakes = allMistakes.filter((m) => m.language === viewLanguage);
+
+  const currentLanguageCount = counts[language];
+  useEffect(() => {
+    if (!mistakesLoading) onCountChange?.(currentLanguageCount);
+  }, [mistakesLoading, currentLanguageCount, onCountChange]);
+
+  const otherLanguage: SupportedLanguage = viewLanguage === 'fr' ? 'en' : 'fr';
+  const languageSwitch =
+    counts[otherLanguage] > 0 ? (
+      <div className="flex gap-1.5" role="group" aria-label="Erros por idioma">
+        {(['fr', 'en'] as const).map((lang) => {
+          const active = viewLanguage === lang;
+          return (
+            <button
+              key={lang}
+              type="button"
+              aria-pressed={active}
+              onClick={() => setViewLanguage(lang)}
+              className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-bold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              style={{
+                borderColor: active ? 'var(--color-primary)' : 'var(--color-border)',
+                backgroundColor: active ? 'var(--color-primary-light)' : 'var(--color-surface)',
+                color: active ? 'var(--color-primary)' : 'var(--color-text-secondary)',
+              }}
+            >
+              <LanguageFlag language={lang} size="xs" />
+              {LANGUAGE_NAMES[lang]} · {counts[lang]}
+            </button>
+          );
+        })}
+      </div>
+    ) : null;
 
   function startReview(mistake: LessonMistakeDocument) {
     if (mistake.id) router.push(`/review?id=${mistake.id}`);
@@ -50,6 +95,8 @@ export function MistakesSection({
 
   if (mistakes.length === 0) {
     return (
+      <div className="flex flex-col gap-2.5">
+      {languageSwitch}
       <div
         className="flex items-center gap-3 rounded-2xl px-4 py-4 border border-border bg-surface animate-slide-up-spring delay-75"
         style={{ borderColor: 'color-mix(in srgb, var(--color-success) 20%, transparent)', backgroundColor: 'var(--color-success-bg)' }}
@@ -61,9 +108,12 @@ export function MistakesSection({
           <Check size={16} strokeWidth={3} />
         </span>
         <div>
-          <p className="text-sm font-bold text-success">Nenhum erro pendente</p>
+          <p className="text-sm font-bold text-success">
+            Nenhum erro pendente em {LANGUAGE_NAMES[viewLanguage].toLowerCase()}
+          </p>
           <p className="text-xs text-text-secondary mt-0.5">Continue praticando assim.</p>
         </div>
+      </div>
       </div>
     );
   }
@@ -72,7 +122,8 @@ export function MistakesSection({
   const remaining = mistakes.length - 1;
 
   return (
-    <>
+    <div className="flex flex-col gap-2.5">
+      {languageSwitch}
       <div
         className="rounded-2xl border-2 overflow-hidden animate-slide-up-spring delay-75"
         style={{
@@ -141,6 +192,6 @@ export function MistakesSection({
           onClose={() => setShowList(false)}
         />
       )}
-    </>
+    </div>
   );
 }

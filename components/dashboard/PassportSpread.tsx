@@ -13,39 +13,7 @@ import {
 import { getCheckpointPopoverCopy } from '@/lib/curriculum/checkpointPresentation';
 import { getTopicStage } from '@/lib/curriculum/lessonTopic';
 import type { LessonDefinition, LessonTag, ProficiencyLevel, SupportedLanguage } from '@/types';
-
-export type PassportTheme = {
-  /** Theme label without the "Tema N:" prefix. */
-  name: string;
-  number: number;
-  levels: ProficiencyLevel[];
-  lessons: LessonDefinition[];
-  /** Index of the theme's first lesson in the full catalog. */
-  startIndex: number;
-};
-
-/** Groups the catalog into consecutive theme runs (each theme = one passport spread). */
-export function buildPassportThemes(lessons: LessonDefinition[]): PassportTheme[] {
-  const themes: PassportTheme[] = [];
-  lessons.forEach((lesson, index) => {
-    const last = themes[themes.length - 1];
-    const raw = lesson.theme || `Nível ${lesson.level}`;
-    if (last && last.lessons[0]!.theme === lesson.theme) {
-      last.lessons.push(lesson);
-      if (!last.levels.includes(lesson.level)) last.levels.push(lesson.level);
-      return;
-    }
-    const match = raw.match(/^Tema\s+(\d+)\s*:\s*(.+)$/i);
-    themes.push({
-      name: match ? match[2]!.trim() : raw,
-      number: match ? Number(match[1]) : themes.length + 1,
-      levels: [lesson.level],
-      lessons: [lesson],
-      startIndex: index,
-    });
-  });
-  return themes;
-}
+import { buildPassportThemes } from '@/lib/curriculum/passportThemes';
 
 export { PASSPORT_COVERS };
 

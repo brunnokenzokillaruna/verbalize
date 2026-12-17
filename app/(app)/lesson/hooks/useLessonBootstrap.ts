@@ -359,6 +359,7 @@ export function useLessonBootstrap({
               arcSummary: lesson.arcSummary,
               lessonId: lesson.id,
               lastScenarioSummary: profile.lastScenarioSummary,
+              learnerProfile: { profession: profile.profession, goal: profile.languageGoals },
             });
             if (!hook) {
               devLog(`[Timing] Hook mínimo falhou — tentando generateHook completo...`);
@@ -375,6 +376,7 @@ export function useLessonBootstrap({
                 arcSummary: lesson.arcSummary,
                 lessonId: lesson.id,
                 lastScenarioSummary: profile.lastScenarioSummary,
+                learnerProfile: { profession: profile.profession, goal: profile.languageGoals },
               });
             }
             devLog(`[Timing] generateMinimalHook: ${(performance.now() - tHook).toFixed(0)}ms`);
@@ -835,7 +837,14 @@ export function useLessonBootstrap({
     const knownVocabulary = [...new Set([...store.knownVocabulary, ...learnedThisLesson])];
 
     devLog(`[Timing] 🔮 Pregen próxima lição disparado (background): ${nextLessonId}`);
-    pregenerateNextLesson(user.uid, nextLesson, profile.interests ?? [], knownVocabulary, store.masteredVocabulary).catch(console.error);
+    pregenerateNextLesson(
+      user.uid,
+      nextLesson,
+      profile.interests ?? [],
+      knownVocabulary,
+      store.masteredVocabulary,
+      { profession: profile.profession, goal: profile.languageGoals },
+    ).catch(console.error);
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [store.phase]);
 
