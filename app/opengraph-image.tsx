@@ -1,5 +1,6 @@
 import { ImageResponse } from 'next/og';
 import { BRAND_PALETTE as P, paletteAlpha } from '@/lib/brandPalette';
+import { LOGO_PATHS, LOGO_VIEWBOX } from '@/components/ui/logoMark';
 
 export const alt = 'Verbalize — Aprenda francês e inglês com micro-histórias';
 export const size = { width: 1200, height: 630 };
@@ -34,16 +35,18 @@ export default function OpenGraphImage() {
               width: '88px',
               height: '88px',
               borderRadius: '20px',
-              background: paletteAlpha(P.branco, 0.15),
+              background: P.papel50,
               border: `2px solid ${paletteAlpha(P.amarelo400, 0.6)}`,
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              fontSize: '48px',
-              fontWeight: 700,
             }}
           >
-            V
+            <svg viewBox={LOGO_VIEWBOX} width="64" height="64">
+              <path fill={P.amarelo500} d={LOGO_PATHS.amarelo} />
+              <path fill={P.verde500} d={LOGO_PATHS.verde} />
+              <path fill={P.azul500} d={LOGO_PATHS.azul} />
+            </svg>
           </div>
           <span style={{ fontSize: '72px', fontWeight: 800, letterSpacing: '-0.03em' }}>
             Verbalize

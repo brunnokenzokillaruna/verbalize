@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Loader2 } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
+import { Logo } from '@/components/ui/Logo';
 
 export function AuthGuard({ children }: { children: React.ReactNode }) {
   const { user, profile, initialized } = useAuthStore();
@@ -29,6 +30,7 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
         style={{ backgroundColor: 'var(--color-bg)' }}
       >
         <div className="flex flex-col items-center gap-4">
+          <Logo size={56} alt="" />
           <h1
             className="font-display text-3xl font-bold"
             style={{ color: 'var(--color-primary)' }}

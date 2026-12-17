@@ -37,9 +37,7 @@ export function SidebarNav() {
         className="vz-nav-brand relative mx-5 mt-8 mb-2 flex flex-col items-center gap-3 rounded-2xl pb-5 text-center"
       >
         <span className="vz-brand-emblem relative grid h-14 w-14 place-items-center rounded-full">
-          <span className="block h-10 w-10 overflow-hidden rounded-xl select-none">
-            <Logo size={40} />
-          </span>
+          <Logo size={36} alt="" className="select-none" />
         </span>
         <span>
           <span className="vz-foil block font-display text-[26px] font-bold leading-none tracking-tight">
@@ -94,7 +92,7 @@ const SIDEBAR_CSS = `
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--nav-foil) 55%, transparent),
               0 0 0 4px color-mix(in srgb, var(--nav-foil) 10%, transparent),
               0 0 0 5px color-mix(in srgb, var(--nav-foil) 30%, transparent);
-  background: color-mix(in srgb, var(--color-shadow) 12%, transparent);
+  background: var(--color-paper);
 }
 .vz-nav-divider { position: relative; height: 9px; }
 .vz-nav-divider::before {
