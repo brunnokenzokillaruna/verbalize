@@ -187,7 +187,11 @@ export function buildLevelDepthPromptBlock(level?: ProficiencyLevel): string {
 }
 
 /** Rules every bridge gets: register, faithful tense translation, minimal-pair trap, stronger quiz. */
-export function buildTeachingQualityPromptBlock(language: SupportedLanguage): string {
+export function buildTeachingQualityPromptBlock(
+  language: SupportedLanguage,
+  opts: { withVariety?: boolean } = {},
+): string {
+  const withVariety = opts.withVariety ?? true;
   const registerLine =
     language === 'fr'
       ? `- REGISTRO: toda frase marcada como certa (bridge.target, patterns, fórmulas, brazilianTrap.right, quiz, timeline, decisionGuide) usa o francês padrão: a negação TEM "ne" ("mon dossier ne s'ouvrait pas"). Mesmo que o diálogo use "s'ouvrait pas", corrija ao reaproveitar a frase em outros campos. Só dialogueExample fica igual ao diálogo (verbatim).`
@@ -202,8 +206,7 @@ ${registerLine}
   }
 ${language === 'fr' ? '- FALSOS COGNATOS: compromis = acordo/meio-termo (NUNCA "compromisso"); prétendre = alegar; actuellement = atualmente; éventuellement = possivelmente.\n' : ''}- PORTUGUÊS CORRETO: com "a gente", verbo e adjetivo ficam no singular ("a gente estaria tranquilo", NUNCA "tranquilos"/"presos"). Se preferir plural, use "nós" ("nós estaríamos tranquilos").
 - RADAR DE ERRO = PAR MÍNIMO: brazilianTrap.wrong e brazilianTrap.right são a MESMA frase, mudando SÓ a forma ensinada. Mesma polaridade (as duas afirmativas ou as duas negativas), mesmo vocabulário. Escolha o erro que brasileiros REALMENTE cometem neste tema (não um erro que o português já evita).
-- TESTE RÁPIDO: retentionCheck tem 3 opções (no máximo 4). As erradas são os erros mais prováveis do brasileiro. A certa NÃO pode ser a única com uma palavra a mais que entrega a resposta (ex: só ela ter "déjà"). Se o tema tem 2+ formas, a pergunta exige escolher entre elas.
-- VARIEDADE: patterns, fórmulas e additionalExamples usam frases DIFERENTES entre si. A frase do diálogo aparece só em dialogueExample (e no máximo mais um campo). Preencha additionalExamples com 2 frases de outro contexto.`;
+- TESTE RÁPIDO: retentionCheck tem 3 opções (no máximo 4). As erradas são os erros mais prováveis do brasileiro. A certa NÃO pode ser a única com uma palavra a mais que entrega a resposta (ex: só ela ter "déjà"). Se o tema tem 2+ formas, a pergunta exige escolher entre elas.${withVariety ? '\n- VARIEDADE: patterns, fórmulas e additionalExamples usam frases DIFERENTES entre si. A frase do diálogo aparece só em dialogueExample (e no máximo mais um campo). Preencha additionalExamples com 2 frases de outro contexto.' : ''}`;
 }
 
 /** Stable colour slot per grammatical form so the same form looks the same on every screen. */

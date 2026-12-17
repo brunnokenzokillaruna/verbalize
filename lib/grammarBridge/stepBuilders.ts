@@ -291,3 +291,96 @@ export function pushDecisionStep(drafts: StepDraft[], bridge: GrammarBridgeResul
     data: { ...bridge.decisionGuide, formColors: Object.fromEntries(buildFormColorMap(bridge)) },
   });
 }
+
+/**
+ * Formation lessons: what you already know → recipe → model table → look-alike
+ * form → irregulars → build it yourself → what it is for. The dialogue line,
+ * the error radar and the quiz stay as in every bridge.
+ */
+export function pushFormationSteps(
+  drafts: StepDraft[],
+  bridge: GrammarBridgeResult,
+  previewUsageOnly: boolean,
+): void {
+  const f = bridge.formation;
+  if (!f) return;
+
+  drafts.push({
+    id: 'formation-reuse',
+    type: 'formation-reuse',
+    label: f.reuse?.length ? 'Você já sabe' : 'A ideia',
+    phase: 'compreender',
+    data: {
+      insight: bridge.insight ?? '',
+      anchorLine: f.anchorLine,
+      tenseLabel: f.tenseLabel,
+      reuse: f.reuse ?? [],
+    },
+  });
+
+  drafts.push({
+    id: 'formation-recipe',
+    type: 'formation-recipe',
+    label: 'A receita',
+    phase: 'estruturar',
+    data: { tenseLabel: f.tenseLabel, ...f.recipe },
+  });
+
+  drafts.push({
+    id: 'formation-table',
+    type: 'formation-table',
+    label: 'A tabela',
+    phase: 'estruturar',
+    data: { tenseLabel: f.tenseLabel, ...f.table },
+  });
+
+  if (f.lookalike) {
+    drafts.push({
+      id: 'formation-lookalike',
+      type: 'formation-lookalike',
+      label: 'Parecido, mas diferente',
+      phase: 'aplicar',
+      data: f.lookalike,
+    });
+  }
+
+  if (f.irregulars?.length) {
+    drafts.push({
+      id: 'formation-irregulars',
+      type: 'formation-irregulars',
+      label: 'Irregulares que valem a pena',
+      phase: 'aplicar',
+      data: { tenseLabel: f.tenseLabel, verbs: f.irregulars },
+    });
+  }
+
+  if (f.practice?.length) {
+    drafts.push({
+      id: 'formation-practice',
+      type: 'formation-practice',
+      label: 'Monte você',
+      phase: 'aplicar',
+      data: { questions: f.practice },
+    });
+  }
+
+  if (bridge.dialogueExample) {
+    drafts.push({
+      id: 'dialogue',
+      type: 'dialogue',
+      label: 'Frase do diálogo',
+      phase: 'aplicar',
+      data: bridge.dialogueExample,
+    });
+  }
+
+  if (f.usage?.length) {
+    drafts.push({
+      id: 'formation-usage',
+      type: 'formation-usage',
+      label: previewUsageOnly ? 'Para que serve' : 'Quando usar',
+      phase: 'aplicar',
+      data: { tenseLabel: f.tenseLabel, uses: f.usage, preview: previewUsageOnly },
+    });
+  }
+}

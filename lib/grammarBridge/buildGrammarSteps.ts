@@ -7,12 +7,14 @@ import {
   pushCuidadoStep,
   pushDecisionStep,
   pushFixarSteps,
+  pushFormationSteps,
   pushFormulaStep,
   pushRegraStep,
   pushTimelineStep,
 } from '@/lib/grammarBridge/stepBuilders';
 import { enrichBridgeWithVandertramp } from '@/lib/pedagogy/vandertramp';
 import type { GrammarStep, StepDraft } from '@/lib/grammarBridge/types';
+import { formationAlsoTeachesUsage } from '@/lib/grammarBridge/bridgeKind';
 
 /**
  * Pedagogical journey v4:
@@ -39,6 +41,18 @@ export function buildGrammarSteps(
 
   const drafts: StepDraft[] = [];
   const sacadaHasCulture = tag === 'DIAL' || tag === 'CULT';
+
+  // Formation lessons: their own journey. Older cached bridges have no
+  // formation block and fall through to the usual one.
+  if (bridge.formation) {
+    const focus = grammarFocus ?? '';
+    const previewOnly = /forma[çc][ãa]o/i.test(focus) && !formationAlsoTeachesUsage(focus);
+    pushFormationSteps(drafts, bridge, previewOnly);
+    pushCuidadoStep(drafts, bridge);
+    pushFixarSteps(drafts, bridge, false, false);
+    return attachPhaseIndices(drafts);
+  }
+
   const isVerb = tag === 'VERB';
 
   pushRegraStep(drafts, bridge, tag);

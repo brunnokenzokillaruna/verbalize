@@ -3,6 +3,8 @@ import { resolveConjugationPreviewTense } from '@/lib/grammarBridge/usagePedagog
 import { buildConjugationPreviewFromVerbDoc } from '@/lib/verbs/buildConjugationPreview';
 import { mapPreviewTenseToVerbKey, pickAvailableTense } from '@/lib/verbs/tenseKeys';
 import type { GrammarBridgeResult, SupportedLanguage } from '@/types';
+import { extractVerbOnlyForm } from '@/utils/conjugationHelper';
+import { mergeFormationTable } from '@/lib/grammarBridge/formation';
 
 /**
  * Overwrite verbSpotlight.conjugationPreview from the Firestore verb cache.
@@ -40,4 +42,39 @@ export async function hydrateConjugationPreview(
       conjugationPreview: preview,
     },
   };
+}
+
+/**
+ * Formation lessons: the model table's forms are replaced by the verb bank's
+ * (generate-once cache), so the paradigm the learner copies is never invented.
+ */
+export async function hydrateFormationTable(
+  bridge: GrammarBridgeResult,
+  language: SupportedLanguage,
+  grammarFocus: string,
+): Promise<GrammarBridgeResult> {
+  const formation = bridge.formation;
+  const infinitive = formation?.table.infinitive?.trim();
+  if (!formation || !infinitive) return bridge;
+
+  const mapped = mapPreviewTenseToVerbKey(resolveConjugationPreviewTense(grammarFocus, language));
+  if (mapped === null) return bridge;
+
+  try {
+    const verbDoc = await getVerbConjugation(infinitive, language);
+    if (!verbDoc?.conjugations) return bridge;
+    const tenseKey = pickAvailableTense(verbDoc.conjugations, mapped, { allowFallback: false });
+    if (!tenseKey) return bridge;
+    const forms = verbDoc.conjugations[tenseKey] as Record<string, string> | undefined;
+    if (!forms) return bridge;
+    return {
+      ...bridge,
+      formation: mergeFormationTable(formation, forms, (pronoun, form) =>
+        extractVerbOnlyForm(pronoun, form, language),
+      ),
+    };
+  } catch (err) {
+    console.warn('[hydrateFormationTable] verb bank unavailable, keeping the model table:', err);
+    return bridge;
+  }
 }

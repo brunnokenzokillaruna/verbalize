@@ -13,7 +13,12 @@ import {
   buildUsageFirstPromptBlock,
   resolveConjugationPreviewTense,
 } from '@/lib/grammarBridge/usagePedagogy';
-import { hydrateConjugationPreview } from '@/lib/grammarBridge/hydrateConjugationPreview';
+import {
+  hydrateConjugationPreview,
+  hydrateFormationTable,
+} from '@/lib/grammarBridge/hydrateConjugationPreview';
+import { resolveBridgeKind, type BridgeKind } from '@/lib/grammarBridge/bridgeKind';
+import { buildFormationUserPrompt } from '@/lib/grammarBridge/prompts/formationPrompt';
 import { getPreparedGrammarBridge } from '@/lib/lessonContent';
 import {
   formatIssuesForRegen,
@@ -371,9 +376,20 @@ async function finalizeBridge(
   bridge: GrammarBridgeResult,
   language: SupportedLanguage,
   grammarFocus: string,
+  kind: BridgeKind,
 ): Promise<GrammarBridgeResult> {
-  const normalized = normalizeGrammarBridgeResult(bridge, language, grammarFocus);
+  const normalized = normalizeGrammarBridgeResult({ ...bridge, bridgeKind: kind }, language, grammarFocus);
   if (!normalized) return bridge;
+
+  if (kind === 'formation') {
+    // The formation screens carry their own table and examples. Drop what they never show
+    // (a verb spotlight would teach one verb instead of the tense; the bridge row is
+    // rebuilt from the dialogue line by the normalizer) so the verifier does not pay for it.
+    for (const key of ['verbSpotlight', 'bridge', 'patterns', 'structureFormula', 'structureFormulas', 'formulaExample', 'timeline', 'decisionGuide', 'items'] as const) {
+      delete normalized[key];
+    }
+    return hydrateFormationTable(normalized, language, grammarFocus);
+  }
 
   const enriched = enrichBridgeWithVandertramp(normalized, grammarFocus, language);
 
@@ -404,9 +420,12 @@ export async function generateGrammarBridge(
     return hydrateConjugationPreview(prepared, language, grammarFocus);
   }
 
+  const kind = resolveBridgeKind({ tag, grammarFocus, curriculumFocus });
+  const focusForForms = curriculumFocus ?? grammarFocus;
+
   try {
     const systemPrompt = buildSystemPrompt(language);
-    const isVerbLesson = tag === 'VERB';
+    const isVerbLesson = tag === 'VERB' && kind !== 'formation';
     const { verbSpotlightBlock, verbRulesBlock } = buildVerbBlocks(
       grammarFocus,
       language,
@@ -424,7 +443,17 @@ ${params.reviewerCorrections.map((c) => `- ${c}`).join('\n')}
     let lastIssues: BridgeIssue[] = [];
 
     for (let attempt = 0; attempt <= MAX_REGEN_ATTEMPTS; attempt++) {
-      const prompt = buildUserPrompt({
+      const prompt = kind === 'formation'
+        ? buildFormationUserPrompt({
+            dialogue,
+            grammarFocus,
+            curriculumFocus,
+            language,
+            level,
+            spec,
+            correctionBlock,
+          })
+        : buildUserPrompt({
         dialogue,
         grammarFocus,
         language,
@@ -441,7 +470,7 @@ ${params.reviewerCorrections.map((c) => `- ${c}`).join('\n')}
       const raw = await callGeminiJSON<GrammarBridgeResult>(
         prompt,
         systemPrompt,
-        3500,
+        kind === 'formation' ? 4500 : 3500,
         // The rule is what the learner studies: write it with the stronger
         // model, and cap its thinking so the cost per lesson stays small.
         2048,
@@ -449,7 +478,7 @@ ${params.reviewerCorrections.map((c) => `- ${c}`).join('\n')}
       );
       lastRaw = raw;
 
-      const normalized = await finalizeBridge(raw, language, grammarFocus);
+      const normalized = await finalizeBridge(raw, language, focusForForms, kind);
       if (!normalized) continue;
       lastNormalized = normalized;
 
@@ -457,7 +486,10 @@ ${params.reviewerCorrections.map((c) => `- ${c}`).join('\n')}
 
       if (gate.ok) {
         // Re-hydrate after sanitize in case salvage stripped preview mid-gate.
-        return hydrateConjugationPreview(gate.sanitized ?? normalized, language, grammarFocus);
+        const shipped = gate.sanitized ?? normalized;
+        return kind === 'formation'
+          ? shipped
+          : hydrateConjugationPreview(shipped, language, grammarFocus);
       }
 
       lastIssues = gate.issues;
@@ -488,7 +520,7 @@ ${JSON.stringify(normalized)}
       console.warn(
         `[generateGrammarBridge] Salvaged bridge after dropping rejected claims: ${dropped}`,
       );
-      return finalizeBridge(salvaged, language, grammarFocus);
+      return finalizeBridge(salvaged, language, focusForForms, kind);
     }
 
     console.error(

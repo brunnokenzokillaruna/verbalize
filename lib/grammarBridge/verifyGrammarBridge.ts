@@ -25,6 +25,11 @@ import {
   insightLooksLikeMorphologyOnly,
   isTenseOrMoodFormationFocus,
 } from '@/lib/grammarBridge/usagePedagogy';
+import {
+  collectFormationIssues,
+  extractFormationClaims,
+  stripFormationFields,
+} from '@/lib/grammarBridge/formation';
 
 export type BridgeIssueSeverity = 'core' | 'secondary';
 
@@ -437,7 +442,10 @@ export function collectLocalBridgeIssues(
     }
   }
 
-  const teachingGap = regraTeachingGap({
+  const isFormation = bridge.bridgeKind === 'formation';
+  if (isFormation) issues.push(...collectFormationIssues(bridge));
+
+  const teachingGap = isFormation ? null : regraTeachingGap({
     tag: bridge.verbSpotlight?.infinitive ? 'VERB' : undefined,
     verbInfinitive: bridge.verbSpotlight?.infinitive,
     insight: bridge.insight,
@@ -462,7 +470,8 @@ export function collectLocalBridgeIssues(
     });
   }
 
-  if (insightLooksLikeMorphologyOnly(bridge.insight)) {
+  // In a formation lesson the morphology IS the lesson.
+  if (!isFormation && insightLooksLikeMorphologyOnly(bridge.insight)) {
     issues.push({
       field: 'insight',
       severity: 'core',
@@ -473,7 +482,8 @@ export function collectLocalBridgeIssues(
   }
 
   const formulas = bridge.structureFormulas ?? [];
-  const requireUsageHints = isTenseOrMoodFormationFocus(grammarFocus) || formulas.length >= 2;
+  const requireUsageHints =
+    (!isFormation && isTenseOrMoodFormationFocus(grammarFocus)) || formulas.length >= 2;
   formulas.forEach((f, i) => {
     if (!f.hint?.trim()) {
       issues.push({
@@ -555,6 +565,9 @@ export function stripSecondaryIssues(
   if ([...secondaryFields].some((f) => f.startsWith('decisionGuide'))) {
     delete next.decisionGuide;
   }
+  if (next.formation && [...secondaryFields].some((f) => f.startsWith('formation.'))) {
+    next.formation = stripFormationFields(next.formation, secondaryFields);
+  }
   if ([...secondaryFields].some((f) => f.startsWith('verbSpotlight.idiomaticExpressions['))) {
     if (next.verbSpotlight) {
       next.verbSpotlight = {
@@ -611,6 +624,9 @@ export function salvageRejectedBridge(
       if (next.verbSpotlight) {
         next.verbSpotlight = { ...next.verbSpotlight, conjugationPreview: [] };
       }
+    } else if (field === 'formation.recipe') {
+      // A wrong recipe teaches the wrong tense: nothing on the formation screens can ship.
+      delete next.formation;
     } else if (field.startsWith('structureFormulas[')) {
       const index = Number(field.match(/structureFormulas\[(\d+)\]/)?.[1]);
       if (Number.isInteger(index) && next.structureFormulas) {
@@ -620,13 +636,18 @@ export function salvageRejectedBridge(
   }
 
   const stripped = stripSecondaryIssues(next, issues);
+  if (bridge.bridgeKind === 'formation') {
+    // Only the formation screens are shown: without them there is nothing to teach.
+    return stripped.formation?.recipe.steps.length ? stripped : null;
+  }
   const hasTeaching = Boolean(
     stripped.verbSpotlight?.infinitive ||
       stripped.bridge?.target ||
       stripped.structureFormula ||
       stripped.structureFormulas?.length ||
       stripped.patterns?.length ||
-      stripped.items?.length,
+      stripped.items?.length ||
+      stripped.formation?.recipe.steps.length,
   );
 
   return hasTeaching ? stripped : null;
@@ -744,6 +765,8 @@ export function extractBridgeClaims(
       claim: `QUIZ question="${quiz.question}" markedCorrect(index ${quiz.correctIndex})="${quiz.options[quiz.correctIndex]}" options=[${quiz.options.map((o, i) => `[${i}] ${o}`).join(' | ')}] — marked answer must be the truly correct one`,
     });
   }
+
+  claims.push(...extractFormationClaims(bridge, language));
 
   // conjugationPreview comes from the shared verb cache — do not re-verify with Gemini.
 

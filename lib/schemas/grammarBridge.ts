@@ -5,6 +5,9 @@ import { applyPtBrLocalizationFixes } from '@/lib/grammarBridge/ptBrLocalization
 import { stripUndefinedDeep } from '@/utils/stripUndefined';
 import { limitToCompleteSentence } from '@/lib/grammarBridge/textClamp';
 import { sanitizeDecisionGuide, sanitizeTimeline } from '@/lib/grammarBridge/visualPedagogy';
+import { sanitizeFormation } from '@/lib/grammarBridge/formation';
+
+const BRIDGE_KINDS = new Set(['formation', 'usage', 'verb', 'lexical', 'social']);
 
 const wordLimit = (max: number) => z.string().transform((s) => limitToCompleteSentence(s, max));
 
@@ -181,7 +184,8 @@ export function normalizeGrammarBridgeResult(
     data.brazilianTrap ||
     data.patterns ||
     data.structureFormula ||
-    data.structureFormulas;
+    data.structureFormulas ||
+    (data as { formation?: unknown }).formation;
 
   if (!hasNewFormat && data.rule) {
     return stripUndefinedDeep({
@@ -228,6 +232,10 @@ export function normalizeGrammarBridgeResult(
     retentionCheck: safeRetention,
     timeline: sanitizeTimeline((data as { timeline?: unknown }).timeline),
     decisionGuide: sanitizeDecisionGuide((data as { decisionGuide?: unknown }).decisionGuide),
+    bridgeKind: BRIDGE_KINDS.has(String((data as { bridgeKind?: unknown }).bridgeKind))
+      ? (data as { bridgeKind: GrammarBridgeResult['bridgeKind'] }).bridgeKind
+      : undefined,
+    formation: sanitizeFormation((data as { formation?: unknown }).formation),
   }) as GrammarBridgeResult;
 
   normalized.bridge = sanitizeBridgeExample(normalized, language);

@@ -51,7 +51,9 @@ import type {
   PregeneratedLessonDocument,
   UserVocabularyDocument,
   SupportedLanguage,
+  LessonDefinition,
 } from '@/types';
+import { isCachedBridgeCurrent } from '@/lib/grammarBridge/bridgeKind';
 
 const TAGS_WITH_GRAMMAR_PHASE: ReadonlySet<LessonTag> = new Set(['GRAM', 'VERB', 'CULT', 'VOC', 'DIAL', 'EXPR']);
 
@@ -127,6 +129,7 @@ function applyPregenCache(
   grammarBridgePrefetchRef: React.MutableRefObject<Promise<GrammarBridgeResult | null> | null>,
   exercisesPrefetchRef: React.MutableRefObject<Promise<Exercise[] | null> | null>,
   exercisesFallbackRef: React.MutableRefObject<Exercise[] | null>,
+  lesson: { tag: LessonDefinition['tag']; grammarFocus: string },
 ): HookResult | null {
   const schemaOk = isPregenSchemaCurrent(pregenDoc.schemaVersion);
   if (!schemaOk) {
@@ -139,7 +142,7 @@ function applyPregenCache(
   const cachedExercises = pregenDoc.exercises ?? [];
   const fullAiSet = cachedExercises.length >= PRACTICE_EXERCISE_COUNT;
 
-  if (pregenDoc.grammarBridge) {
+  if (pregenDoc.grammarBridge && isCachedBridgeCurrent(pregenDoc.grammarBridge, lesson)) {
     grammarBridgePrefetchRef.current = Promise.resolve(pregenDoc.grammarBridge);
   }
   if (fullAiSet) {
@@ -239,6 +242,7 @@ export function useLessonBootstrap({
                 grammarBridgePrefetchRef,
                 exercisesPrefetchRef,
                 exercisesFallbackRef,
+                lesson,
               );
               const parts: string[] = [];
               if (pregenDoc.hook) parts.push('hook');
@@ -337,6 +341,7 @@ export function useLessonBootstrap({
                   grammarBridgePrefetchRef,
                   exercisesPrefetchRef,
                   exercisesFallbackRef,
+                  lesson,
                 );
                 deletePregeneratedLesson(user.uid, lesson.id).catch(console.error);
                 devLog(`[Timing] Conteúdo recebido do pregen após lock: ${(performance.now() - tHook).toFixed(0)}ms`);
@@ -547,7 +552,7 @@ export function useLessonBootstrap({
     if (TAGS_WITH_GRAMMAR_PHASE.has(lesson.tag)) {
       if (grammarBridgePrefetchRef.current) {
         devLog(`[Timing] Grammar bridge: já vindo do pregen cache (0ms)`);
-      } else if (hook.grammarBridge) {
+      } else if (hook.grammarBridge && isCachedBridgeCurrent(hook.grammarBridge, lesson)) {
         grammarBridgePrefetchRef.current = Promise.resolve(hook.grammarBridge);
       } else {
         const tBridge = performance.now();
