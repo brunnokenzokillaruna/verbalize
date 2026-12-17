@@ -2,6 +2,7 @@
 
 import { Mic, AlertTriangle } from 'lucide-react';
 import { AudioPlayerButton } from '@/components/lesson/AudioPlayerButton';
+import { LessonStageIntro } from '@/components/lesson/LessonStageIntro';
 import type { PhoneticsTipResult, SupportedLanguage } from '@/types';
 
 interface LessonPhoneticsScreenProps {
@@ -10,34 +11,16 @@ interface LessonPhoneticsScreenProps {
   grammarFocus: string;
 }
 
-export function LessonPhoneticsScreen({ tip, language, grammarFocus }: LessonPhoneticsScreenProps) {
+export function LessonPhoneticsScreen({ tip, language }: LessonPhoneticsScreenProps) {
   return (
     <div className="flex flex-col gap-6 animate-fade-in">
 
-      {/* Header */}
-      <div className="flex items-center gap-4">
-        <div
-          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[var(--color-border)] border-b-[3px] shadow-sm"
-          style={{ backgroundColor: 'var(--color-vocab-bg)', color: 'var(--color-vocab)' }}
-        >
-          <Mic size={22} strokeWidth={2.5} />
-        </div>
-        <div>
-          <p className="text-[10px] font-black uppercase tracking-[0.25em]" style={{ color: 'var(--color-vocab)' }}>
-            Guia Fonético
-          </p>
-          <h2 className="font-serif text-2xl font-black italic tracking-tight text-[var(--color-text-primary)] mt-0.5">
-            {tip.title}
-          </h2>
-        </div>
-      </div>
-
-      {/* Topic pill */}
-      <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[var(--color-surface-raised)] border border-[var(--color-border)] border-b-[2px] w-fit shadow-sm">
-        <span className="text-[10px] font-bold text-[var(--color-text-muted)] uppercase tracking-wider">
-          Foco: {grammarFocus}
-        </span>
-      </div>
+      <LessonStageIntro
+        Icon={Mic}
+        eyebrow="Fonética"
+        title={tip.title}
+        instruction="Leia a dica, ouça cada exemplo e repita em voz alta."
+      />
 
       {/* Brazilian Trap warning */}
       <div
@@ -99,7 +82,7 @@ export function LessonPhoneticsScreen({ tip, language, grammarFocus }: LessonPho
                 <span
                   className="text-[9px] font-black px-2.5 py-1 rounded-lg border border-[var(--color-border)] border-b-[2px] bg-[var(--color-surface-raised)] text-[var(--color-vocab)] flex items-center gap-1.5"
                 >
-                  <span className="opacity-70 uppercase tracking-wider">SOUA COMO:</span>
+                  <span className="opacity-70 uppercase tracking-wider">Soa como:</span>
                   <span className="font-mono bg-[var(--color-vocab-bg)] px-1 rounded">{ex.soundsLike.toUpperCase()}</span>
                 </span>
               </div>

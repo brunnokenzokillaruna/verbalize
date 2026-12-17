@@ -50,8 +50,7 @@ export function VisualVocabCard({
   return (
     <div
       className={[
-        'group flex flex-col overflow-hidden rounded-2xl border border-border border-b-[3px] bg-surface shadow-sm transition-all duration-150',
-        'hover:translate-y-[1px] hover:border-b-[2px] active:translate-y-[2px] active:border-b-[1px]',
+        'group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-sm',
         immersive && !revealed ? 'cursor-pointer' : '',
       ]
         .filter(Boolean)
@@ -63,7 +62,7 @@ export function VisualVocabCard({
     >
       <div
         className="relative w-full overflow-hidden"
-        style={{ aspectRatio: '1 / 1', backgroundColor: 'var(--color-surface-raised)' }}
+        style={{ aspectRatio: '4 / 3', backgroundColor: 'var(--color-surface-raised)' }}
       >
         {showImage ? (
           useNativeImage || usePexelsDirect ? (
@@ -101,11 +100,11 @@ export function VisualVocabCard({
         )}
       </div>
 
-      <div className="flex flex-col gap-2 px-3 py-3 border-t border-border bg-surface">
-        <div className="flex items-center justify-between gap-2">
+      <div className="flex flex-col gap-2 px-3.5 py-3 border-t border-border bg-surface">
+        <div className="flex items-start justify-between gap-2">
           <div className="min-w-0 flex-1">
             <p
-              className="font-display text-base sm:text-lg font-bold leading-tight truncate"
+              className="font-display text-[18px] sm:text-xl font-bold leading-tight truncate"
               style={{ color: 'var(--color-vocab)' }}
             >
               {word}
@@ -125,11 +124,11 @@ export function VisualVocabCard({
                 </span>
               </button>
             ) : isTranslationLoading ? (
-              <p className="mt-0.5 text-xs font-semibold leading-snug text-text-muted animate-pulse">
+              <p className="mt-1 text-[14px] leading-snug text-text-muted animate-pulse">
                 traduzindo…
               </p>
             ) : (
-              <p className="mt-0.5 text-xs font-semibold leading-snug text-text-secondary truncate">
+              <p className="mt-1 text-[14px] leading-snug text-text-secondary line-clamp-2">
                 {translation}
               </p>
             )}

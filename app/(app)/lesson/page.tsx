@@ -15,6 +15,7 @@ import { LessonErrorScreen } from '@/components/lesson/LessonErrorScreen';
 import { LessonPhaseContent } from '@/components/lesson/LessonPhaseContent';
 import { LessonContinueButton } from '@/components/lesson/LessonContinueButton';
 import { LessonCompleteViews } from '@/components/lesson/LessonCompleteViews';
+import { PassportDesk } from '@/components/ui/PassportDesk';
 
 import { useLessonAudio } from './hooks/useLessonAudio';
 import { useLessonFlow } from './hooks/useLessonFlow';
@@ -218,6 +219,21 @@ export default function LessonPage() {
     [comprehensionAnswered, store, playSound],
   );
 
+  /** Progress inside steps that hold several items (exercises, questions). */
+  function getStageStatus(): { progress: number; detail: string } | null {
+    const counted = (index: number, total: number, noun: string) =>
+      total > 0 ? { progress: index / total, detail: `${noun} ${Math.min(index + 1, total)} de ${total}` } : null;
+    if (phase === 'practice') return counted(store.exerciseIndex, store.exercises.length, 'Exercício');
+    if (phase === 'review') return counted(store.reviewIndex, store.reviewExercises.length, 'Revisão');
+    if (phase === 'production') {
+      return counted(store.checkpointProductionIndex, store.checkpointSession?.productionExercises.length ?? 0, 'Exercício');
+    }
+    if (phase === 'comprehension') {
+      return counted(store.comprehensionIndex, store.checkpointSession?.comprehensionQuestions.length ?? 0, 'Pergunta');
+    }
+    return null;
+  }
+
   if (hookError) {
     return <LessonErrorScreen onRetry={handleRetry} onExit={exitLesson} />;
   }
@@ -234,19 +250,24 @@ export default function LessonPage() {
     return <LessonCompleteViews onExit={exitLesson} />;
   }
 
+  const stageStatus = getStageStatus();
+
   return (
-    <div style={{ backgroundColor: 'var(--color-bg)', minHeight: '100dvh' }}>
+    <PassportDesk language={store.lesson?.language}>
       <LessonProgressHeader
         currentStage={phaseToStage(phase)}
         tag={store.lesson?.tag}
+        title={store.lesson?.uiTitle ?? store.lesson?.theme}
+        stageProgress={stageStatus?.progress}
+        stageDetail={stageStatus?.detail}
         onExit={exitLesson}
         isMuted={isMuted}
         onToggleMute={toggleMute}
       />
 
       <main
-        className={`mx-auto max-w-lg md:max-w-2xl lg:max-w-4xl px-4 sm:px-6 pt-4 sm:pt-6 ${
-          phase === 'practice' || phase === 'review' || phase === 'production' ? 'pb-32 sm:pb-36' : 'pb-20'
+        className={`mx-auto max-w-lg md:max-w-2xl lg:max-w-4xl px-4 sm:px-6 pt-5 sm:pt-8 ${
+          phase === 'grammar' ? 'pb-20' : 'pb-40'
         }`}
       >
         <LessonPhaseContent
@@ -276,7 +297,7 @@ export default function LessonPage() {
         {(phase === 'grammar' || phase === 'phonetics' || phase === 'role-play') &&
           store.exercisesPrefetchStatus === 'error' &&
           !store.isLoading && (
-            <p className="mt-4 text-center text-sm font-semibold text-warning">
+            <p className="mt-4 rounded-xl bg-warning-bg px-4 py-3 text-center text-[14px] font-semibold text-warning">
               Os exercícios desta lição não carregaram. Toque de novo para tentar outra vez.
             </p>
           )}
@@ -323,6 +344,6 @@ export default function LessonPage() {
           onClose={closeTooltip}
         />
       )}
-    </div>
+    </PassportDesk>
   );
 }
