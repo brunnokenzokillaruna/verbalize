@@ -4,7 +4,7 @@ import {
   getCumulativeProductionBreakdown,
   getWeeklyProductionBreakdown,
 } from '@/lib/productionStatsHelpers';
-import { SectionLabel } from '@/components/profile/SectionLabel';
+import { SectionHeading } from '@/components/profile/SectionHeading';
 import type { UserDocument } from '@/types';
 
 type Row = {
@@ -59,15 +59,17 @@ export function ProductionStats({ profile }: { profile: UserDocument }) {
   const hasAny = rows.some((r) => r.attempts > 0);
 
   return (
-    <section className="rounded-2xl border border-border bg-surface p-5 flex flex-col gap-4 animate-slide-up-spring delay-75">
-      <div className="flex items-baseline justify-between gap-3">
-        <SectionLabel>Sua produção</SectionLabel>
-        <span className="text-[11px] font-semibold text-text-muted">
-          Esta semana: <strong className="text-text-primary">{week.total}</strong>{' '}
-          {week.total === 1 ? 'frase aceita' : 'frases aceitas'}
-        </span>
-      </div>
-
+    <section className="flex flex-col gap-3" aria-labelledby="production-heading">
+      <SectionHeading
+        id="production-heading"
+        title="Sua produção"
+        description={
+          week.total > 0
+            ? `Frases aceitas quando você fala ou escreve nas lições. Esta semana: ${week.total}.`
+            : 'Frases aceitas quando você fala ou escreve nas lições.'
+        }
+      />
+      <div className="rounded-2xl border border-border bg-surface p-4 sm:p-5">
       {!hasAny ? (
         <p className="text-sm text-text-secondary">
           Quando você falar ou escrever nas lições, sua taxa de acerto aparece aqui.
@@ -87,9 +89,9 @@ export function ProductionStats({ profile }: { profile: UserDocument }) {
                 </span>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-baseline justify-between gap-2">
-                    <p className="text-sm font-bold text-text-primary truncate">
-                      {r.title}
-                      <span className="ml-1.5 hidden sm:inline text-xs font-medium text-text-muted">{r.hint}</span>
+                    <p className="min-w-0 truncate">
+                      <span className="text-sm font-bold text-text-primary">{r.title}</span>
+                      <span className="ml-1.5 hidden sm:inline text-xs text-text-muted">{r.hint}</span>
                     </p>
                     <p className="shrink-0 text-sm font-bold tabular-nums" style={{ color: pct === null ? 'var(--color-text-muted)' : r.color }}>
                       {pct === null ? '—' : `${pct}%`}
@@ -106,7 +108,7 @@ export function ProductionStats({ profile }: { profile: UserDocument }) {
                   >
                     <div className="h-full rounded-full" style={{ width: `${pct ?? 0}%`, backgroundColor: r.color }} />
                   </div>
-                  <p className="mt-1 text-[11px] text-text-muted tabular-nums">
+                  <p className="mt-1 text-xs text-text-muted tabular-nums">
                     {r.attempts > 0 ? `${r.accepted} de ${r.attempts} aceitas` : 'Nenhuma tentativa ainda'}
                     {r.week > 0 && ` · ${r.week} esta semana`}
                   </p>
@@ -116,6 +118,7 @@ export function ProductionStats({ profile }: { profile: UserDocument }) {
           })}
         </ul>
       )}
+      </div>
     </section>
   );
 }
