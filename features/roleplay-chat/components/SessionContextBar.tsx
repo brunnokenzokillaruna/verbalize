@@ -17,16 +17,16 @@ export function SessionContextBar({
 }) {
   return (
     <div
-      className="px-4 py-2.5"
+      className="px-4 py-3 sm:px-6"
       style={{
         borderBottom: '1px solid var(--color-border)',
         backgroundColor: 'var(--color-surface)',
       }}
     >
       <div className="flex items-center gap-2">
-        <p className="min-w-0 flex-1 truncate text-sm font-bold text-text-primary">{titlePt}</p>
+        <h2 className="min-w-0 flex-1 truncate font-display text-[17px] font-bold leading-tight text-text-primary">{titlePt}</h2>
         <span
-          className="shrink-0 rounded-lg px-2 py-0.5 text-[10px] font-bold"
+          className="shrink-0 rounded-lg px-2 py-0.5 text-[12px] font-bold"
           style={{
             backgroundColor: 'var(--color-primary-light)',
             color: 'var(--color-primary)',
@@ -35,8 +35,8 @@ export function SessionContextBar({
           {level}
         </span>
       </div>
-      <p className="mt-0.5 truncate text-[11px] text-text-secondary">
-        Você: {userRolePt} · IA: {aiRolePt}
+      <p className="mt-0.5 truncate text-[13px] text-text-secondary">
+        Você: {userRolePt} · fala com: {aiRolePt}
       </p>
 
       {goalsPt.length > 0 ? (
@@ -44,7 +44,7 @@ export function SessionContextBar({
           {goalsPt.map((goal, index) => (
             <li
               key={goal}
-              className="rounded-lg px-1.5 py-0.5 text-[10px] font-semibold text-text-secondary"
+              className="rounded-lg px-2 py-0.5 text-[12px] font-medium text-text-secondary"
               style={{
                 backgroundColor: 'var(--color-bg)',
                 border: '1px solid var(--color-border)',
@@ -55,7 +55,7 @@ export function SessionContextBar({
           ))}
         </ul>
       ) : (
-        <p className="mt-0.5 truncate text-[11px] text-text-muted">Objetivo: {objectivePt}</p>
+        <p className="mt-0.5 truncate text-[13px] text-text-muted">Objetivo: {objectivePt}</p>
       )}
     </div>
   );

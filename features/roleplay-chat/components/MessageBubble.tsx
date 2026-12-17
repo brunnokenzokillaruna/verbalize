@@ -75,7 +75,7 @@ export function MessageBubble({
           }
         >
           <p
-            className="text-[10px] font-bold uppercase tracking-wide mb-1"
+            className="text-[12px] font-semibold mb-1"
             style={{
               color: isUser
                 ? 'color-mix(in srgb, #fff 82%, transparent)'
@@ -90,10 +90,10 @@ export function MessageBubble({
             <ClickableSentence
               text={message.text}
               narratedRange={narratedRange}
-              className={`text-sm leading-relaxed text-left ${narratedRange ? 'font-semibold' : ''}`}
+              className={`text-base leading-relaxed text-left ${narratedRange ? 'font-semibold' : ''}`}
             />
           ) : (
-            <p className="text-sm leading-relaxed" style={{ color: '#fff' }}>
+            <p className="text-base leading-relaxed" style={{ color: '#fff' }}>
               {message.text}
             </p>
           )}
@@ -101,7 +101,7 @@ export function MessageBubble({
           {showTranslation && (
             <p
               className={[
-                'mt-2 pt-2 text-xs leading-relaxed border-t',
+                'mt-2 pt-2 text-[13px] leading-relaxed border-t',
                 message.translationLoading ? 'animate-pulse' : '',
               ].join(' ')}
               style={translationStyle}
