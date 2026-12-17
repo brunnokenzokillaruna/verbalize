@@ -113,7 +113,7 @@ export function VocabCard({
 
         {/* SRS badge top-right */}
         <span
-          className="absolute top-2 right-2 rounded-full px-2 py-0.5 text-[10px] font-bold shadow-sm"
+          className="absolute top-2 right-2 rounded-full px-2 py-0.5 text-[11px] font-bold shadow-sm"
           style={{
             backgroundColor: imageUrl ? 'rgba(0,0,0,0.55)' : 'var(--color-surface)',
             color: imageUrl ? '#fff' : barColor,
@@ -150,7 +150,7 @@ export function VocabCard({
               fontStyle: missingTranslation ? 'italic' : 'normal',
             }}
           >
-            {missingTranslation ? '—' : item.translation}
+            {missingTranslation ? 'sem tradução ainda' : item.translation}
           </p>
           {showEnrich && imageUrl && onEnrich && (
             <VocabEnrichButton
@@ -166,7 +166,7 @@ export function VocabCard({
         <div className="flex items-center justify-between mt-0.5">
           {reviewText ? (
             <p
-              className="text-[11px] font-medium truncate"
+              className="text-[12px] font-medium truncate"
               style={{ color: urgent ? 'var(--color-error)' : 'var(--color-text-muted)' }}
             >
               {reviewText}

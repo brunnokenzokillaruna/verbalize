@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useCallback } from 'react';
 import { useRouter } from 'next/navigation';
-import { CheckCircle2 } from 'lucide-react';
+import { AlertCircle, CheckCircle2, ChevronRight } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
 import { getUserVocabulary, getUserMistakes } from '@/services/firestore';
 import type { UserVocabularyDocument, SupportedLanguage } from '@/types';
@@ -10,9 +10,7 @@ import type { UserVocabularyDocument, SupportedLanguage } from '@/types';
 import { LANG_LABEL } from '@/components/vocabulary/constants';
 import { VocabularyHeader } from '@/components/vocabulary/VocabularyHeader';
 import { PassportDesk, PassportSheet } from '@/components/ui/PassportDesk';
-import { VocabularyTabNav, type VocabularyTab } from '@/components/vocabulary/VocabularyTabNav';
 import { VocabularyReviewHub } from '@/components/vocabulary/VocabularyReviewHub';
-import { VocabularyNoResults } from '@/components/vocabulary/VocabularyNoResults';
 import { VocabularyLibrarySection } from '@/components/vocabulary/VocabularyLibrarySection';
 import { VocabularyLoadingState } from '@/components/vocabulary/VocabularyLoadingState';
 import { VocabularyEmptyState } from '@/components/vocabulary/VocabularyEmptyState';
@@ -30,33 +28,50 @@ import {
   type SrsFilter,
 } from '@/utils/vocabPageHelpers';
 
-function VocabularyReviewComplete({ onBrowseLibrary }: { onBrowseLibrary: () => void }) {
+function VocabularyReviewComplete({ reviewedTodayCount }: { reviewedTodayCount: number }) {
   return (
-    <div className="rounded-2xl border border-border bg-surface p-8 flex flex-col items-center text-center gap-4 animate-slide-up-spring">
-      <div
-        className="flex h-14 w-14 items-center justify-center rounded-2xl"
-        style={{ backgroundColor: 'var(--color-success-bg)' }}
+    <section
+      aria-labelledby="review-done-heading"
+      className="flex items-center gap-4 rounded-2xl border border-border bg-surface p-4 sm:p-5 animate-slide-up-spring"
+    >
+      <span
+        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full"
+        style={{ backgroundColor: 'var(--color-success-bg)', color: 'var(--color-success)' }}
+        aria-hidden
       >
-        <CheckCircle2 size={28} style={{ color: 'var(--color-success)' }} />
-      </div>
-      <div>
-        <p className="font-display text-lg font-bold text-text-primary">Tudo em dia!</p>
-        <p className="mt-1 text-sm text-text-muted max-w-xs">
-          Nenhuma palavra pendente de revisão hoje. Explore sua biblioteca ou volte amanhã.
+        <CheckCircle2 size={22} />
+      </span>
+      <div className="min-w-0">
+        <p className="text-[13px] font-semibold text-text-muted">Revisão de hoje</p>
+        <h2 id="review-done-heading" className="font-display text-[19px] sm:text-xl font-bold leading-tight text-text-primary">
+          Tudo em dia
+        </h2>
+        <p className="mt-0.5 text-[13px] sm:text-sm leading-snug text-text-secondary">
+          {reviewedTodayCount > 0
+            ? `Você revisou ${reviewedTodayCount} ${reviewedTodayCount === 1 ? 'palavra' : 'palavras'} hoje. As próximas aparecem aqui quando chegar a hora.`
+            : 'Nenhuma palavra para revisar agora. As próximas aparecem aqui quando chegar a hora.'}
         </p>
       </div>
-      <button
-        type="button"
-        onClick={onBrowseLibrary}
-        className="rounded-xl px-5 py-2.5 text-sm font-bold transition-all active:scale-95 cursor-pointer text-white"
-        style={{
-          backgroundColor: 'var(--color-primary)',
-          boxShadow: '0 3px 0 var(--color-primary-dark)',
-        }}
-      >
-        Abrir biblioteca
-      </button>
-    </div>
+    </section>
+  );
+}
+
+function MistakesNudge({ count, onOpen }: { count: number; onOpen: () => void }) {
+  return (
+    <button
+      type="button"
+      onClick={onOpen}
+      className="flex w-full items-center gap-3 rounded-xl border border-border bg-surface px-4 py-3 text-left transition-colors hover:border-border-strong cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+    >
+      <AlertCircle size={18} className="shrink-0" style={{ color: 'var(--color-warning)' }} aria-hidden />
+      <span className="min-w-0 flex-1">
+        <span className="block text-[15px] font-semibold text-text-primary">
+          {count === 1 ? '1 erro de gramática para rever' : `${count} erros de gramática para rever`}
+        </span>
+        <span className="block text-[13px] text-text-secondary">Ficam no seu perfil, junto do que você errou nas lições.</span>
+      </span>
+      <ChevronRight size={18} className="shrink-0 text-text-muted" aria-hidden />
+    </button>
   );
 }
 
@@ -68,8 +83,6 @@ export default function VocabularyPage() {
   const [layoutMode, setLayoutMode] = useState<'grid' | 'list'>('grid');
   const [searchQuery, setSearchQuery] = useState('');
   const [srsFilter, setSrsFilter] = useState<SrsFilter>('all');
-  const [activeTab, setActiveTab] = useState<VocabularyTab>('review');
-  const [tabInitialized, setTabInitialized] = useState(false);
   const [mistakeCount, setMistakeCount] = useState(0);
 
   const language = (profile?.currentTargetLanguage ?? 'fr') as SupportedLanguage;
@@ -154,13 +167,6 @@ export default function VocabularyPage() {
   const reviewedTodayCount = items.filter((item) => isReviewedToday(item)).length;
 
   useEffect(() => {
-    if (!loading && !tabInitialized) {
-      setActiveTab(rawDueToday.length > 0 ? 'review' : 'library');
-      setTabInitialized(true);
-    }
-  }, [loading, tabInitialized, rawDueToday.length]);
-
-  useEffect(() => {
     const handleGlobalKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape' && isReviewActive) {
         closeAllReview();
@@ -175,7 +181,6 @@ export default function VocabularyPage() {
 
   const counts = computeVocabCounts(items);
   const filteredItems = filterVocabulary(items, searchQuery, srsFilter);
-  const noMatches = filteredItems.length === 0;
   const hasMoreDue = rawDueToday.length > sessionItems.length;
 
   return (
@@ -184,63 +189,38 @@ export default function VocabularyPage() {
         <VocabularyHeader language={language} langLabel={lang.label} />
 
         <main className="px-2.5 sm:px-5">
-          <PassportSheet className="px-0 sm:px-0" innerClassName="px-4 py-5 sm:px-6 sm:py-6 flex flex-col gap-5">
-          <VocabularyTabNav
-            activeTab={activeTab}
-            dueCount={rawDueToday.length}
-            totalCount={items.length}
-            onTabChange={setActiveTab}
+          <PassportSheet className="px-0 sm:px-0" innerClassName="px-4 py-5 sm:px-6 sm:py-6 flex flex-col gap-7">
+          {rawDueToday.length > 0 ? (
+            <VocabularyReviewHub
+              dueCount={rawDueToday.length}
+              reviewedTodayCount={reviewedTodayCount}
+              sessionPreview={sessionPreview}
+              contextLoading={contextLoading}
+              onStartReview={startReview}
+              onReshuffle={reshuffleSession}
+            />
+          ) : (
+            <VocabularyReviewComplete reviewedTodayCount={reviewedTodayCount} />
+          )}
+
+          {mistakeCount > 0 && <MistakesNudge count={mistakeCount} onOpen={() => router.push('/profile')} />}
+
+          <VocabularyLibrarySection
+            items={filteredItems}
+            language={language}
+            searchQuery={searchQuery}
+            srsFilter={srsFilter}
+            layoutMode={layoutMode}
+            newCount={counts.newCount}
+            learningCount={counts.learningCount}
+            masteredCount={counts.masteredCount}
+            totalCount={counts.totalCount}
+            enrichingWords={enrichingWords}
+            onSearchChange={setSearchQuery}
+            onSrsFilterChange={setSrsFilter}
+            onLayoutChange={setLayoutMode}
+            onEnrich={handleEnrichItem}
           />
-
-          {activeTab === 'review' && (
-            <div className="flex flex-col gap-5">
-              {rawDueToday.length > 0 ? (
-                <VocabularyReviewHub
-                  dueCount={rawDueToday.length}
-                  reviewedTodayCount={reviewedTodayCount}
-                  sessionPreview={sessionPreview}
-                  contextLoading={contextLoading}
-                  onStartReview={startReview}
-                  onReshuffle={reshuffleSession}
-                  mistakeCount={mistakeCount}
-                  onOpenMistakes={() => router.push('/profile')}
-                />
-              ) : (
-                <VocabularyReviewComplete onBrowseLibrary={() => setActiveTab('library')} />
-              )}
-            </div>
-          )}
-
-          {activeTab === 'library' && (
-            <div className="flex flex-col gap-5 animate-slide-up-spring">
-              {noMatches ? (
-                <VocabularyNoResults
-                  searchQuery={searchQuery}
-                  onClear={() => {
-                    setSearchQuery('');
-                    setSrsFilter('all');
-                  }}
-                />
-              ) : (
-                <VocabularyLibrarySection
-                  items={filteredItems}
-                  language={language}
-                  searchQuery={searchQuery}
-                  srsFilter={srsFilter}
-                  layoutMode={layoutMode}
-                  newCount={counts.newCount}
-                  learningCount={counts.learningCount}
-                  masteredCount={counts.masteredCount}
-                  totalCount={counts.totalCount}
-                  enrichingWords={enrichingWords}
-                  onSearchChange={setSearchQuery}
-                  onSrsFilterChange={setSrsFilter}
-                  onLayoutChange={setLayoutMode}
-                  onEnrich={handleEnrichItem}
-                />
-              )}
-            </div>
-          )}
           </PassportSheet>
         </main>
       </PassportDesk>

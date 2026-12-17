@@ -72,15 +72,22 @@ export function computeVocabCounts(items: UserVocabularyDocument[], now = new Da
   };
 }
 
+/** Lower case without accents, so "etre" finds "être". */
+export function normalizeForSearch(value: string): string {
+  return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+}
+
 export function filterVocabulary(
   items: UserVocabularyDocument[],
   searchQuery: string,
   srsFilter: SrsFilter,
 ): UserVocabularyDocument[] {
+  const needle = normalizeForSearch(searchQuery);
   return items.filter((item) => {
     const matchesSearch =
-      item.word.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      (item.translation && item.translation.toLowerCase().includes(searchQuery.toLowerCase()));
+      !needle ||
+      normalizeForSearch(item.word).includes(needle) ||
+      normalizeForSearch(item.translation ?? '').includes(needle);
 
     if (!matchesSearch) return false;
 
