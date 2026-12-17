@@ -15,7 +15,7 @@ export function NativePhraseBadge({ phrase, language, className = '' }: NativePh
 
   return (
     <span
-      className={`shrink-0 rounded-md px-1.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide ${className}`}
+      className={`shrink-0 rounded-md px-1.5 py-0.5 text-[11px] font-bold ${className}`}
       style={{
         color: 'var(--color-primary)',
         backgroundColor: 'var(--color-primary-light)',

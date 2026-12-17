@@ -13,90 +13,58 @@ type VocabListRowProps = {
   enriching?: boolean;
 };
 
-export function VocabListRow({
-  item,
-  language,
-  urgent = false,
-  onEnrich,
-  enriching = false,
-}: VocabListRowProps) {
+/** One word in list view: listen, word and meaning, then its stage and next review. */
+export function VocabListRow({ item, language, urgent = false, onEnrich, enriching = false }: VocabListRowProps) {
   const level = Math.min(Math.max(item.srsLevel ?? 0, 0), 5);
   const missingTranslation = isMissingTranslation(item);
   const missingImage = isMissingImage(item);
-  const showEnrich = (missingTranslation || missingImage) && onEnrich;
+  // The list shows no pictures, so only a missing translation is offered here.
+  const showEnrich = missingTranslation && onEnrich;
   const reviewText = formatNextReview(item.nextReview as Parameters<typeof formatNextReview>[0]);
   const barColor = SRS_BAR_COLOR[level];
 
   return (
     <div
-      className="flex items-center justify-between p-3.5 px-4 rounded-xl border transition-all duration-150 gap-4"
+      className="flex min-h-[64px] items-center gap-3 rounded-xl border bg-surface px-3 py-2.5 sm:px-4"
       style={{
-        backgroundColor: 'var(--color-surface)',
         borderColor: urgent ? 'var(--color-error)' : 'var(--color-border)',
         boxShadow: urgent ? '0 0 0 2px var(--color-error-bg)' : undefined,
       }}
     >
-      <div className="flex items-center gap-3.5 min-w-0 flex-1">
-        <AudioPlayerButton text={item.word} language={language} size="sm" />
-        <div className="min-w-0">
-          <div className="flex items-center gap-2 min-w-0">
-            <span className="font-display text-base font-bold text-text-primary tracking-tight truncate">
-              {item.word}
-            </span>
-            <NativePhraseBadge phrase={item.word} language={language} />
-            {urgent && (
-              <span className="flex h-1.5 w-1.5 rounded-full bg-error shrink-0 animate-pulse" />
-            )}
-          </div>
-          <p
-            className="text-xs truncate mt-0.5"
-            style={{
-              color: missingTranslation ? 'var(--color-text-muted)' : 'var(--color-text-secondary)',
-              fontStyle: missingTranslation ? 'italic' : 'normal',
-            }}
-          >
-            {missingTranslation ? '—' : item.translation}
-          </p>
+      <AudioPlayerButton text={item.word} language={language} size="sm" />
+
+      <div className="min-w-0 flex-1">
+        <div className="flex min-w-0 items-center gap-2">
+          <span className="truncate font-display text-[17px] font-bold leading-tight text-text-primary">{item.word}</span>
+          <NativePhraseBadge phrase={item.word} language={language} />
         </div>
+        <p
+          className={`mt-0.5 truncate text-[13px] ${missingTranslation ? 'italic text-text-muted' : 'text-text-secondary'}`}
+        >
+          {missingTranslation ? 'sem tradução ainda' : item.translation}
+        </p>
       </div>
 
-      <div className="hidden sm:flex flex-col gap-1 w-32 shrink-0">
-        <div className="flex items-center justify-between text-[10px] font-bold">
-          <span style={{ color: barColor }}>{SRS_LABELS[level]}</span>
-          <span className="text-text-muted">Nível {level}/5</span>
-        </div>
-        <SrsBar level={level} />
-      </div>
+      {showEnrich && (
+        <VocabEnrichButton
+          onClick={() => onEnrich!(item.word)}
+          loading={enriching}
+          missingTranslation={missingTranslation}
+          missingImage={missingImage}
+          variant="inline"
+        />
+      )}
 
-      <span
-        className="sm:hidden text-[10px] font-bold rounded-full px-2 py-0.5"
-        style={{ backgroundColor: `${barColor}15`, color: barColor }}
-      >
-        {SRS_LABELS[level]}
-      </span>
-
-      <div className="flex items-center gap-2 shrink-0">
-        {showEnrich && (
-          <VocabEnrichButton
-            onClick={() => onEnrich!(item.word)}
-            loading={enriching}
-            missingTranslation={missingTranslation}
-            missingImage={missingImage}
-            variant="inline"
-          />
-        )}
-        <div className="text-right min-w-[72px]">
-          {reviewText ? (
-            <p
-              className="text-[11px] font-bold"
-              style={{ color: urgent ? 'var(--color-error)' : 'var(--color-text-muted)' }}
-            >
-              {reviewText}
-            </p>
-          ) : (
-            <p className="text-[11px] font-semibold text-text-muted">Pronto</p>
-          )}
+      <div className="flex w-[5.75rem] shrink-0 flex-col items-end gap-1 sm:w-32">
+        <span className="text-[12px] font-bold" style={{ color: barColor }}>
+          {SRS_LABELS[level]}
+        </span>
+        <div className="hidden w-full sm:block">
+          <SrsBar level={level} />
         </div>
+        <span className={`text-[12px] ${urgent ? 'font-semibold text-error' : 'text-text-muted'}`}>
+          {reviewText || 'Sem revisão marcada'}
+        </span>
       </div>
     </div>
   );

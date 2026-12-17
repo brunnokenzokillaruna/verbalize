@@ -13,7 +13,7 @@ export function VocabularyHeader({ language }: VocabularyHeaderProps) {
       Icon={BookOpen}
       language={language}
       title="Vocabulário"
-      subtitle="As palavras que você aprendeu nas lições, prontas para revisar."
+      subtitle="Revise o que está para hoje e consulte todas as palavras que você já viu."
     />
   );
 }

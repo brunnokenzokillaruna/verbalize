@@ -1,21 +1,26 @@
 'use client';
 
-import { useMemo, useState } from 'react';
-import { Search, Sparkles, X, ArrowLeft, LayoutGrid, List } from 'lucide-react';
+import { useMemo, useState, type ReactNode } from 'react';
+import { LayoutGrid, List, Search, X } from 'lucide-react';
+import { SectionHeading } from '@/components/ui/SectionHeading';
 import { VocabCard } from '@/components/vocabulary/VocabCard';
 import { VocabListRow } from '@/components/vocabulary/VocabListRow';
+import { normalizeForSearch, type SrsFilter } from '@/utils/vocabPageHelpers';
 import type { UserVocabularyDocument, SupportedLanguage } from '@/types';
-import type { SrsFilter } from '@/utils/vocabPageHelpers';
 
-const PREVIEW_COUNT = 6;
-const ALPHABET = 'abcdefghijklmnopqrstuvwxyz'.split('');
+/** Words shown before "Mostrar mais" in the recent view. */
+const PREVIEW_COUNT = 12;
+
+type SortMode = 'recent' | 'alpha';
+type LayoutMode = 'grid' | 'list';
 
 type VocabularyLibrarySectionProps = {
+  /** Words after search and stage filter. */
   items: UserVocabularyDocument[];
   language: SupportedLanguage;
   searchQuery: string;
   srsFilter: SrsFilter;
-  layoutMode: 'grid' | 'list';
+  layoutMode: LayoutMode;
   newCount: number;
   learningCount: number;
   masteredCount: number;
@@ -23,12 +28,47 @@ type VocabularyLibrarySectionProps = {
   enrichingWords: Set<string>;
   onSearchChange: (query: string) => void;
   onSrsFilterChange: (filter: SrsFilter) => void;
-  onLayoutChange: (mode: 'grid' | 'list') => void;
+  onLayoutChange: (mode: LayoutMode) => void;
   onEnrich: (word: string) => void;
 };
 
 function getFirstSeenMs(item: UserVocabularyDocument): number {
   return item.firstSeen?.toMillis?.() ?? 0;
+}
+
+function Segmented<T extends string>({
+  label,
+  value,
+  options,
+  onChange,
+}: {
+  label: string;
+  value: T;
+  options: { key: T; label: string; icon?: ReactNode }[];
+  onChange: (value: T) => void;
+}) {
+  return (
+    <div className="flex rounded-lg border border-border bg-surface-raised p-0.5" role="group" aria-label={label}>
+      {options.map((option) => {
+        const active = value === option.key;
+        return (
+          <button
+            key={option.key}
+            type="button"
+            aria-pressed={active}
+            aria-label={option.icon ? option.label : undefined}
+            title={option.icon ? option.label : undefined}
+            onClick={() => onChange(option.key)}
+            className={`flex min-h-[32px] items-center justify-center rounded-md px-2.5 text-[13px] font-semibold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
+              active ? 'bg-surface text-text-primary shadow-sm' : 'text-text-muted hover:text-text-primary'
+            }`}
+          >
+            {option.icon ?? option.label}
+          </button>
+        );
+      })}
+    </div>
+  );
 }
 
 export function VocabularyLibrarySection({
@@ -47,313 +87,215 @@ export function VocabularyLibrarySection({
   onLayoutChange,
   onEnrich,
 }: VocabularyLibrarySectionProps) {
-  const [selectedLetter, setSelectedLetter] = useState<string | null>(null);
-
-  const sortedByRecent = useMemo(
-    () => [...items].sort((a, b) => getFirstSeenMs(b) - getFirstSeenMs(a)),
-    [items],
-  );
-
-  const previewItems = useMemo(
-    () => sortedByRecent.slice(0, PREVIEW_COUNT),
-    [sortedByRecent],
-  );
-
-  const itemsByLetter = useMemo(() => {
-    const map = new Map<string, UserVocabularyDocument[]>();
-    for (const item of items) {
-      const letter = item.word.charAt(0).toLocaleLowerCase() || '#';
-      const bucket = map.get(letter) ?? [];
-      bucket.push(item);
-      map.set(letter, bucket);
-    }
-    for (const [letter, list] of map) {
-      map.set(
-        letter,
-        list.sort((a, b) => a.word.localeCompare(b.word, language)),
-      );
-    }
-    return map;
-  }, [items, language]);
-
-  const availableLetters = useMemo(
-    () => new Set(itemsByLetter.keys()),
-    [itemsByLetter],
-  );
+  const [sort, setSort] = useState<SortMode>('recent');
+  const [showAll, setShowAll] = useState(false);
 
   const isSearching = searchQuery.trim().length > 0;
-  const letterItems = selectedLetter ? (itemsByLetter.get(selectedLetter) ?? []) : [];
-  const showResults = isSearching || !!selectedLetter;
-  const resultItems = isSearching ? items : letterItems;
+  const isFiltered = isSearching || srsFilter !== 'all';
 
-  function handleLetterClick(letter: string) {
-    onSearchChange('');
-    setSelectedLetter((prev) => (prev === letter ? null : letter));
-  }
+  const byRecent = useMemo(() => [...items].sort((a, b) => getFirstSeenMs(b) - getFirstSeenMs(a)), [items]);
+  const byLetter = useMemo(() => {
+    const groups = new Map<string, UserVocabularyDocument[]>();
+    const sorted = [...items].sort((a, b) => a.word.localeCompare(b.word, language));
+    for (const item of sorted) {
+      const letter = normalizeForSearch(item.word).charAt(0).toUpperCase() || '#';
+      groups.set(letter, [...(groups.get(letter) ?? []), item]);
+    }
+    return [...groups.entries()].sort(([a], [b]) => a.localeCompare(b));
+  }, [items, language]);
 
-  function handleSearchChange(value: string) {
-    onSearchChange(value);
-    if (value.trim()) setSelectedLetter(null);
-  }
-
-  const srsFilters: { key: SrsFilter; label: string; count: number; active: string }[] = [
-    { key: 'all', label: 'Tudo', count: totalCount, active: 'bg-primary text-white border-primary' },
-    { key: 'new', label: 'Novas', count: newCount, active: 'bg-vocab text-white border-vocab' },
-    { key: 'learning', label: 'Praticando', count: learningCount, active: 'bg-verb text-white border-verb' },
-    { key: 'mastered', label: 'Dominadas', count: masteredCount, active: 'bg-success text-white border-success' },
+  const filters: { key: SrsFilter; label: string; count: number }[] = [
+    { key: 'all', label: 'Todas', count: totalCount },
+    { key: 'new', label: 'Novas', count: newCount },
+    { key: 'learning', label: 'Praticando', count: learningCount },
+    { key: 'mastered', label: 'Dominadas', count: masteredCount },
   ];
 
+  function renderItems(list: UserVocabularyDocument[]) {
+    if (layoutMode === 'grid') {
+      return (
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4">
+          {list.map((item, idx) => (
+            <VocabCard
+              key={item.id}
+              item={item}
+              language={language}
+              animDelay={Math.min(idx, 12) * 30}
+              onEnrich={onEnrich}
+              enriching={enrichingWords.has(item.word)}
+            />
+          ))}
+        </div>
+      );
+    }
+    return (
+      <ul className="flex flex-col gap-2">
+        {list.map((item) => (
+          <li key={item.id}>
+            <VocabListRow item={item} language={language} onEnrich={onEnrich} enriching={enrichingWords.has(item.word)} />
+          </li>
+        ))}
+      </ul>
+    );
+  }
+
+  const viewControls = (
+    <div className="flex items-center gap-1.5">
+      <Segmented
+        label="Ordenar"
+        value={sort}
+        onChange={setSort}
+        options={[
+          { key: 'recent', label: 'Recentes' },
+          { key: 'alpha', label: 'A–Z' },
+        ]}
+      />
+      <Segmented
+        label="Mostrar como"
+        value={layoutMode}
+        onChange={onLayoutChange}
+        options={[
+          { key: 'grid', label: 'Cartões com imagem', icon: <LayoutGrid size={15} aria-hidden /> },
+          { key: 'list', label: 'Lista', icon: <List size={15} aria-hidden /> },
+        ]}
+      />
+    </div>
+  );
+
+  // Searching or filtering: one flat list, alphabetical when sorted so.
+  const flatList = sort === 'alpha' ? byLetter.flatMap(([, list]) => list) : byRecent;
+  const visible = showAll || isFiltered ? flatList : flatList.slice(0, PREVIEW_COUNT);
+  const hiddenCount = flatList.length - visible.length;
+
   return (
-    <section className="rounded-2xl border border-border bg-surface shadow-sm overflow-hidden animate-slide-up-spring">
-      <div className="p-5 pb-4">
-        <div className="flex items-center gap-2">
-          <Sparkles size={13} className="text-text-muted shrink-0" />
-          <p className="text-xs font-bold uppercase tracking-widest text-text-muted">
-            Sua biblioteca
+    <section aria-labelledby="words-heading" className="flex flex-col gap-4">
+      <SectionHeading
+        id="words-heading"
+        title="Suas palavras"
+        description={`${totalCount} ${totalCount === 1 ? 'palavra vista' : 'palavras vistas'} nas lições.`}
+        aside={
+          <div className="hidden sm:block">{viewControls}</div>
+        }
+      />
+
+      {/* Search */}
+      <div className="relative">
+        <Search size={18} className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-text-muted" aria-hidden />
+        <input
+          type="search"
+          value={searchQuery}
+          onChange={(e) => onSearchChange(e.target.value)}
+          placeholder="Buscar palavra ou tradução"
+          aria-label="Buscar nas suas palavras"
+          autoComplete="off"
+          autoCapitalize="none"
+          spellCheck={false}
+          className="h-12 w-full rounded-xl border border-border-strong bg-surface pl-11 pr-10 text-base text-text-primary placeholder:text-text-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:border-transparent [&::-webkit-search-cancel-button]:hidden"
+        />
+        {searchQuery && (
+          <button
+            type="button"
+            onClick={() => onSearchChange('')}
+            aria-label="Limpar busca"
+            className="absolute right-1.5 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-lg text-text-muted hover:text-text-primary cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          >
+            <X size={16} />
+          </button>
+        )}
+      </div>
+
+      {/* Stage filter */}
+      <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filtrar por estágio">
+        {filters.map(({ key, label, count }) => {
+          const active = srsFilter === key;
+          return (
+            <button
+              key={key}
+              type="button"
+              aria-pressed={active}
+              onClick={() => onSrsFilterChange(key)}
+              className={`flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[13px] font-semibold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
+                active ? 'border-transparent' : 'border-border bg-surface text-text-secondary hover:border-border-strong hover:text-text-primary'
+              }`}
+              style={
+                active
+                  ? {
+                      color: '#F3E7C3',
+                      background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
+                    }
+                  : undefined
+              }
+            >
+              {label}
+              <span className={`tabular-nums ${active ? 'opacity-80' : 'text-text-muted'}`}>{count}</span>
+            </button>
+          );
+        })}
+      </div>
+
+      <div className="sm:hidden">{viewControls}</div>
+
+      {items.length === 0 ? (
+        <div className="flex flex-col items-center gap-2 rounded-xl border border-dashed border-border-strong px-6 py-8 text-center">
+          <p className="font-display text-[17px] font-bold text-text-primary">Nenhuma palavra encontrada</p>
+          <p className="max-w-xs text-sm text-text-secondary">
+            {isSearching ? `Nada combina com “${searchQuery.trim()}” neste filtro.` : 'Nenhuma palavra neste estágio ainda.'}
           </p>
-          <span
-            className="shrink-0 rounded-full px-2 py-0.5 text-[10px] font-extrabold"
-            style={{
-              backgroundColor: 'var(--color-vocab-bg)',
-              color: 'var(--color-vocab)',
+          <button
+            type="button"
+            onClick={() => {
+              onSearchChange('');
+              onSrsFilterChange('all');
             }}
+            className="mt-1 rounded-lg px-3 py-2 text-sm font-bold text-primary hover:bg-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary dark:text-text-primary"
           >
-            {items.length}
-          </span>
+            Ver todas as palavras
+          </button>
         </div>
-        <p className="mt-1.5 text-xs text-text-muted">
-          Filtre por estágio, busque ou explore por letra inicial.
-        </p>
-      </div>
-
-      <div className="px-5 pb-5 flex flex-col gap-4 border-t border-border pt-4">
-        {/* SRS filters */}
-        <div className="flex items-center gap-2">
-          <div className="flex min-w-0 flex-1 gap-2 overflow-x-auto pb-0.5" style={{ scrollbarWidth: 'none' }}>
-            {srsFilters.map(({ key, label, count, active }) => (
-              <button
-                key={key}
-                type="button"
-                onClick={() => onSrsFilterChange(key)}
-                className={`duo-level-chip shrink-0 flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border cursor-pointer ${
-                  srsFilter === key
-                    ? `${active} shadow-sm`
-                    : 'bg-surface text-text-secondary border-border hover:bg-surface-raised'
-                }`}
-              >
-                {label}{' '}
-                <span className="text-[10px] opacity-75 font-extrabold">{count}</span>
-              </button>
-            ))}
-          </div>
-          {!isSearching && selectedLetter && (
-            <button
-              type="button"
-              onClick={() => setSelectedLetter(null)}
-              aria-label="Voltar ao alfabeto"
-              className="duo-level-chip flex shrink-0 items-center gap-1 rounded-full border border-primary/25 bg-primary-light px-3 py-1.5 text-xs font-bold whitespace-nowrap text-primary dark:text-text-primary cursor-pointer hover:bg-primary-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-            >
-              <ArrowLeft size={13} strokeWidth={2.25} aria-hidden />
-              Voltar
-            </button>
-          )}
-        </div>
-
-        {/* Recent preview */}
-        {previewItems.length > 0 && !showResults && (
-          <div
-            className="rounded-xl p-3 border border-border"
-            style={{ backgroundColor: 'var(--color-bg)' }}
-          >
-            <p className="text-[10px] font-extrabold uppercase tracking-widest text-text-muted mb-2.5">
-              Adicionadas recentemente
-            </p>
-            <div className="flex flex-col gap-2">
-              {previewItems.map((item) => (
-                <VocabListRow
-                  key={item.id}
-                  item={item}
-                  language={language}
-                  onEnrich={onEnrich}
-                  enriching={enrichingWords.has(item.word)}
-                />
+      ) : sort === 'alpha' && !isFiltered ? (
+        <div className="flex flex-col gap-5">
+          {byLetter.length > 3 && (
+            <nav aria-label="Ir para a letra" className="flex flex-wrap gap-1.5">
+              {byLetter.map(([letter]) => (
+                <a
+                  key={letter}
+                  href={`#words-letter-${letter}`}
+                  className="flex h-9 min-w-9 items-center justify-center rounded-lg border border-border bg-surface px-2 text-sm font-bold text-text-secondary hover:border-border-strong hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                >
+                  {letter}
+                </a>
               ))}
+            </nav>
+          )}
+          {byLetter.map(([letter, list]) => (
+            <div key={letter} id={`words-letter-${letter}`} className="flex scroll-mt-6 flex-col gap-2">
+              <h3 className="flex items-center gap-3 font-display text-base font-bold text-text-muted">
+                {letter}
+                <span className="h-px flex-1 bg-border" aria-hidden />
+              </h3>
+              {renderItems(list)}
             </div>
-          </div>
-        )}
-
-        {/* Search */}
-        <div className="relative">
-          <Search
-            size={14}
-            className="absolute left-3 top-1/2 -translate-y-1/2 text-text-muted pointer-events-none"
-          />
-          <input
-            type="text"
-            value={searchQuery}
-            onChange={(e) => handleSearchChange(e.target.value)}
-            placeholder="Buscar palavra ou tradução..."
-            aria-label="Buscar no vocabulário"
-            className="w-full pl-9 pr-8 py-2.5 rounded-xl border border-border text-text-primary text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:border-transparent transition-all"
-            style={{ backgroundColor: 'var(--color-bg)' }}
-          />
-          {searchQuery && (
+          ))}
+        </div>
+      ) : (
+        <>
+          {isFiltered && (
+            <p className="text-[13px] text-text-muted" aria-live="polite">
+              {items.length} {items.length === 1 ? 'palavra' : 'palavras'}
+            </p>
+          )}
+          {renderItems(visible)}
+          {hiddenCount > 0 && (
             <button
               type="button"
-              onClick={() => handleSearchChange('')}
-              aria-label="Limpar busca"
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 text-text-muted hover:text-text-primary"
+              onClick={() => setShowAll(true)}
+              className="self-center rounded-xl px-4 py-2.5 text-sm font-bold text-primary hover:bg-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary dark:text-text-primary"
             >
-              <X size={14} />
+              Mostrar mais {hiddenCount}
             </button>
           )}
-        </div>
-
-        {/* Search / letter results */}
-        {showResults && (
-          <div className="flex flex-col gap-3 animate-slide-up">
-            <div className="flex items-center justify-between gap-2">
-              <p className="text-sm font-bold text-text-primary">
-                {isSearching ? (
-                  <>
-                    Resultados
-                    <span className="ml-1.5 text-xs font-extrabold text-text-muted">
-                      ({resultItems.length})
-                    </span>
-                  </>
-                ) : (
-                  <>
-                    Letra &ldquo;{selectedLetter?.toUpperCase()}&rdquo;
-                    <span className="ml-1.5 text-xs font-extrabold text-text-muted">
-                      ({letterItems.length})
-                    </span>
-                  </>
-                )}
-              </p>
-              <div className="flex items-center gap-2">
-                {resultItems.length > 0 && (
-                  <div
-                    className="flex rounded-lg p-0.5 border border-border"
-                    style={{ backgroundColor: 'var(--color-bg)' }}
-                  >
-                    <button
-                      type="button"
-                      onClick={() => onLayoutChange('grid')}
-                      aria-label="Visualização em grid"
-                      className={`flex items-center gap-1 px-2 py-1 rounded-md text-[10px] font-bold transition-all cursor-pointer ${
-                        layoutMode === 'grid'
-                          ? 'bg-surface text-text-primary shadow-sm border border-border'
-                          : 'text-text-muted hover:text-text-primary'
-                      }`}
-                    >
-                      <LayoutGrid size={11} />
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => onLayoutChange('list')}
-                      aria-label="Visualização em lista"
-                      className={`flex items-center gap-1 px-2 py-1 rounded-md text-[10px] font-bold transition-all cursor-pointer ${
-                        layoutMode === 'list'
-                          ? 'bg-surface text-text-primary shadow-sm border border-border'
-                          : 'text-text-muted hover:text-text-primary'
-                      }`}
-                    >
-                      <List size={11} />
-                    </button>
-                  </div>
-                )}
-              </div>
-            </div>
-
-            {resultItems.length > 0 ? (
-              layoutMode === 'grid' ? (
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-                  {resultItems.map((item, idx) => (
-                    <VocabCard
-                      key={item.id}
-                      item={item}
-                      language={language}
-                      animDelay={idx * 30}
-                      onEnrich={onEnrich}
-                      enriching={enrichingWords.has(item.word)}
-                    />
-                  ))}
-                </div>
-              ) : (
-                <div className="flex flex-col gap-2">
-                  {resultItems.map((item) => (
-                    <VocabListRow
-                      key={item.id}
-                      item={item}
-                      language={language}
-                      onEnrich={onEnrich}
-                      enriching={enrichingWords.has(item.word)}
-                    />
-                  ))}
-                </div>
-              )
-            ) : (
-              <p className="text-sm text-text-muted italic py-2 text-center">
-                {isSearching
-                  ? `Nenhuma palavra correspondente a "${searchQuery.trim()}".`
-                  : 'Nenhuma palavra com esta letra.'}
-              </p>
-            )}
-          </div>
-        )}
-
-        {/* Alphabet picker */}
-        {!showResults && (
-          <div className="flex flex-col gap-3">
-            <p className="text-[10px] font-extrabold uppercase tracking-widest text-text-muted">
-              Explorar por letra
-            </p>
-            <div
-              className="grid grid-cols-7 sm:grid-cols-9 gap-1.5"
-              role="group"
-              aria-label="Filtrar palavras por letra inicial"
-            >
-              {ALPHABET.map((letter) => {
-                const hasItems = availableLetters.has(letter);
-                const isSelected = selectedLetter === letter;
-                const count = itemsByLetter.get(letter)?.length ?? 0;
-
-                return (
-                  <button
-                    key={letter}
-                    type="button"
-                    disabled={!hasItems}
-                    onClick={() => handleLetterClick(letter)}
-                    aria-pressed={isSelected}
-                    aria-label={
-                      hasItems
-                        ? `Letra ${letter.toUpperCase()}, ${count} palavra${count !== 1 ? 's' : ''}`
-                        : `Letra ${letter.toUpperCase()}, sem palavras`
-                    }
-                    className={`flex h-9 items-center justify-center rounded-lg text-sm font-bold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-vocab ${
-                      !hasItems
-                        ? 'opacity-30 cursor-not-allowed text-text-muted'
-                        : isSelected
-                          ? 'text-white scale-105 cursor-pointer'
-                          : 'text-text-secondary border border-border bg-surface-raised hover:border-vocab/30 hover:bg-vocab-bg hover:text-vocab active:scale-95 cursor-pointer'
-                    }`}
-                    style={
-                      isSelected
-                        ? {
-                            backgroundColor: 'var(--color-vocab)',
-                            boxShadow: '0 2px 0 color-mix(in srgb, var(--color-warning) 72%, black)',
-                          }
-                        : undefined
-                    }
-                  >
-                    {letter.toUpperCase()}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        )}
-      </div>
+        </>
+      )}
     </section>
   );
 }
