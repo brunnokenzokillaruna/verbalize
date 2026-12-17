@@ -16,6 +16,7 @@ import { buildGrammarSteps } from './lib/grammarBridge/buildGrammarSteps';
 import { mergeFormationTable, sanitizeFormation } from './lib/grammarBridge/formation';
 import { resolveConjugationPreviewTense } from './lib/grammarBridge/usagePedagogy';
 import { FORMATION_BRIDGE_230, FORMATION_FOCUS_230 } from './test-fixtures/formationBridge230';
+import { stripSpeechFrame } from './lib/schemas/grammarBridge';
 import { buildGrammarBridgeExerciseBlock } from './lib/practiceExercises/promptBuilder';
 
 let failed = 0;
@@ -55,7 +56,7 @@ assert(prompt.includes('"formation"'), 'prompt template asks for the formation b
 assert(!prompt.includes('PROIBIDO insight que só descreve morfologia'), 'prompt no longer forbids a morphology insight');
 assert(!prompt.includes('"timeline"') && !prompt.includes('"decisionGuide": {'), 'prompt asks for no timeline / decision guide');
 assert(!prompt.includes('"verbSpotlight"'), 'prompt asks for no single-verb spotlight');
-assert(prompt.includes('PRÉVIA do uso'), 'formation-only lesson: usage is a preview (231 teaches it)');
+assert(prompt.includes('frases de PRÉVIA'), 'formation-only lesson: usage is a preview (231 teaches it)');
 const promptWithUsage = buildFormationUserPrompt({ dialogue: '…', grammarFocus: 'Plus-que-parfait: formação e uso', language: 'fr', level: 'B1' });
 assert(promptWithUsage.includes('formação E uso'), '"formação e uso" lessons ask for real usage');
 console.log(`   formation prompt ≈ ${Math.round(prompt.length / 4)} tokens (${prompt.length} chars)`);
@@ -115,6 +116,15 @@ assert(types.indexOf('formation-recipe') < types.indexOf('formation-table') && t
 assert(steps.length <= 11, `formation journey is short (${steps.length} screens, was 16)`);
 const usage = steps.find((s) => s.type === 'formation-usage');
 assert(usage?.type === 'formation-usage' && usage.data.preview === true, 'usage screen is a preview in a formation-only lesson');
+
+// Review of the first real 230: the dialogue line came as « Tu dis : « … » » and the
+// same sentence was reused on 4 screens.
+assert(stripSpeechFrame('Tu dis : « Je travaillerais surtout en soirée. »') === 'Je travaillerais surtout en soirée.', 'narration around the dialogue line is stripped');
+assert(stripSpeechFrame("Você diz: 'Eu trabalharia à noite.'") === 'Eu trabalharia à noite.', 'and around its translation');
+assert(stripSpeechFrame('Lui : Il ne veut pas.') === 'Lui : Il ne veut pas.', 'a plain line is left alone');
+assert(prompt.includes('VARIEDADE: a frase do diálogo aparece SÓ em dialogueExample'), 'prompt forbids reusing the dialogue line on other screens');
+assert(prompt.includes('EXATAMENTE 2 frases de PRÉVIA'), 'usage preview shows two different uses');
+assert(prompt.includes('2 pares com pessoas DIFERENTES'), 'look-alike asks two pairs with different persons');
 
 // Practice after a formation bridge drills building the form.
 const exerciseBlock = buildGrammarBridgeExerciseBlock(normalized);

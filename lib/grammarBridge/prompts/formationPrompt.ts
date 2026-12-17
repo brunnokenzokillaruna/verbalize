@@ -51,6 +51,6 @@ ${buildFormationJsonTemplate(focus)}
 Regras finais:
 1. Todo texto em PT-BR, exceto as formas e frases em ${lang}. Zero português em campos target/form/chain.
 2. Use ^^ só em formation.reuse[].target (o pedaço reaproveitado), formation.lookalike (o pedaço que muda) e formation.usage[].target (a forma do tema).
-3. dialogueExample.target: linha REAL do diálogo acima que usa a forma; se nenhuma linha usar, null.
+3. dialogueExample.target: linha REAL do diálogo acima que usa a forma, só a fala (sem "Tu dis :", sem nome de quem fala, sem aspas); se nenhuma linha usar, null.
 4. ANTES DE RESPONDER: confira cada forma da tabela, das receitas, dos irregulares e do "monte você". Na dúvida, tire o item.`;
 }

@@ -175,6 +175,15 @@ function normalizeTrap(
   };
 }
 
+/**
+ * The dialogue line sometimes comes wrapped in narration: « Tu dis : « Je
+ * travaillerais… » » / "Você diz: 'Eu trabalharia…'". Keep only the spoken words.
+ */
+export function stripSpeechFrame(text: string): string {
+  const m = text.match(/^\s*[^«"“'‘:]{1,30}:\s*[«"“'‘]\s*([\s\S]+?)\s*[»"”'’]\s*\.?\s*$/);
+  return m ? m[1] : text;
+}
+
 /** Validates and normalizes AI-generated grammar bridge content. */
 export function normalizeGrammarBridgeResult(
   raw: GrammarBridgeResult | null | undefined,
@@ -225,7 +234,10 @@ export function normalizeGrammarBridgeResult(
     structureFormulas: data.structureFormulas,
     formulaExample: data.formulaExample,
     bridge: data.bridge,
-    dialogueExample: data.dialogueExample,
+    dialogueExample: data.dialogueExample && {
+      target: stripSpeechFrame(data.dialogueExample.target),
+      portuguese: stripSpeechFrame(data.dialogueExample.portuguese),
+    },
     additionalExamples: (data.additionalExamples ?? []).slice(0, 2),
     items: data.items?.slice(0, 5)?.map((item) =>
       stripUndefinedDeep({

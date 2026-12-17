@@ -53,6 +53,17 @@ function MarkedForm({ form, highlight }: { form: string; highlight?: string }) {
   );
 }
 
+/** What the last step adds to the stem before it: "travailler-" → "je travaillerais" gives "ais". */
+function addedPiece(chain: string[]): string | undefined {
+  if (chain.length < 2) return undefined;
+  const stem = chain[chain.length - 2].replace(/[-–]+$/, '').trim();
+  const last = chain[chain.length - 1];
+  const at = stem ? last.lastIndexOf(stem) : -1;
+  if (at < 0) return undefined;
+  const rest = last.slice(at + stem.length).trim();
+  return rest && last.endsWith(rest) ? rest : undefined;
+}
+
 // ─── 1. Você já sabe / A ideia ────────────────────────────────────────────────
 
 export function FormationReuseStepView({ step, language }: { step: FormationReuseStep; language: SupportedLanguage }) {
@@ -138,9 +149,9 @@ export function FormationRecipeStepView({ step, language }: { step: FormationRec
             return (
               <div key={`${example.infinitive}-${i}`} className="flex flex-col items-center">
                 <span
-                  className={`grammar-bridge-phrase ${last ? 'font-black text-[var(--color-verb)]' : 'font-semibold text-text-secondary'}`}
+                  className={`grammar-bridge-phrase ${last ? 'font-black text-text-primary' : 'font-semibold text-text-secondary'}`}
                 >
-                  {link}
+                  {last ? <MarkedForm form={link} highlight={addedPiece(example.chain)} /> : link}
                 </span>
                 {!last && <ArrowDown className="h-4 w-4 text-text-muted" aria-hidden />}
               </div>

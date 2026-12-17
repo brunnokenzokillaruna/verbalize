@@ -162,13 +162,13 @@ Sequência que o app mostra (cada campo tem UMA função — não repita conteú
 1. "Você já sabe" (formation.reuse): mostre o que o aluno JÁ conhece e que esta forma reaproveita (ex.: o radical do futur "je parler-ai" e a terminação do imparfait "je parl-ais"). Se a forma não reaproveita nada que ele já viu, deixe [].
 2. "A receita" (formation.recipe): 2-4 passos curtos e concretos que funcionam para TODOS os verbos do tema, e 1-3 verbos montados passo a passo na frente do aluno (de preferência um de cada grupo: -er, -ir, -re em francês; regular e irregular em inglês quando fizer sentido).
 3. "A tabela" (formation.table): um verbo-modelo com TODAS as pessoas. "highlight" = o pedaço que o aluno tem de notar (a terminação, ou o auxiliar). O servidor confere as formas no banco de conjugações.
-4. "Parecido, mas diferente" (formation.lookalike): a forma com que o brasileiro confunde ESTA (ex.: futur "je parlerai" × conditionnel "je parlerais"; "il a parlé" × "il parlait"). Pares mínimos, mesma frase, só a forma muda. Se não houver forma parecida de verdade, null.
+4. "Parecido, mas diferente" (formation.lookalike): a forma com que o brasileiro confunde ESTA (ex.: futur "je parlerai" × conditionnel "je parlerais"; "il a parlé" × "il parlait"). Pares mínimos, mesma frase, só a forma muda. Dê 2 pares com pessoas DIFERENTES (ex.: um com je, outro com ils/nous), porque a diferença não é só o -s. Se não houver forma parecida de verdade, null.
 5. "Irregulares que valem a pena" (formation.irregulars): só os MAIS FREQUENTES na fala (até 9), com o radical irregular e a forma com "je"/"I". Se o tema é só de regulares, []. Se o tema é só de irregulares, este é o bloco principal.
 6. "Monte você" (formation.practice): 2-3 perguntas rápidas de PRODUÇÃO ("nous + finir → ?") com 3 opções: a certa + os erros típicos do brasileiro (radical errado, terminação da forma parecida, esquecer letra muda).
 7. "Para que serve" (formation.usage): ${
     withUsage
       ? '2-3 usos reais desta forma, cada um com label curto, "when" (quando usar, MAX 12 palavras) e uma frase do dia a dia. Esta lição ensina formação E uso: o uso tem que ficar claro.'
-      : '1-2 frases de PRÉVIA do uso (ex.: pedir com educação), só para o aluno ver a forma viva. O uso completo é outra lição: não aprofunde.'
+      : 'EXATAMENTE 2 frases de PRÉVIA, uma para cada uso diferente (ex.: um pedido educado "Je voudrais un café" e uma hipótese "À ta place, je partirais"). Cada label nomeia UM uso só (nunca "X ou Y"). O uso completo é outra lição: não aprofunde.'
   }
 
 Regras desta lição:
@@ -184,6 +184,7 @@ Regras desta lição:
 - retentionCheck: pergunta de montar ou reconhecer a forma (ex.: "Como fica 'nós poderíamos'?"), opções = a forma certa + 2 erros típicos.
 - survivalTip: igual ou parecido com anchorLine é aceitável; NÃO repita o insight inteiro.
 - NÃO envie timeline, decisionGuide, verbSpotlight, structureFormulas nem patterns nesta lição.
+- VARIEDADE: a frase do diálogo aparece SÓ em dialogueExample. lookalike, usage, brazilianTrap e practice usam frases e verbos DIFERENTES dela e entre si; o aluno precisa ver a forma em várias frases, não a mesma frase 4 vezes.
 - Toda forma ${lang} (chain, table, lookalike, irregulars, practice, usage) tem que estar CERTA. Se não tiver certeza de um irregular, não coloque.`;
 }
 
