@@ -267,7 +267,7 @@ const PID_CSS = `
 .pid-card {
   display: flex; flex-direction: column; gap: 18px; padding: 18px;
   border-radius: 20px; background: var(--color-surface); border: 1px solid var(--color-border);
-  box-shadow: 0 2px 0 var(--color-border), 0 14px 30px -24px rgba(60, 40, 10, 0.45);
+  box-shadow: 0 2px 0 var(--color-border), 0 14px 30px -24px color-mix(in srgb, var(--color-gold-dark) 45%, transparent);
 }
 @media (min-width: 640px) { .pid-card { padding: 22px 24px; } }
 .pid-eyebrow {
@@ -288,13 +288,13 @@ const PID_CSS = `
   position: relative; flex-shrink: 0; width: 78px; height: 96px; border-radius: 10px;
   display: grid; place-items: center; overflow: hidden;
   background: linear-gradient(160deg, var(--pid-cover) 0%, var(--pid-cover-deep) 100%);
-  box-shadow: 0 0 0 3px var(--color-surface), 0 0 0 4px color-mix(in srgb, #D4B25A 70%, transparent), 0 8px 18px -10px rgba(0,0,0,0.55);
+  box-shadow: 0 0 0 3px var(--color-surface), 0 0 0 4px color-mix(in srgb, var(--color-gold) 70%, transparent), 0 8px 18px -10px color-mix(in srgb, var(--color-shadow) 55%, transparent);
 }
-.pid-initials { font-family: var(--font-display, Fraunces, Georgia, serif); font-size: 30px; font-weight: 700; color: #F3E7C3; letter-spacing: -0.02em; }
+.pid-initials { font-family: var(--font-display, Fraunces, Georgia, serif); font-size: 30px; font-weight: 700; color: var(--color-on-cover); letter-spacing: -0.02em; }
 .pid-photo-stamp {
   position: absolute; right: -14px; bottom: 9px; transform: rotate(-24deg);
   padding: 2px 16px; font-size: 7px; font-weight: 900; letter-spacing: 0.22em; text-transform: uppercase;
-  color: #D4B25A; border-top: 1px solid rgba(212,178,90,0.6); border-bottom: 1px solid rgba(212,178,90,0.6);
+  color: var(--color-gold); border-top: 1px solid color-mix(in srgb, var(--color-gold) 60%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--color-gold) 60%, transparent);
 }
 .pid-name {
   font-family: var(--font-display, Fraunces, Georgia, serif); font-size: 26px; font-weight: 700;
@@ -302,7 +302,7 @@ const PID_CSS = `
   overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
 }
 .pid-where { margin-top: 6px; font-size: 15px; font-weight: 700; color: var(--color-primary); }
-.dark .pid-where { color: color-mix(in srgb, var(--color-primary), #fff 25%); }
+.dark .pid-where { color: color-mix(in srgb, var(--color-primary), var(--color-light) 25%); }
 .pid-theme { margin-top: 2px; font-size: 13px; color: var(--color-text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pid-since { margin-top: 2px; font-size: 12px; color: var(--color-text-muted); }
 @media (min-width: 640px) {
@@ -320,13 +320,13 @@ const PID_CSS = `
 
 .pid-cta {
   display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 14px 12px 12px; border-radius: 14px;
-  color: #FBF3DC; background: linear-gradient(160deg, var(--pid-cover) 0%, var(--pid-cover-deep) 100%);
+  color: var(--color-gold-light); background: linear-gradient(160deg, var(--pid-cover) 0%, var(--pid-cover-deep) 100%);
   box-shadow: 0 3px 0 var(--pid-cover-deep), 0 10px 20px -12px var(--pid-cover); cursor: pointer;
   transition: transform 120ms, box-shadow 120ms;
 }
 .pid-cta:hover { filter: brightness(1.08); }
 .pid-cta:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--pid-cover-deep); }
-.pid-cta-icon { display: grid; place-items: center; width: 38px; height: 38px; flex-shrink: 0; border-radius: 999px; background: rgba(251,243,220,0.16); border: 1px solid rgba(212,178,90,0.55); color: #F3E7C3; }
+.pid-cta-icon { display: grid; place-items: center; width: 38px; height: 38px; flex-shrink: 0; border-radius: 999px; background: color-mix(in srgb, var(--color-gold-light) 16%, transparent); border: 1px solid color-mix(in srgb, var(--color-gold) 55%, transparent); color: var(--color-on-cover); }
 
 .pid-visa {
   width: 100%; display: flex; align-items: center; gap: 14px; text-align: left;
@@ -341,20 +341,20 @@ button.pid-visa:active { transform: scale(0.99); }
   align-items: center; justify-content: center; transform: rotate(-8deg);
   color: var(--seal); border: 2px solid var(--seal); box-shadow: inset 0 0 0 3px var(--color-surface), inset 0 0 0 4px color-mix(in srgb, var(--seal) 60%, transparent);
 }
-.dark .pid-visa-seal { color: color-mix(in srgb, var(--seal), #fff 55%); border-color: color-mix(in srgb, var(--seal), #fff 45%); }
+.dark .pid-visa-seal { color: color-mix(in srgb, var(--seal), var(--color-light) 55%); border-color: color-mix(in srgb, var(--seal), var(--color-light) 45%); }
 .pid-visa-seal-cap { font-size: 7px; font-weight: 900; letter-spacing: 0.18em; text-transform: uppercase; }
 .pid-visa-seal-level { font-family: var(--font-display, Fraunces, Georgia, serif); font-size: 18px; font-weight: 800; line-height: 1; }
 .pid-visa-name { font-size: 15px; font-weight: 800; color: var(--color-text-primary); }
 .pid-visa-badge {
   display: inline-flex; align-items: center; gap: 3px; padding: 2px 8px; border-radius: 999px;
-  font-size: 11px; font-weight: 800; color: #F3E7C3; background: var(--color-primary);
+  font-size: 11px; font-weight: 800; color: var(--color-on-cover); background: var(--color-primary);
 }
 .pid-visa-switch { margin-left: auto; font-size: 12px; font-weight: 700; color: var(--color-primary); }
-.dark .pid-visa-switch { color: color-mix(in srgb, var(--color-primary), #fff 30%); }
+.dark .pid-visa-switch { color: color-mix(in srgb, var(--color-primary), var(--color-light) 30%); }
 .pid-visa-theme { display: block; margin-top: 3px; font-size: 13px; color: var(--color-text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pid-visa-bar { display: block; margin-top: 9px; height: 6px; border-radius: 999px; background: var(--color-surface-raised); overflow: hidden; }
 .pid-visa-bar > span { display: block; height: 100%; border-radius: 999px; background: var(--bar); }
-.dark .pid-visa-bar > span { background: color-mix(in srgb, var(--bar), #fff 50%); }
+.dark .pid-visa-bar > span { background: color-mix(in srgb, var(--bar), var(--color-light) 50%); }
 .pid-visa-meta { display: block; margin-top: 6px; font-size: 12px; color: var(--color-text-muted); font-variant-numeric: tabular-nums; }
 
 .pid-mrz {

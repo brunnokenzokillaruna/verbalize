@@ -1,6 +1,6 @@
 export const MISSION_THEME = {
   accent: 'var(--color-success)',
-  accentDark: '#047857',
+  accentDark: 'var(--color-success)',
   accentBg: 'var(--color-success-bg)',
   label: 'Missão Especial',
 } as const;

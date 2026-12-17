@@ -25,7 +25,7 @@ export default function NotFound() {
       <div className="flex flex-col sm:flex-row items-center gap-3 w-full max-w-xs">
         <Link
           href="/dashboard"
-          className="w-full rounded-2xl px-6 py-3.5 text-base font-semibold text-white transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          className="w-full rounded-2xl px-6 py-3.5 text-base font-semibold text-on-accent transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           style={{ backgroundColor: 'var(--color-primary)' }}
         >
           Ir para o início

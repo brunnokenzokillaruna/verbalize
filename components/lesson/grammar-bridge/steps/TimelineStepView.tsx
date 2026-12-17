@@ -148,7 +148,7 @@ export function TimelineStepView({ step, language }: TimelineStepViewProps) {
                   textAnchor={event.kind === 'point' ? 'middle' : 'start'}
                   fontSize="10"
                   fontWeight="700"
-                  fill={event.kind === 'point' ? 'var(--color-on-accent, #fff)' : c.stroke}
+                  fill={event.kind === 'point' ? 'var(--color-on-accent, var(--color-light))' : c.stroke}
                 >
                   {index + 1}
                 </text>

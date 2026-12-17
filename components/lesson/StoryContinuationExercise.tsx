@@ -54,18 +54,18 @@ export function StoryContinuationExercise({
       <div
         className="flex items-start gap-3 rounded-xl p-4 border"
         style={{
-          backgroundColor: 'rgba(180, 83, 9, 0.08)',
-          borderColor: 'rgba(180, 83, 9, 0.25)',
+          backgroundColor: 'color-mix(in srgb, var(--color-warning) 8%, transparent)',
+          borderColor: 'color-mix(in srgb, var(--color-warning) 25%, transparent)',
         }}
       >
         <div
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg"
-          style={{ backgroundColor: 'rgba(180, 83, 9, 0.15)', color: '#b45309' }}
+          style={{ backgroundColor: 'color-mix(in srgb, var(--color-warning) 15%, transparent)', color: 'var(--color-warning)' }}
         >
           <BookOpen size={18} />
         </div>
         <div>
-          <p className="text-[10px] font-black uppercase tracking-widest text-[#b45309] mb-1">
+          <p className="text-[10px] font-black uppercase tracking-widest text-warning mb-1">
             Micro-história
           </p>
           <p className="text-sm font-medium leading-relaxed text-[var(--color-text-primary)]">
@@ -78,7 +78,7 @@ export function StoryContinuationExercise({
         className="rounded-2xl p-5 border border-dashed"
         style={{
           backgroundColor: 'var(--color-surface)',
-          borderColor: 'rgba(180, 83, 9, 0.25)',
+          borderColor: 'color-mix(in srgb, var(--color-warning) 25%, transparent)',
         }}
       >
         <p className="text-[10px] font-black uppercase tracking-widest text-[var(--color-text-muted)] mb-3">
@@ -91,7 +91,7 @@ export function StoryContinuationExercise({
         <button
           type="button"
           onClick={() => setTranslationOpen((o) => !o)}
-          className="mt-4 flex items-center gap-1.5 text-xs font-bold text-[var(--color-text-muted)] hover:text-[#b45309] transition-colors uppercase tracking-widest"
+          className="mt-4 flex items-center gap-1.5 text-xs font-bold text-[var(--color-text-muted)] hover:text-warning transition-colors uppercase tracking-widest"
         >
           <div className={`transition-transform duration-300 ${translationOpen ? 'rotate-180' : ''}`}>
             <ChevronDown size={14} />
@@ -108,8 +108,8 @@ export function StoryContinuationExercise({
       <div
         className="rounded-xl px-4 py-3 border-l-4"
         style={{
-          backgroundColor: 'rgba(180, 83, 9, 0.06)',
-          borderColor: '#b45309',
+          backgroundColor: 'color-mix(in srgb, var(--color-warning) 6%, transparent)',
+          borderColor: 'var(--color-warning)',
         }}
       >
         <p className="text-sm font-medium text-[var(--color-text-primary)]">{data.promptPt}</p>
@@ -133,11 +133,11 @@ export function StoryContinuationExercise({
 
       {answered && (
         <div
-          className="rounded-xl p-4.5 border-l-4 border-[#b45309]"
+          className="rounded-xl p-4.5 border-l-4 border-warning"
           style={{ backgroundColor: 'var(--color-surface-raised)' }}
         >
           <div className="flex items-center gap-2 mb-2">
-            <Lightbulb size={15} className="text-[#b45309]" />
+            <Lightbulb size={15} className="text-warning" />
             <span className="text-[10px] font-black uppercase tracking-wider text-[var(--color-text-muted)]">
               Uma continuação modelo
             </span>

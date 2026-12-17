@@ -71,7 +71,7 @@ export function MistakeReviewComplete({
           <button
             type="button"
             onClick={onRetry}
-            className="w-full flex items-center justify-center gap-2 rounded-2xl py-4 text-base font-bold text-white cursor-pointer active:scale-[0.98]"
+            className="w-full flex items-center justify-center gap-2 rounded-2xl py-4 text-base font-bold text-on-accent cursor-pointer active:scale-[0.98]"
             style={{
               backgroundColor: MISTAKE_THEME.accent,
               boxShadow: `0 3px 0 ${MISTAKE_THEME.accentDark}`,
@@ -88,9 +88,9 @@ export function MistakeReviewComplete({
           className="w-full flex items-center justify-center gap-2 rounded-2xl py-4 text-base font-bold transition-all active:scale-[0.98] cursor-pointer disabled:opacity-70"
           style={{
             backgroundColor: allCorrect ? 'var(--color-success)' : 'var(--color-surface)',
-            color: allCorrect ? '#fff' : 'var(--color-text-primary)',
+            color: allCorrect ? 'var(--color-light)' : 'var(--color-text-primary)',
             border: allCorrect ? 'none' : '1px solid var(--color-border)',
-            boxShadow: allCorrect ? '0 3px 0 #047857' : 'none',
+            boxShadow: allCorrect ? '0 3px 0 var(--color-success)' : 'none',
           }}
         >
           {finishing ? 'Salvando…' : allCorrect ? 'Voltar ao perfil' : 'Voltar ao perfil'}

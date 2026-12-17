@@ -120,7 +120,7 @@ export function InteractiveSubtitles({
       {phase !== 'listen' && (
       <div className="flex flex-col gap-2">
         <div className="flex items-center gap-2 text-[var(--color-text-muted)] mb-1">
-          <AlertCircle size={14} className="text-amber-500" />
+          <AlertCircle size={14} className="text-warning" />
           <span className="text-[10px] font-black uppercase tracking-[0.15em]">
             {phase === 'detect' ? 'Toque nas palavras erradas' : 'Escolha a correção para cada palavra'}
           </span>
@@ -138,9 +138,9 @@ export function InteractiveSubtitles({
 
             if (answered) {
               if (isWrongWord) {
-                btnStyles += "bg-red-500/10 border-red-500 text-red-200 font-bold shadow-inner ";
+                btnStyles += "bg-error/10 border-error text-error font-bold shadow-inner ";
               } else if (isSelected) {
-                btnStyles += "bg-white/5 text-[var(--color-text-muted)] border-white/10 opacity-30 pointer-events-none ";
+                btnStyles += "bg-text-primary/5 text-[var(--color-text-muted)] border-text-primary/10 opacity-30 pointer-events-none ";
               } else {
                 btnStyles += "opacity-35 pointer-events-none ";
               }
@@ -148,11 +148,11 @@ export function InteractiveSubtitles({
               if (isSelected) {
                 btnStyles += "bg-[var(--color-primary-light)] border-[var(--color-primary)] text-[var(--color-primary-dark)] font-bold shadow-md scale-[1.02] ";
               } else {
-                btnStyles += "hover:bg-white/10 cursor-pointer text-[var(--color-text-primary)] ";
+                btnStyles += "hover:bg-text-primary/10 cursor-pointer text-[var(--color-text-primary)] ";
               }
             } else {
               btnStyles += isWrongWord
-                ? "bg-amber-500/10 border-amber-500/40 text-amber-200 font-bold "
+                ? "bg-warning/10 border-warning/40 text-warning font-bold "
                 : "opacity-50 pointer-events-none ";
             }
 
@@ -177,7 +177,7 @@ export function InteractiveSubtitles({
           {correctionEntries.map((entry) => (
             <div key={entry.wrong} className="flex flex-col gap-2">
               <p className="text-xs font-bold uppercase tracking-wider text-[var(--color-text-muted)]">
-                Corrija: <span className="text-red-400">{entry.wrong}</span>
+                Corrija: <span className="text-error">{entry.wrong}</span>
               </p>
               <div className="grid grid-cols-1 gap-2">
                 {entry.options.map((opt) => {
@@ -186,9 +186,9 @@ export function InteractiveSubtitles({
                   let styles = "rounded-xl px-4 py-3 text-sm font-semibold border transition-all ";
                   if (answered) {
                     styles += isCorrectOpt
-                      ? "border-emerald-500/40 bg-emerald-500/10"
+                      ? "border-success/40 bg-success/10"
                       : picked
-                        ? "border-red-500/40 bg-red-500/10"
+                        ? "border-error/40 bg-error/10"
                         : "opacity-40";
                   } else {
                     styles += picked
@@ -220,10 +220,10 @@ export function InteractiveSubtitles({
       )}
 
       {answered && (
-        <div className="flex flex-col gap-2.5 p-5 rounded-2xl bg-[rgba(16,185,129,0.04)] border border-emerald-500/30 animate-in slide-in-from-top-2 duration-400">
-          <div className="flex items-center gap-2 text-emerald-400 font-bold">
+        <div className="flex flex-col gap-2.5 p-5 rounded-2xl bg-success/4 border border-success/30 animate-in slide-in-from-top-2 duration-400">
+          <div className="flex items-center gap-2 text-success font-bold">
             <CheckCircle2 size={16} />
-            <span className="text-[10px] font-black uppercase tracking-wider text-emerald-500 opacity-90">Frase Correta</span>
+            <span className="text-[10px] font-black uppercase tracking-wider text-success opacity-90">Frase Correta</span>
           </div>
           <p className="text-lg text-[var(--color-text-primary)] leading-relaxed font-bold italic pl-0.5">
             {data.correctText}

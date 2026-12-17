@@ -44,7 +44,7 @@ export function AuthModalProvider({ children }: { children: ReactNode }) {
 
       {modalType && (
         <div
-          className="fixed inset-0 z-[110] flex items-center justify-center bg-black/60 backdrop-blur-sm animate-fade-in p-4"
+          className="fixed inset-0 z-[110] flex items-center justify-center bg-scrim/60 backdrop-blur-sm animate-fade-in p-4"
           onClick={closeModal}
           role="presentation"
         >
@@ -59,7 +59,7 @@ export function AuthModalProvider({ children }: { children: ReactNode }) {
             <button
               type="button"
               onClick={closeModal}
-              className="absolute right-3 top-3 sm:right-4 sm:top-4 z-10 p-2 rounded-full hover:bg-neutral-200 dark:hover:bg-neutral-800 transition-colors"
+              className="absolute right-3 top-3 sm:right-4 sm:top-4 z-10 p-2 rounded-full hover:bg-surface-raised transition-colors"
               aria-label="Fechar modal"
             >
               <X size={22} style={{ color: 'var(--color-text-primary)' }} />

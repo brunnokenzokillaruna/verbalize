@@ -241,7 +241,7 @@ export function GrammarBridgeFlow({
                 'flex items-center gap-1.5 rounded-xl px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-black transition-all min-h-[44px]',
                 practiceCtaDisabled
                   ? 'bg-surface-raised text-text-secondary border border-border cursor-wait'
-                  : 'bg-primary text-white border border-b-[3px] border-primary-dark active:translate-y-[1px] active:border-b-[1px]',
+                  : 'bg-primary text-on-accent border border-b-[3px] border-primary-dark active:translate-y-[1px] active:border-b-[1px]',
               ].join(' ')}
             >
               {showPreparingCta ? (
@@ -261,7 +261,7 @@ export function GrammarBridgeFlow({
               className={[
                 'flex items-center gap-1 rounded-xl px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-black transition-all min-h-[44px]',
                 canContinue
-                  ? 'bg-primary text-white border border-b-[3px] border-primary-dark active:translate-y-[1px] active:border-b-[1px]'
+                  ? 'bg-primary text-on-accent border border-b-[3px] border-primary-dark active:translate-y-[1px] active:border-b-[1px]'
                   : 'bg-surface-raised text-text-muted border border-border cursor-not-allowed',
               ].join(' ')}
             >

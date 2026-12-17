@@ -81,7 +81,7 @@ export function CurriculumSyncNoticeBanner({ notice, onDismiss }: CurriculumSync
         <button
           type="button"
           onClick={onDismiss}
-          className="shrink-0 rounded-lg p-1 transition-colors hover:bg-black/5"
+          className="shrink-0 rounded-lg p-1 transition-colors hover:bg-text-primary/5"
           aria-label="Fechar aviso"
         >
           <X size={16} style={{ color: 'var(--color-text-muted)' }} />

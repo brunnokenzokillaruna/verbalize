@@ -138,7 +138,7 @@ export function FlashcardReviewSession({
           <button
             type="button"
             onClick={onStart}
-            className="w-full rounded-2xl px-6 py-4 text-base font-bold text-white transition-all active:scale-[0.98] cursor-pointer"
+            className="w-full rounded-2xl px-6 py-4 text-base font-bold text-on-accent transition-all active:scale-[0.98] cursor-pointer"
             style={{
               backgroundColor: THEME.accent,
               boxShadow: `0 3px 0 ${THEME.accentDark}`,
@@ -304,7 +304,7 @@ export function FlashcardReviewSession({
                   />
                   <div
                     className="absolute inset-0"
-                    style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.4) 0%, transparent 55%)' }}
+                    style={{ background: 'linear-gradient(to top, color-mix(in srgb, var(--color-shadow) 40%, transparent) 0%, transparent 55%)' }}
                   />
                 </div>
               )}
@@ -414,10 +414,10 @@ export function FlashcardReviewSession({
                       className="flex h-11 w-11 items-center justify-center rounded-xl"
                       style={{
                         backgroundColor: 'var(--color-success)',
-                        boxShadow: '0 3px 0 color-mix(in srgb, var(--color-success) 72%, black)',
+                        boxShadow: '0 3px 0 color-mix(in srgb, var(--color-success) 72%, var(--color-shadow))',
                       }}
                     >
-                      <ArrowRight size={18} strokeWidth={2.5} className="text-white" />
+                      <ArrowRight size={18} strokeWidth={2.5} className="text-on-accent" />
                     </div>
                     <span className="text-[10px] font-extrabold uppercase tracking-wide text-success max-[380px]:hidden">
                       Lembrei

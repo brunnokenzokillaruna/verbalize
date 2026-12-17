@@ -51,7 +51,7 @@ export function RoleplayDebrief({
   return (
     <div
       className="fixed inset-0 z-[100] flex items-end justify-center p-0 sm:items-center sm:p-6 animate-fade-in"
-      style={{ backgroundColor: 'rgba(0,0,0,0.58)', backdropFilter: 'blur(6px)' }}
+      style={{ backgroundColor: 'color-mix(in srgb, var(--color-shadow) 58%, transparent)', backdropFilter: 'blur(6px)' }}
       onClick={(event) => {
         if (event.target === event.currentTarget) onClose();
       }}
@@ -205,7 +205,7 @@ export function RoleplayDebrief({
           <button
             type="button"
             onClick={onAgain}
-            className="flex-1 rounded-2xl py-3 text-sm font-bold text-white cursor-pointer"
+            className="flex-1 rounded-2xl py-3 text-sm font-bold text-on-accent cursor-pointer"
             style={{ backgroundColor: 'var(--color-primary)' }}
           >
             Repetir cena

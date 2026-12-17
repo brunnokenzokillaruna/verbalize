@@ -52,7 +52,7 @@ export function VocabularyEmptyState() {
       </div>
       <Link
         href="/dashboard"
-        className="mt-1 inline-flex items-center justify-center rounded-2xl px-6 py-3 text-sm font-extrabold text-white transition-transform active:translate-y-[2px]"
+        className="mt-1 inline-flex items-center justify-center rounded-2xl px-6 py-3 text-sm font-extrabold text-on-accent transition-transform active:translate-y-[2px]"
         style={{ backgroundColor: 'var(--color-primary)', boxShadow: '0 3px 0 var(--color-primary-dark)' }}
       >
         Ir para a próxima lição

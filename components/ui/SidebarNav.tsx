@@ -94,7 +94,7 @@ const SIDEBAR_CSS = `
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--nav-foil) 55%, transparent),
               0 0 0 4px color-mix(in srgb, var(--nav-foil) 10%, transparent),
               0 0 0 5px color-mix(in srgb, var(--nav-foil) 30%, transparent);
-  background: rgba(0,0,0,0.12);
+  background: color-mix(in srgb, var(--color-shadow) 12%, transparent);
 }
 .vz-nav-divider { position: relative; height: 9px; }
 .vz-nav-divider::before {

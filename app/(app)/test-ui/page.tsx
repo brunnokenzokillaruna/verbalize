@@ -146,7 +146,7 @@ export default function TestUIPage() {
       {/* Modals & Overlays */}
       <section className="space-y-8">
         <div className="flex items-center gap-3">
-          <div className="h-8 w-1 bg-[#9333ea] rounded-full" />
+          <div className="h-8 w-1 bg-verb rounded-full" />
           <h2 className="text-2xl font-bold">Overlays & Headers</h2>
         </div>
 

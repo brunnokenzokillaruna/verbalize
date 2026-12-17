@@ -50,7 +50,7 @@ export function MissionRolePlayHeader({
         </div>
         <div className="h-2 rounded-full bg-surface-raised overflow-hidden">
           <div
-            className="h-full rounded-full bg-gradient-to-r from-success to-emerald-400 transition-all duration-500"
+            className="h-full rounded-full bg-gradient-to-r from-success to-success transition-all duration-500"
             style={{ width: `${progress}%` }}
           />
         </div>

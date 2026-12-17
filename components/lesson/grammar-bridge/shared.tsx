@@ -259,7 +259,7 @@ export function FormulaExampleCard({
           onWordClick={onWordClick}
           emphasis={emphasis}
           className="text-base font-bold text-[var(--color-text-primary)] leading-relaxed"
-          highlightClassName="bg-[var(--color-primary)] text-white px-1 py-0.5 rounded"
+          highlightClassName="bg-[var(--color-primary)] text-on-accent px-1 py-0.5 rounded"
         />
       )}
       <p className="text-sm italic text-[var(--color-text-secondary)]">
@@ -499,9 +499,9 @@ export function RetentionCheckCard({
               className={[
                 'rounded-xl px-4 py-3 text-left text-sm font-medium border transition-colors',
                 showResult && isCorrect
-                  ? 'border-emerald-500/40 bg-emerald-500/10 text-[var(--color-text-primary)]'
+                  ? 'border-success/40 bg-success/10 text-[var(--color-text-primary)]'
                   : showResult && wasPicked && !isCorrect
-                    ? 'border-red-500/30 bg-red-500/5 text-[var(--color-text-secondary)]'
+                    ? 'border-error/30 bg-error/5 text-[var(--color-text-secondary)]'
                     : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-text-secondary)] hover:border-[var(--color-primary)]/30',
               ].join(' ')}
             >

@@ -106,7 +106,7 @@ export function LandingAuthNav() {
         <>
           <button
             type="button"
-            className="fixed inset-0 top-[60px] z-[99] bg-black/50 md:hidden"
+            className="fixed inset-0 top-[60px] z-[99] bg-scrim/50 md:hidden"
             aria-label="Fechar menu"
             onClick={() => setMenuOpen(false)}
           />
@@ -130,10 +130,10 @@ export function LandingAuthNav() {
             <button
               type="button"
               onClick={() => handleOpenModal('signup')}
-              className="w-full py-3.5 rounded-2xl text-sm font-bold uppercase tracking-widest text-white flex items-center justify-center gap-2 transition-opacity hover:opacity-90"
+              className="w-full py-3.5 rounded-2xl text-sm font-bold uppercase tracking-widest text-on-accent flex items-center justify-center gap-2 transition-opacity hover:opacity-90"
               style={{
                 backgroundColor: 'var(--color-primary)',
-                boxShadow: '0 6px 20px rgba(29,94,212,0.3)',
+                boxShadow: '0 6px 20px color-mix(in srgb, var(--color-primary) 30%, transparent)',
               }}
             >
               Cadastrar <ArrowRight size={14} aria-hidden="true" />

@@ -52,8 +52,8 @@ export function DashboardTopBar({
           className="flex items-center gap-1.5 rounded-xl px-2.5 py-1.5 border border-border bg-surface"
           style={{ boxShadow: '0 2px 0 var(--color-border)' }}
         >
-          <Flame size={16} className="sm:w-5 sm:h-5 text-amber-500" />
-          <span className="text-xs font-extrabold tabular-nums sm:text-sm text-amber-500">
+          <Flame size={16} className="sm:w-5 sm:h-5 text-warning" />
+          <span className="text-xs font-extrabold tabular-nums sm:text-sm text-warning">
             {currentStreak}
           </span>
         </div>

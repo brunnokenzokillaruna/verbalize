@@ -137,12 +137,12 @@ export function FillGapProductionExercise({
                 ? isCorrect
                   ? 'var(--color-success)'
                   : 'var(--color-error)'
-                : 'rgba(217, 119, 6, 0.35)',
+                : 'color-mix(in srgb, var(--color-vocab) 35%, transparent)',
               backgroundColor: isAnswered
                 ? isCorrect
                   ? 'var(--color-success-bg)'
                   : 'var(--color-error-bg)'
-                : 'rgba(217, 119, 6, 0.04)',
+                : 'color-mix(in srgb, var(--color-vocab) 4%, transparent)',
               borderStyle: isAnswered ? 'solid' : 'dashed',
             }}
           >
@@ -206,7 +206,7 @@ export function FillGapProductionExercise({
           </div>
           <p className="text-base font-semibold italic">{blankWord}</p>
           <div className="flex items-center gap-2 mt-3">
-            <Lightbulb size={14} className="text-amber-500" />
+            <Lightbulb size={14} className="text-warning" />
             <p className="text-sm text-[var(--color-text-secondary)]">
               Neste exercício você escreve a palavra — não escolhe entre opções.
             </p>

@@ -121,23 +121,23 @@ export function PassportSheet({ children, className = '', innerClassName = '' }:
 
 const DESK_CSS = `
 .vz-desk {
-  --desk-base: #ECE3CF;
-  --desk-base-2: #E3D7BD;
-  --desk-line: rgba(110, 86, 50, 0.07);
-  --desk-art: rgba(110, 86, 50, 0.16);
+  --desk-base: color-mix(in srgb, var(--desk-cover) 5%, var(--color-neutro-100));
+  --desk-base-2: color-mix(in srgb, var(--desk-cover) 9%, var(--color-neutro-200));
+  --desk-line: color-mix(in srgb, var(--desk-cover) 7%, transparent);
+  --desk-art: color-mix(in srgb, var(--desk-cover) 18%, transparent);
   background-color: var(--desk-base);
   background-image:
     radial-gradient(60% 45% at 50% 38%, color-mix(in srgb, var(--desk-cover) 10%, transparent), transparent 70%),
-    radial-gradient(130% 90% at 50% 0%, transparent 55%, rgba(80, 60, 30, 0.10) 100%),
+    radial-gradient(130% 90% at 50% 0%, transparent 55%, color-mix(in srgb, var(--color-gold-dark) 10%, transparent) 100%),
     linear-gradient(180deg, var(--desk-base) 0%, var(--desk-base-2) 100%);
   background-attachment: fixed;
   transition: background-color 400ms;
 }
 .dark .vz-desk {
-  --desk-base: #12151E;
-  --desk-base-2: #0D1017;
-  --desk-line: rgba(212, 178, 90, 0.05);
-  --desk-art: rgba(212, 178, 90, 0.13);
+  --desk-base: var(--color-neutro-950);
+  --desk-base-2: var(--color-azul-950);
+  --desk-line: color-mix(in srgb, var(--color-gold) 5%, transparent);
+  --desk-art: color-mix(in srgb, var(--color-gold) 13%, transparent);
   background-image:
     radial-gradient(60% 45% at 50% 38%, color-mix(in srgb, var(--desk-cover) 38%, transparent), transparent 70%),
     linear-gradient(180deg, var(--desk-base) 0%, var(--desk-base-2) 100%);
@@ -150,8 +150,8 @@ const DESK_CSS = `
     linear-gradient(90deg, var(--desk-line) 1px, transparent 1px);
   background-size: 64px 64px;
   background-position: center top;
-  -webkit-mask-image: radial-gradient(75% 70% at 50% 40%, #000 30%, transparent 100%);
-  mask-image: radial-gradient(75% 70% at 50% 40%, #000 30%, transparent 100%);
+  -webkit-mask-image: radial-gradient(75% 70% at 50% 40%, var(--color-preto) 30%, transparent 100%);
+  mask-image: radial-gradient(75% 70% at 50% 40%, var(--color-preto) 30%, transparent 100%);
 }
 .vz-desk-route, .vz-desk-postmark { position: absolute; stroke: var(--desk-art); display: none; }
 .vz-desk-plane { fill: var(--desk-art); }
@@ -159,87 +159,52 @@ const DESK_CSS = `
 .vz-desk-postmark { bottom: 28px; left: 3%; width: 150px; transform: rotate(-14deg); }
 @media (min-width: 900px) { .vz-desk-route, .vz-desk-postmark { display: block; } }
 
-/* Passport palette for the shared tokens, so existing cards follow the new look */
+/* Passport palette for the shared tokens: paper surfaces and the cover colour as primary.
+   Everything points at tokens from app/globals.css (Brazilian flag palette). */
 .vz-passport-theme {
-  --color-bg: #F5EEDC;
-  --color-bg-rgb: 245, 238, 220;
-  --color-surface: #FBF7EC;
-  --color-surface-raised: #EFE6D0;
+  --color-bg: var(--color-paper-2);
+  --color-surface: var(--color-paper);
+  --color-surface-raised: color-mix(in srgb, var(--vz-cover) 6%, var(--color-paper-2));
   --color-primary: var(--vz-cover);
   --color-primary-dark: var(--vz-cover-deep);
-  --color-primary-light: color-mix(in srgb, var(--vz-cover) 10%, #FBF7EC);
-  --color-text-primary: #24212A;
-  --color-text-secondary: #57515D;
-  --color-text-muted: #857C6F;
-  --color-border: #E2D6BB;
-  --color-border-strong: #CDBF9F;
-  /* Accents in passport-stamp inks: no neon purple, blue or red */
-  --color-verb: #8A6A12;
-  --color-vocab: #B4532A;
-  --color-success: #3F7A55;
-  --color-error: #A8322D;
-  --color-warning: #A8651B;
-  --color-bridge: #7A7064;
-  --color-success-bg: color-mix(in srgb, #3F7A55 13%, #FBF7EC);
-  --color-error-bg: color-mix(in srgb, #A8322D 11%, #FBF7EC);
-  --color-warning-bg: color-mix(in srgb, #A8651B 12%, #FBF7EC);
-  --color-warning-border: color-mix(in srgb, #A8651B 35%, #FBF7EC);
-  --color-vocab-bg: color-mix(in srgb, #B4532A 12%, #FBF7EC);
-  --color-verb-bg: color-mix(in srgb, #8A6A12 13%, #FBF7EC);
-  --color-bridge-bg: #EFE6D0;
-  --vz-paper: #F5EEDC;
-  --vz-paper-2: #EEE3C8;
-  --vz-guilloche: rgba(120, 96, 60, 0.07);
-  --vz-gold: #A88412;
+  --color-primary-light: color-mix(in srgb, var(--vz-cover) 10%, var(--color-paper));
+  --color-border: color-mix(in srgb, var(--vz-cover) 14%, var(--color-neutro-200));
+  --color-border-strong: color-mix(in srgb, var(--vz-cover) 22%, var(--color-neutro-300));
+  --color-bridge-bg: var(--color-surface-raised);
+  --vz-paper: var(--color-paper);
+  --vz-paper-2: var(--color-paper-2);
+  --vz-guilloche: color-mix(in srgb, var(--vz-cover) 8%, transparent);
+  --vz-gold: var(--color-gold-dark);
   color: var(--color-text-primary);
 }
 .dark .vz-passport-theme {
-  --color-bg: #1D2331;
-  --color-bg-rgb: 29, 35, 49;
-  --color-surface: #232A3A;
-  --color-surface-raised: #2B3345;
-  --color-primary: color-mix(in srgb, var(--vz-cover), #ffffff 30%);
-  --color-primary-dark: var(--vz-cover);
-  --color-primary-light: color-mix(in srgb, var(--vz-cover) 45%, #1D2331);
-  --color-text-primary: #EFE8D6;
-  --color-text-secondary: #BDB5A5;
-  --color-text-muted: #8E8777;
-  --color-border: #333B4D;
-  --color-border-strong: #465066;
-  --color-verb: #D4B25A;
-  --color-vocab: #E08A5E;
-  --color-success: #7FBF95;
-  --color-error: #E07A6E;
-  --color-warning: #E0A45A;
-  --color-bridge: #A89F8F;
-  --color-success-bg: color-mix(in srgb, #7FBF95 16%, #232A3A);
-  --color-error-bg: color-mix(in srgb, #E07A6E 16%, #232A3A);
-  --color-warning-bg: color-mix(in srgb, #E0A45A 14%, #232A3A);
-  --color-warning-border: color-mix(in srgb, #E0A45A 35%, #232A3A);
-  --color-vocab-bg: color-mix(in srgb, #E08A5E 14%, #232A3A);
-  --color-verb-bg: color-mix(in srgb, #D4B25A 15%, #232A3A);
-  --color-bridge-bg: #2B3345;
-  --vz-paper: #1D2331;
-  --vz-paper-2: #181D29;
-  --vz-guilloche: rgba(212, 178, 90, 0.06);
-  --vz-gold: #D4B25A;
+  --color-bg: var(--color-paper-2);
+  --color-surface: var(--color-paper);
+  --color-surface-raised: color-mix(in srgb, var(--vz-cover) 18%, var(--color-paper));
+  --color-primary: color-mix(in srgb, var(--vz-cover), var(--color-light) 30%);
+  --color-primary-dark: color-mix(in srgb, var(--vz-cover), var(--color-light) 50%);
+  --color-primary-light: color-mix(in srgb, var(--vz-cover) 40%, var(--color-paper));
+  --color-border: color-mix(in srgb, var(--vz-cover) 25%, var(--color-neutro-700));
+  --color-border-strong: color-mix(in srgb, var(--vz-cover) 30%, var(--color-neutro-600));
+  --vz-guilloche: color-mix(in srgb, var(--color-gold) 6%, transparent);
+  --vz-gold: var(--color-gold);
 }
 
 /* Tabs (Revisão / Biblioteca, Resumo / Conta…): the chosen one is stamped in leather */
 .vz-passport-theme [role='tablist'] { background-color: var(--color-surface-raised); border-color: var(--color-border); }
 .vz-passport-theme [role='tablist'] [role='tab'][aria-selected='true'] {
   background: linear-gradient(160deg, var(--vz-cover) 0%, var(--vz-cover-deep) 100%);
-  color: #F3E7C3; border-color: transparent; box-shadow: 0 2px 0 var(--vz-cover-deep);
+  color: var(--color-on-cover); border-color: transparent; box-shadow: 0 2px 0 var(--vz-cover-deep);
 }
 .dark .vz-passport-theme [role='tablist'] [role='tab'][aria-selected='true'] {
-  background: color-mix(in srgb, var(--vz-cover), #ffffff 22%); box-shadow: none;
+  background: color-mix(in srgb, var(--vz-cover), var(--color-light) 22%); box-shadow: none;
 }
 
 /* Header */
 .vz-head-emblem {
-  width: 50px; height: 50px; color: #F3E7C3;
+  width: 50px; height: 50px; color: var(--color-on-cover);
   background: linear-gradient(160deg, var(--vz-cover) 0%, var(--vz-cover-deep) 100%);
-  box-shadow: 0 0 0 3px var(--desk-base), 0 0 0 4px color-mix(in srgb, #D4B25A 70%, transparent), 0 8px 16px -8px rgba(0,0,0,0.5);
+  box-shadow: 0 0 0 3px var(--desk-base), 0 0 0 4px color-mix(in srgb, var(--color-gold) 70%, transparent), 0 8px 16px -8px color-mix(in srgb, var(--color-shadow) 50%, transparent);
 }
 .vz-head-rule { position: relative; height: 9px; }
 .vz-head-rule::before {
@@ -255,7 +220,7 @@ const DESK_CSS = `
 .vz-sheet {
   border-radius: 22px; padding: 6px;
   background: linear-gradient(160deg, var(--vz-cover) 0%, var(--vz-cover-deep) 100%);
-  box-shadow: 0 18px 40px -20px rgba(0,0,0,0.55), 0 3px 0 var(--vz-cover-deep);
+  box-shadow: 0 18px 40px -20px color-mix(in srgb, var(--color-shadow) 55%, transparent), 0 3px 0 var(--vz-cover-deep);
 }
 .vz-sheet-paper {
   position: relative; border-radius: 16px;

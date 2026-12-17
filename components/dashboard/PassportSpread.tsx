@@ -210,7 +210,7 @@ export function PassportSpread({
         : 'Começar lição';
 
   const statusLabel = isCompleted ? 'Carimbada' : isCurrent ? 'Próxima parada' : 'Bloqueada';
-  const statusColor = isCompleted ? selectedInk : isCurrent ? '#A88412' : 'var(--pp-ink-faint)';
+  const statusColor = isCompleted ? selectedInk : isCurrent ? 'var(--color-gold-dark)' : 'var(--pp-ink-faint)';
 
   function startSelected() {
     if (isLocked) return;
@@ -399,7 +399,7 @@ export function PassportSpread({
                   <div>
                     <dt className="pp-label">Sequência</dt>
                     <dd className="pp-value flex items-center gap-1">
-                      <Flame size={13} aria-hidden="true" style={{ color: '#E0662B' }} />
+                      <Flame size={13} aria-hidden="true" style={{ color: 'var(--color-vocab)' }} />
                       {currentStreak} {currentStreak === 1 ? 'dia' : 'dias'}
                     </dd>
                   </div>
@@ -579,7 +579,7 @@ export function PassportSpread({
                       </span>
                       <span
                         className="pp-slot-tag"
-                        style={{ color: locked ? 'var(--pp-ink-faint)' : current ? '#A88412' : ink }}
+                        style={{ color: locked ? 'var(--pp-ink-faint)' : current ? 'var(--color-gold-dark)' : ink }}
                       >
                         {tagLabel}
                       </span>
@@ -653,40 +653,40 @@ function capturePages(spread: HTMLElement | null): { left: string; right: string
 const PASSPORT_CSS = `
 .pp-shell {
   container-type: inline-size;
-  --pp-paper: #F5EEDC;
-  --pp-paper-2: #EEE3C8;
-  --pp-ink: #24212A;
-  --pp-ink-soft: #57515D;
-  --pp-ink-faint: #8C8376;
-  --pp-line: rgba(70, 58, 40, 0.16);
-  --pp-tint: rgba(70, 58, 40, 0.06);
-  --pp-guilloche: rgba(120, 96, 60, 0.07);
-  --pp-gold: #A88412;
+  --pp-paper: var(--color-paper);
+  --pp-paper-2: var(--color-paper-2);
+  --pp-ink: var(--color-text-primary);
+  --pp-ink-soft: var(--color-text-secondary);
+  --pp-ink-faint: var(--color-text-muted);
+  --pp-line: color-mix(in srgb, var(--color-gold-dark) 16%, transparent);
+  --pp-tint: color-mix(in srgb, var(--color-gold-dark) 6%, transparent);
+  --pp-guilloche: color-mix(in srgb, var(--color-gold-dark) 7%, transparent);
+  --pp-gold: var(--color-gold-dark);
 }
 .dark .pp-shell {
-  --pp-paper: #1D2331;
-  --pp-paper-2: #181D29;
-  --pp-ink: #EFE8D6;
-  --pp-ink-soft: #BDB5A5;
-  --pp-ink-faint: #868070;
-  --pp-line: rgba(239, 232, 214, 0.14);
-  --pp-tint: rgba(239, 232, 214, 0.05);
-  --pp-guilloche: rgba(212, 178, 90, 0.06);
-  --pp-gold: #D4B25A;
+  --pp-paper: var(--color-surface);
+  --pp-paper-2: var(--color-surface);
+  --pp-ink: var(--color-text-primary);
+  --pp-ink-soft: var(--color-text-secondary);
+  --pp-ink-faint: var(--color-text-muted);
+  --pp-line: color-mix(in srgb, var(--color-text-primary) 14%, transparent);
+  --pp-tint: color-mix(in srgb, var(--color-text-primary) 5%, transparent);
+  --pp-guilloche: color-mix(in srgb, var(--color-gold) 6%, transparent);
+  --pp-gold: var(--color-gold);
 }
 
 /* Header controls: language + profile */
 .pp-chip-btn {
   display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 10px 0 9px;
-  border-radius: 9999px; border: 1.5px solid var(--pp-line); background: rgba(255,255,255,0.35); cursor: pointer;
+  border-radius: 9999px; border: 1.5px solid var(--pp-line); background: color-mix(in srgb, var(--color-light) 35%, transparent); cursor: pointer;
   font-size: 12.5px; font-weight: 700; color: var(--pp-ink); transition: background 150ms, transform 120ms, border-color 150ms;
 }
-.dark .pp-chip-btn { background: rgba(255,255,255,0.04); }
+.dark .pp-chip-btn { background: color-mix(in srgb, var(--color-light) 4%, transparent); }
 .pp-chip-btn:hover:not(:disabled) { background: var(--pp-tint); border-color: var(--pp-ink-faint); }
 .pp-chip-btn:active:not(:disabled) { transform: scale(0.97); }
 .pp-chip-btn:disabled { opacity: 0.5; cursor: wait; }
 .pp-chip-icon { color: var(--pp-ink-faint); }
-.pp-chip-btn:focus-visible { outline: 2px solid #C9A227; outline-offset: 2px; }
+.pp-chip-btn:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
 @container (max-width: 359px) { .pp-chip-btn span { display: none; } }
 
 /* Level picker (the seal) */
@@ -694,23 +694,23 @@ const PASSPORT_CSS = `
   position: relative; display: flex; flex-direction: column; align-items: center; border-radius: 9999px;
   background: transparent; cursor: pointer; padding: 0 0 6px; transition: transform 150ms;
 }
-.pp-seal-btn:hover:not(:disabled) .pp-seal { transform: rotate(-2deg) scale(1.04); box-shadow: inset 0 0 0 4px var(--pp-paper), inset 0 0 0 5px #B8973F, 0 6px 14px -6px rgba(132,102,27,0.55); }
+.pp-seal-btn:hover:not(:disabled) .pp-seal { transform: rotate(-2deg) scale(1.04); box-shadow: inset 0 0 0 4px var(--pp-paper), inset 0 0 0 5px var(--color-gold), 0 6px 14px -6px color-mix(in srgb, var(--color-gold) 55%, transparent); }
 .pp-seal-btn:active:not(:disabled) { transform: scale(0.97); }
-.pp-seal-btn:focus-visible { outline: 2px solid #C9A227; outline-offset: 3px; }
+.pp-seal-btn:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; }
 .pp-seal-btn:disabled { cursor: not-allowed; opacity: 0.6; }
 .pp-seal-ribbon {
   position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
   display: inline-flex; align-items: center; gap: 3px; white-space: nowrap;
   padding: 3px 8px 3px 10px; border-radius: 9999px;
-  background: var(--pp-cover); color: #F3E7C3; box-shadow: 0 2px 0 var(--pp-cover-deep);
+  background: var(--pp-cover); color: var(--color-on-cover); box-shadow: 0 2px 0 var(--pp-cover-deep);
   font-size: 10px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
 }
-.dark .pp-seal-ribbon { background: #D4B25A; color: #1A1F2B; box-shadow: 0 2px 0 #8F7426; }
+.dark .pp-seal-ribbon { background: var(--color-gold); color: var(--color-surface); box-shadow: 0 2px 0 var(--color-gold-dark); }
 .pp-seal-btn[aria-expanded="true"] .pp-seal-ribbon svg { transform: rotate(180deg); }
 .pp-level-menu {
   position: absolute; z-index: 40; top: calc(100% + 8px); left: 0; width: min(290px, calc(100vw - 3rem));
   padding: 6px; border-radius: 16px; background: var(--color-surface); color: var(--color-text-primary);
-  border: 1px solid var(--color-border); box-shadow: 0 18px 40px -12px rgba(0,0,0,0.35);
+  border: 1px solid var(--color-border); box-shadow: 0 18px 40px -12px color-mix(in srgb, var(--color-shadow) 35%, transparent);
   animation: pp-in-open 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 .pp-level-menu-title {
@@ -726,18 +726,18 @@ const PASSPORT_CSS = `
 .pp-level-option.is-viewing { background: var(--color-surface-raised); }
 .pp-level-code {
   display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex-shrink: 0;
-  border-radius: 9999px; border: 1.5px solid #B8973F; color: #84661B;
+  border-radius: 9999px; border: 1.5px solid var(--color-gold); color: var(--color-gold-dark);
   font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 16px; font-weight: 800;
-  background: rgba(212,178,90,0.14);
+  background: color-mix(in srgb, var(--color-gold) 14%, transparent);
 }
-.dark .pp-level-code { color: #E6C870; }
-.pp-level-option.is-viewing .pp-level-code { background: var(--pp-cover); border-color: var(--pp-cover); color: #F3E7C3; }
+.dark .pp-level-code { color: var(--color-gold-light); }
+.pp-level-option.is-viewing .pp-level-code { background: var(--pp-cover); border-color: var(--pp-cover); color: var(--color-on-cover); }
 .pp-level-name { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; line-height: 1.2; }
 .pp-level-you {
   padding: 1px 7px; border-radius: 9999px; font-size: 10px; font-weight: 800; letter-spacing: 0.04em;
-  background: rgba(201,162,39,0.18); color: #8A6A12;
+  background: color-mix(in srgb, var(--color-gold) 18%, transparent); color: var(--color-gold-dark);
 }
-.dark .pp-level-you { color: #E6C870; }
+.dark .pp-level-you { color: var(--color-gold-light); }
 .pp-level-status { margin-top: 2px; display: flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 500; color: var(--color-text-muted); }
 .pp-level-check { flex-shrink: 0; color: var(--color-success); }
 
@@ -746,7 +746,7 @@ const PASSPORT_CSS = `
 .pp-progress-pct { font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 1.05rem; font-weight: 700; color: var(--pp-ink); }
 .pp-progress-track { margin-top: 6px; height: 8px; border-radius: 9999px; background: var(--pp-line); overflow: hidden; }
 .pp-progress-track span { display: block; height: 100%; border-radius: inherit; background: var(--pp-cover); transition: width 700ms cubic-bezier(0.16, 1, 0.3, 1); }
-.dark .pp-progress-track span { background: #D4B25A; }
+.dark .pp-progress-track span { background: var(--color-gold); }
 .pp-progress-text { margin-top: 6px; font-size: 12.5px; color: var(--pp-ink-soft); }
 .pp-progress-text strong { color: var(--pp-ink); font-weight: 800; }
 
@@ -754,7 +754,7 @@ const PASSPORT_CSS = `
 .pp-book {
   border-radius: 22px; padding: 8px;
   background: linear-gradient(160deg, var(--pp-cover) 0%, var(--pp-cover-deep) 100%);
-  box-shadow: 0 18px 40px -18px rgba(0,0,0,0.55), 0 4px 0 var(--pp-cover-deep);
+  box-shadow: 0 18px 40px -18px color-mix(in srgb, var(--color-shadow) 55%, transparent), 0 4px 0 var(--pp-cover-deep);
 }
 .pp-spread {
   position: relative; display: grid; border-radius: 15px; overflow: hidden;
@@ -791,7 +791,7 @@ const PASSPORT_CSS = `
     /* Spine: fold shadow on both sides of the centre line */
     content: ''; position: absolute; top: 0; bottom: 0; left: 50%; width: 56px; transform: translateX(-50%);
     pointer-events: none;
-    background: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.10) 46%, rgba(0,0,0,0.22) 50%, rgba(0,0,0,0.10) 54%, transparent 100%);
+    background: linear-gradient(90deg, transparent 0%, color-mix(in srgb, var(--color-shadow) 10%, transparent) 46%, color-mix(in srgb, var(--color-shadow) 22%, transparent) 50%, color-mix(in srgb, var(--color-shadow) 10%, transparent) 54%, transparent 100%);
   }
   .pp-area-theme { border-top: 0; padding-left: 1.9rem; display: flex; flex-direction: column; }
   .pp-area-holder, .pp-area-lesson, .pp-area-mrz { padding-right: 1.9rem; }
@@ -832,16 +832,16 @@ const PASSPORT_CSS = `
 .pp-seal {
   flex-shrink: 0; width: 80px; height: 80px; border-radius: 9999px;
   display: flex; flex-direction: column; align-items: center; justify-content: center;
-  border: 2px solid #B8973F;
-  box-shadow: inset 0 0 0 4px var(--pp-paper), inset 0 0 0 5px #B8973F;
-  background: radial-gradient(circle at 35% 30%, rgba(212,178,90,0.30), rgba(212,178,90,0.08) 70%);
+  border: 2px solid var(--color-gold);
+  box-shadow: inset 0 0 0 4px var(--pp-paper), inset 0 0 0 5px var(--color-gold);
+  background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--color-gold) 30%, transparent), color-mix(in srgb, var(--color-gold) 8%, transparent) 70%);
   transform: rotate(-6deg);
   transition: transform 180ms, box-shadow 180ms;
 }
-.pp-seal-caption { font-size: 9px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: #94762A; }
-.pp-seal-level { font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 30px; font-weight: 800; line-height: 1; color: #84661B; }
-.dark .pp-seal-caption { color: #D4B25A; }
-.dark .pp-seal-level { color: #E6C870; }
+.pp-seal-caption { font-size: 9px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-gold-dark); }
+.pp-seal-level { font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 30px; font-weight: 800; line-height: 1; color: var(--color-gold-dark); }
+.dark .pp-seal-caption { color: var(--color-gold); }
+.dark .pp-seal-level { color: var(--color-gold-light); }
 @container (max-width: 359px) {
   .pp-seal { width: 64px; height: 64px; }
   .pp-seal-level { font-size: 24px; }
@@ -861,14 +861,14 @@ const PASSPORT_CSS = `
 .pp-cta {
   flex: 1; min-height: 50px; border-radius: 14px; cursor: pointer;
   font-size: 13px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
-  background: var(--pp-cover); color: #F7EDCF; box-shadow: 0 3px 0 var(--pp-cover-deep);
+  background: var(--pp-cover); color: var(--color-gold-light); box-shadow: 0 3px 0 var(--pp-cover-deep);
   transition: transform 120ms, box-shadow 120ms, filter 150ms;
 }
 .pp-cta:hover:not(:disabled) { filter: brightness(1.12); }
 .pp-cta:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 var(--pp-cover-deep); }
 .pp-cta:disabled { background: var(--pp-tint); color: var(--pp-ink-faint); box-shadow: none; cursor: not-allowed; border: 1.5px dashed var(--pp-line); }
-.dark .pp-cta:not(:disabled) { background: #D4B25A; color: #1A1F2B; box-shadow: 0 3px 0 #8F7426; }
-.dark .pp-cta:active:not(:disabled) { box-shadow: 0 1px 0 #8F7426; }
+.dark .pp-cta:not(:disabled) { background: var(--color-gold); color: var(--color-surface); box-shadow: 0 3px 0 var(--color-gold-dark); }
+.dark .pp-cta:active:not(:disabled) { box-shadow: 0 1px 0 var(--color-gold-dark); }
 .pp-ghost-btn {
   display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; min-height: 50px; padding: 0 14px;
   border-radius: 14px; border: 1.5px solid var(--pp-line); background: transparent; cursor: pointer;
@@ -877,7 +877,7 @@ const PASSPORT_CSS = `
 .pp-ghost-btn:hover:not(:disabled) { background: var(--pp-tint); color: var(--pp-ink); }
 .pp-ghost-btn:disabled { opacity: 0.5; }
 .pp-cta:focus-visible, .pp-ghost-btn:focus-visible, .pp-nav-btn:focus-visible, .pp-link:focus-visible {
-  outline: 2px solid #C9A227; outline-offset: 2px;
+  outline: 2px solid var(--color-gold); outline-offset: 2px;
 }
 
 /* MRZ */
@@ -892,7 +892,7 @@ const PASSPORT_CSS = `
 .pp-meter span { height: 5px; border-radius: 9999px; background: var(--pp-line); }
 .pp-meter span.is-done { background: var(--pp-cover); }
 .dark .pp-meter span.is-done { background: var(--pp-gold); }
-.pp-meter span.is-current { background: repeating-linear-gradient(90deg, #C9A227 0 6px, transparent 6px 9px); }
+.pp-meter span.is-current { background: repeating-linear-gradient(90deg, var(--color-gold) 0 6px, transparent 6px 9px); }
 .pp-grid {
   margin-top: 0.85rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.35rem 0.5rem;
 }
@@ -907,7 +907,7 @@ const PASSPORT_CSS = `
 }
 .pp-slot:hover { background: var(--pp-tint); }
 .pp-slot.is-selected { border-color: var(--pp-ink-faint); background: var(--pp-tint); }
-.pp-slot:focus-visible { outline: 2px solid #C9A227; outline-offset: 2px; }
+.pp-slot:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
 .pp-slot-tag { margin-top: 6px; font-size: 10px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
 .pp-slot-title {
   margin-top: 2px; font-size: 12.5px; font-weight: 600; line-height: 1.3; text-align: center; color: var(--pp-ink-soft);
@@ -971,7 +971,7 @@ const PASSPORT_CSS = `
   .pp-leaf-face::after {
     /* shading that deepens while the leaf is lifted */
     content: ''; position: absolute; inset: 0;
-    background: linear-gradient(90deg, rgba(0,0,0,0.22) 0%, rgba(0,0,0,0.04) 30%, rgba(255,255,255,0.10) 75%, rgba(0,0,0,0.06) 100%);
+    background: linear-gradient(90deg, color-mix(in srgb, var(--color-shadow) 22%, transparent) 0%, color-mix(in srgb, var(--color-shadow) 4%, transparent) 30%, color-mix(in srgb, var(--color-light) 10%, transparent) 75%, color-mix(in srgb, var(--color-shadow) 6%, transparent) 100%);
     animation: pp-leaf-shade 650ms ease-in-out both;
   }
   .pp-leaf-back { transform: rotateY(180deg); }

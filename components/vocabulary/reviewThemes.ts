@@ -36,7 +36,7 @@ export const REVIEW_THEMES: Record<ReviewThemeId, ReviewTheme> = {
     tagline: 'Frases reais · uso na prática',
     icon: Brain,
     accent: 'var(--color-verb)',
-    accentDark: 'color-mix(in srgb, var(--color-verb) 72%, black)',
+    accentDark: 'color-mix(in srgb, var(--color-verb) 72%, var(--color-shadow))',
     accentLight: 'color-mix(in srgb, var(--color-verb) 12%, transparent)',
     accentBg: 'var(--color-verb-bg)',
     ambient:
@@ -49,7 +49,7 @@ export const REVIEW_THEMES: Record<ReviewThemeId, ReviewTheme> = {
     tagline: 'Associação mental · imagem e palavra',
     icon: ImageIcon,
     accent: 'var(--color-warning)',
-    accentDark: 'color-mix(in srgb, var(--color-warning) 72%, black)',
+    accentDark: 'color-mix(in srgb, var(--color-warning) 72%, var(--color-shadow))',
     accentLight: 'var(--color-warning-bg)',
     accentBg: 'var(--color-warning-bg)',
     ambient:

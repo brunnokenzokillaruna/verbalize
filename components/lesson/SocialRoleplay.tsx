@@ -87,11 +87,11 @@ export function SocialRoleplay({ data, onAnswer, answered, setIsExerciseReady, s
 
           if (answered) {
             if (isCorrect) {
-              stateStyles = "bg-[rgba(16,185,129,0.08)] border border-emerald-500/40 text-emerald-200 shadow-[0_0_15px_rgba(16,185,129,0.05)]";
+              stateStyles = "bg-success/8 border border-success/40 text-success shadow-[0_0_15px_color-mix(in_srgb,var(--color-success)_5%,transparent)]";
             } else if (isSelected) {
-              stateStyles = "bg-[rgba(239,68,68,0.08)] border border-red-500/40 text-red-200 shadow-[0_0_15px_rgba(239,68,68,0.05)]";
+              stateStyles = "bg-error/8 border border-error/40 text-error shadow-[0_0_15px_color-mix(in_srgb,var(--color-error)_5%,transparent)]";
             } else {
-              stateStyles = "opacity-25 scale-98 pointer-events-none border-white/5 bg-white/5";
+              stateStyles = "opacity-25 scale-98 pointer-events-none border-text-primary/5 bg-text-primary/5";
             }
           } else if (isSelected) {
             stateStyles = "border-[var(--color-primary)] bg-[var(--color-primary-light)]/30";
@@ -108,20 +108,20 @@ export function SocialRoleplay({ data, onAnswer, answered, setIsExerciseReady, s
                 <div
                   className={`flex h-6.5 w-6.5 shrink-0 items-center justify-center rounded-lg text-xs font-black transition-colors ${
                     answered && isCorrect
-                      ? 'bg-emerald-500 text-white shadow-sm'
+                      ? 'bg-success text-on-accent shadow-sm'
                       : answered && isSelected
-                        ? 'bg-red-500 text-white shadow-sm'
+                        ? 'bg-error text-on-accent shadow-sm'
                         : isSelected && !answered
-                          ? 'bg-[var(--color-primary)] text-white'
-                          : 'bg-white/5 text-[var(--color-text-secondary)] border border-white/10'
+                          ? 'bg-[var(--color-primary)] text-on-accent'
+                          : 'bg-text-primary/5 text-[var(--color-text-secondary)] border border-text-primary/10'
                   }`}
                 >
                   {letter}
                 </div>
                 <span className="text-sm md:text-[15px] font-semibold leading-relaxed">{option.text}</span>
               </div>
-              {answered && isCorrect && <CheckCircle2 size={18} className="text-emerald-500 shrink-0 ml-3" />}
-              {answered && isSelected && !isCorrect && <XCircle size={18} className="text-red-500 shrink-0 ml-3" />}
+              {answered && isCorrect && <CheckCircle2 size={18} className="text-success shrink-0 ml-3" />}
+              {answered && isSelected && !isCorrect && <XCircle size={18} className="text-error shrink-0 ml-3" />}
             </button>
           );
         })}

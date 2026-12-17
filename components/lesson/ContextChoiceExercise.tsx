@@ -97,18 +97,18 @@ export function ContextChoiceExercise({ data, onAnswer, answered, setIsExerciseR
                 ? (isCorrect ? 'var(--color-success)' : 'var(--color-error)')
                 : choice
                   ? 'var(--color-primary)'
-                  : 'rgba(217, 119, 6, 0.3)',
+                  : 'color-mix(in srgb, var(--color-vocab) 30%, transparent)',
               backgroundColor: answered
                 ? (isCorrect ? 'var(--color-success-bg)' : 'var(--color-error-bg)')
                 : choice
                   ? 'var(--color-primary-light)'
-                  : 'rgba(217, 119, 6, 0.01)',
+                  : 'color-mix(in srgb, var(--color-vocab) 1%, transparent)',
               color: answered
                 ? (isCorrect ? 'var(--color-success)' : 'var(--color-error)')
                 : choice
                   ? 'var(--color-primary-dark)'
                   : 'transparent',
-              boxShadow: choice && !answered ? '0 0 10px rgba(37, 99, 235, 0.15)' : 'none',
+              boxShadow: choice && !answered ? '0 0 10px color-mix(in srgb, var(--color-info) 15%, transparent)' : 'none',
               borderStyle: choice ? 'solid' : 'dashed'
             }}
           >
@@ -124,13 +124,13 @@ export function ContextChoiceExercise({ data, onAnswer, answered, setIsExerciseR
           const isChosen = choice === option;
           const isCorrectOption = option === blankWord;
 
-          let stateStyles = "border border-white/5 bg-white/5 hover:bg-white/10 hover:border-white/10 text-[var(--color-text-primary)] hover:scale-[1.005] active:scale-[0.995]";
+          let stateStyles = "border border-text-primary/5 bg-text-primary/5 hover:bg-text-primary/10 hover:border-text-primary/10 text-[var(--color-text-primary)] hover:scale-[1.005] active:scale-[0.995]";
           
           if (answered) {
             if (isCorrectOption) {
-              stateStyles = "bg-[rgba(16,185,129,0.08)] border border-emerald-500/40 text-emerald-200 shadow-[0_0_15px_rgba(16,185,129,0.05)]";
+              stateStyles = "bg-success/8 border border-success/40 text-success shadow-[0_0_15px_color-mix(in_srgb,var(--color-success)_5%,transparent)]";
             } else if (isChosen) {
-              stateStyles = "bg-[rgba(239,68,68,0.08)] border border-red-500/40 text-red-200";
+              stateStyles = "bg-error/8 border border-error/40 text-error";
             } else {
               stateStyles = "opacity-25 scale-98 pointer-events-none";
             }
@@ -146,7 +146,7 @@ export function ContextChoiceExercise({ data, onAnswer, answered, setIsExerciseR
               onClick={() => handleSelect(option)}
               className={`group relative flex items-center justify-center rounded-xl px-4 py-3.5 text-[15px] font-semibold transition-all duration-200 ${stateStyles}`}
               style={{
-                boxShadow: isChosen && !answered ? '0 4px 12px rgba(29, 78, 216, 0.15)' : undefined
+                boxShadow: isChosen && !answered ? '0 4px 12px color-mix(in srgb, var(--color-primary) 15%, transparent)' : undefined
               }}
             >
               {option}

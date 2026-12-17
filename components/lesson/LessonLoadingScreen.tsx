@@ -8,7 +8,7 @@ export function LessonLoadingScreen() {
       style={{ backgroundColor: 'var(--color-bg)' }}
     >
       <div
-        className="flex h-24 w-24 items-center justify-center rounded-3xl animate-pulse border border-[var(--color-border)] border-b-[4px] shadow-[0_6px_16px_rgba(0,0,0,0.06)]"
+        className="flex h-24 w-24 items-center justify-center rounded-3xl animate-pulse border border-[var(--color-border)] border-b-[4px] shadow-[0_6px_16px_color-mix(in_srgb,var(--color-shadow)_6%,transparent)]"
         style={{
           background: 'var(--color-surface)',
         }}

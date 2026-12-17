@@ -35,7 +35,7 @@ export function LogicConnectors({ data, onAnswer, answered, setIsExerciseReady, 
 
   return (
     <div className="flex flex-col gap-8 animate-in fade-in duration-700">
-      <div className="flex flex-col gap-6 p-8 rounded-[2rem] bg-white/5 ring-1 ring-white/10 backdrop-blur-xl relative overflow-hidden group">
+      <div className="flex flex-col gap-6 p-8 rounded-[2rem] bg-text-primary/5 ring-1 ring-text-primary/10 backdrop-blur-xl relative overflow-hidden group">
         <div className="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
           <Link size={80} />
         </div>
@@ -49,7 +49,7 @@ export function LogicConnectors({ data, onAnswer, answered, setIsExerciseReady, 
             <div className={`px-6 py-2 rounded-full border-2 border-dashed transition-all duration-300 min-w-[120px] text-center ${
               selected
                 ? 'border-[var(--color-primary)] bg-[var(--color-primary)]/10 text-[var(--color-primary)] font-bold scale-110'
-                : 'border-white/20 text-transparent'
+                : 'border-text-primary/20 text-transparent'
             }`}>
               {selected || '...'}
             </div>
@@ -70,10 +70,10 @@ export function LogicConnectors({ data, onAnswer, answered, setIsExerciseReady, 
           const isSelected = selected === option;
           const isCorrect = option === data.correctConnector;
 
-          let stateStyles = "bg-white/5 ring-1 ring-white/10 hover:bg-white/10 active:scale-95";
+          let stateStyles = "bg-text-primary/5 ring-1 ring-text-primary/10 hover:bg-text-primary/10 active:scale-95";
           if (answered) {
-            if (isCorrect) stateStyles = "bg-emerald-500/20 ring-1 ring-emerald-500/50 text-emerald-200 shadow-lg shadow-emerald-500/10";
-            else if (isSelected) stateStyles = "bg-red-500/20 ring-1 ring-red-500/50 text-red-200";
+            if (isCorrect) stateStyles = "bg-success/20 ring-1 ring-success/50 text-success shadow-lg shadow-success/10";
+            else if (isSelected) stateStyles = "bg-error/20 ring-1 ring-error/50 text-error";
             else stateStyles = "opacity-30 grayscale blur-[1px]";
           } else if (isSelected) {
             stateStyles = "bg-[var(--color-primary-light)] ring-1 ring-[var(--color-primary)]/50 text-[var(--color-primary)]";

@@ -77,7 +77,7 @@ export function ScenarioPicker({
               {active && (
                 <span
                   className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full"
-                  style={{ backgroundColor: 'var(--color-primary)', color: '#F3E7C3' }}
+                  style={{ backgroundColor: 'var(--color-primary)', color: 'var(--color-on-cover)' }}
                   aria-hidden
                 >
                   <Check size={13} />

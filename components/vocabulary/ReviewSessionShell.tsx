@@ -186,7 +186,7 @@ export function ReviewSessionShell({
       )}
 
       {showExitConfirm && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm animate-fade-in">
+        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-scrim/50 backdrop-blur-sm animate-fade-in">
           <div
             className="w-full max-w-sm rounded-3xl p-6 text-center animate-scale-in border-2 border-border"
             style={{ backgroundColor: 'var(--color-surface)' }}
@@ -208,7 +208,7 @@ export function ReviewSessionShell({
               <button
                 type="button"
                 onClick={confirmExit}
-                className="flex-1 py-3 rounded-xl font-bold text-sm text-white transition-all active:scale-95 cursor-pointer"
+                className="flex-1 py-3 rounded-xl font-bold text-sm text-on-accent transition-all active:scale-95 cursor-pointer"
                 style={{ backgroundColor: 'var(--color-error)' }}
               >
                 Sair

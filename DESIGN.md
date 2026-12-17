@@ -2,27 +2,30 @@
 name: Verbalize
 description: Interactive and tactile language learning platform powered by high-fidelity audio and rich 3D feedback
 colors:
-  primary: "#1d5ed4"
-  primary-light: "#ebf3ff"
-  primary-dark: "#1648a8"
-  vocab: "#d97706"
-  vocab-bg: "#fef3c7"
-  verb: "#7c3aed"
-  verb-bg: "#f3e8ff"
-  bridge: "#6b7280"
-  bridge-bg: "#f3f4f6"
-  success: "#059669"
-  success-bg: "#d1fae5"
-  error: "#dc2626"
-  error-bg: "#fee2e2"
-  warning: "#b45309"
-  warning-bg: "#fff4e5"
-  text-primary: "#1c1917"
-  text-secondary: "#57534e"
-  text-muted: "#a8a29e"
-  bg: "#fafaf7"
+  primary: "#008533"
+  primary-light: "#e8f7ee"
+  primary-dark: "#006b2a"
+  vocab: "#a67c00"
+  vocab-bg: "#fffbe0"
+  verb: "#0f3990"
+  verb-bg: "#eaf0fb"
+  bridge: "#66728a"
+  bridge-bg: "#eef2f7"
+  success: "#008533"
+  success-bg: "#e8f7ee"
+  error: "#c9302c"
+  error-bg: "#fdecec"
+  warning: "#7a5b00"
+  warning-bg: "#fffbe0"
+  info: "#1a47a8"
+  highlight: "#ffdf00"
+  gold: "#d1a200"
+  text-primary: "#030e2b"
+  text-secondary: "#4a5569"
+  text-muted: "#66728a"
+  bg: "#f7f9fc"
   surface: "#ffffff"
-  surface-raised: "#f4f3ef"
+  surface-raised: "#eef2f7"
 typography:
   display:
     fontFamily: "Fraunces, Georgia, serif"
@@ -68,7 +71,7 @@ components:
 
 Verbalize is a premium, interactive language-learning sanctuary. It rejects the cold, flat, gray aesthetics of generic software tools in favor of a warm, rich, physical workspace. Every interactive element possesses visual weight and dimensional presence, rewarding actions with immediate physical feedback, micro-animations, and high-fidelity sonic reinforcement. 
 
-The system transitions seamlessly between light and dark modes, utilizing a warm paper baseline in light mode (`#fafaf7`) and a deep slate ink baseline in dark mode (`#111827`). Spacing and padding are generous, ensuring focus and visual breathability.
+The system transitions seamlessly between light and dark modes, utilizing a cool white baseline in light mode (`#f7f9fc`) and a deep navy baseline in dark mode (`#0a1020`). Spacing and padding are generous, ensuring focus and visual breathability.
 
 **Key Characteristics:**
 - **Tactile Dimensions**: Buttons and chips feel physical, using subtle bottom borders (3D press effects) and scale transitions.
@@ -77,26 +80,18 @@ The system transitions seamlessly between light and dark modes, utilizing a warm
 
 ## 2. Colors
 
-The color palette is split into a robust functional set and semantic accents that highlight specific pedagogical roles (vocabulary, verbs, translation bridges).
+The palette follows the Brazilian flag: **verde** (#009C3B), **amarelo** (#FFDF00), **azul** (#002776) and **branco**, with tints and shades of each, cool blue-grey neutrals, and a red kept only for error feedback.
 
-### Primary
-- **Active Cobalt** (`#1d5ed4`): Used for high-priority interactive components, progress states, and key navigational focus.
-- **Cobalt Light** (`#ebf3ff`): Background tint for focused exercises and active highlights.
-- **Cobalt Dark** (`#1648a8`): The solid 3D depth color and hover-state baseline.
+**Tokens only.** Every colour lives in `app/globals.css`. Components never hold raw hex, `rgb()` or Tailwind palette classes (the default Tailwind palette is switched off). To restyle the app, change the tokens there.
 
-### Neutral
-- **Warm Paper** (`#fafaf7`): The foundational light-mode background. Feel natural, cozy, and highly legible.
-- **Ink Obsidian** (`#1c1917`): High-contrast primary text color for light mode.
-- **Slate Gray** (`#57534e`): Muted ink for secondary labels and secondary contextual help.
-- **Clay Border** (`#e7e5e0`): Base border color separating exercise panels and progress indicators.
-
-### Accents (Pedagogical Roles)
-- **Amber Vocabulary** (`#d97706`): Highlights noun and vocabulary cards/chips.
-- **Purple Verb** (`#7c3aed`): Highlights action verbs and conjugations.
-- **Bridge Gray** (`#6b7280`): Marks auxiliary translations, hints, and instructional context.
+- **Raw palette** (`@theme static`): `verde-50…950`, `amarelo-50…950`, `azul-50…950`, `neutro-50…950`, `vermelho-*`, `papel-*`, `branco`, `preto`.
+- **Semantic tokens** (`:root` and `.dark`), which is what components use: `bg`, `surface`, `surface-raised`, `primary` (green), `primary-light`, `primary-dark`, `vocab` (gold), `verb` (blue), `bridge`, `success`, `error`, `warning`, `info` (blue), `highlight` (flag yellow), `gold`, `text-*`, `border*`, `light`, `shadow`, `scrim`, and the passport set (`paper`, `paper-2`, `cover`, `on-cover`).
+- Use them as Tailwind classes (`bg-primary`, `text-error`, `border-success/40`) or as `var(--color-…)` in styles. For transparency in styles, use `color-mix(in srgb, var(--color-…) 20%, transparent)`.
+- Passport covers: green for French, blue for English (`components/dashboard/passportCovers.ts`).
+- The only raw values outside `globals.css` are the Google logo colours and `lib/brandPalette.ts`, used by the Open Graph image, which cannot read CSS variables.
 
 ### Named Rules
-**The Accent Rarity Rule.** Accents (Amber and Purple) must never dominate more than 15% of a given screen. They are reserved strictly for isolating vocabulary and verb types to optimize visual scanning during active exercises.
+**The Accent Rarity Rule.** Accents (gold and blue) must never dominate more than 15% of a given screen. They are reserved for isolating vocabulary and verb types to optimize visual scanning during active exercises.
 
 ## 3. Typography
 

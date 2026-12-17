@@ -31,7 +31,7 @@ export function MistakeReviewIntro({ mistake, totalExercises, onStart, onClose }
         ].map(({ step, text }) => (
           <div key={step} className="flex items-start gap-3">
             <span
-              className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-bold text-white"
+              className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-bold text-on-accent"
               style={{ backgroundColor: MISTAKE_THEME.accent }}
             >
               {step}
@@ -45,7 +45,7 @@ export function MistakeReviewIntro({ mistake, totalExercises, onStart, onClose }
         <button
           type="button"
           onClick={onStart}
-          className="w-full flex items-center justify-center gap-2 rounded-2xl py-4 text-base font-bold text-white transition-all active:scale-[0.98] cursor-pointer"
+          className="w-full flex items-center justify-center gap-2 rounded-2xl py-4 text-base font-bold text-on-accent transition-all active:scale-[0.98] cursor-pointer"
           style={{
             backgroundColor: MISTAKE_THEME.accent,
             boxShadow: `0 3px 0 ${MISTAKE_THEME.accentDark}`,

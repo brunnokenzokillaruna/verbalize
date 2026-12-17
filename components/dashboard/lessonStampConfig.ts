@@ -36,36 +36,36 @@ export const STAMP_STYLES: Record<LessonTag, { label: string; abbr: string }> = 
  * its own shape with its own ink, so no two lesson types share a look.
  */
 export const STAMP_VARIANTS: StampVariant[] = [
-  { shape: 'ticket', color: '#2F5DA8' },
-  { shape: 'oval', color: '#D9782D' },
-  { shape: 'ring', color: '#2E7D5B' },
-  { shape: 'rect', color: '#C2456F' },
-  { shape: 'pill', color: '#C93838' },
-  { shape: 'seal', color: '#3C4656' },
-  { shape: 'hexagon', color: '#128A8A' },
-  { shape: 'shield', color: '#6A4BB0' },
-  { shape: 'arch', color: '#A8741A' },
+  { shape: 'ticket', color: 'var(--color-info)' },
+  { shape: 'oval', color: 'var(--color-vocab)' },
+  { shape: 'ring', color: 'var(--color-success)' },
+  { shape: 'rect', color: 'var(--color-verb)' },
+  { shape: 'pill', color: 'var(--color-gold-dark)' },
+  { shape: 'seal', color: 'var(--color-text-secondary)' },
+  { shape: 'hexagon', color: 'var(--color-primary-dark)' },
+  { shape: 'shield', color: 'var(--color-text-primary)' },
+  { shape: 'arch', color: 'var(--color-gold)' },
 ];
 
 /** Each lesson type has its own stamp design (index into STAMP_VARIANTS). */
 const TAG_VARIANT: Record<LessonTag, number> = {
   VOC: 0, // ticket, blue
-  DIAL: 1, // oval, orange
+  DIAL: 1, // oval, gold
   GRAM: 2, // double circle, green
-  PRON: 3, // rectangle, pink
-  EXPR: 4, // rounded label, red
+  PRON: 3, // rectangle, deep blue
+  EXPR: 4, // rounded label, dark gold
   REVIEW: 5, // scalloped seal, slate
-  VERB: 6, // hexagon, teal
-  MISS: 7, // shield, purple
-  CULT: 8, // arch, ochre
+  VERB: 6, // hexagon, dark green
+  MISS: 7, // shield, navy ink
+  CULT: 8, // arch, yellow gold
 };
 
 export function stampVariantIndex(tag: LessonTag | string): number {
   return TAG_VARIANT[tag as LessonTag] ?? TAG_VARIANT.GRAM;
 }
 
-export const STAMP_CURRENT_COLOR = '#C9A227';
-export const STAMP_LOCKED_COLOR = '#9CA3AF';
+export const STAMP_CURRENT_COLOR = 'var(--color-gold)';
+export const STAMP_LOCKED_COLOR = 'var(--color-text-muted)';
 
 /** Deterministic slight tilt so completed stamps feel hand-pressed. */
 export function stampRotation(seed: string): number {

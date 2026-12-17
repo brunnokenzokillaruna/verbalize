@@ -128,15 +128,15 @@ export function LoginForm() {
         <button
           type="submit"
           disabled={loadingEmail || loadingGoogle}
-          className="cta-shimmer relative mt-1 sm:mt-2 w-full overflow-hidden rounded-xl sm:rounded-2xl py-3 sm:py-3.5 text-sm font-bold text-white transition-all duration-150 active:scale-[0.98] disabled:opacity-60 disabled:cursor-not-allowed"
+          className="cta-shimmer relative mt-1 sm:mt-2 w-full overflow-hidden rounded-xl sm:rounded-2xl py-3 sm:py-3.5 text-sm font-bold text-on-accent transition-all duration-150 active:scale-[0.98] disabled:opacity-60 disabled:cursor-not-allowed"
           style={{
             backgroundColor: 'var(--color-primary)',
-            boxShadow: '0 6px 20px rgba(29,94,212,0.3)',
+            boxShadow: '0 6px 20px color-mix(in srgb, var(--color-primary) 30%, transparent)',
           }}
         >
           {loadingEmail ? (
             <span className="flex items-center justify-center gap-2">
-              <span className="h-4 w-4 rounded-full border-2 border-white border-t-transparent animate-spin" />
+              <span className="h-4 w-4 rounded-full border-2 border-light border-t-transparent animate-spin" />
               Entrando…
             </span>
           ) : (

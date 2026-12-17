@@ -24,8 +24,8 @@ export function GrammarHint({
       className="mt-2 rounded-xl px-3 py-2.5 text-left"
       style={{
         backgroundColor: grammar.hasIssues
-          ? 'color-mix(in srgb, var(--color-warning, #eab308) 12%, transparent)'
-          : 'color-mix(in srgb, var(--color-success, #22c55e) 12%, transparent)',
+          ? 'color-mix(in srgb, var(--color-warning, var(--color-highlight)) 12%, transparent)'
+          : 'color-mix(in srgb, var(--color-success, var(--color-success)) 12%, transparent)',
         border: '1px solid var(--color-border)',
       }}
     >

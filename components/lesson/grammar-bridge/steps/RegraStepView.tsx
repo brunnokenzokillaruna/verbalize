@@ -72,7 +72,7 @@ function PhrasePair({
           newVerbs={newVerbs}
           onWordClick={onWordClick}
           className="grammar-bridge-phrase font-bold text-text-primary leading-relaxed text-center"
-          highlightClassName="bg-primary text-white px-1.5 py-0.5 rounded font-bold"
+          highlightClassName="bg-primary text-on-accent px-1.5 py-0.5 rounded font-bold"
         />
       </div>
     </div>

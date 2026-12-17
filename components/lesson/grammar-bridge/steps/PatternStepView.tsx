@@ -37,7 +37,7 @@ export function PatternStepView({
           newVerbs={newVerbs}
           onWordClick={onWordClick}
           className="text-lg font-black text-[var(--color-text-primary)]"
-          highlightClassName="bg-[var(--color-primary)] text-white px-1.5 py-0.5 rounded"
+          highlightClassName="bg-[var(--color-primary)] text-on-accent px-1.5 py-0.5 rounded"
         />
         <p className="text-sm italic text-[var(--color-text-secondary)]">
           <HighlightedText

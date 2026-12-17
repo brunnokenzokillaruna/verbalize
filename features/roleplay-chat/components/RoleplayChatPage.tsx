@@ -357,7 +357,7 @@ export function RoleplayChatPage() {
                 onClick={() => void start()}
                 className="flex h-[52px] w-full items-center justify-center gap-2 rounded-xl px-4 text-[15px] font-bold transition-transform active:translate-y-0.5 disabled:opacity-40 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
                 style={{
-                  color: '#F3E7C3',
+                  color: 'var(--color-on-cover)',
                   background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
                   boxShadow: '0 3px 0 var(--color-primary-dark)',
                 }}
@@ -384,7 +384,7 @@ export function RoleplayChatPage() {
           )}
 
           {error && (
-            <p className="px-4 py-2 text-sm text-[var(--color-error,#ef4444)]" role="alert">
+            <p className="px-4 py-2 text-sm text-[var(--color-error,var(--color-error))]" role="alert">
               {error}
             </p>
           )}
@@ -421,7 +421,7 @@ export function RoleplayChatPage() {
                   onClick={() => void handleOpenDebrief()}
                   className="flex min-h-[48px] flex-1 items-center justify-center gap-2 rounded-xl py-3 text-[15px] font-bold cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                   style={{
-                    color: '#F3E7C3',
+                    color: 'var(--color-on-cover)',
                     background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
                     boxShadow: '0 3px 0 var(--color-primary-dark)',
                   }}

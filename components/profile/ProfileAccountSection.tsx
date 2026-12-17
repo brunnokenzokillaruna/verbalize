@@ -43,7 +43,7 @@ function PreferenceSwitch({
         style={{ backgroundColor: checked ? 'var(--color-primary)' : 'var(--color-border-strong)' }}
       >
         <span
-          className="absolute top-0.5 left-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform duration-200"
+          className="absolute top-0.5 left-0.5 h-5 w-5 rounded-full bg-light shadow transition-transform duration-200"
           style={{ transform: checked ? 'translateX(20px)' : 'translateX(0)' }}
         />
       </span>

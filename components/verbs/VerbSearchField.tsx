@@ -71,7 +71,7 @@ export function VerbSearchField({
           className="h-12 shrink-0 rounded-xl px-5 text-sm font-bold transition-all active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed"
           style={{
             backgroundColor: canSubmit ? 'var(--color-primary)' : 'var(--color-surface-raised)',
-            color: canSubmit ? '#F3E7C3' : 'var(--color-text-muted)',
+            color: canSubmit ? 'var(--color-on-cover)' : 'var(--color-text-muted)',
             boxShadow: canSubmit ? '0 3px 0 var(--color-primary-dark)' : 'none',
           }}
         >
