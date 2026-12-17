@@ -33,7 +33,8 @@ export type PresetScenarioId =
   | 'c2-ironia'
   | 'c2-painel';
 
-export type RoleplayScenarioId = PresetScenarioId | 'custom';
+/** `theme` is the scene built from the learner's current curriculum theme. */
+export type RoleplayScenarioId = PresetScenarioId | 'custom' | 'theme';
 
 /** How demanding the character is inside the learner's own level. */
 export type RoleplayIntensity = 'gentle' | 'normal' | 'challenging';
@@ -58,6 +59,8 @@ export interface RoleplayScenario {
   openingHint: string;
   /** Exactly one CEFR level per scenario. */
   level: ProficiencyLevel;
+  /** Presets only: the curriculum v5 theme (1–75) that teaches what the scene needs. */
+  curriculumTheme?: number;
 }
 
 /** Resolved config passed into Live + debrief. */
@@ -88,6 +91,8 @@ export interface RoleplayDebriefResult {
   phraseToPracticePt: string;
   /** Indexes of `goalsPt` the learner actually completed. */
   completedGoalIndexes: number[];
+  /** A studied lesson that teaches the recurring issue, when one matches. */
+  reviewLesson?: { id: string; titlePt: string };
   error?: string;
 }
 
@@ -159,6 +164,8 @@ export type LiveTokenRequest =
       userRolePt?: string;
       objectivePt?: string;
       customScenario?: never;
+      /** Learner's frontier lesson id — lets the server keep the character inside studied grammar. */
+      curriculumLessonId?: string;
     }
   | {
       language: SupportedLanguage;
@@ -168,6 +175,7 @@ export type LiveTokenRequest =
       userRolePt?: never;
       objectivePt?: never;
       customScenario: LiveTokenCustomScenario;
+      curriculumLessonId?: string;
     };
 
 export interface LiveTokenResponse {
@@ -183,6 +191,8 @@ export interface CorrectRoleplayGrammarParams {
   level: ProficiencyLevel;
   scenarioTitle: string;
   recentContext: string[];
+  /** Learner's frontier lesson id — focuses corrections on studied structures. */
+  curriculumLessonId?: string;
 }
 
 export interface CorrectRoleplayGrammarResult {

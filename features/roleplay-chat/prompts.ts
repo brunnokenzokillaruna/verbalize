@@ -6,6 +6,10 @@ import {
   fencePromptData,
 } from './buildCustomScenario';
 import { COACH_NOTE_PREFIX } from './coachNotes';
+import {
+  buildCurriculumLivePromptSection,
+  type RoleplayCurriculumContext,
+} from './curriculumContext';
 import type { RoleplayIntensity, RoleplayScenario } from './types';
 
 const LEVEL_GUIDANCE: Record<ProficiencyLevel, string> = {
@@ -49,6 +53,8 @@ export function buildRoleplaySystemInstruction(params: {
   userRolePt?: string;
   objectivePt?: string;
   intensity?: RoleplayIntensity;
+  /** Learner's course context; pass it only when it applies to `level`. */
+  curriculum?: RoleplayCurriculumContext | null;
 }): string {
   const lang = LANG_LABEL[params.language];
   const { scenario, level } = params;
@@ -112,7 +118,7 @@ ${goalRule}
 - Be warm, patient, and realistic for the scenario.
 - Do NOT mention that you are an AI.
 - Do NOT give grammar lessons mid-conversation — a separate coach handles corrections on screen.
-
+${params.curriculum ? `\n${buildCurriculumLivePromptSection(params.curriculum)}\n` : ''}
 COACH NOTES:
 - Some turns may arrive as text starting with "${COACH_NOTE_PREFIX}". These are silent stage directions from the app, not words spoken by anyone in the scene.
 - Never read a ${COACH_NOTE_PREFIX} note aloud, never quote it, and never mention that you received it. Just follow it in your next line, staying in character.

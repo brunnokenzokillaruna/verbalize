@@ -84,6 +84,8 @@ interface UseLiveRoleplaySessionParams {
   /** Present only for MISS Live sessions — forwarded on custom token requests. */
   missionConstraints?: LiveMissionConstraintsPayload;
   goalsPtOverride?: string[];
+  /** Learner's frontier lesson id — keeps the character and coach inside studied grammar. */
+  curriculumLessonId?: string;
 }
 
 export function useLiveRoleplaySession({
@@ -96,6 +98,7 @@ export function useLiveRoleplaySession({
   correctionMode = 'study',
   missionConstraints,
   goalsPtOverride,
+  curriculumLessonId,
 }: UseLiveRoleplaySessionParams) {
   const [status, setStatus] = useState<LiveSessionStatus>('idle');
   const [error, setError] = useState<string | null>(null);
@@ -118,6 +121,7 @@ export function useLiveRoleplaySession({
   const scenarioRef = useRef(scenario);
   const languageRef = useRef(language);
   const levelRef = useRef(level);
+  const curriculumLessonIdRef = useRef(curriculumLessonId);
   const correctionModeRef = useRef(correctionMode);
   const reviewInFlightRef = useRef(false);
   const micEnabledRef = useRef(false);
@@ -140,7 +144,8 @@ export function useLiveRoleplaySession({
     languageRef.current = language;
     levelRef.current = level;
     correctionModeRef.current = correctionMode;
-  }, [scenario, language, level, correctionMode]);
+    curriculumLessonIdRef.current = curriculumLessonId;
+  }, [scenario, language, level, correctionMode, curriculumLessonId]);
 
   useEffect(() => {
     micEnabledRef.current = micEnabled;
@@ -331,6 +336,7 @@ export function useLiveRoleplaySession({
         level: levelRef.current,
         scenarioTitle: currentScenario.titlePt,
         recentContext,
+        curriculumLessonId: curriculumLessonIdRef.current,
       });
 
       setMessages((prev) =>
@@ -692,7 +698,11 @@ export function useLiveRoleplaySession({
         ),
       );
       let tokenBody: LiveTokenRequest;
-      if (scenario.id === 'custom') {
+      // The theme scene is built on the client from the catalog, so it travels
+      // like a custom scene (same validation and prompt fencing).
+      const themeGoals = scenario.id === 'theme' ? scenario.goalsPt : undefined;
+      const goalsForToken = goalsPtOverride?.length ? goalsPtOverride : themeGoals;
+      if (scenario.id === 'custom' || scenario.id === 'theme') {
         const customScenario = createCustomScenario({
           titlePt: scenario.titlePt,
           descriptionPt: scenario.descriptionPt,
@@ -707,6 +717,7 @@ export function useLiveRoleplaySession({
           language,
           level,
           intensity: effectiveIntensity,
+          ...(curriculumLessonId ? { curriculumLessonId } : {}),
           customScenario: {
             titlePt: customScenario.titlePt,
             descriptionPt: customScenario.descriptionPt,
@@ -715,7 +726,7 @@ export function useLiveRoleplaySession({
             characterRolePt: customScenario.characterRolePt,
             userRolePt: customScenario.userRolePt,
             objectivePt: customScenario.objectivePt,
-            ...(goalsPtOverride?.length ? { goalsPt: goalsPtOverride } : {}),
+            ...(goalsForToken?.length ? { goalsPt: goalsForToken } : {}),
             ...(missionConstraints ? { missionConstraints } : {}),
           },
         };
@@ -725,6 +736,7 @@ export function useLiveRoleplaySession({
           level,
           intensity: effectiveIntensity,
           scenarioId: scenario.id,
+          ...(curriculumLessonId ? { curriculumLessonId } : {}),
           userRolePt: resolvedUserRole,
           objectivePt: resolvedObjective,
         };
@@ -792,6 +804,7 @@ export function useLiveRoleplaySession({
       setStatus('error');
     }
   }, [
+    curriculumLessonId,
     goalsPtOverride,
     intensity,
     language,

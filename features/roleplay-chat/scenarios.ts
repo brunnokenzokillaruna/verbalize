@@ -19,6 +19,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'um café pequeno de bairro',
     openingHint: 'Greet the customer warmly and ask what they would like to drink.',
     level: 'A1',
+    curriculumTheme: 8,
   },
   {
     id: 'a1-apresentacao',
@@ -32,6 +33,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'o primeiro dia de um curso de idiomas',
     openingHint: 'Say hello, introduce yourself by name, and ask for theirs.',
     level: 'A1',
+    curriculumTheme: 2,
   },
   {
     id: 'a1-passagem',
@@ -45,6 +47,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'a bilheteria de uma estação de trem',
     openingHint: 'Ask where the passenger would like to travel today.',
     level: 'A1',
+    curriculumTheme: 13,
   },
   {
     id: 'a1-feira',
@@ -58,6 +61,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma feira de rua no sábado de manhã',
     openingHint: "Call the customer over and offer today's fresh fruit.",
     level: 'A1',
+    curriculumTheme: 9,
   },
   {
     id: 'a1-farmacia',
@@ -75,6 +79,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma farmácia de bairro no fim da tarde',
     openingHint: 'Greet the customer and ask how you can help.',
     level: 'A1',
+    curriculumTheme: 18,
   },
 
   // ─── A2 · rotina ────────────────────────────────────────────────────────────
@@ -94,6 +99,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'a recepção de um hotel pequeno à noite',
     openingHint: 'Welcome the guest and offer to start the check-in.',
     level: 'A2',
+    curriculumTheme: 22,
   },
   {
     id: 'a2-consulta',
@@ -111,6 +117,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'um consultório simples de bairro',
     openingHint: 'Ask the patient what brings them in today.',
     level: 'A2',
+    curriculumTheme: 30,
   },
   {
     id: 'a2-combinar',
@@ -124,6 +131,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma ligação no fim da tarde',
     openingHint: 'Greet your friend warmly and suggest doing something this week.',
     level: 'A2',
+    curriculumTheme: 37,
   },
   {
     id: 'a2-troca',
@@ -141,6 +149,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'o balcão de trocas de uma loja de roupas',
     openingHint: 'Ask how you can help them at the returns desk.',
     level: 'A2',
+    curriculumTheme: 26,
   },
   {
     id: 'a2-entrega',
@@ -158,6 +167,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'a porta do seu apartamento',
     openingHint: 'Ring the doorbell and say you have a delivery for them.',
     level: 'A2',
+    curriculumTheme: 31,
   },
 
   // ─── B1 · resolver problemas ────────────────────────────────────────────────
@@ -177,6 +187,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'o balcão da companhia aérea num aeroporto cheio',
     openingHint: 'Apologise for the cancellation and ask for their booking details.',
     level: 'B1',
+    curriculumTheme: 48,
   },
   {
     id: 'b1-atraso',
@@ -190,6 +201,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma conversa rápida na mesa do chefe',
     openingHint: 'Ask calmly why the work is late.',
     level: 'B1',
+    curriculumTheme: 41,
   },
   {
     id: 'b1-triagem',
@@ -207,6 +219,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma ligação de triagem de dez minutos',
     openingHint: 'Introduce yourself as the recruiter and ask them to walk you through their background.',
     level: 'B1',
+    curriculumTheme: 39,
   },
   {
     id: 'b1-reclamacao',
@@ -224,6 +237,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'um restaurante no fim do jantar',
     openingHint: 'Notice the customer wants to talk and ask if everything was alright.',
     level: 'B1',
+    curriculumTheme: 49,
   },
   {
     id: 'b1-vizinho',
@@ -241,6 +255,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'o corredor do prédio à noite',
     openingHint: 'Open the door a bit surprised and ask what is going on.',
     level: 'B1',
+    curriculumTheme: 40,
   },
 
   // ─── B2 · negociar e argumentar ─────────────────────────────────────────────
@@ -260,6 +275,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'a última etapa de um processo seletivo',
     openingHint: 'Say you are impressed and ask about their salary expectations.',
     level: 'B2',
+    curriculumTheme: 56,
   },
   {
     id: 'b2-conflito',
@@ -277,6 +293,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma sala de reunião depois de um projeto tenso',
     openingHint: 'Say directly but politely that you were unhappy with how the project went.',
     level: 'B2',
+    curriculumTheme: 62,
   },
   {
     id: 'b2-turismo',
@@ -290,6 +307,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma entrevista de rua sobre turismo na cidade',
     openingHint: 'Ask whether mass tourism helps or hurts the city.',
     level: 'B2',
+    curriculumTheme: 59,
   },
   {
     id: 'b2-cliente',
@@ -307,6 +325,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma reunião online de quinze minutos',
     openingHint: 'Say the proposal looks expensive and ask why it is worth your time.',
     level: 'B2',
+    curriculumTheme: 57,
   },
   {
     id: 'b2-aluguel',
@@ -324,6 +343,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'a visita a um apartamento anunciado',
     openingHint: 'Ask what they think of the flat and mention the listed rent.',
     level: 'B2',
+    curriculumTheme: 57,
   },
 
   // ─── C1 · nuance profissional ───────────────────────────────────────────────
@@ -343,6 +363,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma reunião de diretoria',
     openingHint: 'Ask for a concise summary and challenge the numbers.',
     level: 'C1',
+    curriculumTheme: 67,
   },
   {
     id: 'c1-feedback',
@@ -360,6 +381,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma conversa individual reservada',
     openingHint: 'React defensively at first, then engage if they stay concrete.',
     level: 'C1',
+    curriculumTheme: 67,
   },
   {
     id: 'c1-entrevista-tecnica',
@@ -377,6 +399,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma entrevista técnica por vídeo',
     openingHint: 'Ask them to describe a hard technical decision they made recently.',
     level: 'C1',
+    curriculumTheme: 66,
   },
   {
     id: 'c1-mediacao',
@@ -394,6 +417,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma reunião entre dois times em conflito',
     openingHint: 'Vent about the other team and expect them to take your side.',
     level: 'C1',
+    curriculumTheme: 68,
   },
   {
     id: 'c1-reuniao',
@@ -411,6 +435,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma reunião de equipe online',
     openingHint: 'Start talking about something off-topic and expect them to follow.',
     level: 'C1',
+    curriculumTheme: 67,
   },
 
   // ─── C2 · ambiguidade e persuasão ───────────────────────────────────────────
@@ -430,6 +455,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma entrevista ao vivo em horário nobre',
     openingHint: 'Open with a sharp accusation and press for a yes-or-no answer.',
     level: 'C2',
+    curriculumTheme: 72,
   },
   {
     id: 'c2-etica',
@@ -447,6 +473,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'um debate universitário',
     openingHint: 'Present a provocative ethical dilemma and demand a clear position.',
     level: 'C2',
+    curriculumTheme: 71,
   },
   {
     id: 'c2-diplomacia',
@@ -464,6 +491,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'uma negociação entre duas organizações',
     openingHint: 'Open with a firm demand and probe for weak points.',
     level: 'C2',
+    curriculumTheme: 72,
   },
   {
     id: 'c2-ironia',
@@ -477,6 +505,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'um bar no fim da noite',
     openingHint: 'Tease them playfully with irony and understatement.',
     level: 'C2',
+    curriculumTheme: 74,
   },
   {
     id: 'c2-painel',
@@ -494,6 +523,7 @@ export const ROLEPLAY_SCENARIOS: RoleplayScenario[] = [
     settingPt: 'um painel público com plateia',
     openingHint: 'Relay a hostile audience question and press for a clear answer.',
     level: 'C2',
+    curriculumTheme: 72,
   },
 ];
 
@@ -509,6 +539,32 @@ export function getDefaultScenarioForLevel(
   level: ProficiencyLevel,
 ): RoleplayScenario | undefined {
   return getScenariosForLevel(level)[0];
+}
+
+/**
+ * Orders a level's presets for the learner: scenes whose theme they already
+ * reached come first, in catalog order. Without progress, keeps catalog order.
+ */
+export function sortScenariosForLearner(
+  scenarios: RoleplayScenario[],
+  learnerTheme: number | null,
+): RoleplayScenario[] {
+  if (learnerTheme == null) return scenarios;
+  const reached = (s: RoleplayScenario) =>
+    s.curriculumTheme == null || s.curriculumTheme <= learnerTheme;
+  return [...scenarios.filter(reached), ...scenarios.filter((s) => !reached(s))];
+}
+
+export type ScenarioThemeStatus = 'studied' | 'current' | 'upcoming';
+
+export function scenarioThemeStatus(
+  scenario: RoleplayScenario,
+  learnerTheme: number | null,
+): ScenarioThemeStatus | null {
+  if (learnerTheme == null || scenario.curriculumTheme == null) return null;
+  if (scenario.curriculumTheme < learnerTheme) return 'studied';
+  if (scenario.curriculumTheme === learnerTheme) return 'current';
+  return 'upcoming';
 }
 
 export function isPresetScenarioId(id: string): id is PresetScenarioId {
