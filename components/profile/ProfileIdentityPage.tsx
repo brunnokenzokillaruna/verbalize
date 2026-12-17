@@ -4,7 +4,7 @@ import { useMemo, type CSSProperties } from 'react';
 import { useRouter } from 'next/navigation';
 import { ArrowLeftRight, Check, ChevronRight, Play } from 'lucide-react';
 import { PASSPORT_COVERS } from '@/components/dashboard/passportCovers';
-import { SectionHeading } from '@/components/profile/SectionHeading';
+import { SectionHeading } from '@/components/ui/SectionHeading';
 import { getEffectiveStreak } from '@/lib/stats';
 import { getLessonsForLanguage } from '@/lib/curriculum';
 import { getPassportProgress, type PassportProgress } from '@/lib/curriculum/passportThemes';

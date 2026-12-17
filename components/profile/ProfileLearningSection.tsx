@@ -3,7 +3,7 @@
 import type { ReactNode } from 'react';
 import { Check } from 'lucide-react';
 import { Input } from '@/components/ui/Input';
-import { SectionHeading } from '@/components/profile/SectionHeading';
+import { SectionHeading } from '@/components/ui/SectionHeading';
 import { PROFESSIONS, GOALS, INTERESTS } from '@/components/profile/constants';
 import type { ImmersionMode } from '@/lib/immersion';
 

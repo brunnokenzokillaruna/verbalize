@@ -9,7 +9,7 @@ type SectionHeadingProps = {
 };
 
 /**
- * Section title for the profile: serif heading (level 2) with an optional
+ * Section title for passport pages: serif heading (level 2) with an optional
  * one-line description. Small uppercase labels stay for field labels only.
  */
 export function SectionHeading({ title, description, aside, id }: SectionHeadingProps) {

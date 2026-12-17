@@ -21,7 +21,7 @@ import { ProfileLearningSection } from '@/components/profile/ProfileLearningSect
 import { ProfileAccountSection } from '@/components/profile/ProfileAccountSection';
 import { MistakesSection } from '@/components/profile/MistakesSection';
 import { DeleteAccountSheet } from '@/components/profile/DeleteAccountSheet';
-import { SectionHeading } from '@/components/profile/SectionHeading';
+import { SectionHeading } from '@/components/ui/SectionHeading';
 
 type SaveStatus = 'idle' | 'saving' | 'saved' | 'error';
 
