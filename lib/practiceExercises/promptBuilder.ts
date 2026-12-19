@@ -47,6 +47,18 @@ When the pool allows, prefer at least one exercise that drills these recent weak
 ${lines.join('\n')}`;
 }
 
+/** Formation lessons: the exercises drill building the form the learner just saw. */
+function formationLines(bridge: GrammarBridgeResult): string[] {
+  const f = bridge.formation;
+  if (!f) return [];
+  return [
+    `This lesson taught how to BUILD the ${f.tenseLabel}. Recipe: ${f.recipe.steps.join(' / ')}`,
+    f.lookalike ? `Look-alike form to tell apart: ${f.lookalike.title} (${f.lookalike.tip})` : '',
+    f.irregulars?.length ? `Irregular stems taught: ${f.irregulars.map((i) => `${i.infinitive} → ${i.form}`).join(', ')}` : '',
+    `Most exercises must make the learner PRODUCE or PICK the right ${f.tenseLabel} form (wrong options: the look-alike form, the present stem, a missing ending), inside real sentences.`,
+  ];
+}
+
 export function buildGrammarBridgeExerciseBlock(bridge: GrammarBridgeResult | null | undefined): string {
   if (!bridge) return '';
 
@@ -63,6 +75,7 @@ export function buildGrammarBridgeExerciseBlock(bridge: GrammarBridgeResult | nu
       ? `Brazilian trap — WRONG: "${trap.wrong}" | CORRECT: "${trap.right}" | Why: ${trap.explanation}`
       : '',
     'For grammar-trap (exercise #1 when tag is GRAM): the incorrect options MUST echo the brazilianTrap wrong pattern above. The correct option MUST match the trap.right pattern or equivalent correct usage.',
+    ...formationLines(bridge),
   ].filter(Boolean);
 
   return lines.join('\n');

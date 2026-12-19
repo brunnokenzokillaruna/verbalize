@@ -89,8 +89,11 @@ export function isUpperLevel(level?: ProficiencyLevel): boolean {
   return level === 'B1' || level === 'B2' || level === 'C1' || level === 'C2';
 }
 
-export function buildVisualAidsPromptBlock(grammarFocus: string): string {
-  const wantsTimeline = focusNeedsTimeline(grammarFocus);
+export function buildVisualAidsPromptBlock(
+  grammarFocus: string,
+  opts: { timeline?: boolean } = {},
+): string {
+  const wantsTimeline = (opts.timeline ?? true) && focusNeedsTimeline(grammarFocus);
   const wantsDecision = focusNeedsDecisionGuide(grammarFocus);
   if (!wantsTimeline && !wantsDecision) return '';
 
@@ -137,9 +140,12 @@ export function buildVisualAidsPromptBlock(grammarFocus: string): string {
  * The same fields inside the JSON template. Asking only in the rules block was not
  * enough: the model fills the template it is shown and skipped both aids.
  */
-export function buildVisualAidsJsonFields(grammarFocus: string): string {
+export function buildVisualAidsJsonFields(
+  grammarFocus: string,
+  opts: { timeline?: boolean } = {},
+): string {
   const fields: string[] = [];
-  if (focusNeedsTimeline(grammarFocus)) {
+  if ((opts.timeline ?? true) && focusNeedsTimeline(grammarFocus)) {
     fields.push(`  "timeline": {
     "caption": "o que a linha mostra, 1 frase PT-BR",
     "events": [
@@ -187,7 +193,11 @@ export function buildLevelDepthPromptBlock(level?: ProficiencyLevel): string {
 }
 
 /** Rules every bridge gets: register, faithful tense translation, minimal-pair trap, stronger quiz. */
-export function buildTeachingQualityPromptBlock(language: SupportedLanguage): string {
+export function buildTeachingQualityPromptBlock(
+  language: SupportedLanguage,
+  opts: { withVariety?: boolean } = {},
+): string {
+  const withVariety = opts.withVariety ?? true;
   const registerLine =
     language === 'fr'
       ? `- REGISTRO: toda frase marcada como certa (bridge.target, patterns, fórmulas, brazilianTrap.right, quiz, timeline, decisionGuide) usa o francês padrão: a negação TEM "ne" ("mon dossier ne s'ouvrait pas"). Mesmo que o diálogo use "s'ouvrait pas", corrija ao reaproveitar a frase em outros campos. Só dialogueExample fica igual ao diálogo (verbatim).`
@@ -202,8 +212,7 @@ ${registerLine}
   }
 ${language === 'fr' ? '- FALSOS COGNATOS: compromis = acordo/meio-termo (NUNCA "compromisso"); prétendre = alegar; actuellement = atualmente; éventuellement = possivelmente.\n' : ''}- PORTUGUÊS CORRETO: com "a gente", verbo e adjetivo ficam no singular ("a gente estaria tranquilo", NUNCA "tranquilos"/"presos"). Se preferir plural, use "nós" ("nós estaríamos tranquilos").
 - RADAR DE ERRO = PAR MÍNIMO: brazilianTrap.wrong e brazilianTrap.right são a MESMA frase, mudando SÓ a forma ensinada. Mesma polaridade (as duas afirmativas ou as duas negativas), mesmo vocabulário. Escolha o erro que brasileiros REALMENTE cometem neste tema (não um erro que o português já evita).
-- TESTE RÁPIDO: retentionCheck tem 3 opções (no máximo 4). As erradas são os erros mais prováveis do brasileiro. A certa NÃO pode ser a única com uma palavra a mais que entrega a resposta (ex: só ela ter "déjà"). Se o tema tem 2+ formas, a pergunta exige escolher entre elas.
-- VARIEDADE: patterns, fórmulas e additionalExamples usam frases DIFERENTES entre si. A frase do diálogo aparece só em dialogueExample (e no máximo mais um campo). Preencha additionalExamples com 2 frases de outro contexto.`;
+- TESTE RÁPIDO: retentionCheck tem 3 opções (no máximo 4). As erradas são os erros mais prováveis do brasileiro. A certa NÃO pode ser a única com uma palavra a mais que entrega a resposta (ex: só ela ter "déjà"). Se o tema tem 2+ formas, a pergunta exige escolher entre elas.${withVariety ? '\n- VARIEDADE: patterns, fórmulas e additionalExamples usam frases DIFERENTES entre si. A frase do diálogo aparece só em dialogueExample (e no máximo mais um campo). Preencha additionalExamples com 2 frases de outro contexto.' : ''}`;
 }
 
 /** Stable colour slot per grammatical form so the same form looks the same on every screen. */

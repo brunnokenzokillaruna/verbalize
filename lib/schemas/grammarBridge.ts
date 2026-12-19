@@ -5,6 +5,9 @@ import { applyPtBrLocalizationFixes } from '@/lib/grammarBridge/ptBrLocalization
 import { stripUndefinedDeep } from '@/utils/stripUndefined';
 import { limitToCompleteSentence } from '@/lib/grammarBridge/textClamp';
 import { sanitizeDecisionGuide, sanitizeTimeline } from '@/lib/grammarBridge/visualPedagogy';
+import { sanitizeFormation } from '@/lib/grammarBridge/formation';
+
+const BRIDGE_KINDS = new Set(['formation', 'usage', 'verb', 'lexical', 'social']);
 
 const wordLimit = (max: number) => z.string().transform((s) => limitToCompleteSentence(s, max));
 
@@ -88,7 +91,7 @@ export const grammarBridgeSchema = z
           logic: z.string().optional(),
         }),
       )
-      .max(3)
+      .max(5)
       .optional(),
     brazilianTrap: brazilianTrapSchema.optional(),
     usageContext: z.string().optional(),
@@ -114,6 +117,15 @@ export const grammarBridgeSchema = z
           .optional(),
         conjugationPreview: z
           .array(z.object({ pronoun: z.string(), form: z.string() }))
+          .optional(),
+        alsoVerbs: z.array(z.string()).max(4).optional(),
+        extraConjugations: z
+          .array(
+            z.object({
+              infinitive: z.string(),
+              forms: z.array(z.object({ pronoun: z.string(), form: z.string() })),
+            }),
+          )
           .optional(),
       })
       .optional(),
@@ -163,6 +175,15 @@ function normalizeTrap(
   };
 }
 
+/**
+ * The dialogue line sometimes comes wrapped in narration: « Tu dis : « Je
+ * travaillerais… » » / "Você diz: 'Eu trabalharia…'". Keep only the spoken words.
+ */
+export function stripSpeechFrame(text: string): string {
+  const m = text.match(/^\s*[^«"“'‘:]{1,30}:\s*[«"“'‘]\s*([\s\S]+?)\s*[»"”'’]\s*\.?\s*$/);
+  return m ? m[1] : text;
+}
+
 /** Validates and normalizes AI-generated grammar bridge content. */
 export function normalizeGrammarBridgeResult(
   raw: GrammarBridgeResult | null | undefined,
@@ -181,7 +202,8 @@ export function normalizeGrammarBridgeResult(
     data.brazilianTrap ||
     data.patterns ||
     data.structureFormula ||
-    data.structureFormulas;
+    data.structureFormulas ||
+    (data as { formation?: unknown }).formation;
 
   if (!hasNewFormat && data.rule) {
     return stripUndefinedDeep({
@@ -212,9 +234,12 @@ export function normalizeGrammarBridgeResult(
     structureFormulas: data.structureFormulas,
     formulaExample: data.formulaExample,
     bridge: data.bridge,
-    dialogueExample: data.dialogueExample,
+    dialogueExample: data.dialogueExample && {
+      target: stripSpeechFrame(data.dialogueExample.target),
+      portuguese: stripSpeechFrame(data.dialogueExample.portuguese),
+    },
     additionalExamples: (data.additionalExamples ?? []).slice(0, 2),
-    items: data.items?.slice(0, 3)?.map((item) =>
+    items: data.items?.slice(0, 5)?.map((item) =>
       stripUndefinedDeep({
         target: item.target,
         portuguese: item.portuguese,
@@ -228,6 +253,10 @@ export function normalizeGrammarBridgeResult(
     retentionCheck: safeRetention,
     timeline: sanitizeTimeline((data as { timeline?: unknown }).timeline),
     decisionGuide: sanitizeDecisionGuide((data as { decisionGuide?: unknown }).decisionGuide),
+    bridgeKind: BRIDGE_KINDS.has(String((data as { bridgeKind?: unknown }).bridgeKind))
+      ? (data as { bridgeKind: GrammarBridgeResult['bridgeKind'] }).bridgeKind
+      : undefined,
+    formation: sanitizeFormation((data as { formation?: unknown }).formation),
   }) as GrammarBridgeResult;
 
   normalized.bridge = sanitizeBridgeExample(normalized, language);
