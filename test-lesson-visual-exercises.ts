@@ -23,7 +23,7 @@ function targetsOf(
   return exercises.map((ex) => (ex.type === 'image-match' ? ex.data.targetWord : ''));
 }
 
-assert(LESSON_VISUAL_EXERCISE_COUNT === 3, 'lesson visual count is 3');
+assert(LESSON_VISUAL_EXERCISE_COUNT === 5, 'lesson visual count is 5');
 assert(MIN_VISUAL_REVIEW_ITEMS === 4, 'needs at least 4 imaged words');
 
 const now = Date.UTC(2026, 7, 17, 15, 0, 0);
@@ -76,10 +76,13 @@ const afterToday = buildLessonVisualExercises({
   nowMs: now,
 });
 assert(
-  targetsOf(afterToday).every((word) => word === 'pain'),
-  'skips words already reviewed today and rotates to remaining bank words',
+  targetsOf(afterToday)[0] === 'pain',
+  'rotates to bank words not yet reviewed today first',
 );
-assert(afterToday.length === 1, `only one unreviewed-today word remains (got ${afterToday.length})`);
+assert(
+  afterToday.length === 5,
+  `fills the rest with words already reviewed today (got ${afterToday.length})`,
+);
 
 const neverReviewed = buildLessonVisualExercises({
   imagePool: [

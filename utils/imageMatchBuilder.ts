@@ -280,8 +280,8 @@ export function buildImageMatchFromReviewWords(
   return { type: 'image-match', data };
 }
 
-/** How many visual (image-match) drills to append after AI lesson practice. */
-export const LESSON_VISUAL_EXERCISE_COUNT = 3;
+/** How many visual (image-match) drills to append after AI lesson practice (5 AI + 5 visual). */
+export const LESSON_VISUAL_EXERCISE_COUNT = 5;
 
 export type VocabImagePoolItem = {
   word: string;
@@ -349,7 +349,8 @@ export function mergeLessonImagesIntoPool(
  * Build up to `count` image-match exercises for lesson practice (vocab review).
  * Rotates through bank words that are not yet reviewed today. Current-lesson words
  * are kept as distractors and only used as targets if the bank cannot fill the session.
- * Needs ≥4 distinct images in the pool for distractors.
+ * Words already reviewed today are the last resort, so a second lesson on the same
+ * day still gets a full visual block. Needs ≥4 distinct images in the pool.
  */
 export function buildLessonVisualExercises(params: {
   imagePool: VocabImagePoolItem[];
@@ -368,9 +369,10 @@ export function buildLessonVisualExercises(params: {
     [...(params.excludeTargetWords ?? []), ...(params.preferWords ?? [])].map(normalizeWord),
   );
 
-  const notReviewedToday = pool.filter(
-    (item) => item.lastReviewMs == null || !isSameLocalDay(item.lastReviewMs, now),
-  );
+  const isReviewedToday = (item: VocabImagePoolItem) =>
+    item.lastReviewMs != null && isSameLocalDay(item.lastReviewMs, now);
+  const notReviewedToday = pool.filter((item) => !isReviewedToday(item));
+  const reviewedToday = pool.filter(isReviewedToday);
 
   const rankItems = (items: VocabImagePoolItem[]) =>
     items
@@ -384,11 +386,15 @@ export function buildLessonVisualExercises(params: {
   const fillers = rankItems(
     notReviewedToday.filter((item) => excludeSet.has(normalizeWord(item.word))),
   );
+  // Oldest review first, so the same words don't come back every lesson of the day.
+  const lastResort = [...reviewedToday].sort(
+    (a, b) => (a.lastReviewMs ?? 0) - (b.lastReviewMs ?? 0),
+  );
 
   const exercises: Exercise[] = [];
   const usedTargets = new Set<string>();
 
-  for (const item of [...primary, ...fillers]) {
+  for (const item of [...primary, ...fillers, ...lastResort]) {
     if (exercises.length >= count) break;
     const key = normalizeWord(item.word);
     if (usedTargets.has(key)) continue;

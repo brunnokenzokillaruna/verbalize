@@ -10,9 +10,7 @@ import { getVerbConjugation } from '@/app/actions/getVerbConjugation';
 import { logLesson, updateLessonStats, upsertVocabularyItem, saveLessonMistake, updateUser, updateVocabSrsAfterReview } from '@/services/firestore';
 import { canonicalVocabKey } from '@/lib/vocabCanonical';
 import { lookupStoredTranslation, waitForVocabTranslations } from '@/lib/vocabTranslation';
-import { sessionHasProduction } from '@/lib/practiceExercises/productionTypes';
-import { applyAdaptiveTier } from '@/lib/practiceExercises/adaptiveTier';
-import { assemblePracticeSession } from '@/utils/assemblePracticeExercises';
+import { composeLessonPracticeSession } from '@/utils/assemblePracticeExercises';
 import {
   preferRicherExerciseSet,
   resolveAiPracticeExercises,
@@ -23,7 +21,6 @@ import {
   mergeLessonImagesIntoPool,
 } from '@/utils/imageMatchBuilder';
 import { trackExercisesPrefetch } from '@/lib/practiceExercises/trackExercisesPrefetch';
-import { withoutSpeakingExercises } from '@/lib/practiceExercises/speakingExercises';
 import { collectLessonVisualReviews } from '@/utils/lessonVisualReviews';
 import { evaluateCheckpointPass } from '@/lib/curriculum/checkpointAssessment';
 import type { GrammarBridgeResult, Exercise, LessonTag } from '@/types';
@@ -168,17 +165,16 @@ export function useLessonFlow({
       const snapshot = useLessonStore.getState();
       if (!snapshot.lesson) return;
 
-      let merged = assemblePracticeSession(
+      const visualExercises = buildVisualExercises();
+      const merged = composeLessonPracticeSession({
         aiExercises,
-        [],
-        snapshot.lesson.tag,
-        snapshot.bridgeQuizPassed,
-        snapshot.lesson.level,
-      );
-
-      // Drop any AI/cache image-match — visual review is appended as a dedicated block.
-      merged = merged.filter((ex) => ex.type !== 'image-match' && ex.type !== 'shadowing');
-      merged = applyAdaptiveTier(merged, snapshot.masteredVocabulary);
+        visualExercises,
+        tag: snapshot.lesson.tag,
+        bridgeQuizPassed: snapshot.bridgeQuizPassed,
+        level: snapshot.lesson.level,
+        masteredVocabulary: snapshot.masteredVocabulary,
+        speakingDisabled: useLessonStore.getState().speakingDisabled,
+      });
 
       if (merged.length === 0) {
         console.warn(
@@ -188,20 +184,10 @@ export function useLessonFlow({
         return;
       }
 
-      const visualExercises = buildVisualExercises();
-      if (visualExercises.length > 0) {
-        merged = [...merged, ...visualExercises];
-        devLog(`[useLessonFlow] Appended ${visualExercises.length} visual vocab exercises`);
-      }
-
-      if (!sessionHasProduction(merged)) {
-        devLog('[useLessonFlow] Warning: practice session has no production exercise after assembly');
-      }
-
-      // "Não posso falar agora" during role-play carries over to practice.
-      if (useLessonStore.getState().speakingDisabled) {
-        merged = withoutSpeakingExercises(merged);
-      }
+      const visualCount = merged.filter((ex) => ex.type === 'image-match').length;
+      devLog(
+        `[useLessonFlow] Practice session: ${merged.length - visualCount} AI + ${visualCount} visual`,
+      );
 
       snapshot.setExercises(merged);
       snapshot.setPhase('practice');
