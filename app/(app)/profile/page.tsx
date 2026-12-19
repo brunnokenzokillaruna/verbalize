@@ -168,7 +168,7 @@ export default function ProfilePage() {
   const language = profile.currentTargetLanguage as SupportedLanguage;
 
   return (
-    <PassportDesk language={language} className="pb-[calc(7.5rem+env(safe-area-inset-bottom,0px))] md:pb-20 animate-fade-in">
+    <PassportDesk language={language} className="pb-[calc(7.5rem+env(safe-area-inset-bottom,0px))] md:pb-10 animate-fade-in">
       <ProfileHeader language={language} />
 
       <main className="px-2.5 sm:px-5">
@@ -180,12 +180,20 @@ export default function ProfilePage() {
           />
 
           {activeTab === 'overview' && (
-            <div className="flex flex-col gap-8">
-              <ProfileIdentityCard profile={profile} onOpenLanguageSheet={() => setShowLangSheet(true)} />
-              <MistakesSection uid={user.uid} language={language} onCountChange={setMistakeCount} />
-              <ProfileVisas profile={profile} onOpenLanguageSheet={() => setShowLangSheet(true)} />
-              <ProductionStats profile={profile} />
-              <ProfileMrz profile={profile} />
+            // Phones: one column with the secondary sections folded into rows.
+            // Wide screens: two columns, so the page fits without scrolling.
+            <div className="grid grid-cols-1 gap-6 md:gap-8 lg:grid-cols-2 lg:gap-x-8 lg:gap-y-6">
+              <div className="flex min-w-0 flex-col gap-6 md:gap-8 lg:gap-6">
+                <ProfileIdentityCard profile={profile} onOpenLanguageSheet={() => setShowLangSheet(true)} />
+                <MistakesSection uid={user.uid} language={language} onCountChange={setMistakeCount} />
+              </div>
+              <div className="flex min-w-0 flex-col gap-3 md:gap-8 lg:gap-6">
+                <ProfileVisas profile={profile} onOpenLanguageSheet={() => setShowLangSheet(true)} />
+                <ProductionStats profile={profile} />
+              </div>
+              <div className="hidden md:block lg:col-span-2">
+                <ProfileMrz profile={profile} />
+              </div>
             </div>
           )}
 

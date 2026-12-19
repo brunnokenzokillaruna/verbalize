@@ -4,7 +4,7 @@ import { useMemo, type CSSProperties } from 'react';
 import { useRouter } from 'next/navigation';
 import { ArrowLeftRight, Check, ChevronRight, Play } from 'lucide-react';
 import { PASSPORT_COVERS } from '@/components/dashboard/passportCovers';
-import { SectionHeading } from '@/components/ui/SectionHeading';
+import { CollapsibleSection } from '@/components/ui/CollapsibleSection';
 import { getEffectiveStreak } from '@/lib/stats';
 import { getLessonsForLanguage } from '@/lib/curriculum';
 import { getPassportProgress, type PassportProgress } from '@/lib/curriculum/passportThemes';
@@ -154,13 +154,16 @@ export function ProfileIdentityCard({ profile, onOpenLanguageSheet }: IdentityPr
 export function ProfileVisas({ profile, onOpenLanguageSheet }: IdentityProps) {
   const language = profile.currentTargetLanguage;
   const passports = usePassports(profile.lessonProgress);
+  const summary = passports
+    .map((p) => `${p.name} ${p.progress.level} · ${p.progress.lessonsDone}/${p.progress.lessonsTotal}`)
+    .join('  ·  ');
   return (
-    <section className="pid flex flex-col gap-3" aria-labelledby="pid-visas">
-      <SectionHeading
-        id="pid-visas"
-        title="Seus vistos"
-        description="Seu progresso fica salvo em cada idioma. Toque no outro visto para trocar."
-      />
+    <CollapsibleSection
+      className="pid"
+      title="Seus vistos"
+      description="Seu progresso fica salvo em cada idioma. Toque no outro visto para trocar."
+      summary={summary}
+    >
       <ul className="flex flex-col gap-2.5">
         {passports.map((p) => (
           <li key={p.lang}>
@@ -174,7 +177,7 @@ export function ProfileVisas({ profile, onOpenLanguageSheet }: IdentityProps) {
           </li>
         ))}
       </ul>
-    </section>
+    </CollapsibleSection>
   );
 }
 

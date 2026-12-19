@@ -10,7 +10,7 @@ import {
 import { generateRoleplayDebrief } from '@/app/actions/generateRoleplayDebrief';
 import { useAuthStore } from '@/store/authStore';
 import { PassportDesk, PassportPageHeader } from '@/components/ui/PassportDesk';
-import { SectionHeading } from '@/components/ui/SectionHeading';
+import { CollapsibleSection } from '@/components/ui/CollapsibleSection';
 import { useLiveRoleplaySession } from '@/hooks/useLiveRoleplaySession';
 import { ChatTranscript } from '@/features/roleplay-chat/components/ChatTranscript';
 import { CustomScenarioSetup } from '@/features/roleplay-chat/components/CustomScenarioSetup';
@@ -53,6 +53,10 @@ const CORRECTION_OPTIONS = [
   { value: 'fluency' as CorrectionMode, labelPt: 'Fluência' },
   { value: 'study' as CorrectionMode, labelPt: 'Estudo' },
 ];
+
+function labelFor<T extends string>(options: { value: T; labelPt: string }[], value: T): string {
+  return options.find((o) => o.value === value)?.labelPt ?? '';
+}
 
 const INTENSITY_OPTIONS = [
   { value: 'gentle' as RoleplayIntensity, labelPt: 'Tranquilo' },
@@ -245,6 +249,8 @@ export function RoleplayChatPage() {
   // session controls above it.
   const mobileNavClearance =
     'pb-[calc(6rem+env(safe-area-inset-bottom,0px))] md:pb-8';
+  /** The scene picker gets two columns on wide screens; the chat keeps one. */
+  const wideSetup = showSetup && setupMode === 'presets';
   const stickyAboveNav =
     'bottom-[calc(4.625rem+env(safe-area-inset-bottom,0px))] md:bottom-0';
 
@@ -253,17 +259,21 @@ export function RoleplayChatPage() {
       <PassportPageHeader
         Icon={Headphones}
         language={language}
-        widthClass="max-w-2xl"
+        widthClass={wideSetup ? 'max-w-2xl lg:max-w-5xl' : 'max-w-2xl'}
         title="Conversar"
         subtitle="Escolha uma cena e converse por voz com um personagem. As correções aparecem na tela."
       />
-    <div className="mx-auto w-full max-w-2xl px-2.5 sm:px-5">
+    <div className={`mx-auto w-full max-w-2xl px-2.5 sm:px-5 ${wideSetup ? 'lg:max-w-5xl' : ''}`}>
     <div className="vz-sheet">
     <div className="vz-sheet-paper flex min-h-[60dvh] flex-col">
 
       {showSetup ? (
         <>
-          <div className="flex flex-1 flex-col gap-8 px-4 py-5 pb-6 sm:px-6 sm:py-6">
+          <div
+            className={`flex flex-1 flex-col gap-6 px-4 py-5 pb-6 sm:gap-8 sm:px-6 sm:py-6 ${
+              wideSetup ? 'lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:items-start lg:gap-x-8 lg:gap-y-6' : ''
+            }`}
+          >
             {setupMode === 'custom' ? (
               <CustomScenarioSetup
                 level={level}
@@ -302,35 +312,39 @@ export function RoleplayChatPage() {
                   />
                 </section>
 
-                {scenario && <ScenarioBrief scenario={scenario} />}
+                {/* Wide screens: the mission and settings sit beside the scenes. */}
+                <div className="flex flex-col gap-6 sm:gap-8 lg:gap-6">
+                  {scenario && <ScenarioBrief scenario={scenario} />}
 
-                <section aria-labelledby="practice-heading" className="flex flex-col gap-4">
-                  <SectionHeading
-                    id="practice-heading"
+                  {/* Phones: folded into one row that shows the current choices. */}
+                  <CollapsibleSection
                     title="Como você quer praticar"
                     description="Dá para mudar a cada conversa."
-                  />
-                  <SegmentedControl
-                    label="Correções"
-                    hint={CORRECTION_HINT[correctionMode]}
-                    options={CORRECTION_OPTIONS}
-                    value={correctionMode}
-                    onChange={setCorrectionMode}
-                  />
-                  <SegmentedControl
-                    label="Ritmo do personagem"
-                    hint={INTENSITY_HINT[intensity]}
-                    options={INTENSITY_OPTIONS}
-                    value={intensity}
-                    onChange={setIntensity}
-                  />
-                </section>
+                    summary={`Correções: ${labelFor(CORRECTION_OPTIONS, correctionMode)} · Ritmo: ${labelFor(INTENSITY_OPTIONS, intensity)}`}
+                    gapClassName="gap-4"
+                  >
+                    <SegmentedControl
+                      label="Correções"
+                      hint={CORRECTION_HINT[correctionMode]}
+                      options={CORRECTION_OPTIONS}
+                      value={correctionMode}
+                      onChange={setCorrectionMode}
+                    />
+                    <SegmentedControl
+                      label="Ritmo do personagem"
+                      hint={INTENSITY_HINT[intensity]}
+                      options={INTENSITY_OPTIONS}
+                      value={intensity}
+                      onChange={setIntensity}
+                    />
+                  </CollapsibleSection>
+                </div>
               </>
             )}
 
             {error && (
               <p
-                className="rounded-xl px-4 py-3 text-sm"
+                className="rounded-xl px-4 py-3 text-sm lg:col-span-2"
                 style={{
                   backgroundColor: 'var(--color-error-bg)',
                   color: 'var(--color-error)',

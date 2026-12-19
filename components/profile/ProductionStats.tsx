@@ -4,7 +4,7 @@ import {
   getCumulativeProductionBreakdown,
   getWeeklyProductionBreakdown,
 } from '@/lib/productionStatsHelpers';
-import { SectionHeading } from '@/components/ui/SectionHeading';
+import { CollapsibleSection } from '@/components/ui/CollapsibleSection';
 import type { UserDocument } from '@/types';
 
 type Row = {
@@ -58,17 +58,23 @@ export function ProductionStats({ profile }: { profile: UserDocument }) {
 
   const hasAny = rows.some((r) => r.attempts > 0);
 
+  const totalAccepted = rows.reduce((sum, r) => sum + r.accepted, 0);
+  const totalAttempts = rows.reduce((sum, r) => sum + r.attempts, 0);
+  const summary =
+    totalAttempts === 0
+      ? 'Nenhuma frase ainda'
+      : `${totalAccepted} de ${totalAttempts} frases aceitas${week.total > 0 ? ` · ${week.total} esta semana` : ''}`;
+
   return (
-    <section className="flex flex-col gap-3" aria-labelledby="production-heading">
-      <SectionHeading
-        id="production-heading"
-        title="Sua produção"
-        description={
-          week.total > 0
-            ? `Frases aceitas quando você fala ou escreve nas lições. Esta semana: ${week.total}.`
-            : 'Frases aceitas quando você fala ou escreve nas lições.'
-        }
-      />
+    <CollapsibleSection
+      title="Sua produção"
+      description={
+        week.total > 0
+          ? `Frases aceitas quando você fala ou escreve nas lições. Esta semana: ${week.total}.`
+          : 'Frases aceitas quando você fala ou escreve nas lições.'
+      }
+      summary={summary}
+    >
       <div className="rounded-2xl border border-border bg-surface p-4 sm:p-5">
       {!hasAny ? (
         <p className="text-sm text-text-secondary">
@@ -119,6 +125,6 @@ export function ProductionStats({ profile }: { profile: UserDocument }) {
         </ul>
       )}
       </div>
-    </section>
+    </CollapsibleSection>
   );
 }

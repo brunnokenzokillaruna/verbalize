@@ -77,7 +77,7 @@ export function PassportPageHeader({
   widthClass = 'max-w-lg md:max-w-2xl lg:max-w-4xl',
 }: PassportPageHeaderProps) {
   return (
-    <header className={`vz-page-head mx-auto w-full ${widthClass} px-4 sm:px-5 pt-6 pb-4 md:pt-9 md:pb-6`}>
+    <header className={`vz-page-head mx-auto w-full ${widthClass} px-4 sm:px-5 pt-4 pb-3 sm:pt-6 sm:pb-4 md:pt-9 md:pb-6`}>
       <div className="flex items-center gap-3.5 sm:gap-4">
         <span className="vz-head-emblem grid shrink-0 place-items-center rounded-full" aria-hidden="true">
           <Icon size={22} strokeWidth={2} />
@@ -92,11 +92,14 @@ export function PassportPageHeader({
           <h1 className="mt-1 font-display text-[26px] sm:text-[30px] font-bold leading-[1.05] tracking-tight text-text-primary">
             {title}
           </h1>
-          {subtitle && <p className="mt-1.5 text-[13px] sm:text-sm leading-snug text-text-secondary">{subtitle}</p>}
+          {/* Phones skip the subtitle so the page content starts higher. */}
+          {subtitle && (
+            <p className="mt-1.5 hidden sm:block text-sm leading-snug text-text-secondary">{subtitle}</p>
+          )}
         </div>
         {aside && <div className="shrink-0">{aside}</div>}
       </div>
-      <div className="vz-head-rule mt-4 md:mt-5" aria-hidden="true">
+      <div className="vz-head-rule mt-3 sm:mt-4 md:mt-5" aria-hidden="true">
         <span />
       </div>
     </header>
