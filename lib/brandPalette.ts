@@ -9,6 +9,10 @@ export const BRAND_PALETTE = {
   verde900: '#0a3d1e',
   azul950: '#030e2b',
   amarelo400: '#ffdf00',
+  amarelo500: '#f2c500',
+  verde500: '#009c3b',
+  azul500: '#1a47a8',
+  papel50: '#fdfcf5',
   branco: '#ffffff',
 } as const;
 
