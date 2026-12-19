@@ -299,8 +299,8 @@ export async function synthesizeSpeechWithVoice(
 
 /**
  * Synthesizes each dialogue line with voices matched to speaker gender
- * (Sophie → female, Lucas → male). Same-gender pairs still get two distinct
- * timbres from that gender pool. Returns base64 MP3 strings in line order.
+ * (Sophie → female, Lucas → male), always one female and one male voice.
+ * Returns base64 MP3 strings in line order.
  */
 async function synthesizeDialogueResult(
   lines: string[],

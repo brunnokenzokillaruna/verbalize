@@ -11,6 +11,7 @@ import {
 import type { DialogueSpeakerVoice } from '@/lib/dialogueVoiceAvatars';
 import type { CharacterAlignment } from '@/lib/dialogueNarration';
 import { buildAudioCacheId } from '@/lib/audioCache';
+import { pickDialogueVoice } from '@/lib/dialogueVoicePick';
 import { getCachedAudio, saveAudioCache } from '@/services/firestore';
 
 /* ------------------------------------------------------------------ */
@@ -34,8 +35,11 @@ const LEARNER_VOICE_SETTINGS = {
 } as const;
 
 /* ── Voice configuration ─────────────────────────────────────────────
-   One female + one male voice per language. Assigned by speaker name
-   gender (Sophie → female), not by line index.                        */
+   Every dialogue gets one female + one male voice (see
+   resolveSpeakerGenders). Which ones is picked per dialogue from these
+   pools, so lessons don't all sound alike. eleven_v3 is multilingual, so
+   each voice works in both languages. Only voices with an avatar in
+   public/images/dialogue-voices are listed.                           */
 
 interface ElevenLabsVoice {
   id: string;
@@ -48,15 +52,21 @@ export type ElevenLabsDialogueResult = {
   speakerVoices: DialogueSpeakerVoice[];
 };
 
-const VOICE_PAIRS: Record<SupportedLanguage, { female: ElevenLabsVoice; male: ElevenLabsVoice }> = {
-  fr: {
-    female: { id: 'Xb7hH8MSUJpSbSDYk0k2', name: 'Alice' },    // verified free tier (Clear, Engaging)
-    male:   { id: 'IKne3meq5aSn9XLyUdCD', name: 'Charlie' },  // verified free tier (Deep, Confident)
-  },
-  en: {
-    female: { id: 'EXAVITQu4vr4xnSDxMaL', name: 'Sarah' },    // verified free tier (Mature, Reassuring)
-    male:   { id: 'JBFqnCBsd6RMkjVDRZzb', name: 'George' },   // verified free tier (Warm, Storyteller)
-  },
+const VOICE_POOL: Record<SpeakerGender, readonly ElevenLabsVoice[]> = {
+  female: [
+    { id: 'Xb7hH8MSUJpSbSDYk0k2', name: 'Alice' },  // verified free tier (Clear, Engaging)
+    { id: 'EXAVITQu4vr4xnSDxMaL', name: 'Sarah' },  // verified free tier (Mature, Reassuring)
+  ],
+  male: [
+    { id: 'IKne3meq5aSn9XLyUdCD', name: 'Charlie' }, // verified free tier (Deep, Confident)
+    { id: 'JBFqnCBsd6RMkjVDRZzb', name: 'George' },  // verified free tier (Warm, Storyteller)
+  ],
+};
+
+/** Default voice for single phrases (unchanged per language). */
+const SINGLE_SPEAKER_VOICE: Record<SupportedLanguage, ElevenLabsVoice> = {
+  fr: VOICE_POOL.male[0]!, // Charlie
+  en: VOICE_POOL.male[1]!, // George
 };
 
 const LANG_CODES: Record<SupportedLanguage, string> = {
@@ -249,11 +259,8 @@ async function callElevenLabsWithTimestamps(
   }
 }
 
-function voiceForGender(
-  pair: { female: ElevenLabsVoice; male: ElevenLabsVoice },
-  gender: SpeakerGender,
-): ElevenLabsVoice {
-  return gender === 'female' ? pair.female : pair.male;
+function voiceForGender(gender: SpeakerGender, dialogueSeed: string): ElevenLabsVoice {
+  return pickDialogueVoice(VOICE_POOL[gender], dialogueSeed, `elevenlabs:${gender}`);
 }
 
 /* ── Public API ──────────────────────────────────────────────────────*/
@@ -276,8 +283,8 @@ async function synthesizeDialogueElevenLabsResult(
     return { chunks: [], alignments: [], speakerVoices: [] };
   }
 
-  const pair = VOICE_PAIRS[language];
   const nonEmpty = lines.filter((l) => l.trim().length > 0);
+  const dialogueSeed = nonEmpty.join('\n');
   const speakers = listSpeakersInOrder(nonEmpty);
   const genders = resolveSpeakerGenders(nonEmpty);
   const voiceBySpeaker = new Map<string, string>();
@@ -292,7 +299,7 @@ async function synthesizeDialogueElevenLabsResult(
     const line = nonEmpty[i]!;
     const speaker = speakerKeyForLine(line, i, speakers);
     const gender = genders.get(speaker) ?? (i % 2 === 0 ? 'female' : 'male');
-    const voice = voiceForGender(pair, gender);
+    const voice = voiceForGender(gender, dialogueSeed);
     voiceBySpeaker.set(speaker, voice.name);
     let audio = await callElevenLabsWithTimestamps(
       stripSpeakerPrefix(line),
@@ -359,7 +366,7 @@ export async function synthesizeSpeechElevenLabs(
   const apiKey = process.env.ELEVENLABS_API_KEY;
   if (!apiKey) return null;
 
-  const voice = VOICE_PAIRS[language].male; // default single-speaker voice
+  const voice = SINGLE_SPEAKER_VOICE[language];
   return callElevenLabs(text, voice.id, language, apiKey);
 }
 

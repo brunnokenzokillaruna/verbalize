@@ -46,6 +46,7 @@ const MALE_NAMES = new Set(
     'mark', 'steven', 'andrew', 'joshua', 'kenneth', 'kevin', 'brian', 'george',
     'timothy', 'ronald', 'edward', 'jason', 'jeffrey', 'jack', 'ben', 'sam',
     'alex', 'chris', 'mike', 'nick', 'oliver', 'harry', 'charlie', 'oscar',
+    'marcus',
   ].map(normalizeSpeakerKey),
 );
 
@@ -80,8 +81,16 @@ export function stripSpeakerPrefix(line: string): string {
   return line.replace(/^[^:]+:\s*/, '').trim();
 }
 
+/** Titles that carry no gender ("Dr. Hayes") are dropped before lookup. */
+const NEUTRAL_TITLE = /^(dr|prof|me)\.?\s+/;
+
 export function inferSpeakerGender(name: string): SpeakerGender | 'unknown' {
-  const key = normalizeSpeakerKey(name);
+  const key = normalizeSpeakerKey(name).replace(NEUTRAL_TITLE, '');
+
+  // "Mme Dubois", "Mr. Smith": a gendered title decides.
+  const title = key.match(/^([a-z]+)\.?\s+\S/)?.[1];
+  if (title && FEMALE_ROLES.has(title)) return 'female';
+  if (title && MALE_ROLES.has(title)) return 'male';
 
   if (!key || key === 'voce' || key === 'vous' || key === 'you') return 'unknown';
   if (key === 'a' || key === 'b' || key === 'speaker1' || key === 'speaker2') return 'unknown';
@@ -98,8 +107,13 @@ export function inferSpeakerGender(name: string): SpeakerGender | 'unknown' {
 
 /**
  * Map each distinct speaker label → female|male.
- * Unknown speakers get the opposite gender of a known co-speaker when possible,
- * otherwise fall back to first=female, second=male for variety.
+ *
+ * Lessons always pair one male and one female voice, so a two-person
+ * dialogue never sounds like a single gender. Names and roles decide who
+ * gets which voice; when both speakers read as the same gender (e.g.
+ * "Lucas" and "Julien"), the second speaker takes the other voice.
+ * Speakers with no clear gender take whichever voice is still missing. With more speakers, both
+ * genders are still guaranteed to appear.
  */
 export function resolveSpeakerGenders(lines: string[]): Map<string, SpeakerGender> {
   const order: string[] = [];
@@ -123,27 +137,38 @@ export function resolveSpeakerGenders(lines: string[]): Map<string, SpeakerGende
     for (const name of order) inferred.set(name, 'unknown');
   }
 
-  const known = [...inferred.values()].filter((g): g is SpeakerGender => g !== 'unknown');
   const result = new Map<string, SpeakerGender>();
+  const opposite = (g: SpeakerGender): SpeakerGender => (g === 'female' ? 'male' : 'female');
 
+  // Known speakers first, so unknown ones can take the missing gender.
+  for (const name of order) {
+    const gender = inferred.get(name);
+    if (gender && gender !== 'unknown') result.set(name, gender);
+  }
   for (let i = 0; i < order.length; i++) {
     const name = order[i]!;
-    const gender = inferred.get(name) ?? 'unknown';
-    if (gender !== 'unknown') {
-      result.set(name, gender);
-      continue;
-    }
-
-    const opposite: SpeakerGender | null =
-      known.includes('female') && !known.includes('male')
+    if (result.has(name)) continue;
+    const assigned = [...result.values()];
+    const hasFemale = assigned.includes('female');
+    const hasMale = assigned.includes('male');
+    const gender: SpeakerGender =
+      hasFemale && !hasMale
         ? 'male'
-        : known.includes('male') && !known.includes('female')
+        : hasMale && !hasFemale
           ? 'female'
-          : null;
+          : i % 2 === 0
+            ? 'female'
+            : 'male';
+    result.set(name, gender);
+  }
 
-    const assigned: SpeakerGender = opposite ?? (i % 2 === 0 ? 'female' : 'male');
-    result.set(name, assigned);
-    known.push(assigned);
+  // Guarantee one male + one female voice.
+  if (order.length >= 2) {
+    const genders = order.map((name) => result.get(name)!);
+    if (genders.every((g) => g === genders[0])) {
+      const flip = order[1]!;
+      result.set(flip, opposite(result.get(flip)!));
+    }
   }
 
   return result;

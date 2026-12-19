@@ -76,6 +76,15 @@ export const GEMINI_TTS_VOICES: Record<SpeakerGender, readonly GeminiTtsVoiceNam
   ],
 };
 
+/**
+ * Voices used for lesson dialogues: the ones with an avatar in
+ * public/images/dialogue-voices, so the speaker's picture always shows.
+ */
+export const DIALOGUE_GEMINI_VOICES: Record<SpeakerGender, readonly GeminiTtsVoiceName[]> = {
+  female: ['Aoede', 'Kore', 'Leda', 'Zephyr'],
+  male: ['Puck', 'Charon', 'Fenrir', 'Orus'],
+};
+
 export function pickGeminiTtsVoice(
   gender: SpeakerGender,
   used: Set<string>,

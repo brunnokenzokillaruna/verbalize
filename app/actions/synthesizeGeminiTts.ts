@@ -14,9 +14,11 @@ import {
   parseSpeakerName,
   resolveSpeakerGenders,
   stripSpeakerPrefix,
+  type SpeakerGender,
 } from '@/lib/speakerGender';
 import { prepareLearnerLineAudio } from '@/lib/geminiTtsAudioTags';
-import { pickGeminiTtsVoice } from '@/lib/geminiTtsVoices';
+import { DIALOGUE_GEMINI_VOICES } from '@/lib/geminiTtsVoices';
+import { pickDialogueVoice } from '@/lib/dialogueVoicePick';
 import type { DialogueSpeakerVoice } from '@/lib/dialogueVoiceAvatars';
 import type { SupportedLanguage } from '@/types';
 import { buildAudioCacheId } from '@/lib/audioCache';
@@ -60,8 +62,8 @@ type TurnContent = {
 const dialogueCache = new Map<string, GeminiDialogueResult>();
 
 function cacheKey(lines: string[], language: SupportedLanguage): string {
-  // v6: natural pace (no “slightly slower”) in LEARNER_BASE_STYLE.
-  return `v6:${language}:${lines.map((l) => l.trim().toLowerCase()).join('|')}`;
+  // v7: always one female + one male voice, picked per dialogue.
+  return `v7:${language}:${lines.map((l) => l.trim().toLowerCase()).join('|')}`;
 }
 
 /** Gemini multi-speaker TTS supports at most 2 distinct speakers. */
@@ -85,11 +87,16 @@ function buildMultiSpeakerRequest(lines: string[]): {
   const speakerA = uniqueSpeakers[0] ?? 'Speaker1';
   const speakerB = uniqueSpeakers[1] ?? 'Speaker2';
 
-  const usedVoices = new Set<string>();
-  const speakers = [speakerA, speakerB].map((speaker) => {
-    const gender = genders.get(speaker) ?? (speaker === speakerA ? 'female' : 'male');
-    return { speaker, voice: pickGeminiTtsVoice(gender, usedVoices) };
-  });
+  const dialogueSeed = nonEmpty.join('\n');
+  const genderA: SpeakerGender = genders.get(speakerA) ?? 'female';
+  const genderB: SpeakerGender = genderA === 'female' ? 'male' : 'female';
+  const speakers = [
+    { speaker: speakerA, gender: genderA },
+    { speaker: speakerB, gender: genderB },
+  ].map(({ speaker, gender }) => ({
+    speaker,
+    voice: pickDialogueVoice(DIALOGUE_GEMINI_VOICES[gender], dialogueSeed, `gemini:${gender}`),
+  }));
 
   const content: TurnContent[] = nonEmpty.map((line, i) => {
     const name = parseSpeakerName(line);
