@@ -161,7 +161,7 @@ async function main() {
     );
     const chosen = preferRicherExerciseSet(raw, null) ?? [];
     let merged = assemblePracticeSession(chosen as never, [], lesson.tag, true, lesson.level);
-    merged = merged.filter((e: { type: string }) => e.type !== 'image-match' && e.type !== 'shadowing');
+    merged = merged.filter((e: { type: string }) => e.type !== 'image-match' && e.type !== 'shadowing' && e.type !== 'logic-connectors');
     exercises = applyAdaptiveTier(merged, mastered) as unknown[];
   }
 

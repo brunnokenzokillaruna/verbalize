@@ -74,9 +74,17 @@ export function MinimalPairExercise({
             className="text-sm font-medium leading-relaxed"
             style={{ color: 'var(--color-text-primary)' }}
           >
-            Ouça os dois sons e escolha qual completa a frase.
+            Ouça a frase e toque na palavra que você ouviu.
           </p>
         </div>
+      </div>
+
+      {/* The sentence is heard, never read, until the answer is in. */}
+      <div className="flex flex-col items-center gap-2 py-2">
+        <AudioPlayerButton text={data.sentenceContext} language={language} size="lg" />
+        <span className="text-xs font-bold uppercase tracking-widest text-[var(--color-text-muted)]">
+          Ouvir a frase
+        </span>
       </div>
 
       <div className="grid grid-cols-2 gap-4">
@@ -116,12 +124,11 @@ export function MinimalPairExercise({
                 cursor: answered ? 'default' : 'pointer',
               }}
             >
-              <AudioPlayerButton text={word} language={language} size="md" />
               <span
                 className="text-xl font-black tracking-tight"
                 style={{ color: textColor }}
               >
-                {answered ? word : `Som ${choice === 'A' ? '1' : '2'}`}
+                {word}
               </span>
             </button>
           );
@@ -153,6 +160,17 @@ export function MinimalPairExercise({
               </p>
             </div>
           )}
+          <div className="grid grid-cols-2 gap-3">
+            {[data.wordA, data.wordB].map((word) => (
+              <div
+                key={word}
+                className="flex items-center justify-center gap-2 rounded-xl p-3 bg-[var(--color-surface)] border border-[var(--color-border)]"
+              >
+                <AudioPlayerButton text={word} language={language} size="sm" />
+                <span className="text-sm font-bold text-[var(--color-text-primary)]">{word}</span>
+              </div>
+            ))}
+          </div>
           <div className="rounded-xl p-4 bg-[var(--color-surface)] border border-[var(--color-border)]">
             <p className="font-display text-lg leading-relaxed text-[var(--color-text-primary)]">
               {data.sentenceContext}

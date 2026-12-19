@@ -5,6 +5,7 @@ import { devLog } from '@/lib/devLog';
 import { pinTagExclusiveFirst } from '@/utils/exerciseVariety';
 import { applyAdaptiveTier } from '@/lib/practiceExercises/adaptiveTier';
 import { withoutSpeakingExercises } from '@/lib/practiceExercises/speakingExercises';
+import { stripRetiredExercises } from '@/lib/practiceExercises/sessionBalance';
 
 export function skipGrammarTrapIfQuizPassed(
   exercises: Exercise[],
@@ -70,8 +71,8 @@ export function assemblePracticeSession(
 
 /**
  * The lesson practice session: the AI block (target 5) followed by the visual
- * vocabulary block (target 5). Image-match and shadowing from the AI side are
- * dropped, since visual review is its own block and shadowing is retired.
+ * vocabulary block (target 5). Image-match and retired types from the AI side
+ * are dropped, since visual review is its own block.
  */
 export function composeLessonPracticeSession(params: {
   aiExercises: Exercise[];
@@ -89,7 +90,7 @@ export function composeLessonPracticeSession(params: {
     params.bridgeQuizPassed,
     params.level,
   );
-  aiBlock = aiBlock.filter((ex) => ex.type !== 'image-match' && ex.type !== 'shadowing');
+  aiBlock = stripRetiredExercises(aiBlock).filter((ex) => ex.type !== 'image-match');
   aiBlock = applyAdaptiveTier(aiBlock, params.masteredVocabulary);
   if (aiBlock.length === 0) return [];
 

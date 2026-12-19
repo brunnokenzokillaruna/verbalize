@@ -114,8 +114,6 @@ export function getLocalElaborationHint(
       );
     case 'error-correction':
       return exercise.data.explanation;
-    case 'logic-connectors':
-      return `O conector «${exercise.data.correctConnector}» liga as duas partes: ${exercise.data.translation}`;
     case 'listen-and-select':
       return exercise.data.translation;
     case 'word-bank-translation':
@@ -135,8 +133,6 @@ export function getLocalElaborationHint(
       return null;
     case 'speak-repeat':
       return exercise.data.translation;
-    case 'shadowing':
-      return exercise.data.tip ?? exercise.data.translation;
     case 'translation-with-constraint':
       return exercise.data.constraint_explanation ?? `Use «${exercise.data.required_chunk}» na tradução.`;
     case 'voicemail-dictation':

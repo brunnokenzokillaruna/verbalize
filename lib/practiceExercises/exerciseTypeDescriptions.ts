@@ -60,9 +60,8 @@ export function buildTypeDescriptions(langLabel: string): Record<ExerciseTypeId,
    - Short ORIGINAL sentence. "text" (${langLabel}), "translation" (PT-BR).`,
     'speak-repeat': `type "speak-repeat":
    - Short ORIGINAL sentence. "text" (${langLabel}), "translation" (PT-BR).`,
-    shadowing: `type "shadowing": DO NOT GENERATE. This type is retired.`,
     'sentence-builder': `type "sentence-builder":
-   - Short ORIGINAL sentence (3-8 words).
+   - Short ORIGINAL sentence (3-8 words). The learner HEARS the sentence (TTS of correctOrder) and rebuilds it from tiles; the PT-BR translation is hidden unless they ask for it.
    - "correctOrder" (array of words in the correct order).
    - "words" MUST contain every correctOrder word PLUS 1 or 2 extra plausible words that do NOT belong.
    - "translation" (PT-BR).
@@ -85,10 +84,6 @@ export function buildTypeDescriptions(langLabel: string): Record<ExerciseTypeId,
    - "wrongWords" are exactly those wrong words, each appearing once.
    - "corrections": one entry per wrong word, { "wrong", "correct", "options": [correct + 2 same-category distractors] }.
    - "translations" (PT-BR) is shown only after the answer. Do not put the answer in the Portuguese gloss.`,
-    'logic-connectors': `type "logic-connectors":
-    - "partA" (first half), "partB" (second half).
-    - "options" (3 connectors like 'but', 'because', 'so').
-    - "correctConnector", "translation" (PT-BR).`,
     'grammar-trap': `type "grammar-trap":
    - This exercise tests whether the student can identify the CORRECT sentence among traps.
    - "scenario" (PT-BR, 1-2 sentences): brief context about the Brazilian interference being tested.
@@ -102,7 +97,7 @@ export function buildTypeDescriptions(langLabel: string): Record<ExerciseTypeId,
    - "explanation" (PT-BR): clear explanation of WHY the correct answer is right and why the traps are wrong. NEVER use "primeira opção", "segunda opção", etc. — quote key phrases from each sentence, because options are shuffled on screen.
    - "trapRule" (PT-BR, 1 sentence): the core Brazilian error pattern.`,
     'minimal-pair': `type "minimal-pair":
-   - This exercise trains auditory discrimination between similar-sounding words.
+   - This exercise trains auditory discrimination between similar-sounding words. The learner HEARS "sentenceContext" (not shown on screen) and picks which of the two words was said.
    - "wordA" (target language): first word of the pair (e.g. "poisson").
    - "wordB" (target language): second word, minimal pair (e.g. "poison"). Must differ by only 1-2 sounds.
    - "correctWord": which word fits the sentence context (must equal wordA or wordB).

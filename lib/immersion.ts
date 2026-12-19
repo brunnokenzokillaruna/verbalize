@@ -30,10 +30,6 @@ export const EXERCISE_INSTRUCTIONS_TARGET: Partial<Record<string, Record<Support
     fr: 'Écoutez les deux sons et prononcez le bon mot.',
     en: 'Listen to both sounds and say the correct word.',
   },
-  shadowing: {
-    fr: 'Écoutez et répétez en même temps que l\'audio.',
-    en: 'Listen and speak along with the audio.',
-  },
   'translation-with-constraint': {
     fr: 'Traduisez en incluant l\'expression obligatoire.',
     en: 'Translate including the required expression.',

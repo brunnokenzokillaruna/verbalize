@@ -17,7 +17,6 @@ export function extractExplicitProductionWords(exercise: Exercise): string[] {
     case 'minimal-pair-production':
       return [exercise.data.correctWord];
     case 'speak-repeat':
-    case 'shadowing':
       return tokenizePhrase(exercise.data.text);
     case 'word-bank-translation':
       return exercise.data.correctOrder;

@@ -262,7 +262,6 @@ export type ExerciseType =
   | 'social-roleplay'
   | 'scrambled-conversation'
   | 'interactive-subtitles'
-  | 'logic-connectors'
   | 'grammar-trap'
   | 'minimal-pair'
   | 'minimal-pair-production'
@@ -272,7 +271,6 @@ export type ExerciseType =
   | 'micro-message'
   | 'paraphrase'
   | 'fill-gap-production'
-  | 'shadowing'
   | 'translation-with-constraint'
   | 'voicemail-dictation'
   | 'inference-tone'
@@ -612,14 +610,6 @@ export interface InteractiveSubtitlesData {
   }>;
 }
 
-export interface LogicConnectorsData {
-  partA: string;           // First part of the sentence
-  partB: string;           // Second part
-  options: string[];       // Connector options (but, because, so...)
-  correctConnector: string;
-  translation: string;
-}
-
 export interface GrammarTrapData {
   scenario: string;        // PT-BR: brief context about the trap being tested
   question: string;        // PT-BR: question shown to the student
@@ -720,13 +710,6 @@ export interface TranslationWithConstraintData {
   target_translation: string;
   acceptable_variants: string[];
   constraint_explanation?: string;
-}
-
-/** Phase 5 P2 — speak along with continuous audio (shadowing). */
-export interface ShadowingData {
-  text: string;
-  translation: string;
-  tip?: string;
 }
 
 export interface ConjugationSpeedData {
@@ -857,7 +840,6 @@ export type Exercise =
   | { type: 'social-roleplay';        data: SocialRoleplayData }
   | { type: 'scrambled-conversation'; data: ScrambledConversationData }
   | { type: 'interactive-subtitles';  data: InteractiveSubtitlesData }
-  | { type: 'logic-connectors';       data: LogicConnectorsData }
   | { type: 'grammar-trap';           data: GrammarTrapData }
   | { type: 'minimal-pair';           data: MinimalPairData }
   | { type: 'minimal-pair-production'; data: MinimalPairData }
@@ -867,7 +849,6 @@ export type Exercise =
   | { type: 'micro-message';          data: MicroMessageData }
   | { type: 'paraphrase';             data: ParaphraseData }
   | { type: 'fill-gap-production';    data: FillGapProductionData }
-  | { type: 'shadowing';              data: ShadowingData }
   | { type: 'translation-with-constraint'; data: TranslationWithConstraintData }
   | { type: 'voicemail-dictation';       data: VoicemailDictationData }
   | { type: 'inference-tone';            data: InferenceToneData }

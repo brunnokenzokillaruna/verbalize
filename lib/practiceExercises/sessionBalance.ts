@@ -1,8 +1,15 @@
 import type { Exercise } from '@/types';
 
-/** Types we no longer generate. Cached sessions drop them on the way in. */
-export function stripRetiredExercises(exercises: Exercise[]): Exercise[] {
-  return exercises.filter((exercise) => exercise.type !== 'shadowing');
+/** Types we no longer generate. Old cached sessions may still hold them. */
+export const RETIRED_EXERCISE_TYPES: readonly string[] = ['shadowing', 'logic-connectors'];
+
+export function isRetiredExerciseType(type: string): boolean {
+  return RETIRED_EXERCISE_TYPES.includes(type);
+}
+
+/** Cached sessions drop retired types on the way in. */
+export function stripRetiredExercises<T extends { type: string }>(exercises: T[]): T[] {
+  return exercises.filter((exercise) => !isRetiredExerciseType(exercise.type));
 }
 
 /**

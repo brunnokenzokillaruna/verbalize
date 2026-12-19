@@ -255,7 +255,6 @@ SESSION SHAPE (mandatory, 5 exercises):
 - 2 recognition items (choice, trap, or word bank)
 - 1 listening item where the answer is NOT written on screen before the learner hears it (listening-comprehension, listen-and-select, or audio-dictation)
 - 2 production items when the pool allows: one spoken (listen-and-respond, or speak-repeat only if listen-and-respond is unavailable) and one written (reverse-translation, micro-message, fill-gap-production, or word-bank-translation)
-- NEVER use type "shadowing"
 - Do NOT pair exercises that test the same skill: listen-and-respond with speak-repeat; grammar-trap with bridge-choice; fill-gap-production with context-choice; audio-dictation with listen-and-select.
 - Do NOT pair listen-and-respond with social-roleplay or free-roleplay UNLESS they use opposite roleSide ("visitor" vs "professional") in the same mini-story — then the pair is required.
 

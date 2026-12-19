@@ -7,7 +7,6 @@ import { ErrorCorrectionExercise } from './ErrorCorrectionExercise';
 import { SocialRoleplay } from './SocialRoleplay';
 import { ScrambledConversation } from './ScrambledConversation';
 import { InteractiveSubtitles } from './InteractiveSubtitles';
-import { LogicConnectors } from './LogicConnectors';
 import { SpeakRepeatExercise } from './SpeakRepeatExercise';
 import { GrammarTrapExercise } from './GrammarTrapExercise';
 import { MinimalPairExercise } from './MinimalPairExercise';
@@ -23,7 +22,6 @@ import { MicroMessageExercise } from './MicroMessageExercise';
 import { ParaphraseExercise } from './ParaphraseExercise';
 import { FillGapProductionExercise } from './FillGapProductionExercise';
 import { MinimalPairProductionExercise } from './MinimalPairProductionExercise';
-import { ShadowingExercise } from './ShadowingExercise';
 import { TranslationWithConstraintExercise } from './TranslationWithConstraintExercise';
 import { VoicemailDictationExercise } from './VoicemailDictationExercise';
 import { InferenceToneExercise } from './InferenceToneExercise';
@@ -192,8 +190,6 @@ export function LessonPracticeScreen({
             {...common}
           />
         );
-      case 'logic-connectors':
-        return <LogicConnectors data={currentExercise.data} {...common} />;
       case 'grammar-trap':
         return <GrammarTrapExercise data={currentExercise.data} {...common} />;
       case 'minimal-pair':
@@ -258,14 +254,6 @@ export function LessonPracticeScreen({
       case 'fill-gap-production':
         return (
           <FillGapProductionExercise
-            data={currentExercise.data}
-            language={language}
-            {...common}
-          />
-        );
-      case 'shadowing':
-        return (
-          <ShadowingExercise
             data={currentExercise.data}
             language={language}
             {...common}

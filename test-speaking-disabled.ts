@@ -15,7 +15,7 @@ function assert(condition: boolean, message: string) {
 
 const types = (list: { type: string }[]) => list.map((e) => e.type).join(',');
 
-assert(isSpeakingExerciseType('shadowing'), 'shadowing is speaking');
+assert(isSpeakingExerciseType('minimal-pair-production'), 'minimal-pair-production is speaking');
 assert(isSpeakingExerciseType('listen-and-respond'), 'listen-and-respond is speaking');
 assert(!isSpeakingExerciseType('audio-dictation'), 'dictation is not speaking');
 assert(!isSpeakingExerciseType('minimal-pair'), 'minimal-pair (listening) is not speaking');
@@ -23,7 +23,7 @@ assert(!isSpeakingExerciseType('minimal-pair'), 'minimal-pair (listening) is not
 const session = [
   { type: 'context-choice' },
   { type: 'speak-repeat' },
-  { type: 'shadowing' },
+  { type: 'minimal-pair-production' },
   { type: 'audio-dictation' },
   { type: 'prompted-monologue' },
 ];
@@ -36,7 +36,7 @@ assert(
   types(withoutSpeakingExercises(session)) === 'context-choice,audio-dictation',
   'removes all speaking items',
 );
-const allSpeaking = [{ type: 'speak-repeat' }, { type: 'shadowing' }];
+const allSpeaking = [{ type: 'speak-repeat' }, { type: 'minimal-pair-production' }];
 assert(withoutSpeakingExercises(allSpeaking) === allSpeaking, 'never empties a block');
 
 // Store: practice

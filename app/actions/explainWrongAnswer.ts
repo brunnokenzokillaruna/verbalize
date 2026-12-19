@@ -137,16 +137,6 @@ Explique em 1-2 frases como distinguir os dois sons na fala.
 ${accessibilityRule}`;
       break;
     }
-    case 'shadowing': {
-      const { text, translation, tip } = exercise.data;
-      prompt = `Um aluno errou um exercício de shadowing em ${lang}.
-Frase: "${text}"
-Tradução: "${translation}"
-${tip ? `Dica de ritmo: "${tip}"` : ''}
-Explique em 1-2 frases como acompanhar o ritmo e a entonação nativa.
-${accessibilityRule}`;
-      break;
-    }
     case 'translation-with-constraint': {
       const { portuguese_sentence, required_chunk, target_translation, constraint_explanation } = exercise.data;
       prompt = `Um aluno errou ao traduzir com restrição em ${lang}.

@@ -1,6 +1,6 @@
 import React, { useMemo, useState, useEffect } from 'react';
 import type { ContextChoiceData } from '@/types';
-import { Languages } from 'lucide-react';
+import { RevealableTranslation } from './RevealableTranslation';
 import { sanitizeFillGapDirectional } from '@/lib/fillGapDirectionalSanitize';
 
 interface ContextChoiceExerciseProps {
@@ -68,22 +68,6 @@ export function ContextChoiceExercise({ data, onAnswer, answered, setIsExerciseR
   return (
     <div className="flex flex-col gap-6 animate-in fade-in slide-in-from-bottom-4 duration-500">
       
-      {/* 1. Elegant Translation Prompt Card */}
-      <div 
-        className="rounded-2xl p-4.5 border border-dashed border-[var(--color-border)]"
-        style={{ backgroundColor: 'var(--color-surface)' }}
-      >
-        <div className="flex items-center gap-2 mb-2.5 text-[var(--color-text-muted)]">
-          <Languages size={15} className="text-[var(--color-vocab)]" />
-          <span className="text-[10px] font-black uppercase tracking-[0.15em]">Como se diz em francês?</span>
-        </div>
-        <div className="border-l-4 border-[var(--color-vocab)] pl-3.5 py-1">
-          <p className="text-[17px] font-semibold text-[var(--color-text-primary)] leading-relaxed">
-            {data.translation}
-          </p>
-        </div>
-      </div>
-
       {/* 2. Sentence with fill-in blank */}
       <div className="px-2 py-2">
         <p
@@ -117,6 +101,9 @@ export function ContextChoiceExercise({ data, onAnswer, answered, setIsExerciseR
           {parts[1]}
         </p>
       </div>
+
+      {/* Translation only on request: the blank is solved from the French context. */}
+      <RevealableTranslation text={data.translation} answered={answered} />
 
       {/* 3. Option pills */}
       <div className="grid grid-cols-2 gap-3 mt-2">

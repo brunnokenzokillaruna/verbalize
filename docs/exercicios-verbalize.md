@@ -4,7 +4,9 @@ Documento de referência sobre **todos os formatos de exercício** implementados
 
 **Seções:** [Inventário atual](#exercícios-da-prática-de-lições-32-tipos) · [Roadmap de evolução](#roadmap-de-evolução-plano-de-implementação) (ordem de implementação das melhorias)
 
-> **Schema de lições cacheadas:** `PREGEN_SCHEMA_VERSION = 27` (dez/2026)
+> **Schema de lições cacheadas:** `PREGEN_SCHEMA_VERSION = 28` (dez/2026)
+
+> **Mudanças de dez/2026 (variedade):** `logic-connectors` e `shadowing` foram removidos (cache antigo descarta). `paraphrase` só B1+; `connected-speech` só em lições PRON. Par mínimo: o aluno ouve a frase e escolhe a palavra ouvida. Escolha contextual, ouça e escolha e monte a frase escondem a tradução PT até o aluno pedir ou responder; monte a frase virou "Ouça e monte". Exercícios de 2 opções (par mínimo, tom da fala) não têm segunda tentativa.
 
 ---
 
@@ -45,7 +47,7 @@ Checkpoint / Mistake Review
 | Tier | Quando entra | Tipos |
 |------|--------------|-------|
 | **Tier 1** | Sempre (A1+) | sentence-builder, context-choice, speak-repeat, listening-comprehension, interactive-subtitles, scrambled-conversation, word-bank-translation |
-| **Tier 2** | A1 com ≥30 palavras ou A2 com <60 palavras | + error-correction, social-roleplay, free-roleplay, micro-message, logic-connectors, bridge-choice, listen-and-select, reverse-translation, listen-and-respond, paraphrase, fill-gap-production, minimal-pair-production (A2+), shadowing (A2+), connected-speech (A2+), translation-with-constraint, inference-tone (B1+), story-continuation (B1+), spot-the-register (B1+), prompted-monologue (B1+) |
+| **Tier 2** | A1 com ≥30 palavras ou A2 com <60 palavras | + error-correction, social-roleplay, free-roleplay, micro-message, bridge-choice, listen-and-select, reverse-translation, listen-and-respond, paraphrase (B1+), fill-gap-production, minimal-pair-production (A2+), connected-speech (A2+, só PRON), translation-with-constraint, inference-tone (B1+), story-continuation (B1+), spot-the-register (B1+), prompted-monologue (B1+) |
 | **Tier 3** | A1 com ≥60 palavras ou A2+ | + audio-dictation, voicemail-dictation |
 
 **Exclusivos por tag da lição** (sempre fixados no 1º slot quando aplicável):
@@ -66,7 +68,7 @@ Checkpoint / Mistake Review
 
 ---
 
-## Exercícios da prática de lições (32 tipos)
+## Exercícios da prática de lições (30 tipos ativos; 15 e 25 removidos)
 
 ### 1. Escolha contextual (`context-choice`)
 
@@ -278,7 +280,7 @@ Checkpoint / Mistake Review
 
 ---
 
-### 15. Conectores lógicos (`logic-connectors`)
+### 15. Conectores lógicos (`logic-connectors`) · removido dez/2026
 
 **O que faz:** Duas partes de frase + escolha do conector correto (but, because, so, etc.) entre 3 opções.
 
@@ -400,7 +402,7 @@ Checkpoint / Mistake Review
 
 ---
 
-### 25. Shadowing (`shadowing`) · Fase 5 P2 ✅
+### 25. Shadowing (`shadowing`) · removido dez/2026
 
 **O que faz:** Ouve e **fala junto** com o áudio simultaneamente (V1: TTS + gravação; overlap de palavras).
 

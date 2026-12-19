@@ -98,7 +98,7 @@ for (const tag of tags) {
   assert(new Set(s.targets).size === 5, `${tag}: 5 different words in the visual block`);
 }
 
-// AI returned an image-match or shadowing (old cache): they are dropped, and visual stays 5.
+// AI returned an image-match or a retired type (old cache): they are dropped, and visual stays 5.
 const aiWithImage = [...aiFive.slice(0, 4), { type: 'image-match', data: { targetWord: 'x' } }] as unknown as Exercise[];
 const withImage = split(session({ bank: pool(bankWords, lastWeek), lesson: lessonWords, ai: aiWithImage }));
 assert(withImage.visual === 5, `stray AI image-match does not change the visual block (got ${withImage.visual})`);

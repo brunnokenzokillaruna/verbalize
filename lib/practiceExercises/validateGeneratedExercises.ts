@@ -120,7 +120,7 @@ export async function validateAndSanitizeExercises(
       }
       return ok;
     }
-    if (ex.type === 'audio-dictation' || ex.type === 'speak-repeat' || ex.type === 'shadowing') {
+    if (ex.type === 'audio-dictation' || ex.type === 'speak-repeat') {
       const d = ex.data as { text?: string; translation?: string };
       const text = d.text?.trim();
       if (!text) {
