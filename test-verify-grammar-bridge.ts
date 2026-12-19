@@ -255,7 +255,7 @@ const transfer = transferSteps.find((s) => s.type === 'transfer');
 assert(transfer?.type === 'transfer', 'builds transfer/generalize step');
 if (transfer?.type === 'transfer') {
   assert(
-    transfer.data.portuguese === 'Ele não quer vir.',
+    transfer.data.examples[0]?.portuguese === 'Ele não quer vir.',
     'Generalize step shows faithful PT for Lui-dislocation',
   );
 }

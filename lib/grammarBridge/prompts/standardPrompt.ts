@@ -245,7 +245,7 @@ function jsonField(field: JsonField, grammarFocus: string): string {
       return `"bridge": {
     "portuguese": "Use ^^ para destacar. ex: 'Eu ^^falo^^'",
     "target": "Use ^^ para destacar. ex: 'I ^^speak^^'",
-    "difference": "Diferença estrutural em 1 frase. MAX 15 palavras."
+    "difference": "O que muda entre as duas frases, citando a palavra ou forma concreta. MAX 20 palavras. Se funciona igual, comece com 'Igual ao português:'"
   }`;
     case 'items':
       return `"items": [
@@ -258,8 +258,8 @@ function jsonField(field: JsonField, grammarFocus: string): string {
   }`;
     case 'additionalExamples':
       return `"additionalExamples": [
-    { "target": "Exemplo extra 1 com vocabulário diferente", "portuguese": "Equivalente PT-BR" },
-    { "target": "Exemplo extra 2 com vocabulário diferente", "portuguese": "Equivalente PT-BR" }
+    { "target": "Exemplo extra 1 com vocabulário diferente, forma do tema entre ^^", "portuguese": "Equivalente PT-BR" },
+    { "target": "Exemplo extra 2 com vocabulário diferente, forma do tema entre ^^", "portuguese": "Equivalente PT-BR" }
   ]`;
   }
 }
@@ -285,7 +285,7 @@ function journeyLine(field: JsonField, isGram: boolean, explanationRange: string
     case 'analogy':
       return '- analogy = opcional, 1 frase "pensa assim…" (analogia do dia a dia) — NÃO repita o insight';
     case 'bridge':
-      return '- bridge.difference = diferença estrutural do exemplo principal (1 frase)';
+      return '- bridge.difference = o que muda, concretamente, entre bridge.portuguese e bridge.target (1 frase)';
     case 'explanation':
       return `- explanation = mecanismo/como montar + por quê${isGram ? ` — OBRIGATÓRIO em lições GRAM (${explanationRange})` : ' — omita se redundante'}`;
     case 'patterns':
@@ -377,7 +377,11 @@ CERTO (frases concretas ilustrando a regra):
 Regras do bridge:
 - portuguese: frase curta em PT-BR como alguém falaria (pode omitir objeto se a regra for omissão).
 - target: tradução/equivalente 100% em ${lang} — zero português neste campo.
-- difference: única frase explicando a diferença estrutural entre as duas frases acima.
+- difference: única frase dizendo o que MUDA entre as duas frases acima, apontando o elemento concreto: uma palavra que só existe em um idioma, a ordem das palavras, ou a forma que muda. Cite as palavras entre aspas.
+  CERTO: "Em português dizemos 'gostaria DE falar'; em francês não entra o 'de': 'voudrais parler'."
+  ERRADO (vago, não mostra diferença nenhuma): "Os dois idiomas usam o condicional para amaciar o tom."
+- Se os dois idiomas montam a frase do MESMO jeito, diga isso e aponte o que é igual, começando com "Igual ao português:". Ex.: "Igual ao português: 'pourrais' faz o papel de 'poderia', na mesma posição."
+- PROIBIDO em difference: "os dois idiomas", "ambos", "assim como no português" sem citar a palavra que muda ou que é igual.
 `
     : '';
 

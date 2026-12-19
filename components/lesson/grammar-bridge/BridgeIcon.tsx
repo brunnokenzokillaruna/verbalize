@@ -10,12 +10,32 @@ export type BridgeIconKind = 'alerta' | 'certo' | 'ideia' | 'escudo' | 'mundo' |
 type Tone = { fill: string; ring: string; ink: string };
 
 const TONES: Record<BridgeIconKind, Tone> = {
-  alerta: { fill: 'var(--color-highlight-bg)', ring: 'var(--color-highlight)', ink: 'var(--color-on-highlight)' },
-  certo: { fill: 'var(--color-success-bg)', ring: 'var(--color-success)', ink: 'var(--color-success)' },
-  ideia: { fill: 'var(--color-vocab-bg)', ring: 'var(--color-gold)', ink: 'var(--color-gold-dark)' },
-  escudo: { fill: 'var(--color-primary-light)', ring: 'var(--color-primary)', ink: 'var(--color-primary)' },
+  alerta: {
+    fill: 'var(--color-highlight-bg)',
+    ring: 'var(--color-highlight)',
+    ink: 'var(--color-on-highlight)',
+  },
+  certo: {
+    fill: 'var(--color-success-bg)',
+    ring: 'var(--color-success)',
+    ink: 'var(--color-success)',
+  },
+  ideia: {
+    fill: 'var(--color-vocab-bg)',
+    ring: 'var(--color-gold)',
+    ink: 'var(--color-gold-dark)',
+  },
+  escudo: {
+    fill: 'var(--color-primary-light)',
+    ring: 'var(--color-primary)',
+    ink: 'var(--color-primary)',
+  },
   mundo: { fill: 'var(--color-verb-bg)', ring: 'var(--color-verb)', ink: 'var(--color-verb)' },
-  faisca: { fill: 'var(--color-primary-light)', ring: 'var(--color-primary)', ink: 'var(--color-primary)' },
+  faisca: {
+    fill: 'var(--color-primary-light)',
+    ring: 'var(--color-primary)',
+    ink: 'var(--color-primary)',
+  },
   chave: { fill: 'var(--color-cover)', ring: 'var(--color-gold)', ink: 'var(--color-on-cover)' },
 };
 
@@ -56,7 +76,9 @@ function Glyph({ kind }: { kind: BridgeIconKind }) {
         </>
       );
     case 'faisca':
-      return <path d="M12 4.5c.6 4 2.9 6.3 7 7-4.1.7-6.4 3-7 7-.6-4-2.9-6.3-7-7 4.1-.7 6.4-3 7-7Z" />;
+      return (
+        <path d="M12 4.5c.6 4 2.9 6.3 7 7-4.1.7-6.4 3-7 7-.6-4-2.9-6.3-7-7 4.1-.7 6.4-3 7-7Z" />
+      );
     case 'chave':
       // An arch: the bridge between Portuguese and the target language.
       return (

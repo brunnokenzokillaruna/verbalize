@@ -37,30 +37,38 @@ function PhrasePair({
   onWordClick?: (payload: WordClickPayload) => void;
 }) {
   return (
-    <div className="flex flex-col rounded-2xl border border-border overflow-hidden shadow-sm">
-      <div className="p-4 bg-surface-raised/30">
-        <div className="flex items-center gap-2 mb-2.5">
+    <div className="border-border flex flex-col overflow-hidden rounded-2xl border shadow-sm">
+      <div className="bg-surface-raised/30 p-4">
+        <div className="mb-2.5 flex items-center gap-2">
           <GrammarFlagAvatar variant="pt-br" className="h-7 w-7 sm:h-8 sm:w-8" />
-          <span className="text-xs font-bold uppercase tracking-wide text-text-muted">Português</span>
+          <span className="text-text-muted text-xs font-bold tracking-wide uppercase">
+            Português
+          </span>
         </div>
         <TargetPhrase
           text={portuguese}
           language={language}
-          className="grammar-bridge-phrase font-bold text-text-primary leading-relaxed text-center"
+          className="grammar-bridge-phrase text-text-primary text-center leading-relaxed font-bold"
           highlightClassName="text-primary font-bold not-italic bg-primary/10 px-1 py-0.5 rounded"
         />
       </div>
-      <div className="flex items-center justify-center py-1.5 text-text-muted border-y border-border/40">
+      <div className="text-text-muted border-border/40 flex items-center justify-center border-y py-1.5">
         <ArrowRight size={14} className="rotate-90" />
       </div>
       <div
         className="p-4"
-        style={{ backgroundColor: 'color-mix(in srgb, var(--color-primary-light) 35%, transparent)' }}
+        style={{
+          backgroundColor: 'color-mix(in srgb, var(--color-primary-light) 35%, transparent)',
+        }}
       >
-        <div className="flex items-center justify-between gap-2 mb-2.5">
+        <div className="mb-2.5 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2">
-            <GrammarFlagAvatar variant="target" language={language} className="h-7 w-7 sm:h-8 sm:w-8" />
-            <span className="text-xs font-bold uppercase tracking-wide text-primary">
+            <GrammarFlagAvatar
+              variant="target"
+              language={language}
+              className="h-7 w-7 sm:h-8 sm:w-8"
+            />
+            <span className="text-primary text-xs font-bold tracking-wide uppercase">
               {language === 'fr' ? 'Francês' : 'Inglês'}
             </span>
           </div>
@@ -72,7 +80,7 @@ function PhrasePair({
           newVocabulary={newVocabulary}
           newVerbs={newVerbs}
           onWordClick={onWordClick}
-          className="grammar-bridge-phrase font-bold text-text-primary leading-relaxed text-center"
+          className="grammar-bridge-phrase text-text-primary text-center leading-relaxed font-bold"
           highlightClassName="bg-primary text-on-accent px-1.5 py-0.5 rounded font-bold"
         />
       </div>
@@ -80,7 +88,15 @@ function PhrasePair({
   );
 }
 
-function Appear({ order, children, className = '' }: { order: number; children: ReactNode; className?: string }) {
+function Appear({
+  order,
+  children,
+  className = '',
+}: {
+  order: number;
+  children: ReactNode;
+  className?: string;
+}) {
   return (
     <div
       className={`motion-safe:animate-slide-up-spring ${className}`}
@@ -93,7 +109,7 @@ function Appear({ order, children, className = '' }: { order: number; children: 
 
 function UsageChip({ text }: { text: string }) {
   return (
-    <span className="inline-flex items-center gap-1.5 self-start rounded-full border border-primary/15 bg-primary/10 py-0.5 pl-0.5 pr-3 text-[11px] font-bold uppercase tracking-wide text-primary">
+    <span className="border-primary/15 bg-primary/10 text-primary inline-flex items-center gap-1.5 self-start rounded-full border py-0.5 pr-3 pl-0.5 text-[11px] font-bold tracking-wide uppercase">
       <BridgeIcon kind="faisca" size="xs" />
       {text}
     </span>
@@ -102,7 +118,7 @@ function UsageChip({ text }: { text: string }) {
 
 function CultureCard({ note }: { note: string }) {
   return (
-    <div className="flex items-start gap-3 rounded-xl border border-verb/15 bg-verb-bg/60 p-3.5">
+    <div className="border-verb/15 bg-verb-bg/60 flex items-start gap-3 rounded-xl border p-3.5">
       <BridgeIcon kind="mundo" size="sm" />
       <div className="flex min-w-0 flex-col gap-1">
         <span className="grammar-step-label text-verb">Toque cultural</span>
@@ -116,10 +132,10 @@ function ApplyList({ items }: { items: string[] }) {
   return (
     <div className="flex flex-col gap-2.5">
       <span className="grammar-step-label">Como aplicar</span>
-      <ol className="flex flex-col gap-2 list-none">
+      <ol className="flex list-none flex-col gap-2">
         {items.map((item, idx) => (
-          <li key={idx} className="flex gap-3 text-sm text-text-secondary leading-relaxed">
-            <span className="shrink-0 flex h-5 w-5 items-center justify-center rounded-full bg-primary/10 text-[10px] font-black text-primary">
+          <li key={idx} className="text-text-secondary flex gap-3 text-sm leading-relaxed">
+            <span className="bg-primary/10 text-primary flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-black">
               {idx + 1}
             </span>
             <span>{item}</span>
@@ -145,17 +161,18 @@ export function RegraStepView({
   onWordClick,
 }: RegraStepViewProps) {
   const { insight, analogy, usageContext, culturalNote, bridge, explanationItems } = step.data;
-  const { insightText, analogyText, differenceText, visibleItems, cultureFirst } = resolveRegraContent({
-    tag,
-    verbInfinitive,
-    insight,
-    analogy,
-    usageContext,
-    culturalNote,
-    difference: bridge?.difference,
-    explanationItems,
-    hideApplyList,
-  });
+  const { insightText, analogyText, differenceText, differenceIsSame, visibleItems, cultureFirst } =
+    resolveRegraContent({
+      tag,
+      verbInfinitive,
+      insight,
+      analogy,
+      usageContext,
+      culturalNote,
+      difference: bridge?.difference,
+      explanationItems,
+      hideApplyList,
+    });
   const targetName = language === 'fr' ? 'francês' : 'inglês';
 
   const blocks: ReactNode[] = [];
@@ -173,13 +190,17 @@ export function RegraStepView({
     blocks.push(
       <div
         key="insight"
-        className="flex items-start gap-3 rounded-2xl border border-primary/15 p-4"
-        style={{ backgroundColor: 'color-mix(in srgb, var(--color-primary-light) 55%, transparent)' }}
+        className="border-primary/15 flex items-start gap-3 rounded-2xl border p-4"
+        style={{
+          backgroundColor: 'color-mix(in srgb, var(--color-primary-light) 55%, transparent)',
+        }}
       >
         <BridgeIcon kind="ideia" size="md" />
         <div className="flex min-w-0 flex-col gap-1.5">
           <span className="grammar-step-label text-primary">A sacada</span>
-          <p className="grammar-secondary font-semibold text-text-primary leading-snug">{insightText}</p>
+          <p className="grammar-secondary text-text-primary leading-snug font-semibold">
+            {insightText}
+          </p>
           {!cultureFirst && usageContext && <UsageChip text={usageContext} />}
         </div>
       </div>,
@@ -190,8 +211,13 @@ export function RegraStepView({
 
   if (differenceText) {
     blocks.push(
-      <div key="difference" className="flex flex-col gap-1 rounded-xl border border-border/50 bg-surface-raised/20 px-4 py-3">
-        <span className="grammar-step-label">Português × {targetName}</span>
+      <div
+        key="difference"
+        className="border-border/50 bg-surface-raised/20 flex flex-col gap-1 rounded-xl border px-4 py-3"
+      >
+        <span className="grammar-step-label">
+          {differenceIsSame ? 'Igual ao português' : `Português × ${targetName}`}
+        </span>
         <p className="grammar-secondary text-text-primary leading-relaxed">{differenceText}</p>
       </div>,
     );
@@ -202,7 +228,7 @@ export function RegraStepView({
       <div key="analogy" className="flex items-start gap-2.5 px-1">
         <BridgeIcon kind="faisca" size="xs" className="mt-0.5" />
         <p className="grammar-secondary text-text-secondary leading-relaxed">
-          <span className="font-bold text-text-primary">Pensa assim: </span>
+          <span className="text-text-primary font-bold">Pensa assim: </span>
           {analogyText}
         </p>
       </div>,
@@ -213,7 +239,7 @@ export function RegraStepView({
   if (!cultureFirst && culturalNote) blocks.push(<CultureCard key="culture" note={culturalNote} />);
 
   return (
-    <div className="flex flex-col gap-3.5 sm:gap-4 px-1 w-full max-w-lg mx-auto">
+    <div className="mx-auto flex w-full max-w-lg flex-col gap-3.5 px-1 sm:gap-4">
       {bridge && (
         <PhrasePair
           portuguese={bridge.portuguese}
