@@ -190,6 +190,40 @@ export function normalizeGrammarBridgeResult(
   language: SupportedLanguage = 'fr',
   grammarFocus?: string,
 ): GrammarBridgeResult | null {
+  const normalized = normalizeGrammarBridgeShape(raw, language, grammarFocus);
+  return normalized ? stripEmojiDeep(normalized) : null;
+}
+
+// Pictographs and their joiners/variation selectors. ©, ® and ™ are left alone.
+const EMOJI_PATTERN = /(?![\u00A9\u00AE\u2122])\p{Extended_Pictographic}[\u{1F3FB}-\u{1F3FF}\uFE0F]*(?:\u200D\p{Extended_Pictographic}[\u{1F3FB}-\u{1F3FF}\uFE0F]*)*/gu;
+
+/** The bridge draws its own icons; emojis the model adds to the text are dropped. */
+export function stripEmoji(text: string): string {
+  if (!EMOJI_PATTERN.test(text)) return text;
+  EMOJI_PATTERN.lastIndex = 0;
+  return text
+    .replace(EMOJI_PATTERN, '')
+    .replace(/[ \t]{2,}/g, ' ')
+    .replace(/ +([.,!?;:])/g, '$1')
+    .trim();
+}
+
+function stripEmojiDeep<T>(value: T): T {
+  if (typeof value === 'string') return stripEmoji(value) as T;
+  if (Array.isArray(value)) return value.map((item) => stripEmojiDeep(item)) as T;
+  if (value && typeof value === 'object') {
+    const out: Record<string, unknown> = {};
+    for (const [key, item] of Object.entries(value)) out[key] = stripEmojiDeep(item);
+    return out as T;
+  }
+  return value;
+}
+
+function normalizeGrammarBridgeShape(
+  raw: GrammarBridgeResult | null | undefined,
+  language: SupportedLanguage = 'fr',
+  grammarFocus?: string,
+): GrammarBridgeResult | null {
   if (!raw) return null;
 
   const parsed = grammarBridgeSchema.safeParse(raw);

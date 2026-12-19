@@ -1,5 +1,6 @@
 'use client';
 
+import { BridgeIcon } from '../BridgeIcon';
 import { FormulaLine } from '../shared';
 import type { SynthesisStep } from '@/lib/grammarBridgeSteps';
 
@@ -18,7 +19,7 @@ export function SynthesisStepView({ step }: { step: SynthesisStep }) {
 
       {survivalTip && (
         <div className="p-4 rounded-xl bg-primary/5 border border-primary/10 flex items-start gap-3">
-          <span className="text-sm shrink-0">🛡️</span>
+          <BridgeIcon kind="escudo" size="sm" />
           <p className="grammar-body font-semibold text-text-primary leading-relaxed">
             {survivalTip}
           </p>

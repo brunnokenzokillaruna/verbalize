@@ -3,7 +3,7 @@
 import { AudioPlayerButton } from '../../AudioPlayerButton';
 import { ClickableSentence } from '../../ClickableSentence';
 import { HighlightedText, normalizeHighlightMarkers, stripHighlights, TargetPhrase } from '../shared';
-import { useGrammarReveal } from '../reveal';
+import { useState } from 'react';
 import type { CompareStep } from '@/lib/grammarBridgeSteps';
 import type { SupportedLanguage } from '@/types';
 import type { WordClickPayload } from '../../ClickableWord';
@@ -125,8 +125,8 @@ export function CompareStepView({
   onWordClick,
 }: CompareStepViewProps) {
   const { left, right, changeHint } = step.data;
-  const { isOpen, open } = useGrammarReveal(`${step.id}-hint`);
-  const hasMark = left.target.includes('^^') || right.target.includes('^^');
+  const [spotted, setSpotted] = useState(false);
+  const open = () => setSpotted(true);
 
   return (
     <div className="flex flex-col gap-3 px-1 w-full max-w-lg mx-auto">
@@ -149,20 +149,14 @@ export function CompareStepView({
           onSpot={open}
         />
       </div>
-      {!isOpen && hasMark && (
-        <p className="text-[11px] text-center text-text-muted font-medium">Toque na palavra destacada</p>
-      )}
-      {!isOpen && !hasMark && changeHint && (
-        <button
-          type="button"
-          onClick={open}
-          className="self-center rounded-xl border border-primary/20 bg-primary/10 px-4 py-2.5 text-sm font-bold text-primary min-h-[44px]"
+      {changeHint && (
+        <p
+          className={[
+            'text-xs text-center text-[var(--color-text-secondary)] font-medium px-2 rounded-lg py-1.5 transition-colors motion-safe:animate-slide-up-spring',
+            spotted ? 'bg-primary/10' : '',
+          ].join(' ')}
+          style={{ animationDelay: '200ms' }}
         >
-          O que muda?
-        </button>
-      )}
-      {isOpen && changeHint && (
-        <p className="text-[11px] text-center text-[var(--color-text-secondary)] font-medium px-2 motion-safe:animate-slide-up-spring">
           <span className="text-[var(--color-primary)] font-bold">O que muda: </span>
           {changeHint}
         </p>

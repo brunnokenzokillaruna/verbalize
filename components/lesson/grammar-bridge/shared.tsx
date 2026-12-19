@@ -1,6 +1,7 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { AudioPlayerButton } from '../AudioPlayerButton';
 import { ClickableSentence } from '../ClickableSentence';
 import { ClickableWord } from '../ClickableWord';
@@ -442,19 +443,178 @@ export function FormulaRenderer({
 
   if (branches.length === 0) return null;
 
-  return (
-    <div className="flex flex-col gap-5 items-center w-full">
-      {branches.map((branch, i) => (
+  if (branches.length === 1) {
+    return (
+      <div className="flex flex-col gap-5 items-center w-full">
         <FormulaBranchBlock
-          key={i}
-          branch={branch}
-          showLabel={branches.length > 1}
+          branch={branches[0]}
+          showLabel={false}
           language={language}
           newVocabulary={newVocabulary}
           newVerbs={newVerbs}
           onWordClick={onWordClick}
         />
-      ))}
+      </div>
+    );
+  }
+
+  return (
+    <FormulaCarousel
+      branches={branches}
+      language={language}
+      newVocabulary={newVocabulary}
+      newVerbs={newVerbs}
+      onWordClick={onWordClick}
+    />
+  );
+}
+
+const CAROUSEL_SWIPE = 50;
+
+/**
+ * Several uses of the same structure, one at a time: arrows, dots and swipe.
+ * Every slide stays mounted, so a half-built formula keeps its state when the
+ * learner looks at another use and comes back.
+ */
+function FormulaCarousel({
+  branches,
+  language,
+  newVocabulary,
+  newVerbs,
+  onWordClick,
+}: {
+  branches: FormulaBranch[];
+  language?: SupportedLanguage;
+  newVocabulary: string[];
+  newVerbs: string[];
+  onWordClick?: (payload: WordClickPayload) => void;
+}) {
+  const [index, setIndex] = useState(0);
+  const [direction, setDirection] = useState<'next' | 'prev'>('next');
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
+  const total = branches.length;
+  const canPrev = index > 0;
+  const canNext = index < total - 1;
+
+  const goTo = (next: number) => {
+    if (next < 0 || next >= total || next === index) return;
+    setDirection(next > index ? 'next' : 'prev');
+    setIndex(next);
+  };
+
+  const onTouchStart = (e: React.TouchEvent) => {
+    const touch = e.touches[0];
+    touchStart.current = { x: touch.clientX, y: touch.clientY };
+  };
+
+  // Swipes inside the carousel move between uses. At the first or last use the
+  // gesture is left alone, so it still moves the whole bridge to another step.
+  const onTouchEnd = (e: React.TouchEvent) => {
+    const start = touchStart.current;
+    touchStart.current = null;
+    if (!start) return;
+    const touch = e.changedTouches[0];
+    const dx = touch.clientX - start.x;
+    const dy = touch.clientY - start.y;
+    if (Math.abs(dx) < CAROUSEL_SWIPE || Math.abs(dx) < Math.abs(dy)) return;
+    if (dx < 0 && canNext) {
+      e.stopPropagation();
+      goTo(index + 1);
+    } else if (dx > 0 && canPrev) {
+      e.stopPropagation();
+      goTo(index - 1);
+    }
+  };
+
+  const arrowClass =
+    'flex h-11 w-11 shrink-0 items-center justify-center rounded-full border transition-colors disabled:opacity-30 disabled:cursor-default';
+
+  return (
+    <div
+      className="flex flex-col gap-3 items-center w-full"
+      onTouchStart={onTouchStart}
+      onTouchEnd={onTouchEnd}
+      role="region"
+      aria-roledescription="carrossel"
+      aria-label="Usos desta estrutura"
+    >
+      <div className="flex w-full max-w-md items-center justify-between gap-2">
+        <button
+          type="button"
+          onClick={() => goTo(index - 1)}
+          disabled={!canPrev}
+          aria-label="Uso anterior"
+          className={`${arrowClass} border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-primary)] hover:bg-[var(--color-primary)]/10`}
+        >
+          <ChevronLeft size={20} strokeWidth={2.5} />
+        </button>
+        <div className="flex min-w-0 flex-col items-center gap-0.5 text-center" aria-live="polite">
+          <span className="text-[11px] font-black uppercase tracking-wide text-[var(--color-primary)]">
+            {branches[index].label}
+          </span>
+          <span className="text-[11px] font-semibold text-[var(--color-text-muted)]">
+            Uso {index + 1} de {total}
+          </span>
+        </div>
+        <button
+          type="button"
+          onClick={() => goTo(index + 1)}
+          disabled={!canNext}
+          aria-label="Próximo uso"
+          className={`${arrowClass} ${
+            canNext
+              ? 'border-[var(--color-primary)] bg-[var(--color-primary)] text-on-accent hover:bg-[var(--color-primary-dark)]'
+              : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-primary)]'
+          }`}
+        >
+          <ChevronRight size={20} strokeWidth={2.5} />
+        </button>
+      </div>
+
+      <div className="w-full">
+        {branches.map((branch, i) => (
+          <div
+            key={i}
+            hidden={i !== index}
+            className={
+              i === index
+                ? direction === 'next'
+                  ? 'motion-safe:animate-slide-in'
+                  : 'motion-safe:animate-slide-in-left'
+                : undefined
+            }
+          >
+            <FormulaBranchBlock
+              branch={{ ...branch, label: '' }}
+              showLabel={false}
+              language={language}
+              newVocabulary={newVocabulary}
+              newVerbs={newVerbs}
+              onWordClick={onWordClick}
+            />
+          </div>
+        ))}
+      </div>
+
+      <div className="flex items-center gap-1.5 pt-1">
+        {branches.map((branch, i) => (
+          <button
+            key={i}
+            type="button"
+            onClick={() => goTo(i)}
+            aria-label={`Ver ${branch.label || `uso ${i + 1}`}`}
+            aria-current={i === index ? 'step' : undefined}
+            className="flex h-6 min-w-6 items-center justify-center"
+          >
+            <span
+              className={[
+                'block h-2 rounded-full transition-all',
+                i === index ? 'w-6 bg-[var(--color-primary)]' : 'w-2 bg-[var(--color-border-strong)]',
+              ].join(' ')}
+            />
+          </button>
+        ))}
+      </div>
     </div>
   );
 }
