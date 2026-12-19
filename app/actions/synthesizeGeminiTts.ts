@@ -17,8 +17,7 @@ import {
   type SpeakerGender,
 } from '@/lib/speakerGender';
 import { prepareLearnerLineAudio } from '@/lib/geminiTtsAudioTags';
-import { DIALOGUE_GEMINI_VOICES } from '@/lib/geminiTtsVoices';
-import { pickDialogueVoice } from '@/lib/dialogueVoicePick';
+import { GOOGLE_DIALOGUE_VOICES, assignDialogueVoices } from '@/lib/dialogueVoices';
 import type { DialogueSpeakerVoice } from '@/lib/dialogueVoiceAvatars';
 import type { SupportedLanguage } from '@/types';
 import { buildAudioCacheId } from '@/lib/audioCache';
@@ -62,8 +61,8 @@ type TurnContent = {
 const dialogueCache = new Map<string, GeminiDialogueResult>();
 
 function cacheKey(lines: string[], language: SupportedLanguage): string {
-  // v7: always one female + one male voice, picked per dialogue.
-  return `v7:${language}:${lines.map((l) => l.trim().toLowerCase()).join('|')}`;
+  // v8: 6+6 voices per language from lib/dialogueVoices.
+  return `v8:${language}:${lines.map((l) => l.trim().toLowerCase()).join('|')}`;
 }
 
 /** Gemini multi-speaker TTS supports at most 2 distinct speakers. */
@@ -76,7 +75,11 @@ function countUniqueSpeakers(lines: string[]): number {
   return speakers.size;
 }
 
-function buildMultiSpeakerRequest(lines: string[]): {
+function buildMultiSpeakerRequest(
+  lines: string[],
+  language: SupportedLanguage,
+  avoidVoices: readonly string[],
+): {
   content: TurnContent[];
   speakers: SpeakerVoice[];
 } {
@@ -87,15 +90,20 @@ function buildMultiSpeakerRequest(lines: string[]): {
   const speakerA = uniqueSpeakers[0] ?? 'Speaker1';
   const speakerB = uniqueSpeakers[1] ?? 'Speaker2';
 
-  const dialogueSeed = nonEmpty.join('\n');
   const genderA: SpeakerGender = genders.get(speakerA) ?? 'female';
   const genderB: SpeakerGender = genderA === 'female' ? 'male' : 'female';
-  const speakers = [
-    { speaker: speakerA, gender: genderA },
-    { speaker: speakerB, gender: genderB },
-  ].map(({ speaker, gender }) => ({
+  const voices = assignDialogueVoices(
+    new Map([
+      [speakerA, genderA],
+      [speakerB, genderB],
+    ]),
+    GOOGLE_DIALOGUE_VOICES[language],
+    (name) => name,
+    avoidVoices,
+  );
+  const speakers = [speakerA, speakerB].map((speaker) => ({
     speaker,
-    voice: pickDialogueVoice(DIALOGUE_GEMINI_VOICES[gender], dialogueSeed, `gemini:${gender}`),
+    voice: voices.get(speaker)!,
   }));
 
   const content: TurnContent[] = nonEmpty.map((line, i) => {
@@ -207,6 +215,7 @@ function getErrorMessage(err: unknown): string {
 export async function synthesizeDialogueGemini(
   lines: string[],
   language: SupportedLanguage,
+  avoidVoices: string[] = [],
 ): Promise<GeminiDialogueResult | null> {
   const nonEmpty = lines.filter((l) => l.trim().length > 0);
   if (nonEmpty.length === 0) return null;
@@ -254,7 +263,7 @@ export async function synthesizeDialogueGemini(
     return null;
   }
 
-  const { content, speakers } = buildMultiSpeakerRequest(nonEmpty);
+  const { content, speakers } = buildMultiSpeakerRequest(nonEmpty, language, avoidVoices);
 
   console.log(
     `🎙️ [Gemini TTS] Cache MISS — generating multi-speaker dialogue (${nonEmpty.length} lines, 1 API call)`,

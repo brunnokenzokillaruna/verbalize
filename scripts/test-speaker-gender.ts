@@ -6,7 +6,13 @@ import {
   inferSpeakerGender,
   resolveSpeakerGenders,
 } from '../lib/speakerGender';
-import { pickDialogueVoice } from '../lib/dialogueVoicePick';
+import { existsSync } from 'fs';
+import {
+  ELEVENLABS_DIALOGUE_VOICES,
+  GOOGLE_DIALOGUE_VOICES,
+  assignDialogueVoices,
+  getDialogueVoicePortrait,
+} from '../lib/dialogueVoices';
 
 let failed = 0;
 
@@ -63,14 +69,48 @@ assert('Serveur keeps male', mission.get('Serveur') === 'male');
 const unlabeled = resolveSpeakerGenders(['Bonjour.', 'Salut.']);
 assert('Unlabeled pair → mixed', isMixed(unlabeled));
 
-// Voice variety: deterministic per dialogue, varies across dialogues.
-const pool = ['A', 'B', 'C', 'D'] as const;
-const seedA = 'Lucas: Bonjour.\nCamille: Salut.';
-assert('Same dialogue → same voice', pickDialogueVoice(pool, seedA, 'x') === pickDialogueVoice(pool, seedA, 'x'));
-const picks = new Set(
-  Array.from({ length: 40 }, (_, i) => pickDialogueVoice(pool, `Lucas: phrase ${i}`, 'x')),
+// Voice catalog: 6 + 6 per language and provider, unique names, a portrait each.
+const allNames: string[] = [];
+for (const language of ['fr', 'en'] as const) {
+  for (const gender of ['female', 'male'] as const) {
+    const google = GOOGLE_DIALOGUE_VOICES[language][gender];
+    const eleven = ELEVENLABS_DIALOGUE_VOICES[language][gender].map((v) => v.name);
+    assert(`Google ${language} ${gender} has 6 voices`, google.length === 6);
+    assert(`ElevenLabs ${language} ${gender} has 6 voices`, eleven.length === 6);
+    allNames.push(...google, ...eleven);
+    for (const name of [...google, ...eleven]) {
+      const portrait = getDialogueVoicePortrait(name);
+      if (!portrait || !existsSync(`public/images/dialogue-voices/${portrait}.jpg`)) {
+        assert(`${name} has a portrait file`, false, String(portrait));
+      }
+    }
+  }
+}
+// ElevenLabs female voices are shared by both languages (free plan has 6).
+const uniqueNames = new Set(allNames);
+assert('Voice names are unique per voice', uniqueNames.size === allNames.length - 6, `${uniqueNames.size}/${allNames.length}`);
+
+const pair = new Map([
+  ['Lucas', 'male' as const],
+  ['Camille', 'female' as const],
+]);
+for (let run = 0; run < 50; run++) {
+  const avoid = ['Puck', 'Aoede', 'Kore', 'Charon'];
+  const voices = assignDialogueVoices(pair, GOOGLE_DIALOGUE_VOICES.fr, (n) => n, avoid);
+  const picked = [...voices.values()];
+  if (picked.some((v) => avoid.includes(v))) {
+    assert('Recent voices are skipped', false, picked.join(','));
+    break;
+  }
+  if (!GOOGLE_DIALOGUE_VOICES.fr.male.includes(voices.get('Lucas')!)) {
+    assert('Lucas gets a male voice', false, voices.get('Lucas'));
+    break;
+  }
+}
+const seen = new Set(
+  Array.from({ length: 60 }, () => assignDialogueVoices(pair, GOOGLE_DIALOGUE_VOICES.fr, (n) => n).get('Camille')),
 );
-assert('Different dialogues use different voices', picks.size >= 3, `got ${[...picks].join(',')}`);
+assert('Random pick spreads over the female pool', seen.size >= 5, `${seen.size}`);
 
 if (failed > 0) {
   console.error(`\n${failed} failed`);
