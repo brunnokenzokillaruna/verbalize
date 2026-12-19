@@ -3,6 +3,8 @@ import { getTagExclusiveType, PRACTICE_EXERCISE_COUNT } from '@/lib/practiceExer
 import { sessionHasProduction } from '@/lib/practiceExercises/productionTypes';
 import { devLog } from '@/lib/devLog';
 import { pinTagExclusiveFirst } from '@/utils/exerciseVariety';
+import { applyAdaptiveTier } from '@/lib/practiceExercises/adaptiveTier';
+import { withoutSpeakingExercises } from '@/lib/practiceExercises/speakingExercises';
 
 export function skipGrammarTrapIfQuizPassed(
   exercises: Exercise[],
@@ -63,5 +65,43 @@ export function assemblePracticeSession(
     devLog(`[assemblePracticeSession] Warning: merged session has no production exercise (tag=${tag})`);
   }
 
+  return merged;
+}
+
+/**
+ * The lesson practice session: the AI block (target 5) followed by the visual
+ * vocabulary block (target 5). Image-match and shadowing from the AI side are
+ * dropped, since visual review is its own block and shadowing is retired.
+ */
+export function composeLessonPracticeSession(params: {
+  aiExercises: Exercise[];
+  visualExercises: Exercise[];
+  tag: LessonTag;
+  bridgeQuizPassed: boolean;
+  level?: ProficiencyLevel;
+  masteredVocabulary: string[];
+  speakingDisabled?: boolean;
+}): Exercise[] {
+  let aiBlock = assemblePracticeSession(
+    params.aiExercises,
+    [],
+    params.tag,
+    params.bridgeQuizPassed,
+    params.level,
+  );
+  aiBlock = aiBlock.filter((ex) => ex.type !== 'image-match' && ex.type !== 'shadowing');
+  aiBlock = applyAdaptiveTier(aiBlock, params.masteredVocabulary);
+  if (aiBlock.length === 0) return [];
+
+  let merged = [...aiBlock, ...params.visualExercises];
+
+  if (!sessionHasProduction(merged)) {
+    devLog('[composeLessonPracticeSession] Warning: practice session has no production exercise after assembly');
+  }
+
+  // "Não posso falar agora" during role-play carries over to practice.
+  if (params.speakingDisabled) {
+    merged = withoutSpeakingExercises(merged);
+  }
   return merged;
 }
