@@ -188,7 +188,7 @@ const TOTAL_STEPS = 4;
 
 export default function OnboardingPage() {
   const router = useRouter();
-  const { user, initialized, setProfile } = useAuthStore();
+  const { user, profile, initialized, setProfile } = useAuthStore();
 
   const [step, setStep] = useState(0);
   const [saving, setSaving] = useState(false);
@@ -200,10 +200,15 @@ export default function OnboardingPage() {
   const [interests, setInterests] = useState<string[]>([]);
   const [language, setLanguage] = useState<SupportedLanguage | ''>('');
 
-  // Guard: redirect if not authenticated
+  // Guard: redirect if not authenticated, or if the user already has a
+  // profile (returning users must never redo onboarding and overwrite it).
   useEffect(() => {
     if (initialized && !user) {
       router.replace('/?auth=login');
+      return;
+    }
+    if (initialized && profile && !saving) {
+      router.replace('/dashboard');
       return;
     }
     
@@ -217,7 +222,7 @@ export default function OnboardingPage() {
       // Pre-fill name from Google account if available
       setName(user.displayName.split(' ')[0]);
     }
-  }, [initialized, user, router, user?.displayName, name]);
+  }, [initialized, user, profile, saving, router, user?.displayName, name]);
 
   function toggleInterest(label: string) {
     setInterests((prev) =>
