@@ -168,16 +168,16 @@ export function ErrorCorrectionExercise({
               : answerStatus === 'correct'
                 ? 'var(--color-success)'
                 : answerStatus === 'accent-warning'
-                  ? '#d97706'
+                  ? 'var(--color-vocab)'
                   : 'var(--color-error)',
             boxShadow:
               answered && answerStatus === 'correct'
-                ? '0 0 0 3px rgba(34, 197, 94, 0.1), inset 0 2px 4px rgba(0,0,0,0.05)'
+                ? '0 0 0 3px color-mix(in srgb, var(--color-success) 10%, transparent), inset 0 2px 4px color-mix(in srgb, var(--color-shadow) 5%, transparent)'
                 : answered && answerStatus === 'accent-warning'
-                  ? '0 0 0 3px rgba(217, 119, 6, 0.1), inset 0 2px 4px rgba(0,0,0,0.05)'
+                  ? '0 0 0 3px color-mix(in srgb, var(--color-vocab) 10%, transparent), inset 0 2px 4px color-mix(in srgb, var(--color-shadow) 5%, transparent)'
                   : answered && answerStatus === 'wrong'
-                    ? '0 0 0 3px rgba(239, 68, 68, 0.1), inset 0 2px 4px rgba(0,0,0,0.05)'
-                    : 'inset 0 2px 4px rgba(0,0,0,0.02)',
+                    ? '0 0 0 3px color-mix(in srgb, var(--color-error) 10%, transparent), inset 0 2px 4px color-mix(in srgb, var(--color-shadow) 5%, transparent)'
+                    : 'inset 0 2px 4px color-mix(in srgb, var(--color-shadow) 2%, transparent)',
             color: 'var(--color-text-primary)',
             caretColor: 'var(--color-primary)',
           }}
@@ -197,11 +197,11 @@ export function ErrorCorrectionExercise({
 
       <div className="flex flex-col gap-4">
         {answered && answerStatus === 'accent-warning' && (
-          <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 animate-in fade-in zoom-in-95 duration-300">
-            <p className="text-[11px] font-bold uppercase tracking-wider text-amber-700 mb-1 opacity-80">
+          <div className="p-4 rounded-xl bg-warning-bg border border-warning/30 animate-in fade-in zoom-in-95 duration-300">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-warning mb-1 opacity-80">
               Quase lá! Atenção aos acentos:
             </p>
-            <p className="text-sm font-semibold text-amber-900 italic">
+            <p className="text-sm font-semibold text-warning italic">
               {exercise.correct_word}
             </p>
           </div>

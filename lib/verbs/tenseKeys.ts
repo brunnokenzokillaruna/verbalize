@@ -117,6 +117,9 @@ export function mapPreviewTenseToVerbKey(previewTense: string): VerbTenseKey | n
 
   if (f.includes('present perfect continuous')) return null;
   if (f.includes('future continuous')) return null;
+  // Not stored: better no table than the wrong one (subjonctif présent / simple past).
+  if (f.includes('subjonctif passe') || f.includes('subjonctif passé')) return null;
+  if (f.includes('present perfect')) return null;
 
   return resolveVerbTenseKey(previewTense);
 }

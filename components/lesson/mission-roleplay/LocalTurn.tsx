@@ -48,7 +48,7 @@ export function LocalTurn({ line, language, onReplay, onNext }: LocalTurnProps) 
           <button
             type="button"
             onClick={onNext}
-            className="flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-xs font-bold text-white transition active:scale-95 min-h-[44px] bg-primary shadow-sm"
+            className="flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-xs font-bold text-on-accent transition active:scale-95 min-h-[44px] bg-primary shadow-sm"
           >
             Minha vez
             <ChevronRight size={14} />

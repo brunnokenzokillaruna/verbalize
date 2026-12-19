@@ -2,10 +2,11 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
-import { Loader2, Volume2, VolumeX, MessageSquare, Eye } from 'lucide-react';
+import { Loader2, Play, Square, MessageSquare, Eye } from 'lucide-react';
 import { ClickableSentence } from './ClickableSentence';
 import { HighlightedTranslation } from './HighlightedTranslation';
 import { LessonSceneBanner } from './LessonSceneBanner';
+import { LessonStageIntro } from './LessonStageIntro';
 import {
   getDialogueVoiceAvatarPath,
   type DialogueSpeakerVoice,
@@ -42,7 +43,7 @@ interface LessonHookScreenProps {
 
 const SPEAKER_COLORS = {
   first: 'var(--color-primary)',
-  second: '#ec4899',
+  second: 'var(--color-info)',
 } as const;
 
 type SpeakerAvatarProps = {
@@ -69,7 +70,7 @@ function SpeakerAvatar({
       className="relative mt-0.5 flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-b-[3px] bg-surface-raised text-xs font-bold shadow-sm transition-all duration-300"
       style={{
         borderColor: isActive ? speakerColor : 'var(--color-border)',
-        boxShadow: isActive ? `0 5px 18px ${speakerColor}35` : undefined,
+        boxShadow: isActive ? `0 5px 18px color-mix(in srgb, ${speakerColor} 21%, transparent)` : undefined,
         color: 'var(--color-text-muted)',
         transform: isActive ? 'translateY(-2px) scale(1.04)' : undefined,
       }}
@@ -164,87 +165,73 @@ export function LessonHookScreen({
     speakerVoices.map(({ speaker, voiceName }) => [speaker, voiceName]),
   );
 
+  const audioLabel = isPlaying
+    ? 'Parar o áudio'
+    : isLoadingAudio
+      ? 'Carregando o áudio…'
+      : hasListenedOnce
+        ? 'Ouvir de novo'
+        : 'Ouvir o diálogo';
+
   return (
-    <div className="flex flex-col gap-6 sm:gap-8 animate-slide-up-spring">
+    <div className="flex flex-col gap-5 sm:gap-6 animate-slide-up-spring">
+      <LessonStageIntro
+        Icon={MessageSquare}
+        eyebrow="Diálogo"
+        title={hideText ? 'Primeiro, só ouça' : 'Ouça a conversa'}
+        instruction={
+          hideText
+            ? 'Ouça a conversa inteira sem ler. O texto aparece depois.'
+            : 'Acompanhe o texto e toque em qualquer palavra para ver a tradução.'
+        }
+      />
+
       {sceneImage?.imageUrl && (
-        <LessonSceneBanner
-          sceneImage={sceneImage}
-          title={bannerTitle}
-          subtitle={bannerSubtitle}
-        />
+        <LessonSceneBanner sceneImage={sceneImage} title={bannerTitle} subtitle={bannerSubtitle} />
       )}
 
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        {!sceneImage?.imageUrl && (
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-surface border border-border border-b-[3px] shadow-sm">
-              <MessageSquare size={18} className="text-primary" />
-            </div>
-            <div className="flex flex-col min-w-0">
-              <h2 className="font-display text-xl sm:text-2xl font-black italic tracking-tight text-text-primary">
-                {bannerTitle}
-              </h2>
-              {bannerSubtitle && (
-                <p className="text-xs font-semibold text-text-muted mt-0.5">
-                  {bannerSubtitle}
-                </p>
-              )}
-            </div>
-          </div>
-        )}
-
+      <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
         <button
           type="button"
           onClick={handleAudioClick}
           disabled={isLoadingAudio}
+          aria-pressed={isPlaying}
           className={[
-            'flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-bold',
-            'transition-all duration-100 active:translate-y-[2px]',
-            sceneImage?.imageUrl ? 'sm:ml-auto' : '',
+            'flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-2xl px-5 py-3.5 text-[15px] font-bold',
+            'transition-all duration-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary focus-visible:ring-offset-2',
             isLoadingAudio
-              ? 'cursor-not-allowed opacity-50 border border-border bg-surface'
-              : 'cursor-pointer border border-b-[3px]',
-            isPlaying
-              ? 'bg-primary border-primary text-white shadow-md shadow-primary/15'
-              : 'bg-surface text-text-primary border-border hover:bg-surface-raised',
-          ]
-            .filter(Boolean)
-            .join(' ')}
+              ? 'cursor-wait border border-border bg-surface text-text-muted'
+              : isPlaying
+                ? 'cursor-pointer bg-primary text-on-accent border-b-4 border-primary-dark active:translate-y-[2px] active:border-b-2'
+                : 'cursor-pointer border border-primary/30 border-b-4 bg-primary-light text-primary hover:bg-primary/10 active:translate-y-[2px] active:border-b-2',
+          ].join(' ')}
         >
           {isLoadingAudio ? (
-            <Loader2 size={16} className="animate-spin" />
+            <Loader2 size={18} className="animate-spin" />
           ) : isPlaying ? (
-            <VolumeX size={16} />
+            <Square size={16} fill="currentColor" />
           ) : (
-            <Volume2 size={16} />
+            <Play size={18} fill="currentColor" />
           )}
-          <span>
-            {isPlaying
-              ? 'Parar áudio'
-              : isLoadingAudio
-                ? 'Carregando…'
-                : listenFirstEnabled && !hasListenedOnce
-                  ? 'Ouvir diálogo completo'
-                  : 'Ouvir diálogo'}
-          </span>
+          <span>{audioLabel}</span>
         </button>
 
         {listenFirstEnabled && !textRevealed && (
           <button
             type="button"
             onClick={() => setTextRevealed(true)}
-            className="flex items-center justify-center gap-2 rounded-xl border border-border bg-surface px-4 py-2 text-xs font-semibold text-text-muted"
+            className="flex items-center justify-center gap-2 rounded-2xl px-4 py-3 text-[14px] font-semibold text-text-secondary hover:text-text-primary"
           >
-            <Eye size={14} />
-            Mostrar texto
+            <Eye size={16} />
+            Mostrar o texto agora
           </button>
         )}
       </div>
 
       {hideText ? (
-        <div className="rounded-2xl border border-dashed border-border bg-surface/50 px-6 py-10 text-center">
-          <p className="text-sm text-text-muted">
-            Ouça o diálogo completo para treinar a compreensão. O texto aparece depois.
+        <div className="rounded-2xl border border-dashed border-border bg-surface/60 px-6 py-10 text-center">
+          <p className="text-[15px] text-text-secondary">
+            Ouça com atenção: é um ótimo treino de compreensão.
           </p>
         </div>
       ) : (
@@ -295,7 +282,7 @@ export function LessonHookScreen({
                 }`}
               >
                 <div
-                  className={`flex items-start gap-2.5 w-full max-w-[20.5rem] sm:max-w-[22rem] ${
+                  className={`flex items-start gap-2.5 w-full max-w-[22rem] sm:max-w-[30rem] ${
                     isSecondSpeaker ? 'flex-row-reverse ml-auto' : 'mr-auto'
                   }`}
                 >
@@ -311,26 +298,23 @@ export function LessonHookScreen({
                     className={[
                       'min-w-0 flex-1 rounded-2xl border px-4 py-3 transition-all duration-300',
                       isSecondSpeaker ? 'rounded-tr-md' : 'rounded-tl-md',
-                      isActive
-                        ? 'bg-surface border-border shadow-md ring-2'
-                        : 'bg-surface border-border/80',
+                      isActive ? 'shadow-md' : 'shadow-sm',
                     ].join(' ')}
                     style={{
-                      borderLeftWidth: isSecondSpeaker ? undefined : '3px',
-                      borderRightWidth: isSecondSpeaker ? '3px' : undefined,
-                      borderLeftColor: isSecondSpeaker ? undefined : speakerColor,
-                      borderRightColor: isSecondSpeaker ? speakerColor : undefined,
-                      ...(isActive
-                        ? {
-                            boxShadow: `0 4px 16px ${speakerColor}18`,
-                            ringColor: `${speakerColor}33`,
-                          }
-                        : {}),
+                      backgroundColor: isSecondSpeaker
+                        ? `color-mix(in srgb, ${speakerColor} 7%, var(--color-surface))`
+                        : 'var(--color-surface)',
+                      borderColor: isActive
+                        ? speakerColor
+                        : `color-mix(in srgb, ${speakerColor} 18%, var(--color-border))`,
+                      boxShadow: isActive
+                        ? `0 0 0 3px color-mix(in srgb, ${speakerColor} 16%, transparent)`
+                        : undefined,
                     }}
                   >
                     <div className="mb-2 flex items-center gap-2">
                       <span
-                        className="text-xs font-bold uppercase tracking-wide"
+                        className="text-[13px] font-bold"
                         style={{ color: speakerColor }}
                       >
                         {speakerName}

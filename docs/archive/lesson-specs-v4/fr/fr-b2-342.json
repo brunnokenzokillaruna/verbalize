@@ -1,0 +1,140 @@
+{
+  "lessonId": "fr-b2-342",
+  "language": "fr",
+  "level": "B2",
+  "focusSummary": "O aluno aprenderá a usar vocabulário avançado de medidas, frações, proporções e estimativas para interpretar e relatar dados estatísticos, especialmente no contexto de notícias e manchetes.",
+  "forms": [
+    {
+      "name": "Les fractions (la moitié, un tiers, un quart)",
+      "whenToUse": "Para expressar frações exatas comuns em dados estatísticos e reportagens.",
+      "pattern": "[fraction] + de/des + [nom]",
+      "ptEquivalent": "a metade, um terço, um quarto",
+      "example": {
+        "target": "Un tiers des lecteurs ne lisent que les manchettes.",
+        "pt": "Um terço dos leitores lê apenas as manchetes."
+      }
+    },
+    {
+      "name": "Les quantités approximatives (-aine)",
+      "whenToUse": "Para estimar números redondos (dezenas, dezenas exatas até 60, centenas) em notícias.",
+      "pattern": "[une/des] + [nombre + aine] + de/d' + [nom]",
+      "ptEquivalent": "cerca de [número], uma dezena/centena de",
+      "example": {
+        "target": "Une cinquantaine de journalistes ont assisté à la conférence.",
+        "pt": "Cerca de cinquenta jornalistas assistiram à conferência."
+      }
+    },
+    {
+      "name": "Les proportions (la plupart, la majorité)",
+      "whenToUse": "Para indicar a maior parte de um grupo ou generalizar um comportamento.",
+      "pattern": "[la plupart / la majorité] + des + [nom]",
+      "ptEquivalent": "a maioria, a maior parte",
+      "example": {
+        "target": "La plupart des articles sont publiés en ligne.",
+        "pt": "A maioria dos artigos é publicada online."
+      }
+    },
+    {
+      "name": "Les statistiques (pour cent, sur)",
+      "whenToUse": "Para expressar porcentagens ou proporções relativas ('um em cada X').",
+      "pattern": "[nombre] + pour cent / [nombre] + sur + [nombre]",
+      "ptEquivalent": "por cento, [número] em [número]",
+      "example": {
+        "target": "Soixante pour cent des abonnés paient pour l'information.",
+        "pt": "Sessenta por cento dos assinantes pagam pela informação."
+      }
+    }
+  ],
+  "mainContrast": "A diferença entre usar medidas exatas (frações e porcentagens) para dados precisos e sufixos em '-aine' ou expressões de proporção ('la plupart') para estimativas e generalizações em reportagens.",
+  "brazilianTraps": [
+    {
+      "wrong": "La majorité de personnes croient à cette fausse nouvelle.",
+      "right": "La majorité des personnes croient à cette fausse nouvelle.",
+      "ptThought": "A maioria de pessoas acredita nessa notícia falsa.",
+      "why": "Em francês, 'la majorité' e 'la plupart' exigem o artigo definido contraído com 'de' (des) quando seguidos de um substantivo plural genérico."
+    },
+    {
+      "wrong": "Un journaliste en trois vérifie cette source.",
+      "right": "Un journaliste sur trois vérifie cette source.",
+      "ptThought": "Um em cada três jornalistas verifica essa fonte.",
+      "why": "Para proporções do tipo 'um em cada X', o francês usa a preposição 'sur', e não 'en' ou 'dans'."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "La moitié des quotidiens nationaux ont perdu des lecteurs cette année.",
+      "pt": "A metade dos jornais diários nacionais perdeu leitores este ano.",
+      "form": "Les fractions (la moitié, un tiers, un quart)"
+    },
+    {
+      "target": "Le journal a annoncé qu'un tiers de son budget serait consacré au numérique.",
+      "pt": "O jornal anunciou que um terço de seu orçamento seria dedicado ao digital.",
+      "form": "Les fractions (la moitié, un tiers, un quart)"
+    },
+    {
+      "target": "Près d'un quart des téléspectateurs ne regardent plus le journal télévisé.",
+      "pt": "Quase um quarto dos telespectadores não assiste mais ao telejornal.",
+      "form": "Les fractions (la moitié, un tiers, un quart)"
+    },
+    {
+      "target": "Une dizaine de fausses rumeurs ont circulé sur les réseaux sociaux hier.",
+      "pt": "Cerca de dez falsos rumores circularam nas redes sociais ontem.",
+      "form": "Les quantités approximatives (-aine)"
+    },
+    {
+      "target": "Le rédacteur en chef a reçu une centaine de lettres de plainte.",
+      "pt": "O editor-chefe recebeu cerca de cem cartas de reclamação.",
+      "form": "Les quantités approximatives (-aine)"
+    },
+    {
+      "target": "Une cinquantaine de manifestants se sont rassemblés devant le siège de la chaîne.",
+      "pt": "Cerca de cinquenta manifestantes se reuniram em frente à sede da emissora.",
+      "form": "Les quantités approximatives (-aine)"
+    },
+    {
+      "target": "Des dizaines d'internautes ont partagé cette manchette trompeuse.",
+      "pt": "Dezenas de internautas compartilharam essa manchete enganosa.",
+      "form": "Les quantités approximatives (-aine)"
+    },
+    {
+      "target": "La plupart des éditorialistes critiquent cette nouvelle mesure gouvernementale.",
+      "pt": "A maioria dos editorialistas critica essa nova medida governamental.",
+      "form": "Les proportions (la plupart, la majorité)"
+    },
+    {
+      "target": "La majorité des citoyens s'informent désormais via leur téléphone portable.",
+      "pt": "A maioria dos cidadãos se informa agora através de seu celular.",
+      "form": "Les proportions (la plupart, la majorité)"
+    },
+    {
+      "target": "Bien que la presse écrite souffre, la plupart des magazines spécialisés survivent.",
+      "pt": "Embora a imprensa escrita sofra, a maioria das revistas especializadas sobrevive.",
+      "form": "Les proportions (la plupart, la majorité)"
+    },
+    {
+      "target": "La majorité des chômeurs espèrent trouver un emploi rapidement selon ce reportage.",
+      "pt": "A maioria dos desempregados espera encontrar um emprego rapidamente segundo esta reportagem.",
+      "form": "Les proportions (la plupart, la majorité)"
+    },
+    {
+      "target": "Quatre-vingts pour cent des sondés ne font pas confiance aux médias traditionnels.",
+      "pt": "Oitenta por cento dos entrevistados não confiam na mídia tradicional.",
+      "form": "Les statistiques (pour cent, sur)"
+    },
+    {
+      "target": "Selon l'enquête, un Français sur quatre lit la presse locale tous les jours.",
+      "pt": "Segundo a pesquisa, um em cada quatro franceses lê a imprensa local todos os dias.",
+      "form": "Les statistiques (pour cent, sur)"
+    },
+    {
+      "target": "Les revenus publicitaires ont chuté de quinze pour cent au dernier trimestre.",
+      "pt": "A receita publicitária caiu quinze por cento no último trimestre.",
+      "form": "Les statistiques (pour cent, sur)"
+    }
+  ],
+  "outOfScope": [
+    "Regras complexas de concordância verbal com 'la plupart' ou frações (foco aqui é o vocabulário, não a gramática avançada de concordância).",
+    "Operações matemáticas complexas."
+  ],
+  "visualHint": "decision"
+}

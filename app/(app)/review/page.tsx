@@ -217,7 +217,7 @@ function ReviewContent() {
         <button
           type="button"
           onClick={handleRetry}
-          className="rounded-2xl px-8 py-4 text-base font-bold text-white cursor-pointer active:scale-[0.98]"
+          className="rounded-2xl px-8 py-4 text-base font-bold text-on-accent cursor-pointer active:scale-[0.98]"
           style={{ backgroundColor: MISTAKE_THEME.accent }}
         >
           Tentar novamente

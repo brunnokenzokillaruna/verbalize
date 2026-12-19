@@ -82,13 +82,13 @@ export function ImageMatchExercise({
           let ring = 'transparent';
           if (answered && isCorrect) {
             border = 'var(--color-success)';
-            ring = 'rgba(16, 185, 129, 0.2)';
+            ring = 'color-mix(in srgb, var(--color-success) 20%, transparent)';
           } else if (answered && isSelected && !isCorrect) {
             border = 'var(--color-error)';
-            ring = 'rgba(239, 68, 68, 0.2)';
+            ring = 'color-mix(in srgb, var(--color-error) 20%, transparent)';
           } else if (isSelected) {
             border = accentColor;
-            ring = isGallery ? 'color-mix(in srgb, var(--color-warning) 35%, transparent)' : 'rgba(29, 94, 212, 0.2)';
+            ring = isGallery ? 'color-mix(in srgb, var(--color-warning) 35%, transparent)' : 'color-mix(in srgb, var(--color-primary) 20%, transparent)';
           }
 
           const galleryRotate = isGallery ? (idx % 2 === 0 ? -1.5 : 1.5) : 0;
@@ -106,23 +106,23 @@ export function ImageMatchExercise({
               }
               className={`relative overflow-hidden transition-all duration-200 active:scale-[0.98] disabled:cursor-default ${
                 isGallery
-                  ? 'rounded-sm border-4 border-b-[16px] sm:border-[6px] sm:border-b-[20px] border-white shadow-md'
+                  ? 'rounded-sm border-4 border-b-[16px] sm:border-[6px] sm:border-b-[20px] border-light shadow-md'
                   : 'rounded-xl border-2'
               } ${isSelected && !answered ? 'z-10' : 'z-0'}`}
               style={{
-                borderColor: isGallery ? (isSelected && !answered ? accentColor : '#fff') : border,
+                borderColor: isGallery ? (isSelected && !answered ? accentColor : 'var(--color-light)') : border,
                 outline:
                   !isGallery && (isSelected || (answered && isCorrect))
                     ? `3px solid ${ring}`
                     : undefined,
                 boxShadow: isGallery
                   ? isSelected && !answered
-                    ? `0 0 0 3px ${accentColor}, 0 6px 18px rgba(0,0,0,0.18)`
+                    ? `0 0 0 3px ${accentColor}, 0 6px 18px color-mix(in srgb, var(--color-shadow) 18%, transparent)`
                     : answered && isCorrect
-                      ? `0 0 0 3px var(--color-success), 0 6px 16px rgba(0,0,0,0.12)`
+                      ? `0 0 0 3px var(--color-success), 0 6px 16px color-mix(in srgb, var(--color-shadow) 12%, transparent)`
                       : answered && isSelected && !isCorrect
-                        ? `0 0 0 3px var(--color-error), 0 6px 16px rgba(0,0,0,0.12)`
-                        : '0 3px 8px rgba(0,0,0,0.08)'
+                        ? `0 0 0 3px var(--color-error), 0 6px 16px color-mix(in srgb, var(--color-shadow) 12%, transparent)`
+                        : '0 3px 8px color-mix(in srgb, var(--color-shadow) 8%, transparent)'
                   : isSelected || (answered && isCorrect)
                     ? `0 0 0 4px ${ring}`
                     : undefined,
@@ -156,13 +156,13 @@ export function ImageMatchExercise({
                     className="absolute top-2 right-2 flex h-7 w-7 items-center justify-center rounded-full shadow-lg"
                     style={{ backgroundColor: accentColor }}
                   >
-                    <Check size={14} className="text-white" strokeWidth={3} />
+                    <Check size={14} className="text-on-accent" strokeWidth={3} />
                   </div>
                   <div
                     className="absolute bottom-0 inset-x-0 py-2 text-center"
                     style={{ backgroundColor: accentColor }}
                   >
-                    <span className="text-[10px] font-extrabold uppercase tracking-widest text-white">
+                    <span className="text-[10px] font-extrabold uppercase tracking-widest text-on-accent">
                       {isGallery ? 'Sua escolha' : 'Selecionada'}
                     </span>
                   </div>

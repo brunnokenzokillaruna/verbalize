@@ -156,4 +156,21 @@ assert(drill.options.length === 4, 'drill has 4 options');
 assert(drill.options.includes(drill.correctForm), 'drill options include correct form');
 assert(new Set(drill.options).size === 4, 'drill options unique');
 
+// English present repeats forms (do ×5, does ×3): building a drill must terminate for every pronoun.
+const englishDo = {
+  infinitive: 'do',
+  language: 'en',
+  translation: 'fazer',
+  conjugations: {
+    present: { I: 'do', you: 'do', he: 'does', she: 'does', it: 'does', we: 'do', they: 'do' },
+  },
+} as unknown as VerbDocument;
+for (let i = 0; i < 50; i++) {
+  const d = generateLocalDrill(englishDo, { preferredTense: 'present', allowedTenses: ['present'] });
+  if (d.options.length !== 4 || !d.options.includes(d.correctForm)) {
+    assert(false, 'English drill with repeated forms has 4 options incl. the answer');
+  }
+}
+assert(true, 'English drill with repeated forms terminates (50 runs)');
+
 console.log('\nAll cached-conjugation tests passed.');

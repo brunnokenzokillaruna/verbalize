@@ -84,6 +84,7 @@ export function useLessonFlow({
       knownVocabulary: store.knownVocabulary,
       masteredVocabulary: store.masteredVocabulary,
       previousTopics: getPreviousTopics(store.lesson.language, store.lesson.id),
+      lessonId: store.lesson.id,
       grammarBridge: store.grammarBridge,
     });
   }, [store]);
@@ -306,6 +307,9 @@ export function useLessonFlow({
           language: store.lesson.language,
           tag: store.lesson.tag,
           lessonRole: store.lesson.lessonRole,
+          level: store.lesson.level,
+          curriculumFocus: store.lesson.grammarFocus,
+          lessonId: store.lesson.id,
         })
       );
       devLog(`[Timing] Grammar bridge (${fromCache ? 'do cache' : 'gerado agora'}): ${(performance.now() - tBridge).toFixed(0)}ms`);

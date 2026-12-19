@@ -1,8 +1,9 @@
 'use client';
 
+import { useEffect, useRef } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { AudioPlayerButton } from '@/components/lesson/AudioPlayerButton';
-import { TENSE_ORDER, TENSE_LABELS } from '@/app/(app)/verbs/data';
+import { TENSE_GROUPS, TENSE_LABELS } from '@/app/(app)/verbs/data';
 import { getTenseUsage } from '@/lib/verbs/tenseUsage';
 import type { VerbDocument, SupportedLanguage, VerbTenseGuide } from '@/types';
 import type { VerbTenseKey } from '@/lib/verbs/tenseKeys';
@@ -53,237 +54,182 @@ function splitForms(
   return { singular, plural };
 }
 
-function FormRow({
-  pronoun,
-  form,
-  language,
-}: {
-  pronoun: string;
-  form: string;
-  language: SupportedLanguage;
-}) {
+function FormRow({ pronoun, form, language }: { pronoun: string; form: string; language: SupportedLanguage }) {
   return (
-    <div className="grid grid-cols-[4.5rem_minmax(0,1fr)_auto] items-center gap-x-3 px-1 py-2.5 sm:px-2">
-      <span className="text-sm font-medium text-text-muted tabular-nums">
-        {pronoun}
-      </span>
-      <span className="font-display text-lg font-semibold leading-snug text-text-primary">
+    <li className="grid grid-cols-[4.75rem_minmax(0,1fr)_auto] items-center gap-x-3 py-2">
+      <span className="text-[15px] text-text-muted">{pronoun}</span>
+      <span className="break-words font-display text-[19px] font-semibold leading-snug text-text-primary">
         {extractVerbOnlyForm(pronoun, form, language)}
       </span>
-      <AudioPlayerButton
-        text={getConjugationAudioText(pronoun, form, language)}
-        language={language}
-        size="sm"
-      />
+      <AudioPlayerButton text={getConjugationAudioText(pronoun, form, language)} language={language} size="sm" />
+    </li>
+  );
+}
+
+function FormGroup({ title, rows, language }: { title: string; rows: [string, string][]; language: SupportedLanguage }) {
+  if (rows.length === 0) return null;
+  return (
+    <div>
+      <h4 className="pb-1 text-[13px] font-semibold text-text-muted">{title}</h4>
+      <ul className="divide-y divide-border">
+        {rows.map(([pronoun, form]) => (
+          <FormRow key={pronoun} pronoun={pronoun} form={form} language={language} />
+        ))}
+      </ul>
     </div>
   );
 }
 
-export function VerbTenseList({
-  verb,
-  selectedTense,
-  onSelectTense,
-  language,
-}: VerbTenseListProps) {
-  const availableTenses = TENSE_ORDER.filter(
-    (t) => verb.conjugations?.[t as keyof typeof verb.conjugations],
-  );
+export function VerbTenseList({ verb, selectedTense, onSelectTense, language }: VerbTenseListProps) {
+  const panelRef = useRef<HTMLDivElement>(null);
+  const firstRender = useRef(true);
 
-  if (availableTenses.length === 0) return null;
+  const groups = TENSE_GROUPS.map((group) => ({
+    ...group,
+    tenses: group.tenses.filter((t) => verb.conjugations?.[t as keyof typeof verb.conjugations]),
+  })).filter((group) => group.tenses.length > 0);
+  const availableTenses = groups.flatMap((group) => group.tenses);
 
-  const activeTense = availableTenses.includes(selectedTense)
-    ? selectedTense
-    : availableTenses[0];
+  const activeTense = availableTenses.includes(selectedTense) ? selectedTense : availableTenses[0];
+
+  // Moving to another tense from the bottom buttons: bring its title back into view.
+  useEffect(() => {
+    if (firstRender.current) {
+      firstRender.current = false;
+      return;
+    }
+    const panel = panelRef.current;
+    if (panel && panel.getBoundingClientRect().top < 0) {
+      panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }, [activeTense]);
+
+  if (availableTenses.length === 0 || !activeTense) return null;
+
   const activeIndex = availableTenses.indexOf(activeTense);
   const forms = verb.conjugations[activeTense as keyof typeof verb.conjugations];
   const guide = resolveGuide(verb, activeTense as VerbTenseKey, language);
   const nextTense = availableTenses[activeIndex + 1];
   const prevTense = availableTenses[activeIndex - 1];
-  const groups = forms ? splitForms(forms, language) : null;
-
-  function go(delta: number) {
-    const next = availableTenses[activeIndex + delta];
-    if (next) onSelectTense(next);
-  }
+  const formGroups = forms ? splitForms(forms, language) : null;
+  const activeLabel = TENSE_LABELS[activeTense] ?? activeTense;
 
   return (
-    <section className="flex flex-col gap-5" aria-label="Conjugações">
-      {/* Tense navigation */}
+    <section className="flex flex-col gap-6" aria-labelledby="tense-picker-heading">
+      {/* Tense picker: every tense visible at once, grouped by when it happens */}
       <div className="flex flex-col gap-3">
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => go(-1)}
-            disabled={!prevTense}
-            aria-label="Tempo anterior"
-            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-border bg-surface text-text-secondary disabled:opacity-25 cursor-pointer disabled:cursor-default active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-          >
-            <ChevronLeft size={20} />
-          </button>
-
-          <div className="min-w-0 flex-1 text-center">
-            <p className="font-display text-2xl font-bold tracking-tight text-text-primary truncate">
-              {TENSE_LABELS[activeTense] ?? activeTense}
-            </p>
-            <p className="mt-0.5 text-xs font-medium text-text-muted tabular-nums">
-              {activeIndex + 1} de {availableTenses.length}
-            </p>
-          </div>
-
-          <button
-            type="button"
-            onClick={() => go(1)}
-            disabled={!nextTense}
-            aria-label="Próximo tempo"
-            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-border bg-surface text-text-secondary disabled:opacity-25 cursor-pointer disabled:cursor-default active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-          >
-            <ChevronRight size={20} />
-          </button>
-        </div>
-
-        {/* Jump chips — single accent (verb), not a rainbow */}
-        <div
-          role="tablist"
-          aria-label="Tempos verbais"
-          className="-mx-1 flex gap-1.5 overflow-x-auto px-1 pb-0.5 scrollbar-hide"
-        >
-          {availableTenses.map((tense) => {
-            const isActive = tense === activeTense;
-            return (
-              <button
-                key={tense}
-                type="button"
-                role="tab"
-                aria-selected={isActive}
-                onClick={() => onSelectTense(tense)}
-                className={`duo-level-chip shrink-0 rounded-full px-3.5 py-2 text-xs font-bold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verb ${
-                  isActive
-                    ? 'border border-transparent'
-                    : 'bg-surface text-text-muted border border-border hover:text-text-secondary'
-                }`}
-                style={
-                  isActive
-                    ? {
-                        backgroundColor: 'var(--color-verb)',
-                        color: 'var(--color-text-inverse)',
+        <h3 id="tense-picker-heading" className="font-display text-[19px] sm:text-xl font-bold leading-tight tracking-tight text-text-primary">
+          Escolha o tempo
+        </h3>
+        <div className="flex flex-col gap-2.5">
+          {groups.map((group) => (
+            <div key={group.key} className="grid grid-cols-[3.75rem_minmax(0,1fr)] sm:grid-cols-[5rem_minmax(0,1fr)] items-start gap-x-2 sm:gap-x-3" role="group" aria-label={group.label}>
+              <span className="pt-2 text-[13px] font-semibold text-text-muted">{group.label}</span>
+              <div className="flex flex-wrap gap-1.5">
+                {group.tenses.map((tense) => {
+                  const isActive = tense === activeTense;
+                  return (
+                    <button
+                      key={tense}
+                      type="button"
+                      aria-pressed={isActive}
+                      onClick={() => onSelectTense(tense)}
+                      className={`rounded-full border px-3 py-1.5 text-[13px] font-semibold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
+                        isActive
+                          ? 'border-transparent'
+                          : 'border-border bg-surface text-text-secondary hover:border-border-strong hover:text-text-primary'
+                      }`}
+                      style={
+                        isActive
+                          ? {
+                              color: 'var(--color-on-cover)',
+                              background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
+                              boxShadow: '0 2px 0 var(--color-primary-dark)',
+                            }
+                          : undefined
                       }
-                    : undefined
-                }
-              >
-                {TENSE_LABELS[tense] ?? tense}
-              </button>
-            );
-          })}
+                    >
+                      {TENSE_LABELS[tense] ?? tense}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
         </div>
       </div>
 
-      <div key={activeTense} className="flex flex-col gap-4 animate-slide-up">
-        {(guide.example.target || guide.whenToUse) && (
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
-            {guide.example.target ? (
-              <article className="flex h-full flex-col rounded-2xl border border-border bg-surface px-4 py-4 sm:px-5">
-                <p className="mb-2 text-xs font-bold uppercase tracking-wider text-text-muted">
-                  Exemplo
-                </p>
-                <div className="flex flex-1 items-start gap-3">
-                  <div className="min-w-0 flex-1">
-                    <p className="font-display text-lg font-semibold leading-snug text-text-primary">
-                      {guide.example.target}
-                    </p>
-                    <p className="mt-2 text-sm leading-relaxed text-text-secondary">
-                      {guide.example.portuguese}
-                    </p>
-                  </div>
-                  <AudioPlayerButton
-                    text={guide.example.target}
-                    language={language}
-                    size="sm"
-                  />
-                </div>
-              </article>
-            ) : null}
+      {/* The chosen tense */}
+      <div
+        ref={panelRef}
+        key={activeTense}
+        className="flex scroll-mt-4 flex-col gap-4 rounded-2xl border border-border bg-surface p-4 sm:p-6 animate-slide-up"
+        aria-live="polite"
+      >
+        <div>
+          <p className="text-[13px] font-semibold text-text-muted tabular-nums">
+            Tempo {activeIndex + 1} de {availableTenses.length}
+          </p>
+          <h3 className="mt-0.5 font-display text-[26px] sm:text-[28px] font-bold leading-tight tracking-tight text-text-primary">
+            {activeLabel}
+          </h3>
+          {guide.whenToUse && (
+            <p className="mt-2 max-w-[62ch] text-[15px] leading-relaxed text-text-secondary">{guide.whenToUse}</p>
+          )}
+        </div>
 
-            {guide.whenToUse ? (
-              <article
-                className="flex h-full flex-col rounded-2xl border border-border px-4 py-4 sm:px-5"
-                style={{
-                  backgroundColor:
-                    'color-mix(in srgb, var(--color-verb-bg) 55%, var(--color-surface))',
-                }}
-              >
-                <p className="mb-2 text-xs font-bold uppercase tracking-wider text-verb">
-                  Quando usar
-                </p>
-                <p className="flex-1 text-sm leading-relaxed text-text-secondary">
-                  {guide.whenToUse}
-                </p>
-              </article>
-            ) : null}
+        {formGroups && (
+          <div className="grid grid-cols-1 gap-x-8 gap-y-3 border-t border-border pt-3 sm:grid-cols-2" aria-label={`Formas no ${activeLabel}`}>
+            <FormGroup title="Singular" rows={formGroups.singular} language={language} />
+            <FormGroup title="Plural" rows={formGroups.plural} language={language} />
           </div>
         )}
 
-        {/* Forms */}
-        {groups && (
-          <div
-            className="rounded-2xl border border-border bg-surface px-3 py-2 sm:px-4"
-            role="table"
-            aria-label={`Formas no ${TENSE_LABELS[activeTense] ?? activeTense}`}
+        {guide.example.target && (
+          <figure className="rounded-xl px-4 py-3.5" style={{ backgroundColor: 'var(--color-surface-raised)' }}>
+            <figcaption className="text-[13px] font-semibold text-text-muted">Exemplo</figcaption>
+            <div className="mt-1 flex items-start gap-3">
+              <blockquote className="min-w-0 flex-1">
+                <p className="font-display text-[17px] font-semibold leading-snug text-text-primary">{guide.example.target}</p>
+                {guide.example.portuguese && (
+                  <p className="mt-1 text-sm leading-relaxed text-text-secondary">{guide.example.portuguese}</p>
+                )}
+              </blockquote>
+              <AudioPlayerButton text={guide.example.target} language={language} size="sm" />
+            </div>
+          </figure>
+        )}
+      </div>
+
+      {/* Step through the tenses in order */}
+      <div className="flex gap-2">
+        {prevTense && (
+          <button
+            type="button"
+            onClick={() => onSelectTense(prevTense)}
+            aria-label={`Tempo anterior: ${TENSE_LABELS[prevTense] ?? prevTense}`}
+            className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-border bg-surface text-text-secondary transition-transform active:translate-y-0.5 cursor-pointer hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
           >
-            {groups.singular.length > 0 && (
-              <div role="rowgroup">
-                <p className="px-1 pt-2 pb-1 text-xs font-bold uppercase tracking-wider text-text-muted sm:px-2">
-                  Singular
-                </p>
-                {groups.singular.map(([pronoun, form]) => (
-                  <FormRow
-                    key={pronoun}
-                    pronoun={pronoun}
-                    form={form}
-                    language={language}
-                  />
-                ))}
-              </div>
-            )}
-
-            {groups.plural.length > 0 && (
-              <div
-                role="rowgroup"
-                className={groups.singular.length > 0 ? 'mt-1 border-t border-border pt-1' : undefined}
-              >
-                <p className="px-1 pt-2 pb-1 text-xs font-bold uppercase tracking-wider text-text-muted sm:px-2">
-                  Plural
-                </p>
-                {groups.plural.map(([pronoun, form]) => (
-                  <FormRow
-                    key={pronoun}
-                    pronoun={pronoun}
-                    form={form}
-                    language={language}
-                  />
-                ))}
-              </div>
-            )}
-          </div>
+            <ChevronLeft size={20} aria-hidden />
+          </button>
         )}
-
-        {/* Continue CTA */}
         {nextTense ? (
           <button
             type="button"
             onClick={() => onSelectTense(nextTense)}
-            className="flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3.5 text-sm font-bold cursor-pointer transition-transform active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verb focus-visible:ring-offset-2"
+            className="flex h-12 min-w-0 flex-1 items-center justify-center gap-2 rounded-xl px-4 text-[15px] font-bold transition-transform active:translate-y-0.5 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
             style={{
-              backgroundColor: 'var(--color-verb)',
-              color: 'var(--color-text-inverse)',
-              boxShadow: '0 3px 0 color-mix(in srgb, var(--color-verb) 65%, #000)',
+              color: 'var(--color-on-cover)',
+              background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
+              boxShadow: '0 3px 0 var(--color-primary-dark)',
             }}
           >
-            Próximo: {TENSE_LABELS[nextTense] ?? nextTense}
-            <ChevronRight size={18} aria-hidden />
+            <span className="truncate">Próximo: {TENSE_LABELS[nextTense] ?? nextTense}</span>
+            <ChevronRight size={18} className="shrink-0" aria-hidden />
           </button>
         ) : (
-          <p className="py-2 text-center text-sm font-medium text-text-muted">
-            Você viu todos os tempos deste verbo
+          <p className="flex h-12 flex-1 items-center justify-center text-center text-sm font-medium text-text-muted">
+            Você viu todos os tempos deste verbo.
           </p>
         )}
       </div>

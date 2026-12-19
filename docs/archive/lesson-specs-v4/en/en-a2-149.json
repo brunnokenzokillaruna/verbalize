@@ -1,0 +1,132 @@
+{
+  "lessonId": "en-a2-149",
+  "language": "en",
+  "level": "A2",
+  "focusSummary": "O aluno aprenderá a conectar ideias simples usando as conjunções básicas 'and' (adição), 'but' (contraste), 'so' (consequência) e 'because' (causa).",
+  "forms": [
+    {
+      "name": "and",
+      "whenToUse": "Para adicionar informações ou ligar ideias semelhantes.",
+      "pattern": "[Ideia 1] + and + [Ideia 2]",
+      "ptEquivalent": "Equivale ao 'e' em português.",
+      "example": {
+        "target": "I need to buy milk and eggs.",
+        "pt": "Preciso comprar leite e ovos."
+      }
+    },
+    {
+      "name": "but",
+      "whenToUse": "Para mostrar contraste ou uma ideia oposta à anterior.",
+      "pattern": "[Ideia 1] + but + [Ideia 2]",
+      "ptEquivalent": "Equivale ao 'mas' em português.",
+      "example": {
+        "target": "I like apples, but I don't like bananas.",
+        "pt": "Eu gosto de maçãs, mas eu não gosto de bananas."
+      }
+    },
+    {
+      "name": "so",
+      "whenToUse": "Para mostrar o resultado ou a consequência de uma situação.",
+      "pattern": "[Causa] + so + [Resultado]",
+      "ptEquivalent": "Equivale a 'então' ou 'por isso' em português.",
+      "example": {
+        "target": "I was hungry, so I made a sandwich.",
+        "pt": "Eu estava com fome, então eu fiz um sanduíche."
+      }
+    },
+    {
+      "name": "because",
+      "whenToUse": "Para explicar o motivo ou a causa de uma situação.",
+      "pattern": "[Resultado] + because + [Causa]",
+      "ptEquivalent": "Equivale ao 'porque' (de resposta/motivo) em português.",
+      "example": {
+        "target": "I made a sandwich because I was hungry.",
+        "pt": "Eu fiz um sanduíche porque eu estava com fome."
+      }
+    }
+  ],
+  "mainContrast": "A diferença lógica entre 'so' (que introduz o resultado) e 'because' (que introduz a causa).",
+  "brazilianTraps": [
+    {
+      "wrong": "I didn't buy the meat why it was expensive.",
+      "right": "I didn't buy the meat because it was expensive.",
+      "ptThought": "Eu não comprei a carne porque estava cara.",
+      "why": "Em português, usamos 'por que' para perguntas e 'porque' para respostas, com som idêntico. Em inglês, 'why' é usado para perguntas, e 'because' é usado para dar o motivo ou a resposta."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "We washed the vegetables and cut the meat.",
+      "pt": "Nós lavamos os vegetais e cortamos a carne.",
+      "form": "and"
+    },
+    {
+      "target": "She went to the supermarket and bought some fruit.",
+      "pt": "Ela foi ao supermercado e comprou algumas frutas.",
+      "form": "and"
+    },
+    {
+      "target": "I want to make a cake, but we don't have flour.",
+      "pt": "Eu quero fazer um bolo, mas nós não temos farinha.",
+      "form": "but"
+    },
+    {
+      "target": "The apples are cheap, but the strawberries are expensive.",
+      "pt": "As maçãs estão baratas, mas os morangos estão caros.",
+      "form": "but"
+    },
+    {
+      "target": "He likes coffee, but he doesn't like tea.",
+      "pt": "Ele gosta de café, mas ele não gosta de chá.",
+      "form": "but"
+    },
+    {
+      "target": "We didn't have sugar, so I used honey.",
+      "pt": "Nós não tínhamos açúcar, então eu usei mel.",
+      "form": "so"
+    },
+    {
+      "target": "The market is closed, so we need to eat out.",
+      "pt": "O mercado está fechado, então nós precisamos comer fora.",
+      "form": "so"
+    },
+    {
+      "target": "I was very thirsty, so I drank a glass of water.",
+      "pt": "Eu estava com muita sede, então eu bebi um copo de água.",
+      "form": "so"
+    },
+    {
+      "target": "I bought this cheese because it is delicious.",
+      "pt": "Eu comprei este queijo porque ele é delicioso.",
+      "form": "because"
+    },
+    {
+      "target": "We can't bake the bread because the oven is broken.",
+      "pt": "Nós não podemos assar o pão porque o forno está quebrado.",
+      "form": "because"
+    },
+    {
+      "target": "She drinks a lot of water because it is healthy.",
+      "pt": "Ela bebe muita água porque é saudável.",
+      "form": "because"
+    },
+    {
+      "target": "I didn't buy the tomatoes because they were bad.",
+      "pt": "Eu não comprei os tomates porque eles estavam ruins.",
+      "form": "because",
+      "note": "Contraste direto com a próxima frase usando 'so'."
+    },
+    {
+      "target": "The tomatoes were bad, so I didn't buy them.",
+      "pt": "Os tomates estavam ruins, então eu não os comprei.",
+      "form": "so",
+      "note": "Contraste direto com a frase anterior usando 'because'."
+    }
+  ],
+  "outOfScope": [
+    "Conjunções avançadas de concessão ou conclusão (although, however, therefore).",
+    "A preposição 'because of' seguida de substantivo (ex: because of the rain).",
+    "Conectores de tempo como 'when' e 'while' (serão ensinados na lição 154)."
+  ],
+  "visualHint": "decision"
+}

@@ -117,18 +117,18 @@ export function VoicemailDictationExercise({
       <div
         className="flex items-start gap-3 rounded-xl p-4"
         style={{
-          backgroundColor: 'rgba(8, 145, 178, 0.08)',
-          border: '1px solid rgba(8, 145, 178, 0.25)',
+          backgroundColor: 'color-mix(in srgb, var(--color-info) 8%, transparent)',
+          border: '1px solid color-mix(in srgb, var(--color-info) 25%, transparent)',
         }}
       >
         <div
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg"
-          style={{ backgroundColor: 'rgba(8, 145, 178, 0.15)', color: '#0891b2' }}
+          style={{ backgroundColor: 'color-mix(in srgb, var(--color-info) 15%, transparent)', color: 'var(--color-info)' }}
         >
           <Voicemail size={18} />
         </div>
         <div>
-          <p className="text-[10px] font-black uppercase tracking-widest text-[#0891b2] mb-1">
+          <p className="text-[10px] font-black uppercase tracking-widest text-info mb-1">
             Correio de voz
           </p>
           <p className="text-sm font-medium leading-relaxed text-[var(--color-text-primary)]">
@@ -174,7 +174,7 @@ export function VoicemailDictationExercise({
 
         {isSubmitting && (
           <div className="absolute inset-x-0 bottom-4 flex justify-center">
-            <div className="flex items-center gap-2 rounded-full px-3.5 py-1 bg-[var(--color-surface)] shadow-sm ring-1 ring-black/5">
+            <div className="flex items-center gap-2 rounded-full px-3.5 py-1 bg-[var(--color-surface)] shadow-sm ring-1 ring-text-primary/5">
               <Loader2 size={12} className="animate-spin text-[var(--color-primary)]" />
               <span className="text-[10px] font-black uppercase tracking-widest text-[var(--color-text-muted)]">
                 Verificando…
@@ -199,7 +199,7 @@ export function VoicemailDictationExercise({
           </div>
 
           {data.key_points && data.key_points.length > 0 && (
-            <div className="rounded-xl p-4 border-l-4 border-[#0891b2]/40 bg-[var(--color-surface-raised)]">
+            <div className="rounded-xl p-4 border-l-4 border-info/40 bg-[var(--color-surface-raised)]">
               <p className="text-[10px] font-black uppercase tracking-wider text-[var(--color-text-muted)] mb-2">
                 Pontos principais
               </p>
@@ -212,9 +212,9 @@ export function VoicemailDictationExercise({
           )}
 
           {aiNote && (
-            <div className="rounded-xl p-4.5 border-l-4 border-amber-500/40 bg-[var(--color-surface-raised)]">
+            <div className="rounded-xl p-4.5 border-l-4 border-warning/40 bg-[var(--color-surface-raised)]">
               <div className="flex items-center gap-2 mb-2">
-                <Lightbulb size={15} className="text-amber-500" />
+                <Lightbulb size={15} className="text-warning" />
                 <span className="text-[10px] font-black uppercase tracking-wider text-[var(--color-text-muted)]">
                   Dica
                 </span>

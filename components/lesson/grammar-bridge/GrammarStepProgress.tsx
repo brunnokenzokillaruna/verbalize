@@ -54,7 +54,7 @@ export function GrammarStepProgress({
               <div className="relative h-1.5 sm:h-2 w-full overflow-hidden rounded-full bg-surface-raised">
                 <div
                   className={[
-                    'absolute left-0 top-0 h-full w-full bg-gradient-to-r from-primary to-[#2563eb] transition-opacity duration-300 ease-out',
+                    'absolute left-0 top-0 h-full w-full bg-gradient-to-r from-primary to-info transition-opacity duration-300 ease-out',
                     isReached ? 'opacity-100' : 'opacity-0',
                   ].join(' ')}
                 />

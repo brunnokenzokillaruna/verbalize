@@ -149,7 +149,7 @@ export function FormulaLine({
   return (
     <div className="flex flex-wrap items-center justify-center gap-2">
       {parts.map((part, i) => {
-        const role = slotRole(i, parts.length);
+        const role = slotRole(i, parts.length, part);
         const selected = activeIndex === i;
         const className = [
           'px-2.5 py-1.5 rounded-xl text-xs font-bold shadow-sm',
@@ -259,7 +259,7 @@ export function FormulaExampleCard({
           onWordClick={onWordClick}
           emphasis={emphasis}
           className="text-base font-bold text-[var(--color-text-primary)] leading-relaxed"
-          highlightClassName="bg-[var(--color-primary)] text-white px-1 py-0.5 rounded"
+          highlightClassName="bg-[var(--color-primary)] text-on-accent px-1 py-0.5 rounded"
         />
       )}
       <p className="text-sm italic text-[var(--color-text-secondary)]">
@@ -316,7 +316,7 @@ function FormulaBuild({ formula, portuguese }: { formula: string; portuguese: st
       <p className="text-sm text-center text-text-secondary">{portuguese}</p>
       <div className="flex flex-wrap justify-center gap-2 min-h-[44px]">
         {picked.map((index) => (
-          <span key={index} className={`px-2.5 py-1.5 rounded-xl text-xs font-bold ${SLOT_CLASS[slotRole(index, parts.length)]}`}>
+          <span key={index} className={`px-2.5 py-1.5 rounded-xl text-xs font-bold ${SLOT_CLASS[slotRole(index, parts.length, parts[index])]}`}>
             {chipLabel(parts[index])}
           </span>
         ))}
@@ -327,7 +327,7 @@ function FormulaBuild({ formula, portuguese }: { formula: string; portuguese: st
             key={index}
             type="button"
             onClick={() => tap(index)}
-            className={`px-2.5 py-2 rounded-xl text-xs font-bold min-h-[44px] ${SLOT_CLASS[slotRole(index, parts.length)]}`}
+            className={`px-2.5 py-2 rounded-xl text-xs font-bold min-h-[44px] ${SLOT_CLASS[slotRole(index, parts.length, parts[index])]}`}
           >
             {chipLabel(parts[index])}
           </button>
@@ -499,9 +499,9 @@ export function RetentionCheckCard({
               className={[
                 'rounded-xl px-4 py-3 text-left text-sm font-medium border transition-colors',
                 showResult && isCorrect
-                  ? 'border-emerald-500/40 bg-emerald-500/10 text-[var(--color-text-primary)]'
+                  ? 'border-success/40 bg-success/10 text-[var(--color-text-primary)]'
                   : showResult && wasPicked && !isCorrect
-                    ? 'border-red-500/30 bg-red-500/5 text-[var(--color-text-secondary)]'
+                    ? 'border-error/30 bg-error/5 text-[var(--color-text-secondary)]'
                     : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-text-secondary)] hover:border-[var(--color-primary)]/30',
               ].join(' ')}
             >

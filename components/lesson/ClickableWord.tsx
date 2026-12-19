@@ -48,7 +48,7 @@ export function ClickableWord({
   if (isNewVocabulary || isNewVerb) {
     const mainColor = isNewVerb ? 'var(--color-verb)' : 'var(--color-vocab)';
     const bgColor = isNewVerb ? 'var(--color-verb-bg)' : 'var(--color-vocab-bg)';
-    const rippleBorderColor = isNewVerb ? 'rgba(124, 58, 237, 0.25)' : 'rgba(217, 119, 6, 0.25)';
+    const rippleBorderColor = isNewVerb ? 'color-mix(in srgb, var(--color-verb) 25%, transparent)' : 'color-mix(in srgb, var(--color-vocab) 25%, transparent)';
 
     return (
       <span

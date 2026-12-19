@@ -20,7 +20,7 @@ export function MissionStepGuide({ activeStep }: MissionStepGuideProps) {
                 className={[
                   'flex h-7 w-7 sm:h-8 sm:w-8 items-center justify-center rounded-full text-xs font-black shrink-0 transition-colors',
                   isActive
-                    ? 'bg-success text-white shadow-sm'
+                    ? 'bg-success text-on-accent shadow-sm'
                     : isPast
                       ? 'bg-success/15 text-success'
                       : 'bg-surface-raised text-text-muted border border-border',

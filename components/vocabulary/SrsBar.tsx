@@ -3,12 +3,12 @@ import React from 'react';
 export const SRS_LABELS = ['Iniciante', 'Básico', 'Aprendendo', 'Bom', 'Ótimo', 'Dominado'];
 
 export const SRS_BAR_COLOR = [
-  '#ef4444', // 0 — red
-  '#f97316', // 1 — orange
-  '#eab308', // 2 — yellow
-  '#3b82f6', // 3 — blue
-  '#10b981', // 4 — emerald
-  '#059669', // 5 — green
+  'var(--color-error)', // 0 — stamp red
+  'var(--color-vocab)', // 1 — terracotta
+  'var(--color-gold-dark)', // 2 — gold
+  'var(--color-success)', // 3 — olive
+  'var(--color-success)', // 4 — green
+  'var(--color-success)', // 5 — deep green
 ];
 
 export function formatNextReview(ts: { toDate?: () => Date } | Date | null | undefined): string {

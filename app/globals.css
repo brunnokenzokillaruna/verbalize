@@ -1,5 +1,92 @@
 @import 'tailwindcss';
 
+/*
+ * Verbalize colour system — "Bandeira" palette.
+ *
+ * Every colour in the app comes from this file. Two layers:
+ *   1. Raw palette (@theme below): the Brazilian flag hues — verde, amarelo, azul,
+ *      branco — plus neutral and vermelho (needed for error feedback) scales.
+ *      Tailwind's default palette is switched off, so only these names exist.
+ *   2. Semantic tokens (:root / .dark): what components use (primary, surface,
+ *      success, vocab…). They point at the raw palette and change with the theme.
+ *
+ * To restyle the app, change the values here; components never hold raw colours.
+ */
+@theme static {
+  --color-*: initial;
+
+  --color-branco: #ffffff;
+  --color-preto: #000000;
+
+  /* Verde bandeira (#009C3B) */
+  --color-verde-50:  #e8f7ee;
+  --color-verde-100: #c9edd7;
+  --color-verde-200: #96dbb2;
+  --color-verde-300: #5cc489;
+  --color-verde-400: #26ae62;
+  --color-verde-500: #009c3b;
+  --color-verde-600: #008533;
+  --color-verde-700: #006b2a;
+  --color-verde-800: #075224;
+  --color-verde-900: #0a3d1e;
+  --color-verde-950: #052513;
+
+  /* Amarelo ouro (#FFDF00) */
+  --color-amarelo-50:  #fffbe0;
+  --color-amarelo-100: #fff4b3;
+  --color-amarelo-200: #ffeb75;
+  --color-amarelo-300: #ffe433;
+  --color-amarelo-400: #ffdf00;
+  --color-amarelo-500: #f2c500;
+  --color-amarelo-600: #d1a200;
+  --color-amarelo-700: #a67c00;
+  --color-amarelo-800: #7a5b00;
+  --color-amarelo-900: #4d3a00;
+  --color-amarelo-950: #2e2200;
+
+  /* Azul anil (#002776) */
+  --color-azul-50:  #eaf0fb;
+  --color-azul-100: #ccdaf5;
+  --color-azul-200: #9ab4ea;
+  --color-azul-300: #6189da;
+  --color-azul-400: #3463c7;
+  --color-azul-500: #1a47a8;
+  --color-azul-600: #0f3990;
+  --color-azul-700: #002776;
+  --color-azul-800: #021e5c;
+  --color-azul-900: #041743;
+  --color-azul-950: #030e2b;
+
+  /* Neutros levemente azulados */
+  --color-neutro-50:  #f7f9fc;
+  --color-neutro-100: #eef2f7;
+  --color-neutro-200: #dfe5ee;
+  --color-neutro-300: #c5cedb;
+  --color-neutro-400: #94a0b3;
+  --color-neutro-500: #66728a;
+  --color-neutro-600: #4a5569;
+  --color-neutro-700: #343d4f;
+  --color-neutro-800: #1e2638;
+  --color-neutro-900: #10182a;
+  --color-neutro-950: #0a1020;
+
+  /* Vermelho: só para erro */
+  --color-vermelho-50:  #fdecec;
+  --color-vermelho-100: #fad4d4;
+  --color-vermelho-300: #f4a3a3;
+  --color-vermelho-400: #f07a7a;
+  --color-vermelho-500: #e04b47;
+  --color-vermelho-600: #c9302c;
+  --color-vermelho-700: #a32622;
+  --color-vermelho-900: #4a1010;
+  --color-vermelho-950: #2c0909;
+
+  /* Papel do passaporte */
+  --color-papel-50:  #fdfcf5;
+  --color-papel-100: #f4f6ec;
+  --color-papel-900: #0d1526;
+}
+
 @theme inline {
   --color-bg: var(--color-bg);
   --color-surface: var(--color-surface);
@@ -15,11 +102,20 @@
   --color-bridge-bg: var(--color-bridge-bg);
   --color-success: var(--color-success);
   --color-success-bg: var(--color-success-bg);
+  --color-success-light: var(--color-success-light);
   --color-error: var(--color-error);
   --color-error-bg: var(--color-error-bg);
   --color-warning: var(--color-warning);
   --color-warning-bg: var(--color-warning-bg);
   --color-warning-border: var(--color-warning-border);
+  --color-info: var(--color-info);
+  --color-info-bg: var(--color-info-bg);
+  --color-highlight: var(--color-highlight);
+  --color-highlight-bg: var(--color-highlight-bg);
+  --color-on-highlight: var(--color-on-highlight);
+  --color-gold: var(--color-gold);
+  --color-gold-dark: var(--color-gold-dark);
+  --color-gold-light: var(--color-gold-light);
   --color-text-primary: var(--color-text-primary);
   --color-text-secondary: var(--color-text-secondary);
   --color-text-muted: var(--color-text-muted);
@@ -27,82 +123,147 @@
   --color-on-accent: var(--color-on-accent);
   --color-border: var(--color-border);
   --color-border-strong: var(--color-border-strong);
+  --color-light: var(--color-light);
+  --color-shadow: var(--color-shadow);
+  --color-scrim: var(--color-scrim);
+  --color-paper: var(--color-paper);
+  --color-paper-2: var(--color-paper-2);
+  --color-cover: var(--color-cover);
+  --color-cover-deep: var(--color-cover-deep);
+  --color-on-cover: var(--color-on-cover);
+  --color-logo-amarelo: var(--color-logo-amarelo);
+  --color-logo-verde: var(--color-logo-verde);
+  --color-logo-azul: var(--color-logo-azul);
 }
 
 /* ─── Light Mode Tokens ──────────────────────────────────────────────────────── */
 
 :root {
   color-scheme: light;
-  --color-bg:            #fafaf7;
-  --color-surface:       #ffffff;
-  --color-surface-raised:#f4f3ef;
+  --color-bg:             var(--color-neutro-50);
+  --color-surface:        var(--color-branco);
+  --color-surface-raised: var(--color-neutro-100);
 
-  --color-primary:       #1d5ed4;
-  --color-primary-light: #ebf3ff;
-  --color-primary-dark:  #1648a8;
+  /* Verde: ação principal */
+  --color-primary:        var(--color-verde-600);
+  --color-primary-light:  var(--color-verde-50);
+  --color-primary-dark:   var(--color-verde-700);
 
-  --color-vocab:         #d97706;
-  --color-vocab-bg:      #fef3c7;
-  --color-verb:          #7c3aed;
-  --color-verb-bg:       #f3e8ff;
-  --color-bridge:        #6b7280;
-  --color-bridge-bg:     #f3f4f6;
+  /* Papéis pedagógicos: vocabulário em ouro, verbos em azul */
+  --color-vocab:          var(--color-amarelo-700);
+  --color-vocab-bg:       var(--color-amarelo-50);
+  --color-verb:           var(--color-azul-600);
+  --color-verb-bg:        var(--color-azul-50);
+  --color-bridge:         var(--color-neutro-500);
+  --color-bridge-bg:      var(--color-neutro-100);
 
-  --color-success:       #059669;
-  --color-success-bg:    #d1fae5;
-  --color-error:         #dc2626;
-  --color-error-bg:      #fee2e2;
-  --color-warning:       #b45309;
-  --color-warning-bg:    #fff4e5;
-  --color-warning-border:#f5c98a;
+  --color-success:        var(--color-verde-600);
+  --color-success-bg:     var(--color-verde-50);
+  --color-success-light:  var(--color-verde-50);
+  --color-error:          var(--color-vermelho-600);
+  --color-error-bg:       var(--color-vermelho-50);
+  --color-warning:        var(--color-amarelo-800);
+  --color-warning-bg:     var(--color-amarelo-50);
+  --color-warning-border: var(--color-amarelo-300);
+  --color-info:           var(--color-azul-500);
+  --color-info-bg:        var(--color-azul-50);
+  --color-highlight:      var(--color-amarelo-400);
+  --color-highlight-bg:   var(--color-amarelo-100);
+  --color-on-highlight:   var(--color-azul-800);
 
-  --color-text-primary:  #1c1917;
-  --color-text-secondary:#57534e;
-  --color-text-muted:    #78716c;
-  --color-text-inverse:  #ffffff;
-  --color-on-accent:     #ffffff;
+  /* Ouro: carimbos, selos e detalhes do passaporte */
+  --color-gold:           var(--color-amarelo-600);
+  --color-gold-dark:      var(--color-amarelo-700);
+  --color-gold-light:     var(--color-amarelo-200);
 
-  --color-border:        #e7e5e0;
-  --color-border-strong: #c7c4be;
-  --color-bg-rgb:        250, 250, 247;
+  --color-text-primary:   var(--color-azul-950);
+  --color-text-secondary: var(--color-neutro-600);
+  --color-text-muted:     var(--color-neutro-500);
+  --color-text-inverse:   var(--color-branco);
+  --color-on-accent:      var(--color-branco);
+
+  --color-border:         var(--color-neutro-200);
+  --color-border-strong:  var(--color-neutro-300);
+
+  --color-light:          var(--color-branco);
+  --color-shadow:         var(--color-azul-950);
+  --color-scrim:          var(--color-azul-950);
+
+  /* Passaporte: papel claro, capa verde (padrão) */
+  --color-paper:          var(--color-papel-50);
+  --color-paper-2:        var(--color-papel-100);
+  --color-cover:          var(--color-verde-700);
+  --color-cover-deep:     var(--color-verde-800);
+  --color-on-cover:       var(--color-amarelo-100);
+
+  /* Logo: as três asas, nas cores da bandeira */
+  --color-logo-amarelo:   var(--color-amarelo-500);
+  --color-logo-verde:     var(--color-verde-500);
+  --color-logo-azul:      var(--color-azul-500);
+
 }
 
 /* ─── Dark Mode Tokens ───────────────────────────────────────────────────────── */
 
 .dark {
   color-scheme: dark;
-  --color-bg:            #111827;
-  --color-surface:       #1f2937;
-  --color-surface-raised:#374151;
+  --color-bg:             var(--color-neutro-950);
+  --color-surface:        var(--color-neutro-900);
+  --color-surface-raised: var(--color-neutro-800);
 
-  --color-primary:       #3b82f6;
-  --color-primary-light: #1e3a5f;
-  --color-primary-dark:  #60a5fa;
+  --color-primary:        var(--color-verde-500);
+  --color-primary-light:  color-mix(in srgb, var(--color-verde-500) 18%, var(--color-neutro-900));
+  --color-primary-dark:   var(--color-verde-300);
 
-  --color-vocab:         #fbbf24;
-  --color-vocab-bg:      #3d2e00;
-  --color-verb:          #c084fc;
-  --color-verb-bg:       #2e1065;
-  --color-bridge:        #9ca3af;
-  --color-bridge-bg:     #1f2937;
+  --color-vocab:          var(--color-amarelo-400);
+  --color-vocab-bg:       color-mix(in srgb, var(--color-amarelo-400) 14%, var(--color-neutro-900));
+  --color-verb:           var(--color-azul-300);
+  --color-verb-bg:        color-mix(in srgb, var(--color-azul-400) 22%, var(--color-neutro-900));
+  --color-bridge:         var(--color-neutro-400);
+  --color-bridge-bg:      var(--color-neutro-800);
 
-  --color-success:       #10b981;
-  --color-success-bg:    #064e3b;
-  --color-error:         #f87171;
-  --color-error-bg:      #450a0a;
-  --color-warning:       #fbbf24;
-  --color-warning-bg:    #3b2a06;
-  --color-warning-border:#78450f;
+  --color-success:        var(--color-verde-400);
+  --color-success-bg:     color-mix(in srgb, var(--color-verde-500) 16%, var(--color-neutro-900));
+  --color-success-light:  color-mix(in srgb, var(--color-verde-500) 16%, var(--color-neutro-900));
+  --color-error:          var(--color-vermelho-400);
+  --color-error-bg:       color-mix(in srgb, var(--color-vermelho-500) 16%, var(--color-neutro-900));
+  --color-warning:        var(--color-amarelo-300);
+  --color-warning-bg:     color-mix(in srgb, var(--color-amarelo-400) 12%, var(--color-neutro-900));
+  --color-warning-border: var(--color-amarelo-800);
+  --color-info:           var(--color-azul-300);
+  --color-info-bg:        color-mix(in srgb, var(--color-azul-400) 20%, var(--color-neutro-900));
+  --color-highlight:      var(--color-amarelo-400);
+  --color-highlight-bg:   color-mix(in srgb, var(--color-amarelo-400) 16%, var(--color-neutro-900));
+  --color-on-highlight:   var(--color-azul-900);
 
-  --color-text-primary:  #f9fafb;
-  --color-text-secondary:#d1d5db;
-  --color-text-muted:    #6b7280;
-  --color-text-inverse:  #111827;
-  --color-on-accent:     #ffffff;
+  --color-gold:           var(--color-amarelo-400);
+  --color-gold-dark:      var(--color-amarelo-500);
+  --color-gold-light:     var(--color-amarelo-200);
 
-  --color-border:        #374151;
-  --color-border-strong: #4b5563;
-  --color-bg-rgb:        17, 24, 39;
+  --color-text-primary:   var(--color-neutro-50);
+  --color-text-secondary: var(--color-neutro-300);
+  --color-text-muted:     var(--color-neutro-400);
+  --color-text-inverse:   var(--color-neutro-950);
+  --color-on-accent:      var(--color-branco);
+
+  --color-border:         var(--color-neutro-700);
+  --color-border-strong:  var(--color-neutro-600);
+
+  --color-light:          var(--color-branco);
+  --color-shadow:         var(--color-preto);
+  --color-scrim:          var(--color-preto);
+
+  --color-paper:          var(--color-neutro-900);
+  --color-paper-2:        var(--color-papel-900);
+  --color-cover:          var(--color-verde-700);
+  --color-cover-deep:     var(--color-verde-900);
+  --color-on-cover:       var(--color-amarelo-100);
+
+  /* Logo: tons mais claros para ler bem no fundo escuro */
+  --color-logo-amarelo:   var(--color-amarelo-400);
+  --color-logo-verde:     var(--color-verde-400);
+  --color-logo-azul:      var(--color-azul-300);
+
 }
 
 /* ─── Base Styles ────────────────────────────────────────────────────────────── */
@@ -228,9 +389,9 @@ body {
 }
 
 @keyframes pulse-ring {
-  0%   { box-shadow: 0 0 0 0 rgba(29, 94, 212, 0.3); }
-  70%  { box-shadow: 0 0 0 8px rgba(29, 94, 212, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(29, 94, 212, 0); }
+  0%   { box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-primary) 30%, transparent); }
+  70%  { box-shadow: 0 0 0 8px color-mix(in srgb, var(--color-primary) 0%, transparent); }
+  100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-primary) 0%, transparent); }
 }
 
 @keyframes float {
@@ -244,8 +405,8 @@ body {
 }
 
 @keyframes glow-amber {
-  0%, 100% { box-shadow: 0 0 12px 0 rgba(217, 119, 6, 0.25); }
-  50%       { box-shadow: 0 0 24px 4px rgba(217, 119, 6, 0.45); }
+  0%, 100% { box-shadow: 0 0 12px 0 color-mix(in srgb, var(--color-vocab) 25%, transparent); }
+  50%       { box-shadow: 0 0 24px 4px color-mix(in srgb, var(--color-vocab) 45%, transparent); }
 }
 
 @keyframes scale-in {
@@ -312,10 +473,10 @@ body {
 }
 .card-lift:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--color-shadow) 10%, transparent);
 }
 .dark .card-lift:hover {
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--color-shadow) 35%, transparent);
 }
 
 /* ─── CTA shimmer button ─────────────────────────────────────────────────────── */
@@ -327,7 +488,7 @@ body {
   background: linear-gradient(
     105deg,
     transparent 30%,
-    rgba(255, 255, 255, 0.12) 50%,
+    color-mix(in srgb, var(--color-light) 12%, transparent) 50%,
     transparent 70%
   );
   background-size: 200% 100%;
@@ -361,7 +522,7 @@ body {
   position: absolute;
   inset: -10px;
   border-radius: 50%;
-  border: 2px dashed rgba(201, 162, 39, 0.45);
+  border: 2px dashed color-mix(in srgb, var(--color-gold) 45%, transparent);
   animation: pulse-ring 2.4s ease-out infinite;
   pointer-events: none;
 }
@@ -372,7 +533,7 @@ body {
 }
 .duo-cta:active > div {
   transform: translateY(2px);
-  box-shadow: 0 4px 12px rgba(29, 94, 212, 0.2) !important;
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--color-primary) 20%, transparent) !important;
 }
 
 /* ─── Duo-style level chip bounce ────────────────────────────────────────────── */
@@ -411,7 +572,7 @@ body {
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(255, 255, 255, 0.06),
+    color-mix(in srgb, var(--color-light) 6%, transparent),
     transparent
   );
   transition: left 400ms ease;
@@ -428,10 +589,10 @@ body {
   transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
 }
 .duo-icon-btn:hover {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--color-shadow) 8%, transparent);
 }
 .dark .duo-icon-btn:hover {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--color-shadow) 25%, transparent);
 }
 
 /* ─── Flat button style ──────────────────────────────────────────────────────── */
@@ -439,11 +600,11 @@ body {
   transition: transform 150ms ease, box-shadow 150ms ease;
 }
 .duo-btn-flat:hover {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--color-shadow) 6%, transparent);
   transform: translateY(-1px);
 }
 .dark .duo-btn-flat:hover {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--color-shadow) 20%, transparent);
 }
 
 /* ─── Duo circular node 3D press ─────────────────────────────────────────────── */
@@ -456,7 +617,7 @@ body {
 }
 .duo-node:active:not(:disabled) {
   transform: translateY(4px) !important;
-  box-shadow: 0 2px 0 var(--color-primary-dark), 0 4px 10px rgba(0,0,0,0.15) !important;
+  box-shadow: 0 2px 0 var(--color-primary-dark), 0 4px 10px color-mix(in srgb, var(--color-shadow) 15%, transparent) !important;
 }
 
 /* ─── Tooltip floating animation ─────────────────────────────────────────────── */

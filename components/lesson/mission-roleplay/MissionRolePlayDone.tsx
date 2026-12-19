@@ -64,7 +64,7 @@ export function MissionRolePlayDone({
           <button
             type="button"
             onClick={onStartFlip}
-            className="flex items-center justify-center gap-2 rounded-xl border border-b-[3px] border-primary bg-primary px-4 py-3.5 text-sm font-bold text-white transition-all active:translate-y-[2px] min-h-[48px]"
+            className="flex items-center justify-center gap-2 rounded-xl border border-b-[3px] border-primary bg-primary px-4 py-3.5 text-sm font-bold text-on-accent transition-all active:translate-y-[2px] min-h-[48px]"
           >
             <RefreshCw size={16} />
             {flipOffer!.startCta}

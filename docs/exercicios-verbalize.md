@@ -4,7 +4,7 @@ Documento de referência sobre **todos os formatos de exercício** implementados
 
 **Seções:** [Inventário atual](#exercícios-da-prática-de-lições-32-tipos) · [Roadmap de evolução](#roadmap-de-evolução-plano-de-implementação) (ordem de implementação das melhorias)
 
-> **Schema de lições cacheadas:** `PREGEN_SCHEMA_VERSION = 26` (nov/2026)
+> **Schema de lições cacheadas:** `PREGEN_SCHEMA_VERSION = 27` (dez/2026)
 
 ---
 

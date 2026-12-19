@@ -160,12 +160,12 @@ export function MinimalPairProductionExercise({
         className="flex items-start gap-3 rounded-xl p-4"
         style={{
           backgroundColor: 'var(--color-vocab-bg)',
-          border: '1px solid rgba(217,119,6,0.3)',
+          border: '1px solid color-mix(in srgb, var(--color-vocab) 30%, transparent)',
         }}
       >
         <div
           className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-base"
-          style={{ backgroundColor: 'rgba(217,119,6,0.2)' }}
+          style={{ backgroundColor: 'color-mix(in srgb, var(--color-vocab) 20%, transparent)' }}
         >
           🎙️
         </div>
@@ -213,7 +213,7 @@ export function MinimalPairProductionExercise({
           <button
             type="button"
             onClick={startRecording}
-            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-white transition-all duration-300 active:scale-95 shadow-sm"
+            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-on-accent transition-all duration-300 active:scale-95 shadow-sm"
             style={{ backgroundColor: 'var(--color-primary)' }}
           >
             <Mic size={16} />
@@ -239,10 +239,10 @@ export function MinimalPairProductionExercise({
           <button
             type="button"
             onClick={stopRecording}
-            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-white transition-all duration-300 active:scale-95 shadow-sm"
+            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-on-accent transition-all duration-300 active:scale-95 shadow-sm"
             style={{ backgroundColor: 'var(--color-error)' }}
           >
-            <span className="h-2 w-2 rounded-full bg-white animate-pulse" />
+            <span className="h-2 w-2 rounded-full bg-light animate-pulse" />
             <span>Gravando</span>
             <Square size={12} fill="currentColor" />
             <span>Parar</span>
@@ -261,8 +261,8 @@ export function MinimalPairProductionExercise({
       </div>
 
       {recordError && (
-        <div className="p-3 rounded-lg bg-red-50 border border-red-100">
-          <p className="text-[11px] font-medium text-red-600">{recordError}</p>
+        <div className="p-3 rounded-lg bg-error-bg border border-error/30">
+          <p className="text-[11px] font-medium text-error">{recordError}</p>
         </div>
       )}
 
@@ -295,7 +295,7 @@ export function MinimalPairProductionExercise({
             <button
               type="button"
               onClick={() => submit(isCorrect ?? false, false)}
-              className="flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold bg-[var(--color-primary)] text-white"
+              className="flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold bg-[var(--color-primary)] text-on-accent"
             >
               <Send size={16} />
               Enviar resposta
@@ -327,7 +327,7 @@ export function MinimalPairProductionExercise({
           <button
             type="button"
             onClick={() => submit(true, true)}
-            className="flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold bg-[var(--color-primary)] text-white"
+            className="flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold bg-[var(--color-primary)] text-on-accent"
           >
             <Send size={16} />
             Continuar sem áudio

@@ -5,6 +5,11 @@
  * Defaults sized for paid Tier 1 (override with env if needed):
  *   GEMINI_DAILY_BUDGET_35 / GEMINI_DAILY_BUDGET_LITE
  * In dev mode the primary flash (flash35) cap is automatically reduced.
+ *
+ * The flash35 bucket covers the hook and the grammar bridge (about 2 to 5 calls
+ * per GRAM lesson). Its default of 60 calls a day keeps primary-flash spend near
+ * US$0.60 a day at most, inside a small monthly spending cap. Once it runs out,
+ * those calls fall back to Flash-Lite for the rest of the day.
  */
 
 import { isGeminiDevMode } from '@/lib/geminiDevGuard';
@@ -36,8 +41,8 @@ function readBudget(envKey: string, fallback: number): number {
 
 function getBudgetLimit(bucket: QuotaBucket): number {
   if (bucket === 'flash35') {
-    const base = readBudget('GEMINI_DAILY_BUDGET_35', 120);
-    return isGeminiDevMode() ? Math.min(base, 30) : base;
+    const base = readBudget('GEMINI_DAILY_BUDGET_35', 60);
+    return isGeminiDevMode() ? Math.min(base, 20) : base;
   }
   return readBudget('GEMINI_DAILY_BUDGET_LITE', 2_000);
 }

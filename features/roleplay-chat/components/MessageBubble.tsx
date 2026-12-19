@@ -20,10 +20,10 @@ export function MessageBubble({
 
   const translationStyle = {
     borderColor: isUser
-      ? 'color-mix(in srgb, #fff 28%, transparent)'
+      ? 'color-mix(in srgb, var(--color-light) 28%, transparent)'
       : 'var(--color-border)',
     color: isUser
-      ? 'color-mix(in srgb, #fff 88%, transparent)'
+      ? 'color-mix(in srgb, var(--color-light) 88%, transparent)'
       : 'var(--color-text-secondary)',
   } as const;
 
@@ -35,7 +35,7 @@ export function MessageBubble({
           isUser
             ? {
                 backgroundColor: 'var(--color-primary)',
-                color: '#fff',
+                color: 'var(--color-light)',
               }
             : {
                 backgroundColor: 'var(--color-surface-raised)',
@@ -59,8 +59,8 @@ export function MessageBubble({
             isUser
               ? {
                   backgroundColor: 'var(--color-primary)',
-                  color: '#fff',
-                  border: '1.5px solid color-mix(in srgb, var(--color-primary) 75%, black)',
+                  color: 'var(--color-light)',
+                  border: '1.5px solid color-mix(in srgb, var(--color-primary) 75%, var(--color-shadow))',
                 }
               : {
                   backgroundColor: 'var(--color-surface)',
@@ -75,10 +75,10 @@ export function MessageBubble({
           }
         >
           <p
-            className="text-[10px] font-bold uppercase tracking-wide mb-1"
+            className="text-[12px] font-semibold mb-1"
             style={{
               color: isUser
-                ? 'color-mix(in srgb, #fff 82%, transparent)'
+                ? 'color-mix(in srgb, var(--color-light) 82%, transparent)'
                 : 'var(--color-text-muted)',
             }}
           >
@@ -90,10 +90,10 @@ export function MessageBubble({
             <ClickableSentence
               text={message.text}
               narratedRange={narratedRange}
-              className={`text-sm leading-relaxed text-left ${narratedRange ? 'font-semibold' : ''}`}
+              className={`text-base leading-relaxed text-left ${narratedRange ? 'font-semibold' : ''}`}
             />
           ) : (
-            <p className="text-sm leading-relaxed" style={{ color: '#fff' }}>
+            <p className="text-base leading-relaxed" style={{ color: 'var(--color-light)' }}>
               {message.text}
             </p>
           )}
@@ -101,7 +101,7 @@ export function MessageBubble({
           {showTranslation && (
             <p
               className={[
-                'mt-2 pt-2 text-xs leading-relaxed border-t',
+                'mt-2 pt-2 text-[13px] leading-relaxed border-t',
                 message.translationLoading ? 'animate-pulse' : '',
               ].join(' ')}
               style={translationStyle}

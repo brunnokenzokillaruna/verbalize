@@ -1,6 +1,7 @@
-import { Loader2 } from 'lucide-react';
+import { ArrowRight, Loader2 } from 'lucide-react';
 import { TAGS_WITH_GRAMMAR_PHASE } from '@/app/(app)/lesson/constants';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
+import { LessonBottomBar, LESSON_PRIMARY_BUTTON } from './LessonBottomBar';
 import type { LessonPhase } from '@/store/lessonStore';
 import type { LessonTag } from '@/types';
 
@@ -13,20 +14,37 @@ type LessonContinueButtonProps = {
   onAdvance: () => void;
 };
 
-function getNextLabel(phase: LessonPhase, lessonTag?: LessonTag): string {
-  if (phase === 'briefing') return 'Começar checkpoint';
-  if (phase === 'comprehension') return 'Próxima pergunta';
-  if (phase === 'debrief') return 'Concluir';
-  if (phase === 'vocabulary') {
-    return lessonTag === 'MISS' ? 'Role-play' : 'Diálogo';
+/** Button text: says where the learner goes next, in plain words. */
+export function getContinueLabel(phase: LessonPhase, lessonTag?: LessonTag): string {
+  switch (phase) {
+    case 'mission':
+      return 'Aceitar a missão';
+    case 'vocabulary':
+      return lessonTag === 'MISS' ? 'Ir para a conversa' : 'Ir para o diálogo';
+    case 'hook':
+      if (lessonTag === 'CULT') return 'Ir para a cultura';
+      if (lessonTag && TAGS_WITH_GRAMMAR_PHASE.has(lessonTag)) return 'Ir para a gramática';
+      if (lessonTag === 'PRON') return 'Ir para a fonética';
+      return 'Começar a prática';
+    case 'phonetics':
+      return 'Começar a prática';
+    case 'role-play':
+      return 'Começar a prática';
+    case 'briefing':
+      return 'Começar o checkpoint';
+    case 'comprehension':
+      return 'Próxima pergunta';
+    case 'debrief':
+      return 'Concluir';
+    default:
+      return 'Continuar';
   }
-  if (phase === 'hook') {
-    if (lessonTag && TAGS_WITH_GRAMMAR_PHASE.has(lessonTag)) return 'Gramática';
-    if (lessonTag === 'PRON') return 'Fonética';
-    return 'Prática';
-  }
-  if (phase === 'mission') return 'Vocabulário';
-  return 'Prática';
+}
+
+function getWaitingHint(phase: LessonPhase): string | null {
+  if (phase === 'role-play') return 'Termine a conversa para seguir.';
+  if (phase === 'comprehension') return 'Responda à pergunta para seguir.';
+  return null;
 }
 
 export function LessonContinueButton({
@@ -38,10 +56,11 @@ export function LessonContinueButton({
   onAdvance,
 }: LessonContinueButtonProps) {
   const { play } = useSoundEffects();
-  const disabled =
-    isLoading ||
+  const waiting =
     (phase === 'role-play' && !rolePlayComplete) ||
     (phase === 'comprehension' && !comprehensionAnswered);
+  const disabled = isLoading || waiting;
+  const hint = waiting ? getWaitingHint(phase) : null;
 
   function handleClick() {
     if (disabled) return;
@@ -50,60 +69,39 @@ export function LessonContinueButton({
   }
 
   return (
-    <div className="mt-10 animate-slide-up delay-300">
+    <LessonBottomBar>
+      {hint && <p className="mb-2 text-center text-[13px] font-medium text-text-secondary">{hint}</p>}
       <button
         type="button"
         disabled={disabled}
         onClick={handleClick}
         className={[
-          'cta-shimmer relative flex w-full max-w-sm mx-auto items-center justify-center gap-2.5 overflow-hidden rounded-2xl px-6 py-4 text-base font-bold',
-          'transition-all duration-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-offset-2 focus-visible:ring-primary',
+          LESSON_PRIMARY_BUTTON,
           disabled
-            ? 'cursor-not-allowed border border-[var(--color-border)]'
-            : 'cursor-pointer active:translate-y-[2px] active:border-b-[2px]',
-        ]
-          .filter(Boolean)
-          .join(' ')}
-        style={{
-          background: disabled
-            ? 'var(--color-surface-raised)'
-            : phase === 'role-play'
-              ? 'var(--color-success)'
-              : 'linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
-          color: disabled ? 'var(--color-text-muted)' : '#fff',
-          borderBottomWidth: disabled ? '1px' : '4px',
-          borderBottomColor: disabled ? 'var(--color-border)' : 'rgba(0, 0, 0, 0.35)',
-          boxShadow: disabled
-            ? 'none'
-            : phase === 'role-play'
-              ? '0 6px 16px rgba(16,185,129,0.3)'
-              : '0 6px 16px rgba(29,94,212,0.25)',
-        }}
+            ? 'cursor-not-allowed border border-border bg-surface-raised text-text-muted'
+            : 'cursor-pointer bg-primary text-on-accent border-b-4 active:translate-y-[2px] active:border-b-2 hover:bg-primary-dark',
+        ].join(' ')}
+        style={
+          disabled
+            ? undefined
+            : {
+                borderBottomColor: 'color-mix(in srgb, var(--color-shadow) 35%, var(--color-primary-dark))',
+                boxShadow: '0 6px 16px color-mix(in srgb, var(--color-primary) 22%, transparent)',
+              }
+        }
       >
         {isLoading ? (
           <>
             <Loader2 size={18} className="animate-spin" />
-            <span className="text-sm">Sincronizando…</span>
+            <span>Preparando…</span>
           </>
-        ) : phase === 'hook' ? (
-          <>Entendido!</>
-        ) : phase === 'mission' ? (
-          <>Aceitar Missão 🚀</>
-        ) : phase === 'phonetics' ? (
-          <>Entendido, vamos praticar!</>
-        ) : phase === 'role-play' ? (
-          rolePlayComplete ? (
-            <>Missão cumprida, ir à prática →</>
-          ) : (
-            <>Finalize a conversa…</>
-          )
         ) : (
-          <>Avançar →</>
+          <>
+            <span>{getContinueLabel(phase, lessonTag)}</span>
+            {!waiting && <ArrowRight size={19} strokeWidth={2.5} aria-hidden />}
+          </>
         )}
       </button>
-      <p className="mt-3 text-center text-[10px] font-semibold text-[var(--color-text-muted)] uppercase tracking-[0.2em] opacity-50">
-        Próximo: {getNextLabel(phase, lessonTag)}
-      </p>
-    </div>
+    </LessonBottomBar>
   );
 }

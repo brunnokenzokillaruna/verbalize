@@ -1,10 +1,12 @@
 import { NATURAL_PT_BR_RULE_COMPACT } from '@/lib/naturalPtBr';
+import { buildSpecHookBlock, getLessonSpec } from '@/lib/lessonSpecs';
 import { buildKnownVocabularyMatcher } from '@/lib/vocabCanonical';
 import {
   buildNativePhraseHookGuidance,
   nativeReactionExamples,
 } from '@/lib/pedagogy/nativePhrases';
 import { buildDualRoleHookGuidance } from '@/lib/pedagogy/dialogueRoles';
+import { buildConcessionHookHint } from '@/lib/pedagogy/concession';
 import type { SupportedLanguage, ProficiencyLevel, LessonTag } from '@/types';
 
 /**
@@ -16,7 +18,7 @@ const KNOWN_WORDS_IN_PROMPT = 150;
 
 const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'French',
-  en: 'English',
+  en: 'American English',
 };
 
 export const DIALOGUE_LINE_RANGES: Record<ProficiencyLevel, { min: number; max: number }> = {
@@ -130,6 +132,32 @@ export interface HookGenerationParams {
   arcCharacters?: { learner?: string; local?: string };
   arcSummary?: string;
   lastScenarioSummary?: string;
+  /** Curriculum lesson id — loads the reviewed lesson spec when one exists. */
+  lessonId?: string;
+  /** Profession and goal from the learner's profile (light flavour only). */
+  learnerProfile?: LearnerProfileHint;
+}
+
+export interface LearnerProfileHint {
+  profession?: string;
+  goal?: string;
+}
+
+/**
+ * One line of learner context for the hook prompt. It only flavours the scene:
+ * theme, scenario, grammar focus and vocabulary rules always win.
+ */
+export function buildLearnerProfileLine(
+  learnerProfile: LearnerProfileHint | undefined,
+  interests: string[],
+): string {
+  const parts = [
+    learnerProfile?.profession?.trim() ? `works in: ${learnerProfile.profession.trim()}` : '',
+    learnerProfile?.goal?.trim() ? `goal: ${learnerProfile.goal.trim()}` : '',
+    interests.length > 0 ? `likes: ${interests.slice(0, 4).join(', ')}` : '',
+  ].filter(Boolean);
+  if (parts.length === 0) return '';
+  return `LEARNER (light flavour only, written in PT-BR): ${parts.join('; ')}. If it fits the scene naturally, one small detail may nod to this (a job, a plan, a hobby). Never change the theme, scenario, grammar focus or vocabulary rules for it; otherwise ignore it.`;
 }
 
 export function pickHookNames(
@@ -185,7 +213,7 @@ function compactTagInstruction(tag: LessonTag, grammarFocus: string, uiTitle?: s
     case 'VERB':
       return `VERB: use target verb from "${grammarFocus}" at most 1–2 times naturally.`;
     case 'GRAM':
-      return `GRAM: grammar "${grammarFocus}" emerges naturally from scene "${uiTitle ?? theme ?? ''}".`;
+      return `GRAM: grammar "${grammarFocus}" emerges naturally from scene "${uiTitle ?? theme ?? ''}". The learner must SEE the rule: use each form named in the focus at least 2 times (e.g. focus with 3 tenses → each tense ≥2×), in standard register for those lines (French negation keeps "ne").`;
     case 'EXPR':
       return `EXPR: use ≥2 expressions from "${grammarFocus}" in context.`;
     case 'CULT':
@@ -217,6 +245,8 @@ export function buildMinimalHookPrompt(params: HookGenerationParams): {
     arcSummary,
     lastScenarioSummary,
     arcCharacters,
+    lessonId,
+    learnerProfile,
   } = params;
 
   const lang = LANG_LABEL[language];
@@ -281,7 +311,10 @@ export function buildMinimalHookPrompt(params: HookGenerationParams): {
 
 Context: ${themeContext}
 Focus: ${grammarFocus}
+${buildLearnerProfileLine(learnerProfile, interests)}
 ${compactTagInstruction(tag, grammarFocus, uiTitle, theme)}
+${tag === 'GRAM' ? buildConcessionHookHint(grammarFocus, language, level) : ''}
+${buildSpecHookBlock(getLessonSpec(lessonId))}
 ${knownBlock}
 ${antiReuse}
 

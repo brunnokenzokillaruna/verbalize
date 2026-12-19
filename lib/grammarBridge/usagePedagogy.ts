@@ -43,6 +43,14 @@ export function resolveConjugationPreviewTense(
   const f = grammarFocus.toLowerCase();
 
   if (language === 'fr') {
+    // "Conditionnel présent: formação (radical do futuro + terminações do imparfait)"
+    // names imparfait only as an ingredient: the tense that LEADS the focus wins.
+    const head = f.split(/[:(—]/)[0];
+    if (head.includes('conditionnel passé')) return 'conditionnel passé';
+    if (head.includes('conditionnel')) return 'conditionnel présent';
+    if (head.includes('subjonctif passé')) return 'subjonctif passé';
+    if (head.includes('subjonctif') && !head.includes('imparfait')) return 'subjonctif présent';
+    if (head.includes('futur simple')) return 'futur simple';
     if (f.includes('imparfait')) return 'imparfait';
     if (f.includes('plus-que-parfait') || f.includes('plusqueparfait')) {
       return 'plus-que-parfait';

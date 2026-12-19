@@ -114,7 +114,14 @@ export function inferChangeHint(
   const leftNorm = left.label.toLowerCase();
   const rightNorm = right.label.toLowerCase();
   if (leftNorm.includes('afirm') && rightNorm.includes('neg')) {
-    return 'Na negação, ajuste o artigo partitivo';
+    // Only claim what the two sentences actually show.
+    const partitiveInLeft = /\b(du|des|de la|de l['’])\s*\S/i.test(left.target);
+    const deAfterPas = /\bpas\s+(de|d['’])/i.test(right.target);
+    if (partitiveInLeft && deAfterPas) return 'Na negação, du/de la/des viram de';
+    if (/\bne\b|\bn['’]/i.test(right.target) && /\bpas\b/i.test(right.target)) {
+      return 'Na negação, o verbo fica entre ne e pas';
+    }
+    return undefined;
   }
   if (leftNorm.includes('neg') && rightNorm.includes('afirm')) {
     return 'Na afirmação, use a forma positiva';

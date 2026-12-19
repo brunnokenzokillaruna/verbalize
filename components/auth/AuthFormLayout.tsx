@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { Logo } from '@/components/ui/Logo';
 
 interface AuthFormHeaderProps {
   title: string;
@@ -9,6 +10,7 @@ export function AuthFormHeader({ title, description }: AuthFormHeaderProps) {
   return (
     <>
       <div className="mb-4 sm:mb-6 flex flex-col items-center text-center">
+        <Logo size={48} alt="" className="mb-2 h-10 w-10 sm:h-12 sm:w-12" />
         <p
           className="font-display text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight"
           style={{ color: 'var(--color-primary)' }}

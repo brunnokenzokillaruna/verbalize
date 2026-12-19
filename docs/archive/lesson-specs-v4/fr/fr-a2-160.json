@@ -1,0 +1,130 @@
+{
+  "lessonId": "fr-a2-160",
+  "language": "fr",
+  "level": "A2",
+  "focusSummary": "O aluno aprenderá a relatar sintomas médicos, descrever dores no corpo e indicar a duração desses sintomas para um médico.",
+  "forms": [
+    {
+      "name": "avoir mal à + [parte do corpo]",
+      "whenToUse": "Para indicar dor localizada em uma parte específica do corpo.",
+      "pattern": "[avoir] + mal + [au / à la / à l' / aux] + [parte do corpo]",
+      "ptEquivalent": "estar com dor de / doer (ex: minha cabeça dói)",
+      "example": {
+        "target": "J'ai mal au ventre.",
+        "pt": "Eu estou com dor de barriga."
+      }
+    },
+    {
+      "name": "avoir + [sintoma]",
+      "whenToUse": "Para relatar sintomas gerais, usando artigos partitivos.",
+      "pattern": "[avoir] + [du / de la / des] + [sintoma]",
+      "ptEquivalent": "estar com (ex: estar com febre, estar com tosse)",
+      "example": {
+        "target": "J'ai de la fièvre.",
+        "pt": "Eu estou com febre."
+      }
+    },
+    {
+      "name": "être + [estado físico]",
+      "whenToUse": "Para descrever o estado geral de saúde do paciente.",
+      "pattern": "[être] + [adjetivo de estado: malade, fatigué(e), enrhumé(e)]",
+      "ptEquivalent": "estar (ex: estar doente, estar resfriado)",
+      "example": {
+        "target": "Je suis très fatigué.",
+        "pt": "Eu estou muito cansado."
+      }
+    },
+    {
+      "name": "depuis + [tempo]",
+      "whenToUse": "Para dizer ao médico há quanto tempo o sintoma está presente.",
+      "pattern": "[frase no presente] + depuis + [duração ou ponto de partida]",
+      "ptEquivalent": "há / desde",
+      "example": {
+        "target": "Je suis malade depuis trois jours.",
+        "pt": "Eu estou doente há três dias."
+      }
+    }
+  ],
+  "mainContrast": "A diferença entre usar 'avoir mal à' para dores localizadas (cabeça, costas) e 'avoir + partitivo' para sintomas gerais (febre, tosse). Em português, usamos 'estar com' para ambos.",
+  "brazilianTraps": [
+    {
+      "wrong": "Je suis avec fièvre.",
+      "right": "J'ai de la fièvre.",
+      "ptThought": "Eu estou com febre.",
+      "why": "Em francês, não se usa 'être avec' para sintomas. Usa-se o verbo 'avoir' acompanhado de um artigo partitivo."
+    },
+    {
+      "wrong": "Je suis avec douleur à la tête.",
+      "right": "J'ai mal à la tête.",
+      "ptThought": "Estou com dor de cabeça.",
+      "why": "A expressão fixa e natural para 'estar com dor em' ou 'doer' é 'avoir mal à'."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "Bonjour docteur, je suis très malade.",
+      "pt": "Bom dia, doutor, eu estou muito doente.",
+      "form": "être + [estado físico]"
+    },
+    {
+      "target": "J'ai mal à la tête et à la gorge.",
+      "pt": "Eu estou com dor de cabeça e de garganta.",
+      "form": "avoir mal à + [parte do corpo]"
+    },
+    {
+      "target": "Mon fils a mal au ventre.",
+      "pt": "Meu filho está com dor de barriga.",
+      "form": "avoir mal à + [parte do corpo]"
+    },
+    {
+      "target": "Nous avons mal aux dents.",
+      "pt": "Nós estamos com dor de dente.",
+      "form": "avoir mal à + [parte do corpo]"
+    },
+    {
+      "target": "J'ai de la fièvre et de la toux.",
+      "pt": "Eu estou com febre e com tosse.",
+      "form": "avoir + [sintoma]"
+    },
+    {
+      "target": "Est-ce que vous avez des nausées ?",
+      "pt": "Você está com náuseas?",
+      "form": "avoir + [sintoma]"
+    },
+    {
+      "target": "Je suis malade depuis trois jours.",
+      "pt": "Eu estou doente há três dias.",
+      "form": "depuis + [tempo]"
+    },
+    {
+      "target": "Elle a mal au dos depuis lundi.",
+      "pt": "Ela está com dor nas costas desde segunda-feira.",
+      "form": "depuis + [tempo]"
+    },
+    {
+      "target": "Je suis enrhumé et je tousse beaucoup.",
+      "pt": "Eu estou resfriado e tusso muito.",
+      "form": "être + [estado físico]"
+    },
+    {
+      "target": "Le patient a des vertiges depuis ce matin.",
+      "pt": "O paciente está com vertigens desde esta manhã.",
+      "form": "avoir + [sintoma]"
+    },
+    {
+      "target": "J'ai mal à l'estomac quand je mange.",
+      "pt": "Eu tenho dor de estômago quando eu como.",
+      "form": "avoir mal à + [parte do corpo]"
+    },
+    {
+      "target": "Vous avez mal à la jambe depuis quand ?",
+      "pt": "Você está com dor na perna desde quando?",
+      "form": "depuis + [tempo]"
+    }
+  ],
+  "outOfScope": [
+    "Vocabulário médico altamente especializado (doenças complexas, procedimentos cirúrgicos).",
+    "A estrutura 'ça me fait mal' (focar apenas em 'avoir mal à' para simplificar a produção no nível A2)."
+  ],
+  "visualHint": "table"
+}

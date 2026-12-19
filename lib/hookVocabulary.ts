@@ -30,7 +30,7 @@ const CALENDAR_AND_PLACE_WORDS = [
   'august', 'september', 'october', 'november', 'december',
   // Places / demonyms often injected into scenes
   'paris', 'lyon', 'marseille', 'bordeaux', 'toulouse', 'nice', 'lille',
-  'london', 'france', 'brasil', 'brazil', 'england', 'portugal',
+  'new york', 'america', 'usa', 'london', 'france', 'brasil', 'brazil', 'england', 'portugal',
 ];
 
 /** Function words + MISS role labels that should never be "new vocabulary". */

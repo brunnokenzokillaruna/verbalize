@@ -356,8 +356,8 @@ export function VerbDrillSession({
             <button
               type="button"
               onClick={resetRound}
-              className="w-full py-4 rounded-2xl text-white font-extrabold text-base transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verb"
-              style={{ backgroundColor: 'var(--color-verb)', boxShadow: '0 4px 0 #6d28d9' }}
+              className="w-full py-4 rounded-2xl text-on-accent font-extrabold text-base transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verb"
+              style={{ backgroundColor: 'var(--color-verb)', boxShadow: '0 4px 0 color-mix(in srgb, var(--color-verb) 72%, var(--color-shadow))' }}
             >
               Sprint de novo
             </button>
@@ -440,7 +440,7 @@ export function VerbDrillSession({
       {answered && <div className="absolute inset-0 z-10" aria-hidden />}
 
       {showExitConfirm && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm animate-fade-in">
+        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-scrim/50 backdrop-blur-sm animate-fade-in">
           <div className="w-full max-w-sm rounded-3xl p-6 text-center animate-scale-in bg-surface border-2 border-border">
             <h3 className="font-display text-xl font-black mb-2 text-text-primary">
               Sair do sprint?
@@ -459,7 +459,7 @@ export function VerbDrillSession({
               <button
                 type="button"
                 onClick={onClose}
-                className="flex-1 py-3 rounded-xl font-extrabold text-sm text-white bg-error active:scale-95"
+                className="flex-1 py-3 rounded-xl font-extrabold text-sm text-on-accent bg-error active:scale-95"
               >
                 Sair
               </button>

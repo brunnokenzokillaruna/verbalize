@@ -41,6 +41,14 @@ function ConjugationRow({
   );
 }
 
+const PRESENT = /^(pr[ée]sent|present simple)$/i;
+
+/** "présent" / "present simple" read as "Presente"; other tenses keep their own name. */
+function tenseDisplayName(tense?: string): string {
+  if (!tense || PRESENT.test(tense.trim())) return 'Presente';
+  return tense;
+}
+
 export function ConjugationStepView({
   step,
   language,
@@ -48,12 +56,12 @@ export function ConjugationStepView({
   step: ConjugationStep;
   language: SupportedLanguage;
 }) {
-  const { infinitive, forms, partLabel } = step.data;
+  const { infinitive, forms, partLabel, tenseLabel } = step.data;
 
   return (
     <div className="flex flex-col items-center justify-center gap-4 px-1 w-full max-w-lg mx-auto">
       <div className="text-center">
-        <span className="grammar-step-label">Conjugação — Presente</span>
+        <span className="grammar-step-label">Conjugação — {tenseDisplayName(tenseLabel)}</span>
         {partLabel && <p className="text-xs font-bold text-primary uppercase mt-1.5">{partLabel}</p>}
         <p className="grammar-body font-semibold text-text-muted mt-1">{infinitive}</p>
       </div>

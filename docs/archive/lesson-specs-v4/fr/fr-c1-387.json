@@ -1,0 +1,126 @@
+{
+  "lessonId": "fr-c1-387",
+  "language": "fr",
+  "level": "C1",
+  "focusSummary": "O aluno será capaz de reconhecer e compreender formas verbais literárias (subjuntivo imperfeito, mais-que-perfeito do subjuntivo, condicional passado 2ª forma e verbos arcaicos) ao ler textos clássicos ou acadêmicos.",
+  "forms": [
+    {
+      "name": "Imparfait du subjonctif",
+      "whenToUse": "Em textos literários, substitui o subjuntivo presente quando o verbo da oração principal está no passado (passé simple ou imparfait).",
+      "pattern": "[radical do passé simple] + terminações (-asse, -isses, -ât, -ît, -ût, etc.)",
+      "ptEquivalent": "Equivale ao nosso imperfeito do subjuntivo (falasse, vendesse, partisse).",
+      "example": {
+        "target": "Il voulait qu'elle vînt.",
+        "pt": "Ele queria que ela viesse."
+      }
+    },
+    {
+      "name": "Plus-que-parfait du subjonctif",
+      "whenToUse": "Em textos literários, indica uma ação anterior a outra no passado, exigindo o modo subjuntivo.",
+      "pattern": "[avoir/être no imparfait du subjonctif] + [participe passé]",
+      "ptEquivalent": "Equivale ao mais-que-perfeito composto do subjuntivo (tivesse falado, tivesse partido).",
+      "example": {
+        "target": "Je doutais qu'il eût compris.",
+        "pt": "Eu duvidava que ele tivesse entendido."
+      }
+    },
+    {
+      "name": "Conditionnel passé 2ème forme",
+      "whenToUse": "Uso literário muito elegante para expressar o condicional passado. Tem a mesma forma do plus-que-parfait du subjonctif, mas aparece na oração principal.",
+      "pattern": "[avoir/être no imparfait du subjonctif] + [participe passé]",
+      "ptEquivalent": "Equivale ao condicional composto (teria falado, teria sido).",
+      "example": {
+        "target": "Il eût fallu partir plus tôt.",
+        "pt": "Teria sido necessário partir mais cedo."
+      }
+    },
+    {
+      "name": "Verbes archaïques",
+      "whenToUse": "Verbos defectivos ou arcaicos encontrados quase exclusivamente na literatura ou em expressões cristalizadas.",
+      "pattern": "[infinitivo ou formas cristalizadas como 'il sied', 'ci-gît', 'laisser choir']",
+      "ptEquivalent": "Traduções variadas: cair (choir), convir/assentar (seoir), jazer (gésir), ouvir (ouïr).",
+      "example": {
+        "target": "Cette couleur vous sied.",
+        "pt": "Esta cor lhe cai bem."
+      }
+    }
+  ],
+  "mainContrast": "A diferença entre o uso ativo (falado e escrito no dia a dia) e o uso passivo (reconhecimento na leitura de literatura e textos formais).",
+  "brazilianTraps": [
+    {
+      "wrong": "Il exigea qu'elle chanta.",
+      "right": "Il exigea qu'elle chantât.",
+      "ptThought": "Ele exigiu que ela cantasse.",
+      "why": "No subjuntivo imperfeito literário, a 3ª pessoa do singular leva obrigatoriamente um acento circunflexo (chantât, finît, vînt), o que a diferencia visualmente e gramaticalmente do passé simple (chanta, finit, vint)."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "Il fallait qu'il vînt me parler avant le départ.",
+      "pt": "Era preciso que ele viesse me falar antes da partida.",
+      "form": "Imparfait du subjonctif"
+    },
+    {
+      "target": "Je ne pensais pas qu'elle comprît la gravité de la situation.",
+      "pt": "Eu não achava que ela compreendesse a gravidade da situação.",
+      "form": "Imparfait du subjonctif"
+    },
+    {
+      "target": "Le roi ordonna que le traître fût exécuté.",
+      "pt": "O rei ordenou que o traidor fosse executado.",
+      "form": "Imparfait du subjonctif"
+    },
+    {
+      "target": "Je doutais qu'il eût terminé son chef-d'œuvre à temps.",
+      "pt": "Eu duvidava que ele tivesse terminado sua obra-prima a tempo.",
+      "form": "Plus-que-parfait du subjonctif"
+    },
+    {
+      "target": "Bien qu'elle fût arrivée en retard, on l'accueillit chaleureusement.",
+      "pt": "Embora ela tivesse chegado atrasada, eles a acolheram calorosamente.",
+      "form": "Plus-que-parfait du subjonctif"
+    },
+    {
+      "target": "Il eût fallu lui dire la vérité plus tôt.",
+      "pt": "Teria sido necessário dizer-lhe a verdade mais cedo.",
+      "form": "Conditionnel passé 2ème forme",
+      "note": "Atenção: traduz-se como condicional, não como subjuntivo."
+    },
+    {
+      "target": "J'eusse aimé vous accompagner à ce bal.",
+      "pt": "Eu teria gostado de acompanhar vocês a este baile.",
+      "form": "Conditionnel passé 2ème forme"
+    },
+    {
+      "target": "Sans votre aide, nous eussions tout perdu.",
+      "pt": "Sem a sua ajuda, nós teríamos perdido tudo.",
+      "form": "Conditionnel passé 2ème forme"
+    },
+    {
+      "target": "Ci-gît un poète qui n'a jamais connu la gloire.",
+      "pt": "Aqui jaz um poeta que nunca conheceu a glória.",
+      "form": "Verbes archaïques"
+    },
+    {
+      "target": "Cette robe noire vous sied à merveille, madame.",
+      "pt": "Este vestido preto lhe cai maravilhosamente bem, senhora.",
+      "form": "Verbes archaïques"
+    },
+    {
+      "target": "Il laissa choir le précieux document sur le bureau.",
+      "pt": "Ele deixou cair o precioso documento sobre a escrivaninha.",
+      "form": "Verbes archaïques",
+      "note": "O verbo 'choir' sobrevive quase exclusivamente no infinitivo ou no particípio passado."
+    },
+    {
+      "target": "Avez-vous ouï dire que le ministre démissionnerait ?",
+      "pt": "Vocês ouviram dizer que o ministro renunciaria?",
+      "form": "Verbes archaïques"
+    }
+  ],
+  "outOfScope": [
+    "Produção ativa dessas formas em conversação ou redação moderna (foco é apenas reconhecimento e leitura).",
+    "Tabelas completas de conjugação de todas as pessoas (foco nas 3ªs pessoas, que são as mais comuns na literatura)."
+  ],
+  "visualHint": "table"
+}

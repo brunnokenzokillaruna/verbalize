@@ -33,7 +33,7 @@ export function VocabEnrichButton({
         style={{
           backgroundColor: 'var(--color-primary-light)',
           color: 'var(--color-primary)',
-          border: '1px solid rgba(29, 94, 212, 0.2)',
+          border: '1px solid color-mix(in srgb, var(--color-primary) 20%, transparent)',
           cursor: loading ? 'wait' : 'pointer',
         }}
       >
@@ -51,8 +51,8 @@ export function VocabEnrichButton({
       className="flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-bold transition-all active:scale-95 disabled:opacity-60"
       style={{
         backgroundColor: 'var(--color-primary)',
-        color: '#fff',
-        boxShadow: '0 2px 0 rgba(29, 94, 212, 0.35)',
+        color: 'var(--color-light)',
+        boxShadow: '0 2px 0 color-mix(in srgb, var(--color-primary) 35%, transparent)',
         cursor: loading ? 'wait' : 'pointer',
       }}
     >

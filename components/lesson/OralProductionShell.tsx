@@ -63,7 +63,7 @@ export function OralProductionShell({
           <button
             type="button"
             onClick={() => void startRecording()}
-            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-white transition-all duration-300 active:scale-95 shadow-sm"
+            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-on-accent transition-all duration-300 active:scale-95 shadow-sm"
             style={{ backgroundColor: 'var(--color-primary)' }}
           >
             <Mic size={16} />
@@ -84,10 +84,10 @@ export function OralProductionShell({
           <button
             type="button"
             onClick={() => void stopRecording()}
-            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-white transition-all duration-300 active:scale-95 shadow-sm"
+            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold text-on-accent transition-all duration-300 active:scale-95 shadow-sm"
             style={{ backgroundColor: 'var(--color-error)' }}
           >
-            <span className="h-2 w-2 rounded-full bg-white animate-pulse" />
+            <span className="h-2 w-2 rounded-full bg-light animate-pulse" />
             Gravando
             <Square size={12} fill="currentColor" />
             Parar
@@ -103,8 +103,8 @@ export function OralProductionShell({
       </div>
 
       {recordError && (
-        <div className="p-3 rounded-lg bg-red-50 border border-red-100">
-          <p className="text-[11px] font-medium text-red-600">{recordError}</p>
+        <div className="p-3 rounded-lg bg-error-bg border border-error/30">
+          <p className="text-[11px] font-medium text-error">{recordError}</p>
         </div>
       )}
 
@@ -112,7 +112,7 @@ export function OralProductionShell({
         <button
           type="button"
           onClick={onContinueWithoutMic}
-          className="flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold text-white bg-[var(--color-primary)]"
+          className="flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold text-on-accent bg-[var(--color-primary)]"
         >
           {continueWithoutMicLabel}
         </button>
@@ -164,7 +164,7 @@ export function OralProductionShell({
               <button
                 type="button"
                 onClick={confirm}
-                className="flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold text-white bg-[var(--color-primary)]"
+                className="flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-sm font-bold text-on-accent bg-[var(--color-primary)]"
               >
                 {phase === 'review-correct' ? 'Continuar' : 'Continuar mesmo assim'}
               </button>

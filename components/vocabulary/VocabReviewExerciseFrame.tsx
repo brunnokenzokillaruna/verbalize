@@ -46,7 +46,7 @@ export function VocabReviewExerciseFrame({
           </span>
           <span
             className="text-[10px] font-bold px-2 py-0.5 rounded-full"
-            style={{ backgroundColor: theme.accent, color: '#fff' }}
+            style={{ backgroundColor: theme.accent, color: 'var(--color-light)' }}
           >
             {typeMeta.label}
           </span>

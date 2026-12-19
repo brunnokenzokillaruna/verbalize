@@ -128,7 +128,7 @@ export function ReviewResultsScreen({
                 className="flex items-center gap-3 rounded-xl px-4 py-2.5 text-left"
                 style={{
                   backgroundColor: r.correct ? 'var(--color-success-bg)' : 'var(--color-error-bg)',
-                  border: `1px solid ${r.correct ? 'var(--color-success)' : 'var(--color-error)'}25`,
+                  border: `1px solid color-mix(in srgb, ${r.correct ? 'var(--color-success)' : 'var(--color-error)'} 15%, transparent)`,
                 }}
               >
                 {r.correct ? (
@@ -159,7 +159,7 @@ export function ReviewResultsScreen({
           type="button"
           onClick={onFinish}
           disabled={savingResults}
-          className="flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-base font-bold transition-all active:scale-[0.98] text-white cursor-pointer disabled:cursor-wait"
+          className="flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-base font-bold transition-all active:scale-[0.98] text-on-accent cursor-pointer disabled:cursor-wait"
           style={{
             backgroundColor: theme.accent,
             boxShadow: `0 3px 0 ${theme.accentDark}`,

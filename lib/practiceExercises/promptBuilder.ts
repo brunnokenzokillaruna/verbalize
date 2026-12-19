@@ -10,7 +10,10 @@ import {
 } from './constants';
 import { buildTypeDescriptions } from './exerciseTypeDescriptions';
 import { buildTagGuidance } from './tagGuidance';
-import { buildGrammarFocusExerciseGuidance } from './grammarFocusExerciseGuidance';
+import {
+  buildGrammarFocusExerciseGuidance,
+  buildTenseChoiceExerciseGuidance,
+} from './grammarFocusExerciseGuidance';
 import { REVERSE_TRANSLATION_PT_ADVERB_PROMPT_RULE } from '@/lib/reverseTranslationPtAdverb';
 import { FILL_GAP_DIRECTIONAL_PROMPT_RULE } from '@/lib/fillGapDirectionalSanitize';
 import { buildChainPromptBlock } from './chainExercises';
@@ -21,6 +24,8 @@ import { buildPtBrVocabRule } from './validatePtBrText';
 import { buildLessonRolePromptGuidance } from '@/lib/curriculum/lessonTopic';
 import { buildNativePhraseExerciseGuidance } from '@/lib/pedagogy/nativePhrases';
 import { buildDualRolePracticeGuidance } from '@/lib/pedagogy/dialogueRoles';
+import { buildConcessionExerciseGuidance } from '@/lib/pedagogy/concession';
+import { buildSpecPracticeBlock, getLessonSpec } from '@/lib/lessonSpecs';
 
 export function buildDialogueAnchorBlock(): string {
   return `
@@ -42,6 +47,18 @@ When the pool allows, prefer at least one exercise that drills these recent weak
 ${lines.join('\n')}`;
 }
 
+/** Formation lessons: the exercises drill building the form the learner just saw. */
+function formationLines(bridge: GrammarBridgeResult): string[] {
+  const f = bridge.formation;
+  if (!f) return [];
+  return [
+    `This lesson taught how to BUILD the ${f.tenseLabel}. Recipe: ${f.recipe.steps.join(' / ')}`,
+    f.lookalike ? `Look-alike form to tell apart: ${f.lookalike.title} (${f.lookalike.tip})` : '',
+    f.irregulars?.length ? `Irregular stems taught: ${f.irregulars.map((i) => `${i.infinitive} → ${i.form}`).join(', ')}` : '',
+    `Most exercises must make the learner PRODUCE or PICK the right ${f.tenseLabel} form (wrong options: the look-alike form, the present stem, a missing ending), inside real sentences.`,
+  ];
+}
+
 export function buildGrammarBridgeExerciseBlock(bridge: GrammarBridgeResult | null | undefined): string {
   if (!bridge) return '';
 
@@ -58,6 +75,7 @@ export function buildGrammarBridgeExerciseBlock(bridge: GrammarBridgeResult | nu
       ? `Brazilian trap — WRONG: "${trap.wrong}" | CORRECT: "${trap.right}" | Why: ${trap.explanation}`
       : '',
     'For grammar-trap (exercise #1 when tag is GRAM): the incorrect options MUST echo the brazilianTrap wrong pattern above. The correct option MUST match the trap.right pattern or equivalent correct usage.',
+    ...formationLines(bridge),
   ].filter(Boolean);
 
   return lines.join('\n');
@@ -128,7 +146,11 @@ export function buildPracticeExercisePrompt(params: GeneratePracticeParams): {
   const poolSection = poolTypes.map((t, i) => `${i + 1}. ${typeDescriptions[t]}`).join('\n\n');
   const tagGuidance = buildTagGuidance(tag, allowedSet, level, knownVocabulary.length);
   const roleGuidance = buildLessonRolePromptGuidance(lessonRole);
-  const grammarFocusGuidance = buildGrammarFocusExerciseGuidance(grammarFocus, language);
+  const grammarFocusGuidance =
+    buildGrammarFocusExerciseGuidance(grammarFocus, language) +
+    buildTenseChoiceExerciseGuidance(grammarFocus, language) +
+    buildConcessionExerciseGuidance(grammarFocus, language, level) +
+    buildSpecPracticeBlock(getLessonSpec(params.lessonId));
   const nativePhraseGuidance = buildNativePhraseExerciseGuidance({
     language,
     level,
@@ -202,7 +224,7 @@ export function buildPracticeExercisePrompt(params: GeneratePracticeParams): {
 ${buildPtBrVocabRule(language)}
 `;
 
-  const systemPrompt = `You are a language exercise generator for Brazilian Portuguese speakers learning ${LANG_LABEL[language]}. The student is Brazilian — use scenarios, cultural references, and situations that are engaging and relevant for a Brazilian learner (e.g., a Brazilian tourist in Paris, a Brazilian professional in a French meeting, a Brazilian student abroad, ordering food in Lyon, asking for directions in London). Respond with ONLY a valid JSON array, no markdown, no explanation.`;
+  const systemPrompt = `You are a language exercise generator for Brazilian Portuguese speakers learning ${LANG_LABEL[language]}. The student is Brazilian — use scenarios, cultural references, and situations that are engaging and relevant for a Brazilian learner (e.g., a Brazilian tourist in Paris, a Brazilian professional in a French meeting, a Brazilian student abroad, ordering food in Lyon, asking for directions in New York). Respond with ONLY a valid JSON array, no markdown, no explanation.`;
 
   const prompt = `The learner just studied a ${LANG_LABEL[language]} dialogue at ${level} level.
 

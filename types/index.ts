@@ -382,6 +382,45 @@ export interface GrammarBridgeResult {
     portuguese: string;
   }>;
 
+  // ── Recursos visuais (desenhados pelo app em SVG) ─────────────────────────
+  /** Linha do tempo para temas de tempo verbal / referência temporal. */
+  timeline?: {
+    caption?: string;
+    events: Array<{
+      target: string;
+      portuguese: string;
+      /** Nome da forma (ex.: "imparfait"); a mesma forma tem sempre a mesma cor. */
+      form: string;
+      /** point = fato pontual · span = duração com começo e fim · background = cenário/hábito/em andamento */
+      kind: 'point' | 'span' | 'background';
+      /** Posição relativa 0 (mais antigo) – 10 (mais recente). */
+      start: number;
+      end?: number;
+      note?: string;
+    }>;
+  };
+  /** Fluxograma "qual eu uso?" para temas que opõem 2+ formas. */
+  decisionGuide?: {
+    title?: string;
+    questions: Array<{
+      question: string;
+      yesForm: string;
+      example?: { target: string; portuguese: string };
+    }>;
+    otherwise: {
+      form: string;
+      when?: string;
+      example?: { target: string; portuguese: string };
+    };
+  };
+
+  // ── Tipo de ponte (decide prompt e telas; ver lib/grammarBridge/bridgeKind) ─
+  /** formation · usage · verb · lexical · social. Pontes antigas não têm o campo. */
+  bridgeKind?: 'formation' | 'usage' | 'verb' | 'lexical' | 'social';
+
+  // ── Formação de tempo/modo verbal (bridgeKind = formation) ────────────────
+  formation?: FormationBlock;
+
   // ── Verb Spotlight (apenas para lições de tag VERB) ───────────────────────
   verbSpotlight?: {
     infinitive: string;          // ex: "être"
@@ -390,12 +429,52 @@ export interface GrammarBridgeResult {
     frequencyNote?: string;      // ex: "3º verbo mais usado em francês", ≤12 palavras
     idiomaticExpressions?: Array<{ target: string; portuguese: string }>; // 1-2 expressões fixas
     conjugationPreview?: Array<{ pronoun: string; form: string }>; // 3-6 conjugações principais no presente
+    /** Outros verbos que o tema nomeia ("Prendre e boire"): cada um ganha a sua tabela. */
+    alsoVerbs?: string[];
+    /** Tabelas dos alsoVerbs, preenchidas pelo servidor a partir do banco de conjugações. */
+    extraConjugations?: Array<{ infinitive: string; forms: Array<{ pronoun: string; form: string }> }>;
   };
 
   // ── Campos legados (backward compat com lessons cacheadas no Firestore) ───
   rule?: string;
   targetExample?: string;
   portugueseComparison?: string;
+}
+
+/** Lição de formação: receita, tabela, parecido-mas-diferente, irregulares. */
+export interface FormationBlock {
+  /** Nome do tempo/modo como o aluno vê: "conditionnel présent". */
+  tenseLabel: string;
+  /** Frase-âncora curta: "O futuro dá o radical. O imparfait dá a terminação." */
+  anchorLine: string;
+  /** "Você já sabe": formas que o aluno já conhece e que esta forma reaproveita (0-2). */
+  reuse?: Array<{ label: string; target: string; portuguese: string; takeaway: string }>;
+  /** A receita passo a passo, com 1-3 verbos montados na frente do aluno. */
+  recipe: {
+    steps: string[];
+    examples: Array<{ infinitive: string; chain: string[]; portuguese: string }>;
+  };
+  /** Tabela-modelo. As formas são conferidas no banco de conjugações. */
+  table: {
+    infinitive: string;
+    rows: Array<{ pronoun: string; form: string; highlight: string }>;
+    note?: string;
+  };
+  /** A forma que se confunde com esta (ex.: futur × conditionnel). */
+  lookalike?: {
+    title: string;
+    pairs: Array<{
+      left: { label: string; target: string; portuguese: string };
+      right: { label: string; target: string; portuguese: string };
+    }>;
+    tip: string;
+  };
+  /** Irregulares que valem o esforço: radical + forma. */
+  irregulars?: Array<{ infinitive: string; stem: string; form: string; portuguese: string }>;
+  /** Para que serve: prévia (lição só de formação) ou usos completos (formação e uso). */
+  usage?: Array<{ label: string; target: string; portuguese: string; when?: string }>;
+  /** "Monte a forma": 2-3 perguntas rápidas de produção. */
+  practice?: Array<{ prompt: string; options: string[]; correctIndex: number; explanation?: string }>;
 }
 
 export interface VocabImageResult {

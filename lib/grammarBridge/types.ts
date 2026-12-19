@@ -1,4 +1,4 @@
-import type { GrammarBridgeResult } from '@/types';
+import type { FormationBlock, GrammarBridgeResult } from '@/types';
 
 export type GrammarPhase = 'compreender' | 'evitar_erro' | 'estruturar' | 'aplicar' | 'fixar';
 
@@ -12,6 +12,8 @@ export const GRAMMAR_PHASE_LABELS: Record<GrammarPhase, string> = {
 
 export type GrammarStepType =
   | 'regra'
+  | 'timeline'
+  | 'decision'
   | 'cuidado'
   | 'formula'
   | 'compare'
@@ -24,7 +26,14 @@ export type GrammarStepType =
   | 'transfer'
   | 'cultura'
   | 'synthesis'
-  | 'quiz';
+  | 'quiz'
+  | 'formation-reuse'
+  | 'formation-recipe'
+  | 'formation-table'
+  | 'formation-lookalike'
+  | 'formation-irregulars'
+  | 'formation-practice'
+  | 'formation-usage';
 
 export interface GrammarStepBase {
   id: string;
@@ -44,6 +53,21 @@ export interface RegraStep extends GrammarStepBase {
     culturalNote?: string;
     bridge?: NonNullable<GrammarBridgeResult['bridge']>;
     explanationItems: string[];
+  };
+}
+
+export interface TimelineStep extends GrammarStepBase {
+  type: 'timeline';
+  data: NonNullable<GrammarBridgeResult['timeline']> & {
+    /** Colour slot per form key (see visualPedagogy.buildFormColorMap). */
+    formColors: Record<string, number>;
+  };
+}
+
+export interface DecisionStep extends GrammarStepBase {
+  type: 'decision';
+  data: NonNullable<GrammarBridgeResult['decisionGuide']> & {
+    formColors: Record<string, number>;
   };
 }
 
@@ -98,6 +122,8 @@ export interface ConjugationStep extends GrammarStepBase {
     infinitive: string;
     forms: Array<{ pronoun: string; form: string }>;
     partLabel?: string;
+    /** Tense shown in the label ("présent", "futur simple"…). */
+    tenseLabel?: string;
   };
 }
 
@@ -157,8 +183,54 @@ export interface QuizStep extends GrammarStepBase {
   };
 }
 
+// ── Formation lessons (bridgeKind = formation) ─────────────────────────────
+
+export interface FormationReuseStep extends GrammarStepBase {
+  type: 'formation-reuse';
+  data: { insight: string; anchorLine: string; tenseLabel: string; reuse: NonNullable<FormationBlock['reuse']> };
+}
+
+export interface FormationRecipeStep extends GrammarStepBase {
+  type: 'formation-recipe';
+  data: { tenseLabel: string } & FormationBlock['recipe'];
+}
+
+export interface FormationTableStep extends GrammarStepBase {
+  type: 'formation-table';
+  data: { tenseLabel: string } & FormationBlock['table'];
+}
+
+export interface FormationLookalikeStep extends GrammarStepBase {
+  type: 'formation-lookalike';
+  data: NonNullable<FormationBlock['lookalike']>;
+}
+
+export interface FormationIrregularsStep extends GrammarStepBase {
+  type: 'formation-irregulars';
+  data: { tenseLabel: string; verbs: NonNullable<FormationBlock['irregulars']> };
+}
+
+export interface FormationPracticeStep extends GrammarStepBase {
+  type: 'formation-practice';
+  data: { questions: NonNullable<FormationBlock['practice']> };
+}
+
+export interface FormationUsageStep extends GrammarStepBase {
+  type: 'formation-usage';
+  data: { tenseLabel: string; uses: NonNullable<FormationBlock['usage']>; preview: boolean };
+}
+
 export type GrammarStep =
+  | FormationReuseStep
+  | FormationRecipeStep
+  | FormationTableStep
+  | FormationLookalikeStep
+  | FormationIrregularsStep
+  | FormationPracticeStep
+  | FormationUsageStep
   | RegraStep
+  | TimelineStep
+  | DecisionStep
   | CuidadoStep
   | FormulaStep
   | CompareStep

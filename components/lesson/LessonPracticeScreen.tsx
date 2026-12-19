@@ -348,6 +348,7 @@ export function LessonPracticeScreen({
       <ExerciseTypeShell
         type={currentExercise.type}
         hideHeader
+        hideInstruction
         language={language}
         level={level}
         immersionMode={immersionMode}

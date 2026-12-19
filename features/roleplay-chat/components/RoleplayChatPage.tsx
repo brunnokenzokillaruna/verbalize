@@ -2,15 +2,15 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  ChevronDown,
   FileText,
   Headphones,
   Loader2,
   Mic,
-  SlidersHorizontal,
 } from 'lucide-react';
 import { generateRoleplayDebrief } from '@/app/actions/generateRoleplayDebrief';
 import { useAuthStore } from '@/store/authStore';
+import { PassportDesk, PassportPageHeader } from '@/components/ui/PassportDesk';
+import { SectionHeading } from '@/components/ui/SectionHeading';
 import { useLiveRoleplaySession } from '@/hooks/useLiveRoleplaySession';
 import { ChatTranscript } from '@/features/roleplay-chat/components/ChatTranscript';
 import { CustomScenarioSetup } from '@/features/roleplay-chat/components/CustomScenarioSetup';
@@ -22,9 +22,13 @@ import { SegmentedControl } from '@/features/roleplay-chat/components/SegmentedC
 import { SessionContextBar } from '@/features/roleplay-chat/components/SessionContextBar';
 import { SessionControls } from '@/features/roleplay-chat/components/SessionControls';
 import { SupportButtons } from '@/features/roleplay-chat/components/SupportButtons';
+import { ThemeSceneCard } from '@/features/roleplay-chat/components/ThemeSceneCard';
+import { buildThemeScenario } from '@/features/roleplay-chat/curriculumContext';
+import { getLearnerCurriculumContext } from '@/features/roleplay-chat/learnerCurriculum';
 import {
-  getDefaultScenarioForLevel,
   getScenarioById,
+  getScenariosForLevel,
+  sortScenariosForLearner,
 } from '@/features/roleplay-chat/scenarios';
 import type {
   CorrectionMode,
@@ -37,6 +41,13 @@ import { levelFromLessonId } from '@/lib/curriculum/levelFromLessonId';
 import type { ProficiencyLevel } from '@/types';
 
 type SetupMode = 'presets' | 'custom';
+
+function defaultPresetFor(
+  level: ProficiencyLevel,
+  learnerTheme: number | null,
+): RoleplayScenario | null {
+  return sortScenariosForLearner(getScenariosForLevel(level), learnerTheme)[0] ?? null;
+}
 
 const CORRECTION_OPTIONS = [
   { value: 'fluency' as CorrectionMode, labelPt: 'Fluência' },
@@ -70,15 +81,30 @@ export function RoleplayChatPage() {
     return levelFromLessonId(profile.lessonProgress?.[lang]);
   }, [profile]);
 
+  // Curriculum v5 context: current theme, studied grammar, and the theme scene.
+  const frontierLessonId = profile?.lessonProgress?.[language];
+  const curriculum = useMemo(
+    () => getLearnerCurriculumContext(language, frontierLessonId),
+    [language, frontierLessonId],
+  );
+  const themeScenario = useMemo(
+    () => (curriculum ? buildThemeScenario(curriculum) : null),
+    [curriculum],
+  );
+  const learnerTheme = curriculum?.themeNumber ?? null;
+
   const [level, setLevel] = useState<ProficiencyLevel>(profileLevel ?? 'A1');
   const levelTouchedRef = useRef(false);
+  const scenarioTouchedRef = useRef(false);
   const [intensity, setIntensity] = useState<RoleplayIntensity>('normal');
   const [correctionMode, setCorrectionMode] = useState<CorrectionMode>('study');
-  const [showSettings, setShowSettings] = useState(false);
   const [setupMode, setSetupMode] = useState<SetupMode>('presets');
-  const [scenario, setScenario] = useState<RoleplayScenario | null>(
-    () => getDefaultScenarioForLevel(profileLevel ?? 'A1') ?? null,
+  const [scenario, setScenario] = useState<RoleplayScenario | null>(() =>
+    themeScenario && themeScenario.level === (profileLevel ?? 'A1')
+      ? themeScenario
+      : defaultPresetFor(profileLevel ?? 'A1', learnerTheme),
   );
+  const themeFitsLevel = themeScenario && themeScenario.level === level ? themeScenario : null;
   const [debrief, setDebrief] = useState<RoleplayDebriefResult | null>(null);
   const [debriefLoading, setDebriefLoading] = useState(false);
   const [showDebrief, setShowDebrief] = useState(false);
@@ -106,6 +132,7 @@ export function RoleplayChatPage() {
     objectivePt: scenario?.objectivePt,
     intensity,
     correctionMode,
+    curriculumLessonId: curriculum?.frontierLessonId,
   });
 
   const sessionFinished = status === 'ended' || status === 'error';
@@ -119,13 +146,18 @@ export function RoleplayChatPage() {
   }, [profileLevel]);
 
   // Presets are level-exclusive, so keep the selection valid for the current level.
+  // Until the learner picks a scene, the theme scene leads when it fits the level.
   useEffect(() => {
     setScenario((current) => {
       if (current?.id === 'custom') return current;
+      if (current?.id === 'theme') {
+        return themeFitsLevel ?? defaultPresetFor(level, learnerTheme);
+      }
+      if (!scenarioTouchedRef.current && themeFitsLevel) return themeFitsLevel;
       if (current && current.level === level) return current;
-      return getDefaultScenarioForLevel(level) ?? null;
+      return themeFitsLevel ?? defaultPresetFor(level, learnerTheme);
     });
-  }, [level]);
+  }, [level, learnerTheme, themeFitsLevel]);
 
   // Fluency mode holds feedback back — fill it in once the scene is over.
   const reviewRequestedRef = useRef(false);
@@ -159,6 +191,7 @@ export function RoleplayChatPage() {
       userRolePt: scenario.userRolePt,
       objectivePt: scenario.objectivePt,
       goalsPt: scenario.goalsPt,
+      curriculumLessonId: curriculum?.frontierLessonId,
       lines: messages
         .filter((m) => m.role === 'user' || m.role === 'assistant')
         .map((m) => ({
@@ -177,11 +210,20 @@ export function RoleplayChatPage() {
   }
 
   function handlePresetSelect(id: PresetScenarioId) {
+    scenarioTouchedRef.current = true;
     setSetupMode('presets');
     setScenario(getScenarioById(id) ?? null);
   }
 
+  function handleThemeSelect() {
+    if (!themeFitsLevel) return;
+    scenarioTouchedRef.current = true;
+    setSetupMode('presets');
+    setScenario(themeFitsLevel);
+  }
+
   function handleCustomReady(next: RoleplayScenario) {
+    scenarioTouchedRef.current = true;
     setSetupMode('presets');
     setScenario(next);
   }
@@ -199,53 +241,29 @@ export function RoleplayChatPage() {
     await reset();
   }
 
-  // Mobile BottomNav is fixed (~4rem + safe-area). Keep CTAs and session controls above it.
+  // The mobile dock covers the bottom ~4.625rem (incl. its margin). Keep CTAs and
+  // session controls above it.
   const mobileNavClearance =
-    'pb-[calc(4rem+env(safe-area-inset-bottom,0px))] md:pb-4';
+    'pb-[calc(6rem+env(safe-area-inset-bottom,0px))] md:pb-8';
   const stickyAboveNav =
-    'bottom-[calc(4rem+env(safe-area-inset-bottom,0px))] md:bottom-0';
+    'bottom-[calc(4.625rem+env(safe-area-inset-bottom,0px))] md:bottom-0';
 
   return (
-    <div
-      className={`mx-auto flex min-h-dvh w-full max-w-[600px] flex-col ${mobileNavClearance}`}
-    >
-      <header
-        className="sticky top-0 z-10 px-4 py-3"
-        style={{
-          backgroundColor: 'var(--color-bg)',
-          borderBottom: '2px solid var(--color-border)',
-        }}
-      >
-        <div className="flex items-center gap-2.5">
-          <div
-            className="flex h-9 w-9 items-center justify-center rounded-xl"
-            style={{
-              backgroundColor: 'var(--color-primary-light)',
-              color: 'var(--color-primary)',
-            }}
-          >
-            <Headphones size={18} />
-          </div>
-          <div className="min-w-0 flex-1">
-            <h1 className="font-display text-lg font-bold text-text-primary truncate">
-              Roleplay ao vivo
-            </h1>
-            <p className="text-[11px] text-text-muted truncate">
-              Conversa por voz com correção na tela
-            </p>
-          </div>
-        </div>
-      </header>
+    <PassportDesk language={language} className={mobileNavClearance}>
+      <PassportPageHeader
+        Icon={Headphones}
+        language={language}
+        widthClass="max-w-2xl"
+        title="Conversar"
+        subtitle="Escolha uma cena e converse por voz com um personagem. As correções aparecem na tela."
+      />
+    <div className="mx-auto w-full max-w-2xl px-2.5 sm:px-5">
+    <div className="vz-sheet">
+    <div className="vz-sheet-paper flex min-h-[60dvh] flex-col">
 
       {showSetup ? (
         <>
-          <div className="flex flex-1 flex-col gap-6 px-4 py-5 pb-6">
-            <LevelSelector
-              level={level}
-              fromProfile={!levelTouchedRef.current && profileLevel === level}
-              onChange={handleLevelChange}
-            />
-
+          <div className="flex flex-1 flex-col gap-8 px-4 py-5 pb-6 sm:px-6 sm:py-6">
             {setupMode === 'custom' ? (
               <CustomScenarioSetup
                 level={level}
@@ -254,41 +272,68 @@ export function RoleplayChatPage() {
               />
             ) : (
               <>
-                <section className="flex flex-col gap-3">
-                  <div className="flex items-baseline justify-between gap-2">
-                    <h2 className="text-xs font-bold uppercase tracking-wide text-text-muted">
+                <section aria-labelledby="scene-heading" className="flex flex-col gap-3">
+                  <div className="flex flex-col gap-1">
+                    <h2
+                      id="scene-heading"
+                      className="font-display text-[19px] sm:text-xl font-bold leading-tight tracking-tight text-text-primary"
+                    >
                       Escolha a cena
                     </h2>
-                    <span className="text-[11px] text-text-muted">{level}</span>
+                    <LevelSelector
+                      level={level}
+                      fromProfile={!levelTouchedRef.current && profileLevel === level}
+                      onChange={handleLevelChange}
+                    />
                   </div>
+                  {themeFitsLevel && (
+                    <ThemeSceneCard
+                      scenario={themeFitsLevel}
+                      active={scenario?.id === 'theme'}
+                      onSelect={handleThemeSelect}
+                    />
+                  )}
                   <ScenarioPicker
                     level={level}
                     selectedId={scenario?.id ?? null}
+                    learnerTheme={learnerTheme}
                     onSelect={handlePresetSelect}
                     onCreateCustom={() => setSetupMode('custom')}
                   />
                 </section>
 
-                {scenario && (
-                  <section
-                    className="pt-1"
-                    style={{ borderTop: '1px solid var(--color-border)' }}
-                  >
-                    <div className="pt-4">
-                      <ScenarioBrief scenario={scenario} />
-                    </div>
-                  </section>
-                )}
+                {scenario && <ScenarioBrief scenario={scenario} />}
+
+                <section aria-labelledby="practice-heading" className="flex flex-col gap-4">
+                  <SectionHeading
+                    id="practice-heading"
+                    title="Como você quer praticar"
+                    description="Dá para mudar a cada conversa."
+                  />
+                  <SegmentedControl
+                    label="Correções"
+                    hint={CORRECTION_HINT[correctionMode]}
+                    options={CORRECTION_OPTIONS}
+                    value={correctionMode}
+                    onChange={setCorrectionMode}
+                  />
+                  <SegmentedControl
+                    label="Ritmo do personagem"
+                    hint={INTENSITY_HINT[intensity]}
+                    options={INTENSITY_OPTIONS}
+                    value={intensity}
+                    onChange={setIntensity}
+                  />
+                </section>
               </>
             )}
 
             {error && (
               <p
-                className="rounded-xl px-3 py-2 text-sm"
+                className="rounded-xl px-4 py-3 text-sm"
                 style={{
-                  backgroundColor:
-                    'color-mix(in srgb, var(--color-error, #ef4444) 12%, transparent)',
-                  color: 'var(--color-error, #ef4444)',
+                  backgroundColor: 'var(--color-error-bg)',
+                  color: 'var(--color-error)',
                 }}
                 role="alert"
               >
@@ -299,88 +344,29 @@ export function RoleplayChatPage() {
 
           {setupMode === 'presets' && (
             <div
-              className={`sticky z-20 flex flex-col gap-2.5 px-4 pt-3 pb-3 ${stickyAboveNav}`}
+              className={`sticky z-20 rounded-b-[16px] px-4 pt-3 pb-3 sm:px-6 ${stickyAboveNav}`}
               style={{
-                backgroundColor: 'var(--color-bg)',
+                backgroundColor: 'var(--vz-paper-2)',
                 borderTop: '1px solid var(--color-border)',
               }}
             >
-              {/* Primary CTA first so it stays visible above BottomNav on short viewports */}
+              {/* Primary CTA stays visible above the mobile nav */}
               <button
                 type="button"
                 disabled={!scenario}
                 onClick={() => void start()}
-                className="flex w-full items-center justify-center gap-2 rounded-2xl py-3.5 text-sm font-extrabold text-white transition-transform active:translate-y-[2px] disabled:opacity-40 cursor-pointer"
+                className="flex h-[52px] w-full items-center justify-center gap-2 rounded-xl px-4 text-[15px] font-bold transition-transform active:translate-y-0.5 disabled:opacity-40 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
                 style={{
-                  backgroundColor: 'var(--color-primary)',
-                  boxShadow: '0 4px 0 color-mix(in srgb, var(--color-primary) 70%, black)',
+                  color: 'var(--color-on-cover)',
+                  background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
+                  boxShadow: '0 3px 0 var(--color-primary-dark)',
                 }}
               >
-                <Mic size={17} />
-                Iniciar conversa
+                <Mic size={18} className="shrink-0" aria-hidden />
+                <span className="truncate">
+                  Começar conversa{scenario ? `: ${scenario.titlePt}` : ''}
+                </span>
               </button>
-
-              <section
-                className="rounded-2xl"
-                style={{
-                  backgroundColor: 'var(--color-surface)',
-                  border: '1.5px solid var(--color-border)',
-                }}
-              >
-                <button
-                  type="button"
-                  onClick={() => setShowSettings((v) => !v)}
-                  aria-expanded={showSettings}
-                  className="flex w-full items-center gap-2.5 px-3.5 py-2.5 text-left cursor-pointer"
-                >
-                  <SlidersHorizontal
-                    size={15}
-                    style={{ color: 'var(--color-text-secondary)' }}
-                  />
-                  <span className="min-w-0 flex-1">
-                    <span className="block text-sm font-bold text-text-primary">
-                      Como você quer praticar
-                    </span>
-                    <span className="block text-[11px] text-text-muted">
-                      {correctionMode === 'fluency' ? 'Fluência' : 'Estudo'} ·{' '}
-                      {INTENSITY_OPTIONS.find((o) => o.value === intensity)?.labelPt}
-                    </span>
-                  </span>
-                  <ChevronDown
-                    size={17}
-                    className="shrink-0 transition-transform"
-                    style={{
-                      color: 'var(--color-text-muted)',
-                      transform: showSettings ? 'rotate(180deg)' : 'none',
-                    }}
-                  />
-                </button>
-
-                {showSettings && (
-                  <div
-                    className="flex flex-col gap-4 px-3.5 pb-3.5 animate-fade-in"
-                    style={{
-                      borderTop: '1px solid var(--color-border)',
-                      paddingTop: '0.875rem',
-                    }}
-                  >
-                    <SegmentedControl
-                      label="Correções"
-                      hint={CORRECTION_HINT[correctionMode]}
-                      options={CORRECTION_OPTIONS}
-                      value={correctionMode}
-                      onChange={setCorrectionMode}
-                    />
-                    <SegmentedControl
-                      label="Intensidade"
-                      hint={INTENSITY_HINT[intensity]}
-                      options={INTENSITY_OPTIONS}
-                      value={intensity}
-                      onChange={setIntensity}
-                    />
-                  </div>
-                )}
-              </section>
             </div>
           )}
         </>
@@ -398,7 +384,7 @@ export function RoleplayChatPage() {
           )}
 
           {error && (
-            <p className="px-4 py-2 text-sm text-[var(--color-error,#ef4444)]" role="alert">
+            <p className="px-4 py-2 text-sm text-[var(--color-error,var(--color-error))]" role="alert">
               {error}
             </p>
           )}
@@ -411,7 +397,7 @@ export function RoleplayChatPage() {
           />
 
           {reviewingCorrections && (
-            <p className="flex items-center justify-center gap-2 px-4 pb-2 text-xs text-text-muted">
+            <p className="flex items-center justify-center gap-2 px-4 pb-2 text-[13px] text-text-muted">
               <Loader2 size={14} className="animate-spin" />
               Revisando suas falas…
             </p>
@@ -425,16 +411,20 @@ export function RoleplayChatPage() {
                 border: '1.5px solid var(--color-border)',
               }}
             >
-              <p className="text-sm font-bold text-text-primary">Conversa concluída</p>
-              <p className="mt-0.5 text-xs text-text-secondary leading-snug">
+              <h2 className="font-display text-[19px] font-bold leading-tight text-text-primary">Conversa concluída</h2>
+              <p className="mt-1 text-sm text-text-secondary leading-snug">
                 Releia as falas e as correções acima. Quando quiser, veja seu resumo.
               </p>
               <div className="mt-3 flex gap-2">
                 <button
                   type="button"
                   onClick={() => void handleOpenDebrief()}
-                  className="flex flex-1 items-center justify-center gap-2 rounded-xl py-3 text-sm font-bold text-white cursor-pointer"
-                  style={{ backgroundColor: 'var(--color-primary)' }}
+                  className="flex min-h-[48px] flex-1 items-center justify-center gap-2 rounded-xl py-3 text-[15px] font-bold cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                  style={{
+                    color: 'var(--color-on-cover)',
+                    background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
+                    boxShadow: '0 3px 0 var(--color-primary-dark)',
+                  }}
                 >
                   <FileText size={17} />
                   Ver resumo
@@ -449,7 +439,7 @@ export function RoleplayChatPage() {
                     color: 'var(--color-text-secondary)',
                   }}
                 >
-                  Cenários
+                  Outra cena
                 </button>
               </div>
             </div>
@@ -482,5 +472,8 @@ export function RoleplayChatPage() {
         onChangeScenario={() => void handleChangeScenario()}
       />
     </div>
+    </div>
+    </div>
+    </PassportDesk>
   );
 }

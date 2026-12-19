@@ -115,7 +115,8 @@ export function generateLocalDrill(
   const correctForm = forms[correctPronoun];
 
   // Distractors: other forms of the same verb in the same tense
-  const otherForms = Object.values(forms).filter((f) => f !== correctForm);
+  // Unique: English repeats forms (do/do/does…); counting duplicates made the loop below never end.
+  const otherForms = [...new Set(Object.values(forms).filter((f) => f !== correctForm))];
   const distractors = new Set<string>();
   
   // Pick up to 3 distractors

@@ -81,9 +81,9 @@ export function LessonMissionDebrief({
 
       <div className="relative mx-auto flex max-w-lg flex-col gap-5 sm:gap-6">
         <div className="flex flex-col items-center gap-3 pt-2 animate-scale-in">
-          <div className="relative flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-br from-success to-emerald-600 shadow-lg shadow-success/30">
-            <Target size={36} color="white" strokeWidth={2.5} />
-            <span className="absolute -top-1.5 -right-1.5 flex h-7 w-7 items-center justify-center rounded-full bg-white shadow-md">
+          <div className="relative flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-br from-success to-success shadow-lg shadow-success/30">
+            <Target size={36} color="var(--color-light)" strokeWidth={2.5} />
+            <span className="absolute -top-1.5 -right-1.5 flex h-7 w-7 items-center justify-center rounded-full bg-light shadow-md">
               <CheckCircle2 size={18} className="text-success" />
             </span>
           </div>
@@ -133,7 +133,7 @@ export function LessonMissionDebrief({
               if (done) {
                 return (
                   <div key={i} className="flex items-start gap-3">
-                    <div className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-success text-white">
+                    <div className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-success text-on-accent">
                       <CheckCircle2 size={13} strokeWidth={3} />
                     </div>
                     <p className="grammar-secondary text-text-secondary line-through decoration-success/60 decoration-2">
@@ -285,7 +285,7 @@ export function LessonMissionDebrief({
         <button
           type="button"
           onClick={onExit}
-          className="cta-shimmer relative w-full overflow-hidden rounded-2xl py-4 text-base font-bold text-white transition-all active:scale-[0.98] min-h-[52px] bg-gradient-to-r from-success to-emerald-600 shadow-lg shadow-success/25"
+          className="cta-shimmer relative w-full overflow-hidden rounded-2xl py-4 text-base font-bold text-on-accent transition-all active:scale-[0.98] min-h-[52px] bg-gradient-to-r from-success to-success shadow-lg shadow-success/25"
         >
           Continuar
         </button>

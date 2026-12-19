@@ -1,0 +1,138 @@
+{
+  "lessonId": "fr-a1-083",
+  "language": "fr",
+  "level": "A1",
+  "focusSummary": "O aluno aprenderá a usar os adjetivos possessivos da terceira pessoa do singular (son, sa, ses) para expressar posse (dele, dela). Aprenderá que a concordância é feita com o objeto possuído, e não com o possuidor.",
+  "forms": [
+    {
+      "name": "son",
+      "whenToUse": "Antes de substantivos masculinos singulares.",
+      "pattern": "son + [substantivo masculino singular]",
+      "ptEquivalent": "seu / dele / dela",
+      "example": {
+        "target": "Il cherche son passeport.",
+        "pt": "Ele procura o passaporte dele."
+      }
+    },
+    {
+      "name": "sa",
+      "whenToUse": "Antes de substantivos femininos singulares que começam com consoante.",
+      "pattern": "sa + [substantivo feminino singular com consoante]",
+      "ptEquivalent": "sua / dele / dela",
+      "example": {
+        "target": "Elle a perdu sa valise.",
+        "pt": "Ela perdeu a mala dela."
+      }
+    },
+    {
+      "name": "son (vogal)",
+      "whenToUse": "Antes de substantivos femininos singulares que começam com vogal ou 'h' mudo, para facilitar a pronúncia.",
+      "pattern": "son + [substantivo feminino singular com vogal/h mudo]",
+      "ptEquivalent": "sua / dele / dela",
+      "example": {
+        "target": "Il ne trouve pas son adresse.",
+        "pt": "Ele não encontra o endereço dele."
+      }
+    },
+    {
+      "name": "ses",
+      "whenToUse": "Antes de substantivos no plural (masculinos ou femininos).",
+      "pattern": "ses + [substantivo plural]",
+      "ptEquivalent": "seus / suas / dele / dela",
+      "example": {
+        "target": "Où sont ses clés ?",
+        "pt": "Onde estão as chaves dele?"
+      }
+    }
+  ],
+  "mainContrast": "Em francês, 'son/sa/ses' concordam em gênero e número com a COISA POSSUÍDA, não com o dono. Além disso, usa-se 'son' (e não 'sa') antes de palavras femininas iniciadas por vogal.",
+  "brazilianTraps": [
+    {
+      "wrong": "Marie et sa frère ont un problème.",
+      "right": "Marie et son frère ont un problème.",
+      "ptThought": "A Maria e o irmão dela têm um problema.",
+      "why": "O possessivo concorda com a coisa possuída ('frère', masculino), não com o dono ('Marie'). Portanto, usa-se 'son'."
+    },
+    {
+      "wrong": "Elle appelle sa amie pour demander de l'aide.",
+      "right": "Elle appelle son amie pour demander de l'aide.",
+      "ptThought": "Ela liga para a amiga dela para pedir ajuda.",
+      "why": "Antes de palavras femininas que começam com vogal (como 'amie'), usa-se 'son' em vez de 'sa' para evitar o choque de duas vogais."
+    },
+    {
+      "wrong": "Il cherche le passeport de lui.",
+      "right": "Il cherche son passeport.",
+      "ptThought": "Ele procura o passaporte dele.",
+      "why": "Em francês, a posse comum é expressa colocando o adjetivo possessivo antes do substantivo, e não usando 'de ele/dela' após o substantivo."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "Il cherche son passeport.",
+      "pt": "Ele procura o passaporte dele.",
+      "form": "son"
+    },
+    {
+      "target": "Elle a perdu sa valise.",
+      "pt": "Ela perdeu a mala dela.",
+      "form": "sa"
+    },
+    {
+      "target": "Où sont ses clés ?",
+      "pt": "Onde estão as chaves dela?",
+      "form": "ses"
+    },
+    {
+      "target": "Il ne trouve pas son adresse.",
+      "pt": "Ele não encontra o endereço dele.",
+      "form": "son (vogal)"
+    },
+    {
+      "target": "Elle appelle son frère pour demander de l'aide.",
+      "pt": "Ela liga para o irmão dela para pedir ajuda.",
+      "form": "son"
+    },
+    {
+      "target": "Il doit réparer sa voiture.",
+      "pt": "Ele deve consertar o carro dele.",
+      "form": "sa"
+    },
+    {
+      "target": "Elle vient de trouver ses documents.",
+      "pt": "Ela acaba de encontrar os documentos dela.",
+      "form": "ses",
+      "note": "Usa 'venir de' da lição anterior."
+    },
+    {
+      "target": "C'est son amie qui a le problème.",
+      "pt": "É a amiga dele que tem o problema.",
+      "form": "son (vogal)"
+    },
+    {
+      "target": "Il explique son problème au vendeur.",
+      "pt": "Ele explica o problema dele ao vendedor.",
+      "form": "son"
+    },
+    {
+      "target": "Elle ne comprend pas sa facture.",
+      "pt": "Ela não entende a fatura dela.",
+      "form": "sa"
+    },
+    {
+      "target": "Il a oublié ses lunettes.",
+      "pt": "Ele esqueceu os óculos dele.",
+      "form": "ses"
+    },
+    {
+      "target": "Elle montre son billet à l'agent.",
+      "pt": "Ela mostra o bilhete dela ao agente.",
+      "form": "son"
+    }
+  ],
+  "outOfScope": [
+    "Adjetivos possessivos no plural (notre, nos, leur, leurs - serão vistos nas próximas lições).",
+    "Pronomes possessivos (le sien, la sienne, les siens).",
+    "Uso de 'à lui' ou 'à elle' para ênfase de posse."
+  ],
+  "visualHint": "decision"
+}

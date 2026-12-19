@@ -1,6 +1,7 @@
 import React from 'react';
-import { Loader2 } from 'lucide-react';
+import { BookOpen, Loader2 } from 'lucide-react';
 import { VisualVocabCard } from './VisualVocabCard';
+import { LessonStageIntro } from './LessonStageIntro';
 import { sanitizeVocabularyToken } from '@/lib/hookSanitize';
 import { lookupStoredTranslation } from '@/lib/vocabTranslation';
 
@@ -28,25 +29,16 @@ export function LessonVocabularyScreen({
 }: LessonVocabularyScreenProps) {
   // Disable immersive mode on the vocabulary screen so translations are shown directly.
   const useImmersive = false;
+  const words = [...new Set(newVocabulary)];
 
   return (
     <div className="flex flex-col gap-6">
-      {/* Header section with refined typography and icon */}
-      <div className="flex flex-col gap-1.5 animate-slide-up">
-        <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--color-surface)] border border-[var(--color-border)] border-b-[3px] text-lg shadow-sm">
-            📖
-          </div>
-          <div className="flex flex-col">
-            <h2 className="font-serif text-2xl font-black italic tracking-tight text-[var(--color-text-primary)]">
-              Vocabulário Novo
-            </h2>
-            <p className="text-[10px] font-bold text-[var(--color-text-muted)] uppercase tracking-[0.2em] mt-0.5">
-              Essenciais para esta lição
-            </p>
-          </div>
-        </div>
-      </div>
+      <LessonStageIntro
+        Icon={BookOpen}
+        eyebrow="Vocabulário novo"
+        title={words.length > 1 ? `${words.length} palavras desta lição` : 'Palavras desta lição'}
+        instruction="Veja cada palavra e toque no alto-falante para ouvir. Você vai usá-las logo em seguida."
+      />
 
       {isLoading && newVocabulary.length === 0 && (
         <div
@@ -57,14 +49,13 @@ export function LessonVocabularyScreen({
             <Loader2 size={16} className="animate-spin text-[var(--color-primary)]" />
           </div>
           <div className="flex flex-col">
-            <span className="text-xs font-semibold text-[var(--color-text-primary)]">Manifestando imagens…</span>
+            <span className="text-sm font-semibold text-[var(--color-text-primary)]">Carregando as imagens…</span>
           </div>
         </div>
       )}
 
-      {/* Vocabulary Card Grid - Balanced 2-column Grid */}
-      <div className="grid grid-cols-2 gap-3 sm:gap-4 pb-4">
-        {[...new Set(newVocabulary)].map((word, idx) => {
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
+        {words.map((word, idx) => {
           const cleanWord = sanitizeVocabularyToken(word);
           const img = vocabImages[cleanWord] ?? vocabImages[word];
           const translation = lookupStoredTranslation(vocabTranslations, cleanWord)

@@ -20,11 +20,11 @@ export function SegmentedControl<T extends string>({
 }) {
   return (
     <div className="flex flex-col gap-1.5">
-      <p className="text-[11px] font-bold uppercase tracking-wide text-text-muted">{label}</p>
+      <p className="text-[15px] font-semibold text-text-primary">{label}</p>
       <div
         role="radiogroup"
         aria-label={label}
-        className="flex gap-1 rounded-2xl p-1"
+        className="flex gap-1 rounded-xl p-1"
         style={{
           backgroundColor: 'var(--color-surface)',
           border: '1.5px solid var(--color-border)',
@@ -39,10 +39,12 @@ export function SegmentedControl<T extends string>({
               role="radio"
               aria-checked={active}
               onClick={() => onChange(option.value)}
-              className="flex-1 rounded-xl px-2 py-2 text-xs font-bold transition-colors cursor-pointer"
+              className="min-h-[40px] flex-1 rounded-lg px-2 py-2 text-[13px] font-semibold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               style={{
-                backgroundColor: active ? 'var(--color-primary)' : 'transparent',
-                color: active ? '#fff' : 'var(--color-text-secondary)',
+                background: active
+                  ? 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)'
+                  : 'transparent',
+                color: active ? 'var(--color-on-cover)' : 'var(--color-text-secondary)',
               }}
             >
               {option.labelPt}
@@ -50,7 +52,7 @@ export function SegmentedControl<T extends string>({
           );
         })}
       </div>
-      {hint ? <p className="text-[11px] leading-snug text-text-muted">{hint}</p> : null}
+      {hint ? <p className="text-[13px] leading-snug text-text-secondary">{hint}</p> : null}
     </div>
   );
 }

@@ -5,7 +5,7 @@ import type { SupportedLanguage } from '@/types';
 
 const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'French',
-  en: 'English',
+  en: 'American English',
 };
 
 interface GenerateCuriosidadeParams {

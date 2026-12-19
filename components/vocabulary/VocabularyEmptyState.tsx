@@ -1,11 +1,16 @@
 import { BookOpen, Brain, Sparkles } from 'lucide-react';
+import Link from 'next/link';
+import { PassportDesk, PassportSheet } from '@/components/ui/PassportDesk';
+import { VocabularyHeader } from '@/components/vocabulary/VocabularyHeader';
+import { useAuthStore } from '@/store/authStore';
 
 export function VocabularyEmptyState() {
+  const language = useAuthStore((st) => st.profile?.currentTargetLanguage) ?? 'fr';
   return (
-    <div
-      className="flex min-h-dvh flex-col items-center justify-center gap-5 px-8 text-center pb-24"
-      style={{ backgroundColor: 'var(--color-bg)' }}
-    >
+    <PassportDesk>
+    <VocabularyHeader language={language} langLabel="" />
+    <div className="px-2.5 sm:px-5 pb-[calc(6.5rem+env(safe-area-inset-bottom,0px))] md:pb-12">
+    <PassportSheet innerClassName="flex flex-col items-center justify-center gap-5 px-6 py-12 sm:py-16 text-center">
       <div
         className="flex h-20 w-20 items-center justify-center rounded-3xl"
         style={{
@@ -45,6 +50,15 @@ export function VocabularyEmptyState() {
           </span>
         ))}
       </div>
+      <Link
+        href="/dashboard"
+        className="mt-1 inline-flex items-center justify-center rounded-2xl px-6 py-3 text-sm font-extrabold text-on-accent transition-transform active:translate-y-[2px]"
+        style={{ backgroundColor: 'var(--color-primary)', boxShadow: '0 3px 0 var(--color-primary-dark)' }}
+      >
+        Ir para a próxima lição
+      </Link>
+    </PassportSheet>
     </div>
+    </PassportDesk>
   );
 }

@@ -69,7 +69,7 @@ export function TranslationTooltip({
           position: 'fixed',
           inset: 0,
           zIndex: 40,
-          backgroundColor: 'rgba(0,0,0,0.45)',
+          backgroundColor: 'color-mix(in srgb, var(--color-shadow) 45%, transparent)',
           opacity: isOpen ? 1 : 0,
           pointerEvents: isOpen ? 'auto' : 'none',
           transition: 'opacity 280ms ease',
@@ -96,7 +96,7 @@ export function TranslationTooltip({
           margin: '0 auto',
           backgroundColor: 'var(--color-surface)',
           borderRadius: '24px 24px 0 0',
-          boxShadow: '0 -8px 40px rgba(0,0,0,0.18)',
+          boxShadow: '0 -8px 40px color-mix(in srgb, var(--color-shadow) 18%, transparent)',
           borderTop: '4px solid var(--color-border)',
           borderLeft: '1px solid var(--color-border)',
           borderRight: '1px solid var(--color-border)',
@@ -137,7 +137,7 @@ export function TranslationTooltip({
                   className="rounded-xl px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider border"
                   style={{
                     backgroundColor: 'var(--color-verb-bg)',
-                    borderColor: 'rgba(124, 58, 237, 0.25)',
+                    borderColor: 'color-mix(in srgb, var(--color-verb) 25%, transparent)',
                     color: 'var(--color-verb)',
                   }}
                 >

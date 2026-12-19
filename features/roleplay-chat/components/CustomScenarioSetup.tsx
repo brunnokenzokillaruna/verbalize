@@ -70,34 +70,28 @@ export function CustomScenarioSetup({
 
   return (
     <div className="flex flex-col gap-5">
-      <div className="flex flex-col gap-3">
+      <div className="flex flex-col gap-1">
         <button
           type="button"
           onClick={onCancel}
-          className="inline-flex w-full items-center justify-center gap-2 rounded-2xl py-3 text-sm font-bold cursor-pointer"
-          style={{
-            backgroundColor: 'var(--color-surface)',
-            border: '1.5px solid var(--color-border)',
-            color: 'var(--color-text-primary)',
-            boxShadow: '0 3px 0 var(--color-border)',
-          }}
+          className="-ml-2 inline-flex min-h-[44px] items-center gap-1.5 self-start rounded-lg px-2 text-sm font-semibold text-text-secondary hover:text-text-primary cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
         >
-          <ArrowLeft size={16} style={{ color: 'var(--color-primary)' }} />
-          Voltar aos prontos
+          <ArrowLeft size={16} aria-hidden />
+          Voltar às cenas prontas
         </button>
 
         <div>
-          <h2 className="font-display text-lg font-bold text-text-primary">
-            Criar o meu cenário
+          <h2 className="font-display text-[19px] sm:text-xl font-bold leading-tight text-text-primary">
+            Criar a minha cena
           </h2>
-          <p className="mt-0.5 text-xs text-text-secondary">
+          <p className="mt-1 text-[13px] text-text-secondary">
             Descreva a situação; depois escolha os papéis.
           </p>
         </div>
       </div>
 
       <label className="flex flex-col gap-1.5">
-        <span className="text-xs font-semibold text-text-secondary">
+        <span className="text-sm font-semibold text-text-primary">
           Descreva a situação
         </span>
         <textarea
@@ -131,12 +125,12 @@ export function CustomScenarioSetup({
         {pending ? 'Pensando nos papéis…' : 'Sugerir papéis'}
       </button>
 
-      {hint && <p className="text-xs text-text-muted">{hint}</p>}
+      {hint && <p className="text-[13px] text-text-secondary">{hint}</p>}
 
       {pairs.length > 0 && (
         <>
           <label className="flex flex-col gap-1.5">
-            <span className="text-xs font-semibold text-text-secondary">Papel da IA</span>
+            <span className="text-sm font-semibold text-text-primary">Papel da IA</span>
             <select
               value={aiRole}
               onChange={(e) => setAiRole(e.target.value)}
@@ -152,7 +146,7 @@ export function CustomScenarioSetup({
           </label>
 
           <label className="flex flex-col gap-1.5">
-            <span className="text-xs font-semibold text-text-secondary">Seu papel</span>
+            <span className="text-sm font-semibold text-text-primary">Seu papel</span>
             <select
               value={userRole}
               onChange={(e) => setUserRole(e.target.value)}
@@ -170,7 +164,7 @@ export function CustomScenarioSetup({
           </label>
 
           <label className="flex flex-col gap-1.5">
-            <span className="text-xs font-semibold text-text-secondary">
+            <span className="text-sm font-semibold text-text-primary">
               Objetivo da conversa
             </span>
             <input
@@ -187,10 +181,10 @@ export function CustomScenarioSetup({
             type="button"
             disabled={!aiRole || !userRole || objective.trim().length < 4}
             onClick={confirm}
-            className="w-full rounded-2xl py-3.5 text-sm font-extrabold text-white cursor-pointer disabled:opacity-40"
+            className="w-full rounded-2xl py-3.5 text-sm font-extrabold text-on-accent cursor-pointer disabled:opacity-40"
             style={{
               backgroundColor: 'var(--color-primary)',
-              boxShadow: '0 4px 0 color-mix(in srgb, var(--color-primary) 70%, black)',
+              boxShadow: '0 4px 0 color-mix(in srgb, var(--color-primary) 70%, var(--color-shadow))',
             }}
           >
             Usar este cenário

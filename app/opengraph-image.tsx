@@ -1,4 +1,6 @@
 import { ImageResponse } from 'next/og';
+import { BRAND_PALETTE as P, paletteAlpha } from '@/lib/brandPalette';
+import { LOGO_PATHS, LOGO_VIEWBOX } from '@/components/ui/logoMark';
 
 export const alt = 'Verbalize — Aprenda francês e inglês com micro-histórias';
 export const size = { width: 1200, height: 630 };
@@ -15,8 +17,8 @@ export default function OpenGraphImage() {
           flexDirection: 'column',
           justifyContent: 'center',
           padding: '80px',
-          background: 'linear-gradient(135deg, #1d5ed4 0%, #1648a8 55%, #111827 100%)',
-          color: '#ffffff',
+          background: `linear-gradient(135deg, ${P.verde700} 0%, ${P.verde900} 55%, ${P.azul950} 100%)`,
+          color: P.branco,
           fontFamily: 'system-ui, sans-serif',
         }}
       >
@@ -33,16 +35,18 @@ export default function OpenGraphImage() {
               width: '88px',
               height: '88px',
               borderRadius: '20px',
-              background: 'rgba(255,255,255,0.15)',
-              border: '2px solid rgba(255,255,255,0.25)',
+              background: P.papel50,
+              border: `2px solid ${paletteAlpha(P.amarelo400, 0.6)}`,
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              fontSize: '48px',
-              fontWeight: 700,
             }}
           >
-            V
+            <svg viewBox={LOGO_VIEWBOX} width="64" height="64">
+              <path fill={P.amarelo500} d={LOGO_PATHS.amarelo} />
+              <path fill={P.verde500} d={LOGO_PATHS.verde} />
+              <path fill={P.azul500} d={LOGO_PATHS.azul} />
+            </svg>
           </div>
           <span style={{ fontSize: '72px', fontWeight: 800, letterSpacing: '-0.03em' }}>
             Verbalize
@@ -54,7 +58,7 @@ export default function OpenGraphImage() {
             fontWeight: 600,
             lineHeight: 1.3,
             maxWidth: '900px',
-            color: 'rgba(255,255,255,0.95)',
+            color: paletteAlpha(P.branco, 0.95),
           }}
         >
           Aprenda francês e inglês com micro-histórias e revisão espaçada
@@ -63,7 +67,7 @@ export default function OpenGraphImage() {
           style={{
             marginTop: '24px',
             fontSize: '28px',
-            color: 'rgba(255,255,255,0.7)',
+            color: paletteAlpha(P.branco, 0.7),
           }}
         >
           Método Ponte Português · Feito para brasileiros

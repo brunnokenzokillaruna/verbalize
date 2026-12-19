@@ -14,6 +14,7 @@ import {
 } from '@/lib/grammarBridge/helpers';
 import { resolveRegraContent } from '@/lib/grammarBridge/regraContent';
 import type { StepDraft } from '@/lib/grammarBridge/types';
+import { buildFormColorMap } from '@/lib/grammarBridge/visualPedagogy';
 
 export function pushRegraStep(
   drafts: StepDraft[],
@@ -137,6 +138,7 @@ export function pushApplyBlocks(
   bridge: GrammarBridgeResult,
   language: SupportedLanguage,
   tag?: LessonTag,
+  tenseLabel?: string,
 ): void {
   const isVerb = tag === 'VERB';
 
@@ -153,10 +155,23 @@ export function pushApplyBlocks(
           type: 'conjugation',
           label: part.partLabel ? `Conjugação — ${part.partLabel}` : 'Conjugação',
           phase: 'aplicar',
-          data: part,
+          data: { ...part, tenseLabel },
         });
       },
     );
+
+    // "Prendre e boire": every verb the lesson names gets its table, not only the first.
+    bridge.verbSpotlight.extraConjugations?.forEach((extra, i) => {
+      const forms = normalizeConjugationPreview(extra.forms, language);
+      if (forms.length === 0) return;
+      drafts.push({
+        id: `conjugation-extra-${i}`,
+        type: 'conjugation',
+        label: `Conjugação — ${extra.infinitive}`,
+        phase: 'aplicar',
+        data: { infinitive: extra.infinitive, forms, tenseLabel },
+      });
+    });
 
     if (bridge.verbSpotlight.idiomaticExpressions?.length) {
       drafts.push({
@@ -176,7 +191,8 @@ export function pushApplyBlocks(
     pushPatternSteps(drafts, bridge);
   }
 
-  const items = bridge.items?.slice(0, 3) ?? [];
+  // Up to 5: a vocabulary lesson can name 4-5 terms and each one needs its screen.
+  const items = bridge.items?.slice(0, 5) ?? [];
   items.forEach((item, i) => {
     drafts.push({
       id: `item-${i}`,
@@ -261,6 +277,125 @@ export function pushFixarSteps(
       label: 'Toque cultural',
       phase: 'fixar',
       data: { culturalNote: bridge.culturalNote },
+    });
+  }
+}
+
+/**
+ * Visual aids: the timeline is part of the mental model (compreender), the
+ * "which one do I use?" guide structures the choice before the formulas.
+ */
+export function pushTimelineStep(drafts: StepDraft[], bridge: GrammarBridgeResult): void {
+  if (!bridge.timeline || bridge.timeline.events.length < 2) return;
+  drafts.push({
+    id: 'timeline',
+    type: 'timeline',
+    label: 'Linha do tempo',
+    phase: 'compreender',
+    data: { ...bridge.timeline, formColors: Object.fromEntries(buildFormColorMap(bridge)) },
+  });
+}
+
+export function pushDecisionStep(drafts: StepDraft[], bridge: GrammarBridgeResult): void {
+  if (!bridge.decisionGuide || bridge.decisionGuide.questions.length === 0) return;
+  drafts.push({
+    id: 'decision',
+    type: 'decision',
+    label: 'Qual eu uso?',
+    phase: 'estruturar',
+    data: { ...bridge.decisionGuide, formColors: Object.fromEntries(buildFormColorMap(bridge)) },
+  });
+}
+
+/**
+ * Formation lessons: what you already know → recipe → model table → look-alike
+ * form → irregulars → build it yourself → what it is for. The dialogue line,
+ * the error radar and the quiz stay as in every bridge.
+ */
+export function pushFormationSteps(
+  drafts: StepDraft[],
+  bridge: GrammarBridgeResult,
+  previewUsageOnly: boolean,
+): void {
+  const f = bridge.formation;
+  if (!f) return;
+
+  drafts.push({
+    id: 'formation-reuse',
+    type: 'formation-reuse',
+    label: f.reuse?.length ? 'Você já sabe' : 'A ideia',
+    phase: 'compreender',
+    data: {
+      insight: bridge.insight ?? '',
+      anchorLine: f.anchorLine,
+      tenseLabel: f.tenseLabel,
+      reuse: f.reuse ?? [],
+    },
+  });
+
+  drafts.push({
+    id: 'formation-recipe',
+    type: 'formation-recipe',
+    label: 'A receita',
+    phase: 'estruturar',
+    data: { tenseLabel: f.tenseLabel, ...f.recipe },
+  });
+
+  drafts.push({
+    id: 'formation-table',
+    type: 'formation-table',
+    label: 'A tabela',
+    phase: 'estruturar',
+    data: { tenseLabel: f.tenseLabel, ...f.table },
+  });
+
+  if (f.lookalike) {
+    drafts.push({
+      id: 'formation-lookalike',
+      type: 'formation-lookalike',
+      label: 'Parecido, mas diferente',
+      phase: 'aplicar',
+      data: f.lookalike,
+    });
+  }
+
+  if (f.irregulars?.length) {
+    drafts.push({
+      id: 'formation-irregulars',
+      type: 'formation-irregulars',
+      label: 'Irregulares que valem a pena',
+      phase: 'aplicar',
+      data: { tenseLabel: f.tenseLabel, verbs: f.irregulars },
+    });
+  }
+
+  if (f.practice?.length) {
+    drafts.push({
+      id: 'formation-practice',
+      type: 'formation-practice',
+      label: 'Monte você',
+      phase: 'aplicar',
+      data: { questions: f.practice },
+    });
+  }
+
+  if (bridge.dialogueExample) {
+    drafts.push({
+      id: 'dialogue',
+      type: 'dialogue',
+      label: 'Frase do diálogo',
+      phase: 'aplicar',
+      data: bridge.dialogueExample,
+    });
+  }
+
+  if (f.usage?.length) {
+    drafts.push({
+      id: 'formation-usage',
+      type: 'formation-usage',
+      label: previewUsageOnly ? 'Para que serve' : 'Quando usar',
+      phase: 'aplicar',
+      data: { tenseLabel: f.tenseLabel, uses: f.usage, preview: previewUsageOnly },
     });
   }
 }

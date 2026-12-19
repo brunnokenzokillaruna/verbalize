@@ -1,37 +1,73 @@
 'use client';
 
-import { useState } from 'react';
-import { Check, ChevronDown, ChevronUp } from 'lucide-react';
+import type { ReactNode } from 'react';
+import { Check } from 'lucide-react';
 import { Input } from '@/components/ui/Input';
-import { LanguageFlag } from '@/components/LanguageFlag';
-import { SectionLabel } from '@/components/profile/SectionLabel';
+import { SectionHeading } from '@/components/ui/SectionHeading';
 import { PROFESSIONS, GOALS, INTERESTS } from '@/components/profile/constants';
-import type { SupportedLanguage } from '@/types';
 import type { ImmersionMode } from '@/lib/immersion';
 
 function SelectPill({
   label,
   selected,
   onClick,
+  role = 'radio',
 }: {
   label: string;
   selected: boolean;
   onClick: () => void;
+  role?: 'radio' | 'checkbox';
 }) {
   return (
     <button
       type="button"
+      role={role}
+      aria-checked={selected}
       onClick={onClick}
-      className="rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all active:scale-95 cursor-pointer border"
+      className="inline-flex items-center gap-1.5 rounded-full min-h-10 px-4 py-2 text-[13px] sm:text-sm font-semibold transition-all active:scale-95 cursor-pointer border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
       style={{
-        backgroundColor: selected ? 'var(--color-primary-light)' : 'var(--color-surface)',
-        borderColor: selected ? 'var(--color-primary)' : 'var(--color-border)',
-        color: selected ? 'var(--color-primary)' : 'var(--color-text-secondary)',
+        backgroundColor: selected ? 'var(--color-primary)' : 'var(--color-surface)',
+        borderColor: selected ? 'var(--color-primary)' : 'var(--color-border-strong)',
+        color: selected ? 'var(--color-gold-light)' : 'var(--color-text-secondary)',
         boxShadow: selected ? '0 2px 0 var(--color-primary-dark)' : '0 2px 0 var(--color-border)',
       }}
     >
+      {selected && <Check size={13} strokeWidth={3} aria-hidden="true" />}
       {label}
     </button>
+  );
+}
+
+/** One question of the form: a readable label, a short why, then the answers. */
+function Field({
+  id,
+  label,
+  hint,
+  children,
+}: {
+  id: string;
+  label: string;
+  hint?: string;
+  children: ReactNode;
+}) {
+  return (
+    <div className="flex flex-col gap-2.5">
+      <div>
+        <h3 id={`${id}-label`} className="text-[15px] font-bold text-text-primary">
+          {label}
+        </h3>
+        {hint && <p className="mt-0.5 text-[13px] leading-snug text-text-muted">{hint}</p>}
+      </div>
+      {children}
+    </div>
+  );
+}
+
+function Card({ children }: { children: ReactNode }) {
+  return (
+    <div className="rounded-2xl border border-border bg-surface p-4 sm:p-5 flex flex-col gap-6">
+      {children}
+    </div>
   );
 }
 
@@ -41,13 +77,11 @@ type ProfileLearningSectionProps = {
   customProfession: string;
   goal: string;
   interests: string[];
-  language: SupportedLanguage;
   onNameChange: (value: string) => void;
   onProfessionPillChange: (value: string) => void;
   onCustomProfessionChange: (value: string) => void;
   onGoalChange: (value: string) => void;
   onToggleInterest: (label: string) => void;
-  onLanguageChange: (lang: SupportedLanguage) => void;
   immersionMode: ImmersionMode;
   onImmersionModeChange: (mode: ImmersionMode) => void;
 };
@@ -58,58 +92,39 @@ export function ProfileLearningSection({
   customProfession,
   goal,
   interests,
-  language,
   onNameChange,
   onProfessionPillChange,
   onCustomProfessionChange,
   onGoalChange,
   onToggleInterest,
-  onLanguageChange,
   immersionMode,
   onImmersionModeChange,
 }: ProfileLearningSectionProps) {
-  const [showProfessions, setShowProfessions] = useState(!professionPill);
-  const [showGoals, setShowGoals] = useState(!goal);
-  const [showInterests, setShowInterests] = useState(interests.length === 0);
-
   return (
-    <div className="flex flex-col gap-5 animate-slide-up-spring">
-      {/* Identity */}
-      <div className="rounded-2xl border border-border bg-surface p-5 flex flex-col gap-4">
-        <SectionLabel>Identidade</SectionLabel>
-        <Input
-          label="Nome"
-          type="text"
-          autoComplete="given-name"
-          value={name}
-          onChange={(e) => onNameChange(e.target.value)}
+    <div className="flex flex-col gap-7 animate-slide-up-spring">
+      <section className="flex flex-col gap-3" aria-labelledby="about-heading">
+        <SectionHeading
+          id="about-heading"
+          title="Sobre você"
+          description="Usamos isso para deixar as cenas das lições mais próximas da sua vida."
         />
-      </div>
+        <Card>
+          <Field id="name" label="Como quer ser chamado?" hint="Aparece no seu passaporte.">
+            <Input
+              aria-label="Nome"
+              type="text"
+              autoComplete="given-name"
+              value={name}
+              onChange={(e) => onNameChange(e.target.value)}
+            />
+          </Field>
 
-      {/* Profession */}
-      <div className="rounded-2xl border border-border bg-surface overflow-hidden">
-        <button
-          type="button"
-          onClick={() => setShowProfessions((v) => !v)}
-          className="w-full flex items-center justify-between gap-3 p-5 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-        >
-          <div className="min-w-0">
-            <SectionLabel>Área de atuação</SectionLabel>
-            <p className="text-sm font-semibold text-text-primary mt-1 truncate">
-              {professionPill === 'Outro'
-                ? customProfession || 'Defina sua profissão'
-                : professionPill || 'Selecione uma opção'}
-            </p>
-          </div>
-          {showProfessions ? (
-            <ChevronUp size={18} className="text-text-muted shrink-0" />
-          ) : (
-            <ChevronDown size={18} className="text-text-muted shrink-0" />
-          )}
-        </button>
-        {showProfessions && (
-          <div className="px-5 pb-5 flex flex-col gap-3 border-t border-border pt-4 animate-slide-up">
-            <div className="flex flex-wrap gap-2">
+          <Field
+            id="profession"
+            label="Com o que você trabalha?"
+            hint="Às vezes um personagem comenta algo da sua área."
+          >
+            <div className="flex flex-wrap gap-2" role="radiogroup" aria-labelledby="profession-label">
               {PROFESSIONS.map((p) => (
                 <SelectPill
                   key={p}
@@ -118,189 +133,133 @@ export function ProfileLearningSection({
                   onClick={() => {
                     onProfessionPillChange(p);
                     if (p !== 'Outro') onCustomProfessionChange('');
-                    if (p !== 'Outro') setShowProfessions(false);
                   }}
                 />
               ))}
             </div>
             {professionPill === 'Outro' && (
               <Input
-                label="Qual é a sua profissão?"
+                aria-label="Qual é a sua profissão?"
+                placeholder="Qual é a sua profissão?"
                 type="text"
                 value={customProfession}
                 onChange={(e) => onCustomProfessionChange(e.target.value)}
+                autoFocus
               />
             )}
-          </div>
-        )}
-      </div>
+          </Field>
 
-      {/* Goal */}
-      <div className="rounded-2xl border border-border bg-surface overflow-hidden">
-        <button
-          type="button"
-          onClick={() => setShowGoals((v) => !v)}
-          className="w-full flex items-center justify-between gap-3 p-5 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-        >
-          <div className="min-w-0">
-            <SectionLabel>Objetivo principal</SectionLabel>
-            <p className="text-sm font-semibold text-text-primary mt-1 truncate">
-              {goal || 'O que você quer alcançar?'}
-            </p>
-          </div>
-          {showGoals ? (
-            <ChevronUp size={18} className="text-text-muted shrink-0" />
-          ) : (
-            <ChevronDown size={18} className="text-text-muted shrink-0" />
-          )}
-        </button>
-        {showGoals && (
-          <div className="px-5 pb-5 flex flex-wrap gap-2 border-t border-border pt-4 animate-slide-up">
-            {GOALS.map((g) => (
-              <SelectPill
-                key={g}
-                label={g}
-                selected={goal === g}
-                onClick={() => {
-                  onGoalChange(g);
-                  setShowGoals(false);
-                }}
-              />
-            ))}
-          </div>
-        )}
-      </div>
+          <Field
+            id="goal"
+            label="Qual é o seu principal objetivo?"
+            hint="Dá o tom de alguns detalhes, como uma viagem ou uma reunião."
+          >
+            <div className="flex flex-wrap gap-2" role="radiogroup" aria-labelledby="goal-label">
+              {GOALS.map((g) => (
+                <SelectPill key={g} label={g} selected={goal === g} onClick={() => onGoalChange(g)} />
+              ))}
+            </div>
+          </Field>
+        </Card>
+      </section>
 
-      {/* Interests */}
-      <div className="rounded-2xl border border-border bg-surface overflow-hidden">
-        <button
-          type="button"
-          onClick={() => setShowInterests((v) => !v)}
-          className="w-full flex items-center justify-between gap-3 p-5 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-        >
-          <div className="min-w-0">
-            <SectionLabel>Interesses</SectionLabel>
-            <p className="text-sm font-semibold text-text-primary mt-1">
-              {interests.length > 0
-                ? `${interests.length} selecionado${interests.length !== 1 ? 's' : ''}`
-                : 'Personalize suas lições'}
-            </p>
-            {interests.length > 0 && !showInterests && (
-              <p className="text-xs text-text-muted mt-1 truncate">
-                {interests.join(' · ')}
-              </p>
-            )}
-          </div>
-          {showInterests ? (
-            <ChevronUp size={18} className="text-text-muted shrink-0" />
-          ) : (
-            <ChevronDown size={18} className="text-text-muted shrink-0" />
-          )}
-        </button>
-        {showInterests && (
-          <div className="px-5 pb-5 grid grid-cols-2 gap-2.5 border-t border-border pt-4 animate-slide-up">
-            {INTERESTS.map(({ label, icon: Icon }) => {
-              const selected = interests.includes(label);
-              return (
-                <button
-                  key={label}
-                  type="button"
-                  onClick={() => onToggleInterest(label)}
-                  className="flex items-center gap-2.5 rounded-xl p-3 text-left transition-all active:scale-[0.98] cursor-pointer border"
-                  style={{
-                    backgroundColor: selected ? 'var(--color-primary-light)' : 'var(--color-bg)',
-                    borderColor: selected ? 'var(--color-primary)' : 'var(--color-border)',
-                  }}
-                >
-                  <span style={{ color: selected ? 'var(--color-primary)' : 'var(--color-text-muted)' }}>
-                    <Icon size={18} />
-                  </span>
-                  <span
-                    className="text-xs font-bold flex-1 min-w-0 truncate"
-                    style={{ color: selected ? 'var(--color-primary)' : 'var(--color-text-primary)' }}
+      <section className="flex flex-col gap-3" aria-labelledby="lessons-heading">
+        <SectionHeading
+          id="lessons-heading"
+          title="Suas lições"
+          description="Ajustes de conteúdo e de idioma das instruções."
+        />
+        <Card>
+          <Field
+            id="interests"
+            label="Do que você gosta?"
+            hint={
+              interests.length > 0
+                ? `${interests.length} ${interests.length === 1 ? 'escolhido' : 'escolhidos'}. Os personagens podem citar esses assuntos.`
+                : 'Escolha quantos quiser. Os personagens podem citar esses assuntos.'
+            }
+          >
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              {INTERESTS.map(({ label, icon: Icon }) => {
+                const selected = interests.includes(label);
+                return (
+                  <button
+                    key={label}
+                    type="button"
+                    role="checkbox"
+                    aria-checked={selected}
+                    onClick={() => onToggleInterest(label)}
+                    className="relative flex flex-col items-start gap-2 rounded-xl p-3 text-left transition-all active:scale-[0.98] cursor-pointer border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                    style={{
+                      backgroundColor: selected ? 'var(--color-primary-light)' : 'var(--color-bg)',
+                      borderColor: selected ? 'var(--color-primary)' : 'var(--color-border)',
+                      boxShadow: selected ? '0 2px 0 var(--color-primary-dark)' : 'none',
+                    }}
                   >
-                    {label}
-                  </span>
-                  {selected && (
-                    <span
-                      className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full"
-                      style={{ backgroundColor: 'var(--color-primary)' }}
-                    >
-                      <Check size={9} color="white" strokeWidth={3} />
+                    <span style={{ color: selected ? 'var(--color-primary)' : 'var(--color-text-muted)' }}>
+                      <Icon size={20} aria-hidden="true" />
                     </span>
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        )}
-      </div>
+                    <span className="text-[13px] font-bold leading-tight text-text-primary">{label}</span>
+                    {selected && (
+                      <span
+                        className="absolute right-2 top-2 flex h-5 w-5 items-center justify-center rounded-full"
+                        style={{ backgroundColor: 'var(--color-primary)' }}
+                        aria-hidden="true"
+                      >
+                        <Check size={11} color="var(--color-light)" strokeWidth={3} />
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </Field>
 
-      {/* Language */}
-      <div className="rounded-2xl border border-border bg-surface p-5 flex flex-col gap-3">
-        <SectionLabel>Idioma em aprendizado</SectionLabel>
-        <p className="text-xs text-text-muted -mt-2">
-          Lições, vocabulário e revisões seguem este idioma.
-        </p>
-        <div className="flex flex-col sm:flex-row gap-3">
-          {([
-            { lang: 'fr' as const, title: 'Francês', sub: 'Français' },
-            { lang: 'en' as const, title: 'Inglês', sub: 'English' },
-          ]).map(({ lang, title, sub }) => {
-            const selected = language === lang;
-            return (
-              <button
-                key={lang}
-                type="button"
-                onClick={() => onLanguageChange(lang)}
-                className="flex flex-1 items-center gap-3 rounded-xl p-4 text-left transition-all active:scale-[0.98] cursor-pointer border-2"
-                style={{
-                  backgroundColor: selected ? 'var(--color-primary-light)' : 'var(--color-bg)',
-                  borderColor: selected ? 'var(--color-primary)' : 'var(--color-border)',
-                  boxShadow: selected ? '0 2px 0 var(--color-primary-dark)' : 'none',
-                }}
-              >
-                <LanguageFlag language={lang} size="xl" />
-                <div className="flex-1 min-w-0">
-                  <p className="font-bold text-sm text-text-primary">{title}</p>
-                  <p className="text-xs text-text-muted">{sub}</p>
-                </div>
-                {selected && (
-                  <span
-                    className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full"
-                    style={{ backgroundColor: 'var(--color-primary)' }}
+          <Field
+            id="immersion"
+            label="Instruções no idioma que você estuda"
+            hint="Os enunciados dos exercícios podem vir no idioma-alvo para treinar a leitura."
+          >
+            <div className="flex flex-col gap-2" role="radiogroup" aria-labelledby="immersion-label">
+              {(
+                [
+                  ['auto', 'Automático', 'Começa a partir do nível B2'],
+                  ['always', 'Sempre', 'Desde já, em todos os níveis'],
+                  ['never', 'Nunca', 'Instruções sempre em português'],
+                ] as const
+              ).map(([mode, title, sub]) => {
+                const selected = immersionMode === mode;
+                return (
+                  <button
+                    key={mode}
+                    type="button"
+                    role="radio"
+                    aria-checked={selected}
+                    onClick={() => onImmersionModeChange(mode)}
+                    className="flex items-center gap-3 rounded-xl px-4 py-3 text-left transition-all active:scale-[0.99] cursor-pointer border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                    style={{
+                      backgroundColor: selected ? 'var(--color-primary-light)' : 'var(--color-bg)',
+                      borderColor: selected ? 'var(--color-primary)' : 'var(--color-border)',
+                    }}
                   >
-                    <Check size={12} color="white" strokeWidth={3} />
-                  </span>
-                )}
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
-      <div className="rounded-2xl border border-border bg-surface p-5 flex flex-col gap-3">
-        <SectionLabel>Modo imersão</SectionLabel>
-        <p className="text-xs text-text-muted">
-          A partir de B2, instruções de exercício podem aparecer no idioma-alvo (automático) ou sempre que você preferir.
-        </p>
-        <div className="flex flex-wrap gap-2">
-          {(
-            [
-              ['auto', 'Automático (B2+)'],
-              ['always', 'Sempre imersivo'],
-              ['never', 'Sempre em PT-BR'],
-            ] as const
-          ).map(([mode, label]) => (
-            <SelectPill
-              key={mode}
-              label={label}
-              selected={immersionMode === mode}
-              onClick={() => onImmersionModeChange(mode)}
-            />
-          ))}
-        </div>
-      </div>
+                    <span
+                      className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2"
+                      style={{ borderColor: selected ? 'var(--color-primary)' : 'var(--color-border-strong)' }}
+                      aria-hidden="true"
+                    >
+                      {selected && <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: 'var(--color-primary)' }} />}
+                    </span>
+                    <span className="min-w-0">
+                      <span className="block text-sm font-bold text-text-primary">{title}</span>
+                      <span className="block text-[13px] text-text-muted">{sub}</span>
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </Field>
+        </Card>
+      </section>
     </div>
   );
 }

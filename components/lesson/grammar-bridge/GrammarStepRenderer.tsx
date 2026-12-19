@@ -1,6 +1,8 @@
 'use client';
 
 import { RegraStepView } from './steps/RegraStepView';
+import { TimelineStepView } from './steps/TimelineStepView';
+import { DecisionStepView } from './steps/DecisionStepView';
 import { CuidadoStepView } from './steps/CuidadoStepView';
 import { FormulaStepView } from './steps/FormulaStepView';
 import { CompareStepView } from './steps/CompareStepView';
@@ -14,6 +16,15 @@ import { TransferStepView } from './steps/TransferStepView';
 import { CulturaStepView } from './steps/CulturaStepView';
 import { SynthesisStepView } from './steps/SynthesisStepView';
 import { QuizStepView } from './steps/QuizStepView';
+import {
+  FormationIrregularsStepView,
+  FormationLookalikeStepView,
+  FormationPracticeStepView,
+  FormationRecipeStepView,
+  FormationReuseStepView,
+  FormationTableStepView,
+  FormationUsageStepView,
+} from './steps/FormationStepViews';
 import type { GrammarStep } from '@/lib/grammarBridgeSteps';
 import type { LessonTag, SupportedLanguage, VocabImageResult } from '@/types';
 import type { WordClickPayload } from '../ClickableWord';
@@ -48,6 +59,20 @@ export function GrammarStepRenderer({
   onPlaySound,
 }: GrammarStepRendererProps) {
   switch (step.type) {
+    case 'formation-reuse':
+      return <FormationReuseStepView step={step} language={language} />;
+    case 'formation-recipe':
+      return <FormationRecipeStepView step={step} language={language} />;
+    case 'formation-table':
+      return <FormationTableStepView step={step} language={language} />;
+    case 'formation-lookalike':
+      return <FormationLookalikeStepView step={step} language={language} />;
+    case 'formation-irregulars':
+      return <FormationIrregularsStepView step={step} language={language} />;
+    case 'formation-practice':
+      return <FormationPracticeStepView step={step} onPlaySound={onPlaySound} />;
+    case 'formation-usage':
+      return <FormationUsageStepView step={step} language={language} />;
     case 'regra':
       return (
         <RegraStepView
@@ -61,6 +86,10 @@ export function GrammarStepRenderer({
           onWordClick={onWordClick}
         />
       );
+    case 'timeline':
+      return <TimelineStepView step={step} language={language} />;
+    case 'decision':
+      return <DecisionStepView step={step} language={language} />;
     case 'cuidado':
       return <CuidadoStepView step={step} hideSurvivalTip={hideSurvivalTip} />;
     case 'formula':

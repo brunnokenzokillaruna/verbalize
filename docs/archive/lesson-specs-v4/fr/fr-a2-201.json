@@ -1,0 +1,135 @@
+{
+  "lessonId": "fr-a2-201",
+  "language": "fr",
+  "level": "A2",
+  "focusSummary": "O aluno aprenderá a conjugar o verbo irregular 'mettre' no presente e no passé composé, utilizando-o para expressar a ação de colocar, vestir ou levar tempo, inclusive em contextos de discurso indireto.",
+  "forms": [
+    {
+      "name": "Mettre (Présent - Singulier)",
+      "whenToUse": "Para as pessoas do singular no presente (je, tu, il/elle/on).",
+      "pattern": "[je/tu] mets / [il/elle/on] met",
+      "ptEquivalent": "eu coloco/ponho, você coloca, ele/ela coloca",
+      "example": {
+        "target": "Je mets des mots sur ma douleur.",
+        "pt": "Eu coloco palavras na minha dor."
+      }
+    },
+    {
+      "name": "Mettre (Présent - Pluriel)",
+      "whenToUse": "Para as pessoas do plural no presente (nous, vous, ils/elles), onde a raiz ganha dois 't'.",
+      "pattern": "[nous] mettons / [vous] mettez / [ils/elles] mettent",
+      "ptEquivalent": "nós colocamos, vocês colocam, eles/elas colocam",
+      "example": {
+        "target": "Ils mettent la table avant le dîner.",
+        "pt": "Eles põem a mesa antes do jantar."
+      }
+    },
+    {
+      "name": "Mettre (Passé Composé)",
+      "whenToUse": "Para expressar uma ação concluída no passado, usando o particípio irregular 'mis'.",
+      "pattern": "[avoir conjugado] + mis",
+      "ptEquivalent": "coloquei, colocou, colocamos, colocaram",
+      "example": {
+        "target": "J'ai mis mon manteau.",
+        "pt": "Eu coloquei meu casaco."
+      }
+    },
+    {
+      "name": "Mettre du temps à + infinitif",
+      "whenToUse": "Para expressar que alguém leva ou demora um certo tempo para realizar uma ação.",
+      "pattern": "[mettre conjugado] + [du temps / quantidade de tempo] + à + [verbo no infinitivo]",
+      "ptEquivalent": "levar tempo para / demorar para",
+      "example": {
+        "target": "Il met du temps à répondre.",
+        "pt": "Ele leva tempo para responder."
+      }
+    }
+  ],
+  "mainContrast": "A diferença entre a raiz do singular (met-) e do plural (mett-) no presente, a memorização do particípio passado irregular 'mis', e o uso da preposição 'à' na expressão 'mettre du temps à'.",
+  "brazilianTraps": [
+    {
+      "wrong": "Il met du temps pour répondre.",
+      "right": "Il met du temps à répondre.",
+      "ptThought": "Ele leva tempo para responder.",
+      "why": "Em francês, a locução 'mettre du temps' exige a preposição 'à' antes do infinitivo, e não 'pour', mesmo que em português usemos 'para'."
+    },
+    {
+      "wrong": "J'ai metté le document sur la table.",
+      "right": "J'ai mis le document sur la table.",
+      "ptThought": "Eu coloquei o documento na mesa.",
+      "why": "O particípio passado do verbo 'mettre' é irregular ('mis'). Brasileiros tendem a aplicar a regra dos verbos regulares terminados em -er, criando a forma inexistente 'metté'."
+    }
+  ],
+  "modelSentences": [
+    {
+      "target": "Je mets mon manteau parce qu'il fait froid.",
+      "pt": "Eu coloco meu casaco porque faz frio.",
+      "form": "Mettre (Présent - Singulier)"
+    },
+    {
+      "target": "Il dit qu'il met beaucoup de temps à oublier cette douleur.",
+      "pt": "Ele diz que leva muito tempo para esquecer essa dor.",
+      "form": "Mettre du temps à + infinitif",
+      "note": "Discurso indireto."
+    },
+    {
+      "target": "Elle m'a dit qu'elle a mis les résultats médicaux dans le tiroir.",
+      "pt": "Ela me disse que colocou os resultados médicos na gaveta.",
+      "form": "Mettre (Passé Composé)",
+      "note": "Discurso indireto."
+    },
+    {
+      "target": "Nous mettons beaucoup de temps à comprendre cette douleur.",
+      "pt": "Nós levamos muito tempo para entender essa dor.",
+      "form": "Mettre du temps à + infinitif"
+    },
+    {
+      "target": "Vous mettez toujours vos lunettes pour lire ?",
+      "pt": "Vocês sempre colocam seus óculos para ler?",
+      "form": "Mettre (Présent - Pluriel)"
+    },
+    {
+      "target": "Ils mettent la table avant le dîner.",
+      "pt": "Eles põem a mesa antes do jantar.",
+      "form": "Mettre (Présent - Pluriel)"
+    },
+    {
+      "target": "Le médecin a dit qu'il a mis le patient sous traitement.",
+      "pt": "O médico disse que colocou o paciente em tratamento.",
+      "form": "Mettre (Passé Composé)",
+      "note": "Discurso indireto."
+    },
+    {
+      "target": "Tu mets combien de temps à arriver à l'hôpital ?",
+      "pt": "Você leva quanto tempo para chegar ao hospital?",
+      "form": "Mettre du temps à + infinitif"
+    },
+    {
+      "target": "J'ai mis du temps à accepter la situation.",
+      "pt": "Eu levei tempo para aceitar a situação.",
+      "form": "Mettre du temps à + infinitif"
+    },
+    {
+      "target": "On met un pansement sur la blessure.",
+      "pt": "A gente coloca um curativo no ferimento.",
+      "form": "Mettre (Présent - Singulier)"
+    },
+    {
+      "target": "Elles ont mis leurs manteaux avant de sortir.",
+      "pt": "Elas colocaram seus casacos antes de sair.",
+      "form": "Mettre (Passé Composé)"
+    },
+    {
+      "target": "Il affirme qu'il met le document dans le dossier.",
+      "pt": "Ele afirma que coloca o documento na pasta.",
+      "form": "Mettre (Présent - Singulier)",
+      "note": "Discurso indireto."
+    }
+  ],
+  "outOfScope": [
+    "A estrutura 'se mettre à' (começar a), que será abordada em lições futuras.",
+    "Tempos verbais como imparfait, futur simple ou conditionnel do verbo mettre.",
+    "Expressões idiomáticas complexas com mettre (ex: mettre au courant, mettre en valeur) que não sejam essenciais no A2."
+  ],
+  "visualHint": "table"
+}

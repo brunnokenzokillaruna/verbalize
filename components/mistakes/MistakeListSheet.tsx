@@ -23,7 +23,7 @@ export function MistakeListSheet({ mistakes, onSelect, onClose }: MistakeListShe
   return (
     <div
       className="fixed inset-0 z-50 flex items-end md:items-center md:justify-center animate-fade-in"
-      style={{ backgroundColor: 'rgba(0,0,0,0.45)', backdropFilter: 'blur(4px)' }}
+      style={{ backgroundColor: 'color-mix(in srgb, var(--color-shadow) 45%, transparent)', backdropFilter: 'blur(4px)' }}
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}

@@ -2,7 +2,7 @@
 
 import React, { useRef, useState, useEffect, Component, type ReactNode } from 'react';
 import type { Application } from '@splinetool/runtime';
-import { Sparkles } from 'lucide-react';
+import { Logo } from '@/components/ui/Logo';
 import {
   hideSplineDomWatermark,
   hideSplineSceneWatermark,
@@ -56,11 +56,11 @@ function StaticFallback() {
       <div
         className="flex h-24 w-24 items-center justify-center rounded-3xl"
         style={{
-          backgroundColor: 'var(--color-primary-light)',
+          backgroundColor: 'var(--color-paper)',
           border: '1px solid var(--color-border)',
         }}
       >
-        <Sparkles size={40} style={{ color: 'var(--color-primary)' }} />
+        <Logo size={60} alt="" />
       </div>
       <p
         className="font-display text-2xl font-bold"

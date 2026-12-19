@@ -88,10 +88,10 @@ export function VocabularyToolbar({
       <div className="flex gap-2 overflow-x-auto pb-1" style={{ scrollbarWidth: 'none' }}>
         {(
           [
-            { key: 'all' as const, label: 'Tudo', count: totalCount, active: 'bg-primary text-white border-primary' },
-            { key: 'new' as const, label: 'Novas', count: newCount, active: 'bg-vocab text-white border-vocab' },
-            { key: 'learning' as const, label: 'Praticando', count: learningCount, active: 'bg-verb text-white border-verb' },
-            { key: 'mastered' as const, label: 'Dominadas', count: masteredCount, active: 'bg-success text-white border-success' },
+            { key: 'all' as const, label: 'Tudo', count: totalCount, active: 'bg-primary text-on-accent border-primary' },
+            { key: 'new' as const, label: 'Novas', count: newCount, active: 'bg-vocab text-on-accent border-vocab' },
+            { key: 'learning' as const, label: 'Praticando', count: learningCount, active: 'bg-verb text-on-accent border-verb' },
+            { key: 'mastered' as const, label: 'Dominadas', count: masteredCount, active: 'bg-success text-on-accent border-success' },
           ] as const
         ).map(({ key, label, count, active }) => (
           <button

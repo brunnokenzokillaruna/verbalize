@@ -14,6 +14,7 @@ import { getPreviousTopics } from '@/lib/curriculum';
 import { PRACTICE_EXERCISE_COUNT } from '@/lib/practiceExercises/constants';
 import { isAggressivePregenEnabled } from '@/lib/geminiDevGuard';
 import type { LessonDefinition, LessonTag, GrammarBridgeResult, MissionBriefingResult } from '@/types';
+import type { LearnerProfileHint } from '@/lib/hookGeneration/buildHookContext';
 
 const TAGS_WITH_GRAMMAR_PHASE: ReadonlySet<LessonTag> = new Set(['GRAM', 'VERB', 'CULT', 'VOC', 'DIAL', 'EXPR']);
 
@@ -26,6 +27,7 @@ async function runPregenerateNextLesson(
   interests: string[],
   knownVocabulary: string[],
   masteredVocabulary: string[] = [],
+  learnerProfile?: LearnerProfileHint,
 ): Promise<boolean> {
   if (!isAggressivePregenEnabled()) {
     console.info(`[pregenerateNextLesson] Skipped ${lesson.id} — pregen disabled (dev/preview).`);
@@ -72,6 +74,8 @@ async function runPregenerateNextLesson(
     uiTitle: lesson.uiTitle,
     grammarFocus: lesson.grammarFocus,
     knownVocabulary,
+    lessonId: lesson.id,
+    learnerProfile,
   });
   if (!hook) {
     await abortPregeneratedLesson(uid, lesson.id).catch(() => {});
@@ -89,6 +93,9 @@ async function runPregenerateNextLesson(
       language: lesson.language,
       tag: lesson.tag,
       lessonRole: lesson.lessonRole,
+      level: lesson.level,
+      curriculumFocus: lesson.grammarFocus,
+      lessonId: lesson.id,
     }).catch((err) => {
       console.error('[pregenerateNextLesson] grammar bridge error:', err);
       return null;
@@ -123,6 +130,7 @@ async function runPregenerateNextLesson(
     knownVocabulary,
     masteredVocabulary,
     previousTopics: getPreviousTopics(lesson.language, lesson.id),
+    lessonId: lesson.id,
     grammarBridge,
     maxAttempts: 1,
   }).catch((err) => {
@@ -160,6 +168,7 @@ export async function pregenerateNextLesson(
   interests: string[],
   knownVocabulary: string[],
   masteredVocabulary: string[] = [],
+  learnerProfile?: LearnerProfileHint,
 ): Promise<boolean> {
   const key = `${uid}_${lesson.id}`;
   const existing = pregenInFlight.get(key);
@@ -167,7 +176,7 @@ export async function pregenerateNextLesson(
 
   const promise = (async () => {
     try {
-      return await runPregenerateNextLesson(uid, lesson, interests, knownVocabulary, masteredVocabulary);
+      return await runPregenerateNextLesson(uid, lesson, interests, knownVocabulary, masteredVocabulary, learnerProfile);
     } catch (err) {
       console.error('[pregenerateNextLesson] Error:', err);
       await abortPregeneratedLesson(uid, lesson.id).catch(() => {});

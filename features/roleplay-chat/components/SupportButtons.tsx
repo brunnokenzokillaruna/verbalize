@@ -39,7 +39,7 @@ export function SupportButtons({
   }
 
   return (
-    <div className="flex gap-1.5 px-4 pb-1">
+    <div className="flex gap-1.5 px-4 pb-2 sm:px-6">
       {ORDER.map((kind) => {
         const Icon = ICONS[kind];
         const active = sent === kind;
@@ -50,14 +50,14 @@ export function SupportButtons({
             disabled={disabled}
             onClick={() => handleClick(kind)}
             title={COACH_NOTES[kind].hintPt}
-            className="flex flex-1 items-center justify-center gap-1.5 rounded-xl px-2 py-2 text-[11px] font-bold transition-colors disabled:opacity-40 cursor-pointer"
+            className="flex min-h-[40px] flex-1 items-center justify-center gap-1.5 rounded-xl px-2 py-2 text-[13px] font-semibold transition-colors disabled:opacity-40 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             style={{
               backgroundColor: active ? 'var(--color-primary-light)' : 'var(--color-surface)',
               border: '1.5px solid var(--color-border)',
               color: active ? 'var(--color-primary)' : 'var(--color-text-secondary)',
             }}
           >
-            <Icon size={13} />
+            <Icon size={14} aria-hidden />
             {active ? 'Pedido feito' : COACH_NOTES[kind].labelPt}
           </button>
         );

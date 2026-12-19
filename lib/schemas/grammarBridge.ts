@@ -4,6 +4,10 @@ import { sanitizeBridgeExample } from '@/lib/grammarBridgeValidation';
 import { applyPtBrLocalizationFixes } from '@/lib/grammarBridge/ptBrLocalization';
 import { stripUndefinedDeep } from '@/utils/stripUndefined';
 import { limitToCompleteSentence } from '@/lib/grammarBridge/textClamp';
+import { sanitizeDecisionGuide, sanitizeTimeline } from '@/lib/grammarBridge/visualPedagogy';
+import { sanitizeFormation } from '@/lib/grammarBridge/formation';
+
+const BRIDGE_KINDS = new Set(['formation', 'usage', 'verb', 'lexical', 'social']);
 
 const wordLimit = (max: number) => z.string().transform((s) => limitToCompleteSentence(s, max));
 
@@ -30,10 +34,25 @@ const formulaExampleSchema = z.object({
   portuguese: z.string(),
 });
 
+/**
+ * The model sometimes copies the prompt's own instructions into a hint:
+ * "QUANDO usar: para …" or "… pede o subjonctif. MAX 20 palavras."
+ */
+export function stripPromptEchoFromHint(hint: string): string {
+  return hint
+    .replace(/^\s*quando usar\s*(?:esta opção)?\s*[:\-—–]\s*/i, '')
+    .replace(/\s*\(?\s*max\.?\s*\d+\s*palavras\s*\)?\.?\s*$/i, '')
+    .replace(/^\p{Ll}/u, (c) => c.toUpperCase())
+    .trim();
+}
+
 const structureFormulaItemSchema = z.object({
   label: z.string(),
   formula: z.string(),
-  hint: wordLimit(20).optional(),
+  hint: z
+    .string()
+    .transform((s) => limitToCompleteSentence(stripPromptEchoFromHint(s), 20))
+    .optional(),
   example: formulaExampleSchema.optional(),
 });
 
@@ -72,7 +91,7 @@ export const grammarBridgeSchema = z
           logic: z.string().optional(),
         }),
       )
-      .max(3)
+      .max(5)
       .optional(),
     brazilianTrap: brazilianTrapSchema.optional(),
     usageContext: z.string().optional(),
@@ -99,6 +118,15 @@ export const grammarBridgeSchema = z
         conjugationPreview: z
           .array(z.object({ pronoun: z.string(), form: z.string() }))
           .optional(),
+        alsoVerbs: z.array(z.string()).max(4).optional(),
+        extraConjugations: z
+          .array(
+            z.object({
+              infinitive: z.string(),
+              forms: z.array(z.object({ pronoun: z.string(), form: z.string() })),
+            }),
+          )
+          .optional(),
       })
       .optional(),
     retentionCheck: retentionCheckSchema.optional(),
@@ -113,14 +141,14 @@ function toExplanationArray(
 ): string[] | null {
   if (!explanation) return null;
   if (Array.isArray(explanation)) {
-    return explanation.map((s) => s.trim()).filter(Boolean).slice(0, 2);
+    return explanation.map((s) => s.trim()).filter(Boolean).slice(0, 4);
   }
   const sentences = explanation
     .split(/(?<=[.!?])\s+/)
     .map((s) => s.trim())
     .filter(Boolean);
   if (sentences.length <= 1) return [explanation.trim()];
-  return sentences.slice(0, 2);
+  return sentences.slice(0, 4);
 }
 
 function normalizeTrap(
@@ -147,6 +175,15 @@ function normalizeTrap(
   };
 }
 
+/**
+ * The dialogue line sometimes comes wrapped in narration: « Tu dis : « Je
+ * travaillerais… » » / "Você diz: 'Eu trabalharia…'". Keep only the spoken words.
+ */
+export function stripSpeechFrame(text: string): string {
+  const m = text.match(/^\s*[^«"“'‘:]{1,30}:\s*[«"“'‘]\s*([\s\S]+?)\s*[»"”'’]\s*\.?\s*$/);
+  return m ? m[1] : text;
+}
+
 /** Validates and normalizes AI-generated grammar bridge content. */
 export function normalizeGrammarBridgeResult(
   raw: GrammarBridgeResult | null | undefined,
@@ -165,7 +202,8 @@ export function normalizeGrammarBridgeResult(
     data.brazilianTrap ||
     data.patterns ||
     data.structureFormula ||
-    data.structureFormulas;
+    data.structureFormulas ||
+    (data as { formation?: unknown }).formation;
 
   if (!hasNewFormat && data.rule) {
     return stripUndefinedDeep({
@@ -196,9 +234,12 @@ export function normalizeGrammarBridgeResult(
     structureFormulas: data.structureFormulas,
     formulaExample: data.formulaExample,
     bridge: data.bridge,
-    dialogueExample: data.dialogueExample,
+    dialogueExample: data.dialogueExample && {
+      target: stripSpeechFrame(data.dialogueExample.target),
+      portuguese: stripSpeechFrame(data.dialogueExample.portuguese),
+    },
     additionalExamples: (data.additionalExamples ?? []).slice(0, 2),
-    items: data.items?.slice(0, 3)?.map((item) =>
+    items: data.items?.slice(0, 5)?.map((item) =>
       stripUndefinedDeep({
         target: item.target,
         portuguese: item.portuguese,
@@ -210,6 +251,12 @@ export function normalizeGrammarBridgeResult(
     patterns: data.patterns?.slice(0, 3),
     verbSpotlight: data.verbSpotlight,
     retentionCheck: safeRetention,
+    timeline: sanitizeTimeline((data as { timeline?: unknown }).timeline),
+    decisionGuide: sanitizeDecisionGuide((data as { decisionGuide?: unknown }).decisionGuide),
+    bridgeKind: BRIDGE_KINDS.has(String((data as { bridgeKind?: unknown }).bridgeKind))
+      ? (data as { bridgeKind: GrammarBridgeResult['bridgeKind'] }).bridgeKind
+      : undefined,
+    formation: sanitizeFormation((data as { formation?: unknown }).formation),
   }) as GrammarBridgeResult;
 
   normalized.bridge = sanitizeBridgeExample(normalized, language);

@@ -11,7 +11,7 @@ import type { HookResult, LessonTag, ProficiencyLevel, SupportedLanguage } from 
 
 const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'French',
-  en: 'English',
+  en: 'American English',
 };
 
 export interface EnrichHookMetadataParams {
@@ -27,6 +27,16 @@ type EnrichmentPayload = Pick<HookResult, 'dialogueVerbs' | 'newChunks' | 'roleP
  * Stage-1b: extracts verbs/chunks/consequences from an existing dialogue.
  * Runs in background while the user reads vocabulary or the hook.
  */
+/** "Je vois." on a line of its own is the dialogue's filler reaction, not a chunk to study. */
+function isReactionLine(phrase: string, dialogue: string): boolean {
+  const bare = (text: string) => text.toLowerCase().replace(/[.!?…,]+/g, '').trim();
+  const target = bare(phrase);
+  if (target.split(/\s+/).length > 2) return false;
+  return dialogue
+    .split('\n')
+    .some((line) => bare(line.includes(':') ? line.split(':').slice(1).join(':') : line) === target);
+}
+
 export async function enrichHookMetadata(
   params: EnrichHookMetadataParams,
 ): Promise<Partial<HookResult>> {
@@ -59,7 +69,7 @@ Output ONLY this JSON:
 
 Rules:
 - dialogueVerbs: every verb in infinitive form (lowercase)
-- newChunks: only multi-word expressions actually in the dialogue (max 2)${tag === 'MISS' ? '\n- rolePlayConsequences: max 1 alternate NPC line if learner failed previous turn; npcLineIndex 0-based' : ''}
+- newChunks: only multi-word expressions actually in the dialogue (max 2). Pick idioms or collocations worth learning (e.g. "lâcher du lest", "tourner au vinaigre"), never a short reaction line such as "Je vois.", "Exactement.", "D'accord.", "I see."${tag === 'MISS' ? '\n- rolePlayConsequences: max 1 alternate NPC line if learner failed previous turn; npcLineIndex 0-based' : ''}
 - ${NATURAL_PT_BR_RULE_COMPACT}`;
 
   try {
@@ -75,6 +85,7 @@ Rules:
     if (raw.newChunks?.length) {
       partial.newChunks = raw.newChunks
         .filter((c) => c.phrase?.trim() && c.translation?.trim())
+        .filter((c) => !isReactionLine(c.phrase, dialogue))
         .map((c) => ({
           phrase: c.phrase.trim(),
           translation: normalizeToEverydayPtBr(c.translation.trim()),

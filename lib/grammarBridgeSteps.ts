@@ -3,6 +3,8 @@ export type {
   GrammarStepType,
   GrammarStepBase,
   RegraStep,
+  TimelineStep,
+  DecisionStep,
   CuidadoStep,
   FormulaExample,
   FormulaStep,
@@ -18,6 +20,13 @@ export type {
   SynthesisStep,
   QuizStep,
   GrammarStep,
+  FormationReuseStep,
+  FormationRecipeStep,
+  FormationTableStep,
+  FormationLookalikeStep,
+  FormationIrregularsStep,
+  FormationPracticeStep,
+  FormationUsageStep,
 } from '@/lib/grammarBridge/types';
 
 export { GRAMMAR_PHASE_LABELS } from '@/lib/grammarBridge/types';

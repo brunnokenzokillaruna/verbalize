@@ -37,7 +37,8 @@ export const PRACTICE_EXERCISE_COUNT = 5;
 
 /** Bump when pregenerated exercise composition changes (e.g. mandatory production). */
 /** Bumped when Grammar Bridge pedagogy requires WHEN-to-use (not formula-only) regeneration. */
-export const PREGEN_SCHEMA_VERSION = 26;
+/** 27: visual grammar steps (timeline, decision guide), minimal-pair traps, focus-first practice. */
+export const PREGEN_SCHEMA_VERSION = 27;
 
 /** Documents without schemaVersion are treated as version 0 (stale). */
 export function isPregenSchemaCurrent(schemaVersion?: number): boolean {
@@ -70,7 +71,7 @@ export const SEPARATE_PASSIVE_SRS =
 
 export const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'French',
-  en: 'English',
+  en: 'American English',
 };
 
 export const LEVEL_EXERCISE_DESCRIPTORS: Record<ProficiencyLevel, string> = {

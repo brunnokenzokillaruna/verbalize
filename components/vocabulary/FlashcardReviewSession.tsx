@@ -129,7 +129,7 @@ export function FlashcardReviewSession({
                   backgroundColor: 'var(--color-surface)',
                   transform: `translateY(${layer * -6}px) rotate(${layer * -2}deg)`,
                   zIndex: layer,
-                  boxShadow: layer === 0 ? '0 12px 32px rgba(29,94,212,0.12)' : undefined,
+                  boxShadow: layer === 0 ? '0 12px 32px color-mix(in srgb, var(--color-primary) 12%, transparent)' : undefined,
                 }}
               />
             ))}
@@ -138,7 +138,7 @@ export function FlashcardReviewSession({
           <button
             type="button"
             onClick={onStart}
-            className="w-full rounded-2xl px-6 py-4 text-base font-bold text-white transition-all active:scale-[0.98] cursor-pointer"
+            className="w-full rounded-2xl px-6 py-4 text-base font-bold text-on-accent transition-all active:scale-[0.98] cursor-pointer"
             style={{
               backgroundColor: THEME.accent,
               boxShadow: `0 3px 0 ${THEME.accentDark}`,
@@ -278,7 +278,7 @@ export function FlashcardReviewSession({
               style={{
                 backgroundColor: 'var(--color-surface)',
                 border: `2px solid ${THEME.accent}`,
-                boxShadow: '0 16px 40px rgba(29, 94, 212, 0.18)',
+                boxShadow: '0 16px 40px color-mix(in srgb, var(--color-primary) 18%, transparent)',
                 backfaceVisibility: 'hidden',
                 transform: isFlipped ? 'rotateY(180deg)' : 'rotateY(0deg)',
                 transition: `transform ${FLIP_DURATION_MS}ms cubic-bezier(0.4, 0, 0.2, 1)`,
@@ -304,7 +304,7 @@ export function FlashcardReviewSession({
                   />
                   <div
                     className="absolute inset-0"
-                    style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.4) 0%, transparent 55%)' }}
+                    style={{ background: 'linear-gradient(to top, color-mix(in srgb, var(--color-shadow) 40%, transparent) 0%, transparent 55%)' }}
                   />
                 </div>
               )}
@@ -340,7 +340,7 @@ export function FlashcardReviewSession({
               style={{
                 background: `linear-gradient(160deg, var(--color-surface) 0%, ${THEME.accentLight} 100%)`,
                 border: `2px solid ${THEME.accent}`,
-                boxShadow: '0 12px 32px rgba(29, 94, 212, 0.12)',
+                boxShadow: '0 12px 32px color-mix(in srgb, var(--color-primary) 12%, transparent)',
                 backfaceVisibility: 'hidden',
                 transform: isFlipped ? 'rotateY(0deg)' : 'rotateY(-180deg)',
                 transition: `transform ${FLIP_DURATION_MS}ms cubic-bezier(0.4, 0, 0.2, 1)`,
@@ -375,7 +375,7 @@ export function FlashcardReviewSession({
                   className="absolute inset-y-0 left-0 z-20 flex w-[42%] items-center justify-start rounded-l-3xl pl-3 transition-transform active:scale-[0.98] cursor-pointer"
                   style={{
                     background:
-                      'linear-gradient(90deg, rgba(239, 68, 68, 0.24) 0%, rgba(239, 68, 68, 0.08) 55%, transparent 100%)',
+                      'linear-gradient(90deg, color-mix(in srgb, var(--color-error) 24%, transparent) 0%, color-mix(in srgb, var(--color-error) 8%, transparent) 55%, transparent 100%)',
                   }}
                   aria-label="Esqueci"
                 >
@@ -384,8 +384,8 @@ export function FlashcardReviewSession({
                       className="flex h-11 w-11 items-center justify-center rounded-xl border-2"
                       style={{
                         backgroundColor: 'var(--color-error-bg)',
-                        borderColor: 'rgba(239, 68, 68, 0.4)',
-                        boxShadow: '0 3px 0 rgba(220, 38, 38, 0.18)',
+                        borderColor: 'color-mix(in srgb, var(--color-error) 40%, transparent)',
+                        boxShadow: '0 3px 0 color-mix(in srgb, var(--color-error) 18%, transparent)',
                       }}
                     >
                       <ArrowLeft size={18} strokeWidth={2.5} className="text-error" />
@@ -405,7 +405,7 @@ export function FlashcardReviewSession({
                   className="absolute inset-y-0 right-0 z-20 flex w-[42%] items-center justify-end rounded-r-3xl pr-3 transition-transform active:scale-[0.98] cursor-pointer"
                   style={{
                     background:
-                      'linear-gradient(270deg, rgba(16, 185, 129, 0.24) 0%, rgba(16, 185, 129, 0.08) 55%, transparent 100%)',
+                      'linear-gradient(270deg, color-mix(in srgb, var(--color-success) 24%, transparent) 0%, color-mix(in srgb, var(--color-success) 8%, transparent) 55%, transparent 100%)',
                   }}
                   aria-label="Lembrei"
                 >
@@ -414,10 +414,10 @@ export function FlashcardReviewSession({
                       className="flex h-11 w-11 items-center justify-center rounded-xl"
                       style={{
                         backgroundColor: 'var(--color-success)',
-                        boxShadow: '0 3px 0 #047857',
+                        boxShadow: '0 3px 0 color-mix(in srgb, var(--color-success) 72%, var(--color-shadow))',
                       }}
                     >
-                      <ArrowRight size={18} strokeWidth={2.5} className="text-white" />
+                      <ArrowRight size={18} strokeWidth={2.5} className="text-on-accent" />
                     </div>
                     <span className="text-[10px] font-extrabold uppercase tracking-wide text-success max-[380px]:hidden">
                       Lembrei

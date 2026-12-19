@@ -51,7 +51,9 @@ import type {
   PregeneratedLessonDocument,
   UserVocabularyDocument,
   SupportedLanguage,
+  LessonDefinition,
 } from '@/types';
+import { isCachedBridgeCurrent } from '@/lib/grammarBridge/bridgeKind';
 
 const TAGS_WITH_GRAMMAR_PHASE: ReadonlySet<LessonTag> = new Set(['GRAM', 'VERB', 'CULT', 'VOC', 'DIAL', 'EXPR']);
 
@@ -127,6 +129,7 @@ function applyPregenCache(
   grammarBridgePrefetchRef: React.MutableRefObject<Promise<GrammarBridgeResult | null> | null>,
   exercisesPrefetchRef: React.MutableRefObject<Promise<Exercise[] | null> | null>,
   exercisesFallbackRef: React.MutableRefObject<Exercise[] | null>,
+  lesson: { tag: LessonDefinition['tag']; grammarFocus: string },
 ): HookResult | null {
   const schemaOk = isPregenSchemaCurrent(pregenDoc.schemaVersion);
   if (!schemaOk) {
@@ -139,7 +142,7 @@ function applyPregenCache(
   const cachedExercises = pregenDoc.exercises ?? [];
   const fullAiSet = cachedExercises.length >= PRACTICE_EXERCISE_COUNT;
 
-  if (pregenDoc.grammarBridge) {
+  if (pregenDoc.grammarBridge && isCachedBridgeCurrent(pregenDoc.grammarBridge, lesson)) {
     grammarBridgePrefetchRef.current = Promise.resolve(pregenDoc.grammarBridge);
   }
   if (fullAiSet) {
@@ -239,6 +242,7 @@ export function useLessonBootstrap({
                 grammarBridgePrefetchRef,
                 exercisesPrefetchRef,
                 exercisesFallbackRef,
+                lesson,
               );
               const parts: string[] = [];
               if (pregenDoc.hook) parts.push('hook');
@@ -337,6 +341,7 @@ export function useLessonBootstrap({
                   grammarBridgePrefetchRef,
                   exercisesPrefetchRef,
                   exercisesFallbackRef,
+                  lesson,
                 );
                 deletePregeneratedLesson(user.uid, lesson.id).catch(console.error);
                 devLog(`[Timing] Conteúdo recebido do pregen após lock: ${(performance.now() - tHook).toFixed(0)}ms`);
@@ -357,7 +362,9 @@ export function useLessonBootstrap({
               knownVocabulary,
               arcCharacters: lesson.arcCharacters,
               arcSummary: lesson.arcSummary,
+              lessonId: lesson.id,
               lastScenarioSummary: profile.lastScenarioSummary,
+              learnerProfile: { profession: profile.profession, goal: profile.languageGoals },
             });
             if (!hook) {
               devLog(`[Timing] Hook mínimo falhou — tentando generateHook completo...`);
@@ -372,7 +379,9 @@ export function useLessonBootstrap({
                 knownVocabulary,
                 arcCharacters: lesson.arcCharacters,
                 arcSummary: lesson.arcSummary,
+                lessonId: lesson.id,
                 lastScenarioSummary: profile.lastScenarioSummary,
+                learnerProfile: { profession: profile.profession, goal: profile.languageGoals },
               });
             }
             devLog(`[Timing] generateMinimalHook: ${(performance.now() - tHook).toFixed(0)}ms`);
@@ -543,7 +552,7 @@ export function useLessonBootstrap({
     if (TAGS_WITH_GRAMMAR_PHASE.has(lesson.tag)) {
       if (grammarBridgePrefetchRef.current) {
         devLog(`[Timing] Grammar bridge: já vindo do pregen cache (0ms)`);
-      } else if (hook.grammarBridge) {
+      } else if (hook.grammarBridge && isCachedBridgeCurrent(hook.grammarBridge, lesson)) {
         grammarBridgePrefetchRef.current = Promise.resolve(hook.grammarBridge);
       } else {
         const tBridge = performance.now();
@@ -554,6 +563,9 @@ export function useLessonBootstrap({
           language,
           tag: lesson.tag,
           lessonRole: lesson.lessonRole,
+          level: lesson.level,
+          curriculumFocus: lesson.grammarFocus,
+          lessonId: lesson.id,
         })
           .then((result) => {
             devLog(`[Timing] ✅ Prefetch grammar bridge terminou: ${(performance.now() - tBridge).toFixed(0)}ms`);
@@ -591,6 +603,7 @@ export function useLessonBootstrap({
               knownVocabulary: store.knownVocabulary,
               masteredVocabulary: store.masteredVocabulary,
               previousTopics: getPreviousTopics(language, lesson.id),
+              lessonId: lesson.id,
               grammarBridge: bridge ?? hook.grammarBridge ?? null,
               openMistakes: openMistakesRef.current,
             });
@@ -625,6 +638,7 @@ export function useLessonBootstrap({
               knownVocabulary: store.knownVocabulary,
               masteredVocabulary: store.masteredVocabulary,
               previousTopics: getPreviousTopics(language, lesson.id),
+              lessonId: lesson.id,
               openMistakes: openMistakesRef.current,
             }),
           ).then((result) => {
@@ -828,7 +842,14 @@ export function useLessonBootstrap({
     const knownVocabulary = [...new Set([...store.knownVocabulary, ...learnedThisLesson])];
 
     devLog(`[Timing] 🔮 Pregen próxima lição disparado (background): ${nextLessonId}`);
-    pregenerateNextLesson(user.uid, nextLesson, profile.interests ?? [], knownVocabulary, store.masteredVocabulary).catch(console.error);
+    pregenerateNextLesson(
+      user.uid,
+      nextLesson,
+      profile.interests ?? [],
+      knownVocabulary,
+      store.masteredVocabulary,
+      { profession: profile.profession, goal: profile.languageGoals },
+    ).catch(console.error);
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [store.phase]);
 

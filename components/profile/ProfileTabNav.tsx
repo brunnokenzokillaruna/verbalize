@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { User, GraduationCap, Settings } from 'lucide-react';
+import { BookUser, GraduationCap, Settings } from 'lucide-react';
 
 export type ProfileTab = 'overview' | 'learning' | 'account';
 
@@ -20,7 +20,7 @@ export function ProfileTabNav({
     icon: ReactNode;
     badge?: number;
   }[] = [
-    { key: 'overview', label: 'Resumo', icon: <User size={14} /> },
+    { key: 'overview', label: 'Passaporte', icon: <BookUser size={14} /> },
     {
       key: 'learning',
       label: 'Aprendizado',

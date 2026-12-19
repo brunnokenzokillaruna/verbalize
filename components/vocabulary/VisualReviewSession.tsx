@@ -116,7 +116,7 @@ export function VisualReviewSession({
             type="button"
             onClick={onStart}
             disabled={!canStart}
-            className="w-full rounded-2xl px-6 py-4 text-base font-bold text-white transition-all active:scale-[0.98] disabled:opacity-50 cursor-pointer disabled:cursor-not-allowed"
+            className="w-full rounded-2xl px-6 py-4 text-base font-bold text-on-accent transition-all active:scale-[0.98] disabled:opacity-50 cursor-pointer disabled:cursor-not-allowed"
             style={{
               backgroundColor: THEME.accent,
               boxShadow: canStart ? `0 3px 0 ${THEME.accentDark}` : 'none',

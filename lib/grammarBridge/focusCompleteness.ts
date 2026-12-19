@@ -120,6 +120,17 @@ export function collectBridgeTeachingCorpus(bridge: GrammarBridgeResult): string
   push(bridge.dialogueExample?.target);
   push(bridge.dialogueExample?.portuguese);
 
+  const f = bridge.formation;
+  if (f) {
+    push(f.tenseLabel);
+    push(f.anchorLine);
+    f.recipe.steps.forEach((x) => push(x));
+    f.recipe.examples.forEach((e) => push(`${e.infinitive} ${e.chain.join(' ')}`));
+    f.table.rows.forEach((r) => push(r.form));
+    f.irregulars?.forEach((i) => push(`${i.infinitive} ${i.form}`));
+    f.usage?.forEach((u) => push(u.target));
+  }
+
   bridge.structureFormulas?.forEach((f) => {
     push(f.label);
     push(f.formula);

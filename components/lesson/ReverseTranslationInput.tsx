@@ -187,18 +187,18 @@ export function ReverseTranslationInput({
               answerStatus === 'correct'
                 ? 'var(--color-success)'
                 : answerStatus === 'soft' || answerStatus === 'accent-warning'
-                  ? '#d97706'
+                  ? 'var(--color-vocab)'
                   : answerStatus === 'wrong'
                     ? 'var(--color-error)'
                     : 'var(--color-border)',
             boxShadow: 
               answerStatus === 'correct'
-                ? '0 0 15px rgba(34, 197, 94, 0.05), inset 0 2px 4px rgba(0,0,0,0.05)'
+                ? '0 0 15px color-mix(in srgb, var(--color-success) 5%, transparent), inset 0 2px 4px color-mix(in srgb, var(--color-shadow) 5%, transparent)'
                 : answerStatus === 'soft' || answerStatus === 'accent-warning'
-                  ? '0 0 15px rgba(217, 119, 6, 0.05), inset 0 2px 4px rgba(0,0,0,0.05)'
+                  ? '0 0 15px color-mix(in srgb, var(--color-vocab) 5%, transparent), inset 0 2px 4px color-mix(in srgb, var(--color-shadow) 5%, transparent)'
                   : answerStatus === 'wrong'
-                    ? '0 0 15px rgba(239, 68, 68, 0.05), inset 0 2px 4px rgba(0,0,0,0.05)'
-                    : 'inset 0 2px 4px rgba(0,0,0,0.02)',
+                    ? '0 0 15px color-mix(in srgb, var(--color-error) 5%, transparent), inset 0 2px 4px color-mix(in srgb, var(--color-shadow) 5%, transparent)'
+                    : 'inset 0 2px 4px color-mix(in srgb, var(--color-shadow) 2%, transparent)',
             color: 'var(--color-text-primary)',
             caretColor: 'var(--color-primary)',
           }}
@@ -223,7 +223,7 @@ export function ReverseTranslationInput({
         {isSubmitting && (
           <div className="absolute inset-x-0 bottom-4 flex justify-center animate-in fade-in duration-300">
             <div
-              className="flex items-center gap-2 rounded-full px-3.5 py-1 shadow-sm ring-1 ring-black/5"
+              className="flex items-center gap-2 rounded-full px-3.5 py-1 shadow-sm ring-1 ring-text-primary/5"
               style={{ backgroundColor: 'var(--color-surface)' }}
             >
               <Loader2 size={12} className="animate-spin text-[var(--color-primary)]" />
@@ -251,8 +251,8 @@ export function ReverseTranslationInput({
 
       {/* Accent warning */}
       {isAnswered && answerStatus === 'accent-warning' && (
-        <div className="p-4.5 rounded-xl bg-amber-500/10 border border-amber-500/20 animate-in fade-in zoom-in-95 duration-300">
-          <p className="text-[10px] font-black uppercase tracking-wider text-amber-500 mb-1 opacity-90">
+        <div className="p-4.5 rounded-xl bg-warning/10 border border-warning/20 animate-in fade-in zoom-in-95 duration-300">
+          <p className="text-[10px] font-black uppercase tracking-wider text-warning mb-1 opacity-90">
             Quase lá! Atenção aos acentos:
           </p>
           <p className="text-sm font-bold text-[var(--color-text-primary)] italic">
@@ -264,8 +264,8 @@ export function ReverseTranslationInput({
       {/* Soft accept — meaning OK, form notes */}
       {isAnswered && answerStatus === 'soft' && (
         <div className="flex flex-col gap-3 animate-in fade-in slide-in-from-top-2 duration-400">
-          <div className="p-4.5 rounded-xl bg-amber-500/10 border border-amber-500/20">
-            <p className="text-[10px] font-black uppercase tracking-wider text-amber-600 mb-1.5">
+          <div className="p-4.5 rounded-xl bg-warning/10 border border-warning/20">
+            <p className="text-[10px] font-black uppercase tracking-wider text-warning mb-1.5">
               Aceita — com correções na sua frase
             </p>
             {aiNote && (
@@ -278,7 +278,7 @@ export function ReverseTranslationInput({
                 <TranslationCorrectionList corrections={corrections} />
               </div>
             )}
-            <p className="text-[10px] font-black uppercase tracking-wider text-amber-600/80 mb-1">
+            <p className="text-[10px] font-black uppercase tracking-wider text-warning/80 mb-1">
               Sua frase corrigida
             </p>
             <p className="text-sm font-semibold text-[var(--color-text-primary)] italic leading-relaxed">
@@ -305,11 +305,11 @@ export function ReverseTranslationInput({
           
           {(aiNote || corrections.length > 0) && (
             <div 
-              className="rounded-xl p-4.5 border-l-4 border-amber-500/40"
+              className="rounded-xl p-4.5 border-l-4 border-warning/40"
               style={{ backgroundColor: 'var(--color-surface-raised)' }}
             >
               <div className="flex items-center gap-2 mb-2">
-                <Lightbulb size={15} className="text-amber-500" />
+                <Lightbulb size={15} className="text-warning" />
                 <span className="text-[10px] font-black uppercase tracking-wider text-[var(--color-text-muted)]">
                   Análise
                 </span>

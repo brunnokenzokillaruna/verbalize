@@ -54,12 +54,12 @@ export function MinimalPairExercise({
         className="flex items-start gap-3 rounded-xl p-4"
         style={{
           backgroundColor: 'var(--color-vocab-bg)',
-          border: '1px solid rgba(217,119,6,0.3)',
+          border: '1px solid color-mix(in srgb, var(--color-vocab) 30%, transparent)',
         }}
       >
         <div
           className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-base"
-          style={{ backgroundColor: 'rgba(217,119,6,0.2)' }}
+          style={{ backgroundColor: 'color-mix(in srgb, var(--color-vocab) 20%, transparent)' }}
         >
           🎧
         </div>

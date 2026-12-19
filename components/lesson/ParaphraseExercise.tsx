@@ -175,7 +175,7 @@ export function ParaphraseExercise({
               answerStatus === 'correct'
                 ? 'var(--color-success)'
                 : answerStatus === 'soft' || answerStatus === 'accent-warning'
-                  ? '#d97706'
+                  ? 'var(--color-vocab)'
                   : answerStatus === 'wrong'
                     ? 'var(--color-error)'
                     : 'var(--color-border)',
@@ -192,7 +192,7 @@ export function ParaphraseExercise({
 
         {isSubmitting && (
           <div className="absolute inset-x-0 bottom-4 flex justify-center">
-            <div className="flex items-center gap-2 rounded-full px-3.5 py-1 shadow-sm ring-1 ring-black/5 bg-[var(--color-surface)]">
+            <div className="flex items-center gap-2 rounded-full px-3.5 py-1 shadow-sm ring-1 ring-text-primary/5 bg-[var(--color-surface)]">
               <Loader2 size={12} className="animate-spin text-[var(--color-primary)]" />
               <span className="text-[10px] font-black uppercase tracking-widest text-[var(--color-text-muted)]">
                 Verificando...
@@ -218,7 +218,7 @@ export function ParaphraseExercise({
       )}
 
       {isAnswered && answerStatus === 'accent-warning' && (
-        <div className="p-4.5 rounded-xl bg-amber-500/10 border border-amber-500/20">
+        <div className="p-4.5 rounded-xl bg-warning/10 border border-warning/20">
           <p className="text-sm font-bold text-[var(--color-text-primary)] italic">
             {data.target_paraphrase}
           </p>
@@ -227,8 +227,8 @@ export function ParaphraseExercise({
 
       {isAnswered && answerStatus === 'soft' && (
         <div className="flex flex-col gap-3">
-          <div className="p-4.5 rounded-xl bg-amber-500/10 border border-amber-500/20">
-            <p className="text-[10px] font-black uppercase tracking-wider text-amber-600 mb-1.5">
+          <div className="p-4.5 rounded-xl bg-warning/10 border border-warning/20">
+            <p className="text-[10px] font-black uppercase tracking-wider text-warning mb-1.5">
               Aceita — com correções na sua frase
             </p>
             {aiNote && (
@@ -236,7 +236,7 @@ export function ParaphraseExercise({
                 {aiNote}
               </p>
             )}
-            <p className="text-[10px] font-black uppercase tracking-wider text-amber-600/80 mb-1">
+            <p className="text-[10px] font-black uppercase tracking-wider text-warning/80 mb-1">
               Sua frase corrigida
             </p>
             <p className="text-sm font-semibold italic">
@@ -260,9 +260,9 @@ export function ParaphraseExercise({
             </p>
           </div>
           {aiNote && (
-            <div className="rounded-xl p-4.5 border-l-4 border-amber-500/40 bg-[var(--color-surface-raised)]">
+            <div className="rounded-xl p-4.5 border-l-4 border-warning/40 bg-[var(--color-surface-raised)]">
               <div className="flex items-center gap-2 mb-2">
-                <Lightbulb size={15} className="text-amber-500" />
+                <Lightbulb size={15} className="text-warning" />
                 <span className="text-[10px] font-black uppercase tracking-wider text-[var(--color-text-muted)]">
                   Dica
                 </span>

@@ -107,7 +107,7 @@ export function MistakeReviewShell({
       {footer}
 
       {showExitConfirm && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm animate-fade-in">
+        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-scrim/50 backdrop-blur-sm animate-fade-in">
           <div
             className="w-full max-w-sm rounded-3xl p-6 text-center animate-scale-in border-2 border-border bg-surface"
           >
@@ -128,7 +128,7 @@ export function MistakeReviewShell({
               <button
                 type="button"
                 onClick={onClose}
-                className="flex-1 py-3 rounded-xl font-bold text-sm text-white cursor-pointer active:scale-95"
+                className="flex-1 py-3 rounded-xl font-bold text-sm text-on-accent cursor-pointer active:scale-95"
                 style={{ backgroundColor: MISTAKE_THEME.accent }}
               >
                 Sair

@@ -88,9 +88,9 @@ export function GrammarTrapExercise({
       >
         <div
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-lg relative"
-          style={{ backgroundColor: 'rgba(217, 119, 6, 0.08)' }}
+          style={{ backgroundColor: 'color-mix(in srgb, var(--color-vocab) 8%, transparent)' }}
         >
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-xl bg-amber-500 opacity-20 duration-1000"></span>
+          <span className="animate-ping absolute inline-flex h-full w-full rounded-xl bg-warning opacity-20 duration-1000"></span>
           🚨
         </div>
         <div className="flex flex-col gap-1">
@@ -122,13 +122,13 @@ export function GrammarTrapExercise({
           const isCorrectOption = option.isCorrect;
           const letter = String.fromCharCode(65 + i);
 
-          let stateStyles = "border border-white/5 bg-white/5 hover:bg-white/10 hover:border-white/10 text-[var(--color-text-primary)] hover:scale-[1.005] active:scale-[0.995]";
+          let stateStyles = "border border-text-primary/5 bg-text-primary/5 hover:bg-text-primary/10 hover:border-text-primary/10 text-[var(--color-text-primary)] hover:scale-[1.005] active:scale-[0.995]";
           
           if (answered) {
             if (isCorrectOption) {
-              stateStyles = "bg-[rgba(16,185,129,0.08)] border border-emerald-500/40 text-emerald-200 shadow-[0_0_15px_rgba(16,185,129,0.05)]";
+              stateStyles = "bg-success/8 border border-success/40 text-success shadow-[0_0_15px_color-mix(in_srgb,var(--color-success)_5%,transparent)]";
             } else if (isSelected) {
-              stateStyles = "bg-[rgba(239,68,68,0.08)] border border-red-500/40 text-red-200";
+              stateStyles = "bg-error/8 border border-error/40 text-error";
             } else {
               stateStyles = "opacity-25 scale-98 pointer-events-none";
             }
@@ -142,7 +142,7 @@ export function GrammarTrapExercise({
               onClick={() => handleSelect(i)}
               className={`group relative flex flex-col items-start gap-2.5 rounded-xl px-5 py-4 text-left transition-all duration-200 ${stateStyles}`}
               style={{
-                boxShadow: isSelected && !answered ? '0 4px 12px rgba(29, 78, 216, 0.15)' : undefined
+                boxShadow: isSelected && !answered ? '0 4px 12px color-mix(in srgb, var(--color-primary) 15%, transparent)' : undefined
               }}
             >
               {/* Letter badge + sentence */}
@@ -150,12 +150,12 @@ export function GrammarTrapExercise({
                 <div 
                   className={`flex h-6.5 w-6.5 shrink-0 items-center justify-center rounded-md text-xs font-black transition-colors ${
                     answered && isCorrectOption 
-                      ? 'bg-emerald-500 text-white' 
+                      ? 'bg-success text-on-accent' 
                       : answered && isSelected && !isCorrectOption
-                        ? 'bg-red-500 text-white'
+                        ? 'bg-error text-on-accent'
                         : isSelected && !answered
-                          ? 'bg-[var(--color-primary)] text-white'
-                          : 'bg-white/5 text-[var(--color-text-secondary)] border border-white/10'
+                          ? 'bg-[var(--color-primary)] text-on-accent'
+                          : 'bg-text-primary/5 text-[var(--color-text-secondary)] border border-text-primary/10'
                   }`}
                 >
                   {letter}
@@ -173,8 +173,8 @@ export function GrammarTrapExercise({
                   </p>
                 </div>
                 
-                {answered && isCorrectOption && <CheckCircle2 size={18} className="text-emerald-500 shrink-0 ml-3 mt-0.5" />}
-                {answered && isSelected && !isCorrectOption && <XCircle size={18} className="text-red-500 shrink-0 ml-3 mt-0.5" />}
+                {answered && isCorrectOption && <CheckCircle2 size={18} className="text-success shrink-0 ml-3 mt-0.5" />}
+                {answered && isSelected && !isCorrectOption && <XCircle size={18} className="text-error shrink-0 ml-3 mt-0.5" />}
               </div>
             </button>
           );
@@ -188,14 +188,14 @@ export function GrammarTrapExercise({
           {/* Correct answer highlight banner (if user got it wrong) */}
           {!shuffledOptions[selectedIndex].isCorrect && correctOption && (
             <div
-              className="p-4.5 rounded-xl border border-emerald-500/30"
+              className="p-4.5 rounded-xl border border-success/30"
               style={{
-                backgroundColor: 'rgba(16, 185, 129, 0.04)',
+                backgroundColor: 'color-mix(in srgb, var(--color-success) 4%, transparent)',
               }}
             >
               <div className="flex items-center gap-2 mb-1.5">
-                <CheckCircle2 size={15} className="text-emerald-500" />
-                <span className="text-[10px] font-black uppercase tracking-[0.2em] text-emerald-500 opacity-90">
+                <CheckCircle2 size={15} className="text-success" />
+                <span className="text-[10px] font-black uppercase tracking-[0.2em] text-success opacity-90">
                   Gabarito Correto
                 </span>
               </div>
@@ -230,13 +230,13 @@ export function GrammarTrapExercise({
           <div
             className="flex items-start gap-3 rounded-xl p-4 border border-dashed"
             style={{
-              backgroundColor: 'rgba(217, 119, 6, 0.01)',
-              borderColor: 'rgba(217, 119, 6, 0.15)',
+              backgroundColor: 'color-mix(in srgb, var(--color-vocab) 1%, transparent)',
+              borderColor: 'color-mix(in srgb, var(--color-vocab) 15%, transparent)',
             }}
           >
             <span className="text-base mt-0.5">⚠️</span>
             <div className="flex flex-col gap-0.5">
-              <span className="text-[9px] font-black uppercase tracking-wider text-amber-500 opacity-80">Armadilha Comum para Brasileiros</span>
+              <span className="text-[9px] font-black uppercase tracking-wider text-warning opacity-80">Armadilha Comum para Brasileiros</span>
               <p
                 className="text-xs font-semibold leading-relaxed text-[var(--color-text-secondary)]"
               >

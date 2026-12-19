@@ -23,38 +23,38 @@ export function StatsRow({ profile, lang, theme, onShowLangSheet }: StatsRowProp
         className="card-lift relative overflow-hidden rounded-2xl p-5 animate-slide-up-spring delay-75 flex flex-col"
         style={{
           background: theme === 'dark'
-            ? 'linear-gradient(135deg, #3d2e00 0%, #4a3800 100%)'
-            : 'linear-gradient(135deg, #fef3c7 0%, #fde68a 100%)',
+            ? 'linear-gradient(135deg, var(--color-vocab-bg) 0%, var(--color-vocab-bg) 100%)'
+            : 'linear-gradient(135deg, var(--color-vocab-bg) 0%, var(--color-warning-border) 100%)',
           border: '1px solid',
-          borderColor: theme === 'dark' ? 'rgba(251,191,36,0.2)' : 'rgba(217,119,6,0.2)',
+          borderColor: theme === 'dark' ? 'color-mix(in srgb, var(--color-highlight) 20%, transparent)' : 'color-mix(in srgb, var(--color-vocab) 20%, transparent)',
         }}
       >
         {/* Decorative orbs */}
         <div
           className="pointer-events-none absolute -right-6 -top-6 h-24 w-24 rounded-full opacity-25"
-          style={{ background: 'radial-gradient(circle, #f59e0b 0%, transparent 70%)' }}
+          style={{ background: 'radial-gradient(circle, var(--color-highlight) 0%, transparent 70%)' }}
         />
         <div
           className="pointer-events-none absolute -left-4 bottom-0 h-16 w-16 rounded-full opacity-15"
-          style={{ background: 'radial-gradient(circle, #d97706 0%, transparent 70%)' }}
+          style={{ background: 'radial-gradient(circle, var(--color-vocab) 0%, transparent 70%)' }}
         />
 
         {/* Top row: label + flame */}
         <div className="relative flex items-center justify-between mb-3">
           <span
             className="text-xs font-bold uppercase tracking-widest"
-            style={{ color: theme === 'dark' ? 'rgba(251,191,36,0.55)' : '#b45309' }}
+            style={{ color: theme === 'dark' ? 'color-mix(in srgb, var(--color-highlight) 55%, transparent)' : 'var(--color-warning)' }}
           >
             Sequência
           </span>
           <div
             className="flex h-8 w-8 items-center justify-center rounded-xl animate-glow-amber shrink-0"
             style={{
-              background: 'linear-gradient(135deg, #f59e0b, #d97706)',
-              boxShadow: '0 4px 12px rgba(217,119,6,0.4)',
+              background: 'linear-gradient(135deg, var(--color-highlight), var(--color-vocab))',
+              boxShadow: '0 4px 12px color-mix(in srgb, var(--color-vocab) 40%, transparent)',
             }}
           >
-            <Flame size={16} color="#fff" />
+            <Flame size={16} color="var(--color-light)" />
           </div>
         </div>
 
@@ -66,13 +66,13 @@ export function StatsRow({ profile, lang, theme, onShowLangSheet }: StatsRowProp
             <>
               <p
                 className="relative text-4xl font-bold leading-none tabular-nums"
-                style={{ color: theme === 'dark' ? '#fbbf24' : '#92400e' }}
+                style={{ color: theme === 'dark' ? 'var(--color-highlight)' : 'var(--color-warning)' }}
               >
                 {currentStreak}
               </p>
               <p
                 className="relative text-xs mt-0.5 font-medium"
-                style={{ color: theme === 'dark' ? 'rgba(251,191,36,0.65)' : '#b45309' }}
+                style={{ color: theme === 'dark' ? 'color-mix(in srgb, var(--color-highlight) 65%, transparent)' : 'var(--color-warning)' }}
               >
                 {currentStreak === 1 ? 'dia seguido' : 'dias seguidos'}
               </p>
@@ -90,9 +90,9 @@ export function StatsRow({ profile, lang, theme, onShowLangSheet }: StatsRowProp
                       className="h-1.5 flex-1 rounded-full transition-all duration-500"
                       style={{
                         backgroundColor: isActive
-                          ? (theme === 'dark' ? '#fbbf24' : '#d97706')
-                          : (theme === 'dark' ? 'rgba(251,191,36,0.15)' : 'rgba(217,119,6,0.2)'),
-                        boxShadow: isActive ? '0 0 4px rgba(217,119,6,0.5)' : 'none',
+                          ? (theme === 'dark' ? 'var(--color-highlight)' : 'var(--color-vocab)')
+                          : (theme === 'dark' ? 'color-mix(in srgb, var(--color-highlight) 15%, transparent)' : 'color-mix(in srgb, var(--color-vocab) 20%, transparent)'),
+                        boxShadow: isActive ? '0 0 4px color-mix(in srgb, var(--color-vocab) 50%, transparent)' : 'none',
                       }}
                     />
                   );

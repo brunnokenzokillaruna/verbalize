@@ -1,4 +1,5 @@
 import { isValidErrorCorrectionExercise, normalizeErrorCorrectionData } from '@/utils/errorCorrection';
+import { concessiveExerciseProblem } from '@/lib/pedagogy/concession';
 import type {
   ConjugationSpeedData,
   ErrorCorrectionData,
@@ -17,6 +18,7 @@ import {
 } from './validateChoiceConsistency';
 import {
   isListeningComprehensionPtBrPure,
+  dropVariantsWithPortugueseWords,
   findLeakedTargetWord,
   isUnusableLearnerPrompt,
 } from './validatePtBrText';
@@ -28,6 +30,31 @@ import {
   isSolidMicroMessage,
 } from './lessonContentAnchor';
 import { sanitizeDualRoleFields } from '@/lib/pedagogy/dialogueRoles';
+
+function sentenceTokens(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[.,!?;:«»"“”()¿¡]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * The model sometimes adds the full target sentence (french_sentence, sentence…)
+ * and then a correctOrder that builds only part of it. Such an item is broken.
+ */
+export function sentenceBuilderContradictsItsSentence(
+  data: Record<string, unknown>,
+  correctOrder: string[],
+): boolean {
+  const built = sentenceTokens(correctOrder.join(' '));
+  for (const [key, value] of Object.entries(data)) {
+    if (typeof value !== 'string') continue;
+    if (!/^(sentence|target|target_sentence|(french|english)_sentence)$/i.test(key)) continue;
+    if (sentenceTokens(value) !== built) return true;
+  }
+  return false;
+}
 
 function bankWithDistractors(correctOrder: string[], words: string[] | undefined): string[] {
   const correct = correctOrder.map((word) => word.trim()).filter(Boolean);
@@ -76,7 +103,7 @@ export async function validateAndSanitizeExercises(
   const lessonDialogue = options.lessonDialogue ?? '';
   const level = options.level;
   const requireAnchor = lessonVocabulary.length > 0 || lessonDialogue.trim().length > 0;
-  const validated = exercises.filter((ex) => {
+  const isValidExercise = (ex: Exercise): boolean => {
     if (!allowedSet.has(ex.type as ExerciseTypeId)) {
       console.warn(`[generatePracticeExercises] Dropped ${ex.type} — not allowed at this level/progress`);
       return false;
@@ -140,10 +167,13 @@ export async function validateAndSanitizeExercises(
       if (isA2PlusLevel(level)) {
         delete d.hint;
       }
-      if (!Array.isArray(d.acceptable_variants) || d.acceptable_variants.length === 0) {
-        console.warn('[generatePracticeExercises] Dropped reverse-translation with empty acceptable_variants');
-        return false;
-      }
+      // Variants only speed up exact matching; the AI grader accepts other correct
+      // answers. A copy of the target dedupes to [], which is fine — keep the exercise.
+      d.acceptable_variants = dropVariantsWithPortugueseWords(
+        Array.isArray(d.acceptable_variants) ? d.acceptable_variants : [],
+        d.portuguese_sentence,
+        d.target_translation,
+      );
       const leak = findLeakedTargetWord(d.portuguese_sentence, [
         ...lessonVocabulary,
       ]);
@@ -163,6 +193,11 @@ export async function validateAndSanitizeExercises(
       const data = ex.data as { words: string[]; correctOrder: string[] };
       if (!data.words?.length || !data.correctOrder?.length) {
         console.warn('[generatePracticeExercises] Dropped malformed sentence-builder exercise');
+        return false;
+      }
+
+      if (sentenceBuilderContradictsItsSentence(ex.data as unknown as Record<string, unknown>, data.correctOrder)) {
+        console.warn('[generatePracticeExercises] Dropped sentence-builder — correctOrder does not build the sentence it shows');
         return false;
       }
 
@@ -753,6 +788,23 @@ export async function validateAndSanitizeExercises(
       return true;
     }
     return true;
+  };
+
+  // One malformed exercise (e.g. an option sent as an object) must not throw away
+  // the whole generation attempt: drop only that exercise.
+  const validated = exercises.filter((ex) => {
+    try {
+      if (!isValidExercise(ex)) return false;
+      const concessive = language === 'fr' ? concessiveExerciseProblem(ex) : null;
+      if (concessive) {
+        console.warn(`[generatePracticeExercises] Dropped ${ex.type} — ${concessive}`);
+        return false;
+      }
+      return true;
+    } catch (err) {
+      console.warn(`[generatePracticeExercises] Dropped ${ex?.type ?? 'unknown'} — validation threw:`, err);
+      return false;
+    }
   });
 
   const dedupedValidated: Exercise[] = [];

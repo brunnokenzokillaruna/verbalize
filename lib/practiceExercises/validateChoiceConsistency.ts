@@ -116,7 +116,8 @@ export interface McqConsistencyInput {
  */
 export function isMcqAnswerConsistent(input: McqConsistencyInput): boolean {
   const { correctOption, explanation, sourceText } = input;
-  if (!correctOption?.trim() || !explanation?.trim()) return false;
+  if (typeof correctOption !== 'string' || typeof explanation !== 'string') return false;
+  if (!correctOption.trim() || !explanation.trim()) return false;
 
   const answerBuckets = detectBuckets(correctOption);
   const truthBuckets = new Set<SemanticBucket>([

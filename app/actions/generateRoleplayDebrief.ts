@@ -7,6 +7,8 @@ import {
   fencePromptData,
 } from '@/features/roleplay-chat/buildCustomScenario';
 import { boundGoals } from '@/features/roleplay-chat/prompts';
+import { CURRICULUM_CONTEXT_LIMITS } from '@/features/roleplay-chat/curriculumContext';
+import { getLearnerCurriculumContext } from '@/features/roleplay-chat/learnerCurriculum';
 import { LANG_LABEL } from '@/lib/practiceExercises/constants';
 import type { RoleplayDebriefResult } from '@/features/roleplay-chat/types';
 import type { ProficiencyLevel, SupportedLanguage } from '@/types';
@@ -22,10 +24,11 @@ Rules:
 - phraseToPractice: ONE useful target-language sentence for this scenario (corrected/natural).
 - phraseToPracticePt: PT-BR meaning of that sentence.
 - completedGoalIndexes: the "index" of every goal in learnerGoals the learner actually accomplished in the dialogue. Be strict: only include a goal if the learner's own lines clearly show it. Empty array if none.
+- reviewLessonIndex: when studiedLessons is present and recurringIssuePt names a real mistake, the "index" of the ONE lesson in studiedLessons that teaches exactly that point. Use -1 when none clearly matches, when the learner made no real mistake, or when studiedLessons is absent.
 - Be specific to the dialogue. No generic fluff. No markdown.
 
 Return ONLY valid JSON:
-{ "whatWorkedPt": string, "recurringIssuePt": string, "phraseToPractice": string, "phraseToPracticePt": string, "completedGoalIndexes": number[] }`;
+{ "whatWorkedPt": string, "recurringIssuePt": string, "phraseToPractice": string, "phraseToPracticePt": string, "completedGoalIndexes": number[], "reviewLessonIndex": number }`;
 
 const DEBRIEF_LIMITS = {
   lineText: 500,
@@ -59,6 +62,8 @@ export async function generateRoleplayDebrief(params: {
   userRolePt: string;
   objectivePt: string;
   goalsPt?: string[];
+  /** Learner's frontier lesson id — lets the debrief point to a lesson to review. */
+  curriculumLessonId?: string;
   lines: { role: 'user' | 'assistant'; text: string; issueTags?: string[] }[];
 }): Promise<RoleplayDebriefResult> {
   const rawLines = Array.isArray(params.lines) ? params.lines : [];
@@ -77,6 +82,10 @@ export async function generateRoleplayDebrief(params: {
     .filter((line) => line.text);
   const practiceFallback = fallbackPhrase(params.language);
   const goals = boundGoals(params.goalsPt);
+  const curriculum = getLearnerCurriculumContext(params.language, params.curriculumLessonId);
+  const reviewCandidates = (curriculum?.studied ?? []).slice(
+    -CURRICULUM_CONTEXT_LIMITS.reviewCandidates,
+  );
 
   if (lines.length === 0) {
     return {
@@ -107,6 +116,15 @@ export async function generateRoleplayDebrief(params: {
         'Manter uma conversa natural',
       ),
       learnerGoals: goals.map((textPt, index) => ({ index, textPt })),
+      ...(reviewCandidates.length
+        ? {
+            studiedLessons: reviewCandidates.map((lesson, index) => ({
+              index,
+              titlePt: lesson.titlePt,
+              focus: lesson.focus,
+            })),
+          }
+        : {}),
       dialogue: lines,
     });
     const prompt = `Target language: ${lang}
@@ -121,7 +139,17 @@ ${inputData}`;
       phraseToPractice?: string;
       phraseToPracticePt?: string;
       completedGoalIndexes?: unknown;
+      reviewLessonIndex?: unknown;
     }>(prompt, SYSTEM, 420, 0, 'lightweight');
+
+    const reviewIndex = Number(result.reviewLessonIndex);
+    const reviewTarget =
+      Number.isInteger(reviewIndex) && reviewIndex >= 0 && reviewIndex < reviewCandidates.length
+        ? reviewCandidates[reviewIndex]
+        : undefined;
+    const reviewLesson = reviewTarget
+      ? { id: reviewTarget.id, titlePt: reviewTarget.titlePt }
+      : undefined;
 
     const completedGoalIndexes = Array.isArray(result.completedGoalIndexes)
       ? Array.from(
@@ -159,6 +187,7 @@ ${inputData}`;
       whatWorkedPt,
       recurringIssuePt,
       completedGoalIndexes,
+      ...(reviewLesson ? { reviewLesson } : {}),
       phraseToPractice: boundOneLine(
         result.phraseToPractice,
         DEBRIEF_LIMITS.phraseToPractice,
