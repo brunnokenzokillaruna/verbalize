@@ -16,6 +16,9 @@ export async function fetchDialogueAudioChunks(
 ): Promise<string[]> {
   const expectedLines = lines.filter((l) => l.trim().length > 0).length;
 
+  const googleChunks = await synthesizeDialogue(lines, language).catch(() => [] as string[]);
+  if (googleChunks.length === expectedLines) return googleChunks;
+
   try {
     const elChunks = await synthesizeDialogueElevenLabs(lines, language);
     if (elChunks.length === expectedLines) return elChunks;
@@ -27,8 +30,8 @@ export async function fetchDialogueAudioChunks(
     const geminiResult = await synthesizeDialogueGemini(lines, language);
     if (geminiResult?.chunks.length) return geminiResult.chunks;
   } catch {
-    /* try next provider */
+    /* no provider left */
   }
 
-  return synthesizeDialogue(lines, language);
+  return [];
 }

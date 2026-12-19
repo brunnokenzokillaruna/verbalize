@@ -6,9 +6,13 @@ import {
   resolveSpeakerGenders,
   speakerKeyForLine,
   stripSpeakerPrefix,
-  type SpeakerGender,
 } from '@/lib/speakerGender';
 import type { DialogueSpeakerVoice } from '@/lib/dialogueVoiceAvatars';
+import {
+  GOOGLE_DIALOGUE_LOCALES,
+  GOOGLE_DIALOGUE_VOICES,
+  assignDialogueVoices,
+} from '@/lib/dialogueVoices';
 
 const TTS_ENDPOINT = 'https://texttospeech.googleapis.com/v1/text:synthesize';
 
@@ -147,33 +151,6 @@ function getLangFromVoice(voiceName: string): string {
   return `${parts[0]}-${parts[1]}`;
 }
 
-function voiceConfigFromName(voiceName: string): VoiceConfig {
-  return { languageCode: getLangFromVoice(voiceName), name: voiceName };
-}
-
-/**
- * Assign a Google TTS voice per speaker, matching inferred gender.
- * Same-gender dialogues get two distinct voices from that gender pool.
- */
-function pickVoicesForSpeakers(
-  language: SupportedLanguage,
-  genders: Map<string, SpeakerGender>,
-): Map<string, VoiceConfig> {
-  const pool = VOICE_POOLS[language];
-  const used = { female: new Set<string>(), male: new Set<string>() };
-  const result = new Map<string, VoiceConfig>();
-
-  for (const [speaker, gender] of genders) {
-    const names = pool[gender];
-    const available = names.filter((n) => !used[gender].has(n));
-    const pickFrom = available.length > 0 ? available : names;
-    const voiceName = pickRandom(pickFrom);
-    used[gender].add(voiceName);
-    result.set(speaker, voiceConfigFromName(voiceName));
-  }
-
-  return result;
-}
 
 function escapeSsml(text: string): string {
   return text
@@ -298,13 +275,17 @@ export async function synthesizeSpeechWithVoice(
 }
 
 /**
- * Synthesizes each dialogue line with voices matched to speaker gender
- * (Sophie → female, Lucas → male), always one female and one male voice.
+ * Synthesizes each dialogue line with Chirp 3: HD voices matched to speaker
+ * gender (Sophie → female, Lucas → male), always one female and one male
+ * voice. French dialogues use one accent for both speakers, picked at
+ * random: France (fr-FR) or Québec (fr-CA). `avoidVoices` lists voices used
+ * in the previous lessons, so they don't come back right away.
  * Returns base64 MP3 strings in line order.
  */
 async function synthesizeDialogueResult(
   lines: string[],
   language: SupportedLanguage,
+  avoidVoices: readonly string[] = [],
 ): Promise<GoogleDialogueResult> {
   const apiKey = process.env.GOOGLE_TTS_API_KEY;
   if (!apiKey) return { chunks: [], speakerVoices: [] };
@@ -312,20 +293,26 @@ async function synthesizeDialogueResult(
   const nonEmpty = lines.filter((l) => l.trim().length > 0);
   const speakers = listSpeakersInOrder(nonEmpty);
   const genders = resolveSpeakerGenders(nonEmpty);
-  const voiceBySpeaker = pickVoicesForSpeakers(language, genders);
+  const locale = pickRandom([...GOOGLE_DIALOGUE_LOCALES[language]]);
+  const voiceBySpeaker = assignDialogueVoices(
+    genders,
+    GOOGLE_DIALOGUE_VOICES[language],
+    (name) => name,
+    avoidVoices,
+  );
+  const voiceConfig = (timbre: string): VoiceConfig => ({
+    languageCode: locale,
+    name: `${locale}-Chirp3-HD-${timbre}`,
+  });
   const resolvedVoiceBySpeaker = new Map<string, string>();
-  const fallbackPair = [
-    voiceConfigFromName(pickRandom(VOICE_POOLS[language].female)),
-    voiceConfigFromName(pickRandom(VOICE_POOLS[language].male)),
-  ] as const;
 
   const results = await Promise.all(
     nonEmpty.map((line, i) => {
       const speaker = speakerKeyForLine(line, i, speakers);
-      const voice =
-        voiceBySpeaker.get(speaker) ?? fallbackPair[i % 2];
-      resolvedVoiceBySpeaker.set(speaker, voice.name.split('-').at(-1) ?? voice.name);
-      return callTTS(stripSpeakerPrefix(line), voice, apiKey);
+      const timbre =
+        voiceBySpeaker.get(speaker) ?? GOOGLE_DIALOGUE_VOICES[language][i % 2 === 0 ? 'female' : 'male'][0]!;
+      resolvedVoiceBySpeaker.set(speaker, timbre);
+      return callTTS(stripSpeakerPrefix(line), voiceConfig(timbre), apiKey);
     }),
   );
 
@@ -336,6 +323,12 @@ async function synthesizeDialogueResult(
     );
     return { chunks: [], speakerVoices: [] };
   }
+
+  console.log(
+    `[Google TTS] Dialogue voices (${locale}): ${[...resolvedVoiceBySpeaker]
+      .map(([speaker, voice]) => `${speaker}=${voice}`)
+      .join(', ')}`,
+  );
 
   return {
     chunks: results as string[],
@@ -356,6 +349,7 @@ export async function synthesizeDialogue(
 export async function synthesizeDialogueWithVoices(
   lines: string[],
   language: SupportedLanguage,
+  avoidVoices: string[] = [],
 ): Promise<GoogleDialogueResult> {
-  return synthesizeDialogueResult(lines, language);
+  return synthesizeDialogueResult(lines, language, avoidVoices);
 }

@@ -13,6 +13,7 @@ import {
   type TimedNarratedRange,
 } from '@/lib/dialogueNarration';
 import type { DialogueSpeakerVoice } from '@/lib/dialogueVoiceAvatars';
+import { getRecentDialogueVoices, rememberDialogueVoices } from '@/lib/recentDialogueVoices';
 import type { SupportedLanguage, HookResult, LessonDefinition } from '@/types';
 
 type FetchedDialogueAudio = {
@@ -24,9 +25,12 @@ type FetchedDialogueAudio = {
  * Manages dialogue audio playback for the lesson hook screen.
  *
  * Provider priority:
- *   1. ElevenLabs (if ELEVENLABS_API_KEY is set server-side)
- *   2. Gemini Pro TTS — multi-speaker, 1 API call (separate TTS quota)
- *   3. Google Cloud TTS (last resort)
+ *   1. Google Cloud TTS (Chirp 3: HD) — native France / Québec accents
+ *   2. ElevenLabs (if ELEVENLABS_API_KEY is set server-side)
+ *   3. Gemini TTS — multi-speaker, 1 API call (last resort)
+ *
+ * Voices are drawn at random (6 female + 6 male per language and provider),
+ * skipping the voices of the previous lessons (lib/recentDialogueVoices).
  *
  * Caching strategy (two layers — zero wasted credits on replay):
  *   • Server-side: in-memory Maps in synthesizeElevenLabs.ts /
@@ -176,7 +180,7 @@ export function useLessonAudio(
   }
 
   /**
-   * Fetches dialogue audio — ElevenLabs → Gemini TTS → Google Cloud TTS.
+   * Fetches dialogue audio — Google Cloud TTS → ElevenLabs → Gemini TTS.
    * Results are cached client-side in `cachedAudioRef` so replays are instant.
    */
   async function fetchDialogueAudio(
@@ -184,64 +188,63 @@ export function useLessonAudio(
     language: SupportedLanguage,
   ): Promise<FetchedDialogueAudio> {
     const expectedLines = lines.filter((l) => l.trim().length > 0).length;
+    const avoidVoices = getRecentDialogueVoices();
+    const applyVoices = (voices: DialogueSpeakerVoice[]) => {
+      setSpeakerVoices(voices);
+      rememberDialogueVoices(voices.map((v) => v.voiceName));
+    };
 
-    // 1️⃣ Try ElevenLabs
+    // 1️⃣ Google Cloud TTS — native French (France / Québec) and English voices
     try {
-      const elevenLabsResult = await synthesizeDialogueElevenLabsWithVoices(lines, language);
+      const googleResult = await synthesizeDialogueWithVoices(lines, language, avoidVoices);
+      if (googleResult.chunks.length === expectedLines) {
+        audioMimeRef.current = 'audio/mpeg';
+        monolithicAudioRef.current = false;
+        applyVoices(googleResult.speakerVoices);
+        devLog('%c🎙️ [Audio Provider] SUCCESS: Google Cloud TTS (Chirp 3: HD) ✓', 'color: #10b981; font-weight: bold;');
+        return { chunks: googleResult.chunks, alignments: [] };
+      }
+      if (googleResult.chunks.length > 0) {
+        console.warn(
+          `[useLessonAudio] Google Cloud TTS incomplete (${googleResult.chunks.length}/${expectedLines} lines), trying ElevenLabs`,
+        );
+      }
+    } catch (err) {
+      console.warn('[useLessonAudio] Google Cloud TTS failed, trying ElevenLabs:', err);
+    }
+
+    // 2️⃣ ElevenLabs
+    try {
+      const elevenLabsResult = await synthesizeDialogueElevenLabsWithVoices(lines, language, avoidVoices);
       if (elevenLabsResult.chunks.length === expectedLines) {
         audioMimeRef.current = 'audio/mpeg';
         monolithicAudioRef.current = false;
-        setSpeakerVoices(elevenLabsResult.speakerVoices);
-        devLog(
-          '%c🎙️ [Audio Provider] SUCCESS: ElevenLabs premium dialogue voices generated successfully! ✓',
-          'color: #10b981; font-weight: bold; background-color: #ecfdf5; padding: 4px 8px; border-radius: 4px; border: 1px solid #a7f3d0;'
-        );
+        applyVoices(elevenLabsResult.speakerVoices);
+        devLog('%c🎙️ [Audio Provider] FALLBACK: ElevenLabs ✓', 'color: #059669; font-weight: bold;');
         return {
           chunks: elevenLabsResult.chunks,
           alignments: elevenLabsResult.alignments,
         };
       }
-      if (elevenLabsResult.chunks.length > 0) {
-        console.warn(
-          `[useLessonAudio] ElevenLabs partial failure (${elevenLabsResult.chunks.length}/${expectedLines} lines), trying Gemini TTS`,
-        );
-      }
     } catch (err) {
       console.warn('[useLessonAudio] ElevenLabs failed, trying Gemini TTS:', err);
     }
 
-    // 2️⃣ Try Gemini Pro TTS (1 multi-speaker call — separate model quota)
+    // 3️⃣ Last resort — Gemini TTS (1 multi-speaker call, one audio file)
     try {
-      const geminiResult = await synthesizeDialogueGemini(lines, language);
+      const geminiResult = await synthesizeDialogueGemini(lines, language, avoidVoices);
       if (geminiResult && geminiResult.chunks.length > 0) {
         audioMimeRef.current = geminiResult.mimeType;
         monolithicAudioRef.current = geminiResult.monolithic;
-        setSpeakerVoices(geminiResult.speakerVoices);
-        devLog(
-          '%c🎙️ [Audio Provider] SUCCESS: Gemini Pro TTS dialogue generated (1 API call) ✓',
-          'color: #059669; font-weight: bold; background-color: #ecfdf5; padding: 4px 8px; border-radius: 4px; border: 1px solid #a7f3d0;'
-        );
+        applyVoices(geminiResult.speakerVoices);
+        devLog('%c🎙️ [Audio Provider] FALLBACK: Gemini TTS ✓', 'color: #d97706; font-weight: bold;');
         return { chunks: geminiResult.chunks, alignments: [] };
       }
     } catch (err) {
-      console.warn('[useLessonAudio] Gemini TTS failed, falling back to Google Cloud TTS:', err);
+      console.warn('[useLessonAudio] Gemini TTS failed:', err);
     }
 
-    // 3️⃣ Last resort — Google Cloud TTS
-    audioMimeRef.current = 'audio/mpeg';
-    monolithicAudioRef.current = false;
-    devLog(
-      '%c🎙️ [Audio Provider] FALLBACK: Using Google Cloud TTS (Studio/Chirp voices).',
-      'color: #d97706; font-weight: bold; background-color: #fffbeb; padding: 4px 8px; border-radius: 4px; border: 1px solid #fef3c7;'
-    );
-    const googleResult = await synthesizeDialogueWithVoices(lines, language);
-    if (googleResult.chunks.length === expectedLines) {
-      setSpeakerVoices(googleResult.speakerVoices);
-      return { chunks: googleResult.chunks, alignments: [] };
-    }
-    console.warn(
-      `[useLessonAudio] Google Cloud TTS incomplete (${googleResult.chunks.length}/${expectedLines} lines)`,
-    );
+    console.warn('[useLessonAudio] No TTS provider returned the full dialogue');
     return { chunks: [], alignments: [] };
   }
 

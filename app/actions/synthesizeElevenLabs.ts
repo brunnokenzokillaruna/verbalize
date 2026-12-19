@@ -6,12 +6,15 @@ import {
   resolveSpeakerGenders,
   speakerKeyForLine,
   stripSpeakerPrefix,
-  type SpeakerGender,
 } from '@/lib/speakerGender';
 import type { DialogueSpeakerVoice } from '@/lib/dialogueVoiceAvatars';
 import type { CharacterAlignment } from '@/lib/dialogueNarration';
 import { buildAudioCacheId } from '@/lib/audioCache';
-import { pickDialogueVoice } from '@/lib/dialogueVoicePick';
+import {
+  ELEVENLABS_DIALOGUE_VOICES,
+  assignDialogueVoices,
+  type ElevenLabsDialogueVoice,
+} from '@/lib/dialogueVoices';
 import { getCachedAudio, saveAudioCache } from '@/services/firestore';
 
 /* ------------------------------------------------------------------ */
@@ -35,16 +38,11 @@ const LEARNER_VOICE_SETTINGS = {
 } as const;
 
 /* ── Voice configuration ─────────────────────────────────────────────
-   Every dialogue gets one female + one male voice (see
-   resolveSpeakerGenders). Which ones is picked per dialogue from these
-   pools, so lessons don't all sound alike. eleven_v3 is multilingual, so
-   each voice works in both languages. Only voices with an avatar in
-   public/images/dialogue-voices are listed.                           */
+   6 female + 6 male voices per language (lib/dialogueVoices.ts). Every
+   dialogue gets one female + one male voice (see resolveSpeakerGenders),
+   picked at random while skipping the voices of the previous lessons.  */
 
-interface ElevenLabsVoice {
-  id: string;
-  name: string;
-}
+type ElevenLabsVoice = ElevenLabsDialogueVoice;
 
 export type ElevenLabsDialogueResult = {
   chunks: string[];
@@ -52,21 +50,10 @@ export type ElevenLabsDialogueResult = {
   speakerVoices: DialogueSpeakerVoice[];
 };
 
-const VOICE_POOL: Record<SpeakerGender, readonly ElevenLabsVoice[]> = {
-  female: [
-    { id: 'Xb7hH8MSUJpSbSDYk0k2', name: 'Alice' },  // verified free tier (Clear, Engaging)
-    { id: 'EXAVITQu4vr4xnSDxMaL', name: 'Sarah' },  // verified free tier (Mature, Reassuring)
-  ],
-  male: [
-    { id: 'IKne3meq5aSn9XLyUdCD', name: 'Charlie' }, // verified free tier (Deep, Confident)
-    { id: 'JBFqnCBsd6RMkjVDRZzb', name: 'George' },  // verified free tier (Warm, Storyteller)
-  ],
-};
-
 /** Default voice for single phrases (unchanged per language). */
 const SINGLE_SPEAKER_VOICE: Record<SupportedLanguage, ElevenLabsVoice> = {
-  fr: VOICE_POOL.male[0]!, // Charlie
-  en: VOICE_POOL.male[1]!, // George
+  fr: ELEVENLABS_DIALOGUE_VOICES.fr.male[0]!, // Charlie
+  en: ELEVENLABS_DIALOGUE_VOICES.fr.male[1]!, // George
 };
 
 const LANG_CODES: Record<SupportedLanguage, string> = {
@@ -259,10 +246,6 @@ async function callElevenLabsWithTimestamps(
   }
 }
 
-function voiceForGender(gender: SpeakerGender, dialogueSeed: string): ElevenLabsVoice {
-  return pickDialogueVoice(VOICE_POOL[gender], dialogueSeed, `elevenlabs:${gender}`);
-}
-
 /* ── Public API ──────────────────────────────────────────────────────*/
 
 /**
@@ -276,6 +259,7 @@ function voiceForGender(gender: SpeakerGender, dialogueSeed: string): ElevenLabs
 async function synthesizeDialogueElevenLabsResult(
   lines: string[],
   language: SupportedLanguage,
+  avoidVoices: readonly string[] = [],
 ): Promise<ElevenLabsDialogueResult> {
   const apiKey = process.env.ELEVENLABS_API_KEY;
   if (!apiKey) {
@@ -284,9 +268,14 @@ async function synthesizeDialogueElevenLabsResult(
   }
 
   const nonEmpty = lines.filter((l) => l.trim().length > 0);
-  const dialogueSeed = nonEmpty.join('\n');
   const speakers = listSpeakersInOrder(nonEmpty);
   const genders = resolveSpeakerGenders(nonEmpty);
+  const voices = assignDialogueVoices(
+    genders,
+    ELEVENLABS_DIALOGUE_VOICES[language],
+    (voice) => voice.name,
+    avoidVoices,
+  );
   const voiceBySpeaker = new Map<string, string>();
 
   // Free accounts have a limit of 2 concurrent requests.
@@ -299,7 +288,8 @@ async function synthesizeDialogueElevenLabsResult(
     const line = nonEmpty[i]!;
     const speaker = speakerKeyForLine(line, i, speakers);
     const gender = genders.get(speaker) ?? (i % 2 === 0 ? 'female' : 'male');
-    const voice = voiceForGender(gender, dialogueSeed);
+    const voice =
+      voices.get(speaker) ?? ELEVENLABS_DIALOGUE_VOICES[language][gender][0]!;
     voiceBySpeaker.set(speaker, voice.name);
     let audio = await callElevenLabsWithTimestamps(
       stripSpeakerPrefix(line),
@@ -351,8 +341,9 @@ export async function synthesizeDialogueElevenLabs(
 export async function synthesizeDialogueElevenLabsWithVoices(
   lines: string[],
   language: SupportedLanguage,
+  avoidVoices: string[] = [],
 ): Promise<ElevenLabsDialogueResult> {
-  return synthesizeDialogueElevenLabsResult(lines, language);
+  return synthesizeDialogueElevenLabsResult(lines, language, avoidVoices);
 }
 
 /**
