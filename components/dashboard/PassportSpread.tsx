@@ -88,6 +88,9 @@ export function PassportSpread({
   const [levelMenuOpen, setLevelMenuOpen] = useState(false);
   const levelPickerRef = useRef<HTMLDivElement>(null);
   const levelButtonRef = useRef<HTMLButtonElement>(null);
+  /** Narrow screens show one page of the open passport at a time: 0 = left, 1 = right. */
+  const [mobilePage, setMobilePage] = useState(0);
+  const mobilePageRef = useRef(0);
 
   // Follow the learner when their frontier moves (lesson finished/skipped, language switched).
   useEffect(() => {
@@ -141,6 +144,36 @@ export function PassportSpread({
     },
     [themeIdx, themes.length],
   );
+
+  /** True while the spread shows one page at a time (it scrolls sideways). */
+  const isPaged = () => {
+    const el = spreadRef.current;
+    return !!el && el.scrollWidth > el.clientWidth + 4;
+  };
+
+  const showPage = useCallback((page: number, smooth = true) => {
+    const el = spreadRef.current;
+    if (!el) return;
+    mobilePageRef.current = page;
+    setMobilePage(page);
+    el.scrollTo({ left: page * el.clientWidth, behavior: smooth ? 'smooth' : 'auto' });
+  }, []);
+
+  // Turning to another theme remounts the spread: stay on the page the learner was on.
+  useLayoutEffect(() => {
+    const el = spreadRef.current;
+    if (el && mobilePageRef.current > 0) el.scrollLeft = mobilePageRef.current * el.clientWidth;
+  }, [themeIdx, language]);
+
+  function onSpreadScroll() {
+    const el = spreadRef.current;
+    if (!el || el.clientWidth === 0) return;
+    const page = Math.round(el.scrollLeft / el.clientWidth);
+    if (page !== mobilePageRef.current) {
+      mobilePageRef.current = page;
+      setMobilePage(page);
+    }
+  }
 
   // The leaf's other face shows the page that is arriving: copy it once it is rendered.
   useLayoutEffect(() => {
@@ -220,17 +253,8 @@ export function PassportSpread({
 
   function selectLesson(lesson: LessonDefinition) {
     setSelectedId(lesson.id);
-    // Stacked layout shows the details above the stamps: bring them into view
-    // when they sit under the sticky top bar (or below the fold).
-    requestAnimationFrame(() => {
-      const card = lessonCardRef.current;
-      if (!card) return;
-      const rect = card.getBoundingClientRect();
-      const bottomClearance = window.matchMedia('(max-width: 767px)').matches ? 96 : 24;
-      if (rect.top < 72 || rect.top > window.innerHeight - bottomClearance - 160) {
-        card.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    });
+    // One page at a time: the lesson details live on the left page, so turn back to it.
+    if (isPaged()) showPage(0);
   }
 
   const levelLabel = theme.levels.join('/');
@@ -245,10 +269,15 @@ export function PassportSpread({
   } as CSSProperties;
 
   return (
-    <section className="pp-shell px-3 pt-4 pb-6 sm:px-4" style={coverVars}>
+    <section className="pp-shell px-3 pt-3 pb-2 sm:px-4 sm:pt-4 sm:pb-6" style={coverVars}>
       {/* The passport: leather cover framing the paper spread */}
       <div className="pp-book">
-        <div ref={spreadRef} key={`${language}-${theme.number}`} className={`pp-spread ${flipClass}`}>
+        <div
+          ref={spreadRef}
+          key={`${language}-${theme.number}`}
+          className={`pp-spread ${flipClass}`}
+          onScroll={onSpreadScroll}
+        >
           {flipDir && snap && (
             // Open-passport page turn (>= 700px). Like a real booklet:
             // next → the old right page lifts and lands on the left showing the new left page;
@@ -626,6 +655,29 @@ export function PassportSpread({
         </div>
       </div>
 
+      {/* Narrow screens: one page at a time, swipe or tap to turn. */}
+      <nav className="pp-pages" aria-label="Páginas do passaporte">
+        {[
+          { label: 'Sua lição', detail: selectedTitle },
+          { label: 'Carimbos', detail: `${stampsDone}/${theme.lessons.length} · Tema ${pad2(theme.number)}` },
+        ].map((page, i) => (
+          <button
+            key={page.label}
+            type="button"
+            onClick={() => showPage(i)}
+            aria-current={mobilePage === i ? 'page' : undefined}
+            className={`pp-page-tab ${mobilePage === i ? 'is-active' : ''}`}
+          >
+            <span className="min-w-0">
+              <span className="pp-page-tab-label">{page.label}</span>
+              <span className="pp-page-tab-detail">{page.detail}</span>
+            </span>
+            {i === 1 && <ChevronRight size={16} strokeWidth={2.6} aria-hidden="true" className="pp-page-tab-arrow" />}
+            {i === 0 && <ChevronLeft size={16} strokeWidth={2.6} aria-hidden="true" className="pp-page-tab-arrow" />}
+          </button>
+        ))}
+      </nav>
+
       <style>{PASSPORT_CSS}</style>
     </section>
   );
@@ -774,6 +826,59 @@ const PASSPORT_CSS = `
 .pp-area-mrz    { grid-area: mrz; padding-top: 0; }
 /* Narrow: perforated separators between the stacked sections */
 .pp-area-theme, .pp-area-lesson { border-top: 1.5px dashed var(--pp-line); }
+
+/* Narrow: the open passport shows one page at a time and turns sideways
+   (swipe, or the page tabs under the book). Left page: holder + lesson. Right page: stamps. */
+@container (max-width: 699px) {
+  .pp-spread {
+    grid-template-columns: 100% 100%;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: "holder theme" "lesson theme" "mrz theme";
+    overflow-x: auto; overflow-y: hidden;
+    scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .pp-spread::-webkit-scrollbar { display: none; }
+  .pp-area-holder, .pp-area-theme { scroll-snap-align: start; scroll-snap-stop: always; }
+  .pp-spread .pp-area-theme { border-top: 0; display: flex; flex-direction: column; }
+  .pp-spread .pp-actions { margin-top: auto; padding-top: 1.1rem; }
+  .pp-spread .pp-grid { flex: 1; align-content: space-evenly; }
+  .pp-spread .pp-pager { margin-top: auto; }
+}
+/* Short phones: tighten the pages so each one fits above the bottom bar. */
+@media (max-height: 760px) {
+  @container (max-width: 699px) {
+    .pp-spread .pp-block { padding-top: 0.85rem; padding-bottom: 0.85rem; }
+    .pp-spread .pp-area-mrz { display: none; }
+    .pp-spread .pp-holder { margin-top: 0.6rem; }
+    .pp-spread .pp-seal { width: 64px; height: 64px; }
+    .pp-spread .pp-seal-level { font-size: 24px; }
+    .pp-spread .pp-progress { margin-top: 0.75rem; }
+    .pp-spread .pp-progress-text { display: none; }
+    .pp-spread .pp-actions { padding-top: 0.85rem; }
+    .pp-spread .pp-slot { padding-top: 4px; padding-bottom: 6px; }
+  }
+  @container (min-width: 340px) and (max-width: 699px) {
+    .pp-spread .pp-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+}
+.pp-pages { margin-top: 8px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+@container (min-width: 700px) { .pp-pages { display: none; } }
+.pp-page-tab {
+  display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 6px 10px 6px 12px; border-radius: 14px;
+  border: 1.5px solid var(--color-border); background: color-mix(in srgb, var(--color-surface) 80%, transparent);
+  text-align: left; cursor: pointer; transition: background 150ms, border-color 150ms;
+}
+.pp-page-tab:nth-child(1) { flex-direction: row-reverse; justify-content: flex-end; }
+.pp-page-tab > .min-w-0 { flex: 1; display: flex; flex-direction: column; }
+.pp-page-tab-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--pp-ink-faint); }
+.pp-page-tab-detail { font-size: 13px; font-weight: 700; color: var(--pp-ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pp-page-tab-arrow { flex-shrink: 0; color: var(--pp-ink-faint); }
+.pp-page-tab.is-active { border-color: var(--pp-cover); background: var(--color-surface); box-shadow: 0 2px 0 var(--pp-cover); }
+.pp-page-tab.is-active .pp-page-tab-label { color: var(--pp-cover); }
+.dark .pp-page-tab.is-active { border-color: var(--color-gold); box-shadow: 0 2px 0 var(--color-gold); }
+.dark .pp-page-tab.is-active .pp-page-tab-label { color: var(--color-gold); }
+.pp-page-tab:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
 
 @container (min-width: 420px) {
   .pp-block { padding: 1.35rem 1.4rem; }
