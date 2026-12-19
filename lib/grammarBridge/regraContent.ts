@@ -17,6 +17,8 @@ export interface RegraContent {
   insightText: string;
   analogyText: string;
   differenceText: string;
+  /** The model said both languages build it the same way ("Igual ao português: …"). */
+  differenceIsSame: boolean;
   visibleItems: string[];
   usageContext?: string;
   culturalNote?: string;
@@ -28,7 +30,17 @@ export interface RegraContent {
   usedUnscopedInsight: boolean;
 }
 
-function keepVerbInsight(text: string | undefined, tag: LessonTag | undefined, infinitive?: string): string {
+const SAME_PREFIX = /^igual\s+(?:ao|no)\s+portugu[eê]s\s*[:,.\-–—]\s*/i;
+
+function capitalize(text: string): string {
+  return text ? text.charAt(0).toUpperCase() + text.slice(1) : text;
+}
+
+function keepVerbInsight(
+  text: string | undefined,
+  tag: LessonTag | undefined,
+  infinitive?: string,
+): string {
   const trimmed = text?.trim() ?? '';
   if (!trimmed) return '';
   if (tag === 'VERB' && !mentionsVerb(trimmed, infinitive)) return '';
@@ -46,11 +58,17 @@ export function resolveRegraContent(input: RegraContentInput): RegraContent {
   const analogyText = isUsableTeachingText(input.analogy)
     ? keepVerbInsight(input.analogy, input.tag, input.verbInfinitive)
     : '';
-  const differenceText = isUsableTeachingText(input.difference) ? input.difference!.trim() : '';
+  const rawDifference = isUsableTeachingText(input.difference) ? input.difference!.trim() : '';
+  const sameMatch = rawDifference.match(SAME_PREFIX);
+  const differenceIsSame = Boolean(sameMatch);
+  const differenceText = sameMatch
+    ? capitalize(rawDifference.slice(sameMatch[0].length).trim())
+    : rawDifference;
 
   const strictHasRule = Boolean(scopedInsight || differenceText);
   const cultureFirst =
-    (input.tag === 'DIAL' || input.tag === 'CULT') && Boolean(input.culturalNote || input.usageContext);
+    (input.tag === 'DIAL' || input.tag === 'CULT') &&
+    Boolean(input.culturalNote || input.usageContext);
   const visibleItems = input.hideApplyList && strictHasRule ? [] : input.explanationItems;
   const showMore = Boolean(
     analogyText || visibleItems.length > 0 || (!cultureFirst && input.culturalNote),
@@ -58,16 +76,14 @@ export function resolveRegraContent(input: RegraContentInput): RegraContent {
 
   // Last resort: a finished sentence beats a tap that only reveals "Casual, Amigos".
   const usedUnscopedInsight =
-    !strictHasRule &&
-    !showMore &&
-    !scopedInsight &&
-    isUsableTeachingText(input.insight);
+    !strictHasRule && !showMore && !scopedInsight && isUsableTeachingText(input.insight);
   const insightText = usedUnscopedInsight ? input.insight!.trim() : scopedInsight;
 
   return {
     insightText,
     analogyText,
     differenceText,
+    differenceIsSame,
     visibleItems,
     usageContext: input.usageContext,
     culturalNote: input.culturalNote,

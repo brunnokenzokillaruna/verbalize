@@ -147,7 +147,8 @@ export interface DialogueStep extends GrammarStepBase {
 
 export interface TransferStep extends GrammarStepBase {
   type: 'transfer';
-  data: { target: string; portuguese: string };
+  /** One screen for every extra example, so the pattern shows up repeating. */
+  data: { examples: Array<{ target: string; portuguese: string }> };
 }
 
 export interface CulturaStep extends GrammarStepBase {

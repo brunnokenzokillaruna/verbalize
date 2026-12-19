@@ -1,7 +1,7 @@
 'use client';
 
 import { AudioPlayerButton } from '../../AudioPlayerButton';
-import { GrammarFlagAvatar, TargetPhrase } from '../shared';
+import { GrammarFlagAvatar, stripHighlights, TargetPhrase } from '../shared';
 import type { TransferStep } from '@/lib/grammarBridgeSteps';
 import type { SupportedLanguage } from '@/types';
 import type { WordClickPayload } from '../../ClickableWord';
@@ -14,6 +14,7 @@ interface TransferStepViewProps {
   onWordClick?: (payload: WordClickPayload) => void;
 }
 
+/** The extra examples together, so the learner sees the same form come back. */
 export function TransferStepView({
   step,
   language,
@@ -21,49 +22,63 @@ export function TransferStepView({
   newVerbs = [],
   onWordClick,
 }: TransferStepViewProps) {
-  const { target, portuguese } = step.data;
+  const { examples } = step.data;
 
   return (
-    <div className="flex flex-col gap-4 w-full max-w-lg mx-auto px-1">
+    <div className="mx-auto flex w-full max-w-lg flex-col gap-4 px-1">
       <div className="text-center">
-        <span className="grammar-step-label">Generalize</span>
-        <p className="grammar-secondary mt-2 max-w-sm mx-auto">
-          A mesma regra vale com outras palavras — veja como soa na prática:
+        <span className="grammar-step-label">Em outras situações</span>
+        <p className="grammar-secondary mx-auto mt-2 max-w-sm">
+          {examples.length > 1
+            ? 'O mesmo padrão, com outras palavras. Repare no que se repete:'
+            : 'O mesmo padrão, com outras palavras:'}
         </p>
       </div>
 
-      <div className="flex flex-col gap-3 sm:gap-4">
-        <div className="flex items-start gap-2.5 sm:gap-3">
-          <GrammarFlagAvatar variant="target" language={language} />
+      <div className="flex flex-col gap-3">
+        {examples.map((example, i) => (
           <div
-            className="min-w-0 flex-1 rounded-2xl rounded-tl-md border px-3.5 py-3 sm:px-4 sm:py-3.5"
+            key={i}
+            className="motion-safe:animate-slide-up-spring flex flex-col overflow-hidden rounded-2xl border"
             style={{
-              backgroundColor: 'var(--color-primary-light)',
+              animationDelay: `${i * 160}ms`,
               borderColor: 'color-mix(in srgb, var(--color-primary) 20%, transparent)',
             }}
           >
-            <div className="flex items-start justify-between gap-2">
+            <div
+              className="flex items-start gap-3 px-3.5 py-3 sm:px-4 sm:py-3.5"
+              style={{ backgroundColor: 'var(--color-primary-light)' }}
+            >
+              <GrammarFlagAvatar
+                variant="target"
+                language={language}
+                className="h-7 w-7 shrink-0"
+              />
               <TargetPhrase
-                text={target}
+                text={example.target}
                 language={language}
                 newVocabulary={newVocabulary}
                 newVerbs={newVerbs}
                 onWordClick={onWordClick}
-                className="grammar-body font-semibold text-text-primary text-left leading-relaxed"
+                className="grammar-body text-text-primary min-w-0 flex-1 text-left leading-relaxed font-semibold"
+                highlightClassName="bg-primary text-on-accent px-1 py-0.5 rounded font-bold"
               />
               <div className="shrink-0">
-                <AudioPlayerButton text={target} language={language} size="sm" />
+                <AudioPlayerButton
+                  text={stripHighlights(example.target)}
+                  language={language}
+                  size="sm"
+                />
               </div>
             </div>
+            <div className="border-border/50 bg-surface flex items-start gap-3 border-t px-3.5 py-2.5 sm:px-4">
+              <GrammarFlagAvatar variant="pt-br" className="h-7 w-7 shrink-0" />
+              <p className="grammar-secondary flex-1 text-left">
+                {stripHighlights(example.portuguese)}
+              </p>
+            </div>
           </div>
-        </div>
-
-        <div className="flex items-start gap-2.5 sm:gap-3 flex-row-reverse ml-auto w-full max-w-[calc(100%-0.5rem)] sm:max-w-[92%]">
-          <GrammarFlagAvatar variant="pt-br" />
-          <div className="min-w-0 flex-1 rounded-2xl rounded-tr-md border border-border bg-surface px-3.5 py-3 sm:px-4 sm:py-3.5">
-            <p className="grammar-secondary text-left">{portuguese}</p>
-          </div>
-        </div>
+        ))}
       </div>
     </div>
   );

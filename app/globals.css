@@ -409,6 +409,11 @@ body {
   50%       { box-shadow: 0 0 24px 4px color-mix(in srgb, var(--color-vocab) 45%, transparent); }
 }
 
+@keyframes slide-in-left {
+  from { opacity: 0; transform: translateX(-32px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
 @keyframes scale-in {
   from { opacity: 0; transform: scale(0.92); }
   to   { opacity: 1; transform: scale(1); }
@@ -451,6 +456,7 @@ body {
 .animate-slide-up      { animation: slide-up 350ms ease both; }
 .animate-slide-up-spring { animation: slide-up-spring 500ms cubic-bezier(0.22, 1, 0.36, 1) both; }
 .animate-slide-in      { animation: slide-in-right 300ms ease both; }
+.animate-slide-in-left { animation: slide-in-left 300ms ease both; }
 .animate-scale-in      { animation: scale-in 250ms cubic-bezier(0.22, 1, 0.36, 1) both; }
 .animate-swipe-hint-left  { animation: swipe-hint-left 2.2s ease-in-out infinite; }
 .animate-swipe-hint-right { animation: swipe-hint-right 2.2s ease-in-out infinite; }

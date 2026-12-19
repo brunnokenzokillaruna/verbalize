@@ -5,7 +5,6 @@ import { ChevronLeft, ChevronRight, Loader2 } from 'lucide-react';
 import { buildGrammarSteps } from '@/lib/grammarBridgeSteps';
 import { GrammarStepProgress } from './GrammarStepProgress';
 import { GrammarStepRenderer } from './GrammarStepRenderer';
-import { GrammarRevealState } from './reveal';
 import { useGrammarSwipe } from './useGrammarSwipe';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import { devLog } from '@/lib/devLog';
@@ -157,13 +156,6 @@ export function GrammarBridgeFlow({
       step.type === 'pattern',
   );
   const hideSurvivalTip = steps.some((step) => step.type === 'synthesis');
-  const revealResetKey = [
-    language,
-    tag ?? '',
-    bridge.insight ?? '',
-    bridge.bridge?.target ?? '',
-    bridge.verbSpotlight?.infinitive ?? '',
-  ].join('|');
 
   const prefersReducedMotion =
     typeof window !== 'undefined' &&
@@ -188,31 +180,31 @@ export function GrammarBridgeFlow({
           currentIndex={currentIndex}
         />
 
-        <GrammarRevealState resetKey={revealResetKey}>
-          <div
-            key={currentStep.id}
-            className={['flex w-full items-start justify-center', animationClass].join(' ')}
-            onAnimationEnd={() => setSlideDirection(null)}
-          >
-            <GrammarStepRenderer
-              step={currentStep}
-              language={language}
-              tag={tag}
-              sceneImage={sceneImage}
-              hideApplyList={hideApplyList}
-              hideSurvivalTip={hideSurvivalTip}
-              verbInfinitive={tag === 'VERB' ? bridge.verbSpotlight?.infinitive : undefined}
-              newVocabulary={newVocabulary}
-              newVerbs={newVerbs}
-              onWordClick={onWordClick}
-              onQuizAnswered={(correct) => {
-                setQuizAnswered(true);
-                onQuizCorrect?.(correct);
-              }}
-              onPlaySound={handlePlaySound}
-            />
-          </div>
-        </GrammarRevealState>
+        <div
+          key={currentStep.id}
+          className={['flex w-full items-start justify-center', animationClass].join(' ')}
+          onAnimationEnd={(e) => {
+            if (e.target === e.currentTarget) setSlideDirection(null);
+          }}
+        >
+          <GrammarStepRenderer
+            step={currentStep}
+            language={language}
+            tag={tag}
+            sceneImage={sceneImage}
+            hideApplyList={hideApplyList}
+            hideSurvivalTip={hideSurvivalTip}
+            verbInfinitive={tag === 'VERB' ? bridge.verbSpotlight?.infinitive : undefined}
+            newVocabulary={newVocabulary}
+            newVerbs={newVerbs}
+            onWordClick={onWordClick}
+            onQuizAnswered={(correct) => {
+              setQuizAnswered(true);
+              onQuizCorrect?.(correct);
+            }}
+            onPlaySound={handlePlaySound}
+          />
+        </div>
 
         <div className="flex items-center justify-between gap-3 pt-1 sm:pt-2">
           <button
@@ -250,7 +242,7 @@ export function GrammarBridgeFlow({
                   Preparando exercícios…
                 </>
               ) : (
-                <>Praticar agora 💪</>
+                <>Praticar agora</>
               )}
             </button>
           ) : !isLastStep ? (

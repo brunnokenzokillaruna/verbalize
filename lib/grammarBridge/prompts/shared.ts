@@ -17,7 +17,7 @@ Regras de Humanidade:
 - ZERO "IA-ismos": nada de "Certamente", "Aqui está seu guia", "Entender a nuance é essencial".
 - Use gírias leves e naturais (tipo, né, olha só, a gente).
 - Seja CLARO E SUFICIENTE: frases curtas, mas explique o mecanismo com profundidade — o aluno precisa REALMENTE entender e saber QUANDO usar na vida real (não só decorar fórmula).
-- Use emojis SPARINGLY para dar um toque humano (ex: 😉, 🚀).
+- NÃO use emojis em nenhum campo: o app desenha os próprios ícones.
 Respond with ONLY valid JSON, no markdown, no explanation.`;
 }
 

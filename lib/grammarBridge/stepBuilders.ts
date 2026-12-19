@@ -216,20 +216,23 @@ export function pushApplyBlocks(
   const transfers = bridge.additionalExamples?.slice(0, 2) ?? [];
   const patternTargets = (bridge.patterns ?? []).map((p) => p.target);
   const usedTargets = new Set<string>();
-
-  transfers.forEach((transfer, i) => {
-    if (!shouldIncludeTransfer(transfer, patternTargets, bridge.dialogueExample?.target)) return;
+  const examples = transfers.filter((transfer) => {
+    if (!shouldIncludeTransfer(transfer, patternTargets, bridge.dialogueExample?.target)) return false;
     const key = transfer.target.trim().toLowerCase();
-    if (usedTargets.has(key)) return;
+    if (usedTargets.has(key)) return false;
     usedTargets.add(key);
-    drafts.push({
-      id: `transfer-${i}`,
-      type: 'transfer',
-      label: 'Generalize',
-      phase: 'aplicar',
-      data: transfer,
-    });
+    return true;
   });
+
+  if (examples.length > 0) {
+    drafts.push({
+      id: 'transfer',
+      type: 'transfer',
+      label: 'Em outras situações',
+      phase: 'aplicar',
+      data: { examples },
+    });
+  }
 }
 
 export function pushFixarSteps(
