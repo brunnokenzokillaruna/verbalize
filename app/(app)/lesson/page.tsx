@@ -24,6 +24,7 @@ import { useLessonTooltip } from './hooks/useLessonTooltip';
 import { useWordTooltipPrefetch } from './hooks/useWordTooltipPrefetch';
 import { useLessonExerciseHandlers } from './hooks/useLessonExerciseHandlers';
 import { phaseToStage } from './utils';
+import { preloadLessonScreens } from './dynamicScreens';
 
 import type { GrammarBridgeResult, Exercise } from '@/types';
 
@@ -80,6 +81,11 @@ export default function LessonPage() {
   const grammarBridgePrefetchRef = useRef<Promise<GrammarBridgeResult | null> | null>(null);
   const exercisesPrefetchRef = useRef<Promise<Exercise[] | null> | null>(null);
   const exercisesFallbackRef = useRef<Exercise[] | null>(null);
+
+  // Fetch every lesson screen up front so a deploy mid-lesson can't break the next step.
+  useEffect(() => {
+    preloadLessonScreens();
+  }, []);
 
   useEffect(() => {
     if (!user || !profile) {
