@@ -1,7 +1,9 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
+
+import { isChunkLoadError, reloadForNewDeploy } from '@/lib/chunkLoadRecovery';
 
 export default function Error({
   error,
@@ -10,9 +12,41 @@ export default function Error({
   error: Error & { digest?: string };
   reset: () => void;
 }) {
+  const chunkError = isChunkLoadError(error);
+  const [reloading, setReloading] = useState(false);
+
   useEffect(() => {
     console.error('[App Error]', error);
-  }, [error]);
+    // A new version was deployed and this page still points at old files:
+    // reload once to pick up the new version instead of showing an error.
+    if (chunkError && reloadForNewDeploy()) setReloading(true);
+  }, [error, chunkError]);
+
+  const handleRetry = () => {
+    if (chunkError) {
+      window.location.reload();
+      return;
+    }
+    reset();
+  };
+
+  if (reloading) {
+    return (
+      <main
+        id="main-content"
+        className="flex min-h-dvh flex-col items-center justify-center gap-3 px-6 py-12 text-center"
+        style={{ backgroundColor: 'var(--color-bg)' }}
+        aria-busy="true"
+      >
+        <p className="font-display text-xl font-bold" style={{ color: 'var(--color-text-primary)' }}>
+          Atualizando o app…
+        </p>
+        <p className="text-sm" style={{ color: 'var(--color-text-muted)' }}>
+          Uma nova versão foi publicada. Só um instante.
+        </p>
+      </main>
+    );
+  }
 
   return (
     <main
@@ -35,17 +69,19 @@ export default function Error({
           Algo deu errado
         </h1>
         <p className="mt-2 text-sm leading-relaxed max-w-sm mx-auto" style={{ color: 'var(--color-text-muted)' }}>
-          Ocorreu um erro inesperado. Tente novamente ou volte para o início.
+          {chunkError
+            ? 'Uma nova versão do app foi publicada. Recarregue a página para continuar.'
+            : 'Ocorreu um erro inesperado. Tente novamente ou volte para o início.'}
         </p>
       </div>
       <div className="flex flex-col sm:flex-row items-center gap-3 w-full max-w-xs">
         <button
           type="button"
-          onClick={reset}
+          onClick={handleRetry}
           className="w-full rounded-2xl px-6 py-3.5 text-base font-semibold text-on-accent transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           style={{ backgroundColor: 'var(--color-primary)' }}
         >
-          Tentar novamente
+          {chunkError ? 'Recarregar' : 'Tentar novamente'}
         </button>
         <Link
           href="/"
