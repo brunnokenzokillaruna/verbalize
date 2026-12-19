@@ -6,6 +6,7 @@ import { AudioPlayerButton } from './AudioPlayerButton';
 import { useVoiceRecorder } from '@/hooks/useVoiceRecorder';
 import { transcribeSpeech } from '@/app/actions/transcribeSpeech';
 import { incrementProductionStats } from '@/services/firestore';
+import { CantSpeakNowButton } from './CantSpeakNowButton';
 import { recordOralExerciseOutcome } from '@/lib/oralExerciseTracking';
 import { useAuthStore } from '@/store/authStore';
 import type { MinimalPairData, SupportedLanguage } from '@/types';
@@ -218,6 +219,10 @@ export function MinimalPairProductionExercise({
             <Mic size={16} />
             <span>Falar palavra</span>
           </button>
+        )}
+
+        {phase === 'idle' && hasSpeechAPI && !recordError && (
+          <CantSpeakNowButton onSkip={() => submit(true, true)} />
         )}
 
         {phase === 'requesting-mic' && (

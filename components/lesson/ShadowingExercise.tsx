@@ -7,6 +7,7 @@ import { useAudio } from '@/hooks/useAudio';
 import { getStudioVoiceName } from '@/lib/voiceConfig';
 import { transcribeSpeech } from '@/app/actions/transcribeSpeech';
 import { incrementProductionStats } from '@/services/firestore';
+import { CantSpeakNowButton } from './CantSpeakNowButton';
 import { recordOralExerciseOutcome } from '@/lib/oralExerciseTracking';
 import { useAuthStore } from '@/store/authStore';
 import type { ShadowingData, SupportedLanguage } from '@/types';
@@ -213,6 +214,10 @@ export function ShadowingExercise({
             <Mic size={16} />
             <span>Iniciar shadowing</span>
           </button>
+        )}
+
+        {phase === 'idle' && hasSpeechAPI && !recordError && (
+          <CantSpeakNowButton onSkip={() => submit(true, true)} />
         )}
 
         {phase === 'requesting-mic' && (

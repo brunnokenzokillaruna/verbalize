@@ -10,6 +10,7 @@ import {
   Square,
   Loader2,
 } from 'lucide-react';
+import { CantSpeakNowButton } from '@/components/lesson/CantSpeakNowButton';
 import { FallbackNoMic } from '@/components/lesson/mission-roleplay/FallbackNoMic';
 import { WordDiff } from '@/components/lesson/mission-roleplay/WordDiff';
 import type { DialogueLine, RecState } from '@/components/lesson/mission-roleplay/types';
@@ -29,6 +30,8 @@ type UserTurnProps = {
   onRecord: () => void;
   onStopRecord: () => void;
   onSkip: () => void;
+  /** Called before speaking is turned off for the lesson ("não posso falar agora"). */
+  onCantSpeak?: () => void;
   onConfirm: () => void;
   onRetry: () => void;
   onPlayTarget: () => void;
@@ -49,6 +52,7 @@ export function UserTurn({
   onRecord,
   onStopRecord,
   onSkip,
+  onCantSpeak,
   onConfirm,
   onRetry,
   onPlayTarget,
@@ -149,14 +153,20 @@ export function UserTurn({
               {recordError && (
                 <p className="text-sm font-medium text-error">{recordError}</p>
               )}
-              <button
-                type="button"
-                onClick={onRecord}
-                className="flex w-full items-center justify-center gap-2.5 rounded-2xl py-3.5 text-sm font-bold text-on-accent transition active:scale-[0.98] min-h-[48px] bg-success shadow-md"
-              >
-                <Mic size={18} />
-                Gravar minha fala
-              </button>
+              <div className="flex items-center gap-2.5">
+                <button
+                  type="button"
+                  onClick={onRecord}
+                  className="flex flex-1 items-center justify-center gap-2.5 rounded-2xl py-3.5 text-sm font-bold text-on-accent transition active:scale-[0.98] min-h-[48px] bg-success shadow-md"
+                >
+                  <Mic size={18} />
+                  Gravar minha fala
+                </button>
+                <CantSpeakNowButton
+                  onSkip={onCantSpeak ?? (() => {})}
+                  size="lg"
+                />
+              </div>
               <button
                 type="button"
                 onClick={onSkip}

@@ -1,4 +1,8 @@
 import { create } from 'zustand';
+import {
+  dropUpcomingSpeakingExercises,
+  withoutSpeakingExercises,
+} from '@/lib/practiceExercises/speakingExercises';
 import type { RoleplayDebriefResult } from '@/features/roleplay-chat/types';
 import type {
   LessonDefinition,
@@ -105,6 +109,9 @@ interface LessonState {
   /** True when the learner accepted at least one spontaneous production attempt this session. */
   spontaneousProductionAccepted: boolean;
 
+  /** Learner tapped "não posso falar agora": speaking exercises are off for this lesson. */
+  speakingDisabled: boolean;
+
   /**
    * Polish of the learner's last accepted free-production answer (target language).
    * Used for the green banner — never a canned unrelated exampleResponse.
@@ -180,6 +187,12 @@ interface LessonState {
   /** Advance to the next review exercise. */
   nextReviewExercise: () => void;
 
+  /**
+   * Turns speaking off for the rest of the lesson and drops the speaking
+   * exercises still ahead in practice and mistake review.
+   */
+  disableSpeaking: () => void;
+
   /** Full reset — call when leaving the lesson. */
   reset: () => void;
 }
@@ -225,6 +238,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
   checkpointPassed: false,
   checkpointTopicResults: [],
   spontaneousProductionAccepted: false,
+  speakingDisabled: false,
   lastProductionPolishHint: null,
 
   // ── Actions ────────────────────────────────────────────────────────────────
@@ -270,6 +284,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       checkpointPassed: false,
       checkpointTopicResults: [],
       spontaneousProductionAccepted: false,
+      speakingDisabled: false,
       lastProductionPolishHint: null,
     }),
 
@@ -390,14 +405,26 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     set({ exerciseIndex: exerciseIndex + 1, lastProductionPolishHint: null });
   },
 
+  disableSpeaking: () =>
+    set((state) => ({
+      speakingDisabled: true,
+      // Checkpoint production is scored against its own fixed total, so leave it intact;
+      // LessonPracticeScreen skips any speaking item left there.
+      exercises:
+        state.phase === 'production'
+          ? state.exercises
+          : dropUpcomingSpeakingExercises(state.exercises, state.exerciseIndex),
+      reviewExercises: dropUpcomingSpeakingExercises(state.reviewExercises, state.reviewIndex),
+    })),
+
   setReview: (mistake, exercises) =>
-    set({
+    set((state) => ({
       reviewMistake: mistake,
-      reviewExercises: exercises,
+      reviewExercises: state.speakingDisabled ? withoutSpeakingExercises(exercises) : exercises,
       reviewIndex: 0,
       reviewCorrectCount: 0,
       lastProductionPolishHint: null,
-    }),
+    })),
 
   recordReviewCorrect: () =>
     set((state) => ({ reviewCorrectCount: state.reviewCorrectCount + 1 })),
@@ -448,6 +475,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       checkpointPassed: false,
       checkpointTopicResults: [],
       spontaneousProductionAccepted: false,
+      speakingDisabled: false,
       lastProductionPolishHint: null,
     }),
 }));
