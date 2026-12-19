@@ -64,8 +64,8 @@ export const EXERCISE_TYPE_META: Record<ExerciseType, ExerciseTypeMeta> = {
     variant: 'prompt',
   },
   'sentence-builder': {
-    title: 'Monte a frase',
-    instruction: 'Toque nas palavras na ordem certa.',
+    title: 'Ouça e monte',
+    instruction: 'Ouça a frase e toque nas palavras na ordem certa.',
     icon: Puzzle,
     accent: 'var(--color-primary)',
     accentBg: 'var(--color-primary-light)',
@@ -180,15 +180,6 @@ export const EXERCISE_TYPE_META: Record<ExerciseType, ExerciseTypeMeta> = {
     accentBorder: 'var(--color-warning-border)',
     variant: 'scan',
   },
-  'logic-connectors': {
-    title: 'Conectores lógicos',
-    instruction: 'Qual ligação faz sentido entre as partes?',
-    icon: Link2,
-    accent: 'var(--color-info)',
-    accentBg: 'color-mix(in srgb, var(--color-info) 10%, transparent)',
-    accentBorder: 'color-mix(in srgb, var(--color-info) 30%, transparent)',
-    variant: 'link',
-  },
   'grammar-trap': {
     title: 'Radar de erro',
     instruction: 'Qual frase está gramaticalmente correta?',
@@ -200,7 +191,7 @@ export const EXERCISE_TYPE_META: Record<ExerciseType, ExerciseTypeMeta> = {
   },
   'minimal-pair': {
     title: 'Par mínimo',
-    instruction: 'Ouça os dois sons e escolha o certo.',
+    instruction: 'Ouça a frase e escolha a palavra que você ouviu.',
     icon: Ear,
     accent: 'var(--color-vocab)',
     accentBg: 'var(--color-vocab-bg)',
@@ -269,15 +260,6 @@ export const EXERCISE_TYPE_META: Record<ExerciseType, ExerciseTypeMeta> = {
     accentBg: 'var(--color-vocab-bg)',
     accentBorder: 'color-mix(in srgb, var(--color-vocab) 35%, transparent)',
     variant: 'produce',
-  },
-  shadowing: {
-    title: 'Shadowing',
-    instruction: 'Ouça e fale junto com o áudio.',
-    icon: Volume2,
-    accent: 'var(--color-info)',
-    accentBg: 'color-mix(in srgb, var(--color-info) 10%, transparent)',
-    accentBorder: 'color-mix(in srgb, var(--color-info) 30%, transparent)',
-    variant: 'oral',
   },
   'translation-with-constraint': {
     title: 'Traduza com restrição',

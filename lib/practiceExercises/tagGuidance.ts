@@ -180,7 +180,7 @@ export function buildTagGuidance(
     ].filter(Boolean).join('\n');
   }
   if (tag === 'CULT') {
-    const types = pick(['social-roleplay', 'context-choice', 'sentence-builder', 'logic-connectors', 'speak-repeat', 'inference-tone', 'spot-the-register']);
+    const types = pick(['social-roleplay', 'context-choice', 'sentence-builder', 'speak-repeat', 'inference-tone', 'spot-the-register']);
     return [
       `- At least 2 out of 5 exercises MUST be 'social-roleplay' testing cultural nuances (formality, taboos, gestures, social expectations).`,
       `- At least 1 exercise MUST be 'speak-repeat' with a culturally appropriate phrase.`,

@@ -12,8 +12,6 @@ export function buildMistakeContext(exercise: Exercise): string {
       return `Audio dictation: "${exercise.data.text}"`;
     case 'speak-repeat':
       return `Speak & repeat: "${exercise.data.text}"`;
-    case 'shadowing':
-      return `Shadowing: "${exercise.data.text}"`;
     case 'translation-with-constraint':
       return `Constraint translation: "${exercise.data.portuguese_sentence}" → must include "${exercise.data.required_chunk}"`;
     case 'voicemail-dictation':
@@ -36,8 +34,6 @@ export function buildMistakeContext(exercise: Exercise): string {
       return `Scrambled conversation with ${exercise.data.lines.length} lines`;
     case 'interactive-subtitles':
       return `Subtitles fix: "${exercise.data.correctText}"`;
-    case 'logic-connectors':
-      return `Connectors: "${exercise.data.partA} [ ] ${exercise.data.partB}"`;
     case 'grammar-trap':
       return `Grammar trap: "${exercise.data.options.find(o => o.isCorrect)?.sentence}" — trapRule: "${exercise.data.trapRule}"`;
     case 'minimal-pair':

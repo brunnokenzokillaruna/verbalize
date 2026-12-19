@@ -3,18 +3,20 @@ import type { ExerciseType } from '@/types';
 /** Wrong attempts allowed before revealing the answer (total tries = maxWrongAttempts + 1). */
 export const DESIRABLE_DIFFICULTY_MAX_WRONG = 1;
 
-/** Recognition / scaffolded types — not free oral or open written production. */
+/**
+ * Recognition / scaffolded types — not free oral or open written production.
+ * Two-option types (minimal-pair, inference-tone) are left out: after one wrong
+ * pick, the second try can only be right.
+ */
 const RETRY_ELIGIBLE_TYPES: ReadonlySet<ExerciseType> = new Set([
   'context-choice',
   'sentence-builder',
   'bridge-choice',
   'grammar-trap',
-  'minimal-pair',
   'conjugation-speed',
   'listen-and-select',
   'listening-comprehension',
   'social-roleplay',
-  'logic-connectors',
   'interactive-subtitles',
   'scrambled-conversation',
   'image-match',
@@ -22,7 +24,6 @@ const RETRY_ELIGIBLE_TYPES: ReadonlySet<ExerciseType> = new Set([
   'word-bank-translation',
   'audio-dictation',
   'voicemail-dictation',
-  'inference-tone',
   'connected-speech',
 ]);
 

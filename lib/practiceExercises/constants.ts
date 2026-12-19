@@ -14,7 +14,6 @@ export type ExerciseTypeId =
   | 'social-roleplay'
   | 'scrambled-conversation'
   | 'interactive-subtitles'
-  | 'logic-connectors'
   | 'grammar-trap'
   | 'minimal-pair'
   | 'minimal-pair-production'
@@ -24,7 +23,6 @@ export type ExerciseTypeId =
   | 'micro-message'
   | 'paraphrase'
   | 'fill-gap-production'
-  | 'shadowing'
   | 'translation-with-constraint'
   | 'voicemail-dictation'
   | 'inference-tone'
@@ -38,7 +36,8 @@ export const PRACTICE_EXERCISE_COUNT = 5;
 /** Bump when pregenerated exercise composition changes (e.g. mandatory production). */
 /** Bumped when Grammar Bridge pedagogy requires WHEN-to-use (not formula-only) regeneration. */
 /** 27: visual grammar steps (timeline, decision guide), minimal-pair traps, focus-first practice. */
-export const PREGEN_SCHEMA_VERSION = 27;
+/** 28: shadowing and logic-connectors removed; paraphrase B1+; connected-speech PRON only. */
+export const PREGEN_SCHEMA_VERSION = 28;
 
 /** Documents without schemaVersion are treated as version 0 (stale). */
 export function isPregenSchemaCurrent(schemaVersion?: number): boolean {
@@ -98,7 +97,6 @@ export const TIER_2_ADDITIONS: ExerciseTypeId[] = [
   'social-roleplay',
   'free-roleplay',
   'micro-message',
-  'logic-connectors',
   'bridge-choice',
   'listen-and-select',
   'reverse-translation',
@@ -133,7 +131,7 @@ export function getAllowedExerciseTypes(
   const applyA2OralFilter = (types: ExerciseTypeId[]): ExerciseTypeId[] => {
     if (['A2', 'B1', 'B2', 'C1', 'C2'].includes(level)) return types;
     return types.filter(
-      (t) => t !== 'minimal-pair-production' && t !== 'shadowing' && t !== 'connected-speech',
+      (t) => t !== 'minimal-pair-production' && t !== 'connected-speech',
     );
   };
 
@@ -144,27 +142,33 @@ export function getAllowedExerciseTypes(
         t !== 'inference-tone' &&
         t !== 'story-continuation' &&
         t !== 'spot-the-register' &&
-        t !== 'prompted-monologue',
+        t !== 'prompted-monologue' &&
+        t !== 'paraphrase',
     );
   };
+
+  // Connected speech is a dictation with a pronunciation rule: outside PRON it
+  // only duplicates audio-dictation.
+  const applyPronOnlyFilter = (types: ExerciseTypeId[]): ExerciseTypeId[] =>
+    tag === 'PRON' ? types : types.filter((t) => t !== 'connected-speech');
 
   if (level === 'A1' && knownVocabCount < 30) {
     const types = [...TIER_1_TYPES];
     if (knownVocabCount >= 15) {
       types.push('reverse-translation');
     }
-    return applyB1PlusFilter(applyA2OralFilter(applyB1Filter(types)));
+    return applyPronOnlyFilter(applyB1PlusFilter(applyA2OralFilter(applyB1Filter(types))));
   }
   if (level === 'A1' || (level === 'A2' && knownVocabCount < 60)) {
-    return applyB1PlusFilter(applyA2OralFilter(applyB1Filter([...TIER_1_TYPES, ...TIER_2_ADDITIONS])));
+    return applyPronOnlyFilter(applyB1PlusFilter(applyA2OralFilter(applyB1Filter([...TIER_1_TYPES, ...TIER_2_ADDITIONS]))));
   }
   const tier3Eligible = !['A1'].includes(level) || knownVocabCount >= 60;
   if (!tier3Eligible) {
-    return applyB1PlusFilter(applyA2OralFilter(applyB1Filter([...TIER_1_TYPES, ...TIER_2_ADDITIONS])));
+    return applyPronOnlyFilter(applyB1PlusFilter(applyA2OralFilter(applyB1Filter([...TIER_1_TYPES, ...TIER_2_ADDITIONS]))));
   }
-  return applyB1PlusFilter(
+  return applyPronOnlyFilter(applyB1PlusFilter(
     applyA2OralFilter(applyB1Filter([...TIER_1_TYPES, ...TIER_2_ADDITIONS, ...TIER_3_ADDITIONS])),
-  );
+  ));
 }
 
 export function getPronExclusiveType(level: ProficiencyLevel): ExerciseTypeId {

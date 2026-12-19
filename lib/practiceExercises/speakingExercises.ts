@@ -8,7 +8,6 @@ import type { ExerciseTypeId } from './constants';
 export const SPEAKING_EXERCISE_TYPES = [
   'speak-repeat',
   'minimal-pair-production',
-  'shadowing',
   'listen-and-respond',
   'prompted-monologue',
 ] as const satisfies readonly ExerciseTypeId[];

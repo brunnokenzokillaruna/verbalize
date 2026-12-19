@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { buildWordTiles } from '@/lib/practiceExercises/wordTiles';
 import type { SentenceBuilderData, SupportedLanguage } from '@/types';
-import { Languages, XCircle } from 'lucide-react';
+import { XCircle } from 'lucide-react';
+import { AudioPlayerButton } from './AudioPlayerButton';
+import { RevealableTranslation } from './RevealableTranslation';
 
 interface SentenceBuilderProps {
   data: SentenceBuilderData;
@@ -32,6 +34,7 @@ export function SentenceBuilder({
   const [shuffled] = useState<string[]>(() =>
     buildWordTiles(data.correctOrder, data.words, language),
   );
+  const targetSentence = data.correctOrder.join(' ').replace(/\s+([.,!?;:])/g, '$1');
   const hasSpareTiles = shuffled.length > data.correctOrder.filter((word) => !/^[.,!?;:'"-\s]+$/.test(word)).length;
 
   // Track the indices of selected words in the order they were selected.
@@ -85,20 +88,13 @@ export function SentenceBuilder({
   return (
     <div className="flex flex-col gap-6 animate-in fade-in slide-in-from-bottom-4 duration-500">
       
-      {/* 1. Elegant Translation Prompt Card */}
-      <div 
-        className="rounded-2xl p-4.5 border border-dashed border-[var(--color-border)]"
-        style={{ backgroundColor: 'var(--color-surface)' }}
-      >
-        <div className="flex items-center gap-2 mb-2.5 text-[var(--color-text-muted)]">
-          <Languages size={15} className="text-[var(--color-vocab)]" />
-          <span className="text-[10px] font-black uppercase tracking-[0.15em]">Como se diz em francês?</span>
-        </div>
-        <div className="border-l-4 border-[var(--color-vocab)] pl-3.5 py-1">
-          <p className="text-[17px] font-semibold text-[var(--color-text-primary)] leading-relaxed">
-            {data.translation}
-          </p>
-        </div>
+      {/* 1. Listen first: the learner rebuilds the sentence they heard. */}
+      <div className="flex flex-col items-center gap-2 py-1">
+        <AudioPlayerButton text={targetSentence} language={language} size="lg" />
+        <span className="text-xs font-bold uppercase tracking-widest text-[var(--color-text-muted)]">
+          Ouça e monte a frase
+        </span>
+        <RevealableTranslation text={data.translation} answered={answered} />
       </div>
 
       {/* 2. Assembled Area (The Sentence Desk) */}

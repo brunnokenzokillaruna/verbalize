@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useMemo } from 'react';
 import { AudioPlayerButton } from './AudioPlayerButton';
+import { RevealableTranslation } from './RevealableTranslation';
 import { CheckCircle2, XCircle } from 'lucide-react';
 import type { ListenAndSelectData, SupportedLanguage } from '@/types';
 
@@ -57,9 +58,8 @@ export function ListenAndSelectExercise({
         <AudioPlayerButton text={data.audioText} language={language} size="lg" />
       </div>
 
-      <p className="text-center text-sm italic text-[var(--color-text-muted)]">
-        &ldquo;{data.translation}&rdquo;
-      </p>
+      {/* Hidden until asked or answered: the meaning must not pick the transcription. */}
+      <RevealableTranslation text={data.translation} answered={answered} />
 
       <div className="flex flex-col gap-2.5">
         {shuffled.map((opt, index) => {
