@@ -192,8 +192,14 @@ export async function syncUserProfile(uid: string): Promise<SyncUserProfileResul
 }
 
 export async function getUser(uid: string): Promise<UserDocument | null> {
-  const result = await syncUserProfile(uid);
-  return result?.profile ?? null;
+  try {
+    const result = await syncUserProfile(uid);
+    return result?.profile ?? null;
+  } catch (err) {
+    // A failed curriculum migration must not make an existing user look new.
+    console.warn('[getUser] Profile sync failed, falling back to a plain read:', err);
+    return fetchUserProfile(uid);
+  }
 }
 
 /** Migrates lesson mistake documents to current lesson ids (client-writable). */

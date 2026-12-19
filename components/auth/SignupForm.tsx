@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { Mail, Lock, User, AlertCircle } from 'lucide-react';
 import { signUpWithEmail, signInWithGoogle } from '@/services/auth';
+import { getUser } from '@/services/firestore';
 import { useAuthStore } from '@/store/authStore';
 import { useAuthModal } from '@/components/auth/AuthModalProvider';
 import {
@@ -78,7 +79,7 @@ function PasswordStrength({ password }: { password: string }) {
 export function SignupForm() {
   const router = useRouter();
   const { openModal, closeModal } = useAuthModal();
-  const { user, profile, initialized } = useAuthStore();
+  const { user, profile, initialized, setProfile } = useAuthStore();
 
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -137,8 +138,11 @@ export function SignupForm() {
     setError('');
     setLoadingGoogle(true);
     try {
-      await signInWithGoogle();
-      router.replace('/onboarding');
+      const cred = await signInWithGoogle();
+      // "Cadastrar com Google" with an account that already exists is a login.
+      const userProfile = await getUser(cred.user.uid);
+      setProfile(userProfile);
+      router.replace(userProfile ? '/dashboard' : '/onboarding');
     } catch (err: unknown) {
       const code = (err as { code?: string }).code;
       if (code === 'auth/popup-closed-by-user') return;
