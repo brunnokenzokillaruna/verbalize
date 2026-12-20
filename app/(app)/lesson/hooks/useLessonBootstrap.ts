@@ -427,7 +427,8 @@ export function useLessonBootstrap({
           if (currentPhase === 'loading') {
             store.setPhase(getInitialPhase(lesson.tag));
           }
-          devLog(`[Timing] ✅ Bootstrap total: ${(performance.now() - t0).toFixed(0)}ms → fase '${useLessonStore.getState().phase}'`);
+          // Kept in production: the learner-facing wait, to compare real lessons.
+          console.info(`[Timing] ✅ Bootstrap total: ${(performance.now() - t0).toFixed(0)}ms → fase '${useLessonStore.getState().phase}'`);
 
           // Fire secondary AI calls in parallel — each merges into store as it resolves.
           // Skip when the pregen cache already supplied the field.

@@ -609,6 +609,7 @@ Rules:
 export async function generateMinimalHook(params: GenerateHookParams): Promise<HookResult | null> {
   const { prompt, systemPrompt, nameA, nameB, dialogueLocale } = buildMinimalHookPrompt(params);
   const { knownVocabulary } = params;
+  const startedAt = Date.now();
   try {
     const fetchHook = async (correction = ''): Promise<HookResult | null> => {
       const raw = await callGeminiJSON<HookResult>(prompt + correction, systemPrompt, 2048, 0, 'critical');
@@ -622,11 +623,13 @@ export async function generateMinimalHook(params: GenerateHookParams): Promise<H
     const first = await fetchHook();
     if (!first) return null;
 
-    return resolveHookCoherence(
+    const hook = await resolveHookCoherence(
       first,
       (breaks) => fetchHook(buildCoherenceCorrectionBlock(breaks)),
       'generateMinimalHook',
     );
+    console.info(`[Gemini Timing] generateMinimalHook total ${Date.now() - startedAt}ms`);
+    return hook;
   } catch (err) {
     console.error('[generateMinimalHook] Error:', err);
     return null;
