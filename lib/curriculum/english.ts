@@ -572,7 +572,7 @@ export const ENGLISH_LESSONS: LessonDefinition[] = [
     "level": "A1",
     "tag": "GRAM",
     "uiTitle": "First, then, after that",
-    "grammarFocus": "Palavras de sequência: first, then, after that, finally",
+    "grammarFocus": "Rotina com phrasal verbs e palavras de sequência: first I wake up, then I get up, after that I go out",
     "theme": "Tema 7: Rotina diária",
     "arcCharacters": {
       "learner": "Jake",
@@ -782,7 +782,7 @@ export const ENGLISH_LESSONS: LessonDefinition[] = [
     "level": "A1",
     "tag": "VOC",
     "uiTitle": "Roupas e cores",
-    "grammarFocus": "Vocabulário de roupas e cores",
+    "grammarFocus": "Roupas e cores, e os phrasal verbs put on, take off, try on",
     "theme": "Tema 10: Roupas e compras",
     "arcCharacters": {
       "learner": "Jake",
@@ -1300,7 +1300,7 @@ export const ENGLISH_LESSONS: LessonDefinition[] = [
     "level": "A1",
     "tag": "VOC",
     "uiTitle": "Programas na cidade",
-    "grammarFocus": "Vocabulário de lazer: movies, concert, museum, ball game",
+    "grammarFocus": "Vocabulário de lazer: movies, concert, ball game, e os phrasal verbs go out e eat out",
     "theme": "Tema 16: Planos do fim de semana",
     "arcCharacters": {
       "learner": "Jake",
@@ -1398,7 +1398,7 @@ export const ENGLISH_LESSONS: LessonDefinition[] = [
     "level": "A1",
     "tag": "VOC",
     "uiTitle": "Celular e mensagens",
-    "grammarFocus": "Vocabulário de telefone e mensagens: text, call back, voicemail",
+    "grammarFocus": "Telefone e mensagens: text, voicemail e os phrasal verbs call back, pick up, hang up",
     "theme": "Tema 17: Telefone e mensagens",
     "arcCharacters": {
       "learner": "Jake",
@@ -2238,7 +2238,7 @@ export const ENGLISH_LESSONS: LessonDefinition[] = [
     "level": "A2",
     "tag": "VOC",
     "uiTitle": "Mudança e vizinhança",
-    "grammarFocus": "Vocabulário: box, lease, neighbor, neighborhood",
+    "grammarFocus": "Mudança com phrasal verbs: move in, move out, unpack, neighbor, neighborhood",
     "theme": "Tema 27: Mudança de casa",
     "arcCharacters": {
       "learner": "Jake",
@@ -2588,7 +2588,7 @@ export const ENGLISH_LESSONS: LessonDefinition[] = [
     "level": "A2",
     "tag": "EXPR",
     "uiTitle": "Preencher formulários",
-    "grammarFocus": "Vocabulário de formulários: first name, last name, zip code, signature",
+    "grammarFocus": "Formulários: first name, last name, zip code e os phrasal verbs fill out, sign up",
     "theme": "Tema 31: Banco e correios",
     "arcCharacters": {
       "learner": "Jake",
@@ -2910,7 +2910,7 @@ export const ENGLISH_LESSONS: LessonDefinition[] = [
     "level": "A2",
     "tag": "VOC",
     "uiTitle": "Tecnologia",
-    "grammarFocus": "Vocabulário: download, password, app, update",
+    "grammarFocus": "Tecnologia com phrasal verbs: log in, sign up, set up, turn on, password",
     "theme": "Tema 35: Tecnologia e celular",
     "arcCharacters": {
       "learner": "Jake",
@@ -4086,7 +4086,7 @@ export const ENGLISH_LESSONS: LessonDefinition[] = [
     "level": "B1",
     "tag": "VOC",
     "uiTitle": "Direitos do consumidor",
-    "grammarFocus": "Vocabulário: warranty, receipt, exchange, store credit",
+    "grammarFocus": "Vocabulário: warranty, receipt, store credit e os phrasal verbs take back e rip off",
     "theme": "Tema 49: Consumo e reclamações",
     "arcCharacters": {
       "learner": "Jake",
@@ -4254,7 +4254,7 @@ export const ENGLISH_LESSONS: LessonDefinition[] = [
     "level": "B1",
     "tag": "VOC",
     "uiTitle": "Bem-estar",
-    "grammarFocus": "Vocabulário: sleep, stress, workout",
+    "grammarFocus": "Bem-estar com phrasal verbs: work out, cut down on, give up, wind down",
     "theme": "Tema 51: Saúde e bem-estar",
     "arcCharacters": {
       "learner": "Jake",
@@ -5584,7 +5584,7 @@ export const ENGLISH_LESSONS: LessonDefinition[] = [
     "level": "C1",
     "tag": "VOC",
     "uiTitle": "Mundo corporativo",
-    "grammarFocus": "Vocabulário: stakeholder, roadmap, leverage",
+    "grammarFocus": "Vocabulário corporativo: stakeholder, roadmap e os phrasal verbs roll out, follow up, iron out",
     "theme": "Tema 67: Comunicação profissional",
     "arcCharacters": {
       "learner": "Jake",

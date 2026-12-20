@@ -5,6 +5,7 @@ import {
   buildNativePhraseHookGuidance,
   nativeReactionExamples,
 } from '@/lib/pedagogy/nativePhrases';
+import { buildPhrasalVerbHookGuidance } from '@/lib/pedagogy/phrasalVerbs';
 import { buildDualRoleHookGuidance } from '@/lib/pedagogy/dialogueRoles';
 import { buildConcessionHookHint } from '@/lib/pedagogy/concession';
 import {
@@ -345,6 +346,7 @@ ${realConversationContract(language, tag)}
 
 ${spokenDialogueGuidance(language, level, tag)}
 ${buildNativePhraseHookGuidance({ language, level, tag, theme, grammarFocus, uiTitle, locale: dialogueLocale })}
+${buildPhrasalVerbHookGuidance({ language, level, tag, theme, grammarFocus, uiTitle })}
 ${buildDualRoleHookGuidance({ tag, theme, uiTitle, grammarFocus })}
 
 Rules:
