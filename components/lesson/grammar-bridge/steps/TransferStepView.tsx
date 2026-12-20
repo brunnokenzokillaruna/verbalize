@@ -2,6 +2,7 @@
 
 import { AudioPlayerButton } from '../../AudioPlayerButton';
 import { GrammarFlagAvatar, stripHighlights, TargetPhrase } from '../shared';
+import { ExamplePhoto } from '../ExamplePhoto';
 import type { TransferStep } from '@/lib/grammarBridgeSteps';
 import type { SupportedLanguage } from '@/types';
 import type { WordClickPayload } from '../../ClickableWord';
@@ -71,11 +72,12 @@ export function TransferStepView({
                 />
               </div>
             </div>
-            <div className="border-border/50 bg-surface flex items-start gap-3 border-t px-3.5 py-2.5 sm:px-4">
+            <div className="border-border/50 bg-surface flex items-center gap-3 border-t px-3.5 py-2.5 sm:px-4">
               <GrammarFlagAvatar variant="pt-br" className="h-7 w-7 shrink-0" />
               <p className="grammar-secondary flex-1 text-left">
                 {stripHighlights(example.portuguese)}
               </p>
+              <ExamplePhoto portuguese={example.portuguese} language={language} variant="thumb" />
             </div>
           </div>
         ))}

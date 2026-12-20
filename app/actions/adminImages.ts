@@ -7,7 +7,7 @@ import {
   rejectImageCache,
   updateImageCacheTranslation,
 } from '@/services/firestore';
-import { searchPexels } from '@/services/pexels';
+import { searchPexelsPhotos } from '@/services/pexels';
 import { callGemini, callGeminiJSON } from '@/services/gemini';
 import { NATURAL_PT_BR_RULE, PT_BR_WORD_TRANSLATION_RULE } from '@/lib/naturalPtBr';
 import type { ImageCacheDocument } from '@/types';
@@ -20,8 +20,13 @@ function parseKey(cacheKey: string): { word: string; lang: string } {
   return m ? { word: m[1], lang: m[2] } : { word: cacheKey, lang: '' };
 }
 
+function isGrammarExampleKey(cacheKey: string): boolean {
+  return cacheKey.startsWith('frase_');
+}
+
+/** Scene covers and grammar example photos: not vocabulary words, no Gemini. */
 function isLessonSceneKey(cacheKey: string): boolean {
-  return cacheKey.startsWith('scene_');
+  return cacheKey.startsWith('scene_') || isGrammarExampleKey(cacheKey);
 }
 
 // ── Actions ───────────────────────────────────────────────────────────────────
@@ -103,6 +108,16 @@ export async function fetchPexelsAlternatives(
 ): Promise<Array<{ imageUrl: string; photographer: string }>> {
   let keyword: string;
 
+  if (isGrammarExampleKey(cacheKey)) {
+    // Grammar example photos are searched in Portuguese with the pt-BR locale.
+    const query = (searchKeyword ?? cacheKey.replace(/^frase_/, '').replace(/-/g, ' ')).trim();
+    const photos = await searchPexelsPhotos(query, { perPage: 15, maxPages: 1, locale: 'pt-BR' });
+    return photos
+      .filter((photo) => photo.imageUrl !== excludeUrl)
+      .slice(0, 6)
+      .map(({ imageUrl, photographer }) => ({ imageUrl, photographer }));
+  }
+
   if (isLessonSceneKey(cacheKey)) {
     keyword = (searchKeyword ?? translation ?? cacheKey.replace(/^scene_/, '')).trim();
   } else {
@@ -153,16 +168,13 @@ Rules:
     }
   }
 
-  const results: Array<{ imageUrl: string; photographer: string }> = [];
-  for (let page = 1; page <= 8 && results.length < 6; page++) {
-    const photo = await searchPexels(keyword, page);
-    if (!photo) break;
-    if (photo.imageUrl !== excludeUrl) {
-      results.push(photo);
-    }
-  }
-
-  return results;
+  // One request with several photos, not one request per photo: the free
+  // Pexels plan allows 200 searches an hour.
+  const photos = await searchPexelsPhotos(keyword, { perPage: 12, maxPages: 1 });
+  return photos
+    .filter((photo) => photo.imageUrl !== excludeUrl)
+    .slice(0, 6)
+    .map(({ imageUrl, photographer }) => ({ imageUrl, photographer }));
 }
 
 export async function replaceImageCacheEntry(
@@ -191,13 +203,9 @@ export async function fetchPexelsFromCustomPrompt(
   excludeUrls: string[] = [],
 ): Promise<Array<{ imageUrl: string; photographer: string }>> {
   if (!query.trim()) return [];
-  const results: Array<{ imageUrl: string; photographer: string }> = [];
-  for (let page = 1; page <= 10 && results.length < 6; page++) {
-    const photo = await searchPexels(query.trim(), page);
-    if (!photo) break;
-    if (!excludeUrls.includes(photo.imageUrl)) {
-      results.push(photo);
-    }
-  }
-  return results;
+  const photos = await searchPexelsPhotos(query.trim(), { perPage: 15, maxPages: 1 });
+  return photos
+    .filter((photo) => !excludeUrls.includes(photo.imageUrl))
+    .slice(0, 6)
+    .map(({ imageUrl, photographer }) => ({ imageUrl, photographer }));
 }

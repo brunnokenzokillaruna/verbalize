@@ -1,12 +1,12 @@
-import { callGemini } from '@/services/gemini';
 import { sanitizeVocabularyToken } from '@/lib/hookSanitize';
 import { normalizeWord } from '@/lib/wordTooltipUtils';
 import { urlsAreSamePhoto } from '@/utils/canonicalImageKey';
+import type { PexelsLocale } from '@/services/pexels';
 import type { SupportedLanguage } from '@/types';
 
-const LANG_LABEL: Record<SupportedLanguage, string> = {
-  fr: 'French',
-  en: 'English',
+const TARGET_LOCALE: Record<SupportedLanguage, PexelsLocale> = {
+  fr: 'fr-FR',
+  en: 'en-US',
 };
 
 const STOP_WORDS = new Set([
@@ -64,106 +64,79 @@ export function scorePhotoCandidate(
   return score;
 }
 
-export async function buildVisualSearchKeyword(
+export interface VocabImageQuery {
+  keyword: string;
+  /** Pexels locale for the query; undefined means an English query. */
+  locale?: PexelsLocale;
+}
+
+/**
+ * Turns a PT-BR gloss into a short photo query: drops grammar notes in
+ * parentheses ("(condicional de vouloir)") and keeps only the first meaning
+ * ("garçom / atendente" → "garçom").
+ */
+export function cleanGlossForImageQuery(translation: string): string {
+  return translation
+    .replace(/\([^)]*\)?/g, ' ')
+    .split(/[\/;,]| ou /)[0]
+    .replace(/[^\p{L}\p{N}\s'-]/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Picks the Pexels query for a vocabulary card without calling Gemini:
+ * an English keyword from the hook when there is one, otherwise the PT-BR
+ * meaning searched with the pt-BR locale, otherwise the word itself searched
+ * in its own language.
+ */
+export function buildVocabImageQueries(
   word: string,
   language: SupportedLanguage,
   translation?: string,
-  sentence?: string,
   precomputedKeyword?: string,
-): Promise<string> {
-  if (precomputedKeyword?.trim()) return precomputedKeyword.trim();
-
+): VocabImageQuery[] {
   const cleanWord = sanitizeVocabularyToken(word);
-  const meaning = translation && !isPlaceholderTranslation(cleanWord, translation)
-    ? translation.trim()
-    : undefined;
+  const queries: VocabImageQuery[] = [];
+  const push = (query: VocabImageQuery) => {
+    if (!query.keyword) return;
+    if (queries.some((q) => q.keyword === query.keyword && q.locale === query.locale)) return;
+    queries.push(query);
+  };
 
-  const prompt = `Generate ONE precise English search query for the Pexels stock photo library.
+  if (precomputedKeyword?.trim()) push({ keyword: precomputedKeyword.trim() });
 
-Target word: "${cleanWord}" (${LANG_LABEL[language]})
-${meaning ? `Portuguese meaning for a Brazilian learner: "${meaning}"` : ''}
-${sentence ? `Example sentence: "${sentence.slice(0, 180)}"` : ''}
-
-Rules:
-- The photo MUST visually represent the word's meaning (object, place, action, or concept).
-- Use concrete English nouns/adjectives (e.g. "green lawn grass", "church bell tower", "red apple isolated").
-- NEVER use the ${LANG_LABEL[language]} word itself in the query unless it is also common English.
-- Prefer a single clear subject on a neutral background.
-- Output ONLY the search query string.`;
-
-  try {
-    const keyword = (await callGemini(prompt, undefined, 120, 0, 'lightweight')).trim();
-    if (keyword) return keyword;
-  } catch (err) {
-    console.warn('[vocabImageSearch] Gemini keyword failed:', err);
+  if (!isPlaceholderTranslation(cleanWord, translation)) {
+    const gloss = cleanGlossForImageQuery(translation ?? '');
+    if (gloss && normalizeWord(gloss) !== normalizeWord(cleanWord)) {
+      push({ keyword: gloss, locale: 'pt-BR' });
+    }
   }
 
-  if (meaning) return `${meaning} isolated white background`;
-  return `${cleanWord} isolated white background`;
+  push({ keyword: cleanWord, locale: TARGET_LOCALE[language] });
+  return queries;
 }
 
-export async function validatePhotoMatchesVocab(
-  word: string,
-  language: SupportedLanguage,
-  translation: string | undefined,
-  keyword: string,
-  photo: PexelsPhotoCandidate,
-): Promise<boolean> {
-  const meaning = translation && !isPlaceholderTranslation(word, translation)
-    ? translation
-    : '(unknown)';
-
-  const prompt = `You validate vocabulary flashcard images.
-
-Word: "${word}" (${LANG_LABEL[language]})
-Portuguese meaning: "${meaning}"
-Pexels search query used: "${keyword}"
-Pexels alt text: "${photo.alt || '(empty)'}"
-
-Should this photo be shown to a learner for this word?
-Reply ONLY "yes" or "no".
-
-Say "no" if the image is unrelated (e.g. a hand, random person, wrong object) or only loosely connected.`;
-
-  try {
-    const answer = (await callGemini(prompt, undefined, 16, 0, 'lightweight')).trim().toLowerCase();
-    return answer.startsWith('y');
-  } catch (err) {
-    console.warn('[vocabImageSearch] Gemini validation failed — using score fallback:', err);
-    return scorePhotoCandidate(photo, keyword, translation) >= 2;
-  }
-}
-
-export async function pickValidatedPhoto(
+/**
+ * Best photo by alt-text score. Ties keep Pexels' own relevance order, which
+ * is what matters for non-English queries (alt texts come back in English).
+ */
+export function pickBestPhoto(
   candidates: PexelsPhotoCandidate[],
-  word: string,
-  language: SupportedLanguage,
   keyword: string,
   translation?: string,
   excludeUrls: string[] = [],
-  acceptBestEffort = false,
-): Promise<PexelsPhotoCandidate | null> {
+): PexelsPhotoCandidate | null {
   const filtered = candidates.filter(
     (photo) => !excludeUrls.some((excluded) => urlsAreSamePhoto(excluded, photo.imageUrl)),
   );
   if (filtered.length === 0) return null;
 
-  const ranked = [...filtered].sort(
-    (a, b) => scorePhotoCandidate(b, keyword, translation) - scorePhotoCandidate(a, keyword, translation),
-  );
-
-  const topCandidates = ranked.slice(0, 3);
-  for (const photo of topCandidates) {
-    const score = scorePhotoCandidate(photo, keyword, translation);
-    if (score >= 4) return photo;
-    const ok = await validatePhotoMatchesVocab(word, language, translation, keyword, photo);
-    if (ok) return photo;
-  }
-
-  const best = ranked[0];
-  if (best && (acceptBestEffort || scorePhotoCandidate(best, keyword, translation) >= 2)) {
-    return best;
-  }
-
-  return null;
+  const scored = filtered.map((photo, index) => ({
+    photo,
+    index,
+    score: scorePhotoCandidate(photo, keyword, translation),
+  }));
+  scored.sort((a, b) => b.score - a.score || a.index - b.index);
+  return scored[0]?.photo ?? null;
 }

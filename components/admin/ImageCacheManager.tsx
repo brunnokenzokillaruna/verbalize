@@ -19,7 +19,12 @@ import type { SupportedLanguage } from '@/types';
 type ReviewFilter = 'pending' | 'approved' | 'all';
 
 function isSceneEntry(entry: ImageCacheDocument) {
-  return entry.kind === 'lesson_scene' || entry.word.startsWith('scene_');
+  return (
+    entry.kind === 'lesson_scene' ||
+    entry.kind === 'grammar_example' ||
+    entry.word.startsWith('scene_') ||
+    entry.word.startsWith('frase_')
+  );
 }
 
 function matchesQuery(entry: ImageCacheDocument, query: string) {
@@ -254,10 +259,10 @@ export function ImageCacheManager() {
   }
 
   // ── Parse word and language from cache key (e.g. "chat_fr" or "scene_fr-a1-001") ──
-  const isScene = current?.kind === 'lesson_scene' || current?.word.startsWith('scene_');
+  const isScene = current ? isSceneEntry(current) : false;
   const langSuffix = isScene ? '' : (current?.word.match(/_([a-z]{2})$/)?.[1] ?? '');
   const wordDisplay = isScene
-    ? (current?.word.replace(/^scene_/, '') ?? '')
+    ? (current?.word.replace(/^(scene|frase)_/, '') ?? '')
     : langSuffix
       ? current?.word.slice(0, -(langSuffix.length + 1))
       : current?.word;
@@ -383,7 +388,7 @@ export function ImageCacheManager() {
               className="inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium"
               style={{ backgroundColor: 'var(--color-vocab-bg)', color: 'var(--color-vocab)' }}
             >
-              Cena de lição
+              {current.word.startsWith('frase_') ? 'Exemplo de gramática' : 'Cena de lição'}
             </span>
           )}
           {langSuffix && (
