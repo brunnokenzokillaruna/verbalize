@@ -13,6 +13,7 @@ import {
   runTransaction,
   type DocumentData,
   Timestamp,
+  documentId,
 } from 'firebase/firestore';
 import { getDb, getAuthInstance } from './firebase';
 import { normalizeHookPtBr } from '@/lib/naturalPtBr';
@@ -29,6 +30,7 @@ import { calculateNextReview } from '@/lib/srs';
 import { isDueForReview, isReviewedToday, formatLocalDay } from '@/utils/vocabPageHelpers';
 import { getNextLessonId, getLessonsForLanguage, getLessonById } from '@/lib/curriculum';
 import { urlsAreSamePhoto } from '@/utils/canonicalImageKey';
+import { planVocabImageSync, vocabImageBankKey } from '@/lib/vocabImageBankSync';
 import {
   buildCurriculumSyncNotice,
   buildUserCurriculumMigrationUpdates,
@@ -397,7 +399,65 @@ export async function getVocabularyDueForReview(
   );
   const snap = await getDocs(q);
   const items = snap.docs.map((d) => ({ id: d.id, ...d.data() } as UserVocabularyDocument));
-  return dedupeVocabularyItems(items);
+  return syncVocabImagesWithBank(dedupeVocabularyItems(items), language);
+}
+
+/** Firestore "in" queries take at most 30 values. */
+const IN_QUERY_LIMIT = 30;
+
+/** Bank lookups reused across pages for a while, so each word is read once per visit. */
+const BANK_LOOKUP_TTL_MS = 10 * 60 * 1000;
+const bankLookupCache = new Map<string, { entry: ImageCacheDocument | null; at: number }>();
+
+/**
+ * Shows each saved word with the current photo from the shared image bank, so
+ * a photo the admin replaced also changes in every learner's vocabulary list
+ * and review. Saves the new photo on the learner's own item (their rules allow
+ * it); a failed read or write leaves the items as they were.
+ */
+async function syncVocabImagesWithBank(
+  items: UserVocabularyDocument[],
+  language: SupportedLanguage,
+): Promise<UserVocabularyDocument[]> {
+  if (items.length === 0) return items;
+  try {
+    const db = await getDb();
+    const now = Date.now();
+    const keys = [...new Set(items.map((item) => vocabImageBankKey(item.word, language)))];
+    const stale = keys.filter((key) => {
+      const hit = bankLookupCache.get(key);
+      return !hit || now - hit.at > BANK_LOOKUP_TTL_MS;
+    });
+    for (let i = 0; i < stale.length; i += IN_QUERY_LIMIT) {
+      const chunk = stale.slice(i, i + IN_QUERY_LIMIT);
+      const snap = await getDocs(
+        query(collection(db, 'image_cache'), where(documentId(), 'in', chunk)),
+      );
+      const found = new Map(snap.docs.map((d) => [d.id, d.data() as ImageCacheDocument]));
+      chunk.forEach((key) => bankLookupCache.set(key, { entry: found.get(key) ?? null, at: now }));
+    }
+    const bank = new Map<string, ImageCacheDocument>();
+    keys.forEach((key) => {
+      const entry = bankLookupCache.get(key)?.entry;
+      if (entry) bank.set(key, entry);
+    });
+
+    const updates = planVocabImageSync(items, bank, language);
+    if (updates.length === 0) return items;
+
+    const byId = new Map(updates.map((u) => [u.id, u.imageUrl]));
+    void Promise.all(
+      updates.map((u) => updateDoc(doc(db, 'user_vocabulary', u.id), { imageUrl: u.imageUrl })),
+    ).catch((err) => console.warn('[syncVocabImagesWithBank] Save failed:', err));
+
+    return items.map((item) => {
+      const imageUrl = byId.get(item.id);
+      return imageUrl ? { ...item, imageUrl } : item;
+    });
+  } catch (err) {
+    console.warn('[syncVocabImagesWithBank] Bank read failed:', err);
+    return items;
+  }
 }
 
 export async function addVocabularyItem(
@@ -871,7 +931,7 @@ export async function getUserVocabulary(
     });
   }
 
-  return deduped;
+  return syncVocabImagesWithBank(deduped, language);
 }
 
 /**
