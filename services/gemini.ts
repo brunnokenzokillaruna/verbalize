@@ -197,19 +197,46 @@ function shouldFallbackImmediately(err: unknown): boolean {
   return isRateLimit(err) || isServiceUnavailable(err);
 }
 
+interface GeminiUsage {
+  promptTokenCount?: number;
+  candidatesTokenCount?: number;
+  thoughtsTokenCount?: number;
+}
+
+/**
+ * One line per Gemini call (time spent in the API, not in the queue) so real
+ * lessons show where generation time goes and how much is thinking.
+ */
+function logGeminiCallTiming(
+  tier: GeminiTier,
+  model: string,
+  ms: number,
+  usage: GeminiUsage | undefined,
+): void {
+  console.info(
+    `[Gemini Timing] ${model} tier=${tier} ${ms}ms` +
+      ` in=${usage?.promptTokenCount ?? '?'}` +
+      ` out=${usage?.candidatesTokenCount ?? '?'}` +
+      ` thinking=${usage?.thoughtsTokenCount ?? 0}`,
+  );
+}
+
 async function generateWithModel(
   tier: GeminiTier,
   model: string,
   prompt: string,
   config: Record<string, unknown>,
 ): Promise<string> {
-  const response = await enqueueGeminiCall(tier, model, () =>
-    ai.models.generateContent({
+  const response = await enqueueGeminiCall(tier, model, async () => {
+    const startedAt = Date.now();
+    const result = await ai.models.generateContent({
       model,
       contents: prompt,
       config,
-    }),
-  );
+    });
+    logGeminiCallTiming(tier, model, Date.now() - startedAt, result.usageMetadata);
+    return result;
+  });
 
   const text = response.text;
   if (!text) {

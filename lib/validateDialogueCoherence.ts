@@ -66,6 +66,11 @@ export async function validateDialogueCoherence(
   dialogue: string,
 ): Promise<DialogueCoherenceResult | null> {
   const localBreaks = [...textbookSpokenBreaks(dialogue), ...unansweredQuestionBreaks(dialogue)];
+  // The local gate already fails this dialogue, so the judge cannot change the
+  // verdict. Skip it: the retry starts one Gemini call (~2–3 s) sooner.
+  if (localBreaks.length > 0) {
+    return { score: 4, pass: false, breaks: localBreaks };
+  }
   const prompt = `Evaluate this dialogue for conversational coherence AND everyday spoken language.
 
 Dialogue:
@@ -113,24 +118,18 @@ Rules for breaks:
       ? raw.breaks.filter((b): b is string => typeof b === 'string' && b.trim().length > 0)
       : [];
 
-    if (judgeScore === 0 && localBreaks.length === 0) {
+    if (judgeScore === 0) {
       console.error('[validateDialogueCoherence] Invalid judge response');
       return null;
     }
 
-    const breaks = [...judgeBreaks, ...localBreaks];
-    const score = localBreaks.length > 0 ? Math.min(judgeScore || 4, 6) : judgeScore;
-
     return {
-      score,
-      pass: score >= 7 && breaks.length === 0,
-      breaks,
+      score: judgeScore,
+      pass: judgeScore >= 7 && judgeBreaks.length === 0,
+      breaks: judgeBreaks,
     };
   } catch (err) {
     console.error('[validateDialogueCoherence] Error:', err);
-    if (localBreaks.length > 0) {
-      return { score: 4, pass: false, breaks: localBreaks };
-    }
     return null;
   }
 }

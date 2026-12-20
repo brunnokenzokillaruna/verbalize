@@ -138,21 +138,20 @@ async function runPregenerateNextLesson(
     return null;
   });
 
-  // Saving a ready hook without the 5 AI exercises marks the lesson as cached,
-  // so later visits never retry generation and practice can open visual-only.
+  // Keep the hook and bridge even when the AI exercises fall short: opening the
+  // lesson reuses them and only regenerates the exercises (applyPregenCache),
+  // instead of paying again for the dialogue and the grammar bridge.
   if (!exercises || exercises.length < PRACTICE_EXERCISE_COUNT) {
-    await abortPregeneratedLesson(uid, lesson.id).catch(() => {});
-    console.error(
-      `[pregenerateNextLesson] Exercises incomplete (${exercises?.length ?? 0}/${PRACTICE_EXERCISE_COUNT}) — cache cleared.`,
+    console.warn(
+      `[pregenerateNextLesson] Exercises incomplete (${exercises?.length ?? 0}/${PRACTICE_EXERCISE_COUNT}) — saving hook/bridge; exercises regenerate on open.`,
     );
-    return false;
   }
 
   await savePregeneratedLesson(uid, lesson.id, {
     hook,
     ...(grammarBridge ? { grammarBridge } : {}),
     ...(missionBriefing ? { missionBriefing } : {}),
-    exercises,
+    ...(exercises?.length ? { exercises } : {}),
   });
   return true;
 }
