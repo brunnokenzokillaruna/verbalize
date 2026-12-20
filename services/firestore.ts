@@ -14,6 +14,7 @@ import {
   type DocumentData,
   Timestamp,
   documentId,
+  deleteField,
 } from 'firebase/firestore';
 import { getDb, getAuthInstance } from './firebase';
 import { normalizeHookPtBr } from '@/lib/naturalPtBr';
@@ -442,17 +443,47 @@ async function syncVocabImagesWithBank(
       if (entry) bank.set(key, entry);
     });
 
-    const updates = planVocabImageSync(items, bank, language);
-    if (updates.length === 0) return items;
+    const { itemUpdates, bankSeeds } = planVocabImageSync(items, bank, language);
 
-    const byId = new Map(updates.map((u) => [u.id, u.imageUrl]));
+    if (bankSeeds.length > 0) {
+      void Promise.all(
+        bankSeeds.map((seed) => {
+          const entry: Partial<ImageCacheDocument> = {
+            word: seed.key,
+            language,
+            imageUrl: seed.imageUrl,
+            photographer: '',
+            approved: true,
+            reviewed: false,
+            kind: 'vocab',
+            ...(seed.translation ? { translation: seed.translation } : {}),
+          };
+          bankLookupCache.set(seed.key, { entry: entry as ImageCacheDocument, at: now });
+          return setDoc(
+            doc(db, 'image_cache', seed.key),
+            { ...entry, createdAt: serverTimestamp() },
+            { merge: true },
+          );
+        }),
+      ).catch((err) => console.warn('[syncVocabImagesWithBank] Bank seed failed:', err));
+    }
+
+    if (itemUpdates.length === 0) return items;
+
+    const byId = new Map(itemUpdates.map((u) => [u.id, u.imageUrl]));
     void Promise.all(
-      updates.map((u) => updateDoc(doc(db, 'user_vocabulary', u.id), { imageUrl: u.imageUrl })),
+      itemUpdates.map((u) =>
+        updateDoc(doc(db, 'user_vocabulary', u.id), { imageUrl: u.imageUrl ?? deleteField() }),
+      ),
     ).catch((err) => console.warn('[syncVocabImagesWithBank] Save failed:', err));
 
     return items.map((item) => {
+      if (!byId.has(item.id)) return item;
       const imageUrl = byId.get(item.id);
-      return imageUrl ? { ...item, imageUrl } : item;
+      if (imageUrl) return { ...item, imageUrl };
+      const { imageUrl: _removed, ...rest } = item;
+      void _removed;
+      return rest as UserVocabularyDocument;
     });
   } catch (err) {
     console.warn('[syncVocabImagesWithBank] Bank read failed:', err);
@@ -1164,11 +1195,11 @@ export async function updateImageCache(
     rejected.add(previous.imageUrl);
   }
   const rejectedImageUrls = [...rejected].filter((url) => !urlsAreSamePhoto(url, imageUrl));
-  await updateDoc(ref, { imageUrl, photographer, approved: true, rejectedImageUrls });
+  await updateDoc(ref, { imageUrl, photographer, approved: true, reviewed: true, rejectedImageUrls });
 }
 
 export async function approveImageCache(word: string): Promise<void> {
-  await updateDoc(doc(await getDb(), 'image_cache', word), { approved: true });
+  await updateDoc(doc(await getDb(), 'image_cache', word), { approved: true, reviewed: true });
 }
 
 /** Marks the current photo as a bad match and keeps it out of future searches. */
@@ -1179,7 +1210,7 @@ export async function rejectImageCache(word: string, imageUrl: string): Promise<
   const rejectedImageUrls = previous.some((url) => urlsAreSamePhoto(url, imageUrl))
     ? previous
     : [...previous, imageUrl];
-  await updateDoc(ref, { approved: false, rejectedImageUrls });
+  await updateDoc(ref, { approved: false, reviewed: false, rejectedImageUrls });
 }
 
 export async function updateImageCacheTranslation(word: string, translation: string): Promise<void> {

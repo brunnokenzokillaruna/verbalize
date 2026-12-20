@@ -22,21 +22,33 @@ const OLD = 'https://images.pexels.com/photos/1/old.jpeg';
 
 check('key matches getVocabImage', vocabImageBankKey('café', 'fr'), 'café_fr');
 
+const REJ = 'https://images.pexels.com/photos/9/bad.jpeg';
 const bank = new Map<string, ImageCacheDocument>([
   [vocabImageBankKey('chat', 'fr'), bankEntry(NEW)],
   [vocabImageBankKey('pain', 'fr'), bankEntry(OLD + '?w=300')],
-  [vocabImageBankKey('lait', 'fr'), bankEntry(NEW, { approved: false })],
   [vocabImageBankKey('eau', 'fr'), bankEntry(NEW)],
+  // Admin rejected REJ and has not chosen another photo yet.
+  [vocabImageBankKey('pomme', 'fr'), bankEntry(REJ, { approved: false, rejectedImageUrls: [REJ] })],
 ]);
-check(
-  'replaced photo, same photo other size, pending bank photo, missing photo',
-  planVocabImageSync(
-    [item('a', 'chat', OLD), item('b', 'pain', OLD), item('c', 'lait', OLD), item('d', 'eau'), item('e', 'riz', OLD)],
-    bank,
-    'fr',
-  ),
-  [{ id: 'a', imageUrl: NEW }, { id: 'd', imageUrl: NEW }],
+const plan = planVocabImageSync(
+  [
+    item('a', 'chat', OLD), // bank photo differs → bank wins
+    item('b', 'pain', OLD), // same photo, other size → nothing
+    item('d', 'eau'), // no photo → bank photo
+    item('e', 'pomme', REJ), // rejected photo → taken off
+    item('f', 'pomme', OLD), // another learner's photo while admin decides → kept
+    item('g', 'riz', OLD), // bank has nothing → learner photo seeds the bank
+    item('h', 'riz', NEW), // second learner, same word → bank seeded only once
+  ],
+  bank,
+  'fr',
 );
+check('item updates', plan.itemUpdates, [
+  { id: 'a', imageUrl: NEW },
+  { id: 'd', imageUrl: NEW },
+  { id: 'e', imageUrl: null },
+]);
+check('bank seeds', plan.bankSeeds, [{ key: 'riz_fr', imageUrl: OLD }]);
 
 if (failed) {
   console.error(`${failed} failed`);

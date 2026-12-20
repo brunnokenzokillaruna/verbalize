@@ -103,7 +103,9 @@ export interface ImageCacheDocument {
   imageUrl: string;
   photographer: string;
   createdAt: Timestamp;
-  approved?: boolean;    // true = validated for learners
+  approved?: boolean;    // true = shown to learners (picked automatically or by the admin)
+  /** true = the admin looked at this photo and kept or chose it. */
+  reviewed?: boolean;
   /** Photos an admin rejected. Later searches must not put these back. */
   rejectedImageUrls?: string[];
   translation?: string;  // pt-BR meaning used for image search
