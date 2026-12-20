@@ -277,8 +277,9 @@ export async function synthesizeSpeechWithVoice(
 /**
  * Synthesizes each dialogue line with Chirp 3: HD voices matched to speaker
  * gender (Sophie → female, Lucas → male), always one female and one male
- * voice. French dialogues use one accent for both speakers, picked at
- * random: France (fr-FR) or Québec (fr-CA). `avoidVoices` lists voices used
+ * voice. French dialogues use one accent for both speakers: the one the
+ * dialogue was written for (hook.dialogueLocale), else France (fr-FR) or
+ * Québec (fr-CA) at random. `avoidVoices` lists voices used
  * in the previous lessons, so they don't come back right away.
  * Returns base64 MP3 strings in line order.
  */
@@ -286,6 +287,7 @@ async function synthesizeDialogueResult(
   lines: string[],
   language: SupportedLanguage,
   avoidVoices: readonly string[] = [],
+  preferredLocale?: string,
 ): Promise<GoogleDialogueResult> {
   const apiKey = process.env.GOOGLE_TTS_API_KEY;
   if (!apiKey) return { chunks: [], speakerVoices: [] };
@@ -293,7 +295,9 @@ async function synthesizeDialogueResult(
   const nonEmpty = lines.filter((l) => l.trim().length > 0);
   const speakers = listSpeakersInOrder(nonEmpty);
   const genders = resolveSpeakerGenders(nonEmpty);
-  const locale = pickRandom([...GOOGLE_DIALOGUE_LOCALES[language]]);
+  // The dialogue was written for one place (Paris or Montréal): use that accent.
+  const locales = [...GOOGLE_DIALOGUE_LOCALES[language]];
+  const locale = preferredLocale && locales.includes(preferredLocale) ? preferredLocale : pickRandom(locales);
   const voiceBySpeaker = assignDialogueVoices(
     genders,
     GOOGLE_DIALOGUE_VOICES[language],
@@ -350,6 +354,7 @@ export async function synthesizeDialogueWithVoices(
   lines: string[],
   language: SupportedLanguage,
   avoidVoices: string[] = [],
+  preferredLocale?: string,
 ): Promise<GoogleDialogueResult> {
-  return synthesizeDialogueResult(lines, language, avoidVoices);
+  return synthesizeDialogueResult(lines, language, avoidVoices, preferredLocale);
 }

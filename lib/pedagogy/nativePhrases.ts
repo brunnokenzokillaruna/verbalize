@@ -1,4 +1,5 @@
 import type { HookResult, LessonTag, ProficiencyLevel, SupportedLanguage } from '@/types';
+import { phraseRegionFits, type DialogueLocale } from '@/lib/hookGeneration/dialogueRealism';
 
 /**
  * Spoken French “sound native” phrases — piggybacked into Hook / Practice / SRS chunks.
@@ -328,6 +329,8 @@ export function pickNativePhrasesForLesson(params: {
   limit?: number;
   /** Optional extra salt (e.g. 'hook' vs 'practice') for distinct draws. */
   salt?: string;
+  /** Scene locale: keeps France-only phrases out of a Québec scene and vice versa. */
+  locale?: DialogueLocale;
 }): NativePhrase[] {
   if (params.language !== 'fr' || !CONVERSATIONAL_TAGS.has(params.tag)) return [];
 
@@ -339,7 +342,9 @@ export function pickNativePhrasesForLesson(params: {
   );
   const seed = lessonSeed(params);
   const pool = seededShuffle(
-    NATIVE_FRENCH_PHRASES.filter((p) => levelAllowed(p, params.level)),
+    NATIVE_FRENCH_PHRASES.filter(
+      (p) => levelAllowed(p, params.level) && phraseRegionFits(p.region, params.locale),
+    ),
     seed,
   );
 
@@ -367,6 +372,7 @@ export function pickNativePhrasesForLesson(params: {
   }
 
   // Guarantee at least one Québec everyday line from A2+ when the pool has one
+  // (a France scene has none in its pool, so this only fires for Québec or no locale).
   if (LEVEL_RANK[params.level] >= LEVEL_RANK.A2) {
     const qcHit = pool.find((p) => p.region === 'qc' && !seen.has(normalizePhraseKey(p.phrase)));
     take(qcHit);
@@ -418,6 +424,7 @@ export function buildNativePhraseHookGuidance(params: {
   theme?: string;
   grammarFocus?: string;
   uiTitle?: string;
+  locale?: DialogueLocale;
 }): string {
   const picks = pickNativePhrasesForLesson({ ...params, limit: 8, salt: 'hook' });
   if (picks.length === 0) return '';
@@ -428,10 +435,11 @@ export function buildNativePhraseHookGuidance(params: {
 ⚠️ FRASES NATIVAS FR + QC (fala real — variedade) ⚠️
 Sugestões para ESTA lição (já rotacionadas — não copie sempre as mesmas):
 ${lines}
-- Use 1–2 no diálogo quando couber. Pode escolher EQUIVALENTES falados igualmente naturais (FR ou QC).
+- Use 1–2 no diálogo SÓ onde a pessoa diria isso de verdade. Pode escolher EQUIVALENTES falados igualmente naturais${params.locale === 'fr-CA' ? ' do Quebec' : params.locale === 'fr-FR' ? ' da França' : ' (FR ou QC)'}.
+- Uma reação NUNCA substitui a resposta de uma pergunta.
 - PROIBIDO repetir sempre "Carrément !" / "Ça marche !" / "Ah bon ?" se outra reação encaixa melhor na cena.
 - Pelo menos 1 turno = SÓ reação curta (1–4 palavras).
-- Marcadas QC = québécois do dia a dia: pode usar 1 se a cena permitir; o resto do diálogo continua em francês natural (não force joual em todas as falas).
+${params.locale === 'fr-FR' ? '' : '- Marcadas QC = québécois do dia a dia: pode usar 1 se a cena permitir; o resto do diálogo continua em francês natural (não force joual em todas as falas).'}
 - Inclua as frases usadas em newChunks (entryType "expression") com PT-BR natural.
 - NÃO abra com ritual vazio "Ça va ?" a menos que o grammarFocus seja saudação.
 `;
