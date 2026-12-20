@@ -1,6 +1,6 @@
 'use client';
 
-import { X, Volume2, VolumeX, Check } from 'lucide-react';
+import { X, Volume2, VolumeX, Check, MessageCircleQuestion } from 'lucide-react';
 import type { LessonStage, LessonTag } from '@/types';
 
 type StageDef = { key: LessonStage; label: string };
@@ -62,6 +62,8 @@ interface LessonProgressHeaderProps {
   onComplete?: () => void;
   isMuted?: boolean;
   onToggleMute?: () => void;
+  /** Opens the lesson tutor chat ("Tirar dúvida"). */
+  onAskTutor?: () => void;
 }
 
 const ICON_BUTTON =
@@ -79,6 +81,7 @@ export function LessonProgressHeader({
   onExit,
   isMuted = false,
   onToggleMute,
+  onAskTutor,
 }: LessonProgressHeaderProps) {
   const stages = getLessonStages(tag);
   const found = stages.findIndex((s) => s.key === currentStage);
@@ -107,6 +110,19 @@ export function LessonProgressHeader({
               {stageDetail ?? `Etapa ${currentIndex + 1} de ${stages.length}`}
             </p>
           </div>
+
+          {onAskTutor && (
+            <button
+              type="button"
+              onClick={onAskTutor}
+              className="flex h-10 shrink-0 items-center gap-1.5 rounded-full border border-primary/40 bg-primary-light px-3 text-[14px] font-bold text-primary transition-colors hover:bg-primary hover:text-white active:translate-y-px focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
+              aria-label="Tirar dúvida"
+              title="Tirar dúvida"
+            >
+              <MessageCircleQuestion size={19} />
+              <span className="hidden min-[360px]:inline">Dúvida</span>
+            </button>
+          )}
 
           {onToggleMute ? (
             <button

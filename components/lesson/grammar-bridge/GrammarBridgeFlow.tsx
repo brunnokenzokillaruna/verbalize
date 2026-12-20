@@ -2,7 +2,8 @@
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { ChevronLeft, ChevronRight, Loader2 } from 'lucide-react';
-import { buildGrammarSteps } from '@/lib/grammarBridgeSteps';
+import { buildGrammarSteps, GRAMMAR_PHASE_LABELS } from '@/lib/grammarBridgeSteps';
+import { useLessonTutorStore } from '@/store/lessonTutorStore';
 import { GrammarStepProgress } from './GrammarStepProgress';
 import { GrammarStepRenderer } from './GrammarStepRenderer';
 import { useGrammarSwipe } from './useGrammarSwipe';
@@ -97,6 +98,20 @@ export function GrammarBridgeFlow({
   useEffect(() => {
     setQuizAnswered(false);
   }, [currentIndex]);
+
+  // Tell the lesson tutor which card is on screen, so "what is this?" has an answer.
+  const setTutorScreen = useLessonTutorStore((s) => s.setScreen);
+  useEffect(() => {
+    if (previewMode || !currentStep) return;
+    setTutorScreen({
+      label: `${tag === 'CULT' ? 'Cultura' : 'Gramática'} · ${GRAMMAR_PHASE_LABELS[currentStep.phase]} · ${currentStep.label} (cartão ${currentIndex + 1} de ${steps.length})`,
+      data: currentStep.data,
+    });
+  }, [previewMode, currentStep, currentIndex, steps.length, tag, setTutorScreen]);
+  useEffect(() => {
+    if (previewMode) return;
+    return () => setTutorScreen(null);
+  }, [previewMode, setTutorScreen]);
 
   useEffect(() => {
     if (!readyForPractice || previewMode) return;

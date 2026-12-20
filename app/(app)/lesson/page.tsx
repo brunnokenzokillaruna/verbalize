@@ -16,6 +16,11 @@ import { LessonPhaseContent } from '@/components/lesson/LessonPhaseContent';
 import { LessonContinueButton } from '@/components/lesson/LessonContinueButton';
 import { LessonCompleteViews } from '@/components/lesson/LessonCompleteViews';
 import { PassportDesk } from '@/components/ui/PassportDesk';
+import { LessonTutorChat } from '@/components/lesson/LessonTutorChat';
+import { useLessonTutorStore } from '@/store/lessonTutorStore';
+import { buildLessonTutorContext, type TutorScreen } from '@/lib/lessonTutor/context';
+import { getLessonStages } from '@/components/lesson/LessonProgressHeader';
+import { getExerciseTypeMeta } from '@/lib/exerciseTypeMeta';
 
 import { useLessonAudio } from './hooks/useLessonAudio';
 import { useLessonFlow } from './hooks/useLessonFlow';
@@ -159,6 +164,38 @@ export default function LessonPage() {
 
   const phase = store.phase;
 
+  // ── Lesson tutor ("Tirar dúvida") ───────────────────────────────────────────
+  const [tutorOpen, setTutorOpen] = useState(false);
+  const openTutor = useCallback(() => setTutorOpen(true), []);
+  const closeTutor = useCallback(() => setTutorOpen(false), []);
+  const grammarTutorScreen = useLessonTutorStore((s) => s.screen);
+  const tutorContextRef = useRef('');
+  tutorContextRef.current = (() => {
+    const lesson = store.lesson;
+    if (!lesson) return '';
+    const stageKey = phaseToStage(phase);
+    const stageLabel = getLessonStages(lesson.tag).find((s) => s.key === stageKey)?.label
+      ?? (phase === 'review' ? 'Revisão dos erros' : undefined);
+    let screen: TutorScreen | null = null;
+    const exercise = phase === 'review' ? currentReviewExercise : phase === 'practice' || phase === 'production' ? currentExercise : null;
+    if (exercise) {
+      const status = exerciseAnswer === null ? 'o aluno ainda não respondeu' : exerciseAnswer ? 'o aluno acertou' : 'o aluno errou';
+      screen = { label: `Exercício: ${getExerciseTypeMeta(exercise.type).title} (${status})`, data: exercise.data };
+    } else if (phase === 'grammar') {
+      screen = grammarTutorScreen;
+    } else if (phase === 'vocabulary') {
+      screen = { label: 'Apresentação das palavras novas da lição' };
+    } else if (phase === 'hook') {
+      screen = { label: 'Diálogo da lição (ouvir e ler)' };
+    } else if (phase === 'phonetics') {
+      screen = { label: 'Dica de pronúncia', data: store.hook?.phoneticsTip };
+    } else if (phase === 'mission' || phase === 'role-play') {
+      screen = { label: phase === 'mission' ? 'Briefing da missão' : 'Conversa da missão', data: store.missionBriefing };
+    }
+    return buildLessonTutorContext({ lesson, hook: store.hook, stageLabel, screen });
+  })();
+  const getTutorContext = useCallback(() => tutorContextRef.current, []);
+
   const handleAdvance = useCallback(() => {
     switch (phase) {
       case 'vocabulary':
@@ -269,6 +306,7 @@ export default function LessonPage() {
         onExit={exitLesson}
         isMuted={isMuted}
         onToggleMute={toggleMute}
+        onAskTutor={openTutor}
       />
 
       <main
@@ -333,6 +371,16 @@ export default function LessonPage() {
                 ? handleContinue
                 : handleContinue
           }
+        />
+      )}
+
+      {store.lesson && (
+        <LessonTutorChat
+          open={tutorOpen}
+          onClose={closeTutor}
+          language={store.lesson.language}
+          lessonKey={store.lesson.id}
+          getContext={getTutorContext}
         />
       )}
 
