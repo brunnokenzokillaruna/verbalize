@@ -997,7 +997,15 @@ const PASSPORT_CSS = `
 .pp-meter span { height: 5px; border-radius: 9999px; background: var(--pp-line); }
 .pp-meter span.is-done { background: var(--pp-cover); }
 .dark .pp-meter span.is-done { background: var(--pp-gold); }
-.pp-meter span.is-current { background: repeating-linear-gradient(90deg, var(--color-gold) 0 6px, transparent 6px 9px); }
+.pp-meter span.is-current {
+  background: var(--color-gold);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-gold) 22%, transparent);
+}
+/* Dark mode: done segments are already gold, so the next one uses the light gold to stay distinct. */
+.dark .pp-meter span.is-current {
+  background: var(--color-gold-light);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-gold-light) 25%, transparent);
+}
 .pp-grid {
   margin-top: 0.85rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.35rem 0.5rem;
 }
