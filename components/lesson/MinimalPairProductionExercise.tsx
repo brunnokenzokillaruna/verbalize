@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useRef, useEffect } from 'react';
-import { Mic, Square, Loader2, CheckCircle, XCircle, SkipForward, RefreshCw, Send } from 'lucide-react';
+import { Mic, Square, Loader2, CheckCircle, XCircle, RefreshCw, Send } from 'lucide-react';
 import { AudioPlayerButton } from './AudioPlayerButton';
 import { useVoiceRecorder } from '@/hooks/useVoiceRecorder';
 import { transcribeSpeech } from '@/app/actions/transcribeSpeech';
@@ -217,7 +217,20 @@ export function MinimalPairProductionExercise({
           </button>
         )}
 
-        {phase === 'idle' && hasSpeechAPI && !recordError && (
+        {/* Only after a recording: redo it if it did not come out well */}
+        {phase === 'review' && (
+          <button
+            type="button"
+            onClick={startRecording}
+            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold border border-[var(--color-border)] bg-[var(--color-surface-raised)] text-[var(--color-text-primary)] transition-all duration-200 hover:border-[var(--color-primary)]/40 active:scale-95"
+          >
+            <RefreshCw size={15} />
+            <span>Refazer gravação</span>
+          </button>
+        )}
+
+        {/* Crossed-out mic = "não posso falar agora": replaces the old "Pular" */}
+        {(phase === 'idle' || phase === 'review') && hasSpeechAPI && !recordError && (
           <CantSpeakNowButton onSkip={() => submit(true, true)} />
         )}
 
@@ -296,24 +309,6 @@ export function MinimalPairProductionExercise({
               <Send size={16} />
               Enviar resposta
             </button>
-            <div className="grid grid-cols-2 gap-2.5">
-              <button
-                type="button"
-                onClick={startRecording}
-                className="flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-xs font-bold uppercase tracking-widest border border-[var(--color-border)]"
-              >
-                <RefreshCw size={14} />
-                Refazer
-              </button>
-              <button
-                type="button"
-                onClick={() => submit(true, true)}
-                className="flex items-center justify-center gap-1.5 rounded-xl px-4 py-3 text-xs font-bold uppercase tracking-widest border border-[var(--color-border)]"
-              >
-                Pular
-                <SkipForward size={14} />
-              </button>
-            </div>
           </div>
         </div>
       )}
