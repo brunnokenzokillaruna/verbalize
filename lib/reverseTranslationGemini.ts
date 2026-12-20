@@ -1,6 +1,8 @@
 import { callGeminiJSON } from '@/services/gemini';
 import {
   buildTranslationCorrections,
+  buildTranslationSuggestions,
+  isSuggestion,
   type RawModelCorrection,
   type TranslationCorrection,
 } from '@/lib/reverseTranslationCorrections';
@@ -27,7 +29,7 @@ Return ONLY valid JSON:
 {
   "verdict": "exact" | "acceptable" | "soft" | "wrong",
   "feedback": "1-2 short sentences in Brazilian Portuguese",
-  "corrections": [{ "learner": "exact text the learner wrote", "correct": "what it should be", "why": "≤14 words in PT-BR" }],
+  "corrections": [{ "learner": "exact text the learner wrote", "correct": "what it should be", "why": "≤14 words in PT-BR", "kind": "error" | "suggestion" }],
   "correctedSentence": "optional — the LEARNER's sentence with fixes applied"
 }
 
@@ -37,7 +39,13 @@ Verdict rules:
 - soft: meaning is preserved but there are form issues (accents, apostrophes/elision, articles de/du/des, minor spelling, minor word order). Count as SUCCESS.
 - wrong: meaning changed, key word wrong, wrong tense that changes meaning, incomplete, wrong language, or unrelated. Count as FAIL.
 
+Correct but not ideal is NOT an error (critical):
+- If a word or phrase the learner chose is grammatical, exists, and conveys the Portuguese meaning, it is CORRECT — even if another option is more natural, more idiomatic or closer to the reference. Example: "souligner mes compétences" for "destacar minhas competências" is correct; "mettre en avant" / "insister sur" are only alternatives.
+- Report such alternatives as corrections with "kind": "suggestion". Do NOT apply them in correctedSentence, and they NEVER lower the verdict: an answer whose only remarks are suggestions is "acceptable".
+- Use "kind": "error" only for real mistakes (wrong word or meaning, grammar, spelling, accents, agreement, missing/extra words).
+
 corrections rules (apply to BOTH soft and wrong — critical):
+- Apply to acceptable too, but there ONLY "suggestion" entries are allowed (and they are optional).
 - One entry for EVERY difference between the learner's sentence and correctedSentence that a learner should understand. Do not stop at the first or the most interesting one.
 - Order by severity: the difference that breaks the meaning comes first.
 - "learner" MUST be copied verbatim from the learner's answer, as one contiguous stretch, so it can be located in their text. For something they omitted entirely, use an empty string.
@@ -89,14 +97,13 @@ Grade the learner answer.`;
       return null;
     }
 
-    const verdict = normalizeVerdict(raw.verdict);
+    let verdict = normalizeVerdict(raw.verdict);
     if (!verdict) return null;
 
-    const accepted = verdict === 'exact' || verdict === 'acceptable' || verdict === 'soft';
     const feedback = raw.feedback.trim();
-    const correctedSentence = raw.correctedSentence?.trim() || undefined;
+    let correctedSentence = raw.correctedSentence?.trim() || undefined;
 
-    const corrections =
+    let corrections =
       verdict === 'soft' || verdict === 'wrong'
         ? buildTranslationCorrections({
             learnerAnswer: params.userAnswer,
@@ -104,7 +111,26 @@ Grade the learner answer.`;
             feedback,
             modelCorrections: raw.corrections,
           })
-        : [];
+        : buildTranslationSuggestions({
+            learnerAnswer: params.userAnswer,
+            modelCorrections: raw.corrections,
+          });
+
+    // Every remark is only "there is a more natural way": the answer is correct.
+    if (
+      (verdict === 'soft' || verdict === 'wrong') &&
+      corrections.length > 0 &&
+      corrections.every(isSuggestion)
+    ) {
+      verdict = 'acceptable';
+    }
+    if (verdict === 'acceptable' || verdict === 'exact') {
+      // Nothing to fix in the learner's sentence; keep it as they wrote it.
+      corrections = corrections.filter(isSuggestion);
+      correctedSentence = undefined;
+    }
+
+    const accepted = verdict === 'exact' || verdict === 'acceptable' || verdict === 'soft';
 
     return {
       accepted,

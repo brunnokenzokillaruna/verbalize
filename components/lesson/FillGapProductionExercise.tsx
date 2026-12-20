@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
-import { Lightbulb, XCircle, PenLine } from 'lucide-react';
+import { Lightbulb, XCircle, PenLine, Languages } from 'lucide-react';
 import type { FillGapProductionData } from '@/types';
 import { isAccentOnlyDiff } from '@/utils/accent';
 import { validateReverseTranslationLocal } from '@/lib/reverseTranslationValidate';
@@ -53,6 +53,7 @@ export function FillGapProductionExercise({
     [data, language],
   );
   const blankWord = sanitized.blankWord;
+  const hint = data.hint?.trim();
   const variants = sanitized.acceptable_variants ?? [];
   const frenchAccents = ['é', 'à', 'è', 'ù', 'ç', 'œ', 'ê', 'â', 'ô', 'î', 'ë', 'ï'];
 
@@ -150,6 +151,24 @@ export function FillGapProductionExercise({
           </span>
           {parts[1] ?? ''}
         </p>
+
+        {/* Cue: without it the learner cannot know which word the blank expects. */}
+        <div className="mt-3.5 flex flex-col gap-2 border-t border-dashed border-[var(--color-border)] pt-3">
+          <p className="flex items-start gap-2 text-sm italic text-[var(--color-text-secondary)]">
+            <Languages size={14} className="mt-0.5 shrink-0 text-[var(--color-vocab)]" aria-hidden />
+            <span>{sanitized.translation}</span>
+          </p>
+          {hint && (
+            <p className="flex flex-wrap items-center gap-2 text-sm">
+              <span className="text-[10px] font-black uppercase tracking-wider text-[var(--color-text-muted)]">
+                Palavra que falta:
+              </span>
+              <span className="rounded-lg bg-[color-mix(in_srgb,var(--color-vocab)_12%,transparent)] px-2 py-0.5 font-semibold text-[var(--color-text-primary)]">
+                {hint}
+              </span>
+            </p>
+          )}
+        </div>
       </div>
 
       {!isAnswered && (
@@ -190,12 +209,6 @@ export function FillGapProductionExercise({
         </>
       )}
 
-      {isAnswered && (
-        <p className="text-sm text-[var(--color-text-secondary)] italic border-l-4 border-[var(--color-vocab)] pl-3">
-          {sanitized.translation}
-        </p>
-      )}
-
       {isAnswered && answerStatus === 'wrong' && (
         <div className="p-4.5 rounded-xl bg-[var(--color-error-bg)]/30 border border-[var(--color-error)]/20">
           <div className="flex items-center gap-2 mb-1.5">
@@ -205,12 +218,14 @@ export function FillGapProductionExercise({
             </span>
           </div>
           <p className="text-base font-semibold italic">{blankWord}</p>
-          <div className="flex items-center gap-2 mt-3">
-            <Lightbulb size={14} className="text-warning" />
-            <p className="text-sm text-[var(--color-text-secondary)]">
-              Neste exercício você escreve a palavra — não escolhe entre opções.
-            </p>
-          </div>
+          {hint && (
+            <div className="flex items-center gap-2 mt-3">
+              <Lightbulb size={14} className="text-warning" />
+              <p className="text-sm text-[var(--color-text-secondary)]">
+                «{hint}» em {language === 'en' ? 'inglês' : 'francês'} é <span className="font-semibold">{blankWord}</span>.
+              </p>
+            </div>
+          )}
         </div>
       )}
     </div>

@@ -1,5 +1,8 @@
 import { diffCorrectionSegments } from '../lib/reverseTranslationDiff';
-import { buildTranslationCorrections } from '../lib/reverseTranslationCorrections';
+import {
+  buildTranslationCorrections,
+  buildTranslationSuggestions,
+} from '../lib/reverseTranslationCorrections';
 
 let failures = 0;
 
@@ -88,6 +91,38 @@ check(
   'acento é diferença, pontuação não',
   diffCorrectionSegments('Je suis fatigue', 'Je suis fatigué.').segments,
   [{ learner: 'fatigue', correct: 'fatigué' }],
+);
+
+// "souligner" is correct; "insister sur" is only a more natural option.
+const reported = "J'aimerais souligner mes competances d'apres le debout de l'entretien";
+const mixed = buildTranslationCorrections({
+  learnerAnswer: reported,
+  correctedSentence: "J'aimerais souligner mes compétences dès le début de l'entretien",
+  feedback: '',
+  modelCorrections: [
+    { learner: 'souligner', correct: 'insister sur', why: 'mais natural', kind: 'suggestion' },
+    { learner: 'competances', correct: 'compétences', why: 'acentos', kind: 'error' },
+    { learner: "d'apres", correct: 'dès', why: 'sentido', kind: 'error' },
+    { learner: 'debout', correct: 'début', why: 'sentido' },
+  ],
+});
+check(
+  'sugestão fica marcada e vai para o fim',
+  mixed.map((c) => `${c.learner}:${c.kind ?? 'error'}`),
+  ['competances:error', "d'apres:error", 'debout:error', 'souligner:suggestion'],
+);
+
+check(
+  'resposta correta guarda só sugestões',
+  buildTranslationSuggestions({
+    learnerAnswer: "J'aimerais souligner mes compétences dès le début de l'entretien",
+    modelCorrections: [
+      { learner: 'souligner', correct: 'mettre en avant', kind: 'suggestion' },
+      { learner: 'mes', correct: 'les', kind: 'error' },
+      { learner: '', correct: 'vraiment', kind: 'suggestion' },
+    ],
+  }).map((c) => c.correct),
+  ['mettre en avant'],
 );
 
 console.log(failures === 0 ? 'OK — todos os casos passaram' : `${failures} falha(s)`);

@@ -3,6 +3,8 @@ import { ChevronDown, Loader2, RefreshCw, Lightbulb, XCircle } from 'lucide-reac
 import type { ParaphraseData, ProficiencyLevel } from '@/types';
 import { isAccentOnlyDiff } from '@/utils/accent';
 import { validateReverseTranslation } from '@/app/actions/validateAnswer';
+import { TranslationSuggestionBox } from './TranslationCorrectionList';
+import type { TranslationCorrection } from '@/lib/reverseTranslationCorrections';
 import { formatTranslationCorrectionHint, answersDifferOnlyByForm } from '@/lib/elaborationHints';
 import { incrementProductionStats } from '@/services/firestore';
 import { useAuthStore } from '@/store/authStore';
@@ -55,6 +57,7 @@ export function ParaphraseExercise({
   const [answerStatus, setAnswerStatus] = useState<AnswerStatus>('idle');
   const [aiNote, setAiNote] = useState<string | undefined>();
   const [correctedSentence, setCorrectedSentence] = useState<string | undefined>();
+  const [corrections, setCorrections] = useState<TranslationCorrection[]>([]);
   const textareaRef = useRef<HTMLTextAreaElement>(null);
 
   const frenchAccents = ['é', 'à', 'è', 'ù', 'ç', 'œ', 'ê', 'â', 'ô', 'î', 'ë', 'ï'];
@@ -118,6 +121,7 @@ export function ParaphraseExercise({
       setLastProductionPolishHint(polish);
       setAiNote(result.note);
       setCorrectedSentence(result.correctedSentence);
+      setCorrections(result.corrections ?? []);
       setAnswerStatus(isSoft ? 'soft' : 'correct');
       reportProduction(true);
     } else {
@@ -223,6 +227,10 @@ export function ParaphraseExercise({
             {data.target_paraphrase}
           </p>
         </div>
+      )}
+
+      {isAnswered && answerStatus === 'correct' && (
+        <TranslationSuggestionBox corrections={corrections} />
       )}
 
       {isAnswered && answerStatus === 'soft' && (
