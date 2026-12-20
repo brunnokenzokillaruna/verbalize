@@ -23,6 +23,26 @@ export function isSuggestion(correction: Pick<TranslationCorrection, 'kind'>): b
   return correction.kind === 'suggestion';
 }
 
+const PUNCTUATION_RE = /[.,!?;:…«»"“”()\[\]—–\s]/g;
+
+/**
+ * True when the two sides differ only by punctuation (comma, period, question
+ * mark…). Apostrophes and hyphens are kept: elision and "est-ce" are spelling.
+ */
+export function isPunctuationOnly(learner: string, correct: string): boolean {
+  const a = learner.toLowerCase().replace(PUNCTUATION_RE, '');
+  const b = correct.toLowerCase().replace(PUNCTUATION_RE, '');
+  return a === b && learner.trim() !== correct.trim();
+}
+
+/** Missing or wrong punctuation is a recommendation (yellow), never an error. */
+function markPunctuation<T extends TranslationCorrection>(correction: T): T {
+  if (!isSuggestion(correction) && isPunctuationOnly(correction.learner, correction.correct)) {
+    return { ...correction, kind: 'suggestion' };
+  }
+  return correction;
+}
+
 function normalizeKind(value: unknown): 'suggestion' | undefined {
   if (typeof value !== 'string') return undefined;
   const v = value.trim().toLowerCase();
@@ -60,12 +80,14 @@ function sanitizeModelCorrections(
       };
       const kind = normalizeKind(entry.kind);
       if (kind) correction.kind = kind;
-      return correction;
+      return markPunctuation(correction);
     })
     .filter((entry) => {
       if (!entry.correct && !entry.learner) return false;
       // A suggestion always replaces something the learner actually wrote.
-      if (!entry.learner) return !isSuggestion(entry); // omission — nothing to locate
+      // Omission — nothing to locate. A suggestion normally replaces something
+      // the learner wrote; a missing punctuation mark is the exception.
+      if (!entry.learner) return !isSuggestion(entry) || isPunctuationOnly('', entry.correct);
       return answer.includes(normalizeForMatch(entry.learner));
     });
 }
@@ -114,9 +136,9 @@ export function buildTranslationCorrections(params: {
   );
 
   const segments = fixableCorrectionSegments(params.learnerAnswer, params.correctedSentence);
-  const missing = segments.filter(
-    (segment) => !isCovered(segment, modelCorrections, params.feedback),
-  );
+  const missing = segments
+    .filter((segment) => !isCovered(segment, modelCorrections, params.feedback))
+    .map((segment) => markPunctuation<TranslationCorrection>(segment));
 
   if (missing.length > 0) {
     console.warn(
@@ -127,9 +149,10 @@ export function buildTranslationCorrections(params: {
   }
 
   // Real errors first (model reasoning, then diff gaps), suggestions last.
-  const errors = modelCorrections.filter((c) => !isSuggestion(c));
-  const suggestions = modelCorrections.filter(isSuggestion);
-  return [...errors, ...missing, ...suggestions].slice(0, MAX_CORRECTIONS);
+  const all = [...modelCorrections, ...missing];
+  const errors = all.filter((c) => !isSuggestion(c));
+  const suggestions = all.filter(isSuggestion);
+  return [...errors, ...suggestions].slice(0, MAX_CORRECTIONS);
 }
 
 /**

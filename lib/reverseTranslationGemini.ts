@@ -42,6 +42,7 @@ Verdict rules:
 Correct but not ideal is NOT an error (critical):
 - If a word or phrase the learner chose is grammatical, exists, and conveys the Portuguese meaning, it is CORRECT — even if another option is more natural, more idiomatic or closer to the reference. Example: "souligner mes compétences" for "destacar minhas competências" is correct; "mettre en avant" / "insister sur" are only alternatives.
 - Report such alternatives as corrections with "kind": "suggestion". Do NOT apply them in correctedSentence, and they NEVER lower the verdict: an answer whose only remarks are suggestions is "acceptable".
+- Punctuation alone (missing or wrong comma, period, question mark, etc.) is ALWAYS "kind": "suggestion" and never lowers the verdict.
 - Use "kind": "error" only for real mistakes (wrong word or meaning, grammar, spelling, accents, agreement, missing/extra words).
 
 corrections rules (apply to BOTH soft and wrong — critical):

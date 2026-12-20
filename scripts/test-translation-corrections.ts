@@ -125,5 +125,37 @@ check(
   ['mettre en avant'],
 );
 
+// Punctuation alone is a yellow suggestion, never a red error.
+check(
+  'pontuação vira sugestão',
+  buildTranslationCorrections({
+    learnerAnswer: 'Tu viens demain',
+    correctedSentence: 'Tu viens demain ?',
+    feedback: '',
+    modelCorrections: [{ learner: 'demain', correct: 'demain ?', why: 'falta o ponto de interrogação' }],
+  }).map((c) => c.kind ?? 'error'),
+  ['suggestion'],
+);
+check(
+  'diff não marca vírgula ausente como erro',
+  buildTranslationCorrections({
+    learnerAnswer: 'Bon je pars demain matin avec mon frère',
+    correctedSentence: 'Bon, je pars demain matin avec mon frère',
+    feedback: '',
+    modelCorrections: [],
+  }).map((c) => `${c.learner}→${c.correct}:${c.kind ?? 'error'}`),
+  [],
+);
+check(
+  'elisão continua sendo erro',
+  buildTranslationCorrections({
+    learnerAnswer: 'Le ami est là',
+    correctedSentence: "L'ami est là",
+    feedback: '',
+    modelCorrections: [],
+  }).map((c) => c.kind ?? 'error'),
+  ['error'],
+);
+
 console.log(failures === 0 ? 'OK — todos os casos passaram' : `${failures} falha(s)`);
 process.exit(failures === 0 ? 0 : 1);
