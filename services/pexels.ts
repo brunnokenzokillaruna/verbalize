@@ -1,4 +1,11 @@
 import { getPexelsKey } from '@/lib/env';
+import {
+  pexelsBudgetAllows,
+  recordPexelsHeaders,
+  recordPexelsRateLimited,
+  recordPexelsSearch,
+  type PexelsPriority,
+} from '@/lib/pexelsBudget';
 
 interface PexelsPhoto {
   src: {
@@ -29,6 +36,7 @@ async function fetchPexelsPage(
   page: number,
   perPage: number,
   locale?: PexelsLocale,
+  priority: PexelsPriority = 'essential',
 ): Promise<PexelsPhoto[]> {
   const apiKey = getPexelsKey();
   const params = new URLSearchParams({
@@ -44,14 +52,29 @@ async function fetchPexelsPage(
   let res: Response | null = null;
 
   for (let attempt = 0; attempt < 3; attempt++) {
+    if (!pexelsBudgetAllows(priority)) {
+      console.warn(`[Pexels] Skipped (${priority}) to stay inside the free plan: "${keyword}"`);
+      return [];
+    }
+    recordPexelsSearch();
     res = await fetch(`https://api.pexels.com/v1/search?${params}`, {
       headers: { Authorization: apiKey },
       next: { revalidate: 3600 },
     });
 
-    if (res.ok) break;
+    if (res.ok) {
+      recordPexelsHeaders(res.headers);
+      break;
+    }
 
-    const retryable = res.status === 429 || res.status >= 500;
+    if (res.status === 429) {
+      // Retrying only spends more of the hour: pause every search instead.
+      recordPexelsRateLimited();
+      console.error(`[Pexels] Rate limited (429) for keyword: "${keyword}"`);
+      return [];
+    }
+
+    const retryable = res.status >= 500;
     if (!retryable || attempt === 2) {
       console.error(`[Pexels] API error ${res.status} for keyword: "${keyword}"`);
       return [];
@@ -79,7 +102,14 @@ function mapPhoto(photo: PexelsPhoto): PexelsPhotoResult {
  */
 export async function searchPexelsPhotos(
   keyword: string,
-  options?: { page?: number; perPage?: number; maxPages?: number; locale?: PexelsLocale },
+  options?: {
+    page?: number;
+    perPage?: number;
+    maxPages?: number;
+    locale?: PexelsLocale;
+    /** extra = nice-to-have photo; skipped first when the free plan runs low. */
+    priority?: PexelsPriority;
+  },
 ): Promise<PexelsPhotoResult[]> {
   const page = options?.page ?? 1;
   const perPage = options?.perPage ?? 8;
@@ -87,7 +117,13 @@ export async function searchPexelsPhotos(
   const results: PexelsPhotoResult[] = [];
 
   for (let currentPage = page; currentPage < page + maxPages; currentPage++) {
-    const photos = await fetchPexelsPage(keyword, currentPage, perPage, options?.locale);
+    const photos = await fetchPexelsPage(
+      keyword,
+      currentPage,
+      perPage,
+      options?.locale,
+      options?.priority,
+    );
     if (photos.length === 0) break;
     results.push(...photos.map(mapPhoto));
     if (photos.length < perPage) break;

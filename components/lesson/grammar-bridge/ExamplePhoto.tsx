@@ -8,10 +8,36 @@ import type { SupportedLanguage, VocabImageResult } from '@/types';
 /** One request per query per page load: steps re-mount as the learner swipes. */
 const photoRequests = new Map<string, Promise<VocabImageResult | null>>();
 
+/**
+ * New Pexels searches this tab may start for grammar photos. Photos already in
+ * the bank are always shown; only photos that are not there yet spend this,
+ * so one lesson can't use up the free Pexels plan (200 searches an hour).
+ */
+const NEW_SEARCHES_PER_WINDOW = 4;
+const SEARCH_WINDOW_MS = 15 * 60 * 1000;
+const newSearchTimes: number[] = [];
+
+function takeNewSearchSlot(): boolean {
+  const now = Date.now();
+  while (newSearchTimes.length > 0 && newSearchTimes[0] <= now - SEARCH_WINDOW_MS) {
+    newSearchTimes.shift();
+  }
+  if (newSearchTimes.length >= NEW_SEARCHES_PER_WINDOW) return false;
+  newSearchTimes.push(now);
+  return true;
+}
+
+async function loadPhoto(portuguese: string, language: SupportedLanguage) {
+  const banked = await getGrammarExampleImage(portuguese, language, { cacheOnly: true });
+  if (banked) return banked;
+  if (!takeNewSearchSlot()) return null;
+  return getGrammarExampleImage(portuguese, language);
+}
+
 function requestPhoto(portuguese: string, language: SupportedLanguage, query: string) {
   let pending = photoRequests.get(query);
   if (!pending) {
-    pending = getGrammarExampleImage(portuguese, language).catch(() => null);
+    pending = loadPhoto(portuguese, language).catch(() => null);
     photoRequests.set(query, pending);
   }
   return pending;

@@ -3,6 +3,15 @@
  * Run: npx tsx test-grammar-example-image.ts
  */
 import { buildGrammarExampleQuery, grammarExampleCacheKey } from './lib/grammarExampleImage';
+import {
+  EXTRA_HOURLY_CAP,
+  ESSENTIAL_HOURLY_CAP,
+  pexelsBudgetAllows,
+  recordPexelsHeaders,
+  recordPexelsRateLimited,
+  recordPexelsSearch,
+  resetPexelsBudgetForTests,
+} from './lib/pexelsBudget';
 import { buildVocabImageQueries, cleanGlossForImageQuery, pickBestPhoto } from './lib/vocabImageSearch';
 
 let failed = 0;
@@ -38,6 +47,27 @@ check('pick: alt score wins', pickBestPhoto(photos, 'coffee cup')?.photographer,
 check('pick: ties keep Pexels order', pickBestPhoto(photos, 'café')?.photographer, 'A');
 check('pick: excluded photos skipped',
   pickBestPhoto(photos, 'café', undefined, ['https://images.pexels.com/photos/1/a.jpeg?w=300'])?.photographer, 'B');
+
+// Free Pexels plan: 200/hour, 20,000/month.
+const t0 = 1_800_000_000_000;
+resetPexelsBudgetForTests();
+for (let i = 0; i < EXTRA_HOURLY_CAP; i++) recordPexelsSearch(t0 + i);
+check('budget: extra photos stop at the hourly cap', pexelsBudgetAllows('extra', t0 + 200), false);
+check('budget: vocab still allowed past the extra cap', pexelsBudgetAllows('essential', t0 + 200), true);
+for (let i = EXTRA_HOURLY_CAP; i < ESSENTIAL_HOURLY_CAP; i++) recordPexelsSearch(t0 + i);
+check('budget: everything stops before 200/hour', pexelsBudgetAllows('essential', t0 + 300), false);
+check('budget: an hour later it is free again', pexelsBudgetAllows('extra', t0 + 60 * 60 * 1000 + 300), true);
+
+resetPexelsBudgetForTests();
+recordPexelsHeaders(new Headers({ 'x-ratelimit-remaining': '1500', 'x-ratelimit-reset': String(t0 / 1000 + 86400) }));
+check('budget: extra photos stop when the month runs low', pexelsBudgetAllows('extra', t0), false);
+check('budget: vocab keeps the monthly reserve', pexelsBudgetAllows('essential', t0), true);
+check('budget: new month clears the count', pexelsBudgetAllows('extra', t0 + 86400 * 1000 + 1), true);
+
+resetPexelsBudgetForTests();
+recordPexelsRateLimited(t0);
+check('budget: 429 pauses every search', pexelsBudgetAllows('essential', t0 + 60_000), false);
+check('budget: pause ends after 15 minutes', pexelsBudgetAllows('essential', t0 + 15 * 60_000 + 1), true);
 
 if (failed) {
   console.error(`${failed} failed`);

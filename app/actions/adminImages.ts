@@ -7,7 +7,7 @@ import {
   rejectImageCache,
   updateImageCacheTranslation,
 } from '@/services/firestore';
-import { searchPexels, searchPexelsPhotos } from '@/services/pexels';
+import { searchPexelsPhotos } from '@/services/pexels';
 import { callGemini, callGeminiJSON } from '@/services/gemini';
 import { NATURAL_PT_BR_RULE, PT_BR_WORD_TRANSLATION_RULE } from '@/lib/naturalPtBr';
 import type { ImageCacheDocument } from '@/types';
@@ -168,16 +168,13 @@ Rules:
     }
   }
 
-  const results: Array<{ imageUrl: string; photographer: string }> = [];
-  for (let page = 1; page <= 8 && results.length < 6; page++) {
-    const photo = await searchPexels(keyword, page);
-    if (!photo) break;
-    if (photo.imageUrl !== excludeUrl) {
-      results.push(photo);
-    }
-  }
-
-  return results;
+  // One request with several photos, not one request per photo: the free
+  // Pexels plan allows 200 searches an hour.
+  const photos = await searchPexelsPhotos(keyword, { perPage: 12, maxPages: 1 });
+  return photos
+    .filter((photo) => photo.imageUrl !== excludeUrl)
+    .slice(0, 6)
+    .map(({ imageUrl, photographer }) => ({ imageUrl, photographer }));
 }
 
 export async function replaceImageCacheEntry(
@@ -206,13 +203,9 @@ export async function fetchPexelsFromCustomPrompt(
   excludeUrls: string[] = [],
 ): Promise<Array<{ imageUrl: string; photographer: string }>> {
   if (!query.trim()) return [];
-  const results: Array<{ imageUrl: string; photographer: string }> = [];
-  for (let page = 1; page <= 10 && results.length < 6; page++) {
-    const photo = await searchPexels(query.trim(), page);
-    if (!photo) break;
-    if (!excludeUrls.includes(photo.imageUrl)) {
-      results.push(photo);
-    }
-  }
-  return results;
+  const photos = await searchPexelsPhotos(query.trim(), { perPage: 15, maxPages: 1 });
+  return photos
+    .filter((photo) => !excludeUrls.includes(photo.imageUrl))
+    .slice(0, 6)
+    .map(({ imageUrl, photographer }) => ({ imageUrl, photographer }));
 }
