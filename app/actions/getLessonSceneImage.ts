@@ -42,7 +42,9 @@ export async function getLessonSceneImage(
     const cached = await getCachedImage(cacheKey);
     const rejected = cached?.rejectedImageUrls ?? [];
     // Reuse cache only when the keyword algorithm still matches — otherwise refetch.
-    if (cached?.approved && cached.imageUrl && cached.searchKeyword === keyword) {
+    // A photo the admin chose is kept for good; otherwise reuse the cache only
+    // when the keyword algorithm still matches.
+    if (cached?.approved && cached.imageUrl && (cached.reviewed || cached.searchKeyword === keyword)) {
       return { imageUrl: cached.imageUrl, imageAlt: cached.photographer };
     }
 

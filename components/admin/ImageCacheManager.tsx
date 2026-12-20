@@ -27,6 +27,11 @@ function isSceneEntry(entry: ImageCacheDocument) {
   );
 }
 
+/** The admin kept or chose this photo; automatic picks stay pending until then. */
+function isReviewedGood(entry: ImageCacheDocument) {
+  return !!entry.approved && !!entry.reviewed;
+}
+
 function matchesQuery(entry: ImageCacheDocument, query: string) {
   const needle = query.trim().toLowerCase();
   if (!needle) return true;
@@ -42,8 +47,8 @@ function filterEntries(
   return all.filter((entry) => {
     if (isSceneEntry(entry) !== scenesMode) return false;
     if (!matchesQuery(entry, query)) return false;
-    if (reviewFilter === 'pending') return !entry.approved;
-    if (reviewFilter === 'approved') return !!entry.approved;
+    if (reviewFilter === 'pending') return !isReviewedGood(entry);
+    if (reviewFilter === 'approved') return isReviewedGood(entry);
     return true;
   });
 }
@@ -183,10 +188,12 @@ export function ImageCacheManager() {
     setApproving(true);
     try {
       await approveImageCacheEntry(current.word);
+      // Update the full list too, so the photo shows under "Aprovadas" right
+      // away instead of disappearing until the page reloads.
+      patchEntry(current.word, { approved: true, reviewed: true });
       if (reviewFilter === 'pending') {
         removeCurrentAndAdvance();
       } else {
-        patchEntry(current.word, { approved: true });
         setIndex((i) => (i < entries.length - 1 ? i + 1 : i));
       }
       closeReplace();
@@ -203,7 +210,7 @@ export function ImageCacheManager() {
       const rejectedImageUrls = current.rejectedImageUrls?.includes(current.imageUrl)
         ? current.rejectedImageUrls
         : [...(current.rejectedImageUrls ?? []), current.imageUrl];
-      patchEntry(current.word, { approved: false, rejectedImageUrls });
+      patchEntry(current.word, { approved: false, reviewed: false, rejectedImageUrls });
       await handleStartReplace();
     } finally {
       setRejecting(false);
@@ -251,7 +258,7 @@ export function ImageCacheManager() {
         ...(current.rejectedImageUrls ?? []),
         ...(current.imageUrl === imageUrl ? [] : [current.imageUrl]),
       ];
-      patchEntry(current.word, { imageUrl, photographer, approved: true, rejectedImageUrls });
+      patchEntry(current.word, { imageUrl, photographer, approved: true, reviewed: true, rejectedImageUrls });
       closeReplace();
     } finally {
       setSaving(null);
@@ -268,8 +275,8 @@ export function ImageCacheManager() {
       : current?.word;
 
   const pool = allEntries.filter((entry) => isSceneEntry(entry) === showScenes);
-  const pendingCount = pool.filter((entry) => !entry.approved).length;
-  const approvedCount = pool.filter((entry) => !!entry.approved).length;
+  const pendingCount = pool.filter((entry) => !isReviewedGood(entry)).length;
+  const approvedCount = pool.filter((entry) => isReviewedGood(entry)).length;
 
   const filters: Array<{ id: ReviewFilter; label: string; count: number }> = [
     { id: 'all', label: 'Todas', count: pool.length },
@@ -377,11 +384,11 @@ export function ImageCacheManager() {
           <span
             className="inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium"
             style={{
-              backgroundColor: current.approved ? 'var(--color-success-bg, var(--color-success-bg))' : 'var(--color-surface-raised)',
-              color: current.approved ? 'var(--color-success, var(--color-success))' : 'var(--color-text-muted)',
+              backgroundColor: isReviewedGood(current) ? 'var(--color-success-bg, var(--color-success-bg))' : 'var(--color-surface-raised)',
+              color: isReviewedGood(current) ? 'var(--color-success, var(--color-success))' : 'var(--color-text-muted)',
             }}
           >
-            {current.approved ? 'Boa' : 'Pendente'}
+            {isReviewedGood(current) ? 'Boa' : current.approved ? 'Automática · revisar' : 'Pendente'}
           </span>
           {isScene && (
             <span
