@@ -1,5 +1,6 @@
 import { MapPin, UserRound } from 'lucide-react';
 import { formatRoleplayContext, getInterlocutorRole } from '@/components/lesson/roleplayUtils';
+import { BridgeIcon } from '@/components/lesson/grammar-bridge/BridgeIcon';
 import type { DialogueRoleSide } from '@/lib/pedagogy/dialogueRoles';
 
 interface RoleplayScenarioCardProps {
@@ -60,15 +61,7 @@ export function RoleplayScenarioCard({
       </div>
 
       <div className="flex items-start gap-3 mt-1">
-        <div
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-bold text-lg shadow-md ring-2 ring-text-primary/10"
-          style={{
-            background: 'linear-gradient(135deg, var(--color-verb) 0%, var(--color-verb) 100%)',
-            color: 'var(--color-light)',
-          }}
-        >
-          {inferred.avatar}
-        </div>
+        <BridgeIcon kind={inferred.avatar} size="md" label={inferred.label} className="shadow-md" />
         <div className="flex flex-col gap-1.5 max-w-[85%]">
           <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--color-text-muted)] ml-1">
             {interlocutorLabel}

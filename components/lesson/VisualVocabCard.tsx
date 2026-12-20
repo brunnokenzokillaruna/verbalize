@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { Loader2 } from 'lucide-react';
 import { AudioPlayerButton } from './AudioPlayerButton';
 import type { SupportedLanguage } from '@/types';
+import { BridgeIcon } from '@/components/lesson/grammar-bridge/BridgeIcon';
 
 interface VisualVocabCardProps {
   word: string;
@@ -89,13 +90,7 @@ export function VisualVocabCard({
           </div>
         ) : (
           <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[var(--color-surface-raised)] to-transparent">
-            <span
-              className="text-3xl opacity-60"
-              role="img"
-              aria-label={word}
-            >
-              🖼️
-            </span>
+            <BridgeIcon kind="imagem" size="lg" label={word} className="opacity-70" />
           </div>
         )}
       </div>

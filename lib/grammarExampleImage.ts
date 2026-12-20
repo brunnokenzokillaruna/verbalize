@@ -1,3 +1,5 @@
+import type { GrammarStep } from '@/lib/grammarBridge/types';
+
 /**
  * Builds a Pexels query for a grammar example from its Portuguese sentence,
  * without Gemini: drop the grammar words (pronouns, articles, auxiliaries) and
@@ -81,4 +83,32 @@ export function grammarExampleCacheKey(query: string): string {
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
   return `frase_${slug}`;
+}
+
+/** Portuguese sentences of the steps that show an example photo, in step order. */
+export function collectExampleSentences(steps: GrammarStep[]): string[] {
+  const sentences: string[] = [];
+  for (const step of steps) {
+    switch (step.type) {
+      case 'regra':
+        if (step.data.bridge?.portuguese) sentences.push(step.data.bridge.portuguese);
+        break;
+      case 'formula':
+        if (step.data.formulaExample?.portuguese) sentences.push(step.data.formulaExample.portuguese);
+        for (const f of step.data.structureFormulas ?? []) {
+          if (f.example?.portuguese) sentences.push(f.example.portuguese);
+        }
+        break;
+      case 'item':
+      case 'pattern':
+        sentences.push(step.data.portuguese);
+        break;
+      case 'transfer':
+        step.data.examples.forEach((example) => sentences.push(example.portuguese));
+        break;
+      default:
+        break;
+    }
+  }
+  return [...new Set(sentences.filter(Boolean))];
 }

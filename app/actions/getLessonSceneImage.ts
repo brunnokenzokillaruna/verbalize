@@ -38,6 +38,8 @@ export async function getLessonSceneImage(
 
   try {
     const keyword = buildLessonSceneKeyword(theme, uiTitle);
+    // No scene the photo could show: no photo, instead of a random one.
+    if (!keyword) return null;
 
     const cached = await getCachedImage(cacheKey);
     const rejected = cached?.rejectedImageUrls ?? [];
@@ -54,7 +56,7 @@ export async function getLessonSceneImage(
 
     if (!best) {
       const themeOnly = buildLessonSceneKeyword(theme);
-      if (themeOnly !== keyword) {
+      if (themeOnly && themeOnly !== keyword) {
         const fallback = (await searchPexelsPhotos(themeOnly, { perPage: 8, maxPages: 1 }))
           .filter((photo) => !rejected.some((url) => urlsAreSamePhoto(url, photo.imageUrl)));
         best = pickBestPhoto(fallback, themeOnly);

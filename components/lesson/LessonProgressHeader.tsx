@@ -53,7 +53,7 @@ interface LessonProgressHeaderProps {
   tag?: LessonTag;
   /** Lesson name shown above the steps (e.g. "No café"). */
   title?: string;
-  /** Progress inside the current step, 0 to 1 (e.g. exercises done in practice). */
+  /** @deprecated The current step's bar is always full; progress shows in stageDetail. */
   stageProgress?: number;
   /** Short status for the current step, e.g. "Exercício 3 de 10". */
   stageDetail?: string;
@@ -75,7 +75,6 @@ export function LessonProgressHeader({
   currentStage,
   tag,
   title,
-  stageProgress,
   stageDetail,
   onExit,
   isMuted = false,
@@ -86,7 +85,6 @@ export function LessonProgressHeader({
   // The mistake review after practice belongs to the last step.
   const currentIndex = found >= 0 ? found : currentStage === 'review' ? stages.length - 1 : 0;
   const current = stages[currentIndex];
-  const activeFill = Math.min(1, Math.max(0.12, stageProgress ?? 0.5));
 
   return (
     <header
@@ -129,12 +127,16 @@ export function LessonProgressHeader({
           {stages.map((stage, i) => {
             const done = i < currentIndex;
             const active = i === currentIndex;
-            const fill = done ? 1 : active ? activeFill : 0;
+            // Done steps are full green; the current step is full in the
+            // highlight gold so it reads as "you are here", not "half done".
+            const fill = done || active ? 1 : 0;
             return (
               <li key={stage.key} className="flex min-w-0 flex-col gap-1.5" aria-current={active ? 'step' : undefined}>
                 <span className="relative block h-1.5 overflow-hidden rounded-full bg-surface-raised">
                   <span
-                    className="absolute inset-y-0 left-0 rounded-full bg-primary transition-[width] duration-700 ease-out"
+                    className={`absolute inset-y-0 left-0 rounded-full transition-[width,background-color] duration-700 ease-out ${
+                      active ? 'bg-highlight' : 'bg-primary'
+                    }`}
                     style={{ width: `${fill * 100}%` }}
                   />
                 </span>

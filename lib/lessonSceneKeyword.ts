@@ -2,8 +2,8 @@
  * Builds a deterministic English Pexels search query from lesson theme / title.
  * No Gemini — keeps scene/cover image fetches token-free.
  *
- * Prefer uiTitle over theme: titles are lesson-specific ("As Risadas Mútuas"),
- * while themes are shared across many lessons ("Contando o Final de Semana").
+ * The curriculum theme decides the scene (curated map below); the title and
+ * PT phrase matching are only for themes outside the map.
  */
 
 /** Ordered longest-first PT phrase → English scene keyword. */
@@ -101,33 +101,112 @@ function translateTitleFallback(title: string): string | null {
   return `${words.join(' ')} people lifestyle`;
 }
 
+/** Curated English Pexels query for every curriculum theme (FR and EN share them). */
+const THEME_SCENE_KEYWORDS: Record<string, string> = {
+  "Chegada ao aeroporto": "airport arrival terminal travelers",
+  "Documentos e identidade": "passport documents travel",
+  "Do aeroporto ao centro": "taxi city center travel",
+  "Check-in no hotel": "hotel reception check in",
+  "A casa por dentro": "cozy home interior living room",
+  "Família": "family together at home",
+  "Rotina diária": "morning daily routine",
+  "Café da manhã": "breakfast table croissant coffee",
+  "Feira e supermercado": "farmers market vegetables",
+  "Roupas e compras": "clothing store shopping",
+  "Calendário e datas": "calendar planner",
+  "Clima e estações": "weather seasons autumn",
+  "Cidade e direções": "city street map directions",
+  "Trabalho e profissões": "people at work professions",
+  "Tempo livre e gostos": "leisure hobbies",
+  "Planos do fim de semana": "friends weekend plans",
+  "Telefone e mensagens": "person texting smartphone",
+  "Corpo e saúde básica": "healthy body exercise",
+  "No restaurante": "restaurant waiter dining",
+  "Fechamento A1: minha vida nova": "new life moving city",
+  "Meu fim de semana": "weekend relaxing friends",
+  "Uma viagem passada": "travel memories",
+  "Contar o que aconteceu": "friends talking storytelling",
+  "Infância e lembranças": "childhood memories old photos",
+  "Uma história completa": "storytelling book",
+  "Comparar e escolher": "choosing products store",
+  "Mudança de casa": "moving boxes new home",
+  "Na estação de trem": "train station platform",
+  "Presentes e favores": "gift box present",
+  "Médico e farmácia": "doctor pharmacy",
+  "Banco e correios": "post office bank",
+  "Experiências de vida": "life experience adventure",
+  "Notícias da semana": "reading newspaper news",
+  "O escritório": "office workplace desk",
+  "Tecnologia e celular": "smartphone technology",
+  "Natureza e animais": "nature animals forest",
+  "Festa e convite": "party celebration friends",
+  "Fechamento A2: já me viro na cidade": "city life street cafe",
+  "Entrevista de emprego": "job interview office",
+  "Aluguel e moradia": "apartment for rent keys",
+  "Metas e planos": "goals planning notebook",
+  "E se…?": "daydreaming thinking person",
+  "O que me disseram": "people gossip conversation",
+  "Meio ambiente": "environment recycling nature",
+  "Redes sociais": "social media phone",
+  "Sentimentos e relações": "couple emotions relationship",
+  "Cinema e séries": "cinema movie theater",
+  "Imprevistos de viagem": "travel delay airport waiting",
+  "Consumo e reclamações": "customer service complaint",
+  "Educação": "classroom students",
+  "Saúde e bem-estar": "wellness yoga",
+  "Fechamento B1: me explico com nuance": "conversation cafe friends",
+  "Debates na sociedade": "debate discussion group",
+  "Ciência e tecnologia": "science laboratory",
+  "Arrependimentos": "thoughtful person window",
+  "Mercado de trabalho": "business people office",
+  "Negociação": "business negotiation handshake",
+  "Mídia e manchetes": "newspaper headlines",
+  "Viagens e culturas": "travel culture landmarks",
+  "Arte e criatividade": "art painting studio",
+  "Política e cidadania": "voting citizens",
+  "Psicologia e comportamento": "psychology therapy session",
+  "Humor e expressões idiomáticas": "friends laughing together",
+  "Fechamento B2: registro sob controle": "professional meeting presentation",
+  "Economia e finanças": "finance money charts",
+  "Ciência e ética": "science research ethics",
+  "Comunicação profissional": "business meeting presentation",
+  "Imprensa e direito": "courthouse law justice",
+  "Literatura e cinema": "books and film",
+  "Fechamento C1: argumentação e registro": "public speaking conference",
+  "Filosofia": "philosophy books thinking",
+  "Retórica e argumentação": "public speaking podium",
+  "Literatura clássica": "classic books library",
+  "Variações da língua": "people talking different cultures",
+  "Avaliação final C2": "graduation celebration",
+};
 /**
- * Returns an English landscape-scene query for Pexels.
+ * Returns an English scene query for Pexels, or null when nothing ties the
+ * photo to the lesson (better no photo than a random one).
+ *
+ * The curated theme map comes first: every lesson belongs to one of the
+ * curriculum themes, and titles are often grammar names ("Usos do
+ * conditionnel") that say nothing about the scene.
  */
-export function buildLessonSceneKeyword(theme: string, uiTitle?: string): string {
+export function buildLessonSceneKeyword(theme: string, uiTitle?: string): string | null {
   const cleanedTheme = stripThemePrefix(theme);
-  const title = uiTitle?.trim() ?? '';
+  const curated = THEME_SCENE_KEYWORDS[cleanedTheme];
+  if (curated) return curated;
 
-  // 1) Title first — specific to this lesson
+  const title = uiTitle?.trim() ?? '';
   if (title) {
     const fromTitle = matchScenePhrase(title);
     if (fromTitle) return `${fromTitle} lifestyle`;
+  }
 
+  const fromTheme = matchScenePhrase(cleanedTheme);
+  if (fromTheme) return `${fromTheme} lifestyle`;
+
+  if (title) {
     const titleFallback = translateTitleFallback(title);
     if (titleFallback) return titleFallback;
   }
 
-  // 2) Theme place/activity
-  const fromTheme = matchScenePhrase(cleanedTheme);
-  if (fromTheme) return `${fromTheme} lifestyle`;
-
-  // 3) Combined
-  const combined = `${cleanedTheme} ${title}`.trim();
-  const fromCombined = matchScenePhrase(combined);
-  if (fromCombined) return `${fromCombined} lifestyle`;
-
-  // 4) Last resort — avoid dumping raw PT into Pexels
-  return 'friends everyday lifestyle scene';
+  return null;
 }
 
 export function lessonSceneCacheKey(lessonId: string): string {

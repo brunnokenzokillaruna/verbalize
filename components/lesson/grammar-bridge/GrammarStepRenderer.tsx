@@ -91,7 +91,7 @@ export function GrammarStepRenderer({
     case 'decision':
       return <DecisionStepView step={step} language={language} />;
     case 'cuidado':
-      return <CuidadoStepView step={step} hideSurvivalTip={hideSurvivalTip} />;
+      return <CuidadoStepView step={step} language={language} hideSurvivalTip={hideSurvivalTip} />;
     case 'formula':
       return (
         <FormulaStepView
