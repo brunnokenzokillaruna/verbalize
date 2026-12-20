@@ -832,6 +832,8 @@ export interface FillGapProductionData {
   blankWord: string;
   translation: string;
   acceptable_variants?: string[];
+  /** PT-BR meaning of the missing word (e.g. "sede" for "siège"), shown as the cue. */
+  hint?: string;
 }
 
 export type Exercise =

@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { ChevronDown, Loader2, Languages, Lightbulb, XCircle } from 'lucide-react';
-import { TranslationCorrectionList } from './TranslationCorrectionList';
+import { TranslationCorrectionList, TranslationSuggestionBox } from './TranslationCorrectionList';
 import type { TranslationCorrection } from '@/lib/reverseTranslationCorrections';
 import type { ReverseTranslationData, ProficiencyLevel } from '@/types';
 import { isAccentOnlyDiff } from '@/utils/accent';
@@ -262,6 +262,11 @@ export function ReverseTranslationInput({
       )}
 
       {/* Soft accept — meaning OK, form notes */}
+      {/* Correct, with optional "more natural" tips in yellow */}
+      {isAnswered && answerStatus === 'correct' && (
+        <TranslationSuggestionBox corrections={corrections} />
+      )}
+
       {isAnswered && answerStatus === 'soft' && (
         <div className="flex flex-col gap-3 animate-in fade-in slide-in-from-top-2 duration-400">
           <div className="p-4.5 rounded-xl bg-warning/10 border border-warning/20">

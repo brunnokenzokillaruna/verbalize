@@ -148,7 +148,9 @@ export function buildTypeDescriptions(langLabel: string): Record<ExerciseTypeId,
     'fill-gap-production': `type "fill-gap-production":
    - "sentence" (${langLabel} sentence with exactly one "___" blank for a key word).
    - "blankWord" (correct word to type — NOT multiple choice).
-   - "translation" (PT-BR translation of the full sentence).
+   - "translation" (PT-BR translation of the full sentence). It is SHOWN to the learner before answering as the cue, so it MUST contain the Portuguese equivalent of the missing word.
+   - "hint" (PT-BR, REQUIRED): the meaning of the missing word in Portuguese, 1-3 words, e.g. blankWord "siège" → hint "sede"; blankWord "suis arrivé" → hint "cheguei (passé composé)". NEVER the answer itself in ${langLabel}.
+   - The learner must be able to find blankWord from the translation + hint alone: only one word fits. If two words fit equally (synonyms), list the other in acceptable_variants.
    - "acceptable_variants" (0-2 acceptable alternate spellings or forms).
    - French directional verbs: PT "trazer" → apporter (coisa) / amener (pessoa); PT "levar" → emporter (coisa) / emmener (pessoa). blankWord MUST match the PT cue (e.g. "Eu vou levar (trazer para lá)…" → blankWord "emporter", NEVER "apporter"; "levar meu primo" → "emmener", NEVER "apporter").`,
     'translation-with-constraint': `type "translation-with-constraint":

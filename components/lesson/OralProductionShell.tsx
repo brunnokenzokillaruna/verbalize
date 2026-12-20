@@ -7,7 +7,6 @@ import {
   CheckCircle2,
   XCircle,
   RefreshCw,
-  SkipForward,
 } from 'lucide-react';
 import { CantSpeakNowButton } from './CantSpeakNowButton';
 import type { UseOralProductionReturn } from '@/hooks/useOralProduction';
@@ -53,6 +52,7 @@ export function OralProductionShell({
     confirm,
     skip,
   } = state;
+  const isReview = phase === 'review-correct' || phase === 'review-retry';
 
   return (
     <div className="flex flex-col gap-4">
@@ -71,7 +71,21 @@ export function OralProductionShell({
           </button>
         )}
 
-        {phase === 'idle' && hasSpeechAPI && <CantSpeakNowButton onSkip={skip} />}
+        {/* Only after a recording: redo it if it did not come out well */}
+        {isReview && (
+          <button
+            type="button"
+            onClick={retry}
+            disabled={isBusy}
+            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold border border-[var(--color-border)] bg-[var(--color-surface-raised)] text-[var(--color-text-primary)] transition-all duration-200 hover:border-[var(--color-primary)]/40 active:scale-95"
+          >
+            <RefreshCw size={15} />
+            Refazer gravação
+          </button>
+        )}
+
+        {/* Crossed-out mic = "não posso falar agora": replaces the old "Pular" */}
+        {(phase === 'idle' || isReview) && hasSpeechAPI && <CantSpeakNowButton onSkip={skip} />}
 
         {phase === 'requesting-mic' && (
           <div className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-semibold bg-[var(--color-surface-raised)] text-[var(--color-text-secondary)]">
@@ -169,25 +183,6 @@ export function OralProductionShell({
                 {phase === 'review-correct' ? 'Continuar' : 'Continuar mesmo assim'}
               </button>
             )}
-            <div className="grid grid-cols-2 gap-2.5">
-              <button
-                type="button"
-                onClick={retry}
-                disabled={isBusy}
-                className="flex items-center justify-center gap-1.5 rounded-xl py-3 text-xs font-bold uppercase tracking-widest border border-[var(--color-border)] bg-[var(--color-surface-raised)]"
-              >
-                <RefreshCw size={14} />
-                Refazer
-              </button>
-              <button
-                type="button"
-                onClick={skip}
-                className="flex items-center justify-center gap-1.5 rounded-xl py-3 text-xs font-bold uppercase tracking-widest border border-[var(--color-border)] bg-[var(--color-surface-raised)]"
-              >
-                Pular
-                <SkipForward size={14} />
-              </button>
-            </div>
           </div>
         </div>
       )}

@@ -3,7 +3,7 @@ import { Loader2, Languages, Lightbulb, XCircle, Link2 } from 'lucide-react';
 import type { TranslationWithConstraintData } from '@/types';
 import { isAccentOnlyDiff } from '@/utils/accent';
 import { validateReverseTranslation } from '@/app/actions/validateAnswer';
-import { TranslationCorrectionList } from './TranslationCorrectionList';
+import { TranslationCorrectionList, TranslationSuggestionBox } from './TranslationCorrectionList';
 import type { TranslationCorrection } from '@/lib/reverseTranslationCorrections';
 import { formatTranslationCorrectionHint, answersDifferOnlyByForm } from '@/lib/elaborationHints';
 import { incrementProductionStats } from '@/services/firestore';
@@ -251,6 +251,11 @@ export function TranslationWithConstraintExercise({
             {data.target_translation}
           </p>
         </div>
+      )}
+
+      {/* Correct, with optional "more natural" tips in yellow */}
+      {isAnswered && answerStatus === 'correct' && (
+        <TranslationSuggestionBox corrections={corrections} />
       )}
 
       {isAnswered && answerStatus === 'soft' && (

@@ -557,7 +557,14 @@ export async function validateAndSanitizeExercises(
         blankWord?: string;
         translation?: string;
         acceptable_variants?: string[];
+        hint?: string;
       };
+      // The cue must never be the answer itself.
+      if (typeof d.hint !== 'string' || !d.hint.trim() || isHintLeakingAnswer(d.hint, d.blankWord, d.acceptable_variants)) {
+        delete d.hint;
+      } else {
+        d.hint = d.hint.trim();
+      }
       if (
         !d.sentence?.includes('___') ||
         !d.blankWord?.trim() ||
@@ -822,4 +829,22 @@ export async function validateAndSanitizeExercises(
   }
 
   return dedupedValidated;
+}
+
+function normalizeHintWord(value: string): string {
+  return value.toLowerCase().replace(/[.,!?;:"«»()]/g, '').replace(/\s+/g, ' ').trim();
+}
+
+/** True when a fill-gap "hint" just repeats the expected word (in the target language). */
+export function isHintLeakingAnswer(
+  hint: string,
+  blankWord: string | undefined,
+  variants: string[] | undefined,
+): boolean {
+  const h = normalizeHintWord(hint);
+  if (!h) return true;
+  return [blankWord ?? '', ...(variants ?? [])]
+    .map(normalizeHintWord)
+    .filter(Boolean)
+    .some((answer) => h === answer || h.split(' ').includes(answer));
 }

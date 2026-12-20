@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useRef, useEffect } from 'react';
-import { Mic, Square, Loader2, CheckCircle, XCircle, SkipForward, RefreshCw } from 'lucide-react';
+import { Mic, Square, Loader2, CheckCircle, XCircle, RefreshCw } from 'lucide-react';
 import { AudioPlayerButton } from './AudioPlayerButton';
 import { useVoiceRecorder } from '@/hooks/useVoiceRecorder';
 import { transcribeSpeech } from '@/app/actions/transcribeSpeech';
@@ -157,13 +157,18 @@ export function SpeakRepeatExercise({
         </p>
       </div>
 
-      {/* Sentence card */}
+      {/* Sentence card — the listen button sits next to the sentence it plays */}
       <div
         className="rounded-xl p-6 bg-[var(--color-surface-raised)]/30 border border-[var(--color-border)] space-y-3"
       >
-        <p className="font-display text-2xl font-bold leading-relaxed text-[var(--color-text-primary)]">
-          {data.text}
-        </p>
+        <div className="flex items-start gap-3.5">
+          <div className="shrink-0 pt-0.5">
+            <AudioPlayerButton text={data.text} language={language} size="md" />
+          </div>
+          <p className="font-display text-2xl font-bold leading-relaxed text-[var(--color-text-primary)]">
+            {data.text}
+          </p>
+        </div>
         {data.translation?.trim() ? (
           <p className="text-xs font-medium italic text-[var(--color-text-muted)] opacity-70 border-l-2 border-[var(--color-primary)]/20 pl-4">
             {data.translation}
@@ -172,9 +177,7 @@ export function SpeakRepeatExercise({
       </div>
 
       {/* Audio & Record Controls */}
-      <div className="flex items-center gap-4 px-1">
-        <AudioPlayerButton text={data.text} language={language} size="md" />
-
+      <div className="flex items-center gap-4 px-1 empty:hidden">
         {phase === 'idle' && hasSpeechAPI && (
           <button
             type="button"
@@ -187,7 +190,20 @@ export function SpeakRepeatExercise({
           </button>
         )}
 
-        {phase === 'idle' && hasSpeechAPI && (
+        {/* Only after a recording: redo it if it did not come out well */}
+        {canRetry && (
+          <button
+            type="button"
+            onClick={startRecording}
+            className="flex items-center gap-2.5 rounded-xl px-5 py-2.5 text-sm font-bold border border-[var(--color-border)] bg-[var(--color-surface-raised)] text-[var(--color-text-primary)] transition-all duration-200 hover:border-[var(--color-primary)]/40 active:scale-95"
+          >
+            <RefreshCw size={15} />
+            <span>Refazer gravação</span>
+          </button>
+        )}
+
+        {/* Crossed-out mic = "não posso falar agora": replaces the old "Pular" */}
+        {(phase === 'idle' || phase === 'review') && hasSpeechAPI && (
           <CantSpeakNowButton onSkip={() => submit(isCorrect ?? true, true)} />
         )}
 
@@ -256,30 +272,6 @@ export function SpeakRepeatExercise({
               )}
             </div>
           </div>
-        </div>
-      )}
-
-      {/* Refazer + Pular always visible until answered */}
-      {phase !== 'answered' && (
-        <div className="grid grid-cols-2 gap-2.5">
-          <button
-            type="button"
-            onClick={startRecording}
-            disabled={!canRetry}
-            className="flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-xs font-bold uppercase tracking-widest transition-all duration-200 ease-out bg-[var(--color-surface-raised)] text-[var(--color-text-primary)] border border-[var(--color-border)] hover:bg-[var(--color-bg)] hover:border-[var(--color-primary)]/40 hover:-translate-y-0.5 active:scale-[0.98] active:translate-y-0 disabled:opacity-40 disabled:pointer-events-none disabled:hover:translate-y-0 disabled:hover:border-[var(--color-border)]"
-          >
-            <RefreshCw size={14} />
-            Refazer
-          </button>
-
-          <button
-            type="button"
-            onClick={() => submit(isCorrect ?? true, true)}
-            className="flex items-center justify-center gap-1.5 rounded-xl px-4 py-3 text-xs font-bold uppercase tracking-widest transition-all duration-200 ease-out bg-[var(--color-surface-raised)] text-[var(--color-text-primary)] border border-[var(--color-border)] hover:bg-[var(--color-bg)] hover:border-[var(--color-primary)]/40 hover:-translate-y-0.5 active:scale-[0.98] active:translate-y-0"
-          >
-            Pular
-            <SkipForward size={14} />
-          </button>
         </div>
       )}
 
