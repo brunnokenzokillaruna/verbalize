@@ -25,6 +25,10 @@ import {
   buildNativePhraseHookGuidance,
   enrichHookWithNativeChunks,
 } from '@/lib/pedagogy/nativePhrases';
+import {
+  buildPhrasalVerbHookGuidance,
+  enrichHookWithPhrasalVerbChunks,
+} from '@/lib/pedagogy/phrasalVerbs';
 import type { SupportedLanguage, ProficiencyLevel, HookResult, LessonTag } from '@/types';
 
 const LANG_LABEL: Record<SupportedLanguage, string> = {
@@ -260,13 +264,14 @@ function finalizeHookResult(
   result: HookResult,
   nameA: string,
   nameB: string,
+  language: SupportedLanguage,
   knownVocabulary: string[] = [],
 ): HookResult {
   const hook = normalizeHookResult(result, nameA, nameB);
   // Always run: strips known words AND proper nouns / speaker labels.
   const filtered = filterHookVocabularyForKnownWords(hook, knownVocabulary, [nameA, nameB]);
   // Promote spoken bank phrases that already appeared into SRS chunks.
-  return enrichHookWithNativeChunks(filtered);
+  return enrichHookWithPhrasalVerbChunks(enrichHookWithNativeChunks(filtered), language);
 }
 
 async function resolveHookCoherence(
@@ -484,6 +489,7 @@ ${realConversationContract(language, tag)}
 
 ${spokenDialogueGuidance(language, level, tag)}
 ${buildNativePhraseHookGuidance({ language, level, tag, theme, grammarFocus, uiTitle, locale: dialogueLocale })}
+${buildPhrasalVerbHookGuidance({ language, level, tag, theme, grammarFocus, uiTitle })}
 
 ACTION AND SEMANTICS:
 - ACTION PLAN STABILITY: When line N assigns roles (A waits, B goes to get something), lines N+1 onward MUST keep those roles unless someone explicitly changes the plan. BAD: "I wait while you search" → next line "let's wait together".
@@ -585,7 +591,7 @@ Rules:
         console.error('[generateHook] Invalid minimal hook response');
         return null;
       }
-      return { ...finalizeHookResult(raw, nameA, nameB, knownVocabulary), dialogueLocale };
+      return { ...finalizeHookResult(raw, nameA, nameB, language, knownVocabulary), dialogueLocale };
     };
 
     const first = await fetchHook();
@@ -608,7 +614,7 @@ Rules:
  */
 export async function generateMinimalHook(params: GenerateHookParams): Promise<HookResult | null> {
   const { prompt, systemPrompt, nameA, nameB, dialogueLocale } = buildMinimalHookPrompt(params);
-  const { knownVocabulary } = params;
+  const { knownVocabulary, language } = params;
   const startedAt = Date.now();
   try {
     const fetchHook = async (correction = ''): Promise<HookResult | null> => {
@@ -617,7 +623,7 @@ export async function generateMinimalHook(params: GenerateHookParams): Promise<H
         console.error('[generateMinimalHook] Invalid response');
         return null;
       }
-      return { ...finalizeHookResult(raw, nameA, nameB, knownVocabulary), dialogueLocale };
+      return { ...finalizeHookResult(raw, nameA, nameB, language, knownVocabulary), dialogueLocale };
     };
 
     const first = await fetchHook();

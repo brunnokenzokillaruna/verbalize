@@ -6,6 +6,7 @@ import {
   normalizeToEverydayPtBrOptional,
 } from '@/lib/naturalPtBr';
 import { enrichHookWithNativeChunks } from '@/lib/pedagogy/nativePhrases';
+import { enrichHookWithPhrasalVerbChunks } from '@/lib/pedagogy/phrasalVerbs';
 import { callGeminiJSON } from '@/services/gemini';
 import type { HookResult, LessonTag, ProficiencyLevel, SupportedLanguage } from '@/types';
 
@@ -69,7 +70,7 @@ Output ONLY this JSON:
 
 Rules:
 - dialogueVerbs: every verb in infinitive form (lowercase)
-- newChunks: only multi-word expressions actually in the dialogue (max 2). Pick idioms or collocations worth learning (e.g. "lâcher du lest", "tourner au vinaigre"), never a short reaction line such as "Je vois.", "Exactement.", "D'accord.", "I see."${tag === 'MISS' ? '\n- rolePlayConsequences: max 1 alternate NPC line if learner failed previous turn; npcLineIndex 0-based' : ''}
+- newChunks: only multi-word expressions actually in the dialogue (max 2). Pick idioms or collocations worth learning (e.g. "lâcher du lest", "tourner au vinaigre"), never a short reaction line such as "Je vois.", "Exactement.", "D'accord.", "I see."${language === 'en' ? '\n- A phrasal verb in the dialogue (pick up, find out, run out of…) is always worth a chunk: base form, entryType "phrasal_verb".' : ''}${tag === 'MISS' ? '\n- rolePlayConsequences: max 1 alternate NPC line if learner failed previous turn; npcLineIndex 0-based' : ''}
 - ${NATURAL_PT_BR_RULE_COMPACT}`;
 
   try {
@@ -110,10 +111,10 @@ Rules:
         }));
     }
 
-    const withNative = enrichHookWithNativeChunks({
-      dialogue,
-      newChunks: partial.newChunks,
-    });
+    const withNative = enrichHookWithPhrasalVerbChunks(
+      enrichHookWithNativeChunks({ dialogue, newChunks: partial.newChunks }),
+      language,
+    );
     if (withNative.newChunks?.length) {
       partial.newChunks = withNative.newChunks;
     }
@@ -122,7 +123,10 @@ Rules:
   } catch (err) {
     console.error('[enrichHookMetadata] Error:', err);
     // Still seed SRS chunks from the dialogue even if Gemini failed.
-    const fallback = enrichHookWithNativeChunks({ dialogue, newChunks: [] });
+    const fallback = enrichHookWithPhrasalVerbChunks(
+      enrichHookWithNativeChunks({ dialogue, newChunks: [] }),
+      language,
+    );
     return fallback.newChunks?.length ? { newChunks: fallback.newChunks } : {};
   }
 }

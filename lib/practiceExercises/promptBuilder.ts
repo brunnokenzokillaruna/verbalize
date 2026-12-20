@@ -23,6 +23,7 @@ import type { GeneratePracticeParams } from './types';
 import { buildPtBrVocabRule } from './validatePtBrText';
 import { buildLessonRolePromptGuidance } from '@/lib/curriculum/lessonTopic';
 import { buildNativePhraseExerciseGuidance } from '@/lib/pedagogy/nativePhrases';
+import { buildPhrasalVerbExerciseGuidance } from '@/lib/pedagogy/phrasalVerbs';
 import { buildDualRolePracticeGuidance } from '@/lib/pedagogy/dialogueRoles';
 import { buildConcessionExerciseGuidance } from '@/lib/pedagogy/concession';
 import { buildSpecPracticeBlock, getLessonSpec } from '@/lib/lessonSpecs';
@@ -158,7 +159,7 @@ export function buildPracticeExercisePrompt(params: GeneratePracticeParams): {
     theme,
     grammarFocus,
     uiTitle,
-  });
+  }) + buildPhrasalVerbExerciseGuidance({ language, tag, grammarFocus, uiTitle, dialogue });
   const dualRoleGuidance = buildDualRolePracticeGuidance({
     tag,
     theme,
