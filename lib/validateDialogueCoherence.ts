@@ -1,4 +1,5 @@
 import { callGeminiJSON } from '@/services/gemini';
+import { unansweredQuestionBreaks } from '@/lib/hookGeneration/dialogueRealism';
 
 export interface DialogueCoherenceResult {
   score: number;
@@ -64,14 +65,15 @@ export function textbookSpokenBreaks(dialogue: string): string[] {
 export async function validateDialogueCoherence(
   dialogue: string,
 ): Promise<DialogueCoherenceResult | null> {
-  const localBreaks = textbookSpokenBreaks(dialogue);
+  const localBreaks = [...textbookSpokenBreaks(dialogue), ...unansweredQuestionBreaks(dialogue)];
   const prompt = `Evaluate this dialogue for conversational coherence AND everyday spoken language.
 
 Dialogue:
 ${dialogue}
 
 Answer these questions internally, then output JSON:
-1. Is each line B a plausible response or reaction to line A?
+0. List every question in the dialogue. Is each one really answered in the next line (or right after one short clarifying question)? A reaction like "Ah bon ?" / "Ouais." / "Really?" does NOT answer a where/when/how/which question. A reply on another subject is a break.
+1. Is each line B a plausible response or reaction to line A? Would two native speakers really say this to each other in that moment?
 2. Do action roles stay consistent (who waits vs who goes)?
 3. Does any new object or place appear without prior setup?
 4. Does any verb imply "search/look for" when the location was already stated (use "go get" instead)?
@@ -90,7 +92,7 @@ Output ONLY this JSON:
 }
 
 Rules for breaks:
-- List ONLY concrete failures (role flip, phantom object, wrong verb, magic resolution, topic jump, textbook ritual, no short reaction, written register).
+- List ONLY concrete failures (unanswered question, role flip, phantom object, wrong verb, magic resolution, topic jump, textbook ritual, no short reaction, written register).
 - A service "Bonjour" is fine. A friend "Ça va ?" ritual is not.
 - If the dialogue is coherent AND spoken, return an empty breaks array.
 - score must reflect both nexo and how spoken it sounds. Textbook but logical dialogue scores 5 or below.`;

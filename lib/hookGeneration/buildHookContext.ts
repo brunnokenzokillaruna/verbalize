@@ -7,6 +7,12 @@ import {
 } from '@/lib/pedagogy/nativePhrases';
 import { buildDualRoleHookGuidance } from '@/lib/pedagogy/dialogueRoles';
 import { buildConcessionHookHint } from '@/lib/pedagogy/concession';
+import {
+  dialogueLocaleGuidance,
+  pickDialogueLocale,
+  realConversationContract,
+  type DialogueLocale,
+} from '@/lib/hookGeneration/dialogueRealism';
 import type { SupportedLanguage, ProficiencyLevel, LessonTag } from '@/types';
 
 /**
@@ -63,21 +69,21 @@ Do not turn friends into waiter-talk mid-scene.`;
 - Use "t'as", "t'es", "j'sais pas", "y a", and "on" for "nous".
 - Questions by intonation ("t'as faim ?"), not "est-ce que" or inversion.
 - Prefer "ouais" / "nan" over "oui" / "non".
-- At least one turn is ONLY a short reaction (1–3 words). Prefer rotating set: ${nativeReactionExamples(level, 6, `${tag}|${level}|adv`).map((p) => `"${p}"`).join(', ')} — do not default to the same one every lesson.
+- At least one turn is ONLY a short reaction (1–3 words), placed after news or a statement — never as the reply to a question. Prefer rotating set: ${nativeReactionExamples(level, 6, `${tag}|${level}|adv`).map((p) => `"${p}"`).join(', ')} — do not default to the same one every lesson.
 - Do not start lines with "Alors".
 - Do not open with "Ça va ?" and do not close with "Parfait, merci !" or a bare "Merci".
 - Close on a decision or next step.`
       : `Spoken French for beginners:
 - Simple everyday words. Present tense, or "aller" + infinitive.
 - Fragments are real lines: "Sur la table.", "J'arrive.", "Le bus ?"
-- At least one turn is a short reaction (1–3 words). Prefer rotating set: ${nativeReactionExamples(level, 5, `${tag}|${level}|beg`).map((p) => `"${p}"`).join(', ')}.
+- At least one turn is a short reaction (1–3 words), after a statement — never instead of an answer. Prefer rotating set: ${nativeReactionExamples(level, 5, `${tag}|${level}|beg`).map((p) => `"${p}"`).join(', ')}.
 - Questions by intonation. "y a" and "on" are fine. Keep "ne" when dropping it would hide the grammar point.
 - Do not open with "Ça va ?" and do not close with "Parfait, merci !".`
     : advanced
       ? `Spoken English, required:
 - Contractions and short turns. "Yeah" / "Nah", not "Yes, I would like that."
 - Intonation questions ("You hungry?") instead of "Do you want to…?" on every line.
-- At least one turn is 1–3 words: "Yeah.", "Hold on.", "No way.", "Got it."
+- At least one turn is 1–3 words: "Yeah.", "Hold on.", "No way.", "Got it." — never instead of an answer to a question.
 - Do not open with "How are you?" and do not close with "Perfect, thanks!".
 - Close on a decision or next step.`
       : `Spoken English for beginners:
@@ -89,33 +95,33 @@ Do not turn friends into waiter-talk mid-scene.`;
     ? ''
     : language === 'fr'
       ? advanced
-        ? `Copy this rhythm, not this topic or this length. Add beats until you hit the line count:
+        ? `Copy this rhythm, not this topic or this length. Every question is answered. If you need more lines, add a real next step of the same situation:
 Sophie: "T'es où ?"
 Lucas: "Au taf, pourquoi ?"
 Sophie: "J'ai trop faim. On se prend un truc ?"
 Lucas: "Ouais, vas-y."
 Sophie: "Devant la boulangerie, à une heure ?"
 Lucas: "Ça marche. J'arrive."`
-        : `Copy this rhythm, not this topic or this length. Add beats until you hit the line count:
-Marie: "Le café ?"
+        : `Copy this rhythm, not this topic or this length. Every question is answered. If you need more lines, add a real next step of the same situation:
+Marie: "Il est où, le café ?"
 Hugo: "Sur la table."
-Marie: "Ah bon ?"
-Hugo: "Oui, là."
-Marie: "J'arrive."`
+Marie: "Il est froid !"
+Hugo: "Oh non. Je fais un autre café ?"
+Marie: "Oui, merci. Moi, je prends les croissants."`
       : advanced
-        ? `Copy this rhythm, not this topic or this length. Add beats until you hit the line count:
+        ? `Copy this rhythm, not this topic or this length. Every question is answered. If you need more lines, add a real next step of the same situation:
 Emma: "Where are you?"
 Jake: "Still at work. Why?"
 Emma: "I'm starving. Food?"
 Jake: "Yeah, let's go."
 Emma: "Bakery at one?"
 Jake: "Works. I'm coming."`
-        : `Copy this rhythm, not this topic or this length. Add beats until you hit the line count:
-Emma: "The coffee?"
+        : `Copy this rhythm, not this topic or this length. Every question is answered. If you need more lines, add a real next step of the same situation:
+Emma: "Where's the coffee?"
 Jake: "On the table."
-Emma: "Yeah?"
-Jake: "Right there."
-Emma: "I'm coming."`;
+Emma: "It's cold!"
+Jake: "Oh no. Want a new one?"
+Emma: "Yes, please. I'll get the croissants."`;
 
   return [relationship, speech, example].filter(Boolean).join('\n');
 }
@@ -136,6 +142,19 @@ export interface HookGenerationParams {
   lessonId?: string;
   /** Profession and goal from the learner's profile (light flavour only). */
   learnerProfile?: LearnerProfileHint;
+  /** Where the scene happens (France or Québec). Picked from the theme when left out. */
+  dialogueLocale?: DialogueLocale;
+}
+
+/** The scene's locale: the caller's, else one that fits the theme. */
+export function resolveHookLocale(params: HookGenerationParams): DialogueLocale {
+  return (
+    params.dialogueLocale ??
+    pickDialogueLocale(
+      params.language,
+      [params.theme, params.uiTitle, params.grammarFocus, params.arcSummary].filter(Boolean).join(' '),
+    )
+  );
 }
 
 export interface LearnerProfileHint {
@@ -232,6 +251,7 @@ export function buildMinimalHookPrompt(params: HookGenerationParams): {
   systemPrompt: string;
   nameA: string;
   nameB: string;
+  dialogueLocale: DialogueLocale;
 } {
   const {
     language,
@@ -251,6 +271,7 @@ export function buildMinimalHookPrompt(params: HookGenerationParams): {
 
   const lang = LANG_LABEL[language];
   const { nameA, nameB } = pickHookNames(language, tag, arcCharacters);
+  const dialogueLocale = resolveHookLocale(params);
   const { min: minLines, max: maxLines } = DIALOGUE_LINE_RANGES[level];
 
   const arcBlock = [arcSummary, lastScenarioSummary ? `Previous: ${lastScenarioSummary}` : '']
@@ -318,13 +339,17 @@ ${buildSpecHookBlock(getLessonSpec(lessonId))}
 ${knownBlock}
 ${antiReuse}
 
+${dialogueLocaleGuidance(dialogueLocale, level)}
+
+${realConversationContract(language, tag)}
+
 ${spokenDialogueGuidance(language, level, tag)}
-${buildNativePhraseHookGuidance({ language, level, tag, theme, grammarFocus, uiTitle })}
+${buildNativePhraseHookGuidance({ language, level, tag, theme, grammarFocus, uiTitle, locale: dialogueLocale })}
 ${buildDualRoleHookGuidance({ tag, theme, uiTitle, grammarFocus })}
 
 Rules:
 - ${minLines}–${maxLines} lines; each line starts with "Name: "
-- ONE scene; each line reacts to the previous line
+- ONE scene; each line reacts to the previous line; every question is answered in the next line
 - ${conversationArc}
 - A 1–3 word reaction counts as a full line. Most other lines stay short. Fragments are correct.
 - PREMISE ALIGNMENT: If speaker A frames something negatively (too expensive, too tiring, disappointing…), speaker B must agree, disagree, or nuance — NOT only enthusiastic positives that contradict it
@@ -345,5 +370,5 @@ Output ONLY:
 
 Level: ${COMPACT_LEVEL[level]}`;
 
-  return { prompt, systemPrompt, nameA, nameB };
+  return { prompt, systemPrompt, nameA, nameB, dialogueLocale };
 }

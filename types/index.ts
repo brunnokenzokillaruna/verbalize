@@ -330,6 +330,8 @@ export interface HookResult {
   /** MISS only — alternate NPC lines when the learner's previous turn was inadequate. */
   rolePlayConsequences?: RolePlayConsequence[];
   newChunks?: Array<{ phrase: string; translation: string; entryType: 'chunk' | 'collocation' | 'expression' | 'phrasal_verb' }>;
+  /** Where the scene happens (fr-FR / fr-CA / en-US). The dialogue audio uses the same accent. */
+  dialogueLocale?: 'fr-FR' | 'fr-CA' | 'en-US';
 }
 
 export interface RolePlayConsequence {

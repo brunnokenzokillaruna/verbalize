@@ -196,7 +196,12 @@ export function useLessonAudio(
 
     // 1️⃣ Google Cloud TTS — native French (France / Québec) and English voices
     try {
-      const googleResult = await synthesizeDialogueWithVoices(lines, language, avoidVoices);
+      const googleResult = await synthesizeDialogueWithVoices(
+        lines,
+        language,
+        avoidVoices,
+        dialogueOverride ? undefined : hook?.dialogueLocale,
+      );
       if (googleResult.chunks.length === expectedLines) {
         audioMimeRef.current = 'audio/mpeg';
         monolithicAudioRef.current = false;

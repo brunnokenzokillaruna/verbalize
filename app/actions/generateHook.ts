@@ -6,9 +6,11 @@ import {
   buildLearnerProfileLine,
   buildMinimalHookPrompt,
   DIALOGUE_LINE_RANGES,
+  resolveHookLocale,
   spokenDialogueGuidance,
   type HookGenerationParams,
 } from '@/lib/hookGeneration/buildHookContext';
+import { dialogueLocaleGuidance, realConversationContract } from '@/lib/hookGeneration/dialogueRealism';
 import { filterHookVocabularyForKnownWords } from '@/lib/hookVocabulary';
 import { buildKnownVocabularyMatcher } from '@/lib/vocabCanonical';
 import { buildConcessionHookHint, repairFrenchConcessiveTerms } from '@/lib/pedagogy/concession';
@@ -331,6 +333,7 @@ export async function generateHook(params: GenerateHookParams): Promise<HookResu
     learnerProfile,
   } = params;
   const { nameA, nameB } = pickNames(language, tag, arcCharacters);
+  const dialogueLocale = resolveHookLocale(params);
 
   const arcBlock = [
     arcSummary ? `Story arc for this theme: ${arcSummary}` : '',
@@ -467,7 +470,7 @@ Format:
 - Between ${minLines} and ${maxLines} lines, alternating speakers
 - Every line MUST begin with the speaker name and a colon
 - ONE location for the whole dialogue — no teleporting between scenes
-- If a line asks a question, the next line must answer it
+- If a line asks a question, the next line must answer it (a short reaction is not an answer)
 - CONVERSATION ARC:
   1. Start inside the scene. A "Ça va ?" / "How are you?" ritual is forbidden. A mission opens with Bonjour / Excusez-moi / Hi, then the goal.
   2. TOPIC: the pedagogical focus, including at least one 1–3 word reaction turn.
@@ -475,8 +478,12 @@ Format:
 - Stay within ${themeContext} — do not drift to unrelated topics
 - Strictly 2-party dialogue — never address an invisible waiter/cashier/receptionist
 
+${dialogueLocaleGuidance(dialogueLocale, level)}
+
+${realConversationContract(language, tag)}
+
 ${spokenDialogueGuidance(language, level, tag)}
-${buildNativePhraseHookGuidance({ language, level, tag, theme, grammarFocus, uiTitle })}
+${buildNativePhraseHookGuidance({ language, level, tag, theme, grammarFocus, uiTitle, locale: dialogueLocale })}
 
 ACTION AND SEMANTICS:
 - ACTION PLAN STABILITY: When line N assigns roles (A waits, B goes to get something), lines N+1 onward MUST keep those roles unless someone explicitly changes the plan. BAD: "I wait while you search" → next line "let's wait together".
@@ -535,7 +542,7 @@ Hugo: "Un peu, ouais."
 Léa: "Moi je prends juste une entrée."
 Hugo: "Ça marche."
 
-Before returning JSON, re-read line by line: does line N make sense because of line N-1? Does it sound spoken? If not, rewrite.
+Before returning JSON, re-read line by line: does line N make sense because of line N-1? Is every question answered? Would two real ${language === 'fr' ? (dialogueLocale === 'fr-CA' ? 'Québécois' : 'French people') : 'Americans'} say this? If not, rewrite.
 ${knownVocabInstruction}
 ${dialogueVocabGuard}
 ${translationInstruction}
@@ -578,7 +585,7 @@ Rules:
         console.error('[generateHook] Invalid minimal hook response');
         return null;
       }
-      return finalizeHookResult(raw, nameA, nameB, knownVocabulary);
+      return { ...finalizeHookResult(raw, nameA, nameB, knownVocabulary), dialogueLocale };
     };
 
     const first = await fetchHook();
@@ -600,7 +607,7 @@ Rules:
  * Verbs, chunks, and roleplay consequences load via enrichHookMetadata in background.
  */
 export async function generateMinimalHook(params: GenerateHookParams): Promise<HookResult | null> {
-  const { prompt, systemPrompt, nameA, nameB } = buildMinimalHookPrompt(params);
+  const { prompt, systemPrompt, nameA, nameB, dialogueLocale } = buildMinimalHookPrompt(params);
   const { knownVocabulary } = params;
   try {
     const fetchHook = async (correction = ''): Promise<HookResult | null> => {
@@ -609,7 +616,7 @@ export async function generateMinimalHook(params: GenerateHookParams): Promise<H
         console.error('[generateMinimalHook] Invalid response');
         return null;
       }
-      return finalizeHookResult(raw, nameA, nameB, knownVocabulary);
+      return { ...finalizeHookResult(raw, nameA, nameB, knownVocabulary), dialogueLocale };
     };
 
     const first = await fetchHook();
