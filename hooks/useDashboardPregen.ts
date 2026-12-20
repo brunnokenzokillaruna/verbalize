@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { devLog } from '@/lib/devLog';
-import { isAggressivePregenEnabled } from '@/lib/geminiDevGuard';
+import { DASHBOARD_PREGEN_ENABLED, isAggressivePregenEnabled } from '@/lib/geminiDevGuard';
 import {
   isPregenPracticePayloadComplete,
   isPregenSchemaCurrent,
@@ -28,6 +28,7 @@ export function useDashboardPregen(
 
   useEffect(() => {
     if (!user || !profile || !activeLesson) return;
+    if (!DASHBOARD_PREGEN_ENABLED) return;
     if (!isAggressivePregenEnabled()) {
       devLog('[Dashboard Pregen] Skipped — aggressive pregen disabled (dev/preview mode).');
       return;
