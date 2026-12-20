@@ -2,6 +2,7 @@
 
 import { AudioPlayerButton } from '../../AudioPlayerButton';
 import { GrammarFlagAvatar } from '../shared';
+import { ExamplePhoto } from '../ExamplePhoto';
 import type { ItemStep } from '@/lib/grammarBridgeSteps';
 import type { SupportedLanguage } from '@/types';
 
@@ -20,6 +21,7 @@ export function ItemStepView({
         Expressão {index} de {total}
       </span>
       <div className="w-full flex flex-col overflow-hidden rounded-2xl border border-border bg-surface-raised/20">
+        <ExamplePhoto portuguese={portuguese} language={language} />
         <div className="flex items-center justify-between gap-3 px-4 py-3.5 sm:px-5 sm:py-4">
           <div className="flex items-center gap-3 min-w-0">
             <GrammarFlagAvatar variant="target" language={language} className="h-8 w-8" />

@@ -16,6 +16,9 @@ export interface PexelsPhotoResult {
   alt: string;
 }
 
+/** Pexels search locales we use: pt-BR for Portuguese glosses, fr-FR / en-US for target words. */
+export type PexelsLocale = 'pt-BR' | 'fr-FR' | 'en-US';
+
 interface PexelsResponse {
   photos?: PexelsPhoto[];
   error?: string;
@@ -25,6 +28,7 @@ async function fetchPexelsPage(
   keyword: string,
   page: number,
   perPage: number,
+  locale?: PexelsLocale,
 ): Promise<PexelsPhoto[]> {
   const apiKey = getPexelsKey();
   const params = new URLSearchParams({
@@ -33,6 +37,9 @@ async function fetchPexelsPage(
     page: String(page),
     orientation: 'landscape',
   });
+  // Pexels understands non-English queries when the locale matches, so a
+  // Portuguese gloss can be searched directly, without asking Gemini to translate it.
+  if (locale) params.set('locale', locale);
 
   let res: Response | null = null;
 
@@ -72,7 +79,7 @@ function mapPhoto(photo: PexelsPhoto): PexelsPhotoResult {
  */
 export async function searchPexelsPhotos(
   keyword: string,
-  options?: { page?: number; perPage?: number; maxPages?: number },
+  options?: { page?: number; perPage?: number; maxPages?: number; locale?: PexelsLocale },
 ): Promise<PexelsPhotoResult[]> {
   const page = options?.page ?? 1;
   const perPage = options?.perPage ?? 8;
@@ -80,7 +87,7 @@ export async function searchPexelsPhotos(
   const results: PexelsPhotoResult[] = [];
 
   for (let currentPage = page; currentPage < page + maxPages; currentPage++) {
-    const photos = await fetchPexelsPage(keyword, currentPage, perPage);
+    const photos = await fetchPexelsPage(keyword, currentPage, perPage, options?.locale);
     if (photos.length === 0) break;
     results.push(...photos.map(mapPhoto));
     if (photos.length < perPage) break;

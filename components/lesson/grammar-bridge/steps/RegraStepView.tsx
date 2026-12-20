@@ -5,6 +5,7 @@ import { ArrowRight } from 'lucide-react';
 import { AudioPlayerButton } from '../../AudioPlayerButton';
 import { GrammarFlagAvatar, stripHighlights, TargetPhrase } from '../shared';
 import { BridgeIcon } from '../BridgeIcon';
+import { ExamplePhoto } from '../ExamplePhoto';
 import { resolveRegraContent } from '@/lib/grammarBridge/regraContent';
 import type { RegraStep } from '@/lib/grammarBridgeSteps';
 import type { LessonTag, SupportedLanguage } from '@/types';
@@ -38,6 +39,7 @@ function PhrasePair({
 }) {
   return (
     <div className="border-border flex flex-col overflow-hidden rounded-2xl border shadow-sm">
+      <ExamplePhoto portuguese={portuguese} language={language} />
       <div className="bg-surface-raised/30 p-4">
         <div className="mb-2.5 flex items-center gap-2">
           <GrammarFlagAvatar variant="pt-br" className="h-7 w-7 sm:h-8 sm:w-8" />
@@ -213,12 +215,30 @@ export function RegraStepView({
     blocks.push(
       <div
         key="difference"
-        className="border-border/50 bg-surface-raised/20 flex flex-col gap-1 rounded-xl border px-4 py-3"
+        className="border-border/50 bg-surface-raised/20 flex items-start gap-3 rounded-xl border px-4 py-3"
       >
-        <span className="grammar-step-label">
-          {differenceIsSame ? 'Igual ao português' : `Português × ${targetName}`}
-        </span>
-        <p className="grammar-secondary text-text-primary leading-relaxed">{differenceText}</p>
+        <div
+          aria-hidden
+          className={`flex shrink-0 items-center gap-1 rounded-full px-1.5 py-1 ${
+            differenceIsSame ? 'bg-primary/10' : 'bg-warning-bg'
+          }`}
+        >
+          <GrammarFlagAvatar variant="pt-br" className="h-6 w-6" />
+          <span
+            className={`text-base leading-none font-black ${
+              differenceIsSame ? 'text-primary' : 'text-warning'
+            }`}
+          >
+            {differenceIsSame ? '=' : '≠'}
+          </span>
+          <GrammarFlagAvatar variant="target" language={language} className="h-6 w-6" />
+        </div>
+        <div className="flex min-w-0 flex-col gap-1">
+          <span className="grammar-step-label">
+            {differenceIsSame ? 'Igual ao português' : `Português × ${targetName}`}
+          </span>
+          <p className="grammar-secondary text-text-primary leading-relaxed">{differenceText}</p>
+        </div>
       </div>,
     );
   }

@@ -108,8 +108,13 @@ export interface ImageCacheDocument {
   rejectedImageUrls?: string[];
   translation?: string;  // pt-BR meaning used for image search
   searchKeyword?: string;
-  /** vocab = word flashcard; lesson_scene = shared cover/dialogue scene */
-  kind?: 'vocab' | 'lesson_scene';
+  /** Pexels locale the keyword was searched in (e.g. "pt-BR"); absent = English. */
+  searchLocale?: string;
+  /**
+   * vocab = word flashcard; lesson_scene = shared cover/dialogue scene;
+   * grammar_example = photo for a grammar example sentence (key "frase_…").
+   */
+  kind?: 'vocab' | 'lesson_scene' | 'grammar_example';
 }
 
 // ─── Audio Cache (TTS) ────────────────────────────────────────────────────────

@@ -3,51 +3,35 @@
 import { searchPexelsPhotos } from '@/services/pexels';
 import { getCachedImage, saveImageCache } from '@/services/firestore';
 import { sanitizeVocabularyToken } from '@/lib/hookSanitize';
-import {
-  buildVisualSearchKeyword,
-  pickValidatedPhoto,
-} from '@/lib/vocabImageSearch';
+import { buildVocabImageQueries, pickBestPhoto } from '@/lib/vocabImageSearch';
 import { urlsAreSamePhoto } from '@/utils/canonicalImageKey';
+import type { SupportedLanguage, VocabImageResult } from '@/types';
 
 function isRejectedPhoto(url: string, rejected: string[] = []): boolean {
   return rejected.some((blocked) => urlsAreSamePhoto(blocked, url));
-}
-import type { SupportedLanguage, VocabImageResult } from '@/types';
-
-function buildImageCachePayload(
-  language: SupportedLanguage,
-  imageUrl: string,
-  photographer: string,
-  searchKeyword: string,
-  translation?: string,
-  approved = true,
-) {
-  return {
-    language,
-    imageUrl,
-    photographer,
-    searchKeyword,
-    approved,
-    ...(translation ? { translation } : {}),
-  };
 }
 
 export interface GetVocabImageOptions {
   translation?: string;
   precomputedKeyword?: string;
-  /** When false, always re-search even if a cached image exists (unless admin-approved). */
+  /** When false, always re-search even if a cached image exists. */
   allowCached?: boolean;
-  /** Learner asked for the missing image: keep the closest photo if strict validation rejects every candidate. */
+  /** Kept for callers; every search now keeps the closest photo. */
   acceptBestEffort?: boolean;
 }
 
 /**
- * Returns a validated image URL for a vocabulary word.
- * Flow: approved cache → Pexels (multiple candidates) → Gemini validation → cache
+ * Returns an image for a vocabulary word from the shared image bank.
+ *
+ * Flow: image_cache (the bank) → Pexels → save to the bank.
+ * No Gemini: the query is the PT-BR meaning searched with Pexels' pt-BR locale
+ * (or the word itself in its own language), and the photo is picked by Pexels'
+ * relevance plus alt-text score. Once a word has a photo it is reused by every
+ * learner, so Pexels is only called the first time a word shows up.
  */
 export async function getVocabImage(
   word: string,
-  sentence: string,
+  _sentence: string,
   language: SupportedLanguage,
   excludeUrls: string[] = [],
   precomputedKeyword?: string,
@@ -59,7 +43,8 @@ export async function getVocabImage(
     const translation = options?.translation?.trim();
     const keywordHint = options?.precomputedKeyword ?? precomputedKeyword;
     const cached = await getCachedImage(cacheKey);
-    const blocked = [...excludeUrls, ...(cached?.rejectedImageUrls ?? [])];
+    const adminRejected = cached?.rejectedImageUrls ?? [];
+    const blocked = [...excludeUrls, ...adminRejected];
 
     if (
       options?.allowCached !== false &&
@@ -70,88 +55,35 @@ export async function getVocabImage(
       return { imageUrl: cached.imageUrl, imageAlt: cached.photographer };
     }
 
-    const keyword = await buildVisualSearchKeyword(
-      cleanWord,
-      language,
-      translation,
-      sentence,
-      keywordHint,
-    );
+    const queries = buildVocabImageQueries(cleanWord, language, translation, keywordHint);
+    for (const query of queries) {
+      const candidates = await searchPexelsPhotos(query.keyword, {
+        perPage: 8,
+        maxPages: 1,
+        locale: query.locale,
+      });
+      const best = pickBestPhoto(candidates, query.keyword, translation, blocked);
+      if (!best) continue;
 
-    const candidates = await searchPexelsPhotos(keyword, { perPage: 8, maxPages: 2 });
-    const validated = await pickValidatedPhoto(
-      candidates,
-      cleanWord,
-      language,
-      keyword,
-      translation,
-      blocked,
-    );
-
-    if (validated) {
-      await saveImageCache(cacheKey, buildImageCachePayload(
-        language,
-        validated.imageUrl,
-        validated.photographer,
-        keyword,
-        translation,
-      ));
-      return { imageUrl: validated.imageUrl, imageAlt: validated.photographer };
-    }
-
-    let fallbackCandidates: Awaited<ReturnType<typeof searchPexelsPhotos>> = [];
-    let fallbackKeyword = '';
-    if (translation) {
-      fallbackKeyword = `${translation} photo isolated`;
-      if (fallbackKeyword !== keyword) {
-        fallbackCandidates = await searchPexelsPhotos(fallbackKeyword, { perPage: 8, maxPages: 1 });
-        const fallbackValidated = await pickValidatedPhoto(
-          fallbackCandidates,
-          cleanWord,
-          language,
-          fallbackKeyword,
-          translation,
-          blocked,
-        );
-        if (fallbackValidated) {
-          await saveImageCache(cacheKey, buildImageCachePayload(
-            language,
-            fallbackValidated.imageUrl,
-            fallbackValidated.photographer,
-            fallbackKeyword,
-            translation,
-          ));
-          return { imageUrl: fallbackValidated.imageUrl, imageAlt: fallbackValidated.photographer };
-        }
-      }
-    }
-
-    if (options?.acceptBestEffort) {
-      const loosePrimary = await pickValidatedPhoto(
-        candidates,
-        cleanWord,
-        language,
-        keyword,
-        translation,
-        blocked,
-        true,
+      // Only fill the bank when it has no approved photo for this word yet.
+      // excludeUrls is a per-lesson "already used by another card" list, so an
+      // approved bank photo skipped for that reason must stay as it is.
+      const bankHasApproved = Boolean(
+        cached?.approved && cached.imageUrl && !isRejectedPhoto(cached.imageUrl, adminRejected),
       );
-      const loose = loosePrimary ?? (fallbackCandidates.length > 0
-        ? await pickValidatedPhoto(
-            fallbackCandidates,
-            cleanWord,
-            language,
-            fallbackKeyword,
-            translation,
-            blocked,
-            true,
-          )
-        : null);
-      if (loose) {
-        // Keep this off the shared cache. setDoc would replace an approved photo,
-        // and a best-effort pick is only for the card the learner asked to fill.
-        return { imageUrl: loose.imageUrl, imageAlt: loose.photographer };
+      if (!bankHasApproved) {
+        await saveImageCache(cacheKey, {
+          language,
+          imageUrl: best.imageUrl,
+          photographer: best.photographer,
+          searchKeyword: query.keyword,
+          ...(query.locale ? { searchLocale: query.locale } : {}),
+          approved: true,
+          kind: 'vocab',
+          ...(translation ? { translation } : {}),
+        });
       }
+      return { imageUrl: best.imageUrl, imageAlt: best.photographer };
     }
 
     return null;

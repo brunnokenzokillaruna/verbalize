@@ -7,7 +7,7 @@ import {
   rejectImageCache,
   updateImageCacheTranslation,
 } from '@/services/firestore';
-import { searchPexels } from '@/services/pexels';
+import { searchPexels, searchPexelsPhotos } from '@/services/pexels';
 import { callGemini, callGeminiJSON } from '@/services/gemini';
 import { NATURAL_PT_BR_RULE, PT_BR_WORD_TRANSLATION_RULE } from '@/lib/naturalPtBr';
 import type { ImageCacheDocument } from '@/types';
@@ -20,8 +20,13 @@ function parseKey(cacheKey: string): { word: string; lang: string } {
   return m ? { word: m[1], lang: m[2] } : { word: cacheKey, lang: '' };
 }
 
+function isGrammarExampleKey(cacheKey: string): boolean {
+  return cacheKey.startsWith('frase_');
+}
+
+/** Scene covers and grammar example photos: not vocabulary words, no Gemini. */
 function isLessonSceneKey(cacheKey: string): boolean {
-  return cacheKey.startsWith('scene_');
+  return cacheKey.startsWith('scene_') || isGrammarExampleKey(cacheKey);
 }
 
 // ── Actions ───────────────────────────────────────────────────────────────────
@@ -102,6 +107,16 @@ export async function fetchPexelsAlternatives(
   searchKeyword?: string,
 ): Promise<Array<{ imageUrl: string; photographer: string }>> {
   let keyword: string;
+
+  if (isGrammarExampleKey(cacheKey)) {
+    // Grammar example photos are searched in Portuguese with the pt-BR locale.
+    const query = (searchKeyword ?? cacheKey.replace(/^frase_/, '').replace(/-/g, ' ')).trim();
+    const photos = await searchPexelsPhotos(query, { perPage: 15, maxPages: 1, locale: 'pt-BR' });
+    return photos
+      .filter((photo) => photo.imageUrl !== excludeUrl)
+      .slice(0, 6)
+      .map(({ imageUrl, photographer }) => ({ imageUrl, photographer }));
+  }
 
   if (isLessonSceneKey(cacheKey)) {
     keyword = (searchKeyword ?? translation ?? cacheKey.replace(/^scene_/, '')).trim();

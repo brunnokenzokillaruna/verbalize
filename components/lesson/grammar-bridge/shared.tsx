@@ -6,6 +6,7 @@ import { AudioPlayerButton } from '../AudioPlayerButton';
 import { ClickableSentence } from '../ClickableSentence';
 import { ClickableWord } from '../ClickableWord';
 import { BrazilFlag, LanguageFlag } from '@/components/LanguageFlag';
+import { ExamplePhoto } from './ExamplePhoto';
 import type { WordClickPayload } from '../ClickableWord';
 import type { GrammarBridgeResult, SupportedLanguage } from '@/types';
 import {
@@ -244,7 +245,12 @@ export function FormulaExampleCard({
   const chunks = formula ? colorizeExample(formula, cleanTarget) : null;
 
   return (
-    <div className="w-full max-w-md rounded-2xl bg-[var(--color-surface-raised)]/25 border border-[var(--color-border)]/60 p-4 flex flex-col gap-2.5 items-center text-center">
+    <div className="w-full max-w-md overflow-hidden rounded-2xl bg-[var(--color-surface-raised)]/25 border border-[var(--color-border)]/60 p-4 flex flex-col gap-2.5 items-center text-center">
+      <ExamplePhoto
+        portuguese={example.portuguese}
+        language={language}
+        className="-mx-4 -mt-4 mb-1"
+      />
       <span className="text-[10px] font-black uppercase tracking-[0.12em] text-[var(--color-text-muted)]">
         Exemplo na prática
       </span>

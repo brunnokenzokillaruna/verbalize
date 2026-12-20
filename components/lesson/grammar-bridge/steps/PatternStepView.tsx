@@ -2,6 +2,7 @@
 
 import { AudioPlayerButton } from '../../AudioPlayerButton';
 import { HighlightedText, stripHighlights, TargetPhrase } from '../shared';
+import { ExamplePhoto } from '../ExamplePhoto';
 import type { PatternStep } from '@/lib/grammarBridgeSteps';
 import type { SupportedLanguage } from '@/types';
 import type { WordClickPayload } from '../../ClickableWord';
@@ -28,7 +29,12 @@ export function PatternStepView({
       <span className="text-[10px] font-black uppercase tracking-[0.15em] text-[var(--color-text-muted)]">
         Padrão de Uso — {label}
       </span>
-      <div className="w-full p-5 rounded-2xl bg-[var(--color-surface-raised)]/30 border border-[var(--color-border)]/60 flex flex-col gap-3 items-center text-center">
+      <div className="w-full overflow-hidden p-5 rounded-2xl bg-[var(--color-surface-raised)]/30 border border-[var(--color-border)]/60 flex flex-col gap-3 items-center text-center">
+        <ExamplePhoto
+          portuguese={portuguese}
+          language={language}
+          className="-mx-5 -mt-5 mb-1"
+        />
         <AudioPlayerButton text={stripHighlights(target)} language={language} size="sm" />
         <TargetPhrase
           text={target}
