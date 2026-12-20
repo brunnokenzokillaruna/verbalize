@@ -37,6 +37,11 @@ export type PhrasalVerb = {
   topics: PhrasalTopic[];
   /** The object can sit between verb and particle ("pick it up"). */
   separable?: boolean;
+  /**
+   * Suggest it, but never detect it in a dialogue: the same words are often not the phrasal verb
+   * ("come on Friday", "go over there", "get in touch").
+   */
+  noDetect?: boolean;
 };
 
 const LEVEL_RANK: Record<ProficiencyLevel, number> = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4, C2: 5 };
@@ -62,7 +67,7 @@ export const ENGLISH_PHRASAL_VERBS: readonly PhrasalVerb[] = [
   { phrase: 'hurry up', translationPt: 'se apressar', minLevel: 'A1', topics: ['routine', 'travel', 'general'] },
   { phrase: 'slow down', translationPt: 'ir mais devagar', minLevel: 'A1', topics: ['city', 'general'] },
   { phrase: 'go back', translationPt: 'voltar (para lá)', minLevel: 'A1', topics: ['travel', 'city'] },
-  { phrase: 'get in', translationPt: 'entrar (no carro, táxi)', minLevel: 'A1', topics: ['travel', 'city'] },
+  { phrase: 'get in', translationPt: 'entrar (no carro, táxi)', minLevel: 'A1', topics: ['travel', 'city'], noDetect: true },
   { phrase: 'get out', translationPt: 'sair (do carro); sair', minLevel: 'A1', topics: ['travel', 'city'] },
   { phrase: 'look for', translationPt: 'procurar', minLevel: 'A1', topics: ['shopping', 'city', 'home', 'work'] },
   { phrase: 'eat out', translationPt: 'comer fora', minLevel: 'A1', topics: ['food', 'social'] },
@@ -166,6 +171,117 @@ export const ENGLISH_PHRASAL_VERBS: readonly PhrasalVerb[] = [
   { phrase: 'boil down to', translationPt: 'se resumir a', minLevel: 'C1', topics: ['ideas'] },
   { phrase: 'account for', translationPt: 'explicar; representar (uma parte)', minLevel: 'C1', topics: ['ideas', 'money'] },
   { phrase: 'brush off', translationPt: 'ignorar, desconsiderar', minLevel: 'C1', topics: ['feelings', 'ideas'], separable: true },
+  // ── Everyday extras: casa, rua, celular, amigos, trabalho ────────────────
+  { phrase: 'come on', translationPt: 'vamos!; anda!; fala sério', minLevel: 'A1', topics: ['general'], noDetect: true },
+  { phrase: 'come over', translationPt: 'vir (à casa de alguém)', minLevel: 'A2', topics: ['social', 'home'] },
+  { phrase: 'stay up', translationPt: 'ficar acordado até tarde', minLevel: 'A2', topics: ['routine', 'social'] },
+  { phrase: 'sleep in', translationPt: 'dormir até mais tarde', minLevel: 'A2', topics: ['routine'] },
+  { phrase: 'tidy up', translationPt: 'arrumar (a bagunça)', minLevel: 'A2', topics: ['home'], separable: true },
+  { phrase: 'wash up', translationPt: 'lavar a louça; se lavar', minLevel: 'A2', topics: ['home', 'food'] },
+  { phrase: 'chop up', translationPt: 'picar (em pedaços)', minLevel: 'A2', topics: ['food'], separable: true },
+  { phrase: 'warm up', translationPt: 'esquentar; aquecer (antes do exercício)', minLevel: 'A2', topics: ['food', 'health'], separable: true },
+  { phrase: 'heat up', translationPt: 'esquentar (comida)', minLevel: 'A2', topics: ['food'], separable: true },
+  { phrase: 'cool down', translationPt: 'esfriar; se acalmar', minLevel: 'A2', topics: ['food', 'feelings', 'health'] },
+  { phrase: 'fill up', translationPt: 'encher (o tanque, o copo)', minLevel: 'A2', topics: ['food', 'travel'], separable: true },
+  { phrase: 'top up', translationPt: 'recarregar (saldo, créditos)', minLevel: 'B1', topics: ['phone', 'money'], separable: true },
+  { phrase: 'switch on', translationPt: 'ligar (aparelho, luz)', minLevel: 'A2', topics: ['home', 'phone'], separable: true },
+  { phrase: 'switch off', translationPt: 'desligar (aparelho, luz)', minLevel: 'A2', topics: ['home', 'phone'], separable: true },
+  { phrase: 'turn around', translationPt: 'virar, dar meia-volta', minLevel: 'A2', topics: ['city', 'travel'] },
+  { phrase: 'go ahead', translationPt: 'pode ir; vá em frente', minLevel: 'A2', topics: ['general', 'work'] },
+  { phrase: 'go away', translationPt: 'ir embora; passar (dor, problema)', minLevel: 'A2', topics: ['general', 'health'] },
+  { phrase: 'run away', translationPt: 'fugir', minLevel: 'A2', topics: ['problems'] },
+  { phrase: 'walk around', translationPt: 'andar por aí, dar uma volta', minLevel: 'A2', topics: ['city', 'travel'] },
+  { phrase: 'look around', translationPt: 'dar uma olhada (no lugar)', minLevel: 'A2', topics: ['shopping', 'travel', 'city'] },
+  { phrase: 'watch out', translationPt: 'cuidado!; ficar atento', minLevel: 'A2', topics: ['city', 'general', 'problems'] },
+  { phrase: 'hang on', translationPt: 'espera aí; segura aí', minLevel: 'A2', topics: ['phone', 'general'] },
+  { phrase: 'speak up', translationPt: 'falar mais alto; se manifestar', minLevel: 'A2', topics: ['phone', 'work'] },
+  { phrase: 'text back', translationPt: 'responder a mensagem', minLevel: 'A2', topics: ['phone'], separable: true },
+  { phrase: 'get through', translationPt: 'conseguir falar (ao telefone); passar por', minLevel: 'B1', topics: ['phone', 'problems'] },
+  { phrase: 'pick out', translationPt: 'escolher', minLevel: 'A2', topics: ['shopping'], separable: true },
+  { phrase: 'sell out', translationPt: 'esgotar', minLevel: 'B1', topics: ['shopping', 'social'] },
+  { phrase: 'pay off', translationPt: 'quitar (dívida); valer a pena', minLevel: 'B1', topics: ['money'], separable: true },
+  { phrase: 'add up', translationPt: 'somar; fazer sentido', minLevel: 'B1', topics: ['money', 'ideas'] },
+  { phrase: 'split up', translationPt: 'se separar; dividir', minLevel: 'B1', topics: ['feelings', 'social', 'money'], separable: true },
+  { phrase: 'sign in', translationPt: 'entrar (na conta); registrar entrada', minLevel: 'A2', topics: ['phone', 'work'] },
+  { phrase: 'print out', translationPt: 'imprimir', minLevel: 'A2', topics: ['work', 'study'], separable: true },
+  { phrase: 'scroll down', translationPt: 'rolar a tela para baixo', minLevel: 'A2', topics: ['phone'] },
+  { phrase: 'zoom in', translationPt: 'dar zoom, aproximar', minLevel: 'B1', topics: ['phone'] },
+  { phrase: 'shut down', translationPt: 'desligar (computador); fechar (empresa)', minLevel: 'B1', topics: ['phone', 'work'], separable: true },
+  { phrase: 'hand in', translationPt: 'entregar (trabalho, documento)', minLevel: 'A2', topics: ['study', 'work'], separable: true },
+  { phrase: 'hand out', translationPt: 'distribuir', minLevel: 'B1', topics: ['study', 'work'], separable: true },
+  { phrase: 'go over', translationPt: 'revisar, repassar', minLevel: 'B1', topics: ['study', 'work'], noDetect: true },
+  { phrase: 'think over', translationPt: 'pensar bem em', minLevel: 'B1', topics: ['ideas'], separable: true },
+  { phrase: 'get by', translationPt: 'se virar (com pouco)', minLevel: 'B1', topics: ['money', 'general'] },
+  { phrase: 'get around', translationPt: 'se locomover; circular', minLevel: 'B1', topics: ['travel', 'city'] },
+  { phrase: 'get together', translationPt: 'se reunir', minLevel: 'A2', topics: ['social'] },
+  { phrase: 'meet up', translationPt: 'se encontrar (com amigos)', minLevel: 'A2', topics: ['social'] },
+  { phrase: 'drop by', translationPt: 'dar uma passada', minLevel: 'B1', topics: ['social', 'home'] },
+  { phrase: 'stop by', translationPt: 'dar uma passada', minLevel: 'A2', topics: ['social', 'city'] },
+  { phrase: 'head out', translationPt: 'sair, ir embora', minLevel: 'B1', topics: ['social', 'travel'] },
+  { phrase: 'head back', translationPt: 'voltar', minLevel: 'B1', topics: ['travel', 'city'] },
+  { phrase: 'chill out', translationPt: 'relaxar, ficar de boa', minLevel: 'B1', topics: ['social', 'feelings'] },
+  { phrase: 'freak out', translationPt: 'surtar, entrar em pânico', minLevel: 'B1', topics: ['feelings', 'problems'] },
+  { phrase: 'show off', translationPt: 'se exibir, se gabar', minLevel: 'B1', topics: ['social'], separable: true },
+  { phrase: 'kick off', translationPt: 'começar (evento, reunião)', minLevel: 'B1', topics: ['work', 'social'], separable: true },
+  { phrase: 'wrap up', translationPt: 'encerrar, finalizar', minLevel: 'B1', topics: ['work'], separable: true },
+  { phrase: 'fix up', translationPt: 'consertar, reformar', minLevel: 'B1', topics: ['home'], separable: true },
+  { phrase: 'put together', translationPt: 'montar, organizar', minLevel: 'B1', topics: ['home', 'work'], separable: true },
+  { phrase: 'take apart', translationPt: 'desmontar', minLevel: 'B1', topics: ['home'], separable: true },
+  { phrase: 'fall apart', translationPt: 'desmoronar, cair aos pedaços', minLevel: 'B1', topics: ['problems', 'feelings'] },
+  { phrase: 'fall down', translationPt: 'cair (no chão)', minLevel: 'A2', topics: ['health', 'problems'] },
+  { phrase: 'trip over', translationPt: 'tropeçar em', minLevel: 'B1', topics: ['health', 'problems'] },
+  { phrase: 'come down with', translationPt: 'pegar (uma doença)', minLevel: 'B1', topics: ['health'] },
+  { phrase: 'feel up to', translationPt: 'estar disposto a, se sentir capaz de', minLevel: 'B2', topics: ['health', 'feelings'] },
+  { phrase: 'cut out', translationPt: 'cortar (da dieta); parar com', minLevel: 'B1', topics: ['health', 'food'], separable: true },
+  { phrase: 'order in', translationPt: 'pedir comida em casa', minLevel: 'B1', topics: ['food', 'home'] },
+  { phrase: 'take out', translationPt: 'tirar; levar para sair; pedir para viagem', minLevel: 'A2', topics: ['food', 'social', 'home'], separable: true },
+  { phrase: 'put down', translationPt: 'pôr no chão; largar', minLevel: 'A2', topics: ['home', 'general'], separable: true },
+  { phrase: 'take away', translationPt: 'tirar, levar embora', minLevel: 'A2', topics: ['general'], separable: true },
+  { phrase: 'bring back', translationPt: 'trazer de volta', minLevel: 'A2', topics: ['shopping', 'travel'], separable: true },
+  { phrase: 'get rid of', translationPt: 'se livrar de', minLevel: 'B1', topics: ['home', 'problems'] },
+  { phrase: 'keep up', translationPt: 'acompanhar o ritmo; manter', minLevel: 'B1', topics: ['study', 'work'] },
+  { phrase: 'keep on', translationPt: 'continuar (fazendo)', minLevel: 'B1', topics: ['general'] },
+  { phrase: 'count on', translationPt: 'contar com', minLevel: 'B1', topics: ['social', 'work'] },
+  { phrase: 'mix up', translationPt: 'confundir, trocar', minLevel: 'B1', topics: ['problems', 'study'], separable: true },
+  { phrase: 'bump into', translationPt: 'esbarrar com, encontrar por acaso', minLevel: 'B1', topics: ['social', 'city'] },
+  { phrase: 'ask out', translationPt: 'chamar para sair', minLevel: 'B1', topics: ['social', 'feelings'], separable: true },
+  { phrase: 'go out with', translationPt: 'sair com, namorar', minLevel: 'B1', topics: ['social', 'feelings'] },
+  { phrase: 'settle down', translationPt: 'sossegar; se estabelecer', minLevel: 'B2', topics: ['home', 'feelings'] },
+  { phrase: 'look up to', translationPt: 'admirar', minLevel: 'B2', topics: ['feelings', 'social'] },
+  { phrase: 'look down on', translationPt: 'menosprezar', minLevel: 'B2', topics: ['feelings', 'social'] },
+  { phrase: 'fit in', translationPt: 'se encaixar, se enturmar', minLevel: 'B1', topics: ['social', 'feelings'] },
+  { phrase: 'stick around', translationPt: 'ficar por perto, ficar mais um pouco', minLevel: 'B1', topics: ['social'] },
+  { phrase: 'line up', translationPt: 'fazer fila; alinhar', minLevel: 'A2', topics: ['city', 'shopping'] },
+  { phrase: 'pull over', translationPt: 'encostar (o carro)', minLevel: 'B1', topics: ['travel', 'city'] },
+  { phrase: 'speed up', translationPt: 'acelerar', minLevel: 'A2', topics: ['travel', 'city'] },
+  { phrase: 'run over', translationPt: 'atropelar; passar do tempo', minLevel: 'B1', topics: ['travel', 'problems'] },
+  { phrase: 'fill in', translationPt: 'preencher; substituir (alguém)', minLevel: 'B1', topics: ['work'], separable: true },
+  { phrase: 'take over', translationPt: 'assumir (o controle, o cargo)', minLevel: 'B2', topics: ['work'] },
+  { phrase: 'step down', translationPt: 'renunciar, deixar o cargo', minLevel: 'B2', topics: ['work'] },
+  { phrase: 'burn out', translationPt: 'esgotar-se (de cansaço)', minLevel: 'B2', topics: ['work', 'health'] },
+  { phrase: 'reach out', translationPt: 'entrar em contato, procurar', minLevel: 'B1', topics: ['work', 'phone', 'social'] },
+  { phrase: 'get back to', translationPt: 'retornar (o contato)', minLevel: 'B1', topics: ['work', 'phone'] },
+  { phrase: 'pull off', translationPt: 'conseguir (algo difícil)', minLevel: 'B2', topics: ['work', 'problems'], separable: true },
+  { phrase: 'turn into', translationPt: 'virar, transformar-se em', minLevel: 'B1', topics: ['general'] },
+  { phrase: 'give in', translationPt: 'ceder, dar o braço a torcer', minLevel: 'B1', topics: ['feelings', 'ideas'] },
+  { phrase: 'hold back', translationPt: 'segurar, conter', minLevel: 'B2', topics: ['feelings'], separable: true },
+  { phrase: 'open up', translationPt: 'se abrir (sobre sentimentos)', minLevel: 'B1', topics: ['feelings', 'social'] },
+  { phrase: 'stress out', translationPt: 'estressar', minLevel: 'B1', topics: ['feelings', 'work'], separable: true },
+  { phrase: 'wear out', translationPt: 'gastar, desgastar; cansar', minLevel: 'B1', topics: ['shopping', 'health'], separable: true },
+  { phrase: 'dress up', translationPt: 'se arrumar; se fantasiar', minLevel: 'A2', topics: ['social', 'shopping'] },
+  { phrase: 'zip up', translationPt: 'fechar o zíper', minLevel: 'A2', topics: ['shopping'], separable: true },
+  { phrase: 'pack up', translationPt: 'arrumar as coisas, empacotar', minLevel: 'A2', topics: ['home', 'travel'], separable: true },
+  { phrase: 'nod off', translationPt: 'cochilar', minLevel: 'B1', topics: ['routine'] },
+  { phrase: 'doze off', translationPt: 'cochilar', minLevel: 'B1', topics: ['routine'] },
+  { phrase: 'jot down', translationPt: 'anotar rapidinho', minLevel: 'B1', topics: ['work', 'study'], separable: true },
+  { phrase: 'cross out', translationPt: 'riscar', minLevel: 'A2', topics: ['study'], separable: true },
+  { phrase: 'come along', translationPt: 'vir junto', minLevel: 'A2', topics: ['social', 'travel'] },
+  { phrase: 'tag along', translationPt: 'ir junto (de carona)', minLevel: 'B1', topics: ['social'] },
+  { phrase: 'pass by', translationPt: 'passar (por perto)', minLevel: 'A2', topics: ['city'] },
+  { phrase: 'cheer on', translationPt: 'torcer por', minLevel: 'B1', topics: ['social'], separable: true },
+  { phrase: 'look over', translationPt: 'dar uma olhada, revisar', minLevel: 'B1', topics: ['work', 'study'], separable: true },
+  { phrase: 'try out', translationPt: 'testar, experimentar', minLevel: 'A2', topics: ['shopping', 'phone'], separable: true },
+  { phrase: 'hand over', translationPt: 'entregar, passar (para alguém)', minLevel: 'B1', topics: ['general'], separable: true },
 ] as const;
 
 /** Theme keywords (PT-BR theme / focus / title) → topics. */
@@ -356,10 +472,36 @@ const IRREGULAR: Record<string, string[]> = {
   iron: ['irons', 'ironing', 'ironed'],
   play: ['plays', 'playing', 'played'],
   boil: ['boils', 'boiling', 'boiled'],
+  keep: ['keeps', 'keeping', 'kept'],
+  sleep: ['sleeps', 'sleeping', 'slept'],
+  speak: ['speaks', 'speaking', 'spoke', 'spoken'],
+  sell: ['sells', 'selling', 'sold'],
+  shut: ['shuts', 'shutting'],
+  think: ['thinks', 'thinking', 'thought'],
+  show: ['shows', 'showing', 'showed', 'shown'],
+  catch: ['catches', 'catching', 'caught'],
+  feel: ['feels', 'feeling', 'felt'],
+  stick: ['sticks', 'sticking', 'stuck'],
+  speed: ['speeds', 'speeding', 'sped', 'speeded'],
+  burn: ['burns', 'burning', 'burned', 'burnt'],
+  wear: ['wears', 'wearing', 'wore', 'worn'],
+  fit: ['fits', 'fitting', 'fitted'],
+  split: ['splits', 'splitting'],
 };
+
+/** Short verbs that double the last consonant: chop → chopping, chopped. */
+const DOUBLES = new Set(['chop', 'top', 'wrap', 'trip', 'step', 'zip', 'nod', 'jot', 'tag', 'stop', 'plan', 'chat']);
 
 function verbForms(verb: string): string[] {
   if (IRREGULAR[verb]) return [verb, ...IRREGULAR[verb]];
+  if (DOUBLES.has(verb)) {
+    const last = verb.slice(-1);
+    return [verb, `${verb}s`, `${verb}${last}ing`, `${verb}${last}ed`];
+  }
+  if (/[^aeiou]y$/.test(verb)) {
+    const stem = verb.slice(0, -1);
+    return [verb, `${stem}ies`, `${verb}ing`, `${stem}ied`];
+  }
   const base = verb.endsWith('e') ? verb.slice(0, -1) : verb;
   const s = /(sh|ch|s|x|z)$/.test(verb) ? `${verb}es` : `${verb}s`;
   return [verb, s, `${base}ing`, `${base}ed`];
@@ -367,7 +509,7 @@ function verbForms(verb: string): string[] {
 
 const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-const MATCHERS: ReadonlyArray<{ verb: PhrasalVerb; re: RegExp }> = ENGLISH_PHRASAL_VERBS.map((p) => {
+const MATCHERS: ReadonlyArray<{ verb: PhrasalVerb; re: RegExp }> = ENGLISH_PHRASAL_VERBS.filter((p) => !p.noDetect).map((p) => {
   const [verb, ...particles] = p.phrase.split(' ');
   const forms = verbForms(verb).map(escapeRe).join('|');
   const tail = particles.map(escapeRe).join('\\s+');

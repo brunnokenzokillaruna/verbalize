@@ -23,7 +23,7 @@ function assert(condition: boolean, message: string) {
 }
 
 const phrases = ENGLISH_PHRASAL_VERBS.map((p) => p.phrase);
-assert(ENGLISH_PHRASAL_VERBS.length >= 100, `bank has breadth (got ${ENGLISH_PHRASAL_VERBS.length})`);
+assert(ENGLISH_PHRASAL_VERBS.length >= 200, `bank has breadth (got ${ENGLISH_PHRASAL_VERBS.length})`);
 assert(new Set(phrases).size === phrases.length, 'bank has no duplicates');
 assert(ENGLISH_PHRASAL_VERBS.filter((p) => p.minLevel === 'A1').length >= 15, 'A1 has an everyday core');
 
@@ -65,6 +65,8 @@ assert(found("Jake: Can you pick me up at six?").includes('pick up'), 'detects s
 assert(found('Emma: We ran out of milk.').includes('run out of'), 'detects three-word phrasal verb');
 assert(found('Jake: She is filling out the form.').includes('fill out'), 'detects -ing form');
 assert(!found('Emma: Put the box on the table.').includes('put on'), 'a noun phrase between verb and particle is not put on');
+assert(found('Jake: I tidied up the kitchen and chopped up the onions.').includes('tidy up') && found('Jake: I tidied up the kitchen and chopped up the onions.').includes('chop up'), 'detects -ied and doubled-consonant forms');
+assert(found('Emma: Can you come on Friday? Go over there.').length === 0, 'ambiguous look-alikes are not detected');
 assert(found('Emma: Nice to meet you.').length === 0, 'no false hit on plain sentences');
 
 // ── Chunk enrichment ──
