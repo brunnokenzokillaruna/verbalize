@@ -2,6 +2,7 @@ import React from 'react';
 import { Trophy } from 'lucide-react';
 import { ProductionWeekStat } from '@/components/lesson/ProductionWeekStat';
 import type { WeeklyProductionBreakdown } from '@/lib/productionStatsHelpers';
+import { BridgeIcon } from '@/components/lesson/grammar-bridge/BridgeIcon';
 
 interface LessonCompleteScreenProps {
   totalExercises: number;
@@ -95,7 +96,7 @@ export function LessonCompleteScreen({
               animationFillMode: 'both'
             }}
           >
-            <span className="text-xs">✨</span>
+            <BridgeIcon kind="brilho" size="xs" />
             Isento de revisão por excelência
           </div>
         )}

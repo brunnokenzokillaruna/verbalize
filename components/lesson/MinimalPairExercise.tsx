@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import { AudioPlayerButton } from './AudioPlayerButton';
 import type { MinimalPairData, SupportedLanguage } from '@/types';
+import { BridgeIcon } from '@/components/lesson/grammar-bridge/BridgeIcon';
 
 interface MinimalPairExerciseProps {
   data: MinimalPairData;
@@ -57,12 +58,7 @@ export function MinimalPairExercise({
           border: '1px solid color-mix(in srgb, var(--color-vocab) 30%, transparent)',
         }}
       >
-        <div
-          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-base"
-          style={{ backgroundColor: 'color-mix(in srgb, var(--color-vocab) 20%, transparent)' }}
-        >
-          🎧
-        </div>
+        <BridgeIcon kind="fone" size="sm" />
         <div className="flex flex-col gap-1">
           <span
             className="text-[9px] font-black uppercase tracking-[0.2em]"

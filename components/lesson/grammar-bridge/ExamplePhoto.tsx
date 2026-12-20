@@ -27,11 +27,22 @@ function takeNewSearchSlot(): boolean {
   return true;
 }
 
+/** Resolves once the browser has the picture, so it never shows as an empty frame. */
+function preloadImage(url: string): Promise<boolean> {
+  if (typeof window === 'undefined') return Promise.resolve(false);
+  return new Promise((resolve) => {
+    const img = new window.Image();
+    img.onload = () => resolve(true);
+    img.onerror = () => resolve(false);
+    img.src = url;
+  });
+}
+
 async function loadPhoto(portuguese: string, language: SupportedLanguage) {
-  const banked = await getGrammarExampleImage(portuguese, language, { cacheOnly: true });
-  if (banked) return banked;
-  if (!takeNewSearchSlot()) return null;
-  return getGrammarExampleImage(portuguese, language);
+  let photo = await getGrammarExampleImage(portuguese, language, { cacheOnly: true });
+  if (!photo && takeNewSearchSlot()) photo = await getGrammarExampleImage(portuguese, language);
+  if (!photo?.imageUrl) return null;
+  return (await preloadImage(photo.imageUrl)) ? photo : null;
 }
 
 function requestPhoto(portuguese: string, language: SupportedLanguage, query: string) {
@@ -41,6 +52,17 @@ function requestPhoto(portuguese: string, language: SupportedLanguage, query: st
     photoRequests.set(query, pending);
   }
   return pending;
+}
+
+/**
+ * Starts loading the photos of a whole grammar flow, in step order, so each
+ * photo is ready (or known to be missing) before its step is on screen.
+ */
+export function prefetchExamplePhotos(sentences: string[], language: SupportedLanguage): void {
+  for (const portuguese of sentences) {
+    const query = buildGrammarExampleQuery(portuguese);
+    if (query) void requestPhoto(portuguese, language, query);
+  }
 }
 
 type PhotoState = { query: string; photo: VocabImageResult | null; failed: boolean };
@@ -81,21 +103,14 @@ export function ExamplePhoto({
 
   if (!query) return null;
   const current = state?.query === query ? state : null;
-  if (current && (!current.photo?.imageUrl || current.failed)) return null;
+  // Nothing on screen until the picture is ready: a placeholder that then
+  // vanishes (no photo found) looked like a photo that loaded and disappeared.
+  if (!current || !current.photo?.imageUrl || current.failed) return null;
 
   const isBanner = variant === 'banner';
   const frame = isBanner
     ? 'relative self-stretch overflow-hidden aspect-[16/7]'
     : 'relative h-14 w-14 shrink-0 overflow-hidden rounded-xl sm:h-16 sm:w-16';
-
-  if (!current) {
-    return (
-      <div
-        aria-hidden
-        className={`${frame} bg-surface-raised animate-pulse ${className}`}
-      />
-    );
-  }
 
   return (
     <div className={`${frame} bg-surface-raised ${className}`}>
@@ -103,7 +118,6 @@ export function ExamplePhoto({
       <img
         src={current.photo!.imageUrl}
         alt=""
-        loading="lazy"
         className="motion-safe:animate-fade-in h-full w-full object-cover"
         onError={() => setState({ ...current, failed: true })}
       />

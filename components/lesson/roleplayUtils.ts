@@ -1,3 +1,5 @@
+import type { BridgeIconKind } from '@/components/lesson/grammar-bridge/BridgeIcon';
+
 export function formatRoleplayContext(text: string): string {
   if (!text) return '';
   const upperCount = (text.match(/[A-Z]/g) || []).length;
@@ -9,10 +11,10 @@ export function formatRoleplayContext(text: string): string {
   return text;
 }
 
-export function getInterlocutorRole(context: string): { label: string; avatar: string } {
+export function getInterlocutorRole(context: string): { label: string; avatar: BridgeIconKind } {
   const ctx = context.toLowerCase();
   if (ctx.includes('amigo') || ctx.includes('amiga') || ctx.includes('amigos')) {
-    return { label: 'Amigo / Conhecido', avatar: '👦' };
+    return { label: 'Amigo / Conhecido', avatar: 'amigo' };
   }
   if (
     ctx.includes('chefe') ||
@@ -21,7 +23,7 @@ export function getInterlocutorRole(context: string): { label: string; avatar: s
     ctx.includes('profissional') ||
     ctx.includes('reunião')
   ) {
-    return { label: 'Colega / Chefe', avatar: '💼' };
+    return { label: 'Colega / Chefe', avatar: 'maleta' };
   }
   if (
     ctx.includes('garçom') ||
@@ -33,7 +35,7 @@ export function getInterlocutorRole(context: string): { label: string; avatar: s
     ctx.includes('barman') ||
     ctx.includes('pedido')
   ) {
-    return { label: 'Garçom / Atendente', avatar: '🛎️' };
+    return { label: 'Garçom / Atendente', avatar: 'sino' };
   }
   if (
     ctx.includes('recepcionista') ||
@@ -41,7 +43,7 @@ export function getInterlocutorRole(context: string): { label: string; avatar: s
     ctx.includes('pousada') ||
     ctx.includes('albergue')
   ) {
-    return { label: 'Recepcionista', avatar: '🏨' };
+    return { label: 'Recepcionista', avatar: 'hotel' };
   }
   if (
     ctx.includes('vendedor') ||
@@ -50,7 +52,7 @@ export function getInterlocutorRole(context: string): { label: string; avatar: s
     ctx.includes('compras') ||
     ctx.includes('mercado')
   ) {
-    return { label: 'Vendedor / Atendente', avatar: '🛍️' };
+    return { label: 'Vendedor / Atendente', avatar: 'sacola' };
   }
   if (
     ctx.includes('professor') ||
@@ -58,7 +60,7 @@ export function getInterlocutorRole(context: string): { label: string; avatar: s
     ctx.includes('aula') ||
     ctx.includes('escola')
   ) {
-    return { label: 'Professor', avatar: '👨‍🏫' };
+    return { label: 'Professor', avatar: 'professor' };
   }
   if (
     ctx.includes('mãe') ||
@@ -68,7 +70,7 @@ export function getInterlocutorRole(context: string): { label: string; avatar: s
     ctx.includes('irmão') ||
     ctx.includes('filh')
   ) {
-    return { label: 'Família', avatar: '🏡' };
+    return { label: 'Família', avatar: 'casa' };
   }
-  return { label: 'Interlocutor', avatar: '💬' };
+  return { label: 'Interlocutor', avatar: 'conversa' };
 }

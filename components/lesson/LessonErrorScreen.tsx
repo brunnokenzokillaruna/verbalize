@@ -1,4 +1,5 @@
 import React from 'react';
+import { BridgeIcon } from '@/components/lesson/grammar-bridge/BridgeIcon';
 
 interface LessonErrorScreenProps {
   onRetry: () => void;
@@ -11,15 +12,7 @@ export function LessonErrorScreen({ onRetry, onExit }: LessonErrorScreenProps) {
       className="flex min-h-dvh flex-col items-center justify-center gap-6 px-6 py-12 text-center"
       style={{ backgroundColor: 'var(--color-bg)' }}
     >
-      <div
-        className="flex h-20 w-20 items-center justify-center rounded-3xl text-4xl animate-scale-in"
-        style={{
-          backgroundColor: 'var(--color-error-bg)',
-          border: '1.5px solid color-mix(in srgb, var(--color-error) 20%, transparent)',
-        }}
-      >
-        ⚠️
-      </div>
+      <BridgeIcon kind="alerta" size="lg" className="animate-scale-in scale-150" />
       <div className="animate-slide-up delay-75">
         <h2 className="font-display text-2xl font-bold" style={{ color: 'var(--color-text-primary)' }}>
           Erro ao gerar lição

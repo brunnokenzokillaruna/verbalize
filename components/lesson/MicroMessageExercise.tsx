@@ -5,6 +5,7 @@ import { MessageCircle } from 'lucide-react';
 import { FreeWrittenProductionField } from '@/components/lesson/FreeWrittenProductionField';
 import { useFreeWrittenProduction } from '@/hooks/useFreeWrittenProduction';
 import type { MicroMessageData, SupportedLanguage } from '@/types';
+import { BridgeIcon } from '@/components/lesson/grammar-bridge/BridgeIcon';
 
 interface MicroMessageExerciseProps {
   data: MicroMessageData;
@@ -63,9 +64,7 @@ export function MicroMessageExercise({
       </div>
 
       <div className="flex items-start gap-3">
-        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[var(--color-surface-raised)] text-lg border border-[var(--color-border)]">
-          📩
-        </div>
+        <BridgeIcon kind="carta" size="md" />
         <div className="flex flex-col gap-1 max-w-[88%]">
           <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--color-text-muted)] ml-1">
             Mensagem recebida

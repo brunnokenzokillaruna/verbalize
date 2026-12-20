@@ -10,6 +10,7 @@ import { CantSpeakNowButton } from './CantSpeakNowButton';
 import { recordOralExerciseOutcome } from '@/lib/oralExerciseTracking';
 import { useAuthStore } from '@/store/authStore';
 import type { MinimalPairData, SupportedLanguage } from '@/types';
+import { BridgeIcon } from '@/components/lesson/grammar-bridge/BridgeIcon';
 
 interface MinimalPairProductionExerciseProps {
   data: MinimalPairData;
@@ -163,12 +164,7 @@ export function MinimalPairProductionExercise({
           border: '1px solid color-mix(in srgb, var(--color-vocab) 30%, transparent)',
         }}
       >
-        <div
-          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-base"
-          style={{ backgroundColor: 'color-mix(in srgb, var(--color-vocab) 20%, transparent)' }}
-        >
-          🎙️
-        </div>
+        <BridgeIcon kind="microfone" size="sm" />
         <div className="flex flex-col gap-1">
           <span
             className="text-[9px] font-black uppercase tracking-[0.2em]"

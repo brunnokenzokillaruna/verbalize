@@ -1,14 +1,39 @@
 'use client';
 
 import { BridgeIcon } from '../BridgeIcon';
+import { stripHighlights } from '../shared';
+import { AudioPlayerButton } from '../../AudioPlayerButton';
 import { looksLikeBrokenPortuguese } from '@/lib/grammarBridge/textClamp';
 import type { CuidadoStep } from '@/lib/grammarBridgeSteps';
+import type { SupportedLanguage } from '@/types';
+
+/** A target-language sentence with a button to hear it. */
+function SpokenLine({
+  text,
+  language,
+  className,
+}: {
+  text: string;
+  language: SupportedLanguage;
+  className: string;
+}) {
+  return (
+    <div className="flex items-start justify-between gap-3">
+      <p className={`${className} min-w-0 flex-1`}>&ldquo;{text}&rdquo;</p>
+      <div className="shrink-0">
+        <AudioPlayerButton text={stripHighlights(text)} language={language} size="sm" />
+      </div>
+    </div>
+  );
+}
 
 export function CuidadoStepView({
   step,
+  language,
   hideSurvivalTip = false,
 }: {
   step: CuidadoStep;
+  language: SupportedLanguage;
   hideSurvivalTip?: boolean;
 }) {
   const { trap, survivalTip } = step.data;
@@ -19,7 +44,7 @@ export function CuidadoStepView({
   return (
     <div className="flex flex-col items-center justify-center gap-4 sm:gap-5 px-1 w-full max-w-lg mx-auto">
       <div className="flex items-center gap-3 w-full">
-        <BridgeIcon kind="alerta" size="md" />
+        <BridgeIcon kind="radar" size="md" />
         <div className="flex flex-col min-w-0">
           <span className="grammar-step-label" style={{ color: 'var(--color-gold-dark)' }}>
             Radar de Erro
@@ -35,7 +60,7 @@ export function CuidadoStepView({
           {trap.wrong && (
             <>
               <span className="text-xs font-bold text-error/80 uppercase tracking-wide mt-2">O que acaba saindo</span>
-              <p className="grammar-body font-bold text-text-secondary">&ldquo;{trap.wrong}&rdquo;</p>
+              <SpokenLine text={trap.wrong} language={language} className="grammar-body font-bold text-text-secondary" />
             </>
           )}
         </div>
@@ -43,7 +68,7 @@ export function CuidadoStepView({
         trap.wrong && (
           <div className="p-4 rounded-xl border border-error/15 bg-error/5 flex flex-col gap-1.5 w-full">
             <span className="text-xs font-bold text-error uppercase tracking-wide">O que acaba saindo</span>
-            <p className="grammar-body font-bold text-text-secondary">&ldquo;{trap.wrong}&rdquo;</p>
+            <SpokenLine text={trap.wrong} language={language} className="grammar-body font-bold text-text-secondary" />
           </div>
         )
       )}
@@ -59,7 +84,7 @@ export function CuidadoStepView({
                 <BridgeIcon kind="certo" size="xs" />
                 Como o nativo fala
               </span>
-              <p className="grammar-body font-bold text-text-primary">&ldquo;{trap.right}&rdquo;</p>
+              <SpokenLine text={trap.right} language={language} className="grammar-body font-bold text-text-primary" />
               {trap.rightPortuguese && <p className="grammar-secondary text-text-muted">{trap.rightPortuguese}</p>}
             </div>
           )}

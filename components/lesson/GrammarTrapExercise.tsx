@@ -5,6 +5,7 @@ import {
   buildOriginalToDisplayLetter,
   remapPositionalExplanation,
 } from '@/utils/remapPositionalExplanation';
+import { BridgeIcon } from '@/components/lesson/grammar-bridge/BridgeIcon';
 
 interface GrammarTrapExerciseProps {
   data: GrammarTrapData;
@@ -86,12 +87,9 @@ export function GrammarTrapExercise({
           borderColor: 'var(--color-warning-border)',
         }}
       >
-        <div
-          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-lg relative"
-          style={{ backgroundColor: 'color-mix(in srgb, var(--color-vocab) 8%, transparent)' }}
-        >
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-xl bg-warning opacity-20 duration-1000"></span>
-          🚨
+        <div className="relative flex h-10 w-10 shrink-0 items-center justify-center">
+          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-warning opacity-20 duration-1000"></span>
+          <BridgeIcon kind="radar" size="md" />
         </div>
         <div className="flex flex-col gap-1">
           <span
@@ -234,7 +232,7 @@ export function GrammarTrapExercise({
               borderColor: 'color-mix(in srgb, var(--color-vocab) 15%, transparent)',
             }}
           >
-            <span className="text-base mt-0.5">⚠️</span>
+            <BridgeIcon kind="alerta" size="xs" className="mt-0.5" />
             <div className="flex flex-col gap-0.5">
               <span className="text-[9px] font-black uppercase tracking-wider text-warning opacity-80">Armadilha Comum para Brasileiros</span>
               <p

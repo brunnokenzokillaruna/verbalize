@@ -6,6 +6,8 @@ import { buildGrammarSteps } from '@/lib/grammarBridgeSteps';
 import { GrammarStepProgress } from './GrammarStepProgress';
 import { GrammarStepRenderer } from './GrammarStepRenderer';
 import { useGrammarSwipe } from './useGrammarSwipe';
+import { prefetchExamplePhotos } from './ExamplePhoto';
+import { collectExampleSentences } from '@/lib/grammarExampleImage';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import { devLog } from '@/lib/devLog';
 import type { GrammarBridgeResult, LessonTag, SupportedLanguage, VocabImageResult } from '@/types';
@@ -60,6 +62,12 @@ export function GrammarBridgeFlow({
     () => buildGrammarSteps(bridge, language, tag, grammarFocus, dialogueHints),
     [bridge, language, tag, grammarFocus, dialogueHints],
   );
+
+  // Example photos load for the whole flow up front, in step order, so each
+  // one is ready before its step shows (or the step simply has none).
+  useEffect(() => {
+    prefetchExamplePhotos(collectExampleSentences(steps), language);
+  }, [steps, language]);
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [quizAnswered, setQuizAnswered] = useState(false);

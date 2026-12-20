@@ -7,6 +7,7 @@ import {
   stripPronounPrefix,
   TENSE_LABELS,
 } from '@/utils/conjugationHelper';
+import { BridgeIcon } from '@/components/lesson/grammar-bridge/BridgeIcon';
 
 interface ConjugationSpeedExerciseProps {
   data: ConjugationSpeedData;
@@ -98,12 +99,7 @@ export function ConjugationSpeedExercise({
             border: `1px solid ${accentBorder}`,
           }}
         >
-          <div
-            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-base"
-            style={{ backgroundColor: isDrill ? 'color-mix(in srgb, var(--color-verb) 15%, transparent)' : 'color-mix(in srgb, var(--color-verb) 15%, transparent)' }}
-          >
-            ⚡
-          </div>
+          <BridgeIcon kind="raio" size="sm" />
           <div className="flex flex-col gap-1">
             <span
               className="text-[9px] font-black uppercase tracking-[0.2em]"
