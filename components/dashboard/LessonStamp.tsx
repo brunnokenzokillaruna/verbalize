@@ -1,7 +1,7 @@
 'use client';
 
 import { useId, type ReactNode } from 'react';
-import { Lock } from 'lucide-react';
+import { Lock, Play } from 'lucide-react';
 import type { LessonTag } from '@/types';
 import {
   STAMP_CURRENT_COLOR,
@@ -443,9 +443,9 @@ export function LessonStamp({
         ) : (
           <>
             {status === 'current' ? (
-              // Reserved spot for the next stamp: dashed gold outline.
+              // Reserved spot for the next stamp: dashed gold outline of its shape.
               <>
-                <path d={outer} fill={STAMP_CURRENT_COLOR} fillOpacity={0.06} />
+                <path d={outer} fill={STAMP_CURRENT_COLOR} fillOpacity={0.08} />
                 <path
                   d={outer}
                   fill="none"
@@ -454,6 +454,15 @@ export function LessonStamp({
                   strokeDasharray="6.5 4.5"
                   strokeLinejoin="round"
                   strokeLinecap="round"
+                />
+                {/* Soft halo that follows the stamp's own shape. */}
+                <path
+                  d={outer}
+                  fill="none"
+                  stroke={STAMP_CURRENT_COLOR}
+                  strokeWidth={2.4}
+                  strokeLinejoin="round"
+                  className="stamp-current-halo"
                 />
               </>
             ) : (
@@ -482,10 +491,15 @@ export function LessonStamp({
 
       {status === 'current' && (
         <span
-          className="pointer-events-none absolute left-1/2 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 rounded-full px-3 py-1 text-[10px] font-black uppercase tracking-wider text-on-accent shadow-sm"
-          style={{ backgroundColor: 'var(--color-gold-dark)' }}
+          className="pointer-events-none absolute left-1/2 top-1/2 z-10 flex -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full text-on-accent"
+          style={{
+            width: Math.round(size * 0.4),
+            height: Math.round(size * 0.4),
+            backgroundColor: 'var(--color-gold-dark)',
+            boxShadow: '0 2px 0 color-mix(in srgb, var(--color-gold-dark) 55%, black), 0 4px 10px -2px color-mix(in srgb, var(--color-gold-dark) 45%, transparent)',
+          }}
         >
-          Começar
+          <Play size={Math.round(size * 0.18)} strokeWidth={0} fill="currentColor" style={{ marginLeft: Math.round(size * 0.02) }} />
         </span>
       )}
     </span>

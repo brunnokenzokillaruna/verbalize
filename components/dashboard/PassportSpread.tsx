@@ -596,7 +596,7 @@ export function PassportSpread({
                       className={`pp-slot group ${isSelected ? 'is-selected' : ''}`}
                     >
                       <span
-                        className={`inline-flex rounded-full transition-transform duration-150 group-hover:scale-[1.04] group-active:scale-95 ${current ? 'lesson-current-stamp' : ''}`}
+                        className={`inline-flex rounded-full transition-transform duration-150 group-hover:scale-[1.04] group-active:scale-95`}
                       >
                         <LessonStamp
                           tag={tag}

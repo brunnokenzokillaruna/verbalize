@@ -156,7 +156,7 @@ export function LessonPath({
                                 tagLabel,
                               })
                         }
-                        className={`relative flex items-center justify-center bg-transparent border-0 p-0 transition-all duration-150 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary ${isLocked ? 'cursor-default' : 'hover:scale-[1.04] cursor-pointer'} ${isCurrent ? 'lesson-current-stamp' : ''}`}
+                        className={`relative flex items-center justify-center bg-transparent border-0 p-0 transition-all duration-150 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary ${isLocked ? 'cursor-default' : 'hover:scale-[1.04] cursor-pointer'}`}
                         style={{
                           width: nodeSizeActual,
                           height: nodeSizeActual,
