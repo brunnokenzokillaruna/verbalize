@@ -1036,8 +1036,11 @@ export async function updateVocabImage(
     snap = await getDoc(docRef);
   }
 
+  // An empty imageUrl means "no photo can show this word" (parce que,
+  // cependant): the card stays without a photo instead of a misleading one.
   const payload = stripUndefinedDeep({
     imageUrl,
+    imageSkipped: imageUrl ? false : true,
     wordKey: canonicalVocabKey(word),
     uid,
     language,

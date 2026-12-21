@@ -3,7 +3,8 @@
 import { searchPexelsPhotos } from '@/services/pexels';
 import { getCachedImage, saveImageCache } from '@/services/firestore';
 import { sanitizeVocabularyToken } from '@/lib/hookSanitize';
-import { buildVocabImageQueries, pickBestPhoto } from '@/lib/vocabImageSearch';
+import { buildVocabImageQueries, pickBestPhoto, pickPhotoMatchingKeyword } from '@/lib/vocabImageSearch';
+import { normalizeWord } from '@/lib/wordTooltipUtils';
 import { urlsAreSamePhoto } from '@/utils/canonicalImageKey';
 import type { SupportedLanguage, VocabImageResult } from '@/types';
 
@@ -18,6 +19,17 @@ export interface GetVocabImageOptions {
   allowCached?: boolean;
   /** Kept for callers; every search now keeps the closest photo. */
   acceptBestEffort?: boolean;
+  /**
+   * Search only the English keyword (no PT-BR / source-word fallbacks, whose
+   * photos cannot be checked against the meaning) and prefer a photo whose
+   * description names it.
+   */
+  keywordOnly?: boolean;
+  /**
+   * Re-search when the bank photo was picked automatically from another
+   * query, and put the new photo in the bank. Photos the admin reviewed stay.
+   */
+  replaceUnreviewedBank?: boolean;
 }
 
 /**
@@ -46,8 +58,18 @@ export async function getVocabImage(
     const adminRejected = cached?.rejectedImageUrls ?? [];
     const blocked = [...excludeUrls, ...adminRejected];
 
+    const keywordOnly = Boolean(options?.keywordOnly && keywordHint?.trim());
+    const bankIsStale = Boolean(
+      options?.replaceUnreviewedBank &&
+      keywordHint?.trim() &&
+      cached &&
+      !cached.reviewed &&
+      normalizeWord(cached.searchKeyword ?? '') !== normalizeWord(keywordHint),
+    );
+
     if (
       options?.allowCached !== false &&
+      !bankIsStale &&
       cached?.approved &&
       cached.imageUrl &&
       !isRejectedPhoto(cached.imageUrl, blocked)
@@ -55,14 +77,18 @@ export async function getVocabImage(
       return { imageUrl: cached.imageUrl, imageAlt: cached.photographer };
     }
 
-    const queries = buildVocabImageQueries(cleanWord, language, translation, keywordHint);
+    const queries = keywordOnly
+      ? [{ keyword: keywordHint!.trim() }]
+      : buildVocabImageQueries(cleanWord, language, translation, keywordHint);
     for (const query of queries) {
       const candidates = await searchPexelsPhotos(query.keyword, {
-        perPage: 8,
+        perPage: keywordOnly ? 15 : 8,
         maxPages: 1,
         locale: query.locale,
       });
-      const best = pickBestPhoto(candidates, query.keyword, translation, blocked);
+      const best = keywordOnly
+        ? pickPhotoMatchingKeyword(candidates, query.keyword, blocked)
+        : pickBestPhoto(candidates, query.keyword, translation, blocked);
       if (!best) continue;
 
       // Only fill the bank when it has no approved photo for this word yet.
@@ -71,7 +97,7 @@ export async function getVocabImage(
       const bankHasApproved = Boolean(
         cached?.approved && cached.imageUrl && !isRejectedPhoto(cached.imageUrl, adminRejected),
       );
-      if (!bankHasApproved) {
+      if (!bankHasApproved || bankIsStale) {
         await saveImageCache(cacheKey, {
           language,
           imageUrl: best.imageUrl,

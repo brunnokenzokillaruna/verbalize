@@ -79,6 +79,8 @@ export interface UserVocabularyDocument {
   /** Set when the learner explicitly generated this translation, including cognates identical to the source word. */
   translationConfirmed?: boolean;
   imageUrl?: string;
+  /** Set when "Completar" decided no photo can show this word (abstract words). */
+  imageSkipped?: boolean;
   wordType?: 'verb' | 'noun';
   entryType?: 'word' | 'chunk' | 'collocation' | 'expression' | 'phrasal_verb';
   productionCount?: number;

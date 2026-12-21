@@ -52,6 +52,10 @@ export function planVocabImageSync(
       ? entry.imageUrl
       : null;
 
+    // "Completar" found no photo that can show this word (an abstract word):
+    // only a photo the admin picked by hand may fill it later.
+    if (item.imageSkipped && !item.imageUrl && !entry?.reviewed) continue;
+
     if (bankPhoto) {
       if (!item.imageUrl || !urlsAreSamePhoto(item.imageUrl, bankPhoto)) {
         itemUpdates.push({ id: item.id, imageUrl: bankPhoto });

@@ -10,7 +10,7 @@ export function isMissingTranslation(item: UserVocabularyDocument): boolean {
 }
 
 export function isMissingImage(item: UserVocabularyDocument): boolean {
-  return !item.imageUrl;
+  return !item.imageUrl && !item.imageSkipped;
 }
 
 export function needsVocabEnrichment(item: UserVocabularyDocument): boolean {

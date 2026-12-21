@@ -25,6 +25,20 @@ const STOP_WORDS = new Set([
   'do',
 ]);
 
+/** People appear in most stock photos, so they never prove a match alone. */
+const GENERIC_PHOTO_WORDS = new Set([
+  'person',
+  'people',
+  'man',
+  'men',
+  'woman',
+  'women',
+  'girl',
+  'boy',
+  'photo',
+  'image',
+]);
+
 export interface PexelsPhotoCandidate {
   imageUrl: string;
   photographer: string;
@@ -139,4 +153,47 @@ export function pickBestPhoto(
   }));
   scored.sort((a, b) => b.score - a.score || a.index - b.index);
   return scored[0]?.photo ?? null;
+}
+
+/**
+ * For an English keyword: the first photo (Pexels' relevance order) whose
+ * description names the keyword's subject. When no description names it, the
+ * top result stands; it came from an English query that describes the meaning,
+ * which is far closer than a search on the source word itself.
+ */
+export function pickPhotoMatchingKeyword(
+  candidates: PexelsPhotoCandidate[],
+  keyword: string,
+  excludeUrls: string[] = [],
+): PexelsPhotoCandidate | null {
+  const filtered = candidates.filter(
+    (photo) => !excludeUrls.some((excluded) => urlsAreSamePhoto(excluded, photo.imageUrl)),
+  );
+  if (filtered.length === 0) return null;
+
+  const targets = tokenizeMeaning(keyword).filter((token) => !GENERIC_PHOTO_WORDS.has(token));
+  if (targets.length === 0) return filtered[0];
+
+  // "phone" ~ "phones", "answer" ~ "answering"; short words must match whole.
+  const same = (a: string, b: string) => {
+    if (a.replace(/s$/, '') === b.replace(/s$/, '')) return true;
+    const [short, long] = a.length <= b.length ? [a, b] : [b, a];
+    return short.length >= 4 && long.startsWith(short);
+  };
+  const hits = (photo: PexelsPhotoCandidate) => {
+    const alt = tokenizeMeaning(photo.alt || '');
+    return targets.filter((target) => alt.some((token) => same(token, target))).length;
+  };
+
+  let best = filtered[0];
+  let bestHits = hits(best);
+  for (const photo of filtered.slice(1)) {
+    if (bestHits === targets.length) break;
+    const count = hits(photo);
+    if (count > bestHits) {
+      best = photo;
+      bestHits = count;
+    }
+  }
+  return best;
 }
