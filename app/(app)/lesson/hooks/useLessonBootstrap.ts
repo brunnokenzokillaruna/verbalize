@@ -27,7 +27,7 @@ import { translateWord, translateWordsBatch } from '@/app/actions/translateWord'
 import { prefetchVocabImages } from '@/lib/vocabImagePrefetch';
 import { getLessonSceneImage } from '@/app/actions/getLessonSceneImage';
 import { fetchPregeneratedLessonWithWait } from '@/lib/waitForPregeneratedLesson';
-import { deletePregeneratedLesson, getUserVocabulary, getUserMistakes, upsertVocabularyItem, tryStartPregeneratingLesson, abortPregeneratedLesson, getCachedImage, upsertImageCacheTranslation } from '@/services/firestore';
+import { deletePregeneratedLesson, getUserVocabulary, getUserMistakes, upsertVocabularyItem, updateVocabTranslation, tryStartPregeneratingLesson, abortPregeneratedLesson, getCachedImage, upsertImageCacheTranslation } from '@/services/firestore';
 import { sanitizeVocabularyToken } from '@/lib/hookSanitize';
 import { timestampToMillis } from '@/utils/vocabPageHelpers';
 import { MIN_VISUAL_REVIEW_ITEMS } from '@/utils/imageMatchBuilder';
@@ -491,19 +491,36 @@ export function useLessonBootstrap({
 
     if (newVerbsFound.length === 0) return;
 
-    // Register each new verb
-    newVerbsFound.forEach((verb) => {
-      // Upsert to Firestore. We don't wait for completion here (fire-and-forget)
-      // because we want to update the store immediately.
+    // Register each new verb. Fire-and-forget so the store updates at once.
+    const registered = Promise.all(newVerbsFound.map((verb) =>
       upsertVocabularyItem(
         user.uid,
         verb.toLowerCase(),
-        verb, // placeholder translation; updated if user clicks tooltip
+        verb, // placeholder until the in-context gloss below lands
         language,
         undefined,
         'verb'
-      ).catch(console.error);
-    });
+      ).then(() => true, (err) => {
+        console.error(err);
+        return false;
+      }),
+    ));
+
+    // Gloss the verbs with this dialogue as context. Left as placeholders they
+    // were later filled by "Completar" in the library with no context, which
+    // picks whatever meaning comes first and the wrong photo with it.
+    const uid = user.uid;
+    const dialogue = store.hook.dialogue;
+    void (async () => {
+      const batch = await translateWordsBatch(newVerbsFound, language, dialogue, 'initial');
+      const saved = await registered;
+      await Promise.all(newVerbsFound.map(async (verb, index) => {
+        if (!saved[index]) return;
+        const translation = pickBatchTranslation(verb, batch, false);
+        if (!translation) return;
+        await updateVocabTranslation(uid, verb.toLowerCase(), language, translation);
+      }));
+    })().catch((err) => console.error('[lesson] new verb translations failed:', err));
 
     // Update store's knownVocabulary so they don't get re-registered and
     // so the UI can use them if needed.
@@ -731,15 +748,19 @@ export function useLessonBootstrap({
       };
 
       try {
-        for (const word of missingTranslations(lessonItems)) {
-          const cached = await getCachedImage(`${sanitizeVocabularyToken(word)}_${language}`);
-          rememberTranslation(word, cached?.translation, false);
-        }
-
+        // The dialogue decides the meaning. The bank's gloss is shared by every
+        // lesson that uses the word (often another meaning: "décrocher" is
+        // "atender o telefone" in one dialogue and "conseguir" in another),
+        // so it is only a fallback when the in-context batch fails.
         let unresolvedLesson = missingTranslations(lessonItems);
         if (unresolvedLesson.length > 0) {
           const batch = await translateWordsBatch(unresolvedLesson, language, dialogue, 'initial');
           applyBatch(unresolvedLesson, batch, false);
+        }
+
+        for (const word of missingTranslations(lessonItems)) {
+          const cached = await getCachedImage(`${sanitizeVocabularyToken(word)}_${language}`);
+          rememberTranslation(word, cached?.translation, false);
         }
 
         unresolvedLesson = missingTranslations(lessonItems);

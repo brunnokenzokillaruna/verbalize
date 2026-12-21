@@ -1,10 +1,10 @@
 'use client';
 
-import { useState, useEffect, useRef, useCallback } from 'react';
+import { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { Loader2, Languages, AlertCircle, BookMarked } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
 import { getVerbConjugation } from '@/app/actions/getVerbConjugation';
-import { getUserVocabulary, updateVocabTranslation } from '@/services/firestore';
+import { getUserVocabulary, updateVocabImage, updateVocabTranslation } from '@/services/firestore';
 import type { VerbDocument, SupportedLanguage, UserVocabularyDocument } from '@/types';
 import { LANG_META } from './data';
 import { VerbTenseList } from '@/components/verbs/VerbTenseList';
@@ -14,9 +14,12 @@ import { VerbDrillSession } from '@/components/verbs/VerbDrillSession';
 import { VerbSprintCard } from '@/components/verbs/VerbSprintCard';
 import { VerbSearchField } from '@/components/verbs/VerbSearchField';
 import { LearnedVerbsSection, type LearnedVerb } from '@/components/verbs/LearnedVerbsSection';
-import { translateWordsBatch } from '@/app/actions/translateWord';
+import { describeVocabWord } from '@/app/actions/describeVocabWord';
+import { getVocabImage } from '@/app/actions/getVocabImage';
+import { useVocabWordClasses } from '@/hooks/useVocabWordClasses';
+import { isVerbItem } from '@/lib/vocabWordClass';
 import { pickBatchTranslation } from '@/lib/vocabTranslation';
-import { isMissingTranslation } from '@/utils/vocabHelpers';
+import { isMissingImage, isMissingTranslation } from '@/utils/vocabHelpers';
 import { PassportDesk, PassportPageHeader, PassportSheet } from '@/components/ui/PassportDesk';
 import {
   readVerbFromCache,
@@ -25,35 +28,71 @@ import {
 } from '@/utils/verbChallengeStorage';
 
 const SPRINT_POOL_SIZE = 10;
-const VERB_TRANSLATION_BATCH = 12;
+/** Cards filled per visit, so an old bank does not spend the photo quota at once. */
+const VERB_FILL_PER_VISIT = 12;
 
-async function fillMissingVerbTranslations(
+/**
+ * Fills missing translations and photos of learned verbs, most recent first.
+ * Same path as "Completar" in Vocabulário: the main meaning when there is no
+ * translation yet (never one narrow use), and a photo searched in English for
+ * that meaning, checked against Pexels' descriptions.
+ */
+async function fillVerbCards(
   uid: string,
   language: SupportedLanguage,
-  missing: UserVocabularyDocument[],
+  verbs: UserVocabularyDocument[],
   isActive: () => boolean,
-  onTranslated: (id: string, translation: string) => void,
+  onUpdate: (id: string, patch: Partial<UserVocabularyDocument>) => void,
 ) {
-  for (let index = 0; index < missing.length; index += VERB_TRANSLATION_BATCH) {
+  const pending = verbs
+    .filter((item) => isMissingTranslation(item) || isMissingImage(item))
+    .sort((a, b) => (b.firstSeen?.toMillis?.() ?? 0) - (a.firstSeen?.toMillis?.() ?? 0))
+    .slice(0, VERB_FILL_PER_VISIT);
+
+  for (const item of pending) {
     if (!isActive()) return;
-    const batch = missing.slice(index, index + VERB_TRANSLATION_BATCH);
-    const results = await translateWordsBatch(
-      batch.map((item) => item.word),
-      language,
-      undefined,
-      'initial',
-    );
-    for (const item of batch) {
-      if (!isActive()) return;
-      const translation = pickBatchTranslation(item.word, results, false);
-      if (!translation) continue;
-      try {
-        await updateVocabTranslation(uid, item.word, language, translation, item.id);
-      } catch (err) {
-        console.error('[verbs] Falha ao salvar tradução de', item.word, err);
+    const needsTranslation = isMissingTranslation(item);
+    try {
+      const described = await describeVocabWord(
+        item.word,
+        language,
+        needsTranslation ? undefined : item.translation,
+      );
+      if (!described || !isActive()) continue;
+
+      let translation = item.translation;
+      if (needsTranslation) {
+        const picked = pickBatchTranslation(
+          item.word,
+          described.translation ? [{ word: item.word, translation: described.translation }] : null,
+          false,
+        );
+        if (picked) {
+          translation = picked;
+          await updateVocabTranslation(uid, item.word, language, picked, item.id);
+          onUpdate(item.id, { translation: picked, translationConfirmed: true });
+        }
+      }
+
+      if (!isMissingImage(item)) continue;
+      if (!described.imageKeyword) {
+        await updateVocabImage(uid, item.word, language, '', item.id);
+        onUpdate(item.id, { imageSkipped: true });
         continue;
       }
-      onTranslated(item.id, translation);
+      const meaning = translation && translation !== item.word ? translation : undefined;
+      const image = await getVocabImage(item.word, meaning ?? item.word, language, [], undefined, {
+        translation: meaning,
+        precomputedKeyword: described.imageKeyword,
+        keywordOnly: true,
+        replaceUnreviewedBank: true,
+      });
+      if (image?.imageUrl) {
+        await updateVocabImage(uid, item.word, language, image.imageUrl, item.id);
+        onUpdate(item.id, { imageUrl: image.imageUrl });
+      }
+    } catch (err) {
+      console.error('[verbs] Falha ao completar', item.word, err);
     }
   }
 }
@@ -67,7 +106,7 @@ export default function VerbsPage() {
   const [verb, setVerb] = useState<VerbDocument | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [selectedTense, setSelectedTense] = useState('present');
-  const [learnedVerbs, setLearnedVerbs] = useState<LearnedVerb[]>([]);
+  const [vocabItems, setVocabItems] = useState<UserVocabularyDocument[]>([]);
   const [verbsLoading, setVerbsLoading] = useState(true);
 
   // Drill state
@@ -98,24 +137,9 @@ export default function VerbsPage() {
     getUserVocabulary(uid, language)
       .then((items) => {
         if (!active) return;
-        const verbItems = items.filter((item) => item.wordType === 'verb');
-        setLearnedVerbs(
-          verbItems.map((item) => ({
-            id: item.id,
-            word: item.word,
-            translation: isMissingTranslation(item) ? undefined : item.translation.trim(),
-            firstSeen: item.firstSeen?.toMillis?.() ?? 0,
-          })),
-        );
-        const missing = verbItems.filter(isMissingTranslation);
-        if (missing.length > 0) {
-          void fillMissingVerbTranslations(uid, language, missing, () => active, (id, translation) => {
-            setLearnedVerbs((current) => current.map((verb) => (
-              verb.id === id ? { ...verb, translation } : verb
-            )));
-          });
-        }
+        setVocabItems(items);
       })
+      .catch((err) => console.error('[verbs] Falha ao carregar verbos', err))
       .finally(() => {
         if (active) setVerbsLoading(false);
       });
@@ -123,6 +147,39 @@ export default function VerbsPage() {
       active = false;
     };
   }, [profile?.uid, language]);
+
+  // Older banks saved many verbs as nouns; this sorts them once.
+  useVocabWordClasses(profile?.uid, vocabItems, language, setVocabItems);
+
+  const verbItems = useMemo(() => vocabItems.filter(isVerbItem), [vocabItems]);
+  const learnedVerbs = useMemo<LearnedVerb[]>(() => verbItems.map((item) => ({
+    id: item.id,
+    word: item.word,
+    translation: isMissingTranslation(item) ? undefined : item.translation.trim(),
+    imageUrl: item.imageUrl,
+    firstSeen: item.firstSeen?.toMillis?.() ?? 0,
+  })), [verbItems]);
+
+  // Each update re-renders verbItems, so the run must not stop on that: it
+  // stops only when the page closes or the language changes.
+  const fillStarted = useRef(new Set<string>());
+  const fillLanguage = useRef<SupportedLanguage | null>(null);
+  useEffect(() => {
+    fillLanguage.current = language;
+    return () => {
+      fillLanguage.current = null;
+    };
+  }, [language]);
+  useEffect(() => {
+    const uid = profile?.uid;
+    if (!uid) return;
+    const fresh = verbItems.filter((item) => !fillStarted.current.has(item.id));
+    if (fresh.length === 0) return;
+    fresh.forEach((item) => fillStarted.current.add(item.id));
+    void fillVerbCards(uid, language, fresh, () => fillLanguage.current === language, (id, patch) => {
+      setVocabItems((current) => current.map((item) => (item.id === id ? { ...item, ...patch } : item)));
+    });
+  }, [profile?.uid, language, verbItems]);
 
   useEffect(() => {
     if (!profile?.uid) return;

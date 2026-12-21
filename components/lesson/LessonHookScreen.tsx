@@ -186,6 +186,27 @@ export function LessonHookScreen({
         }
       />
 
+      {!hideText && ((newVocabulary?.length ?? 0) > 0 || (newVerbs?.length ?? 0) > 0) && (
+        <div className="flex flex-wrap items-center gap-2 text-[13px] font-semibold" aria-label="Legenda das cores">
+          {(newVocabulary?.length ?? 0) > 0 && (
+            <span
+              className="rounded-lg px-2 py-0.5"
+              style={{ color: 'var(--color-vocab)', backgroundColor: 'var(--color-vocab-bg)' }}
+            >
+              Palavra nova
+            </span>
+          )}
+          {(newVerbs?.length ?? 0) > 0 && (
+            <span
+              className="rounded-lg px-2 py-0.5"
+              style={{ color: 'var(--color-verb)', backgroundColor: 'var(--color-verb-bg)' }}
+            >
+              Verbo novo
+            </span>
+          )}
+        </div>
+      )}
+
       {sceneImage?.imageUrl && (
         <LessonSceneBanner sceneImage={sceneImage} title={bannerTitle} subtitle={bannerSubtitle} />
       )}

@@ -1,4 +1,5 @@
 import { useState, useCallback, useMemo, useRef } from 'react';
+import { suitsImageMatch } from '@/lib/vocabWordClass';
 import { generateVocabReview } from '@/app/actions/generateVocabReview';
 import type { VocabReviewItem } from '@/app/actions/generateVocabReview';
 import { updateVocabSrsAfterReview, markVocabularyProduced } from '@/services/firestore';
@@ -59,7 +60,8 @@ export function useVocabReview(
 
   const visualImagePool = useMemo(
     () =>
-      items.map((item) => ({
+      // Photos only for things and actions: a phrase is hard to match to one.
+      items.filter(suitsImageMatch).map((item) => ({
         word: item.word,
         translation: item.translation,
         imageUrl: item.imageUrl,
@@ -69,7 +71,7 @@ export function useVocabReview(
 
   const prepareVisualSession = useCallback(
     (session: UserVocabularyDocument[]) =>
-      getVisualReviewPlayableItems(session, visualImagePool),
+      getVisualReviewPlayableItems(session.filter(suitsImageMatch), visualImagePool),
     [visualImagePool],
   );
 

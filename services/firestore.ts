@@ -25,7 +25,7 @@ import {
   PREGEN_SCHEMA_VERSION,
   SEPARATE_PASSIVE_SRS,
 } from '@/lib/practiceExercises/constants';
-import type { UserDocument, UserVocabularyDocument, ImageCacheDocument, AudioCacheDocument, VerbDocument, LessonMistakeDocument, PregeneratedLessonDocument, SupportedLanguage, ProficiencyLevel, LessonLogDocument } from '@/types';
+import type { UserDocument, UserVocabularyDocument, VocabWordClass, ImageCacheDocument, AudioCacheDocument, VerbDocument, LessonMistakeDocument, PregeneratedLessonDocument, SupportedLanguage, ProficiencyLevel, LessonLogDocument } from '@/types';
 import { canPersistAudioCache, toAudioCacheWriteData, type AudioCachePayload } from '@/lib/audioCache';
 import { calculateNextReview } from '@/lib/srs';
 import { isDueForReview, isReviewedToday, formatLocalDay } from '@/utils/vocabPageHelpers';
@@ -1014,6 +1014,26 @@ export async function updateVocabTranslation(
  * Patches the imageUrl field of an existing vocabulary item.
  * Used to lazily enrich missing images on the vocabulary page.
  */
+/**
+ * Saves the verb / word / expression class of already-saved vocabulary
+ * (doc ids from getUserVocabulary). Verbs also get wordType 'verb', which the
+ * verbs page and the lesson read.
+ */
+export async function updateVocabWordClasses(
+  uid: string,
+  updates: Array<{ id: string; wordClass: VocabWordClass }>,
+): Promise<void> {
+  if (updates.length === 0) return;
+  if (!(await ensureFirestoreAuth(uid))) return;
+  const db = await getDb();
+  await Promise.all(updates.map(({ id, wordClass }) =>
+    updateDoc(doc(db, 'user_vocabulary', id), {
+      wordClass,
+      ...(wordClass === 'verb' ? { wordType: 'verb' } : {}),
+    }).catch((err) => console.warn('[updateVocabWordClasses]', id, err)),
+  ));
+}
+
 export async function updateVocabImage(
   uid: string,
   word: string,
