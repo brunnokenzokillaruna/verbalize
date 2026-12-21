@@ -160,6 +160,67 @@ export default function VerbsPage() {
     firstSeen: item.firstSeen?.toMillis?.() ?? 0,
   })), [verbItems]);
 
+  // Photo of the open verb: the learner's card when it has one, otherwise
+  // the same search the cards use (saved on the card when it is theirs).
+  const [heroImage, setHeroImage] = useState<string | null | undefined>(undefined);
+  const openVerbKey = verb ? `${verb.infinitive.toLowerCase()}|${language}` : '';
+  const openVerbItem = useMemo(
+    () => (verb ? verbItems.find((item) => item.word.trim().toLowerCase() === verb.infinitive.trim().toLowerCase()) : undefined),
+    [verb, verbItems],
+  );
+  const openVerbImage = openVerbItem?.imageUrl;
+  useEffect(() => {
+    if (!verb) {
+      setHeroImage(undefined);
+      return;
+    }
+    if (openVerbImage) {
+      setHeroImage(openVerbImage);
+      return;
+    }
+    if (openVerbItem?.imageSkipped) {
+      setHeroImage(null);
+      return;
+    }
+    let active = true;
+    setHeroImage(undefined);
+    void (async () => {
+      const translation = openVerbItem && !isMissingTranslation(openVerbItem)
+        ? openVerbItem.translation
+        : verb.translation;
+      const described = await describeVocabWord(verb.infinitive, language, translation || undefined);
+      if (!described?.imageKeyword) {
+        if (active) setHeroImage(null);
+        return;
+      }
+      const meaning = translation || described.translation || undefined;
+      const image = await getVocabImage(verb.infinitive, meaning ?? verb.infinitive, language, [], undefined, {
+        translation: meaning,
+        precomputedKeyword: described.imageKeyword,
+        keywordOnly: true,
+        replaceUnreviewedBank: true,
+      });
+      if (!active) return;
+      setHeroImage(image?.imageUrl ?? null);
+      const uid = profile?.uid;
+      if (image?.imageUrl && uid && openVerbItem) {
+        await updateVocabImage(uid, openVerbItem.word, language, image.imageUrl, openVerbItem.id);
+        setVocabItems((current) => current.map((item) => (
+          item.id === openVerbItem.id ? { ...item, imageUrl: image.imageUrl } : item
+        )));
+      }
+    })().catch((err) => {
+      console.error('[verbs] Falha ao buscar imagem do verbo', err);
+      if (active) setHeroImage(null);
+    });
+    return () => {
+      active = false;
+    };
+    // openVerbItem is read only through openVerbImage / its id, so a card
+    // update does not restart the search.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [openVerbKey, openVerbImage, openVerbItem?.id, openVerbItem?.imageSkipped]);
+
   // Each update re-renders verbItems, so the run must not stop on that: it
   // stops only when the page closes or the language changes.
   const fillStarted = useRef(new Set<string>());
@@ -364,6 +425,7 @@ export default function VerbsPage() {
                 translation={verb.translation}
                 language={language}
                 langLabel={langMeta.label}
+                imageUrl={heroImage}
                 onClear={clearVerbResult}
               />
 

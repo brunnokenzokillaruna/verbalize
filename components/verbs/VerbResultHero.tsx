@@ -1,4 +1,5 @@
-import { ArrowLeft } from 'lucide-react';
+import Image from 'next/image';
+import { ArrowLeft, Loader2 } from 'lucide-react';
 import { AudioPlayerButton } from '@/components/lesson/AudioPlayerButton';
 import type { SupportedLanguage } from '@/types';
 
@@ -7,6 +8,8 @@ type VerbResultHeroProps = {
   translation: string;
   language: SupportedLanguage;
   langLabel: string;
+  /** Photo of the verb's meaning; undefined while it loads, null when none fits. */
+  imageUrl?: string | null;
   onClear: () => void;
 };
 
@@ -16,6 +19,7 @@ export function VerbResultHero({
   translation,
   language,
   langLabel,
+  imageUrl,
   onClear,
 }: VerbResultHeroProps) {
   return (
@@ -28,6 +32,27 @@ export function VerbResultHero({
         <ArrowLeft size={16} strokeWidth={2.25} aria-hidden />
         Seus verbos
       </button>
+
+      {imageUrl !== null && (
+        <div
+          className="relative w-full overflow-hidden rounded-2xl border border-border"
+          style={{ aspectRatio: '16/9', backgroundColor: 'var(--color-verb-bg)' }}
+        >
+          {imageUrl ? (
+            <Image
+              src={imageUrl}
+              alt={translation ? `${infinitive}: ${translation}` : infinitive}
+              fill
+              sizes="(max-width: 768px) 100vw, 640px"
+              className="object-cover"
+            />
+          ) : (
+            <div className="absolute inset-0 flex items-center justify-center" aria-label="Carregando imagem">
+              <Loader2 size={22} className="animate-spin" style={{ color: 'var(--color-verb)' }} aria-hidden />
+            </div>
+          )}
+        </div>
+      )}
 
       <div className="flex items-center justify-between gap-4">
         <div className="min-w-0 flex-1">
