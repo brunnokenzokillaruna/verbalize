@@ -173,8 +173,8 @@ export function FlashcardReviewSession({
     if (correct) {
       const nextStreak = streak + 1;
       setStreak(nextStreak);
-      playAnswer(true);
       if (nextStreak >= 2) playCombo(nextStreak);
+      else playAnswer(true);
     } else {
       setStreak(0);
       playAnswer(false);
