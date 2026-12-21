@@ -166,6 +166,17 @@
   --color-warning-bg:     var(--color-amarelo-50);
   --color-warning-border: var(--color-amarelo-300);
   --color-info:           var(--color-azul-500);
+
+  /* Passport stamp inks: one per lesson type, outside the app palette on purpose. */
+  --stamp-ink-blue:    #2456c9;
+  --stamp-ink-red:     #c62839;
+  --stamp-ink-green:   #138a4e;
+  --stamp-ink-violet:  #7a3cc8;
+  --stamp-ink-orange:  #d2600f;
+  --stamp-ink-slate:   #56606e;
+  --stamp-ink-teal:    #0d8288;
+  --stamp-ink-magenta: #bf2f86;
+  --stamp-ink-sienna:  #8a5a2b;
   --color-info-bg:        var(--color-azul-50);
   --color-highlight:      var(--color-amarelo-400);
   --color-highlight-bg:   var(--color-amarelo-100);
@@ -247,6 +258,16 @@
   --color-warning-bg:     color-mix(in srgb, var(--color-amarelo-400) 12%, var(--color-neutro-900));
   --color-warning-border: var(--color-amarelo-800);
   --color-info:           var(--color-azul-300);
+
+  --stamp-ink-blue:    #7fa6ff;
+  --stamp-ink-red:     #ff7a86;
+  --stamp-ink-green:   #4cd38c;
+  --stamp-ink-violet:  #b691f5;
+  --stamp-ink-orange:  #ff9f57;
+  --stamp-ink-slate:   #a9b3c1;
+  --stamp-ink-teal:    #4fd1d6;
+  --stamp-ink-magenta: #f57cc4;
+  --stamp-ink-sienna:  #d6a574;
   --color-info-bg:        color-mix(in srgb, var(--color-azul-400) 20%, var(--color-neutro-900));
   --color-highlight:      var(--color-amarelo-400);
   --color-highlight-bg:   color-mix(in srgb, var(--color-amarelo-400) 16%, var(--color-neutro-900));
@@ -542,18 +563,17 @@ body {
   animation: pulse-ring 2s ease-out infinite;
 }
 
-/* Passport stamp — soft gold halo for the current (unstamped) lesson */
-.lesson-current-stamp {
-  position: relative;
+/* Passport stamp — soft gold halo for the current (unstamped) lesson.
+   It is drawn from the stamp's own outline, so it fits every stamp shape. */
+@keyframes stamp-current-halo {
+  0%   { transform: scale(1);    opacity: 0.55; }
+  80%  { transform: scale(1.16); opacity: 0; }
+  100% { transform: scale(1.16); opacity: 0; }
 }
-.lesson-current-stamp::before {
-  content: '';
-  position: absolute;
-  inset: -10px;
-  border-radius: 50%;
-  border: 2px dashed color-mix(in srgb, var(--color-gold) 45%, transparent);
-  animation: pulse-ring 2.4s ease-out infinite;
-  pointer-events: none;
+.stamp-current-halo {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: stamp-current-halo 2.4s ease-out infinite;
 }
 
 /* ─── Duo-style 3D button effect ─────────────────────────────────────────────── */
@@ -735,7 +755,7 @@ body {
   .animate-swipe-hint-right,
   .duo-tooltip,
   .lesson-current-dot::before,
-  .lesson-current-stamp::before,
+  .stamp-current-halo,
   .tuca * {
     animation: none !important;
   }

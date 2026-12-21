@@ -33,31 +33,33 @@ export const STAMP_STYLES: Record<LessonTag, { label: string; abbr: string }> = 
 
 /**
  * Passport-ink stamp designs, one per lesson type (see TAG_VARIANT). Each pairs
- * its own shape with its own ink, so no two lesson types share a look.
+ * its own shape with its own ink. The inks live outside the app palette on
+ * purpose (--stamp-ink-* in globals.css), so no two lesson types share a colour
+ * and none of them looks like the gold of the lesson waiting to be started.
  */
 export const STAMP_VARIANTS: StampVariant[] = [
-  { shape: 'ticket', color: 'var(--color-info)' },
-  { shape: 'oval', color: 'var(--color-vocab)' },
-  { shape: 'ring', color: 'var(--color-success)' },
-  { shape: 'rect', color: 'var(--color-verb)' },
-  { shape: 'pill', color: 'var(--color-gold-dark)' },
-  { shape: 'seal', color: 'var(--color-text-secondary)' },
-  { shape: 'hexagon', color: 'var(--color-primary-dark)' },
-  { shape: 'shield', color: 'var(--color-text-primary)' },
-  { shape: 'arch', color: 'var(--color-gold)' },
+  { shape: 'ticket', color: 'var(--stamp-ink-blue)' },
+  { shape: 'oval', color: 'var(--stamp-ink-red)' },
+  { shape: 'ring', color: 'var(--stamp-ink-green)' },
+  { shape: 'rect', color: 'var(--stamp-ink-violet)' },
+  { shape: 'pill', color: 'var(--stamp-ink-orange)' },
+  { shape: 'seal', color: 'var(--stamp-ink-slate)' },
+  { shape: 'hexagon', color: 'var(--stamp-ink-teal)' },
+  { shape: 'shield', color: 'var(--stamp-ink-magenta)' },
+  { shape: 'arch', color: 'var(--stamp-ink-sienna)' },
 ];
 
 /** Each lesson type has its own stamp design (index into STAMP_VARIANTS). */
 const TAG_VARIANT: Record<LessonTag, number> = {
   VOC: 0, // ticket, blue
-  DIAL: 1, // oval, gold
+  DIAL: 1, // oval, red
   GRAM: 2, // double circle, green
-  PRON: 3, // rectangle, deep blue
-  EXPR: 4, // rounded label, dark gold
+  PRON: 3, // rectangle, violet
+  EXPR: 4, // rounded label, orange
   REVIEW: 5, // scalloped seal, slate
-  VERB: 6, // hexagon, dark green
-  MISS: 7, // shield, navy ink
-  CULT: 8, // arch, yellow gold
+  VERB: 6, // hexagon, teal
+  MISS: 7, // shield, magenta
+  CULT: 8, // arch, sienna
 };
 
 export function stampVariantIndex(tag: LessonTag | string): number {
