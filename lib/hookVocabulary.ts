@@ -1,5 +1,6 @@
 import { sanitizeVocabularyToken } from '@/lib/hookSanitize';
-import { buildKnownVocabularyMatcher, canonicalVocabKey } from '@/lib/vocabCanonical';
+import { buildKnownVocabularyMatcher, canonicalVocabKey, vocabVariantKeys } from '@/lib/vocabCanonical';
+import { stripDefiniteArticle } from '@/lib/frenchArticle';
 
 /**
  * Character names used in dialogue generation (pickHookNames / pickNames).
@@ -73,7 +74,7 @@ const STATIC_EXCLUDED_VOCAB = new Set(
 );
 
 function isExcludedVocabularyWord(word: string, dynamicExcluded: Set<string>): boolean {
-  const key = canonicalVocabKey(word);
+  const key = canonicalVocabKey(stripDefiniteArticle(word));
   if (!key) return true;
   return STATIC_EXCLUDED_VOCAB.has(key) || dynamicExcluded.has(key);
 }
@@ -168,7 +169,8 @@ function extractFreshWordsFromDialogue(
 ): string[] {
   if (need <= 0) return [];
 
-  const excludeSet = new Set(exclude.map(canonicalVocabKey));
+  // "le poste" also rules out a bare "poste" token.
+  const excludeSet = new Set(exclude.flatMap(vocabVariantKeys));
   const tokens = dialogue
     .split(/[\s,.!?;:«»"“”'’‘()[\]\-—–…]+/)
     .map(sanitizeVocabularyToken)

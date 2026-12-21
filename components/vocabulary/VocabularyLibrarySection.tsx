@@ -6,6 +6,7 @@ import { SectionHeading } from '@/components/ui/SectionHeading';
 import { VocabCard } from '@/components/vocabulary/VocabCard';
 import { VocabListRow } from '@/components/vocabulary/VocabListRow';
 import { normalizeForSearch, type SrsFilter } from '@/utils/vocabPageHelpers';
+import { stripDefiniteArticle } from '@/lib/frenchArticle';
 import type { UserVocabularyDocument, SupportedLanguage } from '@/types';
 
 /** Words shown before "Mostrar mais" in the recent view. */
@@ -107,9 +108,12 @@ export function VocabularyLibrarySection({
   const byRecent = useMemo(() => [...items].sort((a, b) => getFirstSeenMs(b) - getFirstSeenMs(a)), [items]);
   const byLetter = useMemo(() => {
     const groups = new Map<string, UserVocabularyDocument[]>();
-    const sorted = [...items].sort((a, b) => a.word.localeCompare(b.word, language));
+    // "le poste" is listed under P: the article is not part of the order.
+    const sorted = [...items].sort((a, b) =>
+      stripDefiniteArticle(a.word).localeCompare(stripDefiniteArticle(b.word), language),
+    );
     for (const item of sorted) {
-      const letter = normalizeForSearch(item.word).charAt(0).toUpperCase() || '#';
+      const letter = normalizeForSearch(stripDefiniteArticle(item.word)).charAt(0).toUpperCase() || '#';
       groups.set(letter, [...(groups.get(letter) ?? []), item]);
     }
     return [...groups.entries()].sort(([a], [b]) => a.localeCompare(b));

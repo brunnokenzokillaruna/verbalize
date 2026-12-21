@@ -21,6 +21,7 @@ import { VisualReviewSession } from '@/components/vocabulary/VisualReviewSession
 
 import { useVocabEnrich } from '@/hooks/useVocabEnrich';
 import { useVocabWordClasses } from '@/hooks/useVocabWordClasses';
+import { useVocabArticles } from '@/hooks/useVocabArticles';
 import { wordClassOf } from '@/lib/vocabWordClass';
 import { useVocabReview } from '@/hooks/useVocabReview';
 import {
@@ -130,6 +131,7 @@ export default function VocabularyPage() {
 
   const { enrichingWords, handleEnrichItem } = useVocabEnrich(user, items, language, setItems);
   useVocabWordClasses(user?.uid, items, language, setItems);
+  useVocabArticles(user?.uid, items, language, setItems);
 
   const {
     isReviewActive,

@@ -1,4 +1,5 @@
 import { cleanWordToken, normalizeWord } from '@/lib/wordTooltipUtils';
+import { stripDefiniteArticle } from '@/lib/frenchArticle';
 import type { SupportedLanguage } from '@/types';
 
 /**
@@ -119,7 +120,7 @@ function tokenize(text: string): string[] {
 function buildForbiddenLemmaSet(words: string[]): Set<string> {
   const set = new Set<string>();
   for (const word of words) {
-    const lemma = normalizeWord(cleanWordToken(word));
+    const lemma = normalizeWord(cleanWordToken(stripDefiniteArticle(word)));
     if (lemma.length < 3) continue;
     if (shouldIgnoreForbiddenLemma(lemma)) continue;
     set.add(lemma);

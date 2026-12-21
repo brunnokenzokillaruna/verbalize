@@ -1,4 +1,5 @@
 import { isIrregularFormOf } from '@/lib/irregularVerbForms';
+import { stripDefiniteArticle } from '@/lib/frenchArticle';
 import type { GrammarBridgeResult, SupportedLanguage, TranslateWordResult } from '@/types';
 
 /** Strip diacritics so e.g. "achète" and "achete" compare equal. */
@@ -25,7 +26,8 @@ export function tooltipCacheKey(
 export function matchesVocab(token: string, vocabWords: string[]): boolean {
   const normToken = normalizeWord(cleanWordToken(token));
   for (const vocab of vocabWords) {
-    const normVocab = normalizeWord(vocab);
+    // "le poste" is highlighted on "poste" in the dialogue.
+    const normVocab = normalizeWord(stripDefiniteArticle(vocab));
     if (normToken === normVocab) return true;
     const stemLen = Math.max(3, normVocab.length - 2);
     const stem = normVocab.slice(0, stemLen);
@@ -44,6 +46,10 @@ export function lookupVocabTranslation(
   const clean = normalizeWord(cleanWordToken(word));
   for (const [key, value] of Object.entries(vocabTranslations)) {
     if (normalizeWord(key) === clean) return value;
+  }
+  // A tapped "poste" finds the lesson word "le poste".
+  for (const [key, value] of Object.entries(vocabTranslations)) {
+    if (normalizeWord(stripDefiniteArticle(key)) === clean) return value;
   }
   return undefined;
 }

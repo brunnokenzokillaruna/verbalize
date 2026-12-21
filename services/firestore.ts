@@ -1034,6 +1034,26 @@ export async function updateVocabWordClasses(
   ));
 }
 
+/**
+ * Saves the article check of older French items (doc ids from
+ * getUserVocabulary): a noun's `word` becomes "le poste" / "la gare", and every
+ * checked item is marked so it is not asked about again.
+ */
+export async function updateVocabArticles(
+  uid: string,
+  updates: Array<{ id: string; word?: string }>,
+): Promise<void> {
+  if (updates.length === 0) return;
+  if (!(await ensureFirestoreAuth(uid))) return;
+  const db = await getDb();
+  await Promise.all(updates.map(({ id, word }) =>
+    updateDoc(doc(db, 'user_vocabulary', id), {
+      articleChecked: true,
+      ...(word ? { word, wordKey: canonicalVocabKey(word) } : {}),
+    }).catch((err) => console.warn('[updateVocabArticles]', id, err)),
+  ));
+}
+
 export async function updateVocabImage(
   uid: string,
   word: string,

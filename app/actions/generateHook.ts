@@ -5,6 +5,7 @@ import { validateDialogueCoherence } from '@/lib/validateDialogueCoherence';
 import {
   buildLearnerProfileLine,
   buildMinimalHookPrompt,
+  newVocabularyArticleRule,
   DIALOGUE_LINE_RANGES,
   resolveHookLocale,
   spokenDialogueGuidance,
@@ -578,8 +579,8 @@ Output ONLY this JSON object (no extra text):
 Rules:
 - dialogue must have between ${minLines} and ${maxLines} lines
 - dialogueTranslations: one short PT-BR string per dialogue line (max 15 words each)
-- newVocabulary: EXACTLY 2 DISTINCT NON-VERB words as plain lowercase strings (no **, no quotes). Both must appear verbatim in the dialogue.
-- dialogueVerbs: List EVERY verb used in the dialogue in its infinitive form.
+- newVocabulary: EXACTLY 2 DISTINCT NON-VERB words as plain lowercase strings (no **, no quotes). Both must appear verbatim in the dialogue${language === 'fr' ? ' (a noun\'s article may differ there)' : ''}.
+${newVocabularyArticleRule(language) ? `${newVocabularyArticleRule(language)}\n` : ''}- dialogueVerbs: List EVERY verb used in the dialogue in its infinitive form.
 - NEVER include days of the week, months of the year, or proper nouns in newVocabulary.
 - Do NOT include imageKeywords, imageMatchOptions, or vocabTranslations — those are fetched separately.${tag === 'MISS' ? `
 - rolePlayConsequences: optional — at most 1 alternate NPC line when the learner's previous turn was inadequate.` : ''}`;

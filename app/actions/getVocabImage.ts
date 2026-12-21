@@ -3,6 +3,8 @@
 import { searchPexelsPhotos } from '@/services/pexels';
 import { getCachedImage, saveImageCache } from '@/services/firestore';
 import { sanitizeVocabularyToken } from '@/lib/hookSanitize';
+import { stripDefiniteArticle } from '@/lib/frenchArticle';
+import { vocabImageBankKey } from '@/lib/vocabImageBankSync';
 import { buildVocabImageQueries, cleanGlossForImageQuery, pickBestPhoto, pickPhotoMatchingKeyword } from '@/lib/vocabImageSearch';
 import { normalizeWord } from '@/lib/wordTooltipUtils';
 import { urlsAreSamePhoto } from '@/utils/canonicalImageKey';
@@ -52,11 +54,15 @@ export async function getVocabImage(
   options?: GetVocabImageOptions,
 ): Promise<VocabImageResult | null> {
   try {
-    const cleanWord = sanitizeVocabularyToken(word);
-    const cacheKey = `${cleanWord}_${language}`;
+    // "le poste" is searched and stored as "poste", so both share one photo.
+    const cleanWord = sanitizeVocabularyToken(stripDefiniteArticle(word));
+    const cacheKey = vocabImageBankKey(word, language);
     const translation = options?.translation?.trim();
     const keywordHint = options?.precomputedKeyword ?? precomputedKeyword;
-    const cached = await getCachedImage(cacheKey);
+    const legacyKey = `${sanitizeVocabularyToken(word)}_${language}`;
+    const cached =
+      (await getCachedImage(cacheKey)) ??
+      (legacyKey !== cacheKey ? await getCachedImage(legacyKey) : null);
     const adminRejected = cached?.rejectedImageUrls ?? [];
     const blocked = [...excludeUrls, ...adminRejected];
 

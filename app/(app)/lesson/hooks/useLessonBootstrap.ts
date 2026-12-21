@@ -42,6 +42,7 @@ import {
 import { filterHookVocabularyForKnownWords, filterKnownFromNewChunks } from '@/lib/hookVocabulary';
 import { collectDialogueTranslationTargets } from '@/lib/dialogueNarration';
 import { tooltipCacheKey } from '@/lib/wordTooltipUtils';
+import { vocabImageBankKey } from '@/lib/vocabImageBankSync';
 import { getInitialPhase } from '@/app/(app)/lesson/hooks/useLessonFlow';
 import type {
   GrammarBridgeResult,
@@ -107,7 +108,7 @@ async function buildVocabImagePool(
 
   const hydrated = await Promise.all(
     missing.map(async (item) => {
-      const cacheKey = `${sanitizeVocabularyToken(item.word)}_${language}`;
+      const cacheKey = vocabImageBankKey(item.word, language);
       const cached = await getCachedImage(cacheKey).catch(() => null);
       if (!cached?.approved || !cached.imageUrl) return null;
       return poolItemFromVocabDoc(item, cached.imageUrl);
@@ -759,7 +760,7 @@ export function useLessonBootstrap({
         }
 
         for (const word of missingTranslations(lessonItems)) {
-          const cached = await getCachedImage(`${sanitizeVocabularyToken(word)}_${language}`);
+          const cached = await getCachedImage(vocabImageBankKey(word, language));
           rememberTranslation(word, cached?.translation, false);
         }
 
@@ -807,7 +808,7 @@ export function useLessonBootstrap({
       await Promise.all(lessonItems.map(async (word) => {
         const translation = lookupStoredTranslation(useLessonStore.getState().vocabTranslations, word);
         if (!translation || isUntranslatedCopy(word, translation)) return;
-        const cacheKey = `${sanitizeVocabularyToken(word)}_${language}`;
+        const cacheKey = vocabImageBankKey(word, language);
         const cached = await getCachedImage(cacheKey);
         if (cached?.translation && !isUntranslatedCopy(word, cached.translation)) return;
         await upsertImageCacheTranslation(cacheKey, translation, language);

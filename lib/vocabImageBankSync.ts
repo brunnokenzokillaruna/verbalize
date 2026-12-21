@@ -1,10 +1,14 @@
+import { stripDefiniteArticle } from '@/lib/frenchArticle';
 import { sanitizeVocabularyToken } from '@/lib/hookSanitize';
 import { urlsAreSamePhoto } from '@/utils/canonicalImageKey';
 import type { ImageCacheDocument, SupportedLanguage, UserVocabularyDocument } from '@/types';
 
-/** image_cache key for a vocabulary word, as getVocabImage writes it. */
+/**
+ * image_cache key for a vocabulary word, as getVocabImage writes it. "le
+ * poste" and "poste" share one photo: the key leaves out the article.
+ */
 export function vocabImageBankKey(word: string, language: SupportedLanguage): string {
-  return `${sanitizeVocabularyToken(word)}_${language}`;
+  return `${sanitizeVocabularyToken(stripDefiniteArticle(word))}_${language}`;
 }
 
 export interface VocabImageUpdate {

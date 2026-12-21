@@ -91,6 +91,11 @@ export interface UserVocabularyDocument {
    */
   wordClass?: VocabWordClass;
   entryType?: 'word' | 'chunk' | 'collocation' | 'expression' | 'phrasal_verb';
+  /**
+   * French only: set once the item was checked for its definite article.
+   * Nouns then read "le poste" / "la gare" in `word`; other words stay bare.
+   */
+  articleChecked?: boolean;
   productionCount?: number;
   encounterCount?: number;
   knowledgeMode?: 'passive' | 'active';
