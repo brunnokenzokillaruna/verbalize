@@ -1,7 +1,7 @@
 'use client';
 
 import { useId, type ReactNode } from 'react';
-import { Lock, Play } from 'lucide-react';
+import { Lock } from 'lucide-react';
 import type { LessonTag } from '@/types';
 import {
   STAMP_CURRENT_COLOR,
@@ -405,30 +405,30 @@ export function LessonStamp({
       aria-hidden="true"
     >
       <svg width={size} height={size} viewBox="0 0 100 100" className="overflow-visible">
+        <defs>
+          {/* Worn rubber-stamp ink: wobbly edges plus small un-inked specks. */}
+          <filter id={`${uid}-ink`} x="-8%" y="-8%" width="116%" height="116%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed={noise} result="wobble" />
+            <feDisplacementMap
+              in="SourceGraphic"
+              in2="wobble"
+              scale="1.4"
+              xChannelSelector="R"
+              yChannelSelector="G"
+              result="rough"
+            />
+            <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="3" seed={noise + 11} result="grain" />
+            <feColorMatrix
+              in="grain"
+              type="matrix"
+              values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.2 0 0 0 2.35"
+              result="specks"
+            />
+            <feComposite in="rough" in2="specks" operator="in" />
+          </filter>
+        </defs>
         {status === 'completed' ? (
           <>
-            <defs>
-              {/* Worn rubber-stamp ink: wobbly edges plus small un-inked specks. */}
-              <filter id={`${uid}-ink`} x="-8%" y="-8%" width="116%" height="116%">
-                <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed={noise} result="wobble" />
-                <feDisplacementMap
-                  in="SourceGraphic"
-                  in2="wobble"
-                  scale="1.4"
-                  xChannelSelector="R"
-                  yChannelSelector="G"
-                  result="rough"
-                />
-                <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="3" seed={noise + 11} result="grain" />
-                <feColorMatrix
-                  in="grain"
-                  type="matrix"
-                  values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.2 0 0 0 2.35"
-                  result="specks"
-                />
-                <feComposite in="rough" in2="specks" operator="in" />
-              </filter>
-            </defs>
             <g filter={`url(#${uid}-ink)`} opacity={0.92}>
               <StampArt
                 shape={design.shape}
@@ -443,18 +443,26 @@ export function LessonStamp({
         ) : (
           <>
             {status === 'current' ? (
-              // Reserved spot for the next stamp: dashed gold outline of its shape.
+              // Reserved spot for the next stamp: a dashed outline of its shape and
+              // a round "start" seal, inked with the same worn texture as earned stamps.
               <>
-                <path d={outer} fill={STAMP_CURRENT_COLOR} fillOpacity={0.08} />
-                <path
-                  d={outer}
-                  fill="none"
-                  stroke={STAMP_CURRENT_COLOR}
-                  strokeWidth={2.8}
-                  strokeDasharray="6.5 4.5"
-                  strokeLinejoin="round"
-                  strokeLinecap="round"
-                />
+                <mask id={`${uid}-play`}>
+                  <circle cx="50" cy="50" r="19" fill="white" />
+                  <path d="M45 40.5L60.5 50L45 59.5z" fill="black" strokeLinejoin="round" />
+                </mask>
+                <g filter={`url(#${uid}-ink)`} opacity={0.92}>
+                  <path d={outer} fill={STAMP_CURRENT_COLOR} fillOpacity={0.1} />
+                  <path
+                    d={outer}
+                    fill="none"
+                    stroke={STAMP_CURRENT_COLOR}
+                    strokeWidth={3.4}
+                    strokeDasharray="7 4.5"
+                    strokeLinejoin="round"
+                    strokeLinecap="round"
+                  />
+                  <circle cx="50" cy="50" r="19" fill={STAMP_CURRENT_COLOR} mask={`url(#${uid}-play)`} />
+                </g>
                 {/* Soft halo that follows the stamp's own shape. */}
                 <path
                   d={outer}
@@ -489,19 +497,6 @@ export function LessonStamp({
         />
       )}
 
-      {status === 'current' && (
-        <span
-          className="pointer-events-none absolute left-1/2 top-1/2 z-10 flex -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full text-on-accent"
-          style={{
-            width: Math.round(size * 0.4),
-            height: Math.round(size * 0.4),
-            backgroundColor: 'var(--color-gold-dark)',
-            boxShadow: '0 2px 0 color-mix(in srgb, var(--color-gold-dark) 55%, black), 0 4px 10px -2px color-mix(in srgb, var(--color-gold-dark) 45%, transparent)',
-          }}
-        >
-          <Play size={Math.round(size * 0.18)} strokeWidth={0} fill="currentColor" style={{ marginLeft: Math.round(size * 0.02) }} />
-        </span>
-      )}
     </span>
   );
 }
