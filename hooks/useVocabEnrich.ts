@@ -1,6 +1,7 @@
 import { useState, useCallback, type Dispatch, type SetStateAction } from 'react';
 import { translateWord, translateWordsBatch } from '@/app/actions/translateWord';
 import { getVocabImage } from '@/app/actions/getVocabImage';
+import { describeVocabWord } from '@/app/actions/describeVocabWord';
 import { updateVocabTranslation, updateVocabImage } from '@/services/firestore';
 import { findVocabularyItem, wordsMatchCanonically } from '@/lib/vocabCanonical';
 import { pickBatchTranslation } from '@/lib/vocabTranslation';
@@ -52,10 +53,24 @@ export function useVocabEnrich(
       try {
         let translation = item.translation;
         let imageUrl = item.imageUrl;
+        let imageSkipped = item.imageSkipped;
         let translationSaved = false;
 
+        // One call gives the main meaning (no lesson context here, so no
+        // narrow idiom) and an English photo query for that same meaning.
+        const description = await describeVocabWord(
+          word,
+          language,
+          needsTranslation ? undefined : item.translation,
+        );
+
         if (needsTranslation) {
-          const resolved = await resolveLibraryTranslation(word, language);
+          const described = pickBatchTranslation(
+            word,
+            description?.translation ? [{ word, translation: description.translation }] : null,
+            false,
+          );
+          const resolved = described ?? await resolveLibraryTranslation(word, language);
           if (resolved) {
             translation = resolved;
             await updateVocabTranslation(user.uid, word, language, translation, item.id);
@@ -68,20 +83,33 @@ export function useVocabEnrich(
             ? translation.trim()
             : undefined;
           try {
-            const imgResult = await getVocabImage(word, meaning ?? item.word, language, [], undefined, {
-              translation: meaning,
-              acceptBestEffort: true,
-            });
-            if (imgResult?.imageUrl) {
-              imageUrl = imgResult.imageUrl;
-              await updateVocabImage(user.uid, word, language, imageUrl, item.id);
+            if (description && !description.imageKeyword) {
+              // Abstract word: a random photo would teach the wrong meaning.
+              await updateVocabImage(user.uid, word, language, '', item.id);
+              imageSkipped = true;
+            } else {
+              const imgResult = await getVocabImage(word, meaning ?? item.word, language, [], undefined, {
+                translation: meaning,
+                acceptBestEffort: true,
+                ...(description?.imageKeyword
+                  ? {
+                      precomputedKeyword: description.imageKeyword,
+                      keywordOnly: true,
+                      replaceUnreviewedBank: true,
+                    }
+                  : {}),
+              });
+              if (imgResult?.imageUrl) {
+                imageUrl = imgResult.imageUrl;
+                await updateVocabImage(user.uid, word, language, imageUrl, item.id);
+              }
             }
           } catch (err) {
             console.error('[handleEnrichItem] Image failed for', word, err);
           }
         }
 
-        if (translationSaved || imageUrl !== item.imageUrl) {
+        if (translationSaved || imageUrl !== item.imageUrl || imageSkipped !== item.imageSkipped) {
           setItems((prev) =>
             prev.map((v) => (
               wordsMatchCanonically(v.word, word)
@@ -89,6 +117,7 @@ export function useVocabEnrich(
                     ...v,
                     translation,
                     imageUrl,
+                    imageSkipped,
                     ...(translationSaved ? { translationConfirmed: true } : {}),
                   }
                 : v
