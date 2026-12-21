@@ -178,14 +178,21 @@ export interface LessonLogDocument {
 // ─── Verbs ────────────────────────────────────────────────────────────────────
 
 /** Per-tense pedagogy card persisted on the verb cache (Verb Explorer). */
+export interface VerbTenseExample {
+  target: string;
+  portuguese: string;
+}
+
 export interface VerbTenseGuide {
-  /** Short PT-BR tip: when to use this tense. */
-  whenToUse: string;
-  /** One contextual example that uses this tense of the verb. */
-  example: {
-    target: string;
-    portuguese: string;
-  };
+  /**
+   * One example per usage category, keyed by the category id from
+   * `lib/verbs/tenseUsage.ts` (e.g. imperfect → states, habits, background).
+   */
+  examples?: Record<string, VerbTenseExample>;
+  /** Legacy: single example from verbs saved before usage categories. Read-only fallback. */
+  example?: VerbTenseExample;
+  /** Legacy: old stored "when to use" copy. Ignored; the page reads the static copy. */
+  whenToUse?: string;
 }
 
 export interface VerbDocument {
@@ -217,7 +224,7 @@ export interface VerbDocument {
   tableVersion?: number;
 
   /**
-   * One guide per available tense (whenToUse + example).
+   * Example sentences per available tense, one per usage category.
    * Cached in Firestore so Verb Explorer never re-asks the model.
    */
   tenseGuides?: Partial<Record<keyof VerbDocument['conjugations'], VerbTenseGuide>>;

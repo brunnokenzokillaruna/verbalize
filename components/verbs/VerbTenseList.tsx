@@ -4,8 +4,8 @@ import { useEffect, useRef } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { AudioPlayerButton } from '@/components/lesson/AudioPlayerButton';
 import { TENSE_GROUPS, TENSE_LABELS } from '@/app/(app)/verbs/data';
-import { getTenseUsage } from '@/lib/verbs/tenseUsage';
-import type { VerbDocument, SupportedLanguage, VerbTenseGuide } from '@/types';
+import { getTenseUsage, resolveTenseExamples } from '@/lib/verbs/tenseUsage';
+import type { VerbDocument, SupportedLanguage } from '@/types';
 import type { VerbTenseKey } from '@/lib/verbs/tenseKeys';
 import { extractVerbOnlyForm, getConjugationAudioText } from '@/utils/conjugationHelper';
 
@@ -18,21 +18,6 @@ interface VerbTenseListProps {
 
 const FR_SINGULAR = new Set(['je', 'tu', 'il', 'elle', 'on']);
 const EN_SINGULAR = new Set(['I', 'you', 'he', 'she', 'it']);
-
-function resolveGuide(
-  verb: VerbDocument,
-  tense: VerbTenseKey,
-  language: SupportedLanguage,
-): VerbTenseGuide {
-  const stored = verb.tenseGuides?.[tense];
-  return {
-    whenToUse: stored?.whenToUse?.trim() || getTenseUsage(tense, language),
-    example: {
-      target: stored?.example?.target?.trim() ?? '',
-      portuguese: stored?.example?.portuguese?.trim() ?? '',
-    },
-  };
-}
 
 function splitForms(
   forms: Record<string, string>,
@@ -108,7 +93,14 @@ export function VerbTenseList({ verb, selectedTense, onSelectTense, language }: 
 
   const activeIndex = availableTenses.indexOf(activeTense);
   const forms = verb.conjugations[activeTense as keyof typeof verb.conjugations];
-  const guide = resolveGuide(verb, activeTense as VerbTenseKey, language);
+  // The "when to use" copy always comes from the app, never from the stored verb,
+  // so it can be improved without touching verbs students already generated.
+  const whenToUse = getTenseUsage(activeTense as VerbTenseKey, language);
+  const examples = resolveTenseExamples(
+    verb.tenseGuides?.[activeTense as VerbTenseKey],
+    activeTense as VerbTenseKey,
+    language,
+  );
   const nextTense = availableTenses[activeIndex + 1];
   const prevTense = availableTenses[activeIndex - 1];
   const formGroups = forms ? splitForms(forms, language) : null;
@@ -173,9 +165,7 @@ export function VerbTenseList({ verb, selectedTense, onSelectTense, language }: 
           <h3 className="mt-0.5 font-display text-[26px] sm:text-[28px] font-bold leading-tight tracking-tight text-text-primary">
             {activeLabel}
           </h3>
-          {guide.whenToUse && (
-            <p className="mt-2 max-w-[62ch] text-[15px] leading-relaxed text-text-secondary">{guide.whenToUse}</p>
-          )}
+          <p className="mt-2 max-w-[62ch] text-[15px] leading-relaxed text-text-secondary">{whenToUse}</p>
         </div>
 
         {formGroups && (
@@ -185,19 +175,28 @@ export function VerbTenseList({ verb, selectedTense, onSelectTense, language }: 
           </div>
         )}
 
-        {guide.example.target && (
-          <figure className="rounded-xl px-4 py-3.5" style={{ backgroundColor: 'var(--color-surface-raised)' }}>
-            <figcaption className="text-[13px] font-semibold text-text-muted">Exemplo</figcaption>
-            <div className="mt-1 flex items-start gap-3">
-              <blockquote className="min-w-0 flex-1">
-                <p className="font-display text-[17px] font-semibold leading-snug text-text-primary">{guide.example.target}</p>
-                {guide.example.portuguese && (
-                  <p className="mt-1 text-sm leading-relaxed text-text-secondary">{guide.example.portuguese}</p>
-                )}
-              </blockquote>
-              <AudioPlayerButton text={guide.example.target} language={language} size="sm" />
-            </div>
-          </figure>
+        {examples.length > 0 && (
+          <div className="rounded-xl px-4 py-3.5" style={{ backgroundColor: 'var(--color-surface-raised)' }}>
+            <h4 className="text-[13px] font-semibold text-text-muted">
+              {examples.length > 1 ? 'Exemplos' : 'Exemplo'}
+            </h4>
+            <ul className="mt-1 divide-y divide-border">
+              {examples.map(({ label, example }) => (
+                <li key={label ?? example.target} className="py-2.5 first:pt-1 last:pb-0">
+                  {label && (
+                    <p className="text-[13px] font-bold text-text-secondary">{label}</p>
+                  )}
+                  <div className="mt-0.5 flex items-start gap-3">
+                    <blockquote className="min-w-0 flex-1">
+                      <p className="font-display text-[17px] font-semibold leading-snug text-text-primary">{example.target}</p>
+                      <p className="mt-1 text-sm leading-relaxed text-text-secondary">{example.portuguese}</p>
+                    </blockquote>
+                    <AudioPlayerButton text={example.target} language={language} size="sm" />
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
         )}
       </div>
 
