@@ -10,7 +10,8 @@ const CHIP_LABELS: Record<string, string> = {
   comp: 'Complemento',
 };
 
-export function formulaParts(formula: string): string[] {
+export function formulaParts(formula: string | null | undefined): string[] {
+  if (typeof formula !== 'string') return [];
   return formula
     .split(/\s*\+\s*/)
     .map((part) => part.trim())

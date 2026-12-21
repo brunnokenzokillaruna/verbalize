@@ -219,6 +219,58 @@ function stripEmojiDeep<T>(value: T): T {
   return value;
 }
 
+type ParsedGrammarBridge = z.infer<typeof grammarBridgeSchema>;
+
+function withoutNullKeys(value: unknown): unknown {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return value;
+  return Object.fromEntries(Object.entries(value).filter(([, v]) => v !== null && v !== undefined));
+}
+
+/** The longest valid list: invalid items dropped, then cut to the schema's max. */
+function salvageList(field: z.ZodType, items: unknown[]): unknown[] | undefined {
+  const valid = items
+    .map(withoutNullKeys)
+    .filter((item) => field.safeParse([item]).success);
+  for (let n = valid.length; n > 0; n--) {
+    const result = field.safeParse(valid.slice(0, n));
+    if (result.success) return result.data as unknown[];
+  }
+  return undefined;
+}
+
+/**
+ * Field by field validation of a bridge that failed the schema as a whole:
+ * every valid field is kept, an invalid one is dropped (or, for a list, only
+ * its invalid items), so no screen receives a field of the wrong shape.
+ */
+export function salvageGrammarBridge(raw: unknown): ParsedGrammarBridge {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {} as ParsedGrammarBridge;
+  const shape = grammarBridgeSchema.shape as Record<string, z.ZodType>;
+  const out: Record<string, unknown> = {};
+  for (const [key, value] of Object.entries(raw)) {
+    const field = shape[key];
+    if (!field) {
+      // Fields outside the schema (timeline, formation…) have their own sanitizers.
+      out[key] = value;
+      continue;
+    }
+    if (value === null || value === undefined) continue;
+    const whole = field.safeParse(value);
+    if (whole.success) {
+      out[key] = whole.data;
+      continue;
+    }
+    if (Array.isArray(value)) {
+      const list = salvageList(field, value);
+      if (list?.length) out[key] = list;
+      continue;
+    }
+    const retried = field.safeParse(withoutNullKeys(value));
+    if (retried.success) out[key] = retried.data;
+  }
+  return out as ParsedGrammarBridge;
+}
+
 function normalizeGrammarBridgeShape(
   raw: GrammarBridgeResult | null | undefined,
   language: SupportedLanguage = 'fr',
@@ -227,7 +279,9 @@ function normalizeGrammarBridgeShape(
   if (!raw) return null;
 
   const parsed = grammarBridgeSchema.safeParse(raw);
-  const data = parsed.success ? parsed.data : raw;
+  // One bad field (a null, a missing "portuguese") used to send the whole
+  // unchecked object on, and the lesson screen crashed on it. Keep what is valid.
+  const data = parsed.success ? parsed.data : salvageGrammarBridge(raw);
 
   const hasNewFormat =
     data.insight ||

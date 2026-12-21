@@ -4,7 +4,8 @@
 
 import type { GrammarBridgeResult } from '@/types';
 
-function normalizeText(text: string): string {
+function normalizeText(text: string | null | undefined): string {
+  if (typeof text !== 'string') return '';
   return text
     .toLowerCase()
     .normalize('NFD')
@@ -100,9 +101,10 @@ export function shouldIncludeSynthesis(bridge: GrammarBridgeResult): boolean {
 }
 
 /** Extract significant words from target phrases for transfer dedup. */
-export function extractContentWords(...phrases: string[]): Set<string> {
+export function extractContentWords(...phrases: Array<string | null | undefined>): Set<string> {
   const words = new Set<string>();
   for (const phrase of phrases) {
+    if (typeof phrase !== 'string') continue;
     const clean = normalizeText(phrase.replace(/\^\^/g, ''));
     for (const w of clean.split(' ')) {
       if (w.length > 3) words.add(w);

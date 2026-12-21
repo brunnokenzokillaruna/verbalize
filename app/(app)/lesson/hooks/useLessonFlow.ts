@@ -285,19 +285,26 @@ export function useLessonFlow({
       store.setIsLoading(true);
       const tBridge = performance.now();
       const fromCache = !!grammarBridgePrefetchRef.current;
-      const bridge = await (
-        grammarBridgePrefetchRef.current ??
-        generateGrammarBridge({
-          dialogue: store.hook.dialogue,
-          grammarFocus: store.lesson.tag === 'VOC' ? store.lesson.grammarFocus : store.hook.grammarFocus,
-          language: store.lesson.language,
-          tag: store.lesson.tag,
-          lessonRole: store.lesson.lessonRole,
-          level: store.lesson.level,
-          curriculumFocus: store.lesson.grammarFocus,
-          lessonId: store.lesson.id,
-        })
-      );
+      let bridge: GrammarBridgeResult | null = null;
+      try {
+        bridge = await (
+          grammarBridgePrefetchRef.current ??
+          generateGrammarBridge({
+            dialogue: store.hook.dialogue,
+            grammarFocus: store.lesson.tag === 'VOC' ? store.lesson.grammarFocus : store.hook.grammarFocus,
+            language: store.lesson.language,
+            tag: store.lesson.tag,
+            lessonRole: store.lesson.lessonRole,
+            level: store.lesson.level,
+            curriculumFocus: store.lesson.grammarFocus,
+            lessonId: store.lesson.id,
+          })
+        );
+      } catch (err) {
+        // A failed request (network, server timeout) skips the explanation
+        // instead of leaving the learner stuck on the dialogue.
+        console.error('[useLessonFlow] Grammar bridge request failed:', err);
+      }
       devLog(`[Timing] Grammar bridge (${fromCache ? 'do cache' : 'gerado agora'}): ${(performance.now() - tBridge).toFixed(0)}ms`);
       grammarBridgePrefetchRef.current = null;
       if (bridge) {

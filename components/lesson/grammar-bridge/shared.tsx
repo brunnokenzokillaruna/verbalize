@@ -59,7 +59,8 @@ export function GrammarFlagAvatar({
   );
 }
 
-export function stripHighlights(text: string): string {
+export function stripHighlights(text: string | null | undefined): string {
+  if (typeof text !== 'string') return '';
   return text.replace(/\^\^/g, '');
 }
 

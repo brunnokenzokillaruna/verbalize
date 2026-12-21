@@ -7,7 +7,6 @@ import { isChunkLoadError, reloadForNewDeploy } from '@/lib/chunkLoadRecovery';
 
 export default function Error({
   error,
-  reset,
 }: {
   error: Error & { digest?: string };
   reset: () => void;
@@ -22,12 +21,11 @@ export default function Error({
     if (chunkError && reloadForNewDeploy()) setReloading(true);
   }, [error, chunkError]);
 
+  // reset() only re-renders the same screen with the same data, so it breaks
+  // again (and on a lesson, ends in the browser's own error page). A reload
+  // starts the page fresh.
   const handleRetry = () => {
-    if (chunkError) {
-      window.location.reload();
-      return;
-    }
-    reset();
+    window.location.reload();
   };
 
   if (reloading) {
