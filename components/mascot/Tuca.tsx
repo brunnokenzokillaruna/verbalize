@@ -74,11 +74,10 @@ const FACES: Record<TucaExpression, Face> = {
   },
   pensativo: {
     jaw: -36,
-    brow: 'M124 54C136 50 152 54 164 62',
-    pupil: { x: 147, y: 99, r: 13 },
+    brow: 'M122 52C130 42 150 40 162 48',
+    pupil: { x: 141, y: 87, r: 13 },
     eye: 'aberto',
     tongue: false,
-    lid: 'M118 60H176V80L118 84Z',
   },
   quase: {
     jaw: -22,
@@ -217,11 +216,7 @@ export function Tuca({
             <path d={face.brow} fill="none" stroke={C.face} strokeWidth="5" strokeLinecap="round" />
 
             {face.drop && (
-              <path fill="#8fd3ff" d="M96 58C96 58 88 70 88 75C88 80 92 83 96 83C100 83 104 80 104 75C104 70 96 58 96 58Z" />
-            )}
-
-            {face.jaw >= 0 && (
-              <path d="M178 142C171 144 166 140 164 134" fill="none" stroke={C.corpo} strokeWidth="3.5" strokeLinecap="round" />
+              <path className="tuca-gota" fill="#8fd3ff" d="M96 58C96 58 88 70 88 75C88 80 92 83 96 83C100 83 104 80 104 75C104 70 96 58 96 58Z" />
             )}
 
             <g clipPath={`url(#${jawClip})`}>
@@ -257,6 +252,14 @@ export function Tuca({
           <path fill={C.cachecol} d="M94 176C120 192 172 196 206 174C212 184 210 196 202 202C170 216 122 214 94 198C88 190 88 182 94 176Z" />
           <path fill={C.cachecol} d="M150 200L136 246L156 238L168 252L176 204Z" />
           <path fill={C.cachecolSombra} d="M150 200L176 204L172 214L152 210Z" />
+
+          {motion === 'pensar' && (
+            <g className="tuca-reticencias" fill={C.corpo}>
+              <circle cx="214" cy="30" r="5" />
+              <circle cx="232" cy="26" r="6" />
+              <circle cx="253" cy="22" r="7" />
+            </g>
+          )}
 
           {full && (
             <g className="tuca-asa-d">
