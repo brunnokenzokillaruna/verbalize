@@ -1,3 +1,4 @@
+import { stripDefiniteArticle } from '@/lib/frenchArticle';
 import type { UserVocabularyDocument, VocabWordClass } from '@/types';
 
 const EXPRESSION_ENTRY_TYPES = new Set(['chunk', 'collocation', 'expression']);
@@ -25,7 +26,8 @@ export function wordClassOf(
 ): VocabWordClass {
   const known = knownWordClass(item);
   if (known) return known;
-  return /\s/.test(item.word.trim()) ? 'expression' : 'word';
+  // "le poste" is one noun with its article, not a phrase.
+  return /\s/.test(stripDefiniteArticle(item.word)) ? 'expression' : 'word';
 }
 
 export function isVerbItem(item: Pick<UserVocabularyDocument, 'word' | 'wordClass' | 'wordType' | 'entryType'>): boolean {

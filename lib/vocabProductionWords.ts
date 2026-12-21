@@ -1,3 +1,4 @@
+import { stripDefiniteArticle } from '@/lib/frenchArticle';
 import type { Exercise } from '@/types';
 
 function tokenizePhrase(text: string): string[] {
@@ -38,7 +39,13 @@ export function resolveProductionVocabulary(
   exercise: Exercise,
   lessonVocabulary: string[],
 ): string[] {
-  const lessonByLower = new Map(lessonVocabulary.map((w) => [w.toLowerCase(), w]));
+  // "le poste" is produced when the learner writes "poste".
+  const lessonByLower = new Map(
+    lessonVocabulary.flatMap((w) => [
+      [stripDefiniteArticle(w).toLowerCase(), w] as const,
+      [w.toLowerCase(), w] as const,
+    ]),
+  );
   const explicit = extractExplicitProductionWords(exercise)
     .map((w) => lessonByLower.get(w.toLowerCase()))
     .filter((w): w is string => Boolean(w));

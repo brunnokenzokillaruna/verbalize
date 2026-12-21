@@ -47,6 +47,15 @@ const COMPACT_LEVEL: Record<ProficiencyLevel, string> = {
 };
 
 /** Few-shot rhythm + register. The model copies this more than abstract rules. */
+/**
+ * French nouns are taught with their definite article so the learner meets the
+ * gender in the vocabulary step ("le poste", "la gare"). Empty for English.
+ */
+export function newVocabularyArticleRule(language: SupportedLanguage): string {
+  if (language !== 'fr') return '';
+  return `- newVocabulary nouns ALWAYS carry their French definite article, so the learner learns the gender: "le poste", "la gare", "l'expérience", "les lunettes" (only for nouns used in the plural). Never "un"/"une"/"du". Adjectives, adverbs and other non-nouns stay bare ("rapide", "souvent"). The noun itself must appear in the dialogue; the determiner there may differ (un poste, ce poste).`;
+}
+
 export function spokenDialogueGuidance(
   language: SupportedLanguage,
   level: ProficiencyLevel,
@@ -356,7 +365,7 @@ Rules:
 - A 1–3 word reaction counts as a full line. Most other lines stay short. Fragments are correct.
 - PREMISE ALIGNMENT: If speaker A frames something negatively (too expensive, too tiring, disappointing…), speaker B must agree, disagree, or nuance — NOT only enthusiastic positives that contradict it
 - Exactly 2 newVocabulary items (non-verbs, lowercase, appear in dialogue)
-- NEVER include days of the week, months of the year, speaker names, or other proper nouns in newVocabulary (e.g. Alice, Marie, Paris)
+${newVocabularyArticleRule(language) ? `${newVocabularyArticleRule(language)}\n` : ''}- NEVER include days of the week, months of the year, speaker names, or other proper nouns in newVocabulary (e.g. Alice, Marie, Paris)
 - ${translationRule}
 - ${NATURAL_PT_BR_RULE_COMPACT}
 - grammarFocus: one sentence describing grammar used
