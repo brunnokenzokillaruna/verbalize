@@ -122,6 +122,19 @@ const C = {
 } as const;
 
 const VIEWBOX = { corpo: '0 0 320 360', cabeca: '44 16 266 238' } as const;
+/** A cabeça pensando abre espaço no alto para a nuvem de pensamento. */
+const VIEWBOX_CABECA_PENSANDO = '44 0 274 254';
+
+/** Círculos que formam a nuvem de pensamento (cx, cy, r), acima do bico. */
+const NUVEM: ReadonlyArray<readonly [number, number, number]> = [
+  [238, 30, 10],
+  [248, 26, 14],
+  [258, 34, 11],
+  [268, 18, 16],
+  [280, 32, 13],
+  [292, 20, 15],
+  [304, 30, 11],
+];
 
 export function Tuca({
   expression = 'feliz',
@@ -135,7 +148,8 @@ export function Tuca({
   const uid = useId().replace(/:/g, '');
   const face = FACES[expression];
   const full = variant === 'corpo';
-  const [, , vw, vh] = VIEWBOX[variant].split(' ').map(Number);
+  const viewBox = variant === 'cabeca' && motion === 'pensar' ? VIEWBOX_CABECA_PENSANDO : VIEWBOX[variant];
+  const [, , vw, vh] = viewBox.split(' ').map(Number);
   // Falando, o bico parte do sorriso aberto e a animação fecha e abre.
   const jaw = motion === 'falar' ? 0 : face.jaw;
   const eyeClip = `tuca-olho-${uid}`;
@@ -143,7 +157,7 @@ export function Tuca({
 
   return (
     <svg
-      viewBox={VIEWBOX[variant]}
+      viewBox={viewBox}
       width={size}
       height={(size * vh) / vw}
       className={`tuca tuca--${motion} ${className}`}
@@ -254,10 +268,24 @@ export function Tuca({
           <path fill={C.cachecolSombra} d="M150 200L176 204L172 214L152 210Z" />
 
           {motion === 'pensar' && (
-            <g className="tuca-reticencias" fill={C.corpo}>
-              <circle cx="214" cy="30" r="5" />
-              <circle cx="232" cy="26" r="6" />
-              <circle cx="253" cy="22" r="7" />
+            <g className="tuca-pensamento">
+              {/* Bolhinhas que sobem da cabeça até a nuvem: o sinal clássico de "pensando" */}
+              <circle className="tuca-bolha tuca-bolha-1" cx="205" cy="44" r="4" fill="#fff" stroke={C.corpo} strokeWidth="2.5" />
+              <circle className="tuca-bolha tuca-bolha-2" cx="216" cy="33" r="6" fill="#fff" stroke={C.corpo} strokeWidth="2.5" />
+              <g className="tuca-nuvem">
+                {/* Contorno: os mesmos círculos com traço grosso, cobertos pelo preenchimento */}
+                <g fill="none" stroke={C.corpo} strokeWidth="5">
+                  {NUVEM.map(([cx, cy, r]) => <circle key={`c${cx}`} cx={cx} cy={cy} r={r} />)}
+                </g>
+                <g fill="#fff">
+                  {NUVEM.map(([cx, cy, r]) => <circle key={`f${cx}`} cx={cx} cy={cy} r={r} />)}
+                </g>
+                <g className="tuca-reticencias" fill={C.corpo}>
+                  <circle cx="254" cy="26" r="4.5" />
+                  <circle cx="271" cy="26" r="4.5" />
+                  <circle cx="288" cy="26" r="4.5" />
+                </g>
+              </g>
             </g>
           )}
 

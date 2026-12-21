@@ -22,7 +22,7 @@ export function LessonLoadingScreen() {
     <PassportDesk>
       <div className="flex min-h-dvh flex-col items-center justify-center gap-6 px-6" role="status" aria-live="polite">
         <div className="animate-scale-in">
-          <Tuca size={128} expression="feliz" motion="pensar" />
+          <Tuca size={150} expression="pensativo" motion="pensar" />
         </div>
 
         <div className="flex max-w-xs flex-col items-center text-center">
