@@ -130,6 +130,9 @@ export default function DashboardPage() {
           firstName={firstName}
           currentStreak={currentStreak}
           totalLessonsCompleted={profile.totalLessonsCompleted}
+          nextLessonTitle={activeLessonObj?.uiTitle}
+          lessonsDone={frontierIndex}
+          lessonsTotal={allLessons.length}
         />
 
         <PassportSpread
