@@ -13,6 +13,7 @@ import { LessonProgressHeader } from '@/components/lesson/LessonProgressHeader';
 import { LessonLoadingScreen } from '@/components/lesson/LessonLoadingScreen';
 import { LessonErrorScreen } from '@/components/lesson/LessonErrorScreen';
 import { LessonPhaseContent } from '@/components/lesson/LessonPhaseContent';
+import { LessonStepBoundary } from '@/components/lesson/LessonStepBoundary';
 import { LessonContinueButton } from '@/components/lesson/LessonContinueButton';
 import { LessonCompleteViews } from '@/components/lesson/LessonCompleteViews';
 import { PassportDesk } from '@/components/ui/PassportDesk';
@@ -315,6 +316,11 @@ export default function LessonPage() {
           phase === 'grammar' ? 'pb-20' : 'pb-40'
         }`}
       >
+        <LessonStepBoundary
+          stepKey={`${phase}-${store.exerciseIndex}-${store.reviewIndex}-${store.checkpointProductionIndex}`}
+          // A broken grammar card shouldn't cost the lesson: go on to the exercises.
+          onSkip={phase === 'grammar' ? advanceFromGrammar : undefined}
+        >
         <LessonPhaseContent
           phase={phase}
           exerciseAnswer={exerciseAnswer}
@@ -338,6 +344,7 @@ export default function LessonPage() {
           onComprehensionAnswer={handleComprehensionAnswer}
           onDebriefExit={() => router.push('/profile')}
         />
+        </LessonStepBoundary>
 
         {(phase === 'grammar' || phase === 'phonetics' || phase === 'role-play') &&
           store.exercisesPrefetchStatus === 'error' &&

@@ -62,7 +62,8 @@ const MAX_QUERY_WORDS = 3;
  * Returns the Portuguese photo query for a sentence, or null when nothing
  * concrete is left (a sentence made only of grammar words gets no photo).
  */
-export function buildGrammarExampleQuery(portuguese: string): string | null {
+export function buildGrammarExampleQuery(portuguese: string | null | undefined): string | null {
+  if (typeof portuguese !== 'string' || !portuguese) return null;
   const tokens = portuguese
     .replace(/\^\^/g, '')
     .replace(/\([^)]*\)/g, ' ')
