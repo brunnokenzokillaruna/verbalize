@@ -273,8 +273,8 @@ export function useVocabReview(
       if (correct) {
         const nextStreak = streakRef.current + 1;
         streakRef.current = nextStreak;
-        playAnswer(true);
         if (nextStreak >= 2) playCombo(nextStreak);
+        else playAnswer(true);
       } else {
         streakRef.current = 0;
         playAnswer(false);
@@ -348,8 +348,8 @@ export function useVocabReview(
       if (correct) {
         const nextStreak = streakRef.current + 1;
         streakRef.current = nextStreak;
-        playAnswer(true);
         if (nextStreak >= 2) playCombo(nextStreak);
+        else playAnswer(true);
       } else {
         streakRef.current = 0;
         playAnswer(false);

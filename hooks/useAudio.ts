@@ -3,6 +3,7 @@
 import { useState, useCallback, useRef } from 'react';
 import { synthesizeSpeech } from '@/app/actions/synthesizeSpeech';
 import { playTrimmedMp3Base64, type TtsPlaybackHandle } from '@/utils/ttsPlayback';
+import { trackVoiceElement } from '@/hooks/useSoundEffects';
 import type { SupportedLanguage } from '@/types';
 
 /**
@@ -72,6 +73,7 @@ export function useAudio(fixedVoice?: string) {
 
     const audio = new Audio(`data:audio/mp3;base64,${base64}`);
     audioRef.current = audio;
+    trackVoiceElement(audio);
     audio.onplay = () => setIsPlaying(true);
     audio.onended = onEnded;
     audio.onerror = onEnded;

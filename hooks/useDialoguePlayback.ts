@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { fetchDialogueAudioChunks, parseDialogueLines } from '@/lib/dialogueAudio';
 import { getPlaybackRateForLevel } from '@/lib/immersion';
+import { trackVoiceElement } from '@/hooks/useSoundEffects';
 import type { SupportedLanguage } from '@/types';
 
 interface UseDialoguePlaybackOptions {
@@ -44,6 +45,7 @@ export function useDialoguePlayback({
       setIsPlaying(true);
       const audio = new Audio();
       audioRef.current = audio;
+      trackVoiceElement(audio);
 
       function playIndex(i: number) {
         if (session !== playSessionRef.current) return;
