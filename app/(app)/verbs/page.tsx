@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { Loader2, Languages, AlertCircle, BookMarked } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
-import { getVerbConjugation } from '@/app/actions/getVerbConjugation';
+import { getVerbConjugation, getVerbWithExamples } from '@/app/actions/getVerbConjugation';
 import { getUserVocabulary, updateVocabImage, updateVocabTranslation } from '@/services/firestore';
 import type { VerbDocument, SupportedLanguage, UserVocabularyDocument } from '@/types';
 import { LANG_META } from './data';
@@ -208,7 +208,7 @@ export default function VerbsPage() {
     setError(null);
     setVerb(null);
 
-    const result = await getVerbConjugation(clean, language);
+    const result = await getVerbWithExamples(clean, language);
     setLoading(false);
 
     if (!result) {

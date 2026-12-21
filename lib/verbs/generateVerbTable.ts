@@ -1,6 +1,7 @@
 import type { SupportedLanguage, VerbDocument } from '@/types';
 import type { VerbTenseKey } from './tenseKeys';
 import { VERB_TABLE_VERSION } from './tenseKeys';
+import { getTenseCategories, type TenseCategoryExamplesPayload } from './tenseUsage';
 
 const LANG_LABEL: Record<SupportedLanguage, string> = {
   fr: 'French',
@@ -28,23 +29,9 @@ const TENSE_HINT: Record<VerbTenseKey, { fr: string; en: string }> = {
   futurePerfect: { fr: 'futur antérieur', en: 'will have + PP' },
 };
 
-function tenseExampleSchema(language: SupportedLanguage, keys: VerbTenseKey[]): string {
-  return keys
-    .map((key) => {
-      const hint = TENSE_HINT[key][language];
-      return `    "${key}": { "target": "One short ${LANG_LABEL[language]} sentence using ${hint}", "portuguese": "Tradução em português brasileiro" }`;
-    })
-    .join(',\n');
-}
-
-export function buildFullVerbTablePrompt(
-  infinitive: string,
-  language: SupportedLanguage,
-): { systemPrompt: string; prompt: string } {
-  const pronouns = pronounBlock(language);
-  const systemPrompt = `You are a language expert creating verb conjugation data for Brazilian Portuguese speakers learning ${LANG_LABEL[language]}. Respond with ONLY valid JSON, no markdown, no explanation.`;
-
-  const frKeys: VerbTenseKey[] = [
+/** Tenses the full-table prompt generates for a brand-new verb. */
+export const FULL_TABLE_TENSES_BY_LANG: Record<SupportedLanguage, readonly VerbTenseKey[]> = {
+  fr: [
     'present',
     'past',
     'future',
@@ -55,8 +42,8 @@ export function buildFullVerbTablePrompt(
     'conditionalPast',
     'nearFuture',
     'futurePerfect',
-  ];
-  const enKeys: VerbTenseKey[] = [
+  ],
+  en: [
     'present',
     'past',
     'future',
@@ -64,8 +51,16 @@ export function buildFullVerbTablePrompt(
     'presentContinuous',
     'pastContinuous',
     'nearFuture',
-  ];
-  const keys = language === 'fr' ? frKeys : enKeys;
+  ],
+};
+
+export function buildFullVerbTablePrompt(
+  infinitive: string,
+  language: SupportedLanguage,
+): { systemPrompt: string; prompt: string } {
+  const pronouns = pronounBlock(language);
+  const systemPrompt = `You are a language expert creating verb conjugation data for Brazilian Portuguese speakers learning ${LANG_LABEL[language]}. Respond with ONLY valid JSON, no markdown, no explanation.`;
+
 
   const tenseLines =
     language === 'fr'
@@ -98,9 +93,6 @@ Output JSON in exactly this format:
   "conjugations": {
 ${tenseLines}
   },
-  "tenseExamples": {
-${tenseExampleSchema(language, keys)}
-  },
   "exampleSentences": [
     { "target": "Example sentence in ${LANG_LABEL[language]}", "portuguese": "Translation in Brazilian Portuguese" },
     { "target": "Another example", "portuguese": "Outra tradução" }
@@ -116,7 +108,6 @@ ${
 - past = simple past; nearFuture = going to + verb; presentContinuous / pastContinuous = progressive forms.`
 }
 - Include every tense key shown above with ALL pronouns filled.
-- tenseExamples: one sentence PER tense key. The sentence MUST clearly use that tense of "${infinitive}" (not another tense). Keep A1–B1 vocabulary.
 - Keep exampleSentences simple (A1-B1 vocabulary) — general usage, any tense.
 - "translation" must be the Brazilian Portuguese infinitive (e.g., "ser/estar" for "être").`;
 
@@ -144,9 +135,6 @@ Output JSON:
 {
   "conjugations": {
 ${blocks}
-  },
-  "tenseExamples": {
-${tenseExampleSchema(language, missing)}
   }
 }
 
@@ -157,34 +145,52 @@ ${
     : `- Pronouns must be exactly: I, you, he, she, it, we, they (never grouped).`
 }
 - Every listed tense key must include ALL pronouns with correct forms.
-- tenseExamples: one sentence per listed tense; must use that tense of "${infinitive}".
 - Do not invent extra tense keys.`;
 
   return { systemPrompt, prompt };
 }
 
-/** Fill only missing per-tense example sentences (no conjugations). */
-export function buildMissingTenseExamplesPrompt(
+/**
+ * Write the missing example sentences: one per usage category of each tense
+ * (e.g. imparfait → situations/states, past habits, story background).
+ * `missing` maps each tense to the category keys that still need an example.
+ */
+export function buildTenseExamplesPrompt(
   infinitive: string,
   language: SupportedLanguage,
-  missing: VerbTenseKey[],
+  missing: Partial<Record<VerbTenseKey, string[]>>,
 ): { systemPrompt: string; prompt: string } {
-  const systemPrompt = `You are a language expert writing short contextual examples for Brazilian Portuguese speakers learning ${LANG_LABEL[language]}. Respond with ONLY valid JSON, no markdown.`;
+  const systemPrompt = `You are a language teacher writing short contextual examples for Brazilian Portuguese speakers learning ${LANG_LABEL[language]}. Respond with ONLY valid JSON, no markdown.`;
 
-  const prompt = `For the ${LANG_LABEL[language]} verb "${infinitive}", write ONE short example sentence for each tense below.
+  const tenseBlocks = (Object.entries(missing) as [VerbTenseKey, string[]][])
+    .filter(([, cats]) => cats.length > 0)
+    .map(([tense, cats]) => {
+      const byKey = new Map(getTenseCategories(tense, language).map((c) => [c.key, c]));
+      const lines = cats
+        .map((cat) => {
+          const hint = byKey.get(cat)?.hint ?? cat;
+          return `      "${cat}": { "target": "${LANG_LABEL[language]} sentence — use: ${hint}", "portuguese": "Tradução em português brasileiro" }`;
+        })
+        .join(',\n');
+      return `    "${tense}": {  /* ${TENSE_HINT[tense][language]} */\n${lines}\n    }`;
+    })
+    .join(',\n');
+
+  const prompt = `For the ${LANG_LABEL[language]} verb "${infinitive}", write ONE example sentence for each usage below. Each tense has one entry per way it is used, so the learner sees the tense in each situation.
 
 Output JSON:
 {
   "tenseExamples": {
-${tenseExampleSchema(language, missing)}
+${tenseBlocks}
   }
 }
 
 Rules:
-- Each sentence MUST use the named tense of "${infinitive}" (not another tense).
-- A1–B1 vocabulary; one clause is enough.
+- Each sentence MUST conjugate "${infinitive}" in the named tense (not another tense), and MUST show the named use clearly.
+- Sentences of the same tense must be different situations from each other.
+- A1–B1 vocabulary, short and natural (one or two clauses).
 - portuguese = natural Brazilian Portuguese translation.
-- Do not invent extra tense keys.`;
+- Keep exactly the tense keys and usage keys above. Do not invent extra keys.`;
 
   return { systemPrompt, prompt };
 }
@@ -203,23 +209,17 @@ export function mergeVerbConjugations(
   return next;
 }
 
-export type TenseExamplesPayload = Partial<
-  Record<VerbTenseKey, { target: string; portuguese: string }>
->;
+export type TenseExamplesPayload = TenseCategoryExamplesPayload;
 
 export function extractTenseExamples(
-  payload: { tenseExamples?: TenseExamplesPayload; tenseGuides?: VerbDocument['tenseGuides'] } | null | undefined,
+  payload: { tenseExamples?: unknown } | null | undefined,
 ): TenseExamplesPayload | undefined {
-  if (!payload) return undefined;
-  if (payload.tenseExamples && Object.keys(payload.tenseExamples).length > 0) {
-    return payload.tenseExamples;
+  const raw = payload?.tenseExamples;
+  if (!raw || typeof raw !== 'object') return undefined;
+  const out: TenseExamplesPayload = {};
+  for (const [tense, cats] of Object.entries(raw as Record<string, unknown>)) {
+    if (!cats || typeof cats !== 'object') continue;
+    out[tense as VerbTenseKey] = cats as TenseExamplesPayload[VerbTenseKey];
   }
-  if (!payload.tenseGuides) return undefined;
-  const fromGuides: TenseExamplesPayload = {};
-  for (const [key, guide] of Object.entries(payload.tenseGuides)) {
-    if (guide?.example?.target && guide.example.portuguese) {
-      fromGuides[key as VerbTenseKey] = guide.example;
-    }
-  }
-  return Object.keys(fromGuides).length > 0 ? fromGuides : undefined;
+  return Object.keys(out).length > 0 ? out : undefined;
 }

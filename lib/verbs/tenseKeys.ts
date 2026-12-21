@@ -2,8 +2,8 @@ import type { SupportedLanguage, VerbDocument } from '@/types';
 
 export type VerbTenseKey = keyof VerbDocument['conjugations'];
 
-/** Bump when the stored tense set changes — invalidates Next `'use cache'` entries. */
-export const VERB_TABLE_VERSION = 3;
+/** Bump when the stored tense set or tense examples change — invalidates Next `'use cache'` entries. */
+export const VERB_TABLE_VERSION = 4;
 
 /** Tenses we always try to keep on every cached verb (language-aware). */
 export const CORE_TENSES_BY_LANG: Record<SupportedLanguage, readonly VerbTenseKey[]> = {
