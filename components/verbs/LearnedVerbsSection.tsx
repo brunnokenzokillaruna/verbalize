@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import Image from 'next/image';
 import { ChevronRight, Search } from 'lucide-react';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { isVandertrampVerb } from '@/lib/pedagogy/vandertramp';
@@ -13,6 +14,7 @@ export type LearnedVerb = {
   id: string;
   word: string;
   translation?: string;
+  imageUrl?: string;
   firstSeen: number;
 };
 
@@ -49,6 +51,19 @@ function VerbRow({
         onClick={onClick}
         className="group flex min-h-[60px] w-full items-center gap-3 rounded-xl border border-border bg-surface px-4 py-2.5 text-left transition-colors hover:border-border-strong active:translate-y-px cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
       >
+        <span
+          className="relative flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-lg"
+          style={{ backgroundColor: 'var(--color-verb-bg)' }}
+          aria-hidden
+        >
+          {verb.imageUrl ? (
+            <Image src={verb.imageUrl} alt="" fill sizes="44px" className="object-cover" />
+          ) : (
+            <span className="font-display text-[17px] font-bold" style={{ color: 'var(--color-verb)' }}>
+              {verb.word.charAt(0).toUpperCase()}
+            </span>
+          )}
+        </span>
         <span className="min-w-0 flex-1">
           <span className="flex min-w-0 items-center gap-2">
             <span className="truncate font-display text-[17px] font-bold leading-tight text-text-primary">

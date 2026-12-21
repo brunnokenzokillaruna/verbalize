@@ -68,6 +68,8 @@ export interface UserDocument {
 
 // ─── Vocabulary & SRS ─────────────────────────────────────────────────────────
 
+export type VocabWordClass = 'verb' | 'word' | 'expression';
+
 export interface UserVocabularyDocument {
   id: string;
   uid: string;
@@ -82,6 +84,12 @@ export interface UserVocabularyDocument {
   /** Set when "Completar" decided no photo can show this word (abstract words). */
   imageSkipped?: boolean;
   wordType?: 'verb' | 'noun';
+  /**
+   * Where the item lives: 'verb' → Verbos page; 'word' (nouns, adjectives…) →
+   * Vocabulário; 'expression' → Vocabulário's Expressões tab. Older items
+   * without it are classified once (see lib/vocabWordClass).
+   */
+  wordClass?: VocabWordClass;
   entryType?: 'word' | 'chunk' | 'collocation' | 'expression' | 'phrasal_verb';
   productionCount?: number;
   encounterCount?: number;

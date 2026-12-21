@@ -20,6 +20,8 @@ import { ContextReviewLoading } from '@/components/vocabulary/ContextReviewLoadi
 import { VisualReviewSession } from '@/components/vocabulary/VisualReviewSession';
 
 import { useVocabEnrich } from '@/hooks/useVocabEnrich';
+import { useVocabWordClasses } from '@/hooks/useVocabWordClasses';
+import { wordClassOf } from '@/lib/vocabWordClass';
 import { useVocabReview } from '@/hooks/useVocabReview';
 import {
   computeVocabCounts,
@@ -81,6 +83,7 @@ export default function VocabularyPage() {
   const [items, setItems] = useState<UserVocabularyDocument[]>([]);
   const [loading, setLoading] = useState(true);
   const [layoutMode, setLayoutMode] = useState<'grid' | 'list'>('grid');
+  const [libraryTab, setLibraryTab] = useState<'word' | 'expression'>('word');
   const [searchQuery, setSearchQuery] = useState('');
   const [srsFilter, setSrsFilter] = useState<SrsFilter>('all');
   const [mistakeCount, setMistakeCount] = useState(0);
@@ -126,6 +129,7 @@ export default function VocabularyPage() {
   );
 
   const { enrichingWords, handleEnrichItem } = useVocabEnrich(user, items, language, setItems);
+  useVocabWordClasses(user?.uid, items, language, setItems);
 
   const {
     isReviewActive,
@@ -179,8 +183,44 @@ export default function VocabularyPage() {
   if (loading) return <VocabularyLoadingState />;
   if (items.length === 0) return <VocabularyEmptyState />;
 
-  const counts = computeVocabCounts(items);
-  const filteredItems = filterVocabulary(items, searchQuery, srsFilter);
+  // Verbs live on the Verbos page; the review below still covers them.
+  const wordItems = items.filter((item) => wordClassOf(item) === 'word');
+  const expressionItems = items.filter((item) => wordClassOf(item) === 'expression');
+  const libraryItems = libraryTab === 'expression' ? expressionItems : wordItems;
+  const counts = computeVocabCounts(libraryItems);
+  const filteredItems = filterVocabulary(libraryItems, searchQuery, srsFilter);
+  const libraryTabs = (
+    <div
+      role="tablist"
+      aria-label="Tipo de item"
+      className="grid grid-cols-2 rounded-xl border border-border bg-surface-raised p-1"
+    >
+      {([
+        { key: 'word', label: 'Palavras', count: wordItems.length },
+        { key: 'expression', label: 'Expressões', count: expressionItems.length },
+      ] as const).map((tab) => {
+        const active = libraryTab === tab.key;
+        return (
+          <button
+            key={tab.key}
+            type="button"
+            role="tab"
+            aria-selected={active}
+            onClick={() => {
+              setLibraryTab(tab.key);
+              setSrsFilter('all');
+            }}
+            className={`flex min-h-[40px] items-center justify-center gap-1.5 rounded-lg px-3 text-[14px] font-semibold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
+              active ? 'bg-surface text-text-primary shadow-sm' : 'text-text-muted hover:text-text-primary'
+            }`}
+          >
+            {tab.label}
+            <span className="text-[12px] font-bold tabular-nums opacity-70">{tab.count}</span>
+          </button>
+        );
+      })}
+    </div>
+  );
   const hasMoreDue = rawDueToday.length > sessionItems.length;
 
   return (
@@ -220,6 +260,8 @@ export default function VocabularyPage() {
             onSrsFilterChange={setSrsFilter}
             onLayoutChange={setLayoutMode}
             onEnrich={handleEnrichItem}
+            kind={libraryTab}
+            tabs={libraryTabs}
           />
           </PassportSheet>
         </main>

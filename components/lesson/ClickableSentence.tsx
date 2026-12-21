@@ -1,5 +1,6 @@
 'use client';
 
+import { isIrregularFormOf } from '@/lib/irregularVerbForms';
 import { ClickableWord, type WordClickPayload } from './ClickableWord';
 import { tokenizeNarratedText } from '@/lib/dialogueNarration';
 
@@ -39,7 +40,7 @@ function matchesVocab(token: string, vocabWords: string[]): boolean {
       return true;
     }
   }
-  return false;
+  return isIrregularFormOf(token, vocabWords);
 }
 
 /**

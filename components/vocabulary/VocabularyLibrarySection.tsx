@@ -30,6 +30,10 @@ type VocabularyLibrarySectionProps = {
   onSrsFilterChange: (filter: SrsFilter) => void;
   onLayoutChange: (mode: LayoutMode) => void;
   onEnrich: (word: string) => void;
+  /** 'expression' = the Expressões tab: list only, no photos. */
+  kind?: 'word' | 'expression';
+  /** Palavras / Expressões switch, shown above the heading. */
+  tabs?: ReactNode;
 };
 
 function getFirstSeenMs(item: UserVocabularyDocument): number {
@@ -71,6 +75,8 @@ function Segmented<T extends string>({
   );
 }
 
+export { Segmented as VocabSegmented };
+
 export function VocabularyLibrarySection({
   items,
   language,
@@ -86,7 +92,12 @@ export function VocabularyLibrarySection({
   onSrsFilterChange,
   onLayoutChange,
   onEnrich,
+  kind = 'word',
+  tabs,
 }: VocabularyLibrarySectionProps) {
+  const isExpressions = kind === 'expression';
+  // Phrases have no photo, so they always show as a list.
+  const effectiveLayout: LayoutMode = isExpressions ? 'list' : layoutMode;
   const [sort, setSort] = useState<SortMode>('recent');
   const [showAll, setShowAll] = useState(false);
 
@@ -112,7 +123,7 @@ export function VocabularyLibrarySection({
   ];
 
   function renderItems(list: UserVocabularyDocument[]) {
-    if (layoutMode === 'grid') {
+    if (effectiveLayout === 'grid') {
       return (
         <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4">
           {list.map((item, idx) => (
@@ -150,7 +161,7 @@ export function VocabularyLibrarySection({
           { key: 'alpha', label: 'A–Z' },
         ]}
       />
-      <Segmented
+      {!isExpressions && <Segmented
         label="Mostrar como"
         value={layoutMode}
         onChange={onLayoutChange}
@@ -158,7 +169,7 @@ export function VocabularyLibrarySection({
           { key: 'grid', label: 'Cartões com imagem', icon: <LayoutGrid size={15} aria-hidden /> },
           { key: 'list', label: 'Lista', icon: <List size={15} aria-hidden /> },
         ]}
-      />
+      />}
     </div>
   );
 
@@ -169,10 +180,13 @@ export function VocabularyLibrarySection({
 
   return (
     <section aria-labelledby="words-heading" className="flex flex-col gap-4">
+      {tabs}
       <SectionHeading
         id="words-heading"
-        title="Suas palavras"
-        description={`${totalCount} ${totalCount === 1 ? 'palavra vista' : 'palavras vistas'} nas lições.`}
+        title={isExpressions ? 'Suas expressões' : 'Suas palavras'}
+        description={isExpressions
+          ? `${totalCount} ${totalCount === 1 ? 'expressão vista' : 'expressões vistas'} nas lições.`
+          : `${totalCount} ${totalCount === 1 ? 'palavra vista' : 'palavras vistas'} nas lições. Os verbos ficam na página Verbos.`}
         aside={
           <div className="hidden sm:block">{viewControls}</div>
         }
@@ -185,8 +199,8 @@ export function VocabularyLibrarySection({
           type="search"
           value={searchQuery}
           onChange={(e) => onSearchChange(e.target.value)}
-          placeholder="Buscar palavra ou tradução"
-          aria-label="Buscar nas suas palavras"
+          placeholder={isExpressions ? 'Buscar expressão ou tradução' : 'Buscar palavra ou tradução'}
+          aria-label={isExpressions ? 'Buscar nas suas expressões' : 'Buscar nas suas palavras'}
           autoComplete="off"
           autoCapitalize="none"
           spellCheck={false}
@@ -237,9 +251,9 @@ export function VocabularyLibrarySection({
 
       {items.length === 0 ? (
         <div className="flex flex-col items-center gap-2 rounded-xl border border-dashed border-border-strong px-6 py-8 text-center">
-          <p className="font-display text-[17px] font-bold text-text-primary">Nenhuma palavra encontrada</p>
+          <p className="font-display text-[17px] font-bold text-text-primary">{isExpressions ? 'Nenhuma expressão encontrada' : 'Nenhuma palavra encontrada'}</p>
           <p className="max-w-xs text-sm text-text-secondary">
-            {isSearching ? `Nada combina com “${searchQuery.trim()}” neste filtro.` : 'Nenhuma palavra neste estágio ainda.'}
+            {isSearching ? `Nada combina com “${searchQuery.trim()}” neste filtro.` : (isExpressions ? 'Nenhuma expressão neste estágio ainda.' : 'Nenhuma palavra neste estágio ainda.')}
           </p>
           <button
             type="button"
@@ -249,7 +263,7 @@ export function VocabularyLibrarySection({
             }}
             className="mt-1 rounded-lg px-3 py-2 text-sm font-bold text-primary hover:bg-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary dark:text-text-primary"
           >
-            Ver todas as palavras
+            {isExpressions ? 'Ver todas as expressões' : 'Ver todas as palavras'}
           </button>
         </div>
       ) : sort === 'alpha' && !isFiltered ? (
@@ -281,7 +295,7 @@ export function VocabularyLibrarySection({
         <>
           {isFiltered && (
             <p className="text-[13px] text-text-muted" aria-live="polite">
-              {items.length} {items.length === 1 ? 'palavra' : 'palavras'}
+              {items.length} {isExpressions ? (items.length === 1 ? 'expressão' : 'expressões') : (items.length === 1 ? 'palavra' : 'palavras')}
             </p>
           )}
           {renderItems(visible)}

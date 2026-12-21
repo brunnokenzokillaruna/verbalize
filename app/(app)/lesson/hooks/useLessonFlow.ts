@@ -391,7 +391,11 @@ export function useLessonFlow({
       ...(fresh.hook?.newVocabulary ?? []).map((word) => {
         const translation = lookupStoredTranslation(fresh.vocabTranslations, word) ?? word;
         const imageUrl = fresh.vocabImages[word]?.imageUrl;
-        const wordType: 'verb' | 'noun' = word === fresh.hook?.verbWord ? 'verb' : 'noun';
+        // A "vocabulário novo" that is a verb in the dialogue goes to Verbos.
+        const isVerb =
+          word === fresh.hook?.verbWord ||
+          (fresh.hook?.dialogueVerbs ?? []).some((verb) => canonicalVocabKey(verb) === canonicalVocabKey(word));
+        const wordType: 'verb' | 'noun' = isVerb ? 'verb' : 'noun';
         return upsertVocabularyItem(user.uid, word, translation, language, imageUrl, wordType).catch(console.error);
       }),
       ...(fresh.hook?.newChunks ?? []).map((chunk) =>

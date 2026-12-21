@@ -1,3 +1,4 @@
+import { isIrregularFormOf } from '@/lib/irregularVerbForms';
 import type { GrammarBridgeResult, SupportedLanguage, TranslateWordResult } from '@/types';
 
 /** Strip diacritics so e.g. "achète" and "achete" compare equal. */
@@ -32,7 +33,7 @@ export function matchesVocab(token: string, vocabWords: string[]): boolean {
       return true;
     }
   }
-  return false;
+  return isIrregularFormOf(token, vocabWords);
 }
 
 export function lookupVocabTranslation(
