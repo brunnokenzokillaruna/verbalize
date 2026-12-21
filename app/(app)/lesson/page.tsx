@@ -141,6 +141,7 @@ export default function LessonPage() {
     currentExercise,
     currentReviewExercise,
     checkState,
+    answerStreak,
     resetExerciseState,
     handleAnswer,
     handleCheck,
@@ -310,7 +311,7 @@ export default function LessonPage() {
       />
 
       <main
-        className={`mx-auto max-w-lg md:max-w-2xl lg:max-w-4xl px-4 sm:px-6 pt-5 sm:pt-8 ${
+        className={`vz-tactile mx-auto max-w-lg md:max-w-2xl lg:max-w-4xl px-4 sm:px-6 pt-5 sm:pt-8 ${
           phase === 'grammar' ? 'pb-20' : 'pb-40'
         }`}
       >
@@ -362,6 +363,7 @@ export default function LessonPage() {
         <CheckButton
           key={`${phase}-${phase === 'review' ? store.reviewIndex : phase === 'production' ? store.checkpointProductionIndex : store.exerciseIndex}-${exerciseRetryKey}`}
           state={checkState}
+          streak={answerStreak}
           retryNotice={retryNotice}
           onCheck={handleCheck}
           onContinue={

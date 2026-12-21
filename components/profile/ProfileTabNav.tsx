@@ -31,11 +31,20 @@ export function ProfileTabNav({
 
   return (
     <nav
-      className="flex rounded-xl p-1 border border-border"
+      className="relative flex rounded-xl p-1 border border-border"
       style={{ backgroundColor: 'var(--color-bg)' }}
       role="tablist"
       aria-label="Seções do perfil"
     >
+      {/* The raised tab slides to the selected section */}
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-y-1 left-1 rounded-lg border border-border bg-surface shadow-sm transition-transform duration-300 ease-[cubic-bezier(0.34,1.4,0.64,1)]"
+        style={{
+          width: `calc((100% - 0.5rem) / ${tabs.length})`,
+          transform: `translateX(${Math.max(0, tabs.findIndex((t) => t.key === activeTab)) * 100}%)`,
+        }}
+      />
       {tabs.map(({ key, label, icon }) => {
         const isActive = activeTab === key;
         const showMistakeBadge = key === 'overview' && mistakeCount > 0;
@@ -47,9 +56,9 @@ export function ProfileTabNav({
             role="tab"
             aria-selected={isActive}
             onClick={() => onTabChange(key)}
-            className={`flex-1 flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg text-xs sm:text-sm font-bold transition-all active:scale-[0.98] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
+            className={`relative z-[1] flex-1 flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg text-xs sm:text-sm font-bold transition-all active:scale-[0.98] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
               isActive
-                ? 'bg-surface text-text-primary shadow-sm border border-border'
+                ? 'text-text-primary'
                 : 'text-text-muted hover:text-text-primary'
             }`}
           >

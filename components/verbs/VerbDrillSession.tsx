@@ -5,6 +5,8 @@ import { DrillTimerRing } from '@/components/verbs/DrillTimerRing';
 import { generateLocalDrill, SPRINT_TENSE_KEYS } from '@/utils/verbDrillGenerator';
 import { saveBestSprintScore, readBestSprintScore } from '@/utils/verbChallengeStorage';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
+import { Confetti } from '@/components/ui/Confetti';
+import { CountUp } from '@/components/ui/CountUp';
 import type { VerbDocument, ConjugationSpeedData, SupportedLanguage } from '@/types';
 
 const DRILL_DURATION = 60;
@@ -279,12 +281,13 @@ export function VerbDrillSession({
     return (
       <div
         ref={containerRef}
-        className="fixed inset-0 z-50 flex flex-col overflow-y-auto animate-fade-in"
+        className="vz-tactile fixed inset-0 z-50 flex flex-col overflow-y-auto animate-fade-in"
         style={{ backgroundColor: 'var(--color-bg)' }}
       >
+        {isNewRecord && <Confetti count={48} delay={500} />}
         <div className="flex flex-col items-center p-6 text-center max-w-md mx-auto w-full py-10">
           <div
-            className="w-20 h-20 rounded-full flex items-center justify-center mb-5"
+            className="animate-pop w-20 h-20 rounded-full flex items-center justify-center mb-5"
             style={{
               backgroundColor: isNewRecord ? 'var(--color-warning-bg)' : 'var(--color-verb-bg)',
               border: `2px solid ${isNewRecord ? 'var(--color-warning)' : 'var(--color-verb)'}`,
@@ -303,7 +306,7 @@ export function VerbDrillSession({
           )}
 
           <p className="font-display text-5xl font-black mt-3 text-text-primary">
-            {score}
+            <CountUp value={score} duration={1000} delay={300} />
             <span className="text-lg font-bold text-text-muted ml-1">pts</span>
           </p>
           {bestScore > 0 && (
@@ -402,7 +405,7 @@ export function VerbDrillSession({
           <DrillTimerRing timeLeft={timeLeft} totalSeconds={DRILL_DURATION} />
           <div className="text-right min-w-[3rem]">
             <p className="text-[10px] font-bold uppercase tracking-wider text-text-muted">Pontos</p>
-            <p className="text-xl font-black leading-none tabular-nums text-text-primary">{score}</p>
+            <p key={score} className="text-xl font-black leading-none tabular-nums text-text-primary animate-pop">{score}</p>
           </div>
         </div>
       </div>
@@ -411,7 +414,8 @@ export function VerbDrillSession({
         <div className="flex justify-center mb-4 h-7">
           {combo >= 2 && (
             <div
-              className="px-3 py-1 rounded-full text-xs font-black uppercase tracking-widest animate-scale-in flex items-center gap-1"
+              key={combo}
+              className="px-3 py-1 rounded-full text-xs font-black uppercase tracking-widest animate-combo-in flex items-center gap-1"
               style={{ backgroundColor: 'var(--color-warning-bg)', color: 'var(--color-warning)' }}
             >
               <Zap size={12} fill="currentColor" />

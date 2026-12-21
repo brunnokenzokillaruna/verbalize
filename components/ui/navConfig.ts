@@ -63,8 +63,10 @@ export const NAV_CSS = `
   background-color: var(--nav-paper); color: var(--nav-ink);
   box-shadow: 0 6px 14px -8px color-mix(in srgb, var(--color-shadow) 60%, transparent), inset 0 -2px 0 color-mix(in srgb, var(--color-shadow) 6%, transparent);
 }
-.vz-nav-link[aria-current='page'] .vz-nav-icon { color: var(--nav-ink); opacity: 1; }
+.vz-nav-link[aria-current='page'] .vz-nav-icon { color: var(--nav-ink); opacity: 1; animation: vz-nav-hop 480ms cubic-bezier(0.34, 1.56, 0.64, 1) 80ms 1 both; }
+.vz-nav-link .vz-nav-icon { transition: transform 160ms ease; }
+.vz-nav-link:hover .vz-nav-icon { transform: translateY(-1px); }
 @media (prefers-reduced-motion: reduce) {
-  .vz-leather, .vz-nav-link { transition: none; }
+  .vz-leather, .vz-nav-link, .vz-nav-link .vz-nav-icon { transition: none; animation: none; }
 }
 `;

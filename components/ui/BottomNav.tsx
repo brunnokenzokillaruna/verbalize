@@ -1,5 +1,6 @@
 'use client';
 
+import type { CSSProperties } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useAuthStore } from '@/store/authStore';
@@ -17,6 +18,7 @@ export function BottomNav() {
   if (HIDDEN_ON.some((p) => pathname.startsWith(p))) return null;
 
   const items = NAV_ITEMS.filter((item) => !item.adminOnly);
+  const activeIndex = items.findIndex((item) => isNavItemActive(pathname, item.href));
 
   return (
     <nav
@@ -30,6 +32,14 @@ export function BottomNav() {
         style={navCoverVars(profile?.currentTargetLanguage)}
       >
         <span className="vz-leather-rule inset-[3px] rounded-[19px]" aria-hidden="true" />
+        {/* The paper tab that slides under the current page */}
+        {activeIndex >= 0 && (
+          <span
+            className="vz-dock-pill"
+            aria-hidden="true"
+            style={{ '--i': activeIndex, '--n': items.length } as CSSProperties}
+          />
+        )}
         {items.map(({ href, label, Icon }) => {
           const isActive = isNavItemActive(pathname, href);
           return (
@@ -53,4 +63,17 @@ export function BottomNav() {
 
 const DOCK_CSS = `
 .vz-dock { box-shadow: 0 14px 30px -12px color-mix(in srgb, var(--color-shadow) 55%, transparent), 0 3px 0 var(--nav-cover-deep); }
+.vz-dock-pill {
+  --pad: 6px; --gap: 4px;
+  position: absolute; top: var(--pad); bottom: var(--pad); left: var(--pad);
+  width: calc((100% - 2 * var(--pad) - (var(--n) - 1) * var(--gap)) / var(--n));
+  transform: translateX(calc(var(--i) * (100% + var(--gap))));
+  border-radius: 16px; background-color: var(--nav-paper);
+  box-shadow: 0 6px 14px -8px color-mix(in srgb, var(--color-shadow) 60%, transparent), inset 0 -2px 0 color-mix(in srgb, var(--color-shadow) 6%, transparent);
+  transition: transform 420ms cubic-bezier(0.34, 1.4, 0.64, 1);
+  pointer-events: none;
+}
+.vz-dock .vz-nav-link { z-index: 1; }
+.vz-dock .vz-nav-link[aria-current='page'] { background-color: transparent; box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { .vz-dock-pill { transition: none; } }
 `;

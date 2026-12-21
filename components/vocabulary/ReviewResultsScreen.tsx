@@ -7,6 +7,8 @@ import { useReviewSoundFeedback } from '@/hooks/useReviewSoundFeedback';
 import type { ReviewTheme } from './reviewThemes';
 import type { UserVocabularyDocument } from '@/types';
 import type { ReviewResult } from './reviewTypes';
+import { Confetti } from '@/components/ui/Confetti';
+import { CountUp } from '@/components/ui/CountUp';
 
 interface ReviewResultsScreenProps {
   theme: ReviewTheme;
@@ -95,15 +97,16 @@ export function ReviewResultsScreen({
       </div>
 
       <div className="flex min-h-0 flex-1 flex-col items-center gap-6 overflow-y-auto scrollbar-hide px-6 py-6 text-center mx-auto max-w-sm w-full relative">
+        {pct >= 80 && <Confetti count={pct === 100 ? 56 : 26} delay={600} />}
         <div
-          className="flex h-28 w-28 flex-col items-center justify-center rounded-full border-[3px]"
+          className="animate-scale-in flex h-28 w-28 flex-col items-center justify-center rounded-full border-[3px]"
           style={{
             background: `linear-gradient(135deg, ${scoreBg}, var(--color-surface))`,
             borderColor: scoreColor,
           }}
         >
           <span className="font-display text-3xl font-bold" style={{ color: scoreColor }}>
-            {pct}%
+            <CountUp value={pct} suffix="%" delay={250} />
           </span>
           <span className="text-xs font-medium text-text-muted">acertos</span>
         </div>
@@ -120,13 +123,14 @@ export function ReviewResultsScreen({
         </div>
 
         <div className="w-full flex flex-col gap-2">
-          {results.map((r) => {
+          {results.map((r, i) => {
             const translation = translationMap[r.word];
             return (
               <div
                 key={r.word}
-                className="flex items-center gap-3 rounded-xl px-4 py-2.5 text-left"
+                className="animate-rise flex items-center gap-3 rounded-xl px-4 py-2.5 text-left"
                 style={{
+                  animationDelay: `${450 + Math.min(i, 12) * 60}ms`,
                   backgroundColor: r.correct ? 'var(--color-success-bg)' : 'var(--color-error-bg)',
                   border: `1px solid color-mix(in srgb, ${r.correct ? 'var(--color-success)' : 'var(--color-error)'} 15%, transparent)`,
                 }}

@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useSyncExternalStore } from 'react';
+import { haptic, type HapticKind } from '@/lib/haptics';
 
 export type SoundType =
   | 'correct'
@@ -27,6 +28,17 @@ export type ExerciseAnswerMeta = {
 };
 
 export type OnExerciseAnswer = (correct: boolean, meta?: ExerciseAnswerMeta) => void;
+
+/** Vibration that goes with each effect on phones. Plays even when sound is muted. */
+const HAPTIC_FOR_SOUND: Partial<Record<SoundType, HapticKind>> = {
+  correct: 'success',
+  incorrect: 'error',
+  combo: 'combo',
+  perfect: 'celebrate',
+  complete: 'celebrate',
+  tap: 'tap',
+  'accent-warning': 'select',
+};
 
 const AMBIENT_SOUND_TYPES = new Set<SoundType>(['complete', 'perfect', 'combo', 'session-end']);
 
@@ -452,6 +464,9 @@ export function useSoundEffects() {
   const play = useCallback((type: SoundType, options?: PlaySoundOptions) => {
     // Read the live store, not a render-time copy, so a callback captured
     // before the user muted can never play.
+    const hapticKind = options?.soft && type === 'incorrect' ? 'select' : HAPTIC_FOR_SOUND[type];
+    if (hapticKind) haptic(hapticKind);
+
     const current = getSnapshot();
     if (current.isMuted || current.volume === 0) return;
     if (prefersReducedMotion() && AMBIENT_SOUND_TYPES.has(type)) return;

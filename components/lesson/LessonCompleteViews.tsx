@@ -9,6 +9,7 @@ import { useAuthStore } from '@/store/authStore';
 import { useLessonStore } from '@/store/lessonStore';
 import { fetchUserProfile } from '@/services/firestore';
 import { getWeeklyProductionBreakdown } from '@/lib/productionStatsHelpers';
+import { JUST_STAMPED_KEY } from '@/components/dashboard/lessonStampConfig';
 
 type LessonCompleteViewsProps = {
   onExit: () => void;
@@ -20,6 +21,17 @@ export function LessonCompleteViews({ onExit }: LessonCompleteViewsProps) {
   const [weeklyProduction, setWeeklyProduction] = useState(() =>
     getWeeklyProductionBreakdown(profile),
   );
+
+  // Tell the dashboard which stamp to slam onto the passport when the learner gets back.
+  const lessonId = store.lesson?.id;
+  useEffect(() => {
+    if (!lessonId) return;
+    try {
+      sessionStorage.setItem(JUST_STAMPED_KEY, lessonId);
+    } catch {
+      // Private mode can block storage; the stamp just appears without the animation.
+    }
+  }, [lessonId]);
 
   useEffect(() => {
     if (!user) return;
@@ -75,6 +87,8 @@ export function LessonCompleteViews({ onExit }: LessonCompleteViewsProps) {
         correctExercises={correctExercises}
         newVocabulary={store.hook?.newVocabulary ?? []}
         weeklyProduction={weeklyProduction}
+        lessonTag={store.lesson.tag}
+        lessonId={store.lesson.id}
         onExit={onExit}
       />
     );
@@ -86,6 +100,8 @@ export function LessonCompleteViews({ onExit }: LessonCompleteViewsProps) {
       correctExercises={store.correctCount}
       newVocabulary={store.hook?.newVocabulary ?? []}
       weeklyProduction={weeklyProduction}
+      lessonTag={store.lesson?.tag}
+      lessonId={store.lesson?.id}
       onExit={onExit}
     />
   );
