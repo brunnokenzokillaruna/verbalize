@@ -1,6 +1,7 @@
 'use client';
 
-import { Check, X, ArrowRight, Loader2 } from 'lucide-react';
+import { ArrowRight, Loader2 } from 'lucide-react';
+import { Tuca } from '@/components/mascot/Tuca';
 import { LessonBottomBar, LESSON_PRIMARY_BUTTON } from './LessonBottomBar';
 
 export type CheckButtonState = 'idle' | 'disabled' | 'correct' | 'incorrect';
@@ -59,13 +60,13 @@ export function CheckButton({
           aria-live="polite"
         >
           <div className="mx-auto flex w-full max-w-lg md:max-w-2xl lg:max-w-4xl items-center gap-3 px-4 sm:px-6 py-3">
-            <span
-              className="grid h-9 w-9 shrink-0 place-items-center rounded-full text-on-accent"
-              style={{ backgroundColor: `var(--color-${tone})` }}
-              aria-hidden
-            >
-              {isCorrect ? <Check size={20} strokeWidth={3} /> : <X size={20} strokeWidth={3} />}
-            </span>
+            <Tuca
+              variant="cabeca"
+              size={52}
+              expression={isCorrect ? 'animado' : 'quase'}
+              motion={isCorrect ? 'nenhum' : 'errar'}
+              className={`-my-1 shrink-0 ${isCorrect ? 'animate-correct' : ''}`}
+            />
             <div className="min-w-0">
               <p className="text-[17px] font-bold leading-tight" style={{ color: `var(--color-${tone})` }}>
                 {isCorrect ? 'Correto!' : 'Resposta incorreta'}

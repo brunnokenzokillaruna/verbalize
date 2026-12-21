@@ -1,5 +1,5 @@
 import React from 'react';
-import { Trophy } from 'lucide-react';
+import { Tuca } from '@/components/mascot/Tuca';
 import { ProductionWeekStat } from '@/components/lesson/ProductionWeekStat';
 import type { WeeklyProductionBreakdown } from '@/lib/productionStatsHelpers';
 import { BridgeIcon } from '@/components/lesson/grammar-bridge/BridgeIcon';
@@ -41,25 +41,15 @@ export function LessonCompleteScreen({
         )}
       </div>
 
-      {/* Trophy icon */}
+      {/* Tuca comemora: pula quando foi bem, sorri quando ainda dá para melhorar */}
       <div className="relative animate-scale-in">
-        <div
-          className="flex h-28 w-28 items-center justify-center rounded-3xl border-2 border-b-[6px] shadow-lg"
-          style={{
-            background: isPerfect
-              ? 'linear-gradient(135deg, var(--color-highlight), var(--color-vocab))'
-              : 'linear-gradient(135deg, var(--color-primary), var(--color-info))',
-            borderColor: isPerfect ? 'var(--color-highlight)' : 'var(--color-primary)',
-            borderBottomColor: 'color-mix(in srgb, var(--color-shadow) 35%, transparent)',
-            boxShadow: isPerfect
-              ? '0 12px 40px color-mix(in srgb, var(--color-vocab) 30%, transparent)'
-              : '0 12px 40px color-mix(in srgb, var(--color-primary) 30%, transparent)',
-          }}
-        >
-          <Trophy size={48} color="var(--color-light)" />
-        </div>
+        <Tuca
+          size={168}
+          expression={pct >= 80 ? 'animado' : 'feliz'}
+          motion={pct >= 60 ? 'comemorar' : 'acenar'}
+        />
         {isPerfect && (
-          <span className="absolute -top-2 -right-2 text-2xl animate-bounce">⭐</span>
+          <span className="absolute top-0 -right-3 text-2xl animate-bounce" aria-hidden>⭐</span>
         )}
       </div>
 

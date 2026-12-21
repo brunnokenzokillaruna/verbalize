@@ -201,6 +201,22 @@
   --color-logo-verde:     var(--color-verde-500);
   --color-logo-azul:      var(--color-azul-500);
 
+  /* Tuca, o mascote */
+  --tuca-corpo:           #13234a;
+  --tuca-corpo-claro:     #22386e;
+  --tuca-face:            #fbf6e6;
+  --tuca-bico:            #f2c500;
+  --tuca-bico-sombra:     #e2a400;
+  --tuca-ponta:           #1d2438;
+  --tuca-boca:            #8a1d3a;
+  --tuca-lingua:          #ef6f86;
+  --tuca-mochila:         #1a47a8;
+  --tuca-mochila-claro:   #2f63cc;
+  --tuca-cachecol:        #009c3b;
+  --tuca-cachecol-sombra: #00792e;
+  --tuca-perna:           #f08a00;
+  --tuca-pupila:          #0b1530;
+
 }
 
 /* ─── Dark Mode Tokens ───────────────────────────────────────────────────────── */
@@ -263,6 +279,13 @@
   --color-logo-amarelo:   var(--color-amarelo-400);
   --color-logo-verde:     var(--color-verde-400);
   --color-logo-azul:      var(--color-azul-300);
+
+  /* Tuca: corpo mais claro para não sumir no fundo escuro */
+  --tuca-corpo:           #2b4380;
+  --tuca-corpo-claro:     #3d5a9e;
+  --tuca-ponta:           #111a33;
+  --tuca-mochila:         #2f63cc;
+  --tuca-mochila-claro:   #4f80e0;
 
 }
 
@@ -638,6 +661,55 @@ body {
 
 /* ─── Reduced motion ─────────────────────────────────────────────────────────── */
 
+
+/* ─── Tuca, o mascote (components/mascot/Tuca.tsx) ───────────────────────────── */
+
+.tuca g,
+.tuca rect,
+.tuca ellipse {
+  transform-box: view-box;
+}
+.tuca-todo { transform-origin: 150px 340px; }
+.tuca-sombra { transform-origin: 150px 343px; }
+.tuca-cabeca { transform-origin: 146px 184px; }
+.tuca-mandibula { transform-origin: 178px 140px; }
+.tuca-palpebra { transform-origin: 146px 73px; transform: scaleY(0); }
+.tuca-asa-e { transform-origin: 110px 206px; }
+.tuca-asa-d { transform-origin: 186px 208px; }
+.tuca-cauda { transform-origin: 96px 292px; }
+
+.tuca--parado .tuca-tronco,
+.tuca--falar .tuca-tronco,
+.tuca--acenar .tuca-tronco,
+.tuca--pensar .tuca-tronco,
+.tuca--errar .tuca-tronco { animation: tuca-respirar 2.4s ease-in-out infinite; }
+.tuca--parado .tuca-palpebra,
+.tuca--falar .tuca-palpebra,
+.tuca--acenar .tuca-palpebra,
+.tuca--comemorar .tuca-palpebra { animation: tuca-piscar 4.2s infinite; }
+.tuca--parado .tuca-cauda { animation: tuca-abanar 1.6s ease-in-out infinite; }
+.tuca--falar .tuca-mandibula { animation: tuca-falar 0.9s ease-in-out infinite; }
+.tuca--comemorar .tuca-todo { animation: tuca-pular 0.9s cubic-bezier(0.34, 1.4, 0.64, 1) infinite; }
+.tuca--comemorar .tuca-sombra { animation: tuca-sombra 0.9s cubic-bezier(0.34, 1.4, 0.64, 1) infinite; }
+.tuca--comemorar .tuca-asa-e { animation: tuca-asa-e-abrir 0.45s ease-in-out infinite alternate; }
+.tuca--comemorar .tuca-asa-d { animation: tuca-asa-d-abrir 0.45s ease-in-out infinite alternate; }
+.tuca--comemorar .tuca-cauda { animation: tuca-abanar 0.45s ease-in-out infinite; }
+.tuca--acenar .tuca-asa-d { animation: tuca-acenar 0.8s ease-in-out infinite; }
+.tuca--pensar .tuca-cabeca { animation: tuca-pensar 3.2s ease-in-out infinite; }
+.tuca--errar .tuca-cabeca { animation: tuca-tremer 0.6s ease-in-out 1; }
+
+@keyframes tuca-respirar { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@keyframes tuca-piscar { 0%, 92%, 100% { transform: scaleY(0); } 95% { transform: scaleY(1); } }
+@keyframes tuca-abanar { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(6deg); } }
+@keyframes tuca-falar { 0%, 100% { transform: rotate(-30deg); } 50% { transform: rotate(0); } }
+@keyframes tuca-pular { 0%, 100% { transform: translateY(0) scale(1, 1); } 12% { transform: translateY(0) scale(1.04, 0.95); } 50% { transform: translateY(-22px) scale(0.98, 1.03); } }
+@keyframes tuca-sombra { 0%, 100% { transform: scale(1); opacity: 0.12; } 50% { transform: scale(0.7); opacity: 0.06; } }
+@keyframes tuca-asa-e-abrir { from { transform: rotate(30deg); } to { transform: rotate(75deg); } }
+@keyframes tuca-asa-d-abrir { from { transform: rotate(-20deg); } to { transform: rotate(-42deg); } }
+@keyframes tuca-acenar { 0%, 100% { transform: rotate(-8deg); } 50% { transform: rotate(-32deg); } }
+@keyframes tuca-pensar { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-6deg); } }
+@keyframes tuca-tremer { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-5deg); } 40% { transform: rotate(4deg); } 60% { transform: rotate(-3deg); } 80% { transform: rotate(2deg); } }
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -655,7 +727,8 @@ body {
   .animate-swipe-hint-right,
   .duo-tooltip,
   .lesson-current-dot::before,
-  .lesson-current-stamp::before {
+  .lesson-current-stamp::before,
+  .tuca * {
     animation: none !important;
   }
 }

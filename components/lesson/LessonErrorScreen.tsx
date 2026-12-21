@@ -1,5 +1,5 @@
 import React from 'react';
-import { BridgeIcon } from '@/components/lesson/grammar-bridge/BridgeIcon';
+import { Tuca } from '@/components/mascot/Tuca';
 
 interface LessonErrorScreenProps {
   onRetry: () => void;
@@ -12,7 +12,7 @@ export function LessonErrorScreen({ onRetry, onExit }: LessonErrorScreenProps) {
       className="flex min-h-dvh flex-col items-center justify-center gap-6 px-6 py-12 text-center"
       style={{ backgroundColor: 'var(--color-bg)' }}
     >
-      <BridgeIcon kind="alerta" size="lg" className="animate-scale-in scale-150" />
+      <Tuca expression="quase" motion="errar" size={150} className="animate-scale-in" />
       <div className="animate-slide-up delay-75">
         <h2 className="font-display text-2xl font-bold" style={{ color: 'var(--color-text-primary)' }}>
           Erro ao gerar lição
