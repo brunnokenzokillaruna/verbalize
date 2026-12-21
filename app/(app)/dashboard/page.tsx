@@ -3,6 +3,7 @@
 import { useState, useEffect, useMemo } from 'react';
 import { LanguageSwitcherSheet } from '@/components/dashboard/LanguageSwitcherSheet';
 import { PassportSpread } from '@/components/dashboard/PassportSpread';
+import { TucaGreeting } from '@/components/dashboard/TucaGreeting';
 import { LANG_LABEL } from '@/components/dashboard/constants';
 import { PassportDesk } from '@/components/ui/PassportDesk';
 import { useAuthStore } from '@/store/authStore';
@@ -124,6 +125,12 @@ export default function DashboardPage() {
             />
           </div>
         )}
+
+        <TucaGreeting
+          firstName={firstName}
+          currentStreak={currentStreak}
+          totalLessonsCompleted={profile.totalLessonsCompleted}
+        />
 
         <PassportSpread
           language={profile.currentTargetLanguage as SupportedLanguage}

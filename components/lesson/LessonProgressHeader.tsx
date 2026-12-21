@@ -1,6 +1,7 @@
 'use client';
 
-import { X, Volume2, VolumeX, Check, MessageCircleQuestion } from 'lucide-react';
+import { X, Volume2, VolumeX, Check } from 'lucide-react';
+import { Tuca } from '@/components/mascot/Tuca';
 import type { LessonStage, LessonTag } from '@/types';
 
 type StageDef = { key: LessonStage; label: string };
@@ -119,7 +120,7 @@ export function LessonProgressHeader({
               aria-label="Tirar dúvida"
               title="Tirar dúvida"
             >
-              <MessageCircleQuestion size={19} />
+              <Tuca variant="cabeca" size={26} expression="feliz" motion="nenhum" className="-ml-1" />
               <span className="hidden min-[360px]:inline">Dúvida</span>
             </button>
           )}

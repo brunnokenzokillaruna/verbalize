@@ -1,6 +1,7 @@
 'use client';
 
-import { CheckCircle2, XCircle, ChevronRight } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
+import { Tuca } from '@/components/mascot/Tuca';
 import { useReviewSoundFeedback } from '@/hooks/useReviewSoundFeedback';
 import type { ReviewTheme } from './reviewThemes';
 
@@ -43,17 +44,19 @@ export function ReviewActionFooter({
     <div style={{ paddingBottom: 'max(1rem, env(safe-area-inset-bottom))' }}>
       {answered && (
         <div
-          className="px-5 py-3 flex items-start gap-3 animate-slide-up"
+          className="px-5 py-3 flex items-center gap-3 animate-slide-up"
           style={{
             backgroundColor: lastCorrect ? 'var(--color-success-bg)' : 'var(--color-error-bg)',
             borderTop: `2px solid ${lastCorrect ? 'var(--color-success)' : 'var(--color-error)'}`,
           }}
         >
-          {lastCorrect ? (
-            <CheckCircle2 size={20} className="text-success shrink-0 mt-0.5" />
-          ) : (
-            <XCircle size={20} className="text-error shrink-0 mt-0.5" />
-          )}
+          <Tuca
+            variant="cabeca"
+            size={44}
+            expression={lastCorrect ? 'animado' : 'quase'}
+            motion={lastCorrect ? 'nenhum' : 'errar'}
+            className={`-my-1 shrink-0 ${lastCorrect ? 'animate-correct' : ''}`}
+          />
           <p
             className="text-sm font-semibold leading-snug"
             style={{ color: lastCorrect ? 'var(--color-success)' : 'var(--color-error)' }}

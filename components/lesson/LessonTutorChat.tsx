@@ -1,7 +1,8 @@
 'use client';
 
 import { Fragment, useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
-import { ArrowUp, Loader2, MessageCircleQuestion, RotateCcw, X } from 'lucide-react';
+import { ArrowUp, Loader2, RotateCcw, X } from 'lucide-react';
+import { Tuca } from '@/components/mascot/Tuca';
 import { askLessonTutor } from '@/app/actions/askLessonTutor';
 import { TUTOR_LIMITS, type TutorMessage } from '@/lib/lessonTutor/context';
 import type { SupportedLanguage } from '@/types';
@@ -187,12 +188,12 @@ export function LessonTutorChat({ open, onClose, language, lessonKey, getContext
         }`}
       >
         <header className="flex items-center gap-3 border-b border-border px-4 py-3">
-          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-primary-light text-primary">
-            <MessageCircleQuestion size={20} />
+          <span className="grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-full bg-primary-light">
+            <Tuca variant="cabeca" size={44} expression="feliz" motion={isSending ? 'falar' : 'nenhum'} />
           </span>
           <div className="min-w-0 flex-1">
             <h2 id="lesson-tutor-title" className="text-[16px] font-bold leading-tight text-text-primary">
-              Tirar dúvida
+              Tirar dúvida com o Tuca
             </h2>
             <p className="truncate text-[13px] leading-tight text-text-secondary">
               Pergunte sobre esta tela ou qualquer coisa da lição
@@ -211,6 +212,7 @@ export function LessonTutorChat({ open, onClose, language, lessonKey, getContext
         <div ref={scrollRef} className="flex-1 overflow-y-auto px-4 py-4" aria-live="polite">
           {messages.length === 0 ? (
             <div className="flex flex-col gap-4">
+              <Tuca expression="piscadinha" motion="acenar" size={96} className="mx-auto" />
               <div className="rounded-2xl rounded-tl-md bg-surface px-4 py-3 text-[15px] leading-relaxed text-text-secondary shadow-sm">
                 Oi! Ficou com alguma dúvida? Pode perguntar do seu jeito, por exemplo:{' '}
                 <span className="font-semibold text-text-primary">
@@ -250,8 +252,8 @@ export function LessonTutorChat({ open, onClose, language, lessonKey, getContext
               ))}
               {isSending && (
                 <li className="flex justify-start">
-                  <div className="flex items-center gap-2 rounded-2xl rounded-tl-md bg-surface px-4 py-3 text-[14px] text-text-muted shadow-sm">
-                    <Loader2 size={16} className="animate-spin motion-reduce:animate-none" />
+                  <div className="flex items-center gap-2 rounded-2xl rounded-tl-md bg-surface py-1.5 pl-1.5 pr-4 text-[14px] text-text-muted shadow-sm">
+                    <Tuca variant="cabeca" size={36} expression="pensativo" motion="pensar" />
                     Pensando…
                   </div>
                 </li>
