@@ -38,6 +38,7 @@ import type {
   RoleplayScenario,
 } from '@/features/roleplay-chat/types';
 import { levelFromLessonId } from '@/lib/curriculum/levelFromLessonId';
+import { beginVoicePlayback, useSoundEffects } from '@/hooks/useSoundEffects';
 import type { ProficiencyLevel } from '@/types';
 
 type SetupMode = 'presets' | 'custom';
@@ -138,6 +139,25 @@ export function RoleplayChatPage() {
     correctionMode,
     curriculumLessonId: curriculum?.frontierLessonId,
   });
+
+  const { play: playSound } = useSoundEffects();
+
+  // Audible session edges: a soft chime when the scene connects, a closing
+  // phrase when it ends. Only on real transitions (not on first render).
+  const prevStatusRef = useRef(status);
+  useEffect(() => {
+    const prev = prevStatusRef.current;
+    prevStatusRef.current = status;
+    if (prev === status) return;
+    if (status === 'live') playSound('session-start');
+    else if (status === 'ended' && prev === 'live') playSound('session-end');
+  }, [status, playSound]);
+
+  // Keep any sound effect quiet while the partner is talking.
+  useEffect(() => {
+    if (!isAssistantSpeaking) return;
+    return beginVoicePlayback();
+  }, [isAssistantSpeaking]);
 
   const sessionFinished = status === 'ended' || status === 'error';
   const showSetup = status === 'idle' || (sessionFinished && messages.length === 0);
@@ -464,7 +484,10 @@ export function RoleplayChatPage() {
                 status={status}
                 micEnabled={micEnabled}
                 isAssistantSpeaking={isAssistantSpeaking}
-                onToggleMic={() => void toggleMic()}
+                onToggleMic={() => {
+                  playSound('tap');
+                  void toggleMic();
+                }}
                 onEnd={() => void stop()}
               />
             </>

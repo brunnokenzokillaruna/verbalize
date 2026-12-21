@@ -1,3 +1,5 @@
+import { beginVoicePlayback } from '@/hooks/useSoundEffects';
+
 type SpeechBlock = { start: number; end: number; duration: number };
 
 function findSpeechBlocks(
@@ -201,16 +203,22 @@ export async function playTrimmedMp3Base64(
   source.buffer = trimmed;
   source.connect(audioContext.destination);
 
-  source.onended = onEnded;
+  let releaseVoice: (() => void) | null = null;
+  source.onended = () => {
+    releaseVoice?.();
+    onEnded();
+  };
 
   if (audioContext.state === 'suspended') {
     await audioContext.resume();
   }
 
   source.start(0);
+  releaseVoice = beginVoicePlayback();
 
   return {
     stop: () => {
+      releaseVoice?.();
       try {
         source.stop();
       } catch {

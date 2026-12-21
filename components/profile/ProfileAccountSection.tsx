@@ -60,7 +60,8 @@ type ProfileAccountSectionProps = {
 /** Account e-mail, this device's preferences (theme, sounds), sign-out and the danger zone. */
 export function ProfileAccountSection({ email, onLogout, onDelete }: ProfileAccountSectionProps) {
   const { theme, toggleTheme } = useTheme();
-  const { isMuted, toggleMute } = useSoundEffects();
+  const { isMuted, volume, toggleMute, setVolume, play } = useSoundEffects();
+  const volumePct = Math.round(volume * 100);
   const isDark = theme === 'dark';
 
   return (
@@ -78,10 +79,30 @@ export function ProfileAccountSection({ email, onLogout, onDelete }: ProfileAcco
         <PreferenceSwitch
           icon={isMuted ? <VolumeX size={16} className="text-text-muted" /> : <Volume2 size={16} className="text-primary" />}
           title="Efeitos sonoros"
-          description="Sons de acerto e erro nos exercícios"
+          description="Sons de acerto, erro e conclusão. Ficam mais baixos enquanto uma voz fala."
           checked={!isMuted}
           onToggle={toggleMute}
         />
+        {!isMuted && (
+          <label className="flex items-center gap-3 rounded-xl px-4 py-3 border border-border bg-bg">
+            <span className="text-xs font-bold text-text-secondary shrink-0 w-14">Volume</span>
+            <input
+              type="range"
+              min={0}
+              max={100}
+              step={5}
+              value={volumePct}
+              onChange={(e) => setVolume(Number(e.target.value) / 100)}
+              // Preview the new level once the thumb is let go.
+              onPointerUp={() => play('correct')}
+              onKeyUp={() => play('tap')}
+              aria-label="Volume dos efeitos sonoros"
+              aria-valuetext={`${volumePct}%`}
+              className="flex-1 accent-[var(--color-primary)] cursor-pointer"
+            />
+            <span className="text-xs tabular-nums text-text-muted w-9 text-right">{volumePct}%</span>
+          </label>
+        )}
         </div>
       </section>
 

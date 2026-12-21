@@ -14,6 +14,7 @@ import {
 } from '@/lib/dialogueNarration';
 import type { DialogueSpeakerVoice } from '@/lib/dialogueVoiceAvatars';
 import { getRecentDialogueVoices, rememberDialogueVoices } from '@/lib/recentDialogueVoices';
+import { trackVoiceElement } from '@/hooks/useSoundEffects';
 import type { SupportedLanguage, HookResult, LessonDefinition } from '@/types';
 
 type FetchedDialogueAudio = {
@@ -88,6 +89,7 @@ export function useLessonAudio(
 
     const audio = new Audio();
     audioRef.current = audio;
+    trackVoiceElement(audio);
 
     function updateNarration(chunkIndex: number) {
       if (session !== playSessionRef.current) return;
