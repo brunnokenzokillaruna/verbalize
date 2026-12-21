@@ -7,9 +7,11 @@ import { ALL_LEVELS, TAG_LABELS } from '@/components/dashboard/constants';
 import { LessonStamp } from '@/components/dashboard/LessonStamp';
 import { PASSPORT_COVERS } from '@/components/dashboard/passportCovers';
 import {
+  JUST_STAMPED_KEY,
   STAMP_VARIANTS,
   stampVariantIndex,
 } from '@/components/dashboard/lessonStampConfig';
+import { CountUp } from '@/components/ui/CountUp';
 import { getCheckpointPopoverCopy } from '@/lib/curriculum/checkpointPresentation';
 import { getTopicStage } from '@/lib/curriculum/lessonTopic';
 import type { LessonDefinition, LessonTag, ProficiencyLevel, SupportedLanguage } from '@/types';
@@ -18,6 +20,9 @@ import { buildPassportThemes } from '@/lib/curriculum/passportThemes';
 export { PASSPORT_COVERS };
 
 const pad2 = (n: number) => String(n).padStart(2, '0');
+
+/** localStorage key: the day the streak flame last lit up. */
+const FLAME_LIT_KEY = 'verbalize_flame_lit_on';
 
 const LEVEL_NAMES: Record<ProficiencyLevel, string> = {
   A1: 'Iniciante',
@@ -91,6 +96,37 @@ export function PassportSpread({
   /** Narrow screens show one page of the open passport at a time: 0 = left, 1 = right. */
   const [mobilePage, setMobilePage] = useState(0);
   const mobilePageRef = useRef(0);
+  /** Lesson the learner just finished: its stamp slams onto the page once. */
+  const [justStampedId, setJustStampedId] = useState<string | null>(null);
+  /** The streak flame lights up on the first visit of the day. */
+  const [igniteFlame, setIgniteFlame] = useState(false);
+
+  useEffect(() => {
+    let clearTimer = 0;
+    try {
+      const id = sessionStorage.getItem(JUST_STAMPED_KEY);
+      if (id) {
+        sessionStorage.removeItem(JUST_STAMPED_KEY);
+        setJustStampedId(id);
+        clearTimer = window.setTimeout(() => setJustStampedId(null), 2000);
+      }
+    } catch {
+      // Storage blocked: no animation, the stamp is still drawn.
+    }
+    return () => window.clearTimeout(clearTimer);
+  }, []);
+
+  useEffect(() => {
+    if (currentStreak <= 0) return;
+    const today = new Date().toLocaleDateString('en-CA');
+    try {
+      if (localStorage.getItem(FLAME_LIT_KEY) === today) return;
+      localStorage.setItem(FLAME_LIT_KEY, today);
+    } catch {
+      return;
+    }
+    setIgniteFlame(true);
+  }, [currentStreak]);
 
   // Follow the learner when their frontier moves (lesson finished/skipped, language switched).
   useEffect(() => {
@@ -422,14 +458,19 @@ export function PassportSpread({
                     <dt className="pp-label">Lições feitas</dt>
                     <dd className="pp-value flex items-center gap-1">
                       <Zap size={13} aria-hidden="true" style={{ color: 'var(--color-primary)' }} />
-                      {totalLessonsCompleted}
+                      <CountUp value={totalLessonsCompleted} delay={250} />
                     </dd>
                   </div>
                   <div>
                     <dt className="pp-label">Sequência</dt>
                     <dd className="pp-value flex items-center gap-1">
-                      <Flame size={13} aria-hidden="true" style={{ color: 'var(--color-vocab)' }} />
-                      {currentStreak} {currentStreak === 1 ? 'dia' : 'dias'}
+                      <Flame
+                        size={13}
+                        aria-hidden="true"
+                        className={igniteFlame ? 'animate-flame-ignite' : ''}
+                        style={{ color: 'var(--color-vocab)', animationDelay: '500ms' }}
+                      />
+                      <CountUp value={currentStreak} delay={350} /> {currentStreak === 1 ? 'dia' : 'dias'}
                     </dd>
                   </div>
                 </dl>
@@ -439,7 +480,7 @@ export function PassportSpread({
             <div className="pp-progress">
               <div className="flex items-baseline justify-between gap-2">
                 <p className="pp-label">Progresso no curso</p>
-                <p className="pp-progress-pct">{completionPct}%</p>
+                <p className="pp-progress-pct"><CountUp value={completionPct} suffix="%" delay={300} /></p>
               </div>
               <div
                 className="pp-progress-track"
@@ -449,7 +490,7 @@ export function PassportSpread({
                 aria-valuenow={frontierIndex}
                 aria-label="Lições concluídas"
               >
-                <span style={{ width: `${completionPct}%` }} />
+                <span className="animate-fill" style={{ width: `${completionPct}%`, animationDelay: '300ms' }} />
               </div>
               <p className="pp-progress-text">
                 <strong>{frontierIndex}</strong> de {allLessons.length} lições concluídas
@@ -596,7 +637,10 @@ export function PassportSpread({
                       className={`pp-slot group ${isSelected ? 'is-selected' : ''}`}
                     >
                       <span
-                        className={`inline-flex rounded-full transition-transform duration-150 group-hover:scale-[1.04] group-active:scale-95`}
+                        className={`inline-flex rounded-full transition-transform duration-150 group-hover:scale-[1.04] group-active:scale-95 ${
+                          done && lesson.id === justStampedId ? 'animate-stamp-slam vz-stamp-ink' : ''
+                        }`}
+                        style={done && lesson.id === justStampedId ? { animationDelay: '450ms', color: ink } : undefined}
                       >
                         <LessonStamp
                           tag={tag}

@@ -52,8 +52,8 @@ export function MessageBubble({
       >
         <div
           className={[
-            'rounded-2xl px-3.5 py-2.5 w-full',
-            isUser ? 'rounded-bl-md text-left' : 'rounded-br-md text-right',
+            'animate-bubble-in rounded-2xl px-3.5 py-2.5 w-full',
+            isUser ? 'rounded-bl-md text-left origin-bottom-left' : 'rounded-br-md text-right origin-bottom-right',
           ].join(' ')}
           style={
             isUser

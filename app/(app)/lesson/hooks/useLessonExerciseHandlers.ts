@@ -1,4 +1,4 @@
-import { useState, useCallback, useMemo } from 'react';
+import { useState, useCallback, useMemo, useRef } from 'react';
 import { generateMistakeReview } from '@/app/actions/generateMistakeReview';
 import {
   saveLessonMistake,
@@ -21,21 +21,30 @@ import type { Exercise } from '@/types';
 import type { User } from 'firebase/auth';
 
 type PlaySoundFn = (
-  name: 'correct' | 'incorrect' | 'accent-warning',
-  options?: { soft?: boolean },
+  name: 'correct' | 'incorrect' | 'accent-warning' | 'combo',
+  options?: { soft?: boolean; comboLevel?: number },
 ) => void;
 
 function playAnswerFeedback(
   playSound: PlaySoundFn,
   correct: boolean,
   meta?: ExerciseAnswerMeta,
+  streak = 0,
 ) {
   if (meta?.accentOnly) {
     playSound('accent-warning');
     return;
   }
+  // From the third right answer in a row, the "correct" chime climbs into a combo.
+  if (correct && streak >= COMBO_MIN_STREAK) {
+    playSound('combo', { comboLevel: Math.min(streak - COMBO_MIN_STREAK + 1, 5) });
+    return;
+  }
   playSound(correct ? 'correct' : 'incorrect');
 }
+
+/** Right answers in a row before the lesson shows (and plays) a combo. */
+export const COMBO_MIN_STREAK = 3;
 
 function getCorrectAnswerForBanner(
   exercise: Exercise | undefined,
@@ -105,6 +114,14 @@ export function useLessonExerciseHandlers(
   const [wrongAttempts, setWrongAttempts] = useState(0);
   const [exerciseRetryKey, setExerciseRetryKey] = useState(0);
   const [retryNotice, setRetryNotice] = useState<string | null>(null);
+  /** Right answers in a row across the lesson; a wrong final answer resets it. */
+  const [answerStreak, setAnswerStreak] = useState(0);
+  const streakRef = useRef(0);
+  const bumpStreak = useCallback((correct: boolean) => {
+    streakRef.current = correct ? streakRef.current + 1 : 0;
+    setAnswerStreak(streakRef.current);
+    return streakRef.current;
+  }, []);
 
   const phase = store.phase;
   const currentExercise =
@@ -150,6 +167,7 @@ export function useLessonExerciseHandlers(
     (correct: boolean, meta?: ExerciseAnswerMeta) => {
       setExerciseAnswer(correct);
       setRetryNotice(null);
+      const streak = bumpStreak(correct);
 
       const exercise =
         phase === 'production'
@@ -195,19 +213,19 @@ export function useLessonExerciseHandlers(
         const topic =
           store.checkpointSession?.productionTopics?.[store.checkpointProductionIndex];
         store.recordCheckpointProduction(correct, topic);
-        playAnswerFeedback(playSound, correct, meta);
+        playAnswerFeedback(playSound, correct, meta, streak);
         return;
       }
       if (correct) {
         store.recordCorrect();
-        playAnswerFeedback(playSound, correct, meta);
+        playAnswerFeedback(playSound, correct, meta, streak);
       } else if (store.lesson) {
         const exercise = store.exercises[store.exerciseIndex];
         if (exercise) store.recordMistake(exercise);
-        playAnswerFeedback(playSound, correct, meta);
+        playAnswerFeedback(playSound, correct, meta, streak);
       }
     },
-    [phase, store, playSound, user?.uid],
+    [phase, store, playSound, user?.uid, bumpStreak],
   );
 
   const handleAnswer = useCallback(
@@ -263,14 +281,15 @@ export function useLessonExerciseHandlers(
 
       setExerciseAnswer(correct);
       setRetryNotice(null);
+      const streak = bumpStreak(correct);
       if (correct) {
         store.recordReviewCorrect();
-        playAnswerFeedback(playSound, correct, meta);
+        playAnswerFeedback(playSound, correct, meta, streak);
       } else {
-        playAnswerFeedback(playSound, correct, meta);
+        playAnswerFeedback(playSound, correct, meta, streak);
       }
     },
-    [exerciseAnswer, store, wrongAttempts, playSound],
+    [exerciseAnswer, store, wrongAttempts, playSound, bumpStreak],
   );
 
   const handleContinue = useCallback(async () => {
@@ -368,6 +387,7 @@ export function useLessonExerciseHandlers(
     currentExercise,
     currentReviewExercise,
     checkState,
+    answerStreak,
     correctAnswerForBanner,
     elaborationHint,
     resetExerciseState,

@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowRight, Loader2 } from 'lucide-react';
+import { ArrowRight, Flame, Loader2 } from 'lucide-react';
 import { Tuca } from '@/components/mascot/Tuca';
 import { LessonBottomBar, LESSON_PRIMARY_BUTTON } from './LessonBottomBar';
 
@@ -18,7 +18,11 @@ interface CheckButtonProps {
   onCheck: () => void;
   onContinue: () => void;
   loading?: boolean;
+  /** Right answers in a row, including this one. From 3 a combo badge appears. */
+  streak?: number;
 }
+
+const COMBO_FROM = 3;
 
 /**
  * Bottom check/continue bar. The result banner says only whether the answer was right;
@@ -30,10 +34,12 @@ export function CheckButton({
   onCheck,
   onContinue,
   loading = false,
+  streak = 0,
 }: CheckButtonProps) {
   const isResult = state === 'correct' || state === 'incorrect';
   const isCorrect = state === 'correct';
   const tone = isCorrect ? 'success' : 'error';
+  const showCombo = isCorrect && streak >= COMBO_FROM;
 
   function handleClick() {
     if (isResult) {
@@ -67,7 +73,7 @@ export function CheckButton({
               motion={isCorrect ? 'nenhum' : 'errar'}
               className={`-my-1 shrink-0 ${isCorrect ? 'animate-correct' : ''}`}
             />
-            <div className="min-w-0">
+            <div className="min-w-0 flex-1">
               <p className="text-[17px] font-bold leading-tight" style={{ color: `var(--color-${tone})` }}>
                 {isCorrect ? 'Correto!' : 'Resposta incorreta'}
               </p>
@@ -75,6 +81,22 @@ export function CheckButton({
                 <p className="mt-0.5 text-[13px] text-text-secondary">Veja a correção logo acima.</p>
               )}
             </div>
+            {showCombo && (
+              <span
+                className="animate-combo-in ml-auto inline-flex shrink-0 items-center gap-1 rounded-full border px-3 py-1.5 text-[13px] font-black tabular-nums"
+                style={{
+                  animationDelay: '120ms',
+                  color: 'var(--color-warning)',
+                  backgroundColor: 'var(--color-warning-bg)',
+                  borderColor: 'color-mix(in srgb, var(--color-vocab) 35%, transparent)',
+                  boxShadow: '0 3px 0 color-mix(in srgb, var(--color-vocab) 30%, transparent)',
+                }}
+                aria-label={`${streak} acertos seguidos`}
+              >
+                <Flame size={15} strokeWidth={2.5} className="animate-flame" style={{ color: 'var(--color-vocab)' }} aria-hidden />
+                {streak} seguidas
+              </span>
+            )}
           </div>
         </div>
       )}
@@ -95,7 +117,7 @@ export function CheckButton({
           disabled
             ? 'cursor-not-allowed border border-border bg-surface-raised text-text-muted'
             : 'cursor-pointer text-on-accent border-b-4 active:translate-y-[2px] active:border-b-2',
-          isResult ? (isCorrect ? 'animate-correct' : 'animate-shake') : '',
+          isResult ? (isCorrect ? 'animate-correct vz-shine' : 'animate-shake') : '',
         ].join(' ')}
         style={
           disabled

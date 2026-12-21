@@ -94,7 +94,7 @@ export function ReviewSessionShell({
   return (
     <div
       ref={containerRef}
-      className="fixed inset-0 z-50 flex h-dvh max-h-dvh flex-col overflow-hidden animate-fade-in"
+      className="vz-tactile fixed inset-0 z-50 flex h-dvh max-h-dvh flex-col overflow-hidden animate-fade-in"
       style={{ backgroundColor: 'var(--color-bg)' }}
     >
       <div

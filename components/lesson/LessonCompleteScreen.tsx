@@ -1,14 +1,23 @@
+'use client';
+
 import React from 'react';
 import { Tuca } from '@/components/mascot/Tuca';
 import { ProductionWeekStat } from '@/components/lesson/ProductionWeekStat';
 import type { WeeklyProductionBreakdown } from '@/lib/productionStatsHelpers';
 import { BridgeIcon } from '@/components/lesson/grammar-bridge/BridgeIcon';
+import { LessonStamp } from '@/components/dashboard/LessonStamp';
+import { Confetti } from '@/components/ui/Confetti';
+import { useCountUp } from '@/hooks/useCountUp';
+import type { LessonTag } from '@/types';
 
 interface LessonCompleteScreenProps {
   totalExercises: number;
   correctExercises: number;
   newVocabulary: string[];
   weeklyProduction?: WeeklyProductionBreakdown;
+  /** The lesson's tag and id: the passport stamp it earns lands on this screen. */
+  lessonTag?: LessonTag;
+  lessonId?: string;
   onExit: () => void;
 }
 
@@ -17,10 +26,14 @@ export function LessonCompleteScreen({
   correctExercises,
   newVocabulary,
   weeklyProduction,
+  lessonTag,
+  lessonId,
   onExit,
 }: LessonCompleteScreenProps) {
   const pct = totalExercises > 0 ? Math.min(Math.round((correctExercises / totalExercises) * 100), 100) : 100;
   const isPerfect = pct === 100;
+  // The score counts up and the bar fills with it, after Tuca lands.
+  const shownPct = useCountUp(pct, { duration: 1100, delay: 350 });
 
   return (
     <div
@@ -41,6 +54,8 @@ export function LessonCompleteScreen({
         )}
       </div>
 
+      {pct >= 80 && <Confetti count={isPerfect ? 64 : 28} delay={isPerfect ? 1300 : 1400} />}
+
       {/* Tuca comemora: pula quando foi bem, sorri quando ainda dá para melhorar */}
       <div className="relative animate-scale-in">
         <Tuca
@@ -50,6 +65,17 @@ export function LessonCompleteScreen({
         />
         {isPerfect && (
           <span className="absolute top-0 -right-3 text-2xl animate-bounce" aria-hidden>⭐</span>
+        )}
+        {lessonTag && (
+          <span
+            className="absolute -bottom-2 -left-14 animate-stamp-slam"
+            style={{ animationDelay: '700ms' }}
+            aria-hidden="true"
+          >
+            <span className="vz-stamp-ink inline-flex rounded-full" style={{ color: 'color-mix(in srgb, var(--color-primary) 45%, transparent)' }}>
+              <LessonStamp tag={lessonTag} status="completed" size={72} seed={lessonId ?? String(lessonTag)} />
+            </span>
+          </span>
         )}
       </div>
 
@@ -64,7 +90,8 @@ export function LessonCompleteScreen({
             className="font-serif text-5xl font-black italic"
             style={{ color: isPerfect ? 'var(--color-vocab)' : 'var(--color-primary)' }}
           >
-            {pct}%
+            <span aria-hidden="true" className="tabular-nums">{shownPct}%</span>
+            <span className="sr-only">{pct}%</span>
           </span>
           <span className="text-sm font-bold uppercase tracking-wider text-[var(--color-text-muted)]">de acerto</span>
         </div>
@@ -82,7 +109,7 @@ export function LessonCompleteScreen({
               borderColor: 'color-mix(in srgb, var(--color-success) 20%, transparent)',
               borderBottomWidth: '3px',
               borderBottomColor: 'var(--color-success)',
-              animationDelay: '400ms',
+              animationDelay: '1500ms',
               animationFillMode: 'both'
             }}
           >
@@ -96,9 +123,9 @@ export function LessonCompleteScreen({
       <div className="w-full max-w-xs animate-slide-up delay-150 rounded-full border border-[var(--color-border)] p-[3px] bg-[var(--color-surface-raised)] shadow-[inset_0_1px_3px_color-mix(in_srgb,var(--color-shadow)_5%,transparent)]">
         <div className="h-3 w-full rounded-full overflow-hidden bg-text-primary/5">
           <div
-            className="h-full rounded-full transition-all duration-1000 ease-[cubic-bezier(0.34,1.56,0.64,1)]"
+            className={`h-full rounded-full ${shownPct === pct && pct > 0 ? 'vz-shine' : ''}`}
             style={{
-              width: `${pct}%`,
+              width: `${shownPct}%`,
               background: isPerfect
                 ? 'linear-gradient(90deg, var(--color-highlight), var(--color-highlight))'
                 : 'linear-gradient(90deg, var(--color-primary), var(--color-primary-dark))',
@@ -119,11 +146,12 @@ export function LessonCompleteScreen({
             <span className="bg-[var(--color-vocab-bg)] text-[var(--color-vocab)] px-2 py-0.5 rounded text-[8px] font-black uppercase tracking-wider">{newVocabulary.length} palavras</span>
           </p>
           <div className="flex flex-wrap gap-2">
-            {newVocabulary.map((w) => (
+            {newVocabulary.map((w, i) => (
               <span
                 key={w}
-                className="rounded-xl px-3 py-1.5 text-sm font-bold border border-b-[2px] transition-all hover:scale-105"
+                className="animate-pop rounded-xl px-3 py-1.5 text-sm font-bold border border-b-[2px] transition-transform hover:scale-105"
                 style={{
+                  animationDelay: `${900 + i * 70}ms`,
                   backgroundColor: 'var(--color-vocab-bg)',
                   borderColor: 'color-mix(in srgb, var(--color-vocab) 25%, transparent)',
                   borderBottomColor: 'var(--color-vocab)',

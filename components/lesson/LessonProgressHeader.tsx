@@ -108,7 +108,9 @@ export function LessonProgressHeader({
             <p className="mt-0.5 truncate text-[13px] leading-tight text-text-secondary">
               <span className="font-semibold text-primary">{current.label}</span>
               <span aria-hidden> · </span>
-              {stageDetail ?? `Etapa ${currentIndex + 1} de ${stages.length}`}
+              <span key={stageDetail ?? currentIndex} className="inline-block animate-rise">
+                {stageDetail ?? `Etapa ${currentIndex + 1} de ${stages.length}`}
+              </span>
             </p>
           </div>
 
@@ -151,10 +153,11 @@ export function LessonProgressHeader({
               <li key={stage.key} className="flex min-w-0 flex-col gap-1.5" aria-current={active ? 'step' : undefined}>
                 <span className="relative block h-1.5 overflow-hidden rounded-full bg-surface-raised">
                   <span
+                    key={active ? 'active' : done ? 'done' : 'todo'}
                     className={`absolute inset-y-0 left-0 rounded-full transition-[width,background-color] duration-700 ease-out ${
-                      active ? 'bg-highlight' : 'bg-primary'
+                      active ? 'bg-highlight vz-shine animate-fill' : 'bg-primary'
                     }`}
-                    style={{ width: `${fill * 100}%` }}
+                    style={{ width: `${fill * 100}%`, position: 'absolute' }}
                   />
                 </span>
                 <span
@@ -162,7 +165,7 @@ export function LessonProgressHeader({
                     active ? 'font-bold text-text-primary' : done ? 'font-medium text-text-secondary' : 'font-medium text-text-muted'
                   }`}
                 >
-                  {done && <Check size={11} strokeWidth={3} className="shrink-0 text-primary" aria-hidden />}
+                  {done && <Check size={11} strokeWidth={3} className="shrink-0 text-primary animate-pop" aria-hidden />}
                   <span className="truncate">{stage.label}</span>
                   {done && <span className="sr-only"> (concluída)</span>}
                 </span>

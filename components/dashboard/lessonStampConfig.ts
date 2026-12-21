@@ -86,3 +86,6 @@ export function stampNoiseSeed(seed: string): number {
   }
   return h;
 }
+
+/** sessionStorage key: the id of the lesson just finished, so its stamp lands on the dashboard. */
+export const JUST_STAMPED_KEY = 'verbalize_just_stamped';
