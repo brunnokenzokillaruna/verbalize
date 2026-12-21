@@ -3,7 +3,7 @@
 import { searchPexelsPhotos } from '@/services/pexels';
 import { getCachedImage, saveImageCache } from '@/services/firestore';
 import { sanitizeVocabularyToken } from '@/lib/hookSanitize';
-import { buildVocabImageQueries, pickBestPhoto, pickPhotoMatchingKeyword } from '@/lib/vocabImageSearch';
+import { buildVocabImageQueries, cleanGlossForImageQuery, pickBestPhoto, pickPhotoMatchingKeyword } from '@/lib/vocabImageSearch';
 import { normalizeWord } from '@/lib/wordTooltipUtils';
 import { urlsAreSamePhoto } from '@/utils/canonicalImageKey';
 import type { SupportedLanguage, VocabImageResult } from '@/types';
@@ -26,8 +26,10 @@ export interface GetVocabImageOptions {
    */
   keywordOnly?: boolean;
   /**
-   * Re-search when the bank photo was picked automatically from another
-   * query, and put the new photo in the bank. Photos the admin reviewed stay.
+   * Re-search when the bank photo was picked automatically by the old
+   * PT-BR / source-word search (and put the new one in the bank), or for
+   * another meaning of the word (new photo used here only). Photos the admin
+   * reviewed stay.
    */
   replaceUnreviewedBank?: boolean;
 }
@@ -59,12 +61,22 @@ export async function getVocabImage(
     const blocked = [...excludeUrls, ...adminRejected];
 
     const keywordOnly = Boolean(options?.keywordOnly && keywordHint?.trim());
+    // A bank photo picked automatically from a PT-BR or source-word search
+    // (the old way) cannot be trusted; neither can one found for another
+    // meaning of the word. Admin-reviewed photos always stay.
+    const bankOldStyle = Boolean(cached && (cached.searchLocale || !cached.searchKeyword));
+    const bankOtherMeaning = Boolean(
+      translation &&
+      cached?.translation &&
+      normalizeWord(cleanGlossForImageQuery(translation)) !==
+        normalizeWord(cleanGlossForImageQuery(cached.translation)),
+    );
     const bankIsStale = Boolean(
       options?.replaceUnreviewedBank &&
       keywordHint?.trim() &&
       cached &&
       !cached.reviewed &&
-      normalizeWord(cached.searchKeyword ?? '') !== normalizeWord(keywordHint),
+      (bankOldStyle || bankOtherMeaning),
     );
 
     if (
@@ -97,7 +109,8 @@ export async function getVocabImage(
       const bankHasApproved = Boolean(
         cached?.approved && cached.imageUrl && !isRejectedPhoto(cached.imageUrl, adminRejected),
       );
-      if (!bankHasApproved || bankIsStale) {
+      // A photo for another meaning is used here only; the bank keeps its own.
+      if (!bankHasApproved || (bankIsStale && bankOldStyle)) {
         await saveImageCache(cacheKey, {
           language,
           imageUrl: best.imageUrl,

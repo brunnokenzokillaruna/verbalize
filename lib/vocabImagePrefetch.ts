@@ -1,9 +1,10 @@
 import { devLog } from '@/lib/devLog';
-import { getVocabImage } from '@/app/actions/getVocabImage';
+import { getVocabImage, type GetVocabImageOptions } from '@/app/actions/getVocabImage';
+import { describeVocabWord } from '@/app/actions/describeVocabWord';
 import { sanitizeVocabularyToken } from '@/lib/hookSanitize';
 import { lookupStoredTranslation } from '@/lib/vocabTranslation';
 import { urlsAreSamePhoto } from '@/utils/canonicalImageKey';
-import type { HookResult, LessonDefinition, VocabImageResult } from '@/types';
+import type { HookResult, LessonDefinition, SupportedLanguage, VocabImageResult } from '@/types';
 
 type PrefetchVocabImagesParams = {
   hook: HookResult;
@@ -22,6 +23,43 @@ function resolvePrefetchTranslation(
     lookupStoredTranslation(translations ?? {}, word) ??
     hook.vocabTranslations?.[word]?.translation
   );
+}
+
+type VocabPhotoPlan =
+  | { skip: true }
+  | { skip: false; keyword?: string; options: GetVocabImageOptions };
+
+/**
+ * Live hooks carry no imageKeywords, so without this the photo came from a
+ * PT-BR or source-word search that cannot be checked against the meaning.
+ * One cached call turns the in-context gloss into an English photo query.
+ */
+async function planVocabPhoto(
+  word: string,
+  hook: HookResult,
+  language: SupportedLanguage,
+  translation: string | undefined,
+): Promise<VocabPhotoPlan> {
+  const hookKeyword = hook.imageKeywords?.[word];
+  const base: GetVocabImageOptions = { translation, acceptBestEffort: true };
+  if (hookKeyword) {
+    return { skip: false, keyword: hookKeyword, options: { ...base, precomputedKeyword: hookKeyword } };
+  }
+
+  const described = await describeVocabWord(word, language, translation);
+  if (!described) return { skip: false, options: base };
+  // Abstract word: a random photo would teach the wrong meaning.
+  if (!described.imageKeyword) return { skip: true };
+  return {
+    skip: false,
+    keyword: described.imageKeyword,
+    options: {
+      ...base,
+      precomputedKeyword: described.imageKeyword,
+      keywordOnly: true,
+      replaceUnreviewedBank: true,
+    },
+  };
 }
 
 /**
@@ -44,16 +82,16 @@ export async function prefetchVocabImages({
   const tImages = performance.now();
   devLog(`[Timing] Buscando imagens (${words.length} palavras)...`);
 
+  const plans = new Map<string, VocabPhotoPlan>();
   const imageResults = await Promise.all(
     words.map(async (word) => {
       const t = performance.now();
-      const precomputedKeyword = hook.imageKeywords?.[word];
       const translation = resolvePrefetchTranslation(word, hook, translations);
-      const result = await getVocabImage(word, dialogue, language, [], precomputedKeyword, {
-        translation,
-        precomputedKeyword,
-        acceptBestEffort: true,
-      });
+      const plan = await planVocabPhoto(word, hook, language, translation);
+      plans.set(word, plan);
+      const result = plan.skip
+        ? null
+        : await getVocabImage(word, dialogue, language, [], plan.keyword, plan.options);
       setVocabImage(word, result);
       devLog(`[Timing] Imagem '${word}': ${(performance.now() - t).toFixed(0)}ms`);
       return { word, result };
@@ -76,12 +114,10 @@ export async function prefetchVocabImages({
   if (refetchWords.length === 0) return;
 
   for (const { word, fallback } of refetchWords) {
-    const precomputedKeyword = hook.imageKeywords?.[word];
-    const result = await getVocabImage(word, dialogue, language, [...usedUrls], precomputedKeyword, {
-      translation: resolvePrefetchTranslation(word, hook, translations),
-      precomputedKeyword,
-      acceptBestEffort: true,
-    });
+    const plan = plans.get(word);
+    const result = plan && !plan.skip
+      ? await getVocabImage(word, dialogue, language, [...usedUrls], plan.keyword, plan.options)
+      : null;
 
     if (result?.imageUrl && !usedUrls.some((u) => urlsAreSamePhoto(u, result.imageUrl))) {
       setVocabImage(word, result);
