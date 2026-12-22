@@ -15,6 +15,11 @@ import {
   assignDialogueVoices,
   type ElevenLabsDialogueVoice,
 } from '@/lib/dialogueVoices';
+import {
+  isElevenLabsBlockedError,
+  isElevenLabsInCooldown,
+  markElevenLabsUnavailable,
+} from '@/lib/elevenLabsCooldown';
 import { getCachedAudio, saveAudioCache } from '@/services/firestore';
 
 /* ------------------------------------------------------------------ */
@@ -27,6 +32,8 @@ import { getCachedAudio, saveAudioCache } from '@/services/firestore';
 
 const ELEVENLABS_API_URL = 'https://api.elevenlabs.io/v1/text-to-speech';
 const ELEVENLABS_MODEL_ID = 'eleven_v3';
+/** Per line. Past this, the dialogue falls back to the Google voices. */
+const REQUEST_TIMEOUT_MS = 15_000;
 
 /** Learner-safe delivery: clearer, less theatrical than default v3 expressiveness. */
 const LEARNER_VOICE_SETTINGS = {
@@ -200,11 +207,14 @@ async function callElevenLabsWithTimestamps(
     return result;
   }
 
+  if (isElevenLabsInCooldown()) return null;
+
   try {
     const res = await fetch(
       `${ELEVENLABS_API_URL}/${voiceId}/with-timestamps`,
       {
         method: 'POST',
+        signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
         headers: {
           'xi-api-key': apiKey,
           'Content-Type': 'application/json',
@@ -222,6 +232,7 @@ async function callElevenLabsWithTimestamps(
     if (!res.ok) {
       const err = await res.text().catch(() => '');
       console.error('[ElevenLabs timestamps] API error:', res.status, err);
+      if (isElevenLabsBlockedError(res.status, err)) markElevenLabsUnavailable('blocked');
       return null;
     }
 
@@ -242,6 +253,7 @@ async function callElevenLabsWithTimestamps(
     return result;
   } catch (err) {
     console.error('[ElevenLabs timestamps] Fetch error:', err);
+    if ((err as { name?: string })?.name === 'TimeoutError') markElevenLabsUnavailable('timeout');
     return null;
   }
 }
@@ -283,7 +295,7 @@ async function synthesizeDialogueElevenLabsResult(
   const results: Array<{
     audioBase64: string;
     alignment: CharacterAlignment | null;
-  } | null> = [];
+  }> = [];
   for (let i = 0; i < nonEmpty.length; i++) {
     const line = nonEmpty[i]!;
     const speaker = speakerKeyForLine(line, i, speakers);
@@ -298,7 +310,8 @@ async function synthesizeDialogueElevenLabsResult(
       apiKey,
     );
     // One retry — male voice / transient 429s often recover on the next call.
-    if (!audio) {
+    // Pointless in cooldown: out of credits, key refused or API too slow.
+    if (!audio && !isElevenLabsInCooldown()) {
       console.warn(
         `[ElevenLabs] Line ${i + 1}/${nonEmpty.length} failed (${voice.name}/${gender}) — retrying once`,
       );
@@ -309,24 +322,20 @@ async function synthesizeDialogueElevenLabsResult(
         apiKey,
       );
     }
+    // Never return a partial line list — the player would skip speakers and
+    // desync highlights. Stop here so the remaining lines don't spend credits.
+    if (!audio) {
+      console.warn(
+        `[ElevenLabs] Dialogue dropped at line ${i + 1}/${nonEmpty.length} — returning empty for fallback`,
+      );
+      return { chunks: [], alignments: [], speakerVoices: [] };
+    }
     results.push(audio);
   }
 
-  const failedIndexes = results
-    .map((result, index) => (result === null ? index : -1))
-    .filter((index) => index >= 0);
-
-  // Never return a partial line list — the player would skip speakers and desync highlights.
-  if (failedIndexes.length > 0) {
-    console.warn(
-      `[ElevenLabs] Incomplete dialogue (${nonEmpty.length - failedIndexes.length}/${nonEmpty.length} lines). Failed indexes: ${failedIndexes.join(', ')}`,
-    );
-    return { chunks: [], alignments: [], speakerVoices: [] };
-  }
-
   return {
-    chunks: results.map((result) => result!.audioBase64),
-    alignments: results.map((result) => result!.alignment),
+    chunks: results.map((result) => result.audioBase64),
+    alignments: results.map((result) => result.alignment),
     speakerVoices: [...voiceBySpeaker].map(([speaker, voiceName]) => ({ speaker, voiceName })),
   };
 }
