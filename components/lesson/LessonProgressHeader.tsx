@@ -1,6 +1,6 @@
 'use client';
 
-import { X, Volume2, VolumeX, Check } from 'lucide-react';
+import { X, Check } from 'lucide-react';
 import { Tuca } from '@/components/mascot/Tuca';
 import type { LessonStage, LessonTag } from '@/types';
 
@@ -61,8 +61,6 @@ interface LessonProgressHeaderProps {
   onExit: () => void;
   /** @deprecated No longer shown. */
   onComplete?: () => void;
-  isMuted?: boolean;
-  onToggleMute?: () => void;
   /** Opens the lesson tutor chat ("Tirar dúvida"). */
   onAskTutor?: () => void;
 }
@@ -80,8 +78,6 @@ export function LessonProgressHeader({
   title,
   stageDetail,
   onExit,
-  isMuted = false,
-  onToggleMute,
   onAskTutor,
 }: LessonProgressHeaderProps) {
   const stages = getLessonStages(tag);
@@ -127,19 +123,8 @@ export function LessonProgressHeader({
             </button>
           )}
 
-          {onToggleMute ? (
-            <button
-              type="button"
-              onClick={onToggleMute}
-              className={ICON_BUTTON}
-              aria-label={isMuted ? 'Ativar sons' : 'Silenciar sons'}
-              title={isMuted ? 'Ativar sons' : 'Silenciar sons'}
-            >
-              {isMuted ? <VolumeX size={19} /> : <Volume2 size={19} />}
-            </button>
-          ) : (
-            <span className="h-10 w-10 shrink-0" aria-hidden />
-          )}
+          {/* Balances the exit button so the title stays centred when there is no tutor button */}
+          {!onAskTutor && <span className="h-10 w-10 shrink-0" aria-hidden />}
         </div>
 
         <ol className="mt-3 grid gap-1.5" style={{ gridTemplateColumns: `repeat(${stages.length}, minmax(0, 1fr))` }} aria-label="Etapas da lição">

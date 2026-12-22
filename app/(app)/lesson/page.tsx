@@ -41,7 +41,7 @@ export default function LessonPage() {
   const { user, profile } = useAuthStore();
   const store = useLessonStore();
 
-  const { play: playSound, isMuted, toggleMute } = useSoundEffects();
+  const { play: playSound } = useSoundEffects();
 
   const playCompletionSound = useCallback(() => {
     if (store.lesson?.tag === 'REVIEW' && store.checkpointSession) {
@@ -306,8 +306,6 @@ export default function LessonPage() {
         stageProgress={stageStatus?.progress}
         stageDetail={stageStatus?.detail}
         onExit={exitLesson}
-        isMuted={isMuted}
-        onToggleMute={toggleMute}
         onAskTutor={openTutor}
       />
 
