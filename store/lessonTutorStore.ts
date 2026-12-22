@@ -13,5 +13,12 @@ interface LessonTutorState {
 
 export const useLessonTutorStore = create<LessonTutorState>((set) => ({
   screen: null,
-  setScreen: (screen) => set({ screen }),
+  // The same card set again changes nothing, so it wakes no subscriber.
+  setScreen: (screen) =>
+    set((state) =>
+      state.screen === screen ||
+      (state.screen && screen && state.screen.label === screen.label && state.screen.data === screen.data)
+        ? state
+        : { screen },
+    ),
 }));

@@ -54,10 +54,11 @@ export function GrammarBridgeFlow({
 }: GrammarBridgeFlowProps) {
   const { play } = useSoundEffects();
 
-  const dialogueHints = useMemo(
-    () => [...newVerbs, ...newVocabulary],
-    [newVerbs, newVocabulary],
-  );
+  // Keyed by content: a parent that passes a fresh array each render must not
+  // rebuild the steps (a new step object re-runs every effect below).
+  const hintsKey = [...newVerbs, ...newVocabulary].join('\u0000');
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const dialogueHints = useMemo(() => [...newVerbs, ...newVocabulary], [hintsKey]);
 
   const steps = useMemo(
     () => buildGrammarSteps(bridge, language, tag, grammarFocus, dialogueHints),
