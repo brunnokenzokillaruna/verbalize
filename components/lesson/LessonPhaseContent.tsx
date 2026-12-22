@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { MicOff } from 'lucide-react';
 import { SpeakingToggleContext } from '@/components/lesson/SpeakingToggleContext';
 import {
@@ -78,6 +78,11 @@ export function LessonPhaseContent({
   onDebriefExit,
 }: LessonPhaseContentProps) {
   const store = useLessonStore();
+  // Same arrays between renders, so the grammar steps aren't rebuilt each time.
+  const hookVocabulary = store.hook?.newVocabulary;
+  const grammarVocabulary = useMemo(() => (hookVocabulary ? [...hookVocabulary] : []), [hookVocabulary]);
+  const discoveredVerbs = store.discoveredVerbs;
+  const grammarVerbs = useMemo(() => [...discoveredVerbs], [discoveredVerbs]);
   const { profile } = useAuthStore();
   const immersionMode = profile?.immersionMode ?? 'auto';
   const [forceScripted, setForceScripted] = useState(false);
@@ -204,8 +209,8 @@ export function LessonPhaseContent({
           language={store.lesson.language}
           tag={store.lesson.tag}
           grammarFocus={store.lesson.grammarFocus}
-          newVocabulary={store.hook?.newVocabulary ? [...store.hook.newVocabulary] : []}
-          newVerbs={[...store.discoveredVerbs]}
+          newVocabulary={grammarVocabulary}
+          newVerbs={grammarVerbs}
           onWordClick={onWordClick}
           onAdvanceToPractice={onAdvanceFromGrammar}
           onQuizCorrect={(correct) => {

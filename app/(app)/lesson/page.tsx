@@ -170,9 +170,12 @@ export default function LessonPage() {
   const [tutorOpen, setTutorOpen] = useState(false);
   const openTutor = useCallback(() => setTutorOpen(true), []);
   const closeTutor = useCallback(() => setTutorOpen(false), []);
-  const grammarTutorScreen = useLessonTutorStore((s) => s.screen);
-  const tutorContextRef = useRef('');
-  tutorContextRef.current = (() => {
+  // Built when the learner asks, not on every render. The grammar card on screen
+  // is read from the tutor store at that moment: subscribing the whole page to
+  // it re-rendered the page on every card change, rebuilt the grammar steps and
+  // set the card again, in a loop that crashed the grammar step (React #185).
+  const tutorContextRef = useRef<() => string>(() => '');
+  tutorContextRef.current = () => {
     const lesson = store.lesson;
     if (!lesson) return '';
     const stageKey = phaseToStage(phase);
@@ -184,7 +187,7 @@ export default function LessonPage() {
       const status = exerciseAnswer === null ? 'o aluno ainda não respondeu' : exerciseAnswer ? 'o aluno acertou' : 'o aluno errou';
       screen = { label: `Exercício: ${getExerciseTypeMeta(exercise.type).title} (${status})`, data: exercise.data };
     } else if (phase === 'grammar') {
-      screen = grammarTutorScreen;
+      screen = useLessonTutorStore.getState().screen;
     } else if (phase === 'vocabulary') {
       screen = { label: 'Apresentação das palavras novas da lição' };
     } else if (phase === 'hook') {
@@ -195,8 +198,8 @@ export default function LessonPage() {
       screen = { label: phase === 'mission' ? 'Briefing da missão' : 'Conversa da missão', data: store.missionBriefing };
     }
     return buildLessonTutorContext({ lesson, hook: store.hook, stageLabel, screen });
-  })();
-  const getTutorContext = useCallback(() => tutorContextRef.current, []);
+  };
+  const getTutorContext = useCallback(() => tutorContextRef.current(), []);
 
   const handleAdvance = useCallback(() => {
     switch (phase) {
