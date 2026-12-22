@@ -26,8 +26,9 @@ type FetchedDialogueAudio = {
  * Manages dialogue audio playback for the lesson hook screen.
  *
  * Provider priority:
- *   1. Google Cloud TTS (Chirp 3: HD) — native France / Québec accents
- *   2. ElevenLabs (if ELEVENLABS_API_KEY is set server-side)
+ *   1. ElevenLabs (if ELEVENLABS_API_KEY is set server-side)
+ *   2. Google Cloud TTS (Chirp 3: HD) — when ElevenLabs is out of free
+ *      credits or fails for any other reason; France / Québec accents
  *   3. Gemini TTS — multi-speaker, 1 API call (last resort)
  *
  * Voices are drawn at random (6 female + 6 male per language and provider),
@@ -182,7 +183,7 @@ export function useLessonAudio(
   }
 
   /**
-   * Fetches dialogue audio — Google Cloud TTS → ElevenLabs → Gemini TTS.
+   * Fetches dialogue audio — ElevenLabs → Google Cloud TTS → Gemini TTS.
    * Results are cached client-side in `cachedAudioRef` so replays are instant.
    */
   async function fetchDialogueAudio(
@@ -196,7 +197,24 @@ export function useLessonAudio(
       rememberDialogueVoices(voices.map((v) => v.voiceName));
     };
 
-    // 1️⃣ Google Cloud TTS — native French (France / Québec) and English voices
+    // 1️⃣ ElevenLabs — default voices
+    try {
+      const elevenLabsResult = await synthesizeDialogueElevenLabsWithVoices(lines, language, avoidVoices);
+      if (elevenLabsResult.chunks.length === expectedLines) {
+        audioMimeRef.current = 'audio/mpeg';
+        monolithicAudioRef.current = false;
+        applyVoices(elevenLabsResult.speakerVoices);
+        devLog('%c🎙️ [Audio Provider] SUCCESS: ElevenLabs ✓', 'color: #10b981; font-weight: bold;');
+        return {
+          chunks: elevenLabsResult.chunks,
+          alignments: elevenLabsResult.alignments,
+        };
+      }
+    } catch (err) {
+      console.warn('[useLessonAudio] ElevenLabs failed, trying Google Cloud TTS:', err);
+    }
+
+    // 2️⃣ Google Cloud TTS — native French (France / Québec) and English voices
     try {
       const googleResult = await synthesizeDialogueWithVoices(
         lines,
@@ -208,33 +226,16 @@ export function useLessonAudio(
         audioMimeRef.current = 'audio/mpeg';
         monolithicAudioRef.current = false;
         applyVoices(googleResult.speakerVoices);
-        devLog('%c🎙️ [Audio Provider] SUCCESS: Google Cloud TTS (Chirp 3: HD) ✓', 'color: #10b981; font-weight: bold;');
+        devLog('%c🎙️ [Audio Provider] FALLBACK: Google Cloud TTS (Chirp 3: HD) ✓', 'color: #059669; font-weight: bold;');
         return { chunks: googleResult.chunks, alignments: [] };
       }
       if (googleResult.chunks.length > 0) {
         console.warn(
-          `[useLessonAudio] Google Cloud TTS incomplete (${googleResult.chunks.length}/${expectedLines} lines), trying ElevenLabs`,
+          `[useLessonAudio] Google Cloud TTS incomplete (${googleResult.chunks.length}/${expectedLines} lines), trying Gemini TTS`,
         );
       }
     } catch (err) {
-      console.warn('[useLessonAudio] Google Cloud TTS failed, trying ElevenLabs:', err);
-    }
-
-    // 2️⃣ ElevenLabs
-    try {
-      const elevenLabsResult = await synthesizeDialogueElevenLabsWithVoices(lines, language, avoidVoices);
-      if (elevenLabsResult.chunks.length === expectedLines) {
-        audioMimeRef.current = 'audio/mpeg';
-        monolithicAudioRef.current = false;
-        applyVoices(elevenLabsResult.speakerVoices);
-        devLog('%c🎙️ [Audio Provider] FALLBACK: ElevenLabs ✓', 'color: #059669; font-weight: bold;');
-        return {
-          chunks: elevenLabsResult.chunks,
-          alignments: elevenLabsResult.alignments,
-        };
-      }
-    } catch (err) {
-      console.warn('[useLessonAudio] ElevenLabs failed, trying Gemini TTS:', err);
+      console.warn('[useLessonAudio] Google Cloud TTS failed, trying Gemini TTS:', err);
     }
 
     // 3️⃣ Last resort — Gemini TTS (1 multi-speaker call, one audio file)
