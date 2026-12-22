@@ -122,18 +122,19 @@ const C = {
 } as const;
 
 const VIEWBOX = { corpo: '0 0 320 360', cabeca: '44 16 266 238' } as const;
-/** A cabeça pensando abre espaço no alto para a nuvem de pensamento. */
-const VIEWBOX_CABECA_PENSANDO = '44 0 274 254';
+/** Pensando, o desenho abre espaço acima da cabeça para o balão de pensamento. */
+const VIEWBOX_PENSANDO = { corpo: '0 -100 320 460', cabeca: '44 -100 266 354' } as const;
 
-/** Círculos que formam a nuvem de pensamento (cx, cy, r), acima do bico. */
+/** Círculos que formam a nuvem de pensamento (cx, cy, r), centrada acima da cabeça. */
 const NUVEM: ReadonlyArray<readonly [number, number, number]> = [
-  [238, 30, 10],
-  [248, 26, 14],
-  [258, 34, 11],
-  [268, 18, 16],
-  [280, 32, 13],
-  [292, 20, 15],
-  [304, 30, 11],
+  [132, -30, 17],
+  [150, -48, 22],
+  [176, -58, 25],
+  [204, -48, 22],
+  [222, -30, 17],
+  [204, -16, 19],
+  [176, -12, 21],
+  [148, -14, 18],
 ];
 
 export function Tuca({
@@ -148,7 +149,7 @@ export function Tuca({
   const uid = useId().replace(/:/g, '');
   const face = FACES[expression];
   const full = variant === 'corpo';
-  const viewBox = variant === 'cabeca' && motion === 'pensar' ? VIEWBOX_CABECA_PENSANDO : VIEWBOX[variant];
+  const viewBox = motion === 'pensar' ? VIEWBOX_PENSANDO[variant] : VIEWBOX[variant];
   const [, , vw, vh] = viewBox.split(' ').map(Number);
   // Falando, o bico parte do sorriso aberto e a animação fecha e abre.
   const jaw = motion === 'falar' ? 0 : face.jaw;
@@ -269,21 +270,30 @@ export function Tuca({
 
           {motion === 'pensar' && (
             <g className="tuca-pensamento">
-              {/* Bolhinhas que sobem da cabeça até a nuvem: o sinal clássico de "pensando" */}
-              <circle className="tuca-bolha tuca-bolha-1" cx="205" cy="44" r="4" fill="#fff" stroke={C.corpo} strokeWidth="2.5" />
-              <circle className="tuca-bolha tuca-bolha-2" cx="216" cy="33" r="6" fill="#fff" stroke={C.corpo} strokeWidth="2.5" />
+              {/* Bolhinhas que sobem do alto da cabeça até o balão: o sinal clássico de "pensando" */}
+              <circle className="tuca-bolha tuca-bolha-1" cx="166" cy="26" r="3.5" fill="#fff" stroke={C.corpo} strokeWidth="2.5" />
+              <circle className="tuca-bolha tuca-bolha-2" cx="174" cy="16" r="5" fill="#fff" stroke={C.corpo} strokeWidth="2.5" />
+              <circle className="tuca-bolha tuca-bolha-3" cx="184" cy="4" r="6.5" fill="#fff" stroke={C.corpo} strokeWidth="2.5" />
               <g className="tuca-nuvem">
+                {/* Sombra suave deslocada, que dá volume ao balão */}
+                <g fill={C.corpo} opacity=".14" transform="translate(3 5)">
+                  {NUVEM.map(([cx, cy, r]) => <circle key={`s${cx}${cy}`} cx={cx} cy={cy} r={r} />)}
+                </g>
                 {/* Contorno: os mesmos círculos com traço grosso, cobertos pelo preenchimento */}
                 <g fill="none" stroke={C.corpo} strokeWidth="5">
-                  {NUVEM.map(([cx, cy, r]) => <circle key={`c${cx}`} cx={cx} cy={cy} r={r} />)}
+                  {NUVEM.map(([cx, cy, r]) => <circle key={`c${cx}${cy}`} cx={cx} cy={cy} r={r} />)}
                 </g>
                 <g fill="#fff">
-                  {NUVEM.map(([cx, cy, r]) => <circle key={`f${cx}`} cx={cx} cy={cy} r={r} />)}
+                  {NUVEM.map(([cx, cy, r]) => <circle key={`f${cx}${cy}`} cx={cx} cy={cy} r={r} />)}
+                  {/* Miolo: fecha o meio do balão, onde os círculos da borda não se encontram */}
+                  <ellipse cx="177" cy="-34" rx="44" ry="22" />
                 </g>
+                {/* Brilho no alto do balão */}
+                <path d="M158 -60C164 -68 176 -72 188 -70" fill="none" stroke={C.corpo} strokeOpacity=".12" strokeWidth="4" strokeLinecap="round" />
                 <g className="tuca-reticencias" fill={C.corpo}>
-                  <circle cx="254" cy="26" r="4.5" />
-                  <circle cx="271" cy="26" r="4.5" />
-                  <circle cx="288" cy="26" r="4.5" />
+                  <circle cx="156" cy="-32" r="6.5" />
+                  <circle cx="177" cy="-32" r="6.5" />
+                  <circle cx="198" cy="-32" r="6.5" />
                 </g>
               </g>
             </g>
