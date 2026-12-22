@@ -2,6 +2,7 @@ import type { GrammarBridgeResult, LessonTag, SupportedLanguage } from '@/types'
 import { normalizeGrammarBridgeResult } from '@/lib/schemas/grammarBridge';
 import { shouldIncludeSynthesis } from '@/lib/grammarBridgeDedup';
 import { attachPhaseIndices } from '@/lib/grammarBridge/helpers';
+import { stripStrayHighlightMarkers } from '@/lib/grammarBridge/highlightMarkers';
 import {
   pushApplyBlocks,
   pushCuidadoStep,
@@ -51,7 +52,7 @@ export function buildGrammarSteps(
     pushFormationSteps(drafts, bridge, previewOnly);
     pushCuidadoStep(drafts, bridge);
     pushFixarSteps(drafts, bridge, false, false);
-    return attachPhaseIndices(drafts);
+    return attachPhaseIndices(drafts).map(stripStrayHighlightMarkers);
   }
 
   const isVerb = tag === 'VERB';
@@ -84,5 +85,5 @@ export function buildGrammarSteps(
   const includeSynthesis = shouldIncludeSynthesis(bridge);
   pushFixarSteps(drafts, bridge, sacadaHasCulture, includeSynthesis);
 
-  return attachPhaseIndices(drafts);
+  return attachPhaseIndices(drafts).map(stripStrayHighlightMarkers);
 }
