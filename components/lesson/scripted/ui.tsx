@@ -154,4 +154,8 @@ export function SoundButton({
   );
 }
 
+/** Two quiet buttons that stay side by side, also on the narrowest phones. */
+export const BUTTON_PAIR =
+  'flex justify-center gap-2 [&>button]:px-2.5 [&>button]:text-[14px] min-[374px]:[&>button]:whitespace-nowrap sm:gap-2.5 sm:[&>button]:px-4 sm:[&>button]:text-[15px]';
+
 export const QUIET_BUTTON = `min-h-11 rounded-xl border border-border-strong bg-surface px-4 text-[15px] font-semibold text-text-primary transition-colors hover:border-primary disabled:opacity-60 ${FOCUS_RING}`;

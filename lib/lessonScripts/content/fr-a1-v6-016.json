@@ -65,10 +65,10 @@
         "sentencePt": "Tem água na panela.",
         "note": "É a panela de cabo longo, do dia a dia.",
         "image": "/images/lessons/obj-casserole.webp",
-        "x": 34,
-        "y": 88,
-        "width": 25,
-        "height": 21.9
+        "x": 34.5,
+        "y": 81.8,
+        "width": 21,
+        "height": 18.4
       },
       {
         "word": "la poêle",
@@ -77,10 +77,10 @@
         "sentencePt": "A frigideira está na mesa.",
         "note": "Soa parecido com “puál”. O ê tem som de “a”.",
         "image": "/images/lessons/obj-poele.webp",
-        "x": 62,
-        "y": 89,
-        "width": 27,
-        "height": 19.6
+        "x": 60.5,
+        "y": 81.8,
+        "width": 22,
+        "height": 16
       },
       {
         "word": "le four",
@@ -102,10 +102,10 @@
         "sentencePt": "O óleo está na mesa.",
         "note": "É feminino: une huile. O h é mudo, por isso o l'. Azeite é l'huile d'olive.",
         "image": "/images/lessons/obj-huile.webp",
-        "x": 15,
-        "y": 83,
-        "width": 8.5,
-        "height": 33
+        "x": 16,
+        "y": 78.5,
+        "width": 7.5,
+        "height": 29.7
       },
       {
         "word": "le sel",
@@ -114,10 +114,10 @@
         "sentencePt": "O sal está na mesa.",
         "note": "Quase igual ao português, mas o l final é pronunciado com a língua, sem virar “u”.",
         "image": "/images/lessons/obj-sel.webp",
-        "x": 83,
-        "y": 87,
-        "width": 10,
-        "height": 19.2
+        "x": 81.5,
+        "y": 80.8,
+        "width": 8.5,
+        "height": 16.4
       }
     ],
     "facts": [

@@ -5,7 +5,7 @@ import { Lightbulb, Loader2, Pause, Play } from 'lucide-react';
 import type { StageOf } from '@/lib/lessonScripts/schema';
 import { Bubble } from './Bubble';
 import type { StageProps } from './types';
-import { FOCUS_RING, NextBar, QUIET_BUTTON, StageTitle } from './ui';
+import { FOCUS_RING, NextBar, QUIET_BUTTON, StageTitle, BUTTON_PAIR } from './ui';
 
 export function ReadStage({ script, stage, audio, onNext }: StageProps<StageOf<'read'>>) {
   const [openNote, setOpenNote] = useState<string | null>(null);
@@ -25,19 +25,19 @@ export function ReadStage({ script, stage, audio, onNext }: StageProps<StageOf<'
     <div className="flex flex-col gap-5">
       <StageTitle sub="Toque nas partes sublinhadas para ver uma dica.">{stage.title}</StageTitle>
 
-      <div className="flex flex-wrap gap-2.5">
+      <div className={`${BUTTON_PAIR} sm:justify-start`}>
         <button
           type="button"
           onClick={() => (audio.isPlaying ? audio.stop() : audio.play())}
           disabled={audio.isLoading}
-          className={`${QUIET_BUTTON} inline-flex items-center gap-2`}
+          className={`${QUIET_BUTTON} inline-flex items-center justify-center gap-1.5`}
         >
           {audio.isLoading ? (
-            <Loader2 size={17} className="animate-spin" aria-hidden />
+            <Loader2 size={17} className="shrink-0 animate-spin" aria-hidden />
           ) : audio.isPlaying ? (
-            <Pause size={17} aria-hidden />
+            <Pause size={17} className="shrink-0" aria-hidden />
           ) : (
-            <Play size={17} aria-hidden />
+            <Play size={17} className="shrink-0" aria-hidden />
           )}
           {audio.isPlaying ? 'Parar' : 'Ouvir e acompanhar'}
         </button>

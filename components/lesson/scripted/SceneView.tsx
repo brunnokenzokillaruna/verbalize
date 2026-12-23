@@ -69,7 +69,13 @@ export function SceneView({
           height: `${o.height}%`,
         };
         const picture = !o.inBackground && (
-          <Image src={o.image} alt="" fill sizes="220px" className="object-contain object-bottom" />
+          <Image
+            src={o.image}
+            alt=""
+            fill
+            sizes="220px"
+            className="object-contain object-bottom [filter:drop-shadow(0_4px_3px_rgb(60_30_10/0.4))]"
+          />
         );
         const showLabel = labelled.includes(o.word);
         if (!onPick) {

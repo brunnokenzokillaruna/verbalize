@@ -11,7 +11,7 @@ import { incrementProductionStats } from '@/services/firestore';
 import { useAuthStore } from '@/store/authStore';
 import { useLessonStore } from '@/store/lessonStore';
 import type { SupportedLanguage } from '@/types';
-import { FOCUS_RING, QUIET_BUTTON, TucaSays } from './ui';
+import { FOCUS_RING, QUIET_BUTTON, TucaSays, BUTTON_PAIR } from './ui';
 
 export interface AcceptedAnswer {
   said: string;
@@ -233,13 +233,13 @@ export function SpokenAnswer({
         </TucaSays>
       )}
 
-      <div className="flex flex-wrap justify-center gap-2.5">
+      <div className={BUTTON_PAIR}>
         {!showHelp && !showModel && (
           <button type="button" className={QUIET_BUTTON} onClick={() => setShowHelp(true)}>
             Ver uma ajuda
           </button>
         )}
-        {(showHelp || refused) && !showModel && (
+        {showHelp && !showModel && (
           <button type="button" className={QUIET_BUTTON} onClick={() => setShowModel(true)}>
             Ver a resposta
           </button>
@@ -257,7 +257,7 @@ export function SpokenAnswer({
         {canSpeak && !recording && !busy && (
           <button
             type="button"
-            className={`${QUIET_BUTTON} inline-flex items-center gap-2`}
+            className={`${QUIET_BUTTON} inline-flex items-center justify-center gap-1.5`}
             onClick={() => setTyping((v) => !v)}
           >
             {typing ? <Mic size={17} aria-hidden /> : <Keyboard size={17} aria-hidden />}
