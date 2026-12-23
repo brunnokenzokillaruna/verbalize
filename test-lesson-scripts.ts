@@ -70,6 +70,9 @@ assert.equal(
   'a correction that breaks the answer key is refused',
 );
 
+const extra = applyCorrections(cafe, fix('stages.3.turns.3.alsoOk.1', '', 'Je peux payer par carte ?'))!;
+assert.equal((extra.stages[3] as { turns: Array<{ alsoOk: string[] }> }).turns[3].alsoOk.length, 2, 'accepted answers can grow');
+
 const broken = structuredClone(cafe);
 (broken.stages[1] as { items: Array<{ answer: number }> }).items[0].answer = 9;
 assert.ok(findScriptProblems(broken).length > 0);

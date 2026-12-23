@@ -36,6 +36,8 @@ export function listEditableTexts(script: LessonScript): Array<{ path: string; t
       if (!LOCKED_KEYS.has(key)) out.push({ path, text: value });
     } else if (Array.isArray(value)) {
       value.forEach((v, i) => walk(v, `${path}.${i}`, key));
+      // An empty slot at the end lets a check add one more accepted answer.
+      if (key === 'alsoOk') out.push({ path: `${path}.${value.length}`, text: '' });
     } else if (value && typeof value === 'object') {
       for (const [k, v] of Object.entries(value)) walk(v, path ? `${path}.${k}` : k, k);
     }
