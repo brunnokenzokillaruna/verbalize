@@ -1,13 +1,14 @@
 'use client';
 
-import { useCallback, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 
 export type RecorderState = 'idle' | 'requesting-mic' | 'recording' | 'stopping';
 
 interface UseVoiceRecorderResult {
   state: RecorderState;
   error: string;
-  start: () => Promise<void>;
+  /** Resolves with the error message, or an empty string when recording started. */
+  start: () => Promise<string>;
   stop: () => Promise<Blob | null>;
   isSupported: boolean;
 }
@@ -39,13 +40,19 @@ export function useVoiceRecorder(): UseVoiceRecorderResult {
     chunksRef.current = [];
   }, []);
 
-  const start = useCallback(async () => {
+  // Leaving the screen while recording turns the microphone off.
+  useEffect(() => cleanup, [cleanup]);
+
+  const start = useCallback(async (): Promise<string> => {
+    const fail = (message: string) => {
+      setError(message);
+      return message;
+    };
     setError('');
     if (!isSupported) {
-      setError('Gravação de áudio não suportada neste navegador.');
-      return;
+      return fail('Gravação de áudio não suportada neste navegador.');
     }
-    if (state === 'recording' || state === 'requesting-mic') return;
+    if (state === 'recording' || state === 'requesting-mic') return '';
 
     setState('requesting-mic');
     try {
@@ -89,17 +96,16 @@ export function useVoiceRecorder(): UseVoiceRecorderResult {
 
       recorder.start();
       setState('recording');
+      return '';
     } catch (err) {
       const domErr = err as DOMException;
-      if (domErr?.name === 'NotAllowedError' || domErr?.name === 'SecurityError') {
-        setError('Permissão de microfone negada.');
-      } else if (domErr?.name === 'NotFoundError') {
-        setError('Nenhum microfone encontrado.');
-      } else {
-        setError('Não foi possível acessar o microfone.');
-      }
       cleanup();
       setState('idle');
+      if (domErr?.name === 'NotAllowedError' || domErr?.name === 'SecurityError') {
+        return fail('O microfone está bloqueado. Libere nas permissões do navegador.');
+      }
+      if (domErr?.name === 'NotFoundError') return fail('Nenhum microfone encontrado.');
+      return fail('Não foi possível acessar o microfone.');
     }
   }, [isSupported, state, cleanup]);
 

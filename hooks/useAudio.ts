@@ -28,7 +28,8 @@ export function useAudio(fixedVoice?: string) {
     setIsPlaying(false);
   }, []);
 
-  const speak = useCallback(async (text: string, lang: SupportedLanguage) => {
+  /** `rate` below 1 slows the voice down without changing its pitch. */
+  const speak = useCallback(async (text: string, lang: SupportedLanguage, rate = 1) => {
     stop();
     const key = `${lang}:${fixedVoice ?? 'auto'}:${text}:v2`;
     let base64 = cacheRef.current.get(key) ?? null;
@@ -54,7 +55,7 @@ export function useAudio(fixedVoice?: string) {
     };
 
     try {
-      if (typeof window !== 'undefined' && 'AudioContext' in window) {
+      if (rate === 1 && typeof window !== 'undefined' && 'AudioContext' in window) {
         if (!audioContextRef.current) {
           audioContextRef.current = new AudioContext();
         }
@@ -72,6 +73,7 @@ export function useAudio(fixedVoice?: string) {
     }
 
     const audio = new Audio(`data:audio/mp3;base64,${base64}`);
+    audio.playbackRate = rate;
     audioRef.current = audio;
     trackVoiceElement(audio);
     audio.onplay = () => setIsPlaying(true);

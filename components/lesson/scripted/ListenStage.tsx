@@ -1,12 +1,13 @@
 'use client';
 
 import { useState } from 'react';
-import Image from 'next/image';
 import { Loader2, Pause, Play } from 'lucide-react';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import type { StageOf } from '@/lib/lessonScripts/schema';
+import { STAGE } from './LessonFrame';
+import { Picture } from './Picture';
 import type { StageProps } from './types';
-import { FOCUS_RING, NextBar, OptionButton, TucaSays } from './ui';
+import { FOCUS_RING, NextBar, OptionButton, StageTitle, TucaSays } from './ui';
 
 const BARS = Array.from(
   { length: 40 },
@@ -26,6 +27,7 @@ export function ListenStage({
   const { play } = useSoundEffects();
   const [picked, setPicked] = useState<string[]>([]);
   const [checked, setChecked] = useState(false);
+  const [marking, setMarking] = useState(false);
 
   const missing = stage.answers.filter((a) => !picked.includes(a));
   const extra = picked.filter((p) => !stage.answers.includes(p));
@@ -42,111 +44,124 @@ export function ListenStage({
     onItem({ itemId: HEARD_ITEM, firstTry: allRight });
   }
 
-  return (
-    <div className="flex flex-col gap-6">
-      <section
-        className="text-branco overflow-hidden rounded-3xl text-center"
-        style={{
-          backgroundColor: 'color-mix(in srgb, var(--type-cover-red) 30%, var(--color-preto))',
-        }}
-      >
-        <div className="relative aspect-[4/3] w-full sm:aspect-[21/9]">
-          <Image
-            src={stage.image}
-            alt=""
-            fill
-            priority
-            sizes="(min-width: 1024px) 848px, 100vw"
-            className="object-cover object-[50%_35%]"
-          />
-        </div>
-        <div className="flex flex-col items-center gap-5 px-5 pt-5 pb-6">
-          <div>
-            <h1 className="font-display text-[26px] leading-tight font-bold">{stage.title}</h1>
-            <p className="mx-auto mt-1 max-w-md text-[15px] opacity-85">{stage.subtitle}</p>
-          </div>
-          <div
-            className="flex h-12 w-full max-w-sm items-center justify-center gap-[3px]"
-            aria-hidden
-          >
-            {BARS.map((height, i) => (
-              <span
-                key={i}
-                className="w-1 rounded-full transition-colors duration-300"
-                style={{
-                  height: `${Math.min(height, 100)}%`,
-                  backgroundColor:
-                    i / BARS.length < heard
-                      ? 'var(--color-amarelo-400)'
-                      : 'rgb(255 255 255 / 0.32)',
-                }}
-              />
-            ))}
-          </div>
-          <div className="flex items-center gap-4">
-            <button
-              type="button"
-              onClick={() => audio.play({ slow: true })}
-              disabled={audio.isLoading}
-              className={`border-branco/50 min-h-11 rounded-full border px-5 text-[15px] font-semibold disabled:opacity-60 ${FOCUS_RING}`}
-            >
-              Ouvir devagar
-            </button>
-            <button
-              type="button"
-              onClick={() => (audio.isPlaying ? audio.stop() : audio.play())}
-              disabled={audio.isLoading}
-              aria-label={audio.isPlaying ? 'Parar a cena' : 'Ouvir a cena'}
-              className={`bg-branco grid h-16 w-16 place-items-center rounded-full ${FOCUS_RING}`}
-              style={{ color: 'var(--type-cover-red)' }}
-            >
-              {audio.isLoading ? (
-                <Loader2 size={28} className="animate-spin" />
-              ) : audio.isPlaying ? (
-                <Pause size={28} fill="currentColor" />
-              ) : (
-                <Play size={28} fill="currentColor" className="ml-1" />
-              )}
-            </button>
-          </div>
-          {audio.failed && (
-            <p role="alert" className="text-[15px]">
-              O áudio não carregou. Toque no botão para tentar de novo, ou siga e leia o diálogo.
-            </p>
-          )}
-        </div>
-      </section>
+  const player = (big: boolean) => (
+    <button
+      type="button"
+      onClick={() => (audio.isPlaying ? audio.stop() : audio.play())}
+      disabled={audio.isLoading}
+      aria-label={audio.isPlaying ? 'Parar a cena' : 'Ouvir a cena'}
+      className={`bg-branco grid shrink-0 place-items-center rounded-full ${big ? 'h-16 w-16' : 'h-12 w-12'} ${FOCUS_RING}`}
+      style={{ color: 'var(--type-cover-red)' }}
+    >
+      {audio.isLoading ? (
+        <Loader2 size={big ? 28 : 22} className="animate-spin" />
+      ) : audio.isPlaying ? (
+        <Pause size={big ? 28 : 22} fill="currentColor" />
+      ) : (
+        <Play size={big ? 28 : 22} fill="currentColor" className="ml-0.5" />
+      )}
+    </button>
+  );
+  const slowButton = (
+    <button
+      type="button"
+      onClick={() => audio.play({ slow: true })}
+      disabled={audio.isLoading}
+      className={`border-branco/50 min-h-11 shrink-0 rounded-full border px-4 text-[15px] font-semibold disabled:opacity-60 ${FOCUS_RING}`}
+    >
+      Devagar
+    </button>
+  );
+  const wave = (
+    <div className="flex h-9 min-w-0 flex-1 items-center gap-[2px] overflow-hidden" aria-hidden>
+      {BARS.map((height, i) => (
+        <span
+          key={i}
+          className="min-w-px flex-1 rounded-full transition-colors duration-300"
+          style={{
+            height: `${Math.min(height, 100)}%`,
+            backgroundColor:
+              i / BARS.length < heard ? 'var(--color-amarelo-400)' : 'rgb(255 255 255 / 0.32)',
+          }}
+        />
+      ))}
+    </div>
+  );
+  const dark = {
+    backgroundColor: 'color-mix(in srgb, var(--type-cover-red) 30%, var(--color-preto))',
+  };
+  const failed = audio.failed && (
+    <TucaSays expression="quase">
+      O áudio não carregou. Toque no botão para tentar de novo, ou siga e leia o diálogo.
+    </TucaSays>
+  );
 
-      <fieldset className="flex flex-col gap-3">
-        <legend className="text-text-primary mb-3 text-[18px] font-bold">{stage.prompt}</legend>
-        <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
-          {stage.options.map((option) => {
-            const isPicked = picked.includes(option);
-            const isAnswer = stage.answers.includes(option);
-            const state = !checked
-              ? isPicked
-                ? 'selected'
-                : 'idle'
-              : isAnswer
-                ? 'right'
-                : isPicked
-                  ? 'wrong'
-                  : 'idle';
-            return (
-              <OptionButton
-                key={option}
-                lang={script.language}
-                state={state}
-                pressed={isPicked}
-                disabled={checked}
-                onClick={() => toggle(option)}
-              >
-                {option}
-              </OptionButton>
-            );
-          })}
-        </div>
-      </fieldset>
+  // First only the scene, then only the question: nothing competes with listening.
+  if (!marking) {
+    return (
+      <div className={STAGE}>
+        <StageTitle sub={stage.subtitle}>{stage.title}</StageTitle>
+        <section
+          className="text-branco flex min-h-0 flex-1 flex-col overflow-hidden rounded-3xl"
+          style={dark}
+        >
+          <Picture src={stage.image} />
+          <div className="flex items-center gap-3 px-4 py-4">
+            {player(true)}
+            {wave}
+            {slowButton}
+          </div>
+        </section>
+        {failed}
+        <NextBar label="Marcar o que ouvi" onClick={() => setMarking(true)} />
+      </div>
+    );
+  }
+
+  return (
+    <div className={STAGE}>
+      <section
+        className="text-branco flex items-center gap-3 rounded-2xl px-3 py-2.5"
+        style={dark}
+        aria-label="Ouvir a cena de novo"
+      >
+        {player(false)}
+        {wave}
+        {slowButton}
+      </section>
+      <StageTitle>{stage.prompt}</StageTitle>
+      <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3" role="group">
+        {stage.options.map((option) => {
+          const isPicked = picked.includes(option);
+          const isAnswer = stage.answers.includes(option);
+          const state = !checked
+            ? isPicked
+              ? 'selected'
+              : 'idle'
+            : isAnswer
+              ? 'right'
+              : isPicked
+                ? 'wrong'
+                : 'idle';
+          return (
+            <OptionButton
+              key={option}
+              lang={script.language}
+              className="min-h-14 text-[17px]"
+              state={state}
+              pressed={isPicked}
+              disabled={checked}
+              onClick={() => toggle(option)}
+            >
+              {option}
+            </OptionButton>
+          );
+        })}
+      </div>
+      <TucaSays expression="feliz" tone="info">
+        Marque tudo o que apareceu na cena. Pode ouvir de novo quantas vezes quiser.
+      </TucaSays>
+      {failed}
 
       {checked && (
         <TucaSays expression={allRight ? 'feliz' : 'quase'}>
@@ -167,7 +182,7 @@ export function ListenStage({
         <NextBar
           label="Conferir"
           onClick={check}
-          disabledLabel={picked.length === 0 ? 'Ouça e marque as palavras' : null}
+          disabledLabel={picked.length === 0 ? 'Marque as palavras' : null}
         />
       )}
     </div>

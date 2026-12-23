@@ -19,7 +19,7 @@ import {
 import { scriptToHook } from './lib/lessonScripts/toHook';
 
 const ids = listSeedLessonIds();
-assert.equal(ids.length, 2);
+assert.equal(ids.length, 8);
 for (const id of ids) {
   assert.ok(hasLessonScript(id), `${id} is listed in ids.ts`);
   const script = getSeedLessonScript(id)!;

@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useState } from 'react';
-import { Keyboard, Loader2, Mic, Square } from 'lucide-react';
+import { Keyboard, Loader2, Mic, SendHorizontal } from 'lucide-react';
 import { evaluateFreeResponse } from '@/app/actions/evaluateFreeResponse';
 import { useOralProduction } from '@/hooks/useOralProduction';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
@@ -11,7 +11,8 @@ import { incrementProductionStats } from '@/services/firestore';
 import { useAuthStore } from '@/store/authStore';
 import { useLessonStore } from '@/store/lessonStore';
 import type { SupportedLanguage } from '@/types';
-import { FOCUS_RING, QUIET_BUTTON, TucaSays, BUTTON_PAIR } from './ui';
+import { MicRow } from './MicRow';
+import { BUTTON_PAIR, FOCUS_RING, QUIET_BUTTON, TucaSays } from './ui';
 
 export interface AcceptedAnswer {
   said: string;
@@ -149,70 +150,97 @@ export function SpokenAnswer({
 
   const error = failure || oral.recordError;
 
+  const helpButton = showModel ? (
+    <button type="button" className={QUIET_BUTTON} onClick={onGiveUp} disabled={busy || recording}>
+      Seguir
+    </button>
+  ) : showHelp ? (
+    <button type="button" className={QUIET_BUTTON} onClick={() => setShowModel(true)}>
+      Ver a resposta
+    </button>
+  ) : (
+    <button type="button" className={QUIET_BUTTON} onClick={() => setShowHelp(true)}>
+      Uma ajuda
+    </button>
+  );
+  const modeButton = canSpeak && (
+    <button
+      type="button"
+      className={`${QUIET_BUTTON} inline-flex items-center justify-center gap-1.5`}
+      disabled={busy || recording}
+      onClick={() => setTyping((v) => !v)}
+    >
+      {typing ? <Mic size={17} aria-hidden /> : <Keyboard size={17} aria-hidden />}
+      {typing ? 'Falar' : 'Digitar'}
+    </button>
+  );
+
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-3">
       {byKeyboard ? (
-        <form
-          className="flex flex-col gap-2.5 sm:flex-row"
-          onSubmit={(e) => {
-            e.preventDefault();
-            void send();
-          }}
-        >
-          <input
-            value={draft}
-            onChange={(e) => setDraft(e.target.value)}
-            lang={language}
-            maxLength={300}
-            autoComplete="off"
-            autoCapitalize="sentences"
-            aria-label="Sua resposta em francês"
-            placeholder="Escreva em francês"
-            className={`border-border-strong bg-surface text-text-primary placeholder:text-text-secondary min-h-12 min-w-0 flex-1 rounded-xl border-2 px-4 text-[17px] ${FOCUS_RING}`}
-          />
-          <button
-            type="submit"
-            disabled={!draft.trim() || busy}
-            className={`text-branco min-h-12 rounded-xl px-6 text-[16px] font-bold disabled:opacity-60 ${FOCUS_RING}`}
-            style={{ backgroundColor: color }}
+        <>
+          <form
+            className="flex gap-2"
+            onSubmit={(e) => {
+              e.preventDefault();
+              void send();
+            }}
           >
-            {sending ? 'Conferindo…' : 'Responder'}
-          </button>
-        </form>
+            <input
+              value={draft}
+              onChange={(e) => setDraft(e.target.value)}
+              lang={language}
+              maxLength={300}
+              autoComplete="off"
+              autoCapitalize="sentences"
+              aria-label="Sua resposta em francês"
+              placeholder="Escreva em francês"
+              className={`border-border-strong bg-surface text-text-primary placeholder:text-text-secondary min-h-12 min-w-0 flex-1 rounded-xl border-2 px-3 text-[17px] ${FOCUS_RING}`}
+            />
+            <button
+              type="submit"
+              disabled={!draft.trim() || busy}
+              aria-label={sending ? 'Conferindo' : 'Responder'}
+              className={`text-branco grid min-h-12 w-14 shrink-0 place-items-center rounded-xl disabled:opacity-60 ${FOCUS_RING}`}
+              style={{ backgroundColor: color }}
+            >
+              {sending ? (
+                <Loader2 size={22} className="animate-spin" />
+              ) : (
+                <SendHorizontal size={22} />
+              )}
+            </button>
+          </form>
+          <div className={BUTTON_PAIR}>
+            {helpButton}
+            {modeButton}
+          </div>
+        </>
       ) : (
-        <div className="flex flex-col items-center gap-2">
-          <button
-            type="button"
-            onClick={toggleRecording}
-            disabled={busy}
-            aria-label={recording ? 'Parar de gravar' : 'Falar a resposta'}
-            className={`text-branco grid h-20 w-20 place-items-center rounded-full shadow-lg ${FOCUS_RING}`}
-            style={{ backgroundColor: color }}
-          >
-            {busy ? (
-              <Loader2 size={32} className="animate-spin" />
-            ) : recording ? (
-              <Square size={28} fill="currentColor" />
-            ) : (
-              <Mic size={34} />
-            )}
-          </button>
-          <p role="status" className="text-text-primary text-[16px] font-semibold">
-            {busy
+        <MicRow
+          label={recording ? 'Parar de gravar' : 'Falar a resposta'}
+          status={
+            busy
               ? 'Conferindo…'
               : recording
                 ? 'Gravando. Toque para terminar'
                 : refused
                   ? 'Tentar de novo'
-                  : 'Toque e fale'}
-          </p>
-        </div>
+                  : 'Toque e fale'
+          }
+          color={color}
+          busy={busy}
+          recording={recording}
+          onToggle={toggleRecording}
+          left={helpButton}
+          right={modeButton}
+        />
       )}
 
       {error && (
-        <p role="alert" className="bg-error-bg text-text-primary rounded-xl px-4 py-3 text-[15px]">
-          {error}
-        </p>
+        <TucaSays expression="quase">
+          <span role="alert">{error}</span>
+        </TucaSays>
       )}
       {refused && !busy && !recording && (
         <TucaSays expression="quase">
@@ -228,43 +256,10 @@ export function SpokenAnswer({
         </TucaSays>
       )}
       {showModel && (
-        <TucaSays expression="feliz">
+        <TucaSays expression="feliz" tone="info">
           Você pode dizer: <strong lang={language}>{models[0]}</strong>
         </TucaSays>
       )}
-
-      <div className={BUTTON_PAIR}>
-        {!showHelp && !showModel && (
-          <button type="button" className={QUIET_BUTTON} onClick={() => setShowHelp(true)}>
-            Ver uma ajuda
-          </button>
-        )}
-        {showHelp && !showModel && (
-          <button type="button" className={QUIET_BUTTON} onClick={() => setShowModel(true)}>
-            Ver a resposta
-          </button>
-        )}
-        {showModel && (
-          <button
-            type="button"
-            className={QUIET_BUTTON}
-            onClick={onGiveUp}
-            disabled={busy || recording}
-          >
-            Seguir
-          </button>
-        )}
-        {canSpeak && !recording && !busy && (
-          <button
-            type="button"
-            className={`${QUIET_BUTTON} inline-flex items-center justify-center gap-1.5`}
-            onClick={() => setTyping((v) => !v)}
-          >
-            {typing ? <Mic size={17} aria-hidden /> : <Keyboard size={17} aria-hidden />}
-            {typing ? 'Prefiro falar' : 'Prefiro digitar'}
-          </button>
-        )}
-      </div>
     </div>
   );
 }

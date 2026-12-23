@@ -82,7 +82,12 @@ export function useLessonAudio(
     estimatedTimelineRef.current = [];
   }
 
-  function startAudio(result: FetchedDialogueAudio, lines: string[], rate = getPlaybackRateForLevel()) {
+  function startAudio(
+    result: FetchedDialogueAudio,
+    lines: string[],
+    rate = getPlaybackRateForLevel(),
+    fromLine = 0,
+  ) {
     stopAudio(); // increments playSessionRef.current
     const { chunks, alignments } = result;
     if (chunks.length === 0) return;
@@ -180,7 +185,8 @@ export function useLessonAudio(
         });
     }
 
-    playIndex(0);
+    // One audio file for the whole dialogue can only start from the beginning.
+    playIndex(monolithicAudioRef.current ? 0 : fromLine);
   }
 
   /**
@@ -327,8 +333,8 @@ export function useLessonAudio(
     }
   }
 
-  /** Plays the dialogue from the start. Tries the providers again when they failed before. */
-  async function playDialogue({ slow = false } = {}) {
+  /** Plays the dialogue, from the start or from a line. Tries the providers again when they failed before. */
+  async function playDialogue({ slow = false, fromLine = 0 } = {}) {
     if (!lesson) return;
     const lines = getDialogueLines();
     if (lines.length === 0) return;
@@ -344,7 +350,7 @@ export function useLessonAudio(
     setAudioFailed(!result?.chunks.length);
     if (!result?.chunks.length) return;
     cachedAudioRef.current = result;
-    startAudio(result, lines, getPlaybackRateForLevel() * (slow ? 0.75 : 1));
+    startAudio(result, lines, getPlaybackRateForLevel() * (slow ? 0.75 : 1), fromLine);
   }
 
   async function waitForAudio(pending: Promise<FetchedDialogueAudio> | null) {

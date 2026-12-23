@@ -1,21 +1,39 @@
 'use client';
 
 import type { ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import { ArrowRight, Loader2, Volume2 } from 'lucide-react';
-import { LessonBottomBar, LESSON_PRIMARY_BUTTON } from '@/components/lesson/LessonBottomBar';
+import { LESSON_PRIMARY_BUTTON } from '@/components/lesson/LessonBottomBar';
 import { Tuca, type TucaExpression } from '@/components/mascot/Tuca';
+import { useLessonSlots } from './LessonFrame';
 
 export const FOCUS_RING =
   'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg';
 
-export function StageTitle({ children, sub }: { children: ReactNode; sub?: ReactNode }) {
+/** Name of the stage. Its instruction is said by Tuca, until there is feedback to give. */
+export function StageTitle({
+  children,
+  sub,
+  optional,
+}: {
+  children: ReactNode;
+  sub?: ReactNode;
+  /** Gives its room to the content on short screens, where only screen readers get it. */
+  optional?: boolean;
+}) {
   return (
-    <div>
-      <h1 className="font-display text-text-primary text-[26px] leading-tight font-bold sm:text-[30px]">
+    <>
+      <h1
+        className={`font-display text-text-primary short:text-[21px] text-[23px] leading-tight font-bold text-balance sm:text-[28px] ${optional ? 'short:sr-only' : ''}`}
+      >
         {children}
       </h1>
-      {sub && <p className="text-text-secondary mt-1 text-[15px]">{sub}</p>}
-    </div>
+      {sub && (
+        <TucaSays expression="feliz" tone="info">
+          {sub}
+        </TucaSays>
+      )}
+    </>
   );
 }
 
@@ -29,57 +47,79 @@ export function NextBar({
   onClick: () => void;
   disabledLabel?: string | null;
 }) {
+  const { action } = useLessonSlots();
   const disabled = !!disabledLabel;
-  return (
-    <LessonBottomBar>
-      <button
-        type="button"
-        disabled={disabled}
-        onClick={onClick}
-        className={`${LESSON_PRIMARY_BUTTON} ${
-          disabled
-            ? 'border-border bg-surface-raised text-text-secondary cursor-not-allowed border'
-            : 'bg-primary text-on-accent hover:bg-primary-dark cursor-pointer border-b-4 active:translate-y-[2px] active:border-b-2'
-        }`}
-        style={
-          disabled
-            ? undefined
-            : {
-                borderBottomColor:
-                  'color-mix(in srgb, var(--color-shadow) 35%, var(--color-primary-dark))',
-              }
-        }
-      >
-        <span>{disabledLabel ?? label}</span>
-        {!disabled && <ArrowRight size={19} strokeWidth={2.5} aria-hidden />}
-      </button>
-    </LessonBottomBar>
+  if (!action) return null;
+  return createPortal(
+    <button
+      type="button"
+      disabled={disabled}
+      onClick={onClick}
+      className={`${LESSON_PRIMARY_BUTTON} min-h-14 !py-3 ${
+        disabled
+          ? 'border-border bg-surface-raised text-text-secondary cursor-not-allowed border'
+          : 'bg-primary text-on-accent hover:bg-primary-dark cursor-pointer border-b-4 active:translate-y-[2px] active:border-b-2'
+      }`}
+      style={
+        disabled
+          ? undefined
+          : {
+              borderBottomColor:
+                'color-mix(in srgb, var(--color-shadow) 35%, var(--color-primary-dark))',
+            }
+      }
+    >
+      <span>{disabledLabel ?? label}</span>
+      {!disabled && <ArrowRight size={19} strokeWidth={2.5} aria-hidden />}
+    </button>,
+    action,
   );
 }
 
+type TucaTone = 'info' | 'good' | 'almost';
+
+const TUCA_BUBBLE: Record<TucaTone, string> = {
+  info: 'border-border-strong bg-surface',
+  good: 'border-success bg-success-bg',
+  almost: 'border-warning-border bg-warning-bg',
+};
+
+const TONE_OF: Partial<Record<TucaExpression, TucaTone>> = {
+  feliz: 'good',
+  animado: 'good',
+  quase: 'almost',
+};
+
+/** Tuca speaks right above the button, always in view: instructions, hints and feedback. */
 export function TucaSays({
   children,
   expression = 'pensativo',
+  tone = TONE_OF[expression] ?? 'info',
 }: {
   children: ReactNode;
   expression?: TucaExpression;
+  /** By default it follows the expression. */
+  tone?: TucaTone;
 }) {
-  return (
-    <div className="flex items-end gap-2">
+  const { tuca } = useLessonSlots();
+  if (!tuca) return null;
+  return createPortal(
+    <div className="animate-rise flex items-end gap-1.5">
       <Tuca
         variant="cabeca"
-        size={56}
+        size={66}
         expression={expression}
         motion="nenhum"
-        className="shrink-0"
+        className="-ml-1 shrink-0"
       />
-      <p
+      <div
         role="status"
-        className="border-border bg-surface text-text-primary min-w-0 flex-1 rounded-2xl rounded-bl-sm border px-4 py-3 text-[15px]"
+        className={`text-text-primary mb-1.5 min-w-0 flex-1 rounded-2xl rounded-bl-sm border-2 px-3.5 py-2 text-[16px] leading-snug ${TUCA_BUBBLE[tone]}`}
       >
         {children}
-      </p>
-    </div>
+      </div>
+    </div>,
+    tuca,
   );
 }
 

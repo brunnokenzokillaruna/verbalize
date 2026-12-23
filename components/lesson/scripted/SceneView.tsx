@@ -2,6 +2,7 @@
 
 import type { ReactNode } from 'react';
 import Image from 'next/image';
+import { Check } from 'lucide-react';
 import type { ScriptScene } from '@/lib/lessonScripts/schema';
 import { FOCUS_RING } from './ui';
 
@@ -13,6 +14,8 @@ interface SceneViewProps {
   onPick?: (object: SceneObject) => void;
   /** Objects that show their word on the picture. */
   labelled?: string[];
+  /** Objects already discovered: their dot gets a check. */
+  found?: string[];
   /** Marks every object with a dot, so the learner sees where to tap. */
   dots?: boolean;
   /** Object shown as wrong for a moment. */
@@ -26,6 +29,7 @@ export function SceneView({
   scene,
   onPick,
   labelled = [],
+  found = [],
   dots,
   wrong,
   color,
@@ -33,8 +37,8 @@ export function SceneView({
 }: SceneViewProps) {
   return (
     <div
-      className="relative w-full overflow-hidden rounded-3xl"
-      style={{ aspectRatio: '1200 / 896' }}
+      className="relative overflow-hidden rounded-3xl"
+      style={{ aspectRatio: '1200 / 896', width: 'min(100cqw, 100cqh * 1200 / 896)' }}
       role={onPick ? 'group' : 'img'}
       aria-label={scene.alt}
     >
@@ -98,10 +102,16 @@ export function SceneView({
             {dots && !showLabel && (
               <span
                 className="border-branco absolute top-1/2 left-1/2 grid h-7 w-7 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-[3px] shadow-md"
-                style={{ backgroundColor: color }}
+                style={{
+                  backgroundColor: found.includes(o.word) ? 'var(--type-cover-green)' : color,
+                }}
                 aria-hidden
               >
-                <span className="bg-branco h-2 w-2 rounded-full" />
+                {found.includes(o.word) ? (
+                  <Check size={14} strokeWidth={4} className="text-branco" />
+                ) : (
+                  <span className="bg-branco h-2 w-2 rounded-full" />
+                )}
               </span>
             )}
             {showLabel && (
@@ -120,12 +130,14 @@ export function SceneView({
   );
 }
 
-/** Scene and what goes with it: stacked on phones, side by side on computers so both stay in view. */
+/** Scene and what goes with it: stacked on phones, side by side on computers. The scene gives up height first. */
 export function SceneLayout({ scene, children }: { scene: ReactNode; children: ReactNode }) {
   return (
-    <div className="flex flex-col gap-5 lg:grid lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-start lg:gap-8">
-      {scene}
-      <div className="flex min-w-0 flex-col gap-4">{children}</div>
+    <div className="flex min-h-0 flex-1 flex-col gap-3.5 lg:grid lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:gap-8">
+      <div className="[container-type:size] grid max-h-[min(75vw,31rem)] min-h-36 flex-1 justify-items-center lg:max-h-none lg:content-center">
+        {scene}
+      </div>
+      <div className="flex min-w-0 shrink-0 flex-col gap-3 lg:justify-center">{children}</div>
     </div>
   );
 }

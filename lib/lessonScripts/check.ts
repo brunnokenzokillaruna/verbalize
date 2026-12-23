@@ -1,3 +1,4 @@
+import { marksAreClosed, NO_ENDING } from './marks';
 import { lessonScriptSchema, type LessonScript } from './schema';
 
 const norm = (s: string) =>
@@ -28,6 +29,19 @@ export function findScriptProblems(script: LessonScript): string[] {
     if (!cast.has(line.who)) problems.push(`fala ${line.id}: personagem desconhecido ${line.who}`);
   }
 
+  const checkGap = (item: { id: string; sentence: string; options: string[]; answer: string }) => {
+    claim(item.id);
+    if (!item.options.includes(item.answer)) problems.push(`${item.id}: resposta fora das opções`);
+    if (item.sentence.split('___').length !== 2)
+      problems.push(`${item.id}: a frase precisa de uma lacuna`);
+  };
+  const checkChoice = (item: { id: string; options: string[]; answer: number }) => {
+    claim(item.id);
+    if (item.answer >= item.options.length) problems.push(`${item.id}: resposta fora das opções`);
+    if (new Set(item.options.map(norm)).size !== item.options.length)
+      problems.push(`${item.id}: opções repetidas`);
+  };
+
   for (const stage of script.stages) {
     switch (stage.type) {
       case 'listen':
@@ -42,13 +56,8 @@ export function findScriptProblems(script: LessonScript): string[] {
         }
         break;
       case 'guess':
-        for (const item of stage.items) {
-          claim(item.id);
-          if (item.answer >= item.options.length)
-            problems.push(`${item.id}: resposta fora das opções`);
-          if (new Set(item.options.map(norm)).size !== item.options.length)
-            problems.push(`${item.id}: opções repetidas`);
-        }
+      case 'trap':
+        stage.items.forEach(checkChoice);
         break;
       case 'read':
         for (const note of stage.notes) {
@@ -85,17 +94,105 @@ export function findScriptProblems(script: LessonScript): string[] {
         break;
       case 'describe':
         for (const step of stage.steps) {
-          claim(step.id);
-          if (step.kind === 'complete') {
-            if (!step.options.includes(step.answer))
-              problems.push(`${step.id}: resposta fora das opções`);
-            if (step.sentence.split('___').length !== 2)
-              problems.push(`${step.id}: a frase precisa de uma lacuna`);
-          }
+          if (step.kind === 'complete') checkGap(step);
+          else claim(step.id);
           if (step.kind === 'order' && norm(step.words.join(' ')) !== norm(step.answer)) {
             problems.push(`${step.id}: os blocos não formam a resposta`);
           }
         }
+        break;
+      case 'discover':
+        stage.items.forEach(checkGap);
+        break;
+      case 'create':
+        stage.prompts.forEach((p) => claim(p.id));
+        break;
+      case 'build':
+        for (const row of stage.rows) {
+          claim(row.id);
+          if (!row.options.includes(row.ending))
+            problems.push(`${row.id}: terminação fora das opções`);
+          const form = row.stem + (row.ending === NO_ENDING ? '' : row.ending);
+          if (!norm(row.audio).split(' ').includes(norm(form)))
+            problems.push(`${row.id}: o áudio não diz "${form}"`);
+        }
+        break;
+      case 'sprint':
+        for (const item of stage.items) {
+          claim(item.id);
+          if (!item.options.includes(item.answer))
+            problems.push(`${item.id}: resposta fora das opções`);
+        }
+        break;
+      case 'use':
+        stage.steps.forEach(checkGap);
+        claim(stage.prompt.id);
+        break;
+      case 'hunch':
+        checkChoice(stage.item);
+        break;
+      case 'register':
+        stage.items.forEach((i) => claim(i.id));
+        break;
+      case 'chat':
+        stage.turns.forEach(checkChoice);
+        claim(stage.last.prompt.id);
+        break;
+      case 'contrast':
+        stage.items.forEach((i) => claim(i.id));
+        break;
+      case 'record':
+        for (const item of stage.items) {
+          claim(item.id);
+          if (!marksAreClosed(item.text)) problems.push(`${item.id}: chaves sem fechar`);
+        }
+        break;
+      case 'twister':
+        claim(stage.id);
+        if (!marksAreClosed(stage.text)) problems.push(`${stage.id}: chaves sem fechar`);
+        break;
+      case 'mission': {
+        if (!cast.has(stage.speaker))
+          problems.push(`missão: personagem desconhecido ${stage.speaker}`);
+        const briefing = script.stages.find((s) => s.type === 'briefing');
+        const objectives = new Set(briefing?.objectives.map((o) => o.id));
+        const covered = new Set(stage.turns.map((t) => t.objective));
+        for (const turn of stage.turns) {
+          claim(turn.id);
+          if (!objectives.has(turn.objective))
+            problems.push(`${turn.id}: objetivo desconhecido ${turn.objective}`);
+        }
+        for (const id of objectives)
+          if (!covered.has(id)) problems.push(`missão: nenhum turno cumpre o objetivo ${id}`);
+        break;
+      }
+      case 'outcome':
+        if (!script.stages.some((s) => s.type === 'mission'))
+          problems.push('resultado: a lição não tem missão');
+        break;
+      case 'story':
+        if (!cast.has(stage.narrator))
+          problems.push(`história: personagem desconhecido ${stage.narrator}`);
+        for (const page of stage.pages) {
+          for (const note of page.notes) {
+            if (!page.text.includes(note.phrase))
+              problems.push(`história: "${note.phrase}" não está em "${page.title}"`);
+          }
+        }
+        break;
+      case 'truefalse':
+        stage.items.forEach((i) => claim(i.id));
+        break;
+      case 'opinion':
+        claim(stage.id);
+        break;
+      case 'observe':
+      case 'rule':
+      case 'action':
+      case 'origin':
+      case 'mouth':
+      case 'briefing':
+      case 'compare':
         break;
     }
   }

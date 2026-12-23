@@ -1,0 +1,228 @@
+{
+  "lessonId": "fr-a1-v5-046",
+  "language": "fr",
+  "tag": "EXPR",
+  "question": "O que os franceses querem dizer com isso?",
+  "goal": "Pedir, agradecer e responder com educação.",
+  "startLabel": "Descobrir o segredo",
+  "newItems": [
+    {
+      "word": "je vous en prie",
+      "pt": "de nada",
+      "kind": "expression"
+    },
+    {
+      "word": "je t'en prie",
+      "pt": "de nada (para amigos)",
+      "kind": "expression"
+    },
+    {
+      "word": "s'il te plaît",
+      "pt": "por favor (para amigos)",
+      "kind": "expression"
+    },
+    {
+      "word": "je voudrais",
+      "pt": "eu gostaria de",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "serveur",
+      "name": "Serveur",
+      "image": "/images/lessons/rosto-serveur.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "hunch",
+      "label": "Palpite",
+      "cta": "Descobrir o segredo",
+      "title": "“Je vous en prie !”",
+      "expression": "Je vous en prie !",
+      "literal": "Ao pé da letra: “eu lhe rogo por isso”. Camille acabou de dizer merci.",
+      "image": "/images/lessons/cafe-merci.webp",
+      "item": {
+        "id": "p1",
+        "question": "O que o garçom quer dizer?",
+        "options": [
+          "Ele pede desculpas pela demora.",
+          "Ele diz “de nada”.",
+          "Ele pede para Camille esperar."
+        ],
+        "answer": 1,
+        "right": "Isso! É a resposta educada para merci.",
+        "hint": "O que você responderia, em português, a quem acabou de agradecer?"
+      }
+    },
+    {
+      "type": "origin",
+      "label": "Segredo",
+      "cta": "Ver com quem usar",
+      "title": "O que cada fórmula esconde",
+      "subtitle": "Toque em cada carta para virar e ouvir.",
+      "cards": [
+        {
+          "phrase": "s'il vous plaît",
+          "literal": "se isso lhe agrada",
+          "meaning": "por favor",
+          "story": "Vem do verbo plaire, agradar. Com amigos, vira s'il te plaît."
+        },
+        {
+          "phrase": "je voudrais",
+          "literal": "eu quereria",
+          "meaning": "eu gostaria de",
+          "story": "É o verbo querer num tom mais suave. Je veux, “eu quero”, soa como uma ordem."
+        },
+        {
+          "phrase": "l'addition",
+          "literal": "a soma",
+          "meaning": "a conta",
+          "story": "O garçom soma tudo o que você pediu. É a mesma palavra da matemática."
+        },
+        {
+          "phrase": "je vous en prie",
+          "literal": "eu lhe rogo por isso",
+          "meaning": "de nada",
+          "story": "É como dizer “por favor, não precisa agradecer”. Com amigos, vira je t'en prie."
+        }
+      ]
+    },
+    {
+      "type": "register",
+      "label": "Com quem",
+      "cta": "Responder mensagens",
+      "title": "Dá para falar assim?",
+      "subtitle": "Veja com quem você está falando antes de responder.",
+      "items": [
+        {
+          "id": "r1",
+          "to": "Ao garçom",
+          "says": "Je veux un café.",
+          "pt": "Eu quero um café.",
+          "fits": false,
+          "explain": "Está certo na gramática, mas soa como uma ordem. Troque por je voudrais."
+        },
+        {
+          "id": "r2",
+          "to": "Ao garçom",
+          "says": "Je voudrais un café, s'il vous plaît.",
+          "pt": "Eu gostaria de um café, por favor.",
+          "fits": true,
+          "explain": "É o pedido perfeito: tom suave e s'il vous plaît no fim."
+        },
+        {
+          "id": "r3",
+          "to": "À sua amiga Camille",
+          "says": "Un café, s'il vous plaît.",
+          "pt": "Um café, por favor.",
+          "fits": false,
+          "explain": "Vous cria distância entre amigos. Com a Camille, diga s'il te plaît."
+        },
+        {
+          "id": "r4",
+          "to": "À senhora que agradeceu a sua ajuda",
+          "says": "Je vous en prie, madame.",
+          "pt": "De nada, senhora.",
+          "fits": true,
+          "explain": "Com quem você não conhece, je vous en prie é a resposta certa para merci."
+        }
+      ],
+      "scale": {
+        "from": "Seco",
+        "to": "Educado",
+        "marks": [
+          {
+            "phrase": "Je veux un café.",
+            "at": 10
+          },
+          {
+            "phrase": "Un café, s'il vous plaît.",
+            "at": 62
+          },
+          {
+            "phrase": "Je voudrais un café, s'il vous plaît.",
+            "at": 94
+          }
+        ]
+      }
+    },
+    {
+      "type": "chat",
+      "label": "Responder",
+      "cta": "Concluir a lição",
+      "title": "Lucas está no café",
+      "contact": "Lucas",
+      "about": "seu amigo, no café da esquina",
+      "turns": [
+        {
+          "id": "m1",
+          "incoming": "Je suis au café ! Un croissant pour toi ?",
+          "incomingPt": "Estou no café! Um croissant para você?",
+          "options": [
+            "Oui, s'il te plaît !",
+            "Oui, s'il vous plaît !",
+            "Oui, l'addition !"
+          ],
+          "answer": 0,
+          "hint": "Lucas é seu amigo: use a forma com te."
+        },
+        {
+          "id": "m2",
+          "incoming": "Voilà, un croissant pour toi. Et avec ça ?",
+          "incomingPt": "Pronto, um croissant para você. E mais alguma coisa?",
+          "options": [
+            "Je t'en prie.",
+            "Je veux un chocolat.",
+            "Je voudrais un chocolat chaud, s'il te plaît."
+          ],
+          "answer": 2,
+          "hint": "Você vai pedir mais uma coisa. Qual resposta pede com educação?"
+        },
+        {
+          "id": "m3",
+          "incoming": "D'accord ! Et merci pour ton aide hier.",
+          "incomingPt": "Combinado! E obrigado pela sua ajuda ontem.",
+          "options": [
+            "Je voudrais !",
+            "Je t'en prie !",
+            "S'il te plaît !"
+          ],
+          "answer": 1,
+          "hint": "Ele disse merci. Qual fórmula responde a um agradecimento?"
+        }
+      ],
+      "last": {
+        "incoming": "Aïe, comment demander l'addition ?",
+        "incomingPt": "Ai, como se pede a conta?",
+        "prompt": {
+          "id": "m4",
+          "task": "Escreva para o Lucas a frase que ele deve dizer ao garçom para pedir a conta.",
+          "models": [
+            "L'addition, s'il vous plaît.",
+            "Je voudrais l'addition, s'il vous plaît."
+          ],
+          "mustHave": [
+            "l'addition",
+            "s'il vous plaît, com vous, porque a frase é para o garçom"
+          ],
+          "help": "L'addition…"
+        }
+      },
+      "done": "Você ajudou o Lucas! Agora você sabe pedir, agradecer e responder em qualquer café."
+    }
+  ]
+}
