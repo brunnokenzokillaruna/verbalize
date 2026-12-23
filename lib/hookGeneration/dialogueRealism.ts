@@ -41,11 +41,11 @@ export function dialogueLocaleGuidance(locale: DialogueLocale, level: Proficienc
 - Use everyday Québec French: déjeuner = breakfast, dîner = lunch, souper = dinner, la fin de semaine, magasiner, c'est correct, tantôt, mon chum / ma blonde, un char (B1+), pas pire, ben là.${beginner ? ' A1: keep it light — standard words plus one or two of these.' : ''}
 - "Tu" questions can take "-tu": "T'as-tu faim ?", "Tu viens-tu ?" (A2+, at most once).
 - NEVER France-only slang: "le taf", "grave", "ouf", "meuf", "kiffer", "le week-end", "trop bien" every line.
-- Prices in dollars, places and habits from Québec (the STM, Tim Hortons, poutine, -20 °C in January).`;
+- Prices in Canadian dollars, places and habits from Québec (the STM, Tim Hortons, poutine, -20 °C in January).`;
   }
   if (locale === 'fr-FR') {
     return `SETTING — FRANCE: the scene happens in a real French city (Paris, Lyon, Marseille, Lille…): a boulangerie, the métro, a terrasse, a bureau, a flat share.
-Both speakers are French. Prices in euros, places and habits from France.
+Both speakers are French. Places and habits from France, but every price in Canadian dollars ("dollars"), never in euros.
 - NEVER Québec-only words: "dépanneur", "magasiner", "char", "blonde/chum", "tantôt", "dîner" for lunch, "fin de semaine", "-tu" questions, "icitte".`;
   }
   return '';

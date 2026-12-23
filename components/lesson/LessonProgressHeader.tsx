@@ -49,7 +49,11 @@ export function getLessonStages(tag?: LessonTag): StageDef[] {
 }
 
 interface LessonProgressHeaderProps {
-  currentStage: LessonStage;
+  currentStage: LessonStage | string;
+  /** Steps of a prepared lesson, in place of the default ones of the tag. */
+  stages?: Array<{ key: string; label: string }>;
+  /** Colour of the current step's name (default: primary). */
+  accent?: string;
   tag?: LessonTag;
   /** Lesson name shown above the steps (e.g. "No café"). */
   title?: string;
@@ -73,13 +77,15 @@ const ICON_BUTTON =
  */
 export function LessonProgressHeader({
   currentStage,
+  stages: customStages,
+  accent,
   tag,
   title,
   stageDetail,
   onExit,
   onAskTutor,
 }: LessonProgressHeaderProps) {
-  const stages = getLessonStages(tag);
+  const stages = customStages ?? getLessonStages(tag);
   const found = stages.findIndex((s) => s.key === currentStage);
   // The mistake review after practice belongs to the last step.
   const currentIndex = found >= 0 ? found : currentStage === 'review' ? stages.length - 1 : 0;
@@ -101,7 +107,7 @@ export function LessonProgressHeader({
               <p className="truncate text-[15px] font-bold leading-tight text-text-primary">{title}</p>
             )}
             <p className="mt-0.5 truncate text-[13px] leading-tight text-text-secondary">
-              <span className="font-semibold text-primary">{current.label}</span>
+              <span className="font-semibold text-primary" style={accent ? { color: accent } : undefined}>{current.label}</span>
               <span aria-hidden> · </span>
               <span key={stageDetail ?? currentIndex} className="inline-block animate-rise">
                 {stageDetail ?? `Etapa ${currentIndex + 1} de ${stages.length}`}

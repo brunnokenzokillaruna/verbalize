@@ -1,0 +1,294 @@
+{
+  "lessonId": "fr-a1-v6-016",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "O que tem nesta cozinha?",
+  "goal": "Reconhecer 5 coisas da cozinha e dizer onde elas estão.",
+  "startLabel": "Entrar na cozinha",
+  "newItems": [
+    {
+      "word": "la casserole",
+      "pt": "a panela",
+      "kind": "word",
+      "image": "/images/lessons/obj-casserole.webp"
+    },
+    {
+      "word": "la poêle",
+      "pt": "a frigideira",
+      "kind": "word",
+      "image": "/images/lessons/obj-poele.webp"
+    },
+    {
+      "word": "le four",
+      "pt": "o forno",
+      "kind": "word",
+      "image": "/images/lessons/obj-four.webp"
+    },
+    {
+      "word": "l'huile",
+      "pt": "o óleo",
+      "kind": "word",
+      "image": "/images/lessons/obj-huile.webp"
+    },
+    {
+      "word": "le sel",
+      "pt": "o sal",
+      "kind": "word",
+      "image": "/images/lessons/obj-sel.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/cozinha.webp",
+    "alt": "Camille na cozinha, atrás de uma mesa com óleo, panela, frigideira e sal. O pão está no forno.",
+    "figures": [
+      {
+        "image": "/images/lessons/camille.webp",
+        "x": 34,
+        "top": 12,
+        "width": 34,
+        "clipBottom": 69.5
+      }
+    ],
+    "objects": [
+      {
+        "word": "la casserole",
+        "pt": "a panela",
+        "sentence": "Il y a de l'eau dans la casserole.",
+        "sentencePt": "Tem água na panela.",
+        "note": "É a panela de cabo longo, do dia a dia.",
+        "image": "/images/lessons/obj-casserole.webp",
+        "x": 34.5,
+        "y": 81.8,
+        "width": 21,
+        "height": 18.4
+      },
+      {
+        "word": "la poêle",
+        "pt": "a frigideira",
+        "sentence": "La poêle est sur la table.",
+        "sentencePt": "A frigideira está na mesa.",
+        "note": "Soa parecido com “puál”. O ê tem som de “a”.",
+        "image": "/images/lessons/obj-poele.webp",
+        "x": 60.5,
+        "y": 81.8,
+        "width": 22,
+        "height": 16
+      },
+      {
+        "word": "le four",
+        "pt": "o forno",
+        "sentence": "Le pain est dans le four.",
+        "sentencePt": "O pão está no forno.",
+        "note": "Soa parecido com “fur”: ou tem som de “u”.",
+        "image": "/images/lessons/obj-four.webp",
+        "x": 85,
+        "y": 61.5,
+        "width": 29.5,
+        "height": 42.5,
+        "inBackground": true
+      },
+      {
+        "word": "l'huile",
+        "pt": "o óleo",
+        "sentence": "L'huile est sur la table.",
+        "sentencePt": "O óleo está na mesa.",
+        "note": "É feminino: une huile. O h é mudo, por isso o l'. Azeite é l'huile d'olive.",
+        "image": "/images/lessons/obj-huile.webp",
+        "x": 16,
+        "y": 78.5,
+        "width": 7.5,
+        "height": 29.7
+      },
+      {
+        "word": "le sel",
+        "pt": "o sal",
+        "sentence": "Le sel est sur la table.",
+        "sentencePt": "O sal está na mesa.",
+        "note": "Quase igual ao português, mas o l final é pronunciado com a língua, sem virar “u”.",
+        "image": "/images/lessons/obj-sel.webp",
+        "x": 81.5,
+        "y": 80.8,
+        "width": 8.5,
+        "height": 16.4
+      }
+    ],
+    "facts": [
+      "le sel est sur la table",
+      "l'huile est sur la table",
+      "la casserole est sur la table",
+      "il y a de l'eau dans la casserole",
+      "la poêle est sur la table",
+      "le pain est dans le four",
+      "Camille est derrière la table"
+    ],
+    "notInScene": [
+      "le lait",
+      "le café",
+      "le fromage",
+      "le chat"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Toque em tudo que chamar atenção"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a imagem e a palavra",
+      "articles": {
+        "title": "Agora sem a imagem: le, la ou l'?",
+        "options": [
+          "le",
+          "la",
+          "l'"
+        ],
+        "items": [
+          {
+            "id": "a1",
+            "noun": "casserole",
+            "answer": "la"
+          },
+          {
+            "id": "a2",
+            "noun": "sel",
+            "answer": "le"
+          },
+          {
+            "id": "a3",
+            "noun": "huile",
+            "answer": "l'"
+          },
+          {
+            "id": "a4",
+            "noun": "poêle",
+            "answer": "la"
+          },
+          {
+            "id": "a5",
+            "noun": "four",
+            "answer": "le"
+          }
+        ]
+      }
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Descrever a cozinha",
+      "title": "Ouça a Camille e toque no objeto",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Tu as le sel ?",
+          "pt": "Você está com o sal?",
+          "question": "O que Camille está pedindo?",
+          "answer": "le sel"
+        },
+        {
+          "id": "e2",
+          "audio": "Où est la poêle ?",
+          "pt": "Onde está a frigideira?",
+          "question": "O que ela está procurando?",
+          "answer": "la poêle"
+        },
+        {
+          "id": "e3",
+          "audio": "Le pain est dans le four.",
+          "pt": "O pão está no forno.",
+          "question": "Onde está o pão?",
+          "answer": "le four"
+        },
+        {
+          "id": "e4",
+          "audio": "Il y a de l'eau dans la casserole.",
+          "pt": "Tem água na panela.",
+          "question": "Onde está a água?",
+          "answer": "la casserole"
+        },
+        {
+          "id": "e5",
+          "audio": "Je voudrais de l'huile pour la poêle.",
+          "pt": "Eu gostaria de óleo para a frigideira.",
+          "question": "O que ela quer?",
+          "answer": "l'huile"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Descrever",
+      "cta": "Concluir a lição",
+      "title": "Descreva o que você vê",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Le sel est ___ la table.",
+          "pt": "O sal está na mesa.",
+          "options": [
+            "sur",
+            "dans",
+            "sous"
+          ],
+          "answer": "sur",
+          "hint": "Olhe a cena: sur é em cima, dans é dentro e sous é embaixo."
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Le pain est ___ le four.",
+          "pt": "O pão está no forno.",
+          "options": [
+            "sur",
+            "dans",
+            "sous"
+          ],
+          "answer": "dans",
+          "hint": "Olhe a cena: sur é em cima, dans é dentro e sous é embaixo."
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Il y a",
+            "de l'eau",
+            "dans",
+            "la casserole."
+          ],
+          "pt": "Tem água na panela.",
+          "answer": "Il y a de l'eau dans la casserole.",
+          "hint": "Quase. Comece com “Il y a”, que quer dizer “tem”."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Olhe a cena e diga 3 coisas que você vê. Tente usar il y a e est sur ou est dans.",
+          "model": [
+            "Il y a une poêle sur la table.",
+            "L'huile est sur la table.",
+            "Le pain est dans le four."
+          ],
+          "mustHave": [
+            "3 frases verdadeiras na cena",
+            "pelo menos 3 das 5 palavras novas"
+          ],
+          "help": "Il y a…"
+        }
+      ],
+      "done": "Você descreveu uma cozinha inteira em francês!"
+    }
+  ]
+}

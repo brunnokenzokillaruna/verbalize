@@ -157,7 +157,7 @@ A coluna "Mudança" compara com a v5.
 | 73 | DIAL | Na feira | Diálogo na feira: perguntar o preço e a quantidade |  |
 | 74 | VOC | Frutas e legumes | Vocabulário de frutas, legumes e embalagens |  |
 | 75 | GRAM | Combien? | Combien e medidas: un kilo de, une bouteille de, un paquet de | ajustada |
-| 76 | VOC | Números até 1000 e preços | Números de 100 a 1000 e preços em euros |  |
+| 76 | VOC | Números até 1000 e preços | Números de 100 a 1000 e preços em dólares canadenses |  |
 | 77 | VERB | Vouloir | Vouloir no presente | ajustada |
 | 78 | MISS | A lista de compras | Comprar tudo da lista na feira |  |
 
@@ -322,7 +322,7 @@ A coluna "Mudança" compara com a v5.
 | 163 | DIAL | Um mês em Paris | Contar a nova vida no presente e com o futur proche |  |
 | 164 | GRAM | En France, au Brésil | Preposições com países e cidades: en, au, aux, à |  |
 | 165 | VOC | Países e nacionalidades | Vocabulário de países e nacionalidades |  |
-| 166 | VOC | Mille euros | Números acima de 1000: anos, aluguel e salário | ajustada |
+| 166 | VOC | Mille dollars | Números acima de 1000: anos, aluguel e salário | ajustada |
 | 167 | MISS | Apresentação final A1 | Apresentar-se, sua rotina e seus planos |  |
 | 168 | REVIEW | Revisão dos temas 27 e 28 | Lições 157–167: ouvir, produzir e falar |  |
 

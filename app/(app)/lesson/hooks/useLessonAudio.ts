@@ -49,6 +49,8 @@ export function useLessonAudio(
   const [isPlaying, setIsPlaying] = useState(false);
   const [playingLineIdx, setPlayingLineIdx] = useState(-1);
   const [isLoadingAudio, setIsLoadingAudio] = useState(false);
+  /** The last attempt to play the dialogue found no audio (every provider failed). */
+  const [audioFailed, setAudioFailed] = useState(false);
   const [speakerVoices, setSpeakerVoices] = useState<DialogueSpeakerVoice[]>([]);
   const [narratedRange, setNarratedRange] = useState<NarratedTextRange | null>(null);
 
@@ -80,7 +82,7 @@ export function useLessonAudio(
     estimatedTimelineRef.current = [];
   }
 
-  function startAudio(result: FetchedDialogueAudio, lines: string[]) {
+  function startAudio(result: FetchedDialogueAudio, lines: string[], rate = getPlaybackRateForLevel()) {
     stopAudio(); // increments playSessionRef.current
     const { chunks, alignments } = result;
     if (chunks.length === 0) return;
@@ -165,7 +167,7 @@ export function useLessonAudio(
         }
       };
       audio.src = `data:${audioMimeRef.current};base64,${chunks[i]}`;
-      audio.playbackRate = getPlaybackRateForLevel();
+      audio.playbackRate = rate;
       audio
         .play()
         .then(() => updateNarration(i))
@@ -325,6 +327,36 @@ export function useLessonAudio(
     }
   }
 
+  /** Plays the dialogue from the start. Tries the providers again when they failed before. */
+  async function playDialogue({ slow = false } = {}) {
+    if (!lesson) return;
+    const lines = getDialogueLines();
+    if (lines.length === 0) return;
+    stopAudio();
+    const session = playSessionRef.current;
+
+    let result = cachedAudioRef.current ?? (await waitForAudio(fetchPromiseRef.current));
+    if (!result?.chunks.length) {
+      fetchPromiseRef.current = fetchDialogueAudio(lines, lesson.language);
+      result = await waitForAudio(fetchPromiseRef.current);
+    }
+    if (session !== playSessionRef.current) return;
+    setAudioFailed(!result?.chunks.length);
+    if (!result?.chunks.length) return;
+    cachedAudioRef.current = result;
+    startAudio(result, lines, getPlaybackRateForLevel() * (slow ? 0.75 : 1));
+  }
+
+  async function waitForAudio(pending: Promise<FetchedDialogueAudio> | null) {
+    if (!pending) return null;
+    setIsLoadingAudio(true);
+    try {
+      return await pending;
+    } finally {
+      setIsLoadingAudio(false);
+    }
+  }
+
   // Auto-play when entering the hook phase
   useEffect(() => {
     if (phase !== 'hook') {
@@ -358,6 +390,8 @@ export function useLessonAudio(
     isLoadingAudio,
     speakerVoices,
     handleAudioButton,
+    playDialogue,
+    audioFailed,
     stopAudio,
   };
 }

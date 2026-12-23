@@ -168,6 +168,9 @@
   --color-info:           var(--color-azul-500);
 
   /* Passport stamp inks: one per lesson type, outside the app palette on purpose. */
+  /* Full-bleed colour of a lesson type, under white text in both themes. */
+  --type-cover-blue:   #1d49ab;
+  --type-cover-red:    #b01e2f;
   --stamp-ink-blue:    #2456c9;
   --stamp-ink-red:     #c62839;
   --stamp-ink-green:   #138a4e;

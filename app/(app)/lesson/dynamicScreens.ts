@@ -32,6 +32,9 @@ const loaders = {
   phonetics: importWithRetry(() =>
     import('@/components/lesson/LessonPhoneticsScreen').then((m) => m.LessonPhoneticsScreen),
   ),
+  scripted: importWithRetry(() =>
+    import('@/components/lesson/scripted/ScriptedLesson').then((m) => m.ScriptedLesson),
+  ),
   practice: importWithRetry(() =>
     import('@/components/lesson/LessonPracticeScreen').then((m) => m.LessonPracticeScreen),
   ),
@@ -55,4 +58,5 @@ export const LessonMissionScreen = dynamic(loaders.mission);
 export const LessonMissionRolePlay = dynamic(loaders.missionRolePlay);
 export const LessonMissionLiveRolePlay = dynamic(loaders.missionLiveRolePlay);
 export const LessonPhoneticsScreen = dynamic(loaders.phonetics);
+export const ScriptedLesson = dynamic(loaders.scripted);
 export const LessonPracticeScreen = dynamic(loaders.practice);
