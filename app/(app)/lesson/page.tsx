@@ -18,6 +18,7 @@ import { LessonContinueButton } from '@/components/lesson/LessonContinueButton';
 import { LessonCompleteViews } from '@/components/lesson/LessonCompleteViews';
 import { PassportDesk } from '@/components/ui/PassportDesk';
 import { LessonTutorChat } from '@/components/lesson/LessonTutorChat';
+import { getPassportLessonNumber } from '@/lib/curriculum/passportThemes';
 import { useLessonTutorStore } from '@/store/lessonTutorStore';
 import { buildLessonTutorContext, type TutorScreen } from '@/lib/lessonTutor/context';
 import { getLessonStages } from '@/components/lesson/LessonProgressHeader';
@@ -30,8 +31,10 @@ import { useLessonTooltip } from './hooks/useLessonTooltip';
 import { useWordTooltipPrefetch } from './hooks/useWordTooltipPrefetch';
 import { useLessonExerciseHandlers } from './hooks/useLessonExerciseHandlers';
 import { phaseToStage } from './utils';
-import { preloadLessonScreens } from './dynamicScreens';
+import { preloadLessonScreens, ScriptedLesson } from './dynamicScreens';
 
+import { reportLessonFinished } from '@/app/actions/lessonScripts';
+import type { ScriptItemSignal } from '@/lib/lessonScripts/schema';
 import type { GrammarBridgeResult, Exercise } from '@/types';
 
 export default function LessonPage() {
@@ -69,6 +72,9 @@ export default function LessonPage() {
     isLoadingAudio,
     speakerVoices,
     handleAudioButton,
+    playDialogue,
+    stopAudio,
+    audioFailed,
   } = useLessonAudio(
     store.phase,
     store.lesson,
@@ -171,8 +177,10 @@ export default function LessonPage() {
     const lesson = store.lesson;
     if (!lesson) return '';
     const stageKey = phaseToStage(phase);
-    const stageLabel = getLessonStages(lesson.tag).find((s) => s.key === stageKey)?.label
-      ?? (phase === 'review' ? 'Revisão dos erros' : undefined);
+    const stageLabel = phase === 'scripted'
+      ? store.script?.script.stages[store.scriptStage]?.label
+      : getLessonStages(lesson.tag).find((s) => s.key === stageKey)?.label
+        ?? (phase === 'review' ? 'Revisão dos erros' : undefined);
     let screen: TutorScreen | null = null;
     const exercise = phase === 'review' ? currentReviewExercise : phase === 'practice' || phase === 'production' ? currentExercise : null;
     if (exercise) {
@@ -180,6 +188,9 @@ export default function LessonPage() {
       screen = { label: `Exercício: ${getExerciseTypeMeta(exercise.type).title} (${status})`, data: exercise.data };
     } else if (phase === 'grammar') {
       screen = useLessonTutorStore.getState().screen;
+    } else if (phase === 'scripted' && store.script) {
+      const stage = store.script.script.stages[store.scriptStage];
+      if (stage) screen = { label: `${stage.label}: ${stage.title}`, data: stage };
     } else if (phase === 'vocabulary') {
       screen = { label: 'Apresentação das palavras novas da lição' };
     } else if (phase === 'hook') {
@@ -236,6 +247,22 @@ export default function LessonPage() {
     resetExerciseState,
   ]);
 
+  function handleScriptedFinish(signals: ScriptItemSignal[]) {
+    const { script, lesson } = store;
+    if (!script || !lesson) return;
+    const correct = signals.filter((s) => s.firstTry).length;
+    store.setScriptScore({ correct, total: signals.length });
+    void finishLesson();
+    playSound(correct === signals.length ? 'perfect' : 'complete');
+    store.setPhase('complete');
+    if (user && script.canReport) {
+      user
+        .getIdToken()
+        .then((idToken) => reportLessonFinished({ idToken, lessonId: lesson.id, version: script.version, signals }))
+        .catch((err) => console.error('[lesson] could not send the lesson signals:', err));
+    }
+  }
+
   /** Progress inside steps that hold several items (exercises, questions). */
   function getStageStatus(): { progress: number; detail: string } | null {
     const counted = (index: number, total: number, noun: string) =>
@@ -262,6 +289,29 @@ export default function LessonPage() {
 
   if (phase === 'complete') {
     return <LessonCompleteViews onExit={exitLesson} />;
+  }
+
+  if (phase === 'scripted' && store.script && store.lesson) {
+    return (
+      <PassportDesk language={store.lesson.language}>
+        <ScriptedLesson
+          loaded={store.script}
+          title={store.lesson.uiTitle ?? store.lesson.theme}
+          lessonNumber={getPassportLessonNumber(store.lesson)}
+          audio={{ isPlaying, isLoading: isLoadingAudio, failed: audioFailed, lineIndex: playingLineIdx, play: playDialogue, stop: stopAudio }}
+          onExit={exitLesson}
+          onAskTutor={openTutor}
+          onFinish={handleScriptedFinish}
+        />
+        <LessonTutorChat
+          open={tutorOpen}
+          onClose={closeTutor}
+          language={store.lesson.language}
+          lessonKey={store.lesson.id}
+          getContext={getTutorContext}
+        />
+      </PassportDesk>
+    );
   }
 
   const stageStatus = getStageStatus();

@@ -1,0 +1,87 @@
+/**
+ * Prepared lessons (lib/lessonScripts): the stored content is consistent, an
+ * automatic correction can only change safe texts, and a lesson becomes stable
+ * after three clean checks. No Gemini or database call.
+ * Run: npx tsx test-lesson-scripts.ts
+ */
+import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
+import { getLessonById } from './lib/curriculum';
+import { getSeedLessonScript, listSeedLessonIds } from './lib/lessonScripts';
+import { hasLessonScript } from './lib/lessonScripts/ids';
+import { findScriptProblems } from './lib/lessonScripts/check';
+import { applyCorrections, listEditableTexts } from './lib/lessonScripts/corrections';
+import {
+  healthAfterCheck,
+  healthAfterReport,
+  type ScriptHealth,
+} from './lib/lessonScripts/lifecycle';
+import { scriptToHook } from './lib/lessonScripts/toHook';
+
+const ids = listSeedLessonIds();
+assert.equal(ids.length, 2);
+for (const id of ids) {
+  assert.ok(hasLessonScript(id), `${id} is listed in ids.ts`);
+  const script = getSeedLessonScript(id)!;
+  assert.ok(script, `${id} is valid`);
+  const lesson = getLessonById(id)!;
+  assert.equal(lesson.tag, script.tag, `${id} keeps the tag of the curriculum`);
+  const raw = JSON.stringify(script);
+  assert.ok(!/euro|€/i.test(raw), `${id} has no euros`);
+  for (const [path] of raw.matchAll(/\/images\/[\w-]+\/[\w-]+\.webp/g)) {
+    assert.ok(existsSync(`public${path}`), `${path} exists`);
+  }
+}
+assert.ok(!hasLessonScript('fr-a1-v5-001'));
+assert.ok(!hasLessonScript(undefined));
+
+const cafe = getSeedLessonScript('fr-a1-v5-043')!;
+const hook = scriptToHook(cafe, 'x');
+assert.equal(hook.dialogue.split('\n').length, cafe.dialogue.length);
+assert.equal(hook.dialogueTranslations!.length, cafe.dialogue.length);
+
+// ── Corrections ──────────────────────────────────────────────────────────────
+const texts = listEditableTexts(cafe);
+assert.ok(
+  !texts.some((t) => /image|\.id$|who$|lessonId/.test(t.path)),
+  'ids and pictures are locked',
+);
+const hint = texts.find((t) => t.path === 'stages.1.items.0.hint')!;
+const fix = (path: string, current: string, replacement: string) => [
+  { path, current, replacement, reason: '' },
+];
+const fixed = applyCorrections(cafe, fix(hint.path, hint.text, 'Nova dica.'))!;
+assert.equal(listEditableTexts(fixed).find((t) => t.path === hint.path)!.text, 'Nova dica.');
+assert.equal(
+  listEditableTexts(cafe).find((t) => t.path === hint.path)!.text,
+  hint.text,
+  'original untouched',
+);
+assert.equal(
+  applyCorrections(cafe, fix(hint.path, 'outro texto', 'x')),
+  null,
+  'text must match the record',
+);
+assert.equal(applyCorrections(cafe, fix('lessonId', cafe.lessonId, 'x')), null, 'locked key');
+assert.equal(applyCorrections(cafe, fix('__proto__.x', 'a', 'x')), null, 'unknown path');
+assert.equal(
+  applyCorrections(cafe, fix('stages.0.answers.0', 'café', 'eau')),
+  null,
+  'a correction that breaks the answer key is refused',
+);
+
+const broken = structuredClone(cafe);
+(broken.stages[1] as { items: Array<{ answer: number }> }).items[0].answer = 9;
+assert.ok(findScriptProblems(broken).length > 0);
+
+// ── Lifecycle ────────────────────────────────────────────────────────────────
+let health: ScriptHealth = { status: 'testing', cleanChecks: 0 };
+health = healthAfterCheck(health, 'clean');
+health = healthAfterCheck(health, 'clean');
+assert.equal(health.status, 'testing');
+assert.deepEqual(healthAfterCheck(health, 'corrected'), { status: 'testing', cleanChecks: 0 });
+health = healthAfterCheck(health, 'clean');
+assert.equal(health.status, 'stable');
+assert.equal(healthAfterReport().status, 'testing');
+
+console.log('✅ lesson scripts');

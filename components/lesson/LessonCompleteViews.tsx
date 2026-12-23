@@ -90,9 +90,9 @@ export function LessonCompleteViews({ onExit }: LessonCompleteViewsProps) {
 
   return (
     <LessonCompleteScreen
-      totalExercises={store.exercises.length}
-      correctExercises={store.correctCount}
-      newVocabulary={store.hook?.newVocabulary ?? []}
+      totalExercises={store.scriptScore?.total ?? store.exercises.length}
+      correctExercises={store.scriptScore?.correct ?? store.correctCount}
+      newVocabulary={store.script?.script.newItems.map((i) => i.word) ?? store.hook?.newVocabulary ?? []}
       weeklyProduction={weeklyProduction}
       lessonTag={store.lesson?.tag}
       lessonId={store.lesson?.id}

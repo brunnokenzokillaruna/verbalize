@@ -4,6 +4,9 @@ import { useRouter } from 'next/navigation';
 import { useAuthStore } from '@/store/authStore';
 import { useLessonStore } from '@/store/lessonStore';
 import { getNextLesson, getLessonById, getNextLessonId, getPreviousTopics } from '@/lib/curriculum';
+import { getLessonScript } from '@/app/actions/lessonScripts';
+import { hasLessonScript } from '@/lib/lessonScripts/ids';
+import { scriptToHook } from '@/lib/lessonScripts/toHook';
 import { generateHook, generateMinimalHook } from '@/app/actions/generateHook';
 import { enrichHookMetadata } from '@/app/actions/enrichHookMetadata';
 import { generateGrammarBridge } from '@/app/actions/generateGrammarBridge';
@@ -213,7 +216,8 @@ export function useLessonBootstrap({
     // Stay on the loading screen until the first real phase can render.
     // Scene/cover image only needs LessonDefinition — start before hook generation.
     // Cache hit is cheap; always refetch on new lesson init (retry-safe).
-    getLessonSceneImage({
+    // A prepared lesson brings its own pictures.
+    if (!hasLessonScript(lesson.id)) getLessonSceneImage({
       lessonId: lesson.id,
       theme: lesson.theme,
       uiTitle: lesson.uiTitle,
@@ -227,6 +231,26 @@ export function useLessonBootstrap({
       const t0 = performance.now();
       devLog(`[Timing] ⏱ Lição iniciando: ${lesson.id}`);
       try {
+        if (hasLessonScript(lesson.id)) {
+          const loaded = await getLessonScript(lesson.id).catch((err) => {
+            console.error('[useLessonBootstrap] prepared lesson unavailable, generating it:', err);
+            return null;
+          });
+          if (loaded) {
+            if (useLessonStore.getState().phase !== 'loading') return;
+            store.startScripted(loaded, scriptToHook(loaded.script, lesson.grammarFocus));
+            if (user) {
+              const docs = await getUserVocabulary(user.uid, lesson.language).catch(() => []);
+              if (useLessonStore.getState().lesson?.id !== lesson.id) return;
+              store.setKnownVocabulary(docs.map((v) => canonicalVocabKey(v.word)));
+              store.setMasteredVocabulary(
+                docs.filter((v) => (v.srsLevel ?? 0) >= 4).map((v) => canonicalVocabKey(v.word)),
+              );
+            }
+            return;
+          }
+        }
+
         let hook = null;
         const vocabLoadPromise = user
           ? getUserVocabulary(user.uid, lesson.language)
@@ -540,7 +564,8 @@ export function useLessonBootstrap({
       store.phase !== 'mission' &&
       store.phase !== 'loading'
     ) return;
-    if (!store.hook || !store.lesson) return;
+    // A prepared lesson already has everything: nothing to generate or translate.
+    if (!store.hook || !store.lesson || store.script) return;
     // Only fire once per lesson regardless of how many times phase/hook change
     if (prefetchFiredRef.current) return;
     prefetchFiredRef.current = true;
@@ -844,7 +869,9 @@ export function useLessonBootstrap({
   // Fire-and-forget pregen for the *next* lesson while the learner is busy in
   // practice (normal lessons) or production (REVIEW challenges).
   useEffect(() => {
-    if (store.phase !== 'practice' && store.phase !== 'production') return;
+    // In a prepared lesson, wait until the learner is past the opening screen.
+    const scriptedUnderway = store.phase === 'scripted' && store.scriptStage >= 1;
+    if (store.phase !== 'practice' && store.phase !== 'production' && !scriptedUnderway) return;
     if (pregenFiredRef.current) return;
     if (!user || !store.lesson || !profile) return;
     if (!isAggressivePregenEnabled()) {
@@ -888,7 +915,7 @@ export function useLessonBootstrap({
       );
     })().catch(console.error);
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [store.phase]);
+  }, [store.phase, store.scriptStage]);
 
   useEffect(() => {
     if (store.phase === 'complete') {

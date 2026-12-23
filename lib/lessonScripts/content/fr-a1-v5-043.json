@@ -1,0 +1,321 @@
+{
+  "lessonId": "fr-a1-v5-043",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Você consegue entender a cena antes de ler?",
+  "goal": "Pedir, corrigir um pedido e pagar num café.",
+  "startLabel": "Entrar no café",
+  "newItems": [
+    {
+      "word": "je voudrais",
+      "pt": "eu gostaria de",
+      "kind": "expression"
+    },
+    {
+      "word": "c'est pour moi",
+      "pt": "é para mim",
+      "kind": "expression"
+    },
+    {
+      "word": "l'addition, s'il vous plaît",
+      "pt": "a conta, por favor",
+      "kind": "expression"
+    },
+    {
+      "word": "par carte",
+      "pt": "no cartão",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "serveur",
+      "name": "Serveur",
+      "image": "/images/lessons/rosto-serveur.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "serveur",
+      "text": "Bonjour ! Vous désirez ?",
+      "pt": "Bom dia! O que vão querer?"
+    },
+    {
+      "id": "l2",
+      "who": "camille",
+      "text": "Bonjour ! Un café et un croissant, s'il vous plaît.",
+      "pt": "Bom dia! Um café e um croissant, por favor."
+    },
+    {
+      "id": "l3",
+      "who": "serveur",
+      "text": "Et pour vous, monsieur ?",
+      "pt": "E para o senhor?"
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Je voudrais un chocolat chaud, s'il vous plaît.",
+      "pt": "Eu gostaria de um chocolate quente, por favor."
+    },
+    {
+      "id": "l5",
+      "who": "serveur",
+      "text": "Un croissant aussi ?",
+      "pt": "Um croissant também?"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "Non merci. Une tartine, s'il vous plaît.",
+      "pt": "Não, obrigado. Uma fatia de pão com manteiga, por favor."
+    },
+    {
+      "id": "l7",
+      "who": "serveur",
+      "text": "Voilà ! Le café, c'est pour monsieur ?",
+      "pt": "Aqui está! O café é para o senhor?",
+      "sceneBreak": "Alguns minutos depois"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Non, le café, c'est pour elle. Pour moi, c'est le chocolat.",
+      "pt": "Não, o café é para ela. Para mim é o chocolate."
+    },
+    {
+      "id": "l9",
+      "who": "serveur",
+      "text": "Oh, pardon !",
+      "pt": "Ah, desculpe!"
+    },
+    {
+      "id": "l10",
+      "who": "camille",
+      "text": "L'addition, s'il vous plaît.",
+      "pt": "A conta, por favor.",
+      "sceneBreak": "No fim do café da manhã"
+    },
+    {
+      "id": "l11",
+      "who": "serveur",
+      "text": "Ça fait quinze dollars cinquante.",
+      "pt": "Dá quinze dólares e cinquenta."
+    },
+    {
+      "id": "l12",
+      "who": "camille",
+      "text": "Par carte, c'est possible ?",
+      "pt": "Pode ser no cartão?"
+    },
+    {
+      "id": "l13",
+      "who": "serveur",
+      "text": "Oui, bien sûr. Merci, bonne journée !",
+      "pt": "Sim, claro. Obrigado, tenham um bom dia!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "O texto só aparece na etapa 3. Preste atenção em quem fala e no que cada um quer.",
+      "image": "/images/lessons/cafe-pedido.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "café",
+        "thé",
+        "croissant",
+        "baguette",
+        "tartine",
+        "chocolat"
+      ],
+      "answers": [
+        "café",
+        "croissant",
+        "tartine",
+        "chocolat"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que aconteceu no café?",
+      "image": "/images/lessons/cafe-pedido.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Que problema aconteceu na mesa?",
+          "options": [
+            "O garçom trocou as bebidas.",
+            "O garçom esqueceu a comida.",
+            "A conta veio errada."
+          ],
+          "answer": 0,
+          "right": "Isso! O café era da Camille, e o garçom ofereceu ao Lucas.",
+          "hint": "Ouça de novo o que Lucas responde quando o garçom volta."
+        },
+        {
+          "id": "q2",
+          "question": "Quanto deu a conta?",
+          "options": [
+            "14,50 $",
+            "15,50 $",
+            "16,50 $"
+          ],
+          "answer": 1,
+          "right": "Quinze dollars cinquante: 15,50 $.",
+          "hint": "Preste atenção: quatorze é 14, quinze é 15 e seize é 16."
+        },
+        {
+          "id": "q3",
+          "question": "Como Camille quer pagar?",
+          "options": [
+            "Em dinheiro",
+            "Com cartão",
+            "Pelo celular"
+          ],
+          "answer": 1,
+          "right": "Par carte é no cartão.",
+          "hint": "Ouça a última pergunta da Camille."
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "Vous désirez ?",
+          "pt": "É a pergunta do garçom: “o que vão querer?”. Você ouve, mas quase nunca precisa dizer."
+        },
+        {
+          "line": "l4",
+          "phrase": "Je voudrais",
+          "pt": "“Eu gostaria de…”. É o jeito educado de pedir. Decore como um bloco: a gramática vem depois."
+        },
+        {
+          "line": "l8",
+          "phrase": "c'est pour",
+          "pt": "Diz de quem é o pedido: pour moi (para mim), pour elle (para ela), pour lui (para ele)."
+        },
+        {
+          "line": "l10",
+          "phrase": "L'addition",
+          "pt": "“A conta”. Com s'il vous plaît já é uma frase completa."
+        },
+        {
+          "line": "l12",
+          "phrase": "Par carte",
+          "pt": "“No cartão”. Em francês é par, e não dans la carte."
+        }
+      ],
+      "tip": "Comece sempre pelo bonjour. Fazer o pedido sem cumprimentar pode soar grosseiro."
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "O garçom vem até a sua mesa. Responda em voz alta.",
+      "speaker": "serveur",
+      "turns": [
+        {
+          "id": "t1",
+          "cue": "Bonjour ! Vous désirez ?",
+          "cuePt": "Bom dia! O que vai querer?",
+          "task": "Cumprimente e peça um café e um croissant.",
+          "model": "Bonjour ! Je voudrais un café et un croissant, s'il vous plaît.",
+          "alsoOk": [
+            "Bonjour ! Un café et un croissant, s'il vous plaît."
+          ],
+          "mustHave": [
+            "cumprimento",
+            "um café",
+            "um croissant",
+            "s'il vous plaît"
+          ],
+          "help": "Je voudrais…"
+        },
+        {
+          "id": "t2",
+          "cue": "Voilà ! Un chocolat chaud et un croissant.",
+          "cuePt": "Aqui está! Um chocolate quente e um croissant.",
+          "task": "A bebida veio trocada. Diga que, para você, é o café.",
+          "model": "Non, pour moi, c'est le café.",
+          "alsoOk": [
+            "Pardon, je voudrais un café.",
+            "Pour moi, c'est un café, s'il vous plaît."
+          ],
+          "mustHave": [
+            "dizer que a bebida é o café"
+          ],
+          "help": "Pour moi, c'est…"
+        },
+        {
+          "id": "t3",
+          "cue": "Oh, pardon ! Voilà le café.",
+          "cuePt": "Ah, desculpe! Aqui está o café.",
+          "task": "Você terminou. Peça a conta.",
+          "model": "L'addition, s'il vous plaît.",
+          "alsoOk": [
+            "Je voudrais l'addition, s'il vous plaît."
+          ],
+          "mustHave": [
+            "l'addition",
+            "s'il vous plaît"
+          ],
+          "help": "L'addition…"
+        },
+        {
+          "id": "t4",
+          "cue": "Ça fait six dollars soixante-quinze.",
+          "cuePt": "Dá seis dólares e setenta e cinco.",
+          "task": "Pergunte se pode pagar com cartão.",
+          "model": "Par carte, c'est possible ?",
+          "alsoOk": [
+            "C'est possible par carte ?"
+          ],
+          "mustHave": [
+            "par carte"
+          ],
+          "help": "Par carte…"
+        },
+        {
+          "id": "t5",
+          "cue": "Oui, bien sûr. Merci !",
+          "cuePt": "Sim, claro. Obrigado!",
+          "task": "Agradeça e se despeça.",
+          "model": "Merci, bonne journée !",
+          "alsoOk": [
+            "Merci, au revoir !"
+          ],
+          "mustHave": [
+            "agradecimento",
+            "despedida"
+          ],
+          "help": "Merci…"
+        }
+      ],
+      "done": "Pronto! Você pediu, corrigiu o pedido e pagou, tudo em francês."
+    }
+  ]
+}

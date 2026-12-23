@@ -61,6 +61,13 @@ service cloud.firestore {
       allow read, write: if true;
     }
 
+    // ── Prepared Lessons ──────────────────────────────────────────────────────
+    // The text every learner studies. Only the server touches it, with a
+    // service account (lib/lessonScripts/store.ts), which bypasses these rules.
+    match /lesson_scripts/{document=**} {
+      allow read, write: if false;
+    }
+
     // ── Lesson Mistakes ───────────────────────────────────────────────────────
     // Users can read, write, and delete their own mistake documents.
     match /lesson_mistakes/{docId} {

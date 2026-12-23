@@ -4,6 +4,7 @@ import {
   withoutSpeakingExercises,
 } from '@/lib/practiceExercises/speakingExercises';
 import type { RoleplayDebriefResult } from '@/features/roleplay-chat/types';
+import type { LoadedLessonScript } from '@/lib/lessonScripts/schema';
 import type {
   LessonDefinition,
   HookResult,
@@ -31,7 +32,9 @@ export type LessonPhase =
   | 'complete'
   | 'briefing'
   | 'production'
-  | 'debrief';
+  | 'debrief'
+  /** Prepared lesson (lib/lessonScripts): its own stages replace the generated phases. */
+  | 'scripted';
 
 /** Background generation of practice exercises (prefetch before practice). */
 export type ExercisesPrefetchStatus = 'idle' | 'pending' | 'ready' | 'empty' | 'error';
@@ -87,6 +90,12 @@ interface LessonState {
   rolePlayCompletedGoalIndexes: number[];
   rolePlayLiveDebrief: RoleplayDebriefResult | null;
 
+  /** The prepared lesson on screen, or null when this lesson is generated live. */
+  script: LoadedLessonScript | null;
+  /** Stage of the prepared lesson: -1 on the opening screen. */
+  scriptStage: number;
+  scriptScore: { correct: number; total: number } | null;
+
   // Loading state
   isLoading: boolean;
 
@@ -125,6 +134,10 @@ interface LessonState {
   init: (lesson: LessonDefinition, interests: string[]) => void;
 
   setPhase: (phase: LessonPhase) => void;
+  /** Opens a prepared lesson: content, glosses and pictures arrive together. */
+  startScripted: (loaded: LoadedLessonScript, hook: HookResult) => void;
+  setScriptStage: (stage: number) => void;
+  setScriptScore: (score: { correct: number; total: number }) => void;
   setKnownVocabulary: (words: string[]) => void;
   setMasteredVocabulary: (words: string[]) => void;
   setVocabImagePool: (
@@ -221,6 +234,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
   rolePlayMode: null,
   rolePlayCompletedGoalIndexes: [],
   rolePlayLiveDebrief: null,
+  script: null,
+  scriptStage: -1,
+  scriptScore: null,
   isLoading: false,
   exercisesPrefetchStatus: 'idle',
   bridgeQuizPassed: false,
@@ -264,6 +280,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       rolePlayMode: null,
       rolePlayCompletedGoalIndexes: [],
       rolePlayLiveDebrief: null,
+      script: null,
+      scriptStage: -1,
+      scriptScore: null,
       isLoading: true,
       exercisesPrefetchStatus: 'idle',
       bridgeQuizPassed: false,
@@ -277,6 +296,23 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     }),
 
   setPhase: (phase) => set({ phase }),
+
+  startScripted: (loaded, hook) =>
+    set({
+      script: loaded,
+      scriptStage: -1,
+      scriptScore: null,
+      hook,
+      vocabTranslations: Object.fromEntries(loaded.script.newItems.map((i) => [i.word, i.pt])),
+      vocabImages: Object.fromEntries(
+        loaded.script.newItems.flatMap((i) => (i.image ? [[i.word, { imageUrl: i.image, imageAlt: i.pt }]] : [])),
+      ),
+      phase: 'scripted',
+      isLoading: false,
+    }),
+  setScriptStage: (scriptStage) => set({ scriptStage }),
+  setScriptScore: (scriptScore) => set({ scriptScore }),
+
   setIsLoading: (isLoading) => set({ isLoading }),
   setExercisesPrefetchStatus: (exercisesPrefetchStatus) => set({ exercisesPrefetchStatus }),
   setBridgeQuizPassed: (bridgeQuizPassed) => set({ bridgeQuizPassed }),
@@ -433,6 +469,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       rolePlayMode: null,
       rolePlayCompletedGoalIndexes: [],
       rolePlayLiveDebrief: null,
+      script: null,
+      scriptStage: -1,
+      scriptScore: null,
       isLoading: false,
       exercisesPrefetchStatus: 'idle',
       bridgeQuizPassed: false,

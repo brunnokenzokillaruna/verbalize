@@ -1,0 +1,157 @@
+'use client';
+
+import type { ReactNode } from 'react';
+import { ArrowRight, Loader2, Volume2 } from 'lucide-react';
+import { LessonBottomBar, LESSON_PRIMARY_BUTTON } from '@/components/lesson/LessonBottomBar';
+import { Tuca, type TucaExpression } from '@/components/mascot/Tuca';
+
+export const FOCUS_RING =
+  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg';
+
+export function StageTitle({ children, sub }: { children: ReactNode; sub?: ReactNode }) {
+  return (
+    <div>
+      <h1 className="font-display text-text-primary text-[26px] leading-tight font-bold sm:text-[30px]">
+        {children}
+      </h1>
+      {sub && <p className="text-text-secondary mt-1 text-[15px]">{sub}</p>}
+    </div>
+  );
+}
+
+/** The button that always leads to the next step. `disabledLabel` says what is missing. */
+export function NextBar({
+  label,
+  onClick,
+  disabledLabel,
+}: {
+  label: string;
+  onClick: () => void;
+  disabledLabel?: string | null;
+}) {
+  const disabled = !!disabledLabel;
+  return (
+    <LessonBottomBar>
+      <button
+        type="button"
+        disabled={disabled}
+        onClick={onClick}
+        className={`${LESSON_PRIMARY_BUTTON} ${
+          disabled
+            ? 'border-border bg-surface-raised text-text-secondary cursor-not-allowed border'
+            : 'bg-primary text-on-accent hover:bg-primary-dark cursor-pointer border-b-4 active:translate-y-[2px] active:border-b-2'
+        }`}
+        style={
+          disabled
+            ? undefined
+            : {
+                borderBottomColor:
+                  'color-mix(in srgb, var(--color-shadow) 35%, var(--color-primary-dark))',
+              }
+        }
+      >
+        <span>{disabledLabel ?? label}</span>
+        {!disabled && <ArrowRight size={19} strokeWidth={2.5} aria-hidden />}
+      </button>
+    </LessonBottomBar>
+  );
+}
+
+export function TucaSays({
+  children,
+  expression = 'pensativo',
+}: {
+  children: ReactNode;
+  expression?: TucaExpression;
+}) {
+  return (
+    <div className="flex items-end gap-2">
+      <Tuca
+        variant="cabeca"
+        size={56}
+        expression={expression}
+        motion="nenhum"
+        className="shrink-0"
+      />
+      <p
+        role="status"
+        className="border-border bg-surface text-text-primary min-w-0 flex-1 rounded-2xl rounded-bl-sm border px-4 py-3 text-[15px]"
+      >
+        {children}
+      </p>
+    </div>
+  );
+}
+
+export type OptionState = 'idle' | 'selected' | 'right' | 'wrong';
+
+const OPTION_STYLE: Record<OptionState, string> = {
+  idle: 'border-border-strong bg-surface text-text-primary hover:border-primary',
+  selected: 'border-primary bg-primary-light text-text-primary',
+  right: 'border-success bg-success-bg text-text-primary',
+  wrong: 'border-error bg-error-bg text-text-primary',
+};
+
+export function OptionButton({
+  state = 'idle',
+  disabled,
+  pressed,
+  onClick,
+  className = '',
+  lang,
+  children,
+}: {
+  state?: OptionState;
+  disabled?: boolean;
+  pressed?: boolean;
+  onClick: () => void;
+  className?: string;
+  lang?: string;
+  children: ReactNode;
+}) {
+  return (
+    <button
+      type="button"
+      lang={lang}
+      disabled={disabled}
+      aria-pressed={pressed}
+      onClick={onClick}
+      className={`min-h-12 rounded-xl border-2 border-b-4 px-4 py-2.5 text-[16px] font-semibold transition-colors disabled:cursor-default ${OPTION_STYLE[state]} ${FOCUS_RING} ${className}`}
+    >
+      {children}
+    </button>
+  );
+}
+
+export function SoundButton({
+  label,
+  loading,
+  onClick,
+  color,
+  size = 48,
+}: {
+  label: string;
+  loading: boolean;
+  onClick: () => void;
+  color: string;
+  size?: number;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      disabled={loading}
+      aria-label={label}
+      className={`text-branco grid shrink-0 place-items-center rounded-full ${FOCUS_RING}`}
+      style={{ width: size, height: size, backgroundColor: color }}
+    >
+      {loading ? (
+        <Loader2 size={size * 0.42} className="animate-spin" />
+      ) : (
+        <Volume2 size={size * 0.42} />
+      )}
+    </button>
+  );
+}
+
+export const QUIET_BUTTON = `min-h-11 rounded-xl border border-border-strong bg-surface px-4 text-[15px] font-semibold text-text-primary transition-colors hover:border-primary disabled:opacity-60 ${FOCUS_RING}`;

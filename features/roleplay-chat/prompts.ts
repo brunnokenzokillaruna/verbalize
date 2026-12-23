@@ -1,4 +1,5 @@
 import { LANG_LABEL } from '@/lib/practiceExercises/constants';
+import { CURRENCY_RULE } from '@/lib/currency';
 import type { ProficiencyLevel, SupportedLanguage } from '@/types';
 import {
   boundOneLine,
@@ -116,6 +117,7 @@ ${goalRule}
 - When the learner clearly says goodbye, reply with one brief in-character farewell and do not ask another question.
 - If the learner struggles or speaks Portuguese, gently continue in simple ${lang} and rephrase.
 - Be warm, patient, and realistic for the scenario.
+- ${CURRENCY_RULE}
 - Do NOT mention that you are an AI.
 - Do NOT give grammar lessons mid-conversation — a separate coach handles corrections on screen.
 ${params.curriculum ? `\n${buildCurriculumLivePromptSection(params.curriculum)}\n` : ''}

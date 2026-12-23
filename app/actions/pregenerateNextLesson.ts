@@ -13,6 +13,7 @@ import {
 import { getPreviousTopics } from '@/lib/curriculum';
 import { PRACTICE_EXERCISE_COUNT } from '@/lib/practiceExercises/constants';
 import type { ReviewMistake } from '@/lib/curriculum/checkpointAssessment';
+import { hasLessonScript } from '@/lib/lessonScripts/ids';
 import { isAggressivePregenEnabled } from '@/lib/geminiDevGuard';
 import type { LessonDefinition, LessonTag, GrammarBridgeResult, MissionBriefingResult } from '@/types';
 import type { LearnerProfileHint } from '@/lib/hookGeneration/buildHookContext';
@@ -41,6 +42,9 @@ async function runPregenerateNextLesson(
     console.info(`[pregenerateNextLesson] Skipped ${lesson.id} — pregen disabled (dev/preview).`);
     return true;
   }
+
+  // A prepared lesson is served as it is: nothing to generate.
+  if (hasLessonScript(lesson.id)) return true;
 
   const acquired = await tryStartPregeneratingLesson(uid, lesson.id);
   if (!acquired) {

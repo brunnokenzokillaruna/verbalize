@@ -351,8 +351,10 @@ export function useLessonFlow({
     }
 
     if (!store.hook) return;
-    const total = store.exercises.length;
-    const score = total > 0 ? Math.min(Math.round((store.correctCount / total) * 100), 100) : 0;
+    const scriptScore = useLessonStore.getState().scriptScore;
+    const total = scriptScore?.total ?? store.exercises.length;
+    const correct = scriptScore?.correct ?? store.correctCount;
+    const score = total > 0 ? Math.min(Math.round((correct / total) * 100), 100) : 0;
 
     logLesson({
       uid: user.uid,

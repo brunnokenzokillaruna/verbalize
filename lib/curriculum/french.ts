@@ -1066,7 +1066,7 @@ export const FRENCH_LESSONS: LessonDefinition[] = [
     "level": "A1",
     "tag": "VOC",
     "uiTitle": "Números até 1000 e preços",
-    "grammarFocus": "Números de 100 a 1000 e preços em euros",
+    "grammarFocus": "Números de 100 a 1000 e preços em dólares canadenses",
     "theme": "Tema 13: Feira e supermercado",
     "arcCharacters": {
       "learner": "Lucas",
@@ -2325,7 +2325,7 @@ export const FRENCH_LESSONS: LessonDefinition[] = [
     "language": "fr",
     "level": "A1",
     "tag": "VOC",
-    "uiTitle": "Mille euros",
+    "uiTitle": "Mille dollars",
     "grammarFocus": "Números acima de 1000: anos, aluguel e salário",
     "theme": "Tema 28: Fechamento A1: minha vida nova",
     "arcCharacters": {

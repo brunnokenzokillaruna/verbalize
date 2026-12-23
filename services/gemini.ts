@@ -1,5 +1,6 @@
 import { GoogleGenAI } from '@google/genai';
 import { getGeminiKey } from '@/lib/env';
+import { CURRENCY_RULE } from '@/lib/currency';
 import {
   enqueueGeminiCall,
   GeminiQuotaExceededError,
@@ -91,7 +92,7 @@ function buildGenerationConfig(
   };
 
   if (systemPrompt) {
-    config.systemInstruction = systemPrompt;
+    config.systemInstruction = `${systemPrompt}\n\n${CURRENCY_RULE}`;
   }
 
   // Omit thinkingConfig when budget is 0 — some lite models return 400 for

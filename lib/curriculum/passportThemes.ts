@@ -117,3 +117,12 @@ export function getPassportProgress(
     started: frontier > 0,
   };
 }
+
+/** The number printed on a lesson's stamp: its position inside its theme. */
+export function getPassportLessonNumber(lesson: LessonDefinition): number | undefined {
+  for (const theme of buildPassportThemes(getLessonsForLanguage(lesson.language))) {
+    const index = theme.lessons.findIndex((l) => l.id === lesson.id);
+    if (index >= 0) return index + 1;
+  }
+  return undefined;
+}
