@@ -37,7 +37,8 @@ export const PRACTICE_EXERCISE_COUNT = 5;
 /** Bumped when Grammar Bridge pedagogy requires WHEN-to-use (not formula-only) regeneration. */
 /** 27: visual grammar steps (timeline, decision guide), minimal-pair traps, focus-first practice. */
 /** 28: shadowing and logic-connectors removed; paraphrase B1+; connected-speech PRON only. */
-export const PREGEN_SCHEMA_VERSION = 28;
+/** 29: REVIEW trains the learner's own mistakes (no dialogue, no pass/fail). */
+export const PREGEN_SCHEMA_VERSION = 29;
 
 /** Documents without schemaVersion are treated as version 0 (stale). */
 export function isPregenSchemaCurrent(schemaVersion?: number): boolean {

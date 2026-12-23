@@ -10,7 +10,6 @@ type LessonContinueButtonProps = {
   isLoading: boolean;
   rolePlayComplete: boolean;
   lessonTag?: LessonTag;
-  comprehensionAnswered?: boolean;
   onAdvance: () => void;
 };
 
@@ -31,9 +30,7 @@ export function getContinueLabel(phase: LessonPhase, lessonTag?: LessonTag): str
     case 'role-play':
       return 'Começar a prática';
     case 'briefing':
-      return 'Começar o checkpoint';
-    case 'comprehension':
-      return 'Próxima pergunta';
+      return 'Começar os desafios';
     case 'debrief':
       return 'Concluir';
     default:
@@ -43,7 +40,6 @@ export function getContinueLabel(phase: LessonPhase, lessonTag?: LessonTag): str
 
 function getWaitingHint(phase: LessonPhase): string | null {
   if (phase === 'role-play') return 'Termine a conversa para seguir.';
-  if (phase === 'comprehension') return 'Responda à pergunta para seguir.';
   return null;
 }
 
@@ -52,13 +48,10 @@ export function LessonContinueButton({
   isLoading,
   rolePlayComplete,
   lessonTag,
-  comprehensionAnswered,
   onAdvance,
 }: LessonContinueButtonProps) {
   const { play } = useSoundEffects();
-  const waiting =
-    (phase === 'role-play' && !rolePlayComplete) ||
-    (phase === 'comprehension' && !comprehensionAnswered);
+  const waiting = phase === 'role-play' && !rolePlayComplete;
   const disabled = isLoading || waiting;
   const hint = waiting ? getWaitingHint(phase) : null;
 

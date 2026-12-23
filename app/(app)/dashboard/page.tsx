@@ -12,6 +12,7 @@ import { updateUser, syncUserProfile, logLesson, updateLessonStats } from '@/ser
 import { SkipLessonModal } from '@/components/ui/SkipLessonModal';
 import { getLessonsForLanguage } from '@/lib/curriculum';
 import { resolveFrontierLessonId } from '@/lib/curriculum/lessonProgress';
+import { getPendingCatchUp } from '@/lib/curriculum/passportThemes';
 import {
   CurriculumSyncNoticeBanner,
   markCurriculumNoticeDismissed,
@@ -36,6 +37,10 @@ export default function DashboardPage() {
     ? allLessons.findIndex((l) => l.id === frontierLessonId)
     : 0;
   if (frontierIndex === -1) frontierIndex = 0;
+  const catchUp = useMemo(
+    () => getPendingCatchUp(allLessons, frontierIndex, profile?.catchUpLessons),
+    [allLessons, frontierIndex, profile?.catchUpLessons],
+  );
   const activeLessonObj = allLessons[frontierIndex] || allLessons[0];
 
   const [showLangSheet, setShowLangSheet] = useState(false);
@@ -131,7 +136,7 @@ export default function DashboardPage() {
           currentStreak={currentStreak}
           totalLessonsCompleted={profile.totalLessonsCompleted}
           nextLessonTitle={activeLessonObj?.uiTitle}
-          lessonsDone={frontierIndex}
+          lessonsDone={frontierIndex - catchUp.size}
           lessonsTotal={allLessons.length}
         />
 
@@ -142,6 +147,7 @@ export default function DashboardPage() {
           firstName={firstName}
           allLessons={allLessons}
           frontierIndex={frontierIndex}
+          catchUp={catchUp}
           currentStreak={currentStreak}
           switchingLang={switchingLang}
           totalLessonsCompleted={profile.totalLessonsCompleted}
@@ -155,6 +161,7 @@ export default function DashboardPage() {
         <LanguageSwitcherSheet
           currentTargetLanguage={profile.currentTargetLanguage as SupportedLanguage}
           lessonProgress={profile.lessonProgress}
+          catchUpLessons={profile.catchUpLessons}
           switchingLang={switchingLang}
           pendingLanguage={pendingLanguage}
           onSwitchLanguage={handleSwitchLanguage}

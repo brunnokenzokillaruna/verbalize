@@ -12,9 +12,16 @@ import {
 } from '@/services/firestore';
 import { getPreviousTopics } from '@/lib/curriculum';
 import { PRACTICE_EXERCISE_COUNT } from '@/lib/practiceExercises/constants';
+import type { ReviewMistake } from '@/lib/curriculum/checkpointAssessment';
 import { isAggressivePregenEnabled } from '@/lib/geminiDevGuard';
 import type { LessonDefinition, LessonTag, GrammarBridgeResult, MissionBriefingResult } from '@/types';
 import type { LearnerProfileHint } from '@/lib/hookGeneration/buildHookContext';
+
+/** What a REVIEW lesson needs to know about the learner (read on the client). */
+interface ReviewLearnerData {
+  mistakes: ReviewMistake[];
+  skippedLessonIds: string[];
+}
 
 const TAGS_WITH_GRAMMAR_PHASE: ReadonlySet<LessonTag> = new Set(['GRAM', 'VERB', 'CULT', 'VOC', 'DIAL', 'EXPR']);
 
@@ -28,6 +35,7 @@ async function runPregenerateNextLesson(
   knownVocabulary: string[],
   masteredVocabulary: string[] = [],
   learnerProfile?: LearnerProfileHint,
+  review?: ReviewLearnerData,
 ): Promise<boolean> {
   if (!isAggressivePregenEnabled()) {
     console.info(`[pregenerateNextLesson] Skipped ${lesson.id} — pregen disabled (dev/preview).`);
@@ -40,16 +48,15 @@ async function runPregenerateNextLesson(
     return true;
   }
 
-  // REVIEW: dense checkpoint only — no hook / grammar bridge / practice pool.
+  // REVIEW: challenges on the learner's mistakes only — no hook / grammar bridge / practice pool.
   if (lesson.tag === 'REVIEW') {
     const checkpointSession = await generateCheckpointSession({
       language: lesson.language,
       level: lesson.level,
       lessonId: lesson.id,
-      grammarFocus: lesson.grammarFocus,
       theme: lesson.theme,
-      uiTitle: lesson.uiTitle,
       knownVocabulary,
+      ...review,
     }).catch((err) => {
       console.error('[pregenerateNextLesson] checkpoint session error:', err);
       return null;
@@ -158,7 +165,7 @@ async function runPregenerateNextLesson(
 
 /**
  * Generates the full content for `lesson` in the background and caches it in
- * Firestore. REVIEW lessons cache a dense checkpoint session; other tags cache
+ * Firestore. REVIEW lessons cache their challenges; other tags cache
  * hook + optional grammar/mission/exercises.
  */
 export async function pregenerateNextLesson(
@@ -168,6 +175,7 @@ export async function pregenerateNextLesson(
   knownVocabulary: string[],
   masteredVocabulary: string[] = [],
   learnerProfile?: LearnerProfileHint,
+  review?: ReviewLearnerData,
 ): Promise<boolean> {
   const key = `${uid}_${lesson.id}`;
   const existing = pregenInFlight.get(key);
@@ -175,7 +183,7 @@ export async function pregenerateNextLesson(
 
   const promise = (async () => {
     try {
-      return await runPregenerateNextLesson(uid, lesson, interests, knownVocabulary, masteredVocabulary, learnerProfile);
+      return await runPregenerateNextLesson(uid, lesson, interests, knownVocabulary, masteredVocabulary, learnerProfile, review);
     } catch (err) {
       console.error('[pregenerateNextLesson] Error:', err);
       await abortPregeneratedLesson(uid, lesson.id).catch(() => {});

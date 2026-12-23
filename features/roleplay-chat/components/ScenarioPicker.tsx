@@ -3,13 +3,13 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Check, ChevronLeft, ChevronRight, Sparkles } from 'lucide-react';
 import {
-  getScenariosForLevel,
+  getLearnerScenarios,
   scenarioThemeStatus,
   sortScenariosForLearner,
   type ScenarioThemeStatus,
 } from '@/features/roleplay-chat/scenarios';
 import type { PresetScenarioId, RoleplayScenarioId } from '@/features/roleplay-chat/types';
-import type { ProficiencyLevel } from '@/types';
+import type { ProficiencyLevel, SupportedLanguage } from '@/types';
 
 function ThemeBadge({ status, theme }: { status: ScenarioThemeStatus; theme: number }) {
   const label =
@@ -57,19 +57,21 @@ function cardStyle(active: boolean, dashed = false) {
 
 export function ScenarioPicker({
   level,
+  language,
   selectedId,
   learnerTheme = null,
   onSelect,
   onCreateCustom,
 }: {
   level: ProficiencyLevel;
+  language: SupportedLanguage;
   selectedId: RoleplayScenarioId | null;
-  /** Learner's current curriculum theme (1–75), when known. */
+  /** Learner's current curriculum theme, when known. */
   learnerTheme?: number | null;
   onSelect: (id: PresetScenarioId) => void;
   onCreateCustom: () => void;
 }) {
-  const scenarios = sortScenariosForLearner(getScenariosForLevel(level), learnerTheme);
+  const scenarios = sortScenariosForLearner(getLearnerScenarios(level, language), learnerTheme);
   const total = scenarios.length + 1;
   const trackRef = useRef<HTMLDivElement>(null);
   const [current, setCurrent] = useState(0);

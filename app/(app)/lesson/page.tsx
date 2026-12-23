@@ -45,10 +45,8 @@ export default function LessonPage() {
 
   const playCompletionSound = useCallback(() => {
     if (store.lesson?.tag === 'REVIEW' && store.checkpointSession) {
-      const compTotal = store.checkpointSession.comprehensionQuestions.length;
-      const prodTotal = store.checkpointSession.productionExercises.length;
-      const total = compTotal + prodTotal;
-      const correct = store.comprehensionCorrect + store.checkpointProductionCorrect;
+      const total = store.checkpointSession.productionExercises.length;
+      const correct = store.checkpointProductionCorrect;
       playSound(total > 0 && correct >= total ? 'perfect' : 'complete');
       return;
     }
@@ -58,7 +56,6 @@ export default function LessonPage() {
   }, [
     store.lesson?.tag,
     store.checkpointSession,
-    store.comprehensionCorrect,
     store.checkpointProductionCorrect,
     store.exercises.length,
     store.correctCount,
@@ -76,11 +73,7 @@ export default function LessonPage() {
     store.phase,
     store.lesson,
     store.hook,
-    store.checkpointSession?.dialogueAudio,
   );
-
-  const [comprehensionAnswered, setComprehensionAnswered] = useState(false);
-  const [comprehensionLastCorrect, setComprehensionLastCorrect] = useState<boolean | null>(null);
 
   const exitingRef = useRef(false);
   const lessonInitiatedRef = useRef(false);
@@ -108,7 +101,6 @@ export default function LessonPage() {
     advanceFromPhonetics,
     advanceFromRolePlay,
     advanceFromBriefing,
-    advanceFromComprehension,
     advanceFromCheckpointProduction,
     advanceFromDebrief,
     finishLesson,
@@ -221,14 +213,6 @@ export default function LessonPage() {
       case 'briefing':
         advanceFromBriefing();
         break;
-      case 'comprehension':
-        if (comprehensionAnswered) {
-          setComprehensionAnswered(false);
-          setComprehensionLastCorrect(null);
-          resetExerciseState();
-          advanceFromComprehension();
-        }
-        break;
       case 'debrief':
         finishLesson();
         advanceFromDebrief();
@@ -239,33 +223,18 @@ export default function LessonPage() {
     }
   }, [
     phase,
-    comprehensionAnswered,
     advanceFromVocabulary,
     advanceFromHook,
     advanceFromMission,
     advanceFromPhonetics,
     advanceFromRolePlay,
     advanceFromBriefing,
-    advanceFromComprehension,
     advanceFromDebrief,
     advanceFromGrammar,
     finishLesson,
     playCompletionSound,
     resetExerciseState,
   ]);
-
-  const handleComprehensionAnswer = useCallback(
-    (correct: boolean) => {
-      if (comprehensionAnswered) return;
-      setComprehensionAnswered(true);
-      setComprehensionLastCorrect(correct);
-      const topic =
-        store.checkpointSession?.comprehensionQuestions[store.comprehensionIndex]?.topicFocus;
-      store.recordComprehensionAnswer(correct, topic);
-      playSound(correct ? 'correct' : 'incorrect');
-    },
-    [comprehensionAnswered, store, playSound],
-  );
 
   /** Progress inside steps that hold several items (exercises, questions). */
   function getStageStatus(): { progress: number; detail: string } | null {
@@ -274,10 +243,7 @@ export default function LessonPage() {
     if (phase === 'practice') return counted(store.exerciseIndex, store.exercises.length, 'Exercício');
     if (phase === 'review') return counted(store.reviewIndex, store.reviewExercises.length, 'Revisão');
     if (phase === 'production') {
-      return counted(store.checkpointProductionIndex, store.checkpointSession?.productionExercises.length ?? 0, 'Exercício');
-    }
-    if (phase === 'comprehension') {
-      return counted(store.comprehensionIndex, store.checkpointSession?.comprehensionQuestions.length ?? 0, 'Pergunta');
+      return counted(store.checkpointProductionIndex, store.checkpointSession?.productionExercises.length ?? 0, 'Desafio');
     }
     return null;
   }
@@ -340,10 +306,6 @@ export default function LessonPage() {
           onAnswer={handleAnswer}
           onReviewAnswer={handleReviewAnswer}
           onAdvanceFromGrammar={advanceFromGrammar}
-          comprehensionAnswered={comprehensionAnswered}
-          comprehensionLastCorrect={comprehensionLastCorrect}
-          onComprehensionAnswer={handleComprehensionAnswer}
-          onDebriefExit={() => router.push('/profile')}
         />
         </LessonStepBoundary>
 
@@ -361,7 +323,6 @@ export default function LessonPage() {
             isLoading={store.isLoading}
             rolePlayComplete={store.rolePlayComplete}
             lessonTag={store.lesson?.tag}
-            comprehensionAnswered={comprehensionAnswered}
             onAdvance={handleAdvance}
           />
         )}

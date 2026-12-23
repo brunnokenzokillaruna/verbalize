@@ -1,6 +1,6 @@
 # Currículo v5: auditoria e proposta de reestruturação (FR e EN)
 
-Status: **aprovada e aplicada** (CURRICULUM_VERSION 5). As lições estão em lib/curriculum/french.ts e english.ts, e a checagem automática está em scripts/validate-lesson-migration.ts.
+Status: **aprovada e aplicada** (CURRICULUM_VERSION 5). O francês mudou depois na v6: veja curriculo-v6-frances.md. As lições estão em lib/curriculum/french.ts e english.ts, e a checagem automática está em scripts/validate-lesson-migration.ts.
 
 ## 1. Resumo
 

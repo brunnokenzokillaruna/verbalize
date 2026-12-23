@@ -14,13 +14,9 @@ import {
   LessonPracticeScreen,
 } from '@/app/(app)/lesson/dynamicScreens';
 import { CheckpointBriefingScreen } from '@/components/lesson/CheckpointBriefingScreen';
-import { CheckpointListeningScreen } from '@/components/lesson/CheckpointListeningScreen';
 import { CheckpointDebriefScreen } from '@/components/lesson/CheckpointDebriefScreen';
 import { shouldUseLiveMissionRolePlay } from '@/features/mission-live';
-import {
-  evaluateCheckpointPass,
-  summarizeTopicResults,
-} from '@/lib/curriculum/checkpointAssessment';
+import { summarizeTopicResults } from '@/lib/curriculum/checkpointAssessment';
 import { HOOK_LISTEN_FIRST } from '@/lib/practiceExercises/constants';
 import { useLessonStore } from '@/store/lessonStore';
 import { useAuthStore } from '@/store/authStore';
@@ -48,10 +44,6 @@ type LessonPhaseContentProps = {
   onAnswer: OnExerciseAnswer;
   onReviewAnswer: OnExerciseAnswer;
   onAdvanceFromGrammar: () => void;
-  comprehensionAnswered?: boolean;
-  comprehensionLastCorrect?: boolean | null;
-  onComprehensionAnswer?: (correct: boolean) => void;
-  onDebriefExit?: () => void;
 };
 
 export function LessonPhaseContent({
@@ -72,10 +64,6 @@ export function LessonPhaseContent({
   onAnswer,
   onReviewAnswer,
   onAdvanceFromGrammar,
-  comprehensionAnswered,
-  comprehensionLastCorrect,
-  onComprehensionAnswer,
-  onDebriefExit,
 }: LessonPhaseContentProps) {
   const store = useLessonStore();
   // Same arrays between renders, so the grammar steps aren't rebuilt each time.
@@ -91,22 +79,6 @@ export function LessonPhaseContent({
     !!store.missionBriefing &&
     shouldUseLiveMissionRolePlay(store.lesson.level) &&
     !forceScripted;
-
-  const checkpointDebrief =
-    phase === 'debrief' && store.checkpointSession && store.lesson
-      ? {
-          ...evaluateCheckpointPass({
-            level: store.lesson.level,
-            comprehensionCorrect: store.comprehensionCorrect,
-            comprehensionTotal: store.checkpointSession.comprehensionQuestions.length,
-            productionCorrect: store.checkpointProductionCorrect,
-            productionTotal: store.checkpointSession.productionExercises.length,
-          }),
-          ...summarizeTopicResults(store.checkpointTopicResults),
-          comprehensionTotal: store.checkpointSession.comprehensionQuestions.length,
-          productionTotal: store.checkpointSession.productionExercises.length,
-        }
-      : null;
 
   return (
     <>
@@ -148,24 +120,8 @@ export function LessonPhaseContent({
 
       {phase === 'briefing' && store.checkpointSession && (
         <CheckpointBriefingScreen
-          briefing={store.checkpointSession.briefing}
-          coveredTopics={store.checkpointSession.coveredTopics}
-          assessedTopics={store.checkpointSession.assessedTopics}
-        />
-      )}
-
-      {phase === 'comprehension' && store.checkpointSession && store.lesson && onComprehensionAnswer && (
-        <CheckpointListeningScreen
-          dialogueAudio={store.checkpointSession.dialogueAudio}
-          questions={store.checkpointSession.comprehensionQuestions}
-          questionIndex={store.comprehensionIndex}
-          language={store.lesson.language}
-          isPlaying={isPlaying}
-          isLoadingAudio={isLoadingAudio}
-          onPlayAudio={onAudioButton}
-          onAnswer={onComprehensionAnswer}
-          answered={comprehensionAnswered ?? false}
-          lastCorrect={comprehensionLastCorrect ?? null}
+          topics={store.checkpointSession.topics}
+          language={store.lesson?.language ?? 'fr'}
         />
       )}
 
@@ -179,7 +135,6 @@ export function LessonPhaseContent({
           level={store.lesson.level}
           immersionMode={immersionMode}
           lessonTag={store.lesson.tag as LessonTag}
-          lessonDialogue={store.checkpointSession?.dialogueAudio}
           onAnswer={onAnswer}
           setIsExerciseReady={setIsExerciseReady}
           submitTrigger={submitTrigger}
@@ -189,17 +144,9 @@ export function LessonPhaseContent({
         />
       )}
 
-      {phase === 'debrief' && checkpointDebrief && (
+      {phase === 'debrief' && store.checkpointSession && (
         <CheckpointDebriefScreen
-          comprehensionCorrect={store.comprehensionCorrect}
-          comprehensionTotal={checkpointDebrief.comprehensionTotal}
-          productionCorrect={store.checkpointProductionCorrect}
-          productionTotal={checkpointDebrief.productionTotal}
-          passed={store.checkpointPassed}
-          overallPct={checkpointDebrief.overallPct}
-          strongTopics={checkpointDebrief.strong}
-          weakTopics={checkpointDebrief.weak}
-          onReviewMistakes={onDebriefExit}
+          {...summarizeTopicResults(store.checkpointSession, store.checkpointResults)}
         />
       )}
 

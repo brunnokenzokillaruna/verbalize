@@ -15,16 +15,15 @@ export function getCheckpointPopoverCopy(lesson: LessonDefinition): {
   subtitle: string;
   startLabel: string;
 } {
-  const { number, label } = parseThemeMeta(lesson.theme);
+  const { label } = parseThemeMeta(lesson.theme);
   const range = formatCheckpointRange(lesson);
 
-  const title = label || 'Checkpoint';
-  const themePart = number !== undefined ? `Revisão do Tema ${number}` : 'Revisão do tema';
-  const subtitle = `${themePart} · ${range} — avaliação densa: ouça, produza e fale`;
+  const title = label || 'Revisão';
+  const subtitle = `Mini desafios com os seus erros e pontos das ${range}`;
 
   return {
     title,
     subtitle,
-    startLabel: 'Iniciar checkpoint',
+    startLabel: 'Treinar meus erros',
   };
 }

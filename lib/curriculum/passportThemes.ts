@@ -39,7 +39,7 @@ export type PassportProgress = {
   language: SupportedLanguage;
   /** CEFR level of the next lesson to study. */
   level: ProficiencyLevel;
-  /** Lessons before the frontier (done or skipped). */
+  /** Lessons before the frontier (done or skipped), minus the new optional ones. */
   lessonsDone: number;
   lessonsTotal: number;
   /** Themes whose every lesson is stamped. */
@@ -61,22 +61,55 @@ function themesFor(language: SupportedLanguage): PassportTheme[] {
   return themes;
 }
 
+/**
+ * Lessons added behind the learner's current one that they have not done yet:
+ * open and optional. Ids from other languages or ahead of the frontier are ignored.
+ */
+export function getPendingCatchUp(
+  lessons: LessonDefinition[],
+  frontierIndex: number,
+  catchUpLessons: readonly string[] | undefined,
+): Set<string> {
+  if (!catchUpLessons?.length) return new Set();
+  const wanted = new Set(catchUpLessons);
+  return new Set(
+    lessons
+      .slice(0, Math.max(0, frontierIndex))
+      .filter((lesson) => wanted.has(lesson.id))
+      .map((lesson) => lesson.id),
+  );
+}
+
+/**
+ * Theme number today of a theme numbered in the v5 catalog. French gained themes
+ * in v6, so its numbers shifted; English kept the v5 ones.
+ */
+export function currentThemeNumber(language: SupportedLanguage, v5Theme: number): number {
+  const suffix = `-v5-${String((v5Theme - 1) * 6 + 1).padStart(3, '0')}`;
+  const theme = themesFor(language).find((t) => t.lessons.some((l) => l.id.endsWith(suffix)));
+  return theme?.number ?? v5Theme;
+}
+
 /** Where the learner stands in one language's passport. */
 export function getPassportProgress(
   language: SupportedLanguage,
   lessonProgress: UserDocument['lessonProgress'],
+  catchUpLessons: readonly string[] = [],
 ): PassportProgress {
   const lessons = getLessonsForLanguage(language);
   const frontierId = resolveFrontierLessonId(language, lessonProgress?.[language]);
   const frontier = Math.max(0, lessons.findIndex((l) => l.id === frontierId));
   const themes = themesFor(language);
-  const themesDone = themes.filter((t) => t.startIndex + t.lessons.length <= frontier).length;
+  const pending = getPendingCatchUp(lessons, frontier, catchUpLessons);
+  const themesDone = themes.filter(
+    (t) => t.startIndex + t.lessons.length <= frontier && !t.lessons.some((l) => pending.has(l.id)),
+  ).length;
   const currentTheme =
     themes.find((t) => frontier >= t.startIndex && frontier < t.startIndex + t.lessons.length) ?? null;
   return {
     language,
     level: (lessons[frontier]?.level ?? lessons[lessons.length - 1]?.level ?? 'A1') as ProficiencyLevel,
-    lessonsDone: frontier,
+    lessonsDone: frontier - pending.size,
     lessonsTotal: lessons.length,
     themesDone,
     themesTotal: themes.length,

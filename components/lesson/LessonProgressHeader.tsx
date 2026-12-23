@@ -38,10 +38,9 @@ export const STAGES_BY_TAG: Record<LessonTag, StageDef[]> = {
     { key: 'practice',   label: 'Prática' },
   ],
   REVIEW: [
-    { key: 'briefing',      label: 'Briefing' },
-    { key: 'comprehension', label: 'Escuta' },
-    { key: 'production',    label: 'Produção' },
-    { key: 'debrief',       label: 'Resultado' },
+    { key: 'briefing',   label: 'Seus erros' },
+    { key: 'production', label: 'Mini desafios' },
+    { key: 'debrief',    label: 'O que melhorou' },
   ],
 };
 

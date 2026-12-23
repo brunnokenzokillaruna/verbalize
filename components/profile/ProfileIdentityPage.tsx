@@ -36,10 +36,10 @@ function toDate(value: unknown): Date | null {
   return Number.isNaN(d.getTime()) ? null : d;
 }
 
-function usePassports(lessonProgress: UserDocument['lessonProgress']) {
+function usePassports({ lessonProgress, catchUpLessons }: UserDocument) {
   return useMemo(
-    () => LANGUAGES.map((meta) => ({ ...meta, progress: getPassportProgress(meta.lang, lessonProgress) })),
-    [lessonProgress],
+    () => LANGUAGES.map((meta) => ({ ...meta, progress: getPassportProgress(meta.lang, lessonProgress, catchUpLessons) })),
+    [lessonProgress, catchUpLessons],
   );
 }
 
@@ -60,7 +60,7 @@ type IdentityProps = {
 export function ProfileIdentityCard({ profile, onOpenLanguageSheet }: IdentityProps) {
   const router = useRouter();
   const language = profile.currentTargetLanguage;
-  const passports = usePassports(profile.lessonProgress);
+  const passports = usePassports(profile);
   const current = passports.find((p) => p.lang === language) ?? passports[0]!;
   const progress = current.progress;
   const streak = getEffectiveStreak(profile);
@@ -153,7 +153,7 @@ export function ProfileIdentityCard({ profile, onOpenLanguageSheet }: IdentityPr
 /** One visa per language: level, current theme and stamped themes. */
 export function ProfileVisas({ profile, onOpenLanguageSheet }: IdentityProps) {
   const language = profile.currentTargetLanguage;
-  const passports = usePassports(profile.lessonProgress);
+  const passports = usePassports(profile);
   const summary = passports
     .map((p) => `${p.name} ${p.progress.level} · ${p.progress.lessonsDone}/${p.progress.lessonsTotal}`)
     .join('  ·  ');
@@ -185,7 +185,7 @@ export function ProfileVisas({ profile, onOpenLanguageSheet }: IdentityProps) {
 export function ProfileMrz({ profile }: { profile: UserDocument }) {
   const language = profile.currentTargetLanguage;
   const cover = PASSPORT_COVERS[language] ?? PASSPORT_COVERS.fr;
-  const progress = getPassportProgress(language, profile.lessonProgress);
+  const progress = getPassportProgress(language, profile.lessonProgress, profile.catchUpLessons);
   const streak = getEffectiveStreak(profile);
   const name = profile.name?.trim() || 'Viajante';
   const [first, ...rest] = name.split(/\s+/);

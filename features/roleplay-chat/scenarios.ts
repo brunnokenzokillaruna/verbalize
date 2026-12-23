@@ -1,4 +1,5 @@
-import type { ProficiencyLevel } from '@/types';
+import { currentThemeNumber } from '@/lib/curriculum/passportThemes';
+import type { ProficiencyLevel, SupportedLanguage } from '@/types';
 import type { PresetScenarioId, RoleplayScenario } from './types';
 
 /**
@@ -533,6 +534,18 @@ export function getScenarioById(id: string): RoleplayScenario | undefined {
 
 export function getScenariosForLevel(level: ProficiencyLevel): RoleplayScenario[] {
   return ROLEPLAY_SCENARIOS.filter((s) => s.level === level);
+}
+
+/** A level's presets with their theme numbers as the learner sees them in that language. */
+export function getLearnerScenarios(
+  level: ProficiencyLevel,
+  language: SupportedLanguage,
+): RoleplayScenario[] {
+  return getScenariosForLevel(level).map((s) =>
+    s.curriculumTheme == null
+      ? s
+      : { ...s, curriculumTheme: currentThemeNumber(language, s.curriculumTheme) },
+  );
 }
 
 export function getDefaultScenarioForLevel(

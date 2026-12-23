@@ -27,7 +27,7 @@ import { buildThemeScenario } from '@/features/roleplay-chat/curriculumContext';
 import { getLearnerCurriculumContext } from '@/features/roleplay-chat/learnerCurriculum';
 import {
   getScenarioById,
-  getScenariosForLevel,
+  getLearnerScenarios,
   sortScenariosForLearner,
 } from '@/features/roleplay-chat/scenarios';
 import type {
@@ -39,15 +39,16 @@ import type {
 } from '@/features/roleplay-chat/types';
 import { levelFromLessonId } from '@/lib/curriculum/levelFromLessonId';
 import { beginVoicePlayback, useSoundEffects } from '@/hooks/useSoundEffects';
-import type { ProficiencyLevel } from '@/types';
+import type { ProficiencyLevel, SupportedLanguage } from '@/types';
 
 type SetupMode = 'presets' | 'custom';
 
 function defaultPresetFor(
   level: ProficiencyLevel,
+  language: SupportedLanguage,
   learnerTheme: number | null,
 ): RoleplayScenario | null {
-  return sortScenariosForLearner(getScenariosForLevel(level), learnerTheme)[0] ?? null;
+  return sortScenariosForLearner(getLearnerScenarios(level, language), learnerTheme)[0] ?? null;
 }
 
 const CORRECTION_OPTIONS = [
@@ -107,7 +108,7 @@ export function RoleplayChatPage() {
   const [scenario, setScenario] = useState<RoleplayScenario | null>(() =>
     themeScenario && themeScenario.level === (profileLevel ?? 'A1')
       ? themeScenario
-      : defaultPresetFor(profileLevel ?? 'A1', learnerTheme),
+      : defaultPresetFor(profileLevel ?? 'A1', language, learnerTheme),
   );
   const themeFitsLevel = themeScenario && themeScenario.level === level ? themeScenario : null;
   const [debrief, setDebrief] = useState<RoleplayDebriefResult | null>(null);
@@ -175,13 +176,13 @@ export function RoleplayChatPage() {
     setScenario((current) => {
       if (current?.id === 'custom') return current;
       if (current?.id === 'theme') {
-        return themeFitsLevel ?? defaultPresetFor(level, learnerTheme);
+        return themeFitsLevel ?? defaultPresetFor(level, language, learnerTheme);
       }
       if (!scenarioTouchedRef.current && themeFitsLevel) return themeFitsLevel;
       if (current && current.level === level) return current;
-      return themeFitsLevel ?? defaultPresetFor(level, learnerTheme);
+      return themeFitsLevel ?? defaultPresetFor(level, language, learnerTheme);
     });
-  }, [level, learnerTheme, themeFitsLevel]);
+  }, [level, language, learnerTheme, themeFitsLevel]);
 
   // Fluency mode holds feedback back — fill it in once the scene is over.
   const reviewRequestedRef = useRef(false);
@@ -325,6 +326,7 @@ export function RoleplayChatPage() {
                   )}
                   <ScenarioPicker
                     level={level}
+                    language={language}
                     selectedId={scenario?.id ?? null}
                     learnerTheme={learnerTheme}
                     onSelect={handlePresetSelect}

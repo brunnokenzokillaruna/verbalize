@@ -55,7 +55,7 @@ export function LessonNodePopover({
   const startLabel = isLocked
     ? 'Bloqueado'
     : isCheckpoint
-      ? (isCompleted ? 'Refazer checkpoint' : checkpointCopy!.startLabel)
+      ? (isCompleted ? 'Treinar de novo' : checkpointCopy!.startLabel)
       : (isCompleted ? 'Revisar' : 'Começar');
 
   useLayoutEffect(() => {

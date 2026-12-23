@@ -23,6 +23,8 @@ export interface CurriculumSyncReport {
   sanitizedChanges: CurriculumSanitizeChange[];
   mistakesUpdated: number;
   pregenCleared: number;
+  /** New lessons placed before the learner's current one, offered as optional. */
+  catchUpAdded: number;
 }
 
 /** Client-visible notice shown once after a sync that changed user data. */

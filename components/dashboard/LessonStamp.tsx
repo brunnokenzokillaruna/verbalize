@@ -397,6 +397,7 @@ export function LessonStamp({
   const noise = stampNoiseSeed(seed);
   const num = String(lessonNumber != null && lessonNumber > 0 ? lessonNumber : 1).padStart(2, '0');
   const outer = outerPath(design.shape);
+  const openColor = status === 'new' ? design.color : STAMP_CURRENT_COLOR;
 
   return (
     <span
@@ -442,7 +443,7 @@ export function LessonStamp({
           </>
         ) : (
           <>
-            {status === 'current' ? (
+            {status === 'current' || status === 'new' ? (
               // Reserved spot for the next stamp: a dashed outline of its shape and
               // a round "start" seal, inked with the same worn texture as earned stamps.
               <>
@@ -451,27 +452,29 @@ export function LessonStamp({
                   <path d="M45 40.5L60.5 50L45 59.5z" fill="black" strokeLinejoin="round" />
                 </mask>
                 <g filter={`url(#${uid}-ink)`} opacity={0.92}>
-                  <path d={outer} fill={STAMP_CURRENT_COLOR} fillOpacity={0.1} />
+                  <path d={outer} fill={openColor} fillOpacity={0.1} />
                   <path
                     d={outer}
                     fill="none"
-                    stroke={STAMP_CURRENT_COLOR}
+                    stroke={openColor}
                     strokeWidth={3.4}
                     strokeDasharray="7 4.5"
                     strokeLinejoin="round"
                     strokeLinecap="round"
                   />
-                  <circle cx="50" cy="50" r="19" fill={STAMP_CURRENT_COLOR} mask={`url(#${uid}-play)`} />
+                  <circle cx="50" cy="50" r="19" fill={openColor} mask={`url(#${uid}-play)`} />
                 </g>
                 {/* Soft halo that follows the stamp's own shape. */}
-                <path
-                  d={outer}
-                  fill="none"
-                  stroke={STAMP_CURRENT_COLOR}
-                  strokeWidth={2.4}
-                  strokeLinejoin="round"
-                  className="stamp-current-halo"
-                />
+                {status === 'current' && (
+                  <path
+                    d={outer}
+                    fill="none"
+                    stroke={STAMP_CURRENT_COLOR}
+                    strokeWidth={2.4}
+                    strokeLinejoin="round"
+                    className="stamp-current-halo"
+                  />
+                )}
               </>
             ) : (
               // Blank passport space: just a light outline.

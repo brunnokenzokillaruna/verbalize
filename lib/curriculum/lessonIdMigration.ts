@@ -11,8 +11,11 @@ import { V4_ENGLISH_LESSON_IDS, V4_FRENCH_LESSON_IDS } from '@/lib/curriculum/le
  * v5: both catalogs rebuilt (75 themes × 6 lessons, new `xx-a1-v5-001` ids).
  *     Saved v1–v4 ids are first resolved to a v4 id, then mapped to v5 by their
  *     relative position inside the same CEFR level (never changes level).
+ * v6: French only. 12 new themes inserted between the v5 ones and a few lessons
+ *     split. Every v5 id survives, so nobody moves back; new lessons a learner
+ *     has already passed become optional catch-up lessons (see computeCatchUpLessonIds).
  */
-export const CURRICULUM_VERSION = 5;
+export const CURRICULUM_VERSION = 6;
 
 const V4_IDS: Record<SupportedLanguage, readonly string[]> = {
   fr: V4_FRENCH_LESSON_IDS,
@@ -58,6 +61,50 @@ const V5_THEME_ANCHORS: Record<SupportedLanguage, ReadonlyArray<number | null>> 
     null, null, null, null, null,
   ],
 };
+
+/**
+ * v5 French lessons whose topic was replaced in v6 by something the learner may
+ * never have seen, although the id (and so the "done" stamp) stayed the same.
+ */
+const V6_REPLACED_LESSON_NUMBERS = new Set([118, 149, 197, 225, 226, 261, 281, 287]);
+
+const isV5LessonId = (id: string) => id.includes('-v5-');
+const isV6LessonId = (id: string) => id.includes('-v6-');
+
+/** The v5 catalog, in order: v6 only inserted lessons between the v5 ones. */
+function getV5Lessons(language: SupportedLanguage) {
+  return getLessonsForLanguage(language).filter((lesson) => isV5LessonId(lesson.id));
+}
+
+/**
+ * A learner about to start the lesson right after an inserted block has not seen
+ * that block yet: start them at its first lesson instead of skipping it.
+ */
+function snapToInsertedBlock(language: SupportedLanguage, frontierId: string): string {
+  const lessons = getLessonsForLanguage(language);
+  let index = lessons.findIndex((lesson) => lesson.id === frontierId);
+  if (index < 0 || isV6LessonId(frontierId)) return frontierId;
+  while (index > 0 && isV6LessonId(lessons[index - 1]!.id)) index -= 1;
+  return lessons[index]!.id;
+}
+
+/** Lessons that are new to a learner although their progress is already past them. */
+export function computeCatchUpLessonIds(
+  language: SupportedLanguage,
+  frontierId: string | undefined,
+): string[] {
+  const lessons = getLessonsForLanguage(language);
+  const frontierIndex = lessons.findIndex((lesson) => lesson.id === frontierId);
+  if (language !== 'fr' || frontierIndex <= 0) return [];
+  return lessons
+    .slice(0, frontierIndex)
+    .filter(
+      (lesson) =>
+        isV6LessonId(lesson.id) ||
+        (isV5LessonId(lesson.id) && V6_REPLACED_LESSON_NUMBERS.has(Number(lesson.id.slice(-3)))),
+    )
+    .map((lesson) => lesson.id);
+}
 
 const V1_LESSON_COUNT = 418;
 const V2_LESSON_COUNT = 430;
@@ -215,7 +262,7 @@ function mapV4IdToCurrent(
   const v4LevelIdx = v4Ids
     .map((id, i) => (levelFromLessonId(id) === level ? i : -1))
     .filter((i) => i >= 0);
-  const lessons = getLessonsForLanguage(language);
+  const lessons = getV5Lessons(language);
   const levelIdx = lessons
     .map((lesson, i) => (lesson.level === level ? i : -1))
     .filter((i) => i >= 0);
@@ -261,7 +308,8 @@ export function migrateFrontierLessonId(
   storedId: string,
   fromVersion = 1,
 ): string | null {
-  return migrateLessonId(language, storedId, fromVersion, 'frontier');
+  const migrated = migrateLessonId(language, storedId, fromVersion, 'frontier');
+  return migrated && fromVersion < 6 ? snapToInsertedBlock(language, migrated) : migrated;
 }
 
 export function migrateContentLessonId(
@@ -336,6 +384,18 @@ export function buildCurriculumSyncNotice(report: CurriculumSyncReport): Curricu
 
   if (!hasChanges) return null;
 
+  const addedLessons = report.catchUpAdded > 0 || frChanges.length > 0;
+  // v6 only touched French: learners who have not passed any new lesson notice nothing.
+  if (
+    report.migrated &&
+    report.fromVersion === 5 &&
+    report.toVersion === 6 &&
+    !addedLessons &&
+    report.sanitizedChanges.length === 0
+  ) {
+    return null;
+  }
+
   const onlySanitized = !report.migrated && report.sanitizedChanges.length > 0;
   const englishV3Migration = report.toVersion === 3 && enChanges.length > 0 && frChanges.length === 0;
   const bothLanguagesMigrated = frChanges.length > 0 && enChanges.length > 0;
@@ -345,10 +405,16 @@ export function buildCurriculumSyncNotice(report: CurriculumSyncReport): Curricu
     'Corrigimos referências de lições inválidas no seu perfil para evitar bugs no caminho de estudo.';
 
   if (report.migrated) {
-    if (report.toVersion === 5) {
+    if (report.fromVersion === 5 && report.toVersion === 6) {
+      title = 'Francês com 12 temas novos';
+      message =
+        report.catchUpAdded > 0
+          ? 'Dividimos as lições mais carregadas e criamos temas novos. Seu progresso está guardado e você continua de onde parou. As lições novas que ficaram para trás aparecem com o selo "Nova" e são opcionais.'
+          : 'Dividimos as lições mais carregadas e criamos temas novos. Seu progresso está guardado e o próximo tema é um dos novos.';
+    } else if (report.fromVersion < 5 && report.toVersion >= 5) {
       title = 'Currículo novo';
       message =
-        'Reorganizamos todas as lições em 75 temas do dia a dia, sem repetições e sem lacunas. Você continua no seu nível, no início do tema equivalente ao ponto onde parou.';
+        'Reorganizamos todas as lições em temas do dia a dia, sem repetições e sem lacunas. Você continua no seu nível, no início do tema equivalente ao ponto onde parou.';
     } else if (englishV3Migration) {
       title = 'Currículo de inglês atualizado';
       message =
@@ -384,6 +450,7 @@ export function buildUserCurriculumMigrationUpdates(
 
   return {
     lessonProgress,
+    ...(fromVersion < 6 && { catchUpLessons: computeCatchUpLessonIds('fr', lessonProgress.fr) }),
     curriculumVersion: CURRICULUM_VERSION,
     curriculumMigrationMeta: {
       version: CURRICULUM_VERSION,
@@ -401,8 +468,8 @@ export function shouldClearPregenCacheOnMigration(
   if (fromVersion >= CURRICULUM_VERSION) return false;
 
   if (fromVersion < 2) return true;
-  // v5 rebuilt every lesson in both languages: cached lesson content is stale.
-  if (fromVersion < 5) return true;
+  // v5 rebuilt every lesson; v6 changed French topics and the review format of both languages.
+  if (fromVersion < 6) return true;
 
   return progressChanges.some((change) => change.language === 'en');
 }

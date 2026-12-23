@@ -7,7 +7,7 @@ import { getPreviousTopics } from '@/lib/curriculum';
 import { generateGrammarBridge } from '@/app/actions/generateGrammarBridge';
 import { generatePracticeExercises } from '@/app/actions/generatePracticeExercises';
 import { getVerbConjugation } from '@/app/actions/getVerbConjugation';
-import { logLesson, updateLessonStats, upsertVocabularyItem, saveLessonMistake, updateUser, updateVocabSrsAfterReview } from '@/services/firestore';
+import { logLesson, updateLessonStats, upsertVocabularyItem, saveLessonMistake, deleteLessonMistake, updateUser, updateVocabSrsAfterReview } from '@/services/firestore';
 import { canonicalVocabKey } from '@/lib/vocabCanonical';
 import { lookupStoredTranslation, waitForVocabTranslations } from '@/lib/vocabTranslation';
 import { composeLessonPracticeSession } from '@/utils/assemblePracticeExercises';
@@ -22,7 +22,8 @@ import {
 } from '@/utils/imageMatchBuilder';
 import { trackExercisesPrefetch } from '@/lib/practiceExercises/trackExercisesPrefetch';
 import { collectLessonVisualReviews } from '@/utils/lessonVisualReviews';
-import { evaluateCheckpointPass } from '@/lib/curriculum/checkpointAssessment';
+import { buildMistakeContext } from '@/app/(app)/lesson/utils';
+import { planMistakeUpdates } from '@/lib/curriculum/checkpointAssessment';
 import type { GrammarBridgeResult, Exercise, LessonTag } from '@/types';
 import type { LessonPhase } from '@/store/lessonStore';
 
@@ -35,7 +36,7 @@ const LESSON_FLOW: Record<LessonTag, LessonPhase[]> = {
   VERB: ['vocabulary', 'hook', 'grammar',   'practice', 'complete'],
   EXPR: ['vocabulary', 'hook', 'grammar',   'practice', 'complete'],
   CULT: ['vocabulary', 'hook', 'grammar',   'practice', 'complete'],
-  REVIEW: ['briefing', 'comprehension', 'production', 'debrief', 'complete'],
+  REVIEW: ['briefing', 'production', 'debrief', 'complete'],
 };
 
 export function getInitialPhase(tag: LessonTag): LessonPhase {
@@ -202,49 +203,35 @@ export function useLessonFlow({
   }, [exercisesPrefetchRef, exercisesFallbackRef, fetchAiExercises, buildVisualExercises]);
 
   const advanceFromBriefing = useCallback(() => {
-    if (!store.lesson) return;
-    store.setPhase('comprehension');
-  }, [store]);
-
-  const advanceFromComprehension = useCallback(() => {
     if (!store.lesson || !store.checkpointSession) return;
-    const total = store.checkpointSession.comprehensionQuestions.length;
-    if (store.comprehensionIndex < total - 1) {
-      store.nextComprehensionQuestion();
-      return;
-    }
     store.setExercises(store.checkpointSession.productionExercises);
     store.setPhase('production');
   }, [store]);
 
   const advanceFromCheckpointProduction = useCallback(() => {
-    if (!store.lesson || !store.checkpointSession) return;
-    const total = store.checkpointSession.productionExercises.length;
-    if (store.checkpointProductionIndex < total - 1) {
+    const { lesson, checkpointSession, checkpointProductionIndex, checkpointResults } = store;
+    if (!lesson || !checkpointSession) return;
+    if (checkpointProductionIndex < checkpointSession.productionExercises.length - 1) {
       store.nextCheckpointProduction();
       return;
     }
 
-    const compTotal = store.checkpointSession.comprehensionQuestions.length;
-    const prodTotal = store.checkpointSession.productionExercises.length;
-    const { passed, overallPct } = evaluateCheckpointPass({
-      level: store.lesson.level,
-      comprehensionCorrect: store.comprehensionCorrect,
-      comprehensionTotal: compTotal,
-      productionCorrect: store.checkpointProductionCorrect,
-      productionTotal: prodTotal,
-    });
-    store.setCheckpointPassed(passed);
-
-    if (!passed && user && store.lesson) {
-      saveLessonMistake(
-        user.uid,
-        store.lesson.language,
-        store.lesson.grammarFocus,
-        `Checkpoint reprovado (${overallPct}%): compreensão ${store.comprehensionCorrect}/${compTotal}, produção ${store.checkpointProductionCorrect}/${prodTotal}`,
-        store.lesson.id,
-        store.lesson.level,
-      ).catch(console.error);
+    if (user) {
+      for (const update of planMistakeUpdates(checkpointSession, checkpointResults)) {
+        const { topic } = update;
+        const saving =
+          update.type === 'clear'
+            ? deleteLessonMistake(update.mistakeId)
+            : saveLessonMistake(
+                user.uid,
+                lesson.language,
+                topic.grammarFocus,
+                buildMistakeContext(update.exercise),
+                topic.lessonId,
+                topic.level,
+              );
+        saving.catch(console.error);
+      }
     }
 
     store.setPhase('debrief');
@@ -341,10 +328,8 @@ export function useLessonFlow({
     };
 
     if (store.lesson.tag === 'REVIEW') {
-      const compTotal = store.checkpointSession?.comprehensionQuestions.length ?? 0;
-      const prodTotal = store.checkpointSession?.productionExercises.length ?? 0;
-      const totalItems = compTotal + prodTotal;
-      const correctItems = store.comprehensionCorrect + store.checkpointProductionCorrect;
+      const totalItems = store.checkpointSession?.productionExercises.length ?? 0;
+      const correctItems = store.checkpointProductionCorrect;
       const score = totalItems > 0 ? Math.min(Math.round((correctItems / totalItems) * 100), 100) : 0;
 
       logLesson({
@@ -362,11 +347,6 @@ export function useLessonFlow({
           .catch(console.error);
       }
 
-      const reviewSummary =
-        store.checkpointSession?.briefing ??
-        store.lesson.uiTitle ??
-        '';
-      persistScenarioSummary(reviewSummary);
       return;
     }
 
@@ -491,7 +471,6 @@ export function useLessonFlow({
     advanceFromPhonetics,
     advanceFromRolePlay,
     advanceFromBriefing,
-    advanceFromComprehension,
     advanceFromCheckpointProduction,
     advanceFromDebrief,
     finishLesson,

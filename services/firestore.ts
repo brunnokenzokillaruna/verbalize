@@ -89,6 +89,7 @@ export async function syncUserProfile(uid: string): Promise<SyncUserProfileResul
     sanitizedChanges: [],
     mistakesUpdated: 0,
     pregenCleared: 0,
+    catchUpAdded: 0,
   };
 
   if (isFutureCurriculumVersion(profile)) {
@@ -113,6 +114,7 @@ export async function syncUserProfile(uid: string): Promise<SyncUserProfileResul
     report.progressChanges = migrationUpdates.curriculumMigrationMeta?.progressChanges ?? [];
     workingProgress = migrationUpdates.lessonProgress;
     curriculumVersion = migrationUpdates.curriculumVersion;
+    report.catchUpAdded = migrationUpdates.catchUpLessons?.length ?? 0;
 
     logCurriculum('migration_applied', {
       uid,
@@ -151,6 +153,10 @@ export async function syncUserProfile(uid: string): Promise<SyncUserProfileResul
       lessonProgress: sanitizedProgress,
       curriculumVersion: curriculumVersion ?? CURRICULUM_VERSION,
     };
+
+    if (migrationUpdates?.catchUpLessons) {
+      userUpdates.catchUpLessons = migrationUpdates.catchUpLessons;
+    }
 
     if (report.migrated) {
       userUpdates.curriculumMigrationMeta = {
@@ -859,7 +865,7 @@ export async function updateLessonStats(
   initialProfile: UserDocument,
   completedLessonId: string,
   language: SupportedLanguage,
-): Promise<Pick<UserDocument, 'totalLessonsCompleted' | 'currentStreak' | 'lastLessonDate' | 'lessonProgress'>> {
+): Promise<Pick<UserDocument, 'totalLessonsCompleted' | 'currentStreak' | 'lastLessonDate' | 'lessonProgress' | 'catchUpLessons'>> {
   // Fetch fresh profile to avoid stale progress updates
   const profile = await getUser(uid) || initialProfile;
   const now = new Date();
@@ -931,6 +937,9 @@ export async function updateLessonStats(
     currentStreak: newStreak,
     lastLessonDate: Timestamp.fromDate(todayStart),
     lessonProgress: newLessonProgress,
+    ...(profile.catchUpLessons?.includes(completedLessonId) && {
+      catchUpLessons: profile.catchUpLessons.filter((id) => id !== completedLessonId),
+    }),
   };
 
   await updateUser(uid, updates);
