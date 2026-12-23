@@ -14,7 +14,7 @@ import type {
   MissionBriefingResult,
   TranslateWordResult,
   CheckpointSessionResult,
-  CheckpointTopicResult,
+  ReviewChallengeResult,
 } from '@/types';
 
 export type LessonPhase =
@@ -30,7 +30,6 @@ export type LessonPhase =
   | 'review'
   | 'complete'
   | 'briefing'
-  | 'comprehension'
   | 'production'
   | 'debrief';
 
@@ -97,14 +96,11 @@ interface LessonState {
   /** True when the grammar bridge retention quiz was answered correctly. */
   bridgeQuizPassed: boolean;
 
-  /** REVIEW checkpoint session content */
+  /** REVIEW session content (training of the learner's own mistakes) */
   checkpointSession: CheckpointSessionResult | null;
-  comprehensionIndex: number;
-  comprehensionCorrect: number;
   checkpointProductionIndex: number;
   checkpointProductionCorrect: number;
-  checkpointPassed: boolean;
-  checkpointTopicResults: CheckpointTopicResult[];
+  checkpointResults: ReviewChallengeResult[];
 
   /** True when the learner accepted at least one spontaneous production attempt this session. */
   spontaneousProductionAccepted: boolean;
@@ -119,11 +115,9 @@ interface LessonState {
   lastProductionPolishHint: string | null;
 
   setCheckpointSession: (session: CheckpointSessionResult) => void;
-  recordComprehensionAnswer: (correct: boolean, topic?: string) => void;
-  nextComprehensionQuestion: () => void;
-  recordCheckpointProduction: (correct: boolean, topic?: string) => void;
+  /** `skipped`: the learner passed on a speaking item, so it says nothing about the point. */
+  recordCheckpointProduction: (correct: boolean, skipped?: boolean) => void;
   nextCheckpointProduction: () => void;
-  setCheckpointPassed: (passed: boolean) => void;
 
   // ── Actions ────────────────────────────────────────────────────────────────
 
@@ -231,12 +225,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
   exercisesPrefetchStatus: 'idle',
   bridgeQuizPassed: false,
   checkpointSession: null,
-  comprehensionIndex: 0,
-  comprehensionCorrect: 0,
   checkpointProductionIndex: 0,
   checkpointProductionCorrect: 0,
-  checkpointPassed: false,
-  checkpointTopicResults: [],
+  checkpointResults: [],
   spontaneousProductionAccepted: false,
   speakingDisabled: false,
   lastProductionPolishHint: null,
@@ -277,12 +268,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       exercisesPrefetchStatus: 'idle',
       bridgeQuizPassed: false,
       checkpointSession: null,
-      comprehensionIndex: 0,
-      comprehensionCorrect: 0,
       checkpointProductionIndex: 0,
       checkpointProductionCorrect: 0,
-      checkpointPassed: false,
-      checkpointTopicResults: [],
+      checkpointResults: [],
       spontaneousProductionAccepted: false,
       speakingDisabled: false,
       lastProductionPolishHint: null,
@@ -361,29 +349,12 @@ export const useLessonStore = create<LessonState>((set, get) => ({
 
   setCheckpointSession: (checkpointSession) => set({ checkpointSession, isLoading: false }),
 
-  recordComprehensionAnswer: (correct, topic) =>
-    set((state) => ({
-      comprehensionCorrect: state.comprehensionCorrect + (correct ? 1 : 0),
-      checkpointTopicResults: topic
-        ? [
-            ...state.checkpointTopicResults,
-            { topic, skill: 'comprehension' as const, correct },
-          ]
-        : state.checkpointTopicResults,
-    })),
-
-  nextComprehensionQuestion: () =>
-    set((state) => ({ comprehensionIndex: state.comprehensionIndex + 1 })),
-
-  recordCheckpointProduction: (correct, topic) =>
+  recordCheckpointProduction: (correct, skipped = false) =>
     set((state) => ({
       checkpointProductionCorrect: state.checkpointProductionCorrect + (correct ? 1 : 0),
-      checkpointTopicResults: topic
-        ? [
-            ...state.checkpointTopicResults,
-            { topic, skill: 'production' as const, correct },
-          ]
-        : state.checkpointTopicResults,
+      checkpointResults: skipped
+        ? state.checkpointResults
+        : [...state.checkpointResults, { exerciseIndex: state.checkpointProductionIndex, correct }],
     })),
 
   nextCheckpointProduction: () =>
@@ -391,8 +362,6 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       checkpointProductionIndex: state.checkpointProductionIndex + 1,
       lastProductionPolishHint: null,
     })),
-
-  setCheckpointPassed: (checkpointPassed) => set({ checkpointPassed }),
 
   recordCorrect: () =>
     set((state) => ({ correctCount: state.correctCount + 1 })),
@@ -468,12 +437,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       exercisesPrefetchStatus: 'idle',
       bridgeQuizPassed: false,
       checkpointSession: null,
-      comprehensionIndex: 0,
-      comprehensionCorrect: 0,
       checkpointProductionIndex: 0,
       checkpointProductionCorrect: 0,
-      checkpointPassed: false,
-      checkpointTopicResults: [],
+      checkpointResults: [],
       spontaneousProductionAccepted: false,
       speakingDisabled: false,
       lastProductionPolishHint: null,

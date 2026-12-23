@@ -1,124 +1,173 @@
 import type { CheckpointWindowItem } from '@/lib/curriculum/checkpointWindow';
 import type { ExerciseTypeId } from '@/lib/practiceExercises/constants';
-import type { ProficiencyLevel } from '@/types';
+import type {
+  CheckpointSessionResult,
+  Exercise,
+  LessonMistakeDocument,
+  ReviewChallengeResult,
+  ReviewTopic,
+} from '@/types';
 
-const STRUCTURAL_PRODUCTION_PREFERENCE: ExerciseTypeId[] = [
-  'sentence-builder',
-  'context-choice',
-  'word-bank-translation',
-  'bridge-choice',
-  'grammar-trap',
-];
+/** Points trained per review, and challenges per point. */
+export const REVIEW_TOPIC_COUNT = 3;
+export const CHALLENGES_PER_TOPIC = 2;
 
-/** Evenly sample prior lessons so the dialogue/items span the whole window. */
-export function sampleAssessedTopics(
-  window: CheckpointWindowItem[],
-  count = 5,
-): CheckpointWindowItem[] {
-  if (window.length === 0) return [];
-  if (window.length <= count) return window;
+/** What the client sends about an open mistake (Firestore documents hold a Timestamp). */
+export type ReviewMistake = Pick<
+  LessonMistakeDocument,
+  'id' | 'grammarFocus' | 'mistakeContext' | 'lessonId' | 'level'
+>;
 
-  const picked: CheckpointWindowItem[] = [];
-  const seen = new Set<string>();
-  for (let i = 0; i < count; i++) {
-    const idx = Math.round((i * (window.length - 1)) / (count - 1));
-    const item = window[idx]!;
-    if (seen.has(item.id)) continue;
-    seen.add(item.id);
-    picked.push(item);
-  }
-  return picked;
+/** A point chosen for the review, before the model writes its example and rule. */
+export interface ReviewTopicSeed extends Pick<ReviewTopic, 'grammarFocus' | 'lessonId' | 'mistakeId'> {
+  mistakeContext?: string;
+  level?: LessonMistakeDocument['level'];
 }
 
-/** Full-window retrieval cues for the briefing (not a grammar lesson). */
-export function buildCoveredTopics(window: CheckpointWindowItem[]): string[] {
-  const topics: string[] = [];
-  const seen = new Set<string>();
-  for (const item of window) {
-    const label = item.grammarFocus.trim();
-    if (!label || seen.has(label)) continue;
-    seen.add(label);
-    topics.push(label);
-  }
-  return topics;
+export function toReviewMistakes(mistakes: LessonMistakeDocument[]): ReviewMistake[] {
+  return mistakes.map(({ id, grammarFocus, mistakeContext, lessonId, level }) => ({
+    id,
+    grammarFocus,
+    mistakeContext,
+    lessonId,
+    level,
+  }));
 }
 
-export function pickStructuralProductionType(
-  allowed: Set<string>,
-): ExerciseTypeId | null {
-  for (const type of STRUCTURAL_PRODUCTION_PREFERENCE) {
-    if (allowed.has(type)) return type;
-  }
-  return null;
+/** Evenly spaced picks, so the filler topics span the whole block. */
+function sampleEvenly<T>(items: T[], count: number): T[] {
+  if (count <= 0) return [];
+  if (items.length <= count) return items;
+  if (count === 1) return [items[Math.floor(items.length / 2)]!];
+  return Array.from(
+    { length: count },
+    (_, i) => items[Math.round((i * (items.length - 1)) / (count - 1))]!,
+  );
 }
 
 /**
- * Higher rigor than the old 50% soft pass:
- * - Each skill section needs ≥ 2/3
- * - Overall: A1 ≥ 2/3, A2+ ≥ 70%
+ * Chooses what the review trains: the learner's mistakes from this block first,
+ * then their oldest pending mistakes, then grammar of the block to fill the rest.
  */
-export function evaluateCheckpointPass(params: {
-  level: ProficiencyLevel;
-  comprehensionCorrect: number;
-  comprehensionTotal: number;
-  productionCorrect: number;
-  productionTotal: number;
-}): {
-  passed: boolean;
-  comprehensionPassed: boolean;
-  productionPassed: boolean;
-  overallPassed: boolean;
-  overallPct: number;
-} {
-  const {
-    level,
-    comprehensionCorrect,
-    comprehensionTotal,
-    productionCorrect,
-    productionTotal,
-  } = params;
+export function pickReviewTopics(
+  window: CheckpointWindowItem[],
+  mistakes: ReviewMistake[],
+  count = REVIEW_TOPIC_COUNT,
+): ReviewTopicSeed[] {
+  const windowIds = new Set(window.map((item) => item.id));
+  // Older versions of the review saved a failed review itself as a "mistake".
+  const usable = mistakes.filter((m) => m.grammarFocus.trim() && !/^Lições \d/.test(m.grammarFocus));
+  const ordered = [
+    ...usable.filter((m) => windowIds.has(m.lessonId)),
+    // `mistakes` comes newest first.
+    ...usable.filter((m) => !windowIds.has(m.lessonId)).reverse(),
+  ];
 
-  const total = comprehensionTotal + productionTotal;
-  const correct = comprehensionCorrect + productionCorrect;
-  const overallPct = total > 0 ? Math.round((correct / total) * 100) : 0;
-
-  const sectionPassed = (c: number, t: number) => {
-    if (t === 0) return true;
-    return c / t >= 2 / 3 - 1e-9;
+  const picked: ReviewTopicSeed[] = [];
+  const seen = new Set<string>();
+  const add = (seed: ReviewTopicSeed) => {
+    if (picked.length >= count || seen.has(seed.grammarFocus)) return;
+    seen.add(seed.grammarFocus);
+    picked.push(seed);
   };
 
-  const comprehensionPassed = sectionPassed(comprehensionCorrect, comprehensionTotal);
-  const productionPassed = sectionPassed(productionCorrect, productionTotal);
-  const overallThreshold = level === 'A1' ? 2 / 3 : 0.7;
-  const overallPassed = total === 0 ? true : correct / total >= overallThreshold - 1e-9;
+  for (const m of ordered) {
+    add({
+      grammarFocus: m.grammarFocus,
+      lessonId: m.lessonId,
+      level: m.level,
+      mistakeId: m.id,
+      mistakeContext: m.mistakeContext,
+    });
+  }
 
+  const fresh = window.filter((item) => !seen.has(item.grammarFocus));
+  const structures = fresh.filter((item) => item.tag === 'GRAM' || item.tag === 'VERB');
+  const toSeed = ({ grammarFocus, id }: CheckpointWindowItem) => ({ grammarFocus, lessonId: id });
+  sampleEvenly(structures, count - picked.length).map(toSeed).forEach(add);
+  fresh.map(toSeed).forEach(add);
+  return picked;
+}
+
+const RECOGNITION_TYPES: ExerciseTypeId[] = [
+  'grammar-trap',
+  'context-choice',
+  'sentence-builder',
+  'bridge-choice',
+];
+const PRODUCTION_TYPES: ExerciseTypeId[] = ['reverse-translation', 'listen-and-respond'];
+
+/** Types the review can use whatever the learner's level. */
+export const REVIEW_EXERCISE_TYPES: ReadonlySet<ExerciseTypeId> = new Set([
+  ...RECOGNITION_TYPES,
+  ...PRODUCTION_TYPES,
+]);
+
+/**
+ * The review's challenges in order: first recognise each point, then produce it,
+ * with a different format for each point.
+ */
+export function planReviewChallenges(
+  topicCount: number,
+): Array<{ topicIndex: number; type: ExerciseTypeId }> {
+  return [RECOGNITION_TYPES, PRODUCTION_TYPES].flatMap((types) =>
+    Array.from({ length: topicCount }, (_, i) => ({
+      topicIndex: i,
+      type: types[i % types.length]!,
+    })),
+  );
+}
+
+interface TopicOutcome {
+  topic: ReviewTopic;
+  /** First challenge of the point answered wrong. */
+  missed?: Exercise;
+  /** Every challenge of the point was done and right, so its mistake can be forgotten. */
+  cleared: boolean;
+}
+
+function topicOutcomes(
+  session: CheckpointSessionResult,
+  results: ReviewChallengeResult[],
+): TopicOutcome[] {
+  return session.topics.map((topic, topicIndex) => {
+    const own = results.filter((r) => session.exerciseTopics[r.exerciseIndex] === topicIndex);
+    const total = session.exerciseTopics.filter((t) => t === topicIndex).length;
+    const wrong = own.find((r) => !r.correct);
+    return {
+      topic,
+      missed: wrong && session.productionExercises[wrong.exerciseIndex],
+      cleared: !wrong && total >= CHALLENGES_PER_TOPIC && own.length === total,
+    };
+  });
+}
+
+/** Splits the points between what is solid now and what the next review brings back. */
+export function summarizeTopicResults(
+  session: CheckpointSessionResult,
+  results: ReviewChallengeResult[],
+): { mastered: ReviewTopic[]; comingBack: ReviewTopic[] } {
+  const comesBack = ({ topic, missed, cleared }: TopicOutcome) =>
+    !!missed || (!!topic.mistakeId && !cleared);
+  const outcomes = topicOutcomes(session, results);
   return {
-    passed: comprehensionPassed && productionPassed && overallPassed,
-    comprehensionPassed,
-    productionPassed,
-    overallPassed,
-    overallPct,
+    mastered: outcomes.filter((o) => !comesBack(o)).map((o) => o.topic),
+    comingBack: outcomes.filter(comesBack).map((o) => o.topic),
   };
 }
 
-export function summarizeTopicResults(
-  results: Array<{ topic: string; correct: boolean }>,
-): { strong: string[]; weak: string[] } {
-  const byTopic = new Map<string, { hits: number; total: number }>();
-  for (const { topic, correct } of results) {
-    const key = topic.trim();
-    if (!key) continue;
-    const entry = byTopic.get(key) ?? { hits: 0, total: 0 };
-    entry.total += 1;
-    if (correct) entry.hits += 1;
-    byTopic.set(key, entry);
-  }
+export type MistakeUpdate =
+  | { type: 'clear'; topic: ReviewTopic; mistakeId: string }
+  | { type: 'save'; topic: ReviewTopic; exercise: Exercise };
 
-  const strong: string[] = [];
-  const weak: string[] = [];
-  for (const [topic, { hits, total }] of byTopic) {
-    if (hits === total) strong.push(topic);
-    else weak.push(topic);
-  }
-  return { strong, weak };
+/** What to write in the learner's saved mistakes once the challenges are over. */
+export function planMistakeUpdates(
+  session: CheckpointSessionResult,
+  results: ReviewChallengeResult[],
+): MistakeUpdate[] {
+  return topicOutcomes(session, results).flatMap(({ topic, missed, cleared }): MistakeUpdate[] => {
+    if (missed) return [{ type: 'save', topic, exercise: missed }];
+    if (cleared && topic.mistakeId) return [{ type: 'clear', topic, mistakeId: topic.mistakeId }];
+    return [];
+  });
 }

@@ -249,6 +249,7 @@ export default function ProfilePage() {
         <LanguageSwitcherSheet
           currentTargetLanguage={language}
           lessonProgress={profile.lessonProgress}
+          catchUpLessons={profile.catchUpLessons}
           switchingLang={switchingLang}
           pendingLanguage={pendingLanguage}
           onSwitchLanguage={handleSwitchLanguage}

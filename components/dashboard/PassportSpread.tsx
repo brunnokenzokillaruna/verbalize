@@ -52,6 +52,8 @@ type PassportSpreadProps = {
   firstName: string;
   allLessons: LessonDefinition[];
   frontierIndex: number;
+  /** Lessons added behind the current one: open, optional, not stamped yet. */
+  catchUp: ReadonlySet<string>;
   currentStreak: number;
   /** Lessons completed across all languages. */
   totalLessonsCompleted: number;
@@ -67,6 +69,7 @@ export function PassportSpread({
   firstName,
   allLessons,
   frontierIndex,
+  catchUp,
   currentStreak,
   totalLessonsCompleted,
   switchingLang,
@@ -144,11 +147,11 @@ export function PassportSpread({
     allLessons.forEach((lesson, i) => {
       const entry = stats.get(lesson.level) ?? { total: 0, done: 0 };
       entry.total += 1;
-      if (i < frontierIndex) entry.done += 1;
+      if (i < frontierIndex && !catchUp.has(lesson.id)) entry.done += 1;
       stats.set(lesson.level, entry);
     });
     return stats;
-  }, [allLessons, frontierIndex]);
+  }, [allLessons, frontierIndex, catchUp]);
 
   // Close the level menu on outside click / Escape.
   useEffect(() => {
@@ -246,7 +249,10 @@ export function PassportSpread({
 
   const cover = PASSPORT_COVERS[language];
   const themeEnd = theme.startIndex + theme.lessons.length;
-  const stampsDone = Math.max(0, Math.min(theme.lessons.length, frontierIndex - theme.startIndex));
+  const isStamped = (lesson: LessonDefinition, globalIdx: number) =>
+    globalIdx < frontierIndex && !catchUp.has(lesson.id);
+  const stampsDone = theme.lessons.filter((l, i) => isStamped(l, theme.startIndex + i)).length;
+  const lessonsDone = frontierIndex - catchUp.size;
   const defaultSelected =
     frontierIndex >= theme.startIndex && frontierIndex < themeEnd
       ? allLessons[frontierIndex]!
@@ -254,16 +260,17 @@ export function PassportSpread({
   const selected = theme.lessons.find((l) => l.id === selectedId) ?? defaultSelected;
   const selectedGlobalIdx = theme.startIndex + theme.lessons.indexOf(selected);
   const selectedLocalIdx = theme.lessons.indexOf(selected);
-  const isCompleted = selectedGlobalIdx < frontierIndex;
+  const isNew = catchUp.has(selected.id);
+  const isCompleted = isStamped(selected, selectedGlobalIdx);
   const isCurrent = selectedGlobalIdx === frontierIndex;
   const isLocked = selectedGlobalIdx > frontierIndex;
   const isCheckpoint = selected.tag === 'REVIEW';
   const checkpointCopy = isCheckpoint ? getCheckpointPopoverCopy(selected) : null;
   const [focusMain, focusSub] = selected.grammarFocus.split(' — ');
-  // Kind (Diálogo, Checkpoint…) is already shown above the title, so the copy
+  // Kind (Diálogo, Revisão…) is already shown above the title, so the copy
   // here is just the lesson's own title and description.
   const selectedTitle = selected.uiTitle ?? focusMain;
-  const selectedSubtitle = selected.uiTitle ? selected.grammarFocus : focusSub || theme.name;
+  const selectedSubtitle = checkpointCopy ? checkpointCopy.subtitle : selected.uiTitle ? selected.grammarFocus : focusSub || theme.name;
   const topicStage = !isCheckpoint ? getTopicStage(selected, allLessons) : null;
   const selectedTag = (selected.tag ?? 'GRAM') as LessonTag;
   const selectedInk = STAMP_VARIANTS[stampVariantIndex(selectedTag)].color;
@@ -272,20 +279,29 @@ export function PassportSpread({
     ? 'Bloqueada'
     : isCheckpoint
       ? isCompleted
-        ? 'Refazer checkpoint'
+        ? 'Treinar de novo'
         : checkpointCopy!.startLabel
       : isCompleted
         ? 'Revisar lição'
         : 'Começar lição';
 
-  const statusLabel = isCompleted ? 'Carimbada' : isCurrent ? 'Próxima parada' : 'Bloqueada';
-  const statusColor = isCompleted ? selectedInk : isCurrent ? 'var(--color-gold-dark)' : 'var(--pp-ink-faint)';
+  const statusLabel = isCompleted ? 'Carimbada' : isNew ? 'Nova e opcional' : isCurrent ? 'Próxima parada' : 'Bloqueada';
+  const statusColor = isCompleted || isNew ? selectedInk : isCurrent ? 'var(--color-gold-dark)' : 'var(--pp-ink-faint)';
 
   function startSelected() {
     if (isLocked) return;
     router.push(isCurrent ? '/lesson' : `/lesson?id=${selected.id}`);
   }
 
+
+  /** Opens the first theme that still has a new optional lesson, with it selected. */
+  function goToNextNewLesson() {
+    const target = themes.findIndex((t) => t.lessons.some((l) => catchUp.has(l.id)));
+    const lesson = themes[target]?.lessons.find((l) => catchUp.has(l.id));
+    if (!lesson) return;
+    goTo(target);
+    setSelectedId(lesson.id);
+  }
 
   function selectLesson(lesson: LessonDefinition) {
     setSelectedId(lesson.id);
@@ -295,9 +311,9 @@ export function PassportSpread({
 
   const levelLabel = theme.levels.join('/');
   const viewLevel = theme.levels[theme.levels.length - 1]!;
-  const completionPct = allLessons.length > 0 ? Math.round((frontierIndex / allLessons.length) * 100) : 0;
+  const completionPct = allLessons.length > 0 ? Math.round((lessonsDone / allLessons.length) * 100) : 0;
   const mrz1 = `P<${cover.code}VERBALIZE<<${mrzText(firstName || 'VIAJANTE')}`;
-  const mrz2 = `T${pad2(theme.number)}<${userLevel}<${pad2(stampsDone)}<${String(frontierIndex).padStart(3, '0')}<${language.toUpperCase()}`;
+  const mrz2 = `T${pad2(theme.number)}<${userLevel}<${pad2(stampsDone)}<${String(lessonsDone).padStart(3, '0')}<${language.toUpperCase()}`;
   const flipClass = flipDir === 'next' ? 'pp-flip-next' : flipDir === 'prev' ? 'pp-flip-prev' : 'pp-open';
   const coverVars = {
     '--pp-cover': cover.cover,
@@ -487,14 +503,19 @@ export function PassportSpread({
                 role="progressbar"
                 aria-valuemin={0}
                 aria-valuemax={allLessons.length}
-                aria-valuenow={frontierIndex}
+                aria-valuenow={lessonsDone}
                 aria-label="Lições concluídas"
               >
                 <span className="animate-fill" style={{ width: `${completionPct}%`, animationDelay: '300ms' }} />
               </div>
               <p className="pp-progress-text">
-                <strong>{frontierIndex}</strong> de {allLessons.length} lições concluídas
+                <strong>{lessonsDone}</strong> de {allLessons.length} lições concluídas
               </p>
+              {catchUp.size > 0 && (
+                <button type="button" className="pp-link mt-1 text-left" onClick={goToNextNewLesson}>
+                  {catchUp.size === 1 ? 'Ver 1 lição nova para você' : `Ver ${catchUp.size} lições novas para você`}
+                </button>
+              )}
             </div>
           </section>
 
@@ -611,7 +632,7 @@ export function PassportSpread({
               {theme.lessons.map((lesson, i) => (
                 <span
                   key={lesson.id}
-                  className={i < stampsDone ? 'is-done' : i === stampsDone && theme.startIndex + i === frontierIndex ? 'is-current' : ''}
+                  className={isStamped(lesson, theme.startIndex + i) ? 'is-done' : theme.startIndex + i === frontierIndex ? 'is-current' : ''}
                 />
               ))}
             </div>
@@ -619,7 +640,8 @@ export function PassportSpread({
             <ol className="pp-grid" aria-label="Lições do tema">
               {theme.lessons.map((lesson, localIdx) => {
                 const globalIdx = theme.startIndex + localIdx;
-                const done = globalIdx < frontierIndex;
+                const done = isStamped(lesson, globalIdx);
+                const isNewLesson = catchUp.has(lesson.id);
                 const current = globalIdx === frontierIndex;
                 const locked = globalIdx > frontierIndex;
                 const tag = (lesson.tag ?? 'GRAM') as LessonTag;
@@ -633,7 +655,7 @@ export function PassportSpread({
                       type="button"
                       onClick={() => selectLesson(lesson)}
                       aria-pressed={isSelected}
-                      aria-label={`Lição ${localIdx + 1}: ${lesson.uiTitle ?? tagLabel}${locked ? ' (bloqueada)' : done ? ' (concluída)' : current ? ' (próxima)' : ''}`}
+                      aria-label={`Lição ${localIdx + 1}: ${lesson.uiTitle ?? tagLabel}${locked ? ' (bloqueada)' : done ? ' (concluída)' : isNewLesson ? ' (nova, opcional)' : current ? ' (próxima)' : ''}`}
                       className={`pp-slot group ${isSelected ? 'is-selected' : ''}`}
                     >
                       <span
@@ -644,7 +666,7 @@ export function PassportSpread({
                       >
                         <LessonStamp
                           tag={tag}
-                          status={done ? 'completed' : current ? 'current' : 'locked'}
+                          status={done ? 'completed' : isNewLesson ? 'new' : current ? 'current' : 'locked'}
                           size={80}
                           lessonNumber={localIdx + 1}
                           seed={lesson.id}
@@ -654,10 +676,10 @@ export function PassportSpread({
                         className="pp-slot-tag"
                         style={{ color: locked ? 'var(--pp-ink-faint)' : current ? 'var(--color-gold-dark)' : ink }}
                       >
-                        {tagLabel}
+                        {isNewLesson ? `Nova · ${tagLabel}` : tagLabel}
                       </span>
                       <span className="pp-slot-title">
-                        {lesson.tag === 'REVIEW' ? 'Checkpoint' : lesson.uiTitle ?? lesson.grammarFocus}
+                        {lesson.uiTitle ?? lesson.grammarFocus}
                       </span>
                     </button>
                   </li>

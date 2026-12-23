@@ -23,6 +23,9 @@ export interface UserDocument {
   // Per-language lesson progress: maps language → ID of the next lesson to study
   lessonProgress?: Partial<Record<SupportedLanguage, string>>;
 
+  /** Lessons added to the catalog behind the learner's current one: open, optional, not done yet. */
+  catchUpLessons?: string[];
+
   /** Bumped when the lesson catalog changes in a breaking way (see lessonIdMigration). */
   curriculumVersion?: number;
 
@@ -268,7 +271,6 @@ export type LessonStage =
   | 'review'
   | 'complete'
   | 'briefing'
-  | 'comprehension'
   | 'production'
   | 'debrief';
 
@@ -534,32 +536,33 @@ export interface LessonDefinition {
   arcSummary?: string;
 }
 
-export interface CheckpointComprehensionQuestion {
-  questionPt: string;
-  options: string[];
-  correctIndex: number;
-  explanationPt: string;
-  /** Grammar focus this item samples from the prior lesson window. */
-  topicFocus?: string;
+/** One point the review trains: a topic the learner got wrong, or one from the block. */
+export interface ReviewTopic {
+  /** Grammar focus as it was taught. */
+  grammarFocus: string;
+  /** Lesson that taught it; new mistakes on this topic are saved there. */
+  lessonId: string;
+  level: ProficiencyLevel;
+  /** The learner has an open mistake on this topic (`lesson_mistakes` doc id). */
+  mistakeId?: string;
+  /** Correct sentence that uses the topic, its translation and the rule in one line. */
+  example: string;
+  translationPt: string;
+  rulePt: string;
 }
 
-export interface CheckpointTopicResult {
-  topic: string;
-  skill: 'comprehension' | 'production';
+export interface ReviewChallengeResult {
+  /** Index in `CheckpointSessionResult.productionExercises`. */
+  exerciseIndex: number;
   correct: boolean;
 }
 
+/** REVIEW lesson: short challenges on the learner's own mistakes. */
 export interface CheckpointSessionResult {
-  briefing: string;
-  dialogueAudio: string;
-  comprehensionQuestions: CheckpointComprehensionQuestion[];
+  topics: ReviewTopic[];
   productionExercises: Exercise[];
-  /** Parallel to productionExercises — which window topic each item assesses. */
-  productionTopics?: string[];
-  /** Full prior window (retrieval cues). */
-  coveredTopics: string[];
-  /** Subset actually sampled in dialogue / items. */
-  assessedTopics?: string[];
+  /** Parallel to productionExercises: index in `topics` each challenge trains. */
+  exerciseTopics: number[];
 }
 
 // ─── Exercise Data Types ──────────────────────────────────────────────────────

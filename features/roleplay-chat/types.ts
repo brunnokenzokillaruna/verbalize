@@ -59,7 +59,7 @@ export interface RoleplayScenario {
   openingHint: string;
   /** Exactly one CEFR level per scenario. */
   level: ProficiencyLevel;
-  /** Presets only: the curriculum v5 theme (1–75) that teaches what the scene needs. */
+  /** Presets only: the theme that teaches what the scene needs, in v5 numbering (see getLearnerScenarios). */
   curriculumTheme?: number;
 }
 

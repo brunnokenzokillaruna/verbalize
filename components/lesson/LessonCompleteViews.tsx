@@ -75,16 +75,10 @@ export function LessonCompleteViews({ onExit }: LessonCompleteViewsProps) {
   }
 
   if (store.lesson?.tag === 'REVIEW' && store.checkpointSession) {
-    const compTotal = store.checkpointSession.comprehensionQuestions.length;
-    const prodTotal = store.checkpointSession.productionExercises.length;
-    const totalExercises = compTotal + prodTotal;
-    const correctExercises =
-      store.comprehensionCorrect + store.checkpointProductionCorrect;
-
     return (
       <LessonCompleteScreen
-        totalExercises={totalExercises}
-        correctExercises={correctExercises}
+        totalExercises={store.checkpointSession.productionExercises.length}
+        correctExercises={store.checkpointProductionCorrect}
         newVocabulary={store.hook?.newVocabulary ?? []}
         weeklyProduction={weeklyProduction}
         lessonTag={store.lesson.tag}

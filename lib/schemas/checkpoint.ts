@@ -1,29 +1,20 @@
 import { z } from 'zod';
 
-const comprehensionQuestionSchema = z.object({
-  questionPt: z.string().min(1),
-  options: z.array(z.string()).min(2).max(4),
-  correctIndex: z.number().int().min(0),
-  explanationPt: z.string().min(1),
-  topicFocus: z.string().min(1).optional(),
+const reviewTopicSchema = z.object({
+  topicIndex: z.number().int().min(0),
+  example: z.string().trim().min(1),
+  translationPt: z.string().trim().min(1),
+  rulePt: z.string().trim().min(1),
 });
 
+const reviewChallengeSchema = z.object({
+  topicIndex: z.number().int().min(0),
+  type: z.string(),
+  data: z.record(z.string(), z.unknown()),
+});
+
+/** What the model returns for a REVIEW session. */
 export const checkpointSessionSchema = z.object({
-  briefing: z.string().min(1),
-  dialogueAudio: z.string().min(10),
-  comprehensionQuestions: z.array(comprehensionQuestionSchema).min(2).max(4),
-  productionExercises: z
-    .array(
-      z.object({
-        type: z.string(),
-        data: z.record(z.string(), z.unknown()),
-        topicFocus: z.string().min(1).optional(),
-      }),
-    )
-    .min(2)
-    .max(4),
-  coveredTopics: z.array(z.string()).min(1),
-  assessedTopics: z.array(z.string()).min(1).optional(),
+  topics: z.array(reviewTopicSchema).min(1),
+  challenges: z.array(reviewChallengeSchema).min(2),
 });
-
-export type CheckpointSessionPayload = z.infer<typeof checkpointSessionSchema>;

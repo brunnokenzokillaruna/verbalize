@@ -6,12 +6,14 @@ import { Check, Loader2, X } from 'lucide-react';
 import type { ProficiencyLevel, SupportedLanguage, UserDocument } from '@/types';
 import { getLessonsForLanguage } from '@/lib/curriculum';
 import { resolveFrontierLessonId } from '@/lib/curriculum/lessonProgress';
+import { getPendingCatchUp } from '@/lib/curriculum/passportThemes';
 import { PASSPORT_COVERS } from '@/components/dashboard/PassportSpread';
 import { useFocusTrap } from '@/hooks/useFocusTrap';
 
 interface LanguageSwitcherSheetProps {
   currentTargetLanguage: SupportedLanguage;
   lessonProgress: UserDocument['lessonProgress'];
+  catchUpLessons: UserDocument['catchUpLessons'];
   switchingLang: boolean;
   /** Language being opened while the switch is saved (shows the card's spinner). */
   pendingLanguage: SupportedLanguage | null;
@@ -31,6 +33,7 @@ const LANGUAGES: Array<{ lang: SupportedLanguage; countryCode: string; name: str
 export function LanguageSwitcherSheet({
   currentTargetLanguage,
   lessonProgress,
+  catchUpLessons,
   switchingLang,
   pendingLanguage,
   onSwitchLanguage,
@@ -59,10 +62,11 @@ export function LanguageSwitcherSheet({
         const frontierId = resolveFrontierLessonId(meta.lang, lessonProgress?.[meta.lang]);
         const index = Math.max(0, lessons.findIndex((l) => l.id === frontierId));
         const level = (lessons[index]?.level ?? 'A1') as ProficiencyLevel;
-        const pct = lessons.length ? Math.round((index / lessons.length) * 100) : 0;
-        return { ...meta, done: index, total: lessons.length, level, pct, started: index > 0 };
+        const done = index - getPendingCatchUp(lessons, index, catchUpLessons).size;
+        const pct = lessons.length ? Math.round((done / lessons.length) * 100) : 0;
+        return { ...meta, done, total: lessons.length, level, pct, started: index > 0 };
       }),
-    [lessonProgress],
+    [lessonProgress, catchUpLessons],
   );
 
   if (typeof document === 'undefined') return null;

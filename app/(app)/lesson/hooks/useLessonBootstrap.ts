@@ -11,6 +11,7 @@ import { generatePhoneticsTip } from '@/app/actions/generatePhoneticsTip';
 import { generateMissionBriefing } from '@/app/actions/generateMissionBriefing';
 import { generatePracticeExercises } from '@/app/actions/generatePracticeExercises';
 import { generateCheckpointSession } from '@/app/actions/generateCheckpointSession';
+import { toReviewMistakes } from '@/lib/curriculum/checkpointAssessment';
 import {
   isPregenSchemaCurrent,
   PRACTICE_EXERCISE_COUNT,
@@ -302,10 +303,12 @@ export function useLessonBootstrap({
               language: lesson.language,
               level: lesson.level,
               lessonId: lesson.id,
-              grammarFocus: lesson.grammarFocus,
               theme: lesson.theme,
-              uiTitle: lesson.uiTitle,
               knownVocabulary,
+              mistakes: user
+                ? toReviewMistakes(await getUserMistakes(user.uid, lesson.language).catch(() => []))
+                : [],
+              skippedLessonIds: profile?.catchUpLessons ?? [],
             });
             devLog(`[Timing] generateCheckpointSession: ${(performance.now() - tCp).toFixed(0)}ms`);
           }
@@ -839,7 +842,7 @@ export function useLessonBootstrap({
 
   // Pre-generate the NEXT lesson's full payload (hook + bridge + exercises)
   // Fire-and-forget pregen for the *next* lesson while the learner is busy in
-  // practice (normal lessons) or production (REVIEW checkpoints).
+  // practice (normal lessons) or production (REVIEW challenges).
   useEffect(() => {
     if (store.phase !== 'practice' && store.phase !== 'production') return;
     if (pregenFiredRef.current) return;
@@ -865,14 +868,25 @@ export function useLessonBootstrap({
     const knownVocabulary = [...new Set([...store.knownVocabulary, ...learnedThisLesson])];
 
     devLog(`[Timing] 🔮 Pregen próxima lição disparado (background): ${nextLessonId}`);
-    pregenerateNextLesson(
-      user.uid,
-      nextLesson,
-      profile.interests ?? [],
-      knownVocabulary,
-      store.masteredVocabulary,
-      { profession: profile.profession, goal: profile.languageGoals },
-    ).catch(console.error);
+    const language = nextLesson.language;
+    void (async () => {
+      const review =
+        nextLesson.tag === 'REVIEW'
+          ? {
+              mistakes: toReviewMistakes(await getUserMistakes(user.uid, language).catch(() => [])),
+              skippedLessonIds: profile.catchUpLessons ?? [],
+            }
+          : undefined;
+      await pregenerateNextLesson(
+        user.uid,
+        nextLesson,
+        profile.interests ?? [],
+        knownVocabulary,
+        store.masteredVocabulary,
+        { profession: profile.profession, goal: profile.languageGoals },
+        review,
+      );
+    })().catch(console.error);
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [store.phase]);
 

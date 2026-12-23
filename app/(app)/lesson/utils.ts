@@ -75,7 +75,6 @@ export function phaseToStage(phase: string): LessonStage {
     case 'practice':   return 'practice';
     case 'review':     return 'review';
     case 'briefing':   return 'briefing';
-    case 'comprehension': return 'comprehension';
     case 'production': return 'production';
     case 'debrief':    return 'debrief';
     case 'complete':   return 'review';

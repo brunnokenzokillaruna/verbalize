@@ -8,6 +8,7 @@ import {
 } from '@/services/firestore';
 import { useLessonStore } from '@/store/lessonStore';
 import { buildMistakeContext } from '@/app/(app)/lesson/utils';
+import { isSpeakingExerciseType } from '@/lib/practiceExercises/speakingExercises';
 import { formatErrorCorrectionAnswer } from '@/utils/errorCorrection';
 import { getLocalElaborationHint } from '@/lib/elaborationHints';
 import {
@@ -210,9 +211,12 @@ export function useLessonExerciseHandlers(
       }
 
       if (phase === 'production') {
-        const topic =
-          store.checkpointSession?.productionTopics?.[store.checkpointProductionIndex];
-        store.recordCheckpointProduction(correct, topic);
+        // Skipping a speaking item moves on without counting as practice of its point.
+        const skipped =
+          useLessonStore.getState().speakingDisabled &&
+          !!exercise &&
+          isSpeakingExerciseType(exercise.type);
+        store.recordCheckpointProduction(correct, skipped);
         playAnswerFeedback(playSound, correct, meta, streak);
         return;
       }

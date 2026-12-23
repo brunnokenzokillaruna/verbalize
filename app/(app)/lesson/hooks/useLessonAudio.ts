@@ -45,7 +45,6 @@ export function useLessonAudio(
   phase: string,
   lesson: LessonDefinition | null,
   hook: HookResult | null | undefined,
-  dialogueOverride?: string | null,
 ) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [playingLineIdx, setPlayingLineIdx] = useState(-1);
@@ -220,7 +219,7 @@ export function useLessonAudio(
         lines,
         language,
         avoidVoices,
-        dialogueOverride ? undefined : hook?.dialogueLocale,
+        hook?.dialogueLocale,
       );
       if (googleResult.chunks.length === expectedLines) {
         audioMimeRef.current = 'audio/mpeg';
@@ -257,23 +256,20 @@ export function useLessonAudio(
   }
 
   function getDialogueLines(): string[] {
-    if (phase === 'comprehension' && dialogueOverride?.trim()) {
-      return dialogueOverride.split('\n').filter((l) => l.trim().length > 0);
-    }
     if (!hook) return [];
     return hook.dialogue.split('\n').filter((l) => l.trim().length > 0);
   }
 
   // Clear client cache and reset when dialogue source changes
-  const dialogueKey = dialogueOverride ?? hook?.dialogue ?? '';
+  const dialogueKey = hook?.dialogue ?? '';
   if (dialogueKey !== lastHookRef.current?.dialogue) {
-    if (dialogueOverride || hook) {
+    if (hook) {
       cachedAudioRef.current = null;
       fetchPromiseRef.current = null;
       audioMimeRef.current = 'audio/mpeg';
       monolithicAudioRef.current = false;
       setSpeakerVoices([]);
-      lastHookRef.current = hook ?? ({ dialogue: dialogueOverride ?? '' } as HookResult);
+      lastHookRef.current = hook;
       stopAudio();
     }
   }
@@ -300,7 +296,7 @@ export function useLessonAudio(
           return { chunks: [], alignments: [] };
         });
     }
-  }, [hook, lesson, phase, dialogueOverride]);
+  }, [hook, lesson, phase]);
 
   function handleAudioButton() {
     if (isPlaying) { stopAudio(); return; }

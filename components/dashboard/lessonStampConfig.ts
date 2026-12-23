@@ -1,6 +1,7 @@
 import type { LessonTag } from '@/types';
 
-export type StampStatus = 'completed' | 'current' | 'locked';
+/** `new`: added behind the learner's current lesson, open and not stamped yet. */
+export type StampStatus = 'completed' | 'current' | 'new' | 'locked';
 
 export type StampShape =
   | 'ticket'
@@ -28,7 +29,7 @@ export const STAMP_STYLES: Record<LessonTag, { label: string; abbr: string }> = 
   VERB: { label: 'Verbos', abbr: 'VERB' },
   EXPR: { label: 'Expressões', abbr: 'EXPR' },
   CULT: { label: 'Cultura', abbr: 'CULT' },
-  REVIEW: { label: 'Checkpoint', abbr: 'REVIEW' },
+  REVIEW: { label: 'Revisão', abbr: 'REVIEW' },
 };
 
 /**

@@ -151,23 +151,3 @@ export function isListenAndSelectConsistent(
   if (normalize(correct) === normalize(audioText)) return true;
   return tokenOverlapRatio(correct, audioText) >= 0.9;
 }
-
-export interface CheckpointComprehensionInput {
-  questionPt: string;
-  options: string[];
-  correctIndex: number;
-  explanationPt: string;
-  dialogueAudio: string;
-}
-
-export function isCheckpointComprehensionConsistent(
-  input: CheckpointComprehensionInput,
-): boolean {
-  const correctOption = input.options[input.correctIndex];
-  if (!correctOption) return false;
-  return isMcqAnswerConsistent({
-    correctOption,
-    explanation: input.explanationPt,
-    sourceText: input.dialogueAudio,
-  });
-}

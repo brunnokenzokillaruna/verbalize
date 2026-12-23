@@ -15,6 +15,7 @@ import { buildRoleplaySystemInstruction } from './features/roleplay-chat/prompts
 import { CUSTOM_SCENARIO_LIMITS, createCustomScenario } from './features/roleplay-chat/buildCustomScenario';
 import {
   ROLEPLAY_SCENARIOS,
+  getLearnerScenarios,
   getScenariosForLevel,
   scenarioThemeStatus,
   sortScenariosForLearner,
@@ -103,7 +104,7 @@ assert(!curriculumAppliesToLevel(ctx, 'C1'), 'context does not apply at another 
 assert(getLearnerCurriculumContext('fr', '../../etc') === null, 'malformed id → null');
 assert(getLearnerCurriculumContext('en', undefined) === null, 'missing id → null');
 
-// Presets: every preset has a theme inside its level band.
+// Presets: every preset has a theme (v5 numbering) inside its level band.
 const BANDS: Record<ProficiencyLevel, [number, number]> = {
   A1: [1, 20], A2: [21, 38], B1: [39, 52], B2: [53, 64], C1: [65, 70], C2: [71, 75],
 };
@@ -114,6 +115,21 @@ for (const s of ROLEPLAY_SCENARIOS) {
   }
 }
 console.log('OK: every preset maps to a theme of its own level');
+
+// Theme numbers shown to the learner point at a theme of the same level in the live catalog.
+for (const [language, lessons] of [['fr', FRENCH_LESSONS], ['en', ENGLISH_LESSONS]] as const) {
+  for (const level of Object.keys(BANDS) as ProficiencyLevel[]) {
+    for (const s of getLearnerScenarios(level, language)) {
+      const theme = lessons.find((l) => l.theme.startsWith(`Tema ${s.curriculumTheme}: `));
+      if (theme?.level !== level) assert(false, `${language} ${s.id} → theme ${s.curriculumTheme} is ${theme?.level}`);
+    }
+  }
+}
+const cafeV5 = 8;
+const cafeNow = (language: 'fr' | 'en') =>
+  getLearnerScenarios('A1', language).find((s) => s.id === 'a1-cafe')!.curriculumTheme;
+assert(cafeNow('en') === cafeV5, 'English keeps the v5 theme numbers');
+assert(cafeNow('fr') === 10, `French café moved to theme 10 (got ${cafeNow('fr')})`);
 
 const a1Sorted = sortScenariosForLearner(getScenariosForLevel('A1'), 8);
 assert(

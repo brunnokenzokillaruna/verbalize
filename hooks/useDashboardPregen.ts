@@ -6,7 +6,8 @@ import {
   isPregenSchemaCurrent,
 } from '@/lib/practiceExercises/constants';
 import { pregenerateNextLesson } from '@/app/actions/pregenerateNextLesson';
-import { getPregeneratedLesson, getUserVocabulary } from '@/services/firestore';
+import { toReviewMistakes } from '@/lib/curriculum/checkpointAssessment';
+import { getPregeneratedLesson, getUserMistakes, getUserVocabulary } from '@/services/firestore';
 import { canonicalVocabKey } from '@/lib/vocabCanonical';
 import type { LessonDefinition, UserDocument } from '@/types';
 import type { User } from 'firebase/auth';
@@ -92,6 +93,12 @@ export function useDashboardPregen(
             knownVocabulary,
             masteredVocabulary,
             { profession: profile.profession, goal: profile.languageGoals },
+            activeLesson.tag === 'REVIEW'
+              ? {
+                  mistakes: toReviewMistakes(await getUserMistakes(user.uid, language)),
+                  skippedLessonIds: profile.catchUpLessons ?? [],
+                }
+              : undefined,
           );
           if (ok) {
             devLog(`[Dashboard Pregen] ✅ Active lesson ${lessonId} pregeneration complete.`);
