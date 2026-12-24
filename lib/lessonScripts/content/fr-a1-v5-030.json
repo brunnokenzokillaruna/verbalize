@@ -1,0 +1,175 @@
+{
+  "lessonId": "fr-a1-v5-030",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "Você consegue descrever a sua casa?",
+  "goal": "Contar para um amigo como é o seu apartamento.",
+  "startLabel": "Atender o Lucas",
+  "newItems": [
+    {
+      "word": "allô ?",
+      "pt": "alô?",
+      "kind": "expression"
+    },
+    {
+      "word": "chez moi, il y a…",
+      "pt": "na minha casa tem…",
+      "kind": "chunk"
+    },
+    {
+      "word": "comment est… ?",
+      "pt": "como é…?",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "A casa ficou pronta!",
+      "subtitle": "Os móveis chegaram, e o Lucas ligou: quer saber de tudo! Esta é a sua casa.",
+      "image": "/images/lessons/apartamento.webp",
+      "board": [],
+      "objectives": [
+        {
+          "id": "comodos",
+          "label": "Dizer os cômodos"
+        },
+        {
+          "id": "moveis",
+          "label": "Dizer onde estão os móveis"
+        },
+        {
+          "id": "opiniao",
+          "label": "Contar como é a casa"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "chez moi, il y a…",
+          "pt": "na minha casa tem…"
+        },
+        {
+          "word": "un salon, une cuisine",
+          "pt": "uma sala, uma cozinha"
+        },
+        {
+          "word": "dans, sur",
+          "pt": "dentro de, em cima de"
+        },
+        {
+          "word": "grand, petit",
+          "pt": "grande, pequeno"
+        },
+        {
+          "word": "c'est très beau",
+          "pt": "é muito bonito"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "No telefone, com o Lucas",
+      "speaker": "lucas",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "comodos",
+          "cue": "Allô ! C'est Lucas ! Il y a quoi, chez toi ?",
+          "cuePt": "Alô! É o Lucas! O que tem na sua casa?",
+          "prompt": {
+            "task": "Cumprimente e diga três cômodos da sua casa.",
+            "models": [
+              "Salut, Lucas ! Il y a un salon, une cuisine et une chambre.",
+              "Bonjour ! Chez moi, il y a un salon, une cuisine et une salle de bains."
+            ],
+            "mustHave": [
+              "um cumprimento",
+              "três cômodos da casa"
+            ],
+            "help": "Salut ! Il y a…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "moveis",
+          "cue": "Très bien ! Et le canapé, il est où ?",
+          "cuePt": "Muito bem! E o sofá, onde está?",
+          "prompt": {
+            "task": "Diga que o sofá está na sala.",
+            "models": [
+              "Le canapé est dans le salon.",
+              "Il est dans le salon."
+            ],
+            "mustHave": [
+              "dans le salon"
+            ],
+            "help": "Il est…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "moveis",
+          "cue": "Et dans la cuisine, il y a quoi ?",
+          "cuePt": "E na cozinha, o que tem?",
+          "prompt": {
+            "task": "Diga duas coisas que tem na cozinha.",
+            "models": [
+              "Il y a une table et une chaise.",
+              "Dans la cuisine, il y a un frigo et une table."
+            ],
+            "mustHave": [
+              "duas coisas de cozinha, como un frigo, une table ou une chaise"
+            ],
+            "help": "Dans la cuisine…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "opiniao",
+          "cue": "Super ! Et ta chambre, comment est-elle ?",
+          "cuePt": "Ótimo! E o seu quarto, como ele é?",
+          "prompt": {
+            "task": "Diga que o quarto é pequeno, mas que é muito bonito.",
+            "models": [
+              "Elle est petite, mais c'est très beau !",
+              "La chambre est petite, mais c'est très beau.",
+              "Elle est petite, mais très belle."
+            ],
+            "mustHave": [
+              "petite (petit também vale)",
+              "très beau ou très belle"
+            ],
+            "help": "Elle est petite…"
+          }
+        }
+      ],
+      "done": "O Lucas já imagina a sua casa inteira! E avisou: vai aparecer para jantar."
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "Você descreveu a sua casa de ponta a ponta, tudo em francês!",
+      "tip": "Em anúncios na França, “2 pièces” é um quarto e uma sala. Cozinha e banheiro não entram na conta!"
+    }
+  ]
+}

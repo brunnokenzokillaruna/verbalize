@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**34 prontas, 444 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**45 prontas, 433 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 31, Tu as faim? (`fr-a1-v6-007`), Tema 6: Fome, sede e frio.
+**Próxima a criar:** lição 43, Fotos da família (`fr-a1-v5-031`), Tema 8: Família.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 33 | 121 | 14 |
+| A1 | 44 | 110 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -74,23 +74,23 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 31 | ⬜ Falta | DIAL | Tu as faim? | `fr-a1-v6-007` |
-| 32 | ⬜ Falta | VERB | J'ai faim, j'ai froid | `fr-a1-v6-008` |
-| 33 | ⬜ Falta | VOC | Objetos do dia a dia | `fr-a1-v6-009` |
-| 34 | ⬜ Falta | GRAM | Le ou la? | `fr-a1-v6-010` |
-| 35 | ⬜ Falta | PRON | Letras mudas | `fr-a1-v6-011` |
+| 31 | ✅ Pronta | DIAL | Tu as faim? | `fr-a1-v6-007` |
+| 32 | ✅ Pronta | VERB | J'ai faim, j'ai froid | `fr-a1-v6-008` |
+| 33 | ✅ Pronta | VOC | Objetos do dia a dia | `fr-a1-v6-009` |
+| 34 | ✅ Pronta | GRAM | Le ou la? | `fr-a1-v6-010` |
+| 35 | ✅ Pronta | PRON | Letras mudas | `fr-a1-v6-011` |
 | 36 | 🔁 Automática | REVIEW | Revisão dos temas 5 e 6 | `fr-a1-v6-012` |
 
 ## Tema 7: A casa por dentro (A1)
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 37 | ⬜ Falta | DIAL | Visitando o apartamento | `fr-a1-v5-025` |
-| 38 | ⬜ Falta | VOC | Cômodos e móveis | `fr-a1-v5-026` |
-| 39 | ⬜ Falta | GRAM | Dans, sur, sous | `fr-a1-v5-027` |
-| 40 | ⬜ Falta | GRAM | Les chambres | `fr-a1-v5-028` |
-| 41 | ⬜ Falta | PRON | A liaison | `fr-a1-v5-029` |
-| 42 | ⬜ Falta | MISS | Descrever sua casa | `fr-a1-v5-030` |
+| 37 | ✅ Pronta | DIAL | Visitando o apartamento | `fr-a1-v5-025` |
+| 38 | ✅ Pronta | VOC | Cômodos e móveis | `fr-a1-v5-026` |
+| 39 | ✅ Pronta | GRAM | Dans, sur, sous | `fr-a1-v5-027` |
+| 40 | ✅ Pronta | GRAM | Les chambres | `fr-a1-v5-028` |
+| 41 | ✅ Pronta | PRON | A liaison | `fr-a1-v5-029` |
+| 42 | ✅ Pronta | MISS | Descrever sua casa | `fr-a1-v5-030` |
 
 ## Tema 8: Família (A1)
 

@@ -1,0 +1,287 @@
+{
+  "lessonId": "fr-a1-v5-027",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Onde foi parar o gato?",
+  "goal": "Dizer onde estão as coisas: em cima, embaixo, dentro, na frente, atrás.",
+  "startLabel": "Procurar o Croissant",
+  "newItems": [
+    {
+      "word": "dans",
+      "pt": "dentro de, em",
+      "kind": "word"
+    },
+    {
+      "word": "sur",
+      "pt": "em cima de",
+      "kind": "word"
+    },
+    {
+      "word": "sous",
+      "pt": "embaixo de",
+      "kind": "word"
+    },
+    {
+      "word": "devant",
+      "pt": "na frente de",
+      "kind": "word"
+    },
+    {
+      "word": "derrière",
+      "pt": "atrás de",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Cadê o Croissant?",
+      "subtitle": "Dia de mudança, e o gato não para quieto! Toque nas frases.",
+      "sentences": [
+        {
+          "before": "Il est",
+          "mark": "sur",
+          "after": "la table.",
+          "pt": "Ele está em cima da mesa.",
+          "tone": "blue",
+          "base": "em cima"
+        },
+        {
+          "before": "Il est",
+          "mark": "sous",
+          "after": "le lit.",
+          "pt": "Ele está embaixo da cama.",
+          "tone": "pink",
+          "base": "embaixo"
+        },
+        {
+          "before": "Il est",
+          "mark": "dans",
+          "after": "mon sac !",
+          "pt": "Ele está dentro da minha bolsa!",
+          "tone": "yellow",
+          "base": "dentro"
+        },
+        {
+          "before": "Il est",
+          "mark": "derrière",
+          "after": "la porte.",
+          "pt": "Ele está atrás da porta.",
+          "tone": "grey",
+          "base": "atrás"
+        }
+      ],
+      "clue": "Compare com o português: que palavrinha de “em cima da mesa” sumiu em francês?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "La clé est ___ la table.",
+          "pt": "A chave está em cima da mesa.",
+          "options": [
+            "sur",
+            "sous",
+            "dans"
+          ],
+          "answer": "sur",
+          "hint": "O gato também já passou por aí, em cima da mesa!",
+          "base": "em cima",
+          "right": "Boa! Sur é em cima. E a mesa vem direto, sem “da”."
+        },
+        {
+          "id": "d2",
+          "sentence": "Le sac est ___ la chaise.",
+          "pt": "A bolsa está embaixo da cadeira.",
+          "options": [
+            "sur",
+            "sous",
+            "dans"
+          ],
+          "answer": "sous",
+          "hint": "Onde o gato estava quando sumiu perto da cama?",
+          "base": "embaixo",
+          "right": "Na mosca! Sous é embaixo, com o som de vous."
+        },
+        {
+          "id": "d3",
+          "sentence": "Le manteau est ___ l'armoire.",
+          "pt": "O casaco está dentro do guarda-roupa.",
+          "options": [
+            "derrière",
+            "sous",
+            "dans"
+          ],
+          "answer": "dans",
+          "hint": "Lembre do gato na bolsa da Camille.",
+          "base": "dentro",
+          "right": "Achou! Dans é dentro. O s do fim é mudo."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Cinco lugares",
+      "subtitle": "Com devant, o time está completo! Toque em cada linha.",
+      "rows": [
+        {
+          "from": "em cima",
+          "to": "sur",
+          "example": "sur la table",
+          "pt": "em cima da mesa",
+          "tone": "blue"
+        },
+        {
+          "from": "embaixo",
+          "to": "sous",
+          "example": "sous le lit",
+          "pt": "embaixo da cama",
+          "tone": "pink"
+        },
+        {
+          "from": "dentro",
+          "to": "dans",
+          "example": "dans le sac",
+          "pt": "dentro da bolsa",
+          "tone": "yellow"
+        },
+        {
+          "from": "na frente",
+          "to": "devant",
+          "example": "devant la porte",
+          "pt": "na frente da porta",
+          "tone": "grey"
+        },
+        {
+          "from": "atrás",
+          "to": "derrière",
+          "example": "derrière la porte",
+          "pt": "atrás da porta",
+          "tone": "grey"
+        }
+      ],
+      "note": "Nada de “de” depois delas: o objeto vem direto.",
+      "tip": "Dans também é o “em” dos cômodos: dans la cuisine, na cozinha."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O nosso “da” e o nosso “na” adoram se meter. Fuja deles!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “atrás da porta”.",
+          "options": [
+            "derrière la porte",
+            "derrière de la porte"
+          ],
+          "answer": 0,
+          "right": "Escapou! Em francês, é derrière e pronto.",
+          "hint": "O português tem uma palavrinha a mais. Lembre do bilhete da regra!"
+        },
+        {
+          "id": "a2",
+          "question": "“A chave está na mesa.” Ela está em cima, claro!",
+          "options": [
+            "La clé est dans la table.",
+            "La clé est sur la table."
+          ],
+          "answer": 1,
+          "right": "Isso! O nosso “na” engana: se está em cima, é sur.",
+          "hint": "Imagine as duas cenas. Em uma delas, a chave está dentro da madeira!"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “na cozinha”.",
+          "options": [
+            "dans la cuisine",
+            "sur la cuisine"
+          ],
+          "answer": 0,
+          "right": "Boa! Você está dentro dela, então é dans.",
+          "hint": "Você está em cima da cozinha ou dentro dela?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Ajude a Camille a achar tudo no meio das caixas!",
+      "words": [
+        "dans",
+        "sur",
+        "sous",
+        "devant",
+        "derrière"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Lucas procura a chave. Ela está em cima da mesa.",
+          "models": [
+            "La clé est sur la table.",
+            "Elle est sur la table."
+          ],
+          "mustHave": [
+            "sur la table"
+          ],
+          "help": "La clé est…"
+        },
+        {
+          "id": "c2",
+          "task": "Camille procura o gato. Ele está embaixo da cama!",
+          "models": [
+            "Le chat est sous le lit !",
+            "Il est sous le lit !",
+            "Croissant est sous le lit !"
+          ],
+          "mustHave": [
+            "sous le lit"
+          ],
+          "help": "Le chat est…"
+        },
+        {
+          "id": "c3",
+          "task": "Ligue para o Lucas e diga que você está na frente da porta.",
+          "models": [
+            "Je suis devant la porte.",
+            "Lucas, je suis devant la porte !"
+          ],
+          "mustHave": [
+            "je suis",
+            "devant la porte"
+          ],
+          "help": "Je suis…"
+        }
+      ],
+      "done": "Chave, gato e Lucas encontrados! Agora nada mais se perde."
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "lessonId": "fr-a1-v6-010",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Le ou la? O fim da palavra conta!",
+  "goal": "Descobrir se a palavra é le ou la olhando como ela termina.",
+  "startLabel": "Ajudar o Lucas com os bilhetes",
+  "newItems": [
+    {
+      "word": "le voyage",
+      "pt": "a viagem",
+      "kind": "word"
+    },
+    {
+      "word": "un message",
+      "pt": "uma mensagem",
+      "kind": "word"
+    },
+    {
+      "word": "un document",
+      "pt": "um documento",
+      "kind": "word"
+    },
+    {
+      "word": "une question",
+      "pt": "uma pergunta",
+      "kind": "word"
+    },
+    {
+      "word": "la solution",
+      "pt": "a solução",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "O que o fim conta?",
+      "subtitle": "Lucas tenta entender o aquecimento da casa. Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Où est",
+          "mark": "le",
+          "after": "chauffage ?",
+          "pt": "Onde está o aquecimento?",
+          "tone": "blue",
+          "base": "…age"
+        },
+        {
+          "before": "Voilà",
+          "mark": "le",
+          "after": "document.",
+          "pt": "Aqui está o documento.",
+          "tone": "blue",
+          "base": "…ment"
+        },
+        {
+          "before": "Voici",
+          "mark": "la",
+          "after": "solution !",
+          "pt": "Aqui está a solução!",
+          "tone": "pink",
+          "base": "…tion"
+        },
+        {
+          "before": "C'est",
+          "mark": "la",
+          "after": "liberté !",
+          "pt": "É a liberdade!",
+          "tone": "pink",
+          "base": "…té"
+        }
+      ],
+      "clue": "Olhe o pedacinho na etiqueta e a cor. O que combina com o quê?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Voilà ___ garage.",
+          "pt": "Aqui está a garagem.",
+          "options": [
+            "le",
+            "la"
+          ],
+          "answer": "le",
+          "hint": "Esqueça o português por um segundo! O fim é o mesmo de chauffage.",
+          "base": "garage",
+          "right": "Boa! Garagem é “a” para a gente, mas -age pede le."
+        },
+        {
+          "id": "d2",
+          "sentence": "Où est ___ station ?",
+          "pt": "Onde fica a estação de metrô?",
+          "options": [
+            "le",
+            "la"
+          ],
+          "answer": "la",
+          "hint": "Compare o fim com a palavra solution.",
+          "base": "station",
+          "right": "Na mosca! Terminou em -tion, é la."
+        },
+        {
+          "id": "d3",
+          "sentence": "C'est ___ moment !",
+          "pt": "É o momento!",
+          "options": [
+            "le",
+            "la"
+          ],
+          "answer": "le",
+          "hint": "Lucas achou um papel que termina do mesmo jeito. Qual?",
+          "base": "moment",
+          "right": "Escapou bem! Com -ment, é le."
+        },
+        {
+          "id": "d4",
+          "sentence": "C'est ___ spécialité de Camille !",
+          "pt": "É a especialidade da Camille!",
+          "options": [
+            "le",
+            "la"
+          ],
+          "answer": "la",
+          "hint": "O fim é igual ao de liberté.",
+          "base": "spécialité",
+          "right": "Você descobriu tudo! Terminou em -té, é la."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "O fim entrega",
+      "subtitle": "Quatro finais que evitam muita dúvida! Toque em cada linha para ouvir.",
+      "rows": [
+        {
+          "from": "age",
+          "to": "le",
+          "example": "le voyage",
+          "pt": "a viagem",
+          "tone": "blue"
+        },
+        {
+          "from": "ment",
+          "to": "le",
+          "example": "le document",
+          "pt": "o documento",
+          "tone": "blue"
+        },
+        {
+          "from": "tion",
+          "to": "la",
+          "example": "la question",
+          "pt": "a pergunta",
+          "tone": "pink"
+        },
+        {
+          "from": "té",
+          "to": "la",
+          "example": "la spécialité",
+          "pt": "a especialidade",
+          "tone": "pink"
+        }
+      ],
+      "note": "Com un e une é igual: un message, une question.",
+      "tip": "Uma fujona: une image, uma imagem. Termina em -age e é feminina!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Em português, viagem e mensagem são “a”. E em francês?",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “a viagem”.",
+          "options": [
+            "La voyage",
+            "Le voyage"
+          ],
+          "answer": 1,
+          "right": "Escapou! A viagem vira “o” viagem: le voyage.",
+          "hint": "O português puxa para um lado, mas o final -age puxa para o outro!"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “uma mensagem”.",
+          "options": [
+            "Un message",
+            "Une message"
+          ],
+          "answer": 0,
+          "right": "Boa! Mensagem também muda de lado: un message.",
+          "hint": "Olhe só o fim da palavra. É o mesmo de chauffage e garage."
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “uma imagem”.",
+          "options": [
+            "Une image",
+            "Un image"
+          ],
+          "answer": 0,
+          "right": "Que memória! Une image é a fujona do grupo.",
+          "hint": "Pegadinha! Eu contei sobre esta palavra na tela da regra. Ela era diferente…"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Mãos à obra: vamos resolver a casa do Lucas!",
+      "words": [
+        "chauffage",
+        "question",
+        "message",
+        "un",
+        "une",
+        "le"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "A casa está gelada. Pergunte onde está o aquecimento.",
+          "models": [
+            "Où est le chauffage ?",
+            "Où est le chauffage, s'il vous plaît ?",
+            "Pardon, où est le chauffage ?"
+          ],
+          "mustHave": [
+            "où est le chauffage"
+          ],
+          "help": "Où est…"
+        },
+        {
+          "id": "c2",
+          "task": "Diga à Camille que você tem uma pergunta.",
+          "models": [
+            "J'ai une question.",
+            "Camille, j'ai une question."
+          ],
+          "mustHave": [
+            "j'ai une question"
+          ],
+          "help": "J'ai…"
+        },
+        {
+          "id": "c3",
+          "task": "Olhe o telefone! Diga que tem uma mensagem da Camille.",
+          "models": [
+            "Il y a un message de Camille.",
+            "J'ai un message de Camille.",
+            "C'est un message de Camille."
+          ],
+          "mustHave": [
+            "un message",
+            "de Camille"
+          ],
+          "help": "Il y a…"
+        }
+      ],
+      "done": "Você já adivinha o le e o la de um montão de palavras! E o Lucas achou a solução."
+    }
+  ]
+}
