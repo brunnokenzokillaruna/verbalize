@@ -1,0 +1,359 @@
+{
+  "lessonId": "fr-a1-v6-007",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como dizer que falta tudo em casa?",
+  "goal": "Dizer que você está com frio, fome e sede, e do que precisa.",
+  "startLabel": "Bater na porta do Lucas",
+  "newItems": [
+    {
+      "word": "chez moi, chez toi",
+      "pt": "na minha casa, na sua casa",
+      "kind": "chunk"
+    },
+    {
+      "word": "j'ai froid",
+      "pt": "estou com frio",
+      "kind": "chunk"
+    },
+    {
+      "word": "j'ai faim",
+      "pt": "estou com fome",
+      "kind": "chunk"
+    },
+    {
+      "word": "j'ai soif",
+      "pt": "estou com sede",
+      "kind": "chunk"
+    },
+    {
+      "word": "le chauffage",
+      "pt": "o aquecimento",
+      "kind": "word"
+    },
+    {
+      "word": "une couverture",
+      "pt": "um cobertor",
+      "kind": "word",
+      "image": "/images/lessons/obj-couverture.webp"
+    },
+    {
+      "word": "le frigo",
+      "pt": "a geladeira",
+      "kind": "word",
+      "image": "/images/lessons/obj-frigo.webp"
+    },
+    {
+      "word": "vide",
+      "pt": "vazio, vazia",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "camille",
+      "text": "Bonsoir, Lucas ! Ça va, chez toi ?",
+      "pt": "Boa noite, Lucas! Tudo bem na sua casa?"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Bonsoir, Camille ! Non, j'ai froid !",
+      "pt": "Boa noite, Camille! Não, estou com frio!"
+    },
+    {
+      "id": "l3",
+      "who": "camille",
+      "text": "Tu as froid ? Et le chauffage ?",
+      "pt": "Está com frio? E o aquecimento?"
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Il n'y a pas de chauffage.",
+      "pt": "Não tem aquecimento."
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Tu as une couverture ?",
+      "pt": "Você tem um cobertor?"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "Oui ! Et j'ai une guitare. C'est pour le froid !",
+      "pt": "Tenho! E tenho um violão. É para o frio!"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Lucas, le frigo est vide !",
+      "pt": "Lucas, a geladeira está vazia!",
+      "sceneBreak": "Na frente da geladeira"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Oui… J'ai faim et j'ai soif.",
+      "pt": "É… Estou com fome e com sede."
+    },
+    {
+      "id": "l9",
+      "who": "camille",
+      "text": "L'eau est là. Et moi, j'ai une idée !",
+      "pt": "A água está ali. E eu tenho uma ideia!"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Une idée ?",
+      "pt": "Uma ideia?"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Une pizza pour toi et moi ?",
+      "pt": "Uma pizza para você e para mim?"
+    },
+    {
+      "id": "l12",
+      "who": "lucas",
+      "text": "Non, deux pizzas ! J'ai très faim !",
+      "pt": "Não, duas pizzas! Estou com muita fome!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Primeira noite do Lucas na casa nova, e a Camille veio ver. Só escute!",
+      "image": "/images/lessons/musica-tema-06.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "couverture",
+        "clé",
+        "faim",
+        "frigo",
+        "métro",
+        "froid"
+      ],
+      "answers": [
+        "couverture",
+        "faim",
+        "frigo",
+        "froid"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/musica-tema-06.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Por que a casa está gelada?",
+          "options": [
+            "A janela não fecha",
+            "Não tem aquecimento",
+            "A porta ficou aberta"
+          ],
+          "answer": 1,
+          "right": "Que ouvido! Chauffage é o aquecimento. Coitado do Lucas!",
+          "hint": "Ouça a pergunta da Camille logo no começo. O Lucas responde com il n'y a pas."
+        },
+        {
+          "id": "q2",
+          "question": "O que a Camille descobre na cozinha?",
+          "options": [
+            "A geladeira está vazia",
+            "O fogão é novo",
+            "A pizza chegou"
+          ],
+          "answer": 0,
+          "right": "Na mosca! Le frigo est vide: nem um queijinho!",
+          "hint": "Ela diz le frigo est… E logo depois o Lucas conta como está a barriga dele."
+        },
+        {
+          "id": "q3",
+          "question": "Qual é o plano no fim?",
+          "options": [
+            "Ir para o hotel",
+            "Dormir cedo",
+            "Pedir pizza"
+          ],
+          "answer": 2,
+          "right": "Boa! E uma só não basta: ele quer duas!",
+          "hint": "A ideia da Camille tem um nome igualzinho em português. Ouça o final!"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "chez toi",
+          "pt": "“Na sua casa”. Na minha casa é chez moi."
+        },
+        {
+          "line": "l2",
+          "phrase": "j'ai froid",
+          "pt": "“Estou com frio”. Em francês a gente “tem” frio."
+        },
+        {
+          "line": "l3",
+          "phrase": "le chauffage",
+          "pt": "“O aquecimento”. Soa “chofáj”."
+        },
+        {
+          "line": "l5",
+          "phrase": "une couverture",
+          "pt": "“Um cobertor”. Em francês, é feminino."
+        },
+        {
+          "line": "l6",
+          "phrase": "C'est pour le froid",
+          "pt": "“É para o frio”. Você já viu c'est pour no hotel."
+        },
+        {
+          "line": "l7",
+          "phrase": "le frigo est vide",
+          "pt": "“A geladeira está vazia”. O e do fim de vide é mudo."
+        },
+        {
+          "line": "l8",
+          "phrase": "J'ai faim et j'ai soif",
+          "pt": "“Estou com fome e com sede”. O f de soif soa: “suáf”."
+        },
+        {
+          "line": "l12",
+          "phrase": "J'ai très faim",
+          "pt": "“Estou com muita fome”. Aqui, “muita” é très."
+        }
+      ],
+      "tip": "Eu tenho frio, eu tenho fome, eu tenho sede: com j'ai, você conta tudo o que sente!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Agora a casa vazia é a sua! Camille ligou para saber como vai a primeira noite.",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "camille",
+          "cue": "Bonsoir ! Ça va, chez toi ?",
+          "cuePt": "Boa noite! Tudo bem na sua casa?",
+          "task": "Cumprimente a Camille e diga que você está com frio.",
+          "model": "Bonsoir ! Non, j'ai froid !",
+          "alsoOk": [
+            "Bonsoir, Camille ! J'ai froid.",
+            "Bonsoir ! J'ai très froid !",
+            "Salut, Camille ! Non, j'ai froid."
+          ],
+          "mustHave": [
+            "um cumprimento",
+            "j'ai froid"
+          ],
+          "help": "Bonsoir ! J'ai…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "Froid ? Et le chauffage ?",
+          "cuePt": "Frio? E o aquecimento?",
+          "task": "Diga que não tem aquecimento.",
+          "model": "Il n'y a pas de chauffage.",
+          "alsoOk": [
+            "Il n'y a pas de chauffage ici.",
+            "Je n'ai pas de chauffage.",
+            "Il n'y a pas de chauffage, chez moi."
+          ],
+          "mustHave": [
+            "il n'y a pas ou je n'ai pas",
+            "de chauffage"
+          ],
+          "help": "Il n'y a…"
+        },
+        {
+          "id": "t3",
+          "speaker": "camille",
+          "cue": "Oh non ! Tu as une couverture ?",
+          "cuePt": "Ah, não! Você tem um cobertor?",
+          "task": "Diga que sim, mas que você está com fome.",
+          "model": "Oui, mais j'ai faim !",
+          "alsoOk": [
+            "Oui, j'ai une couverture, mais j'ai faim.",
+            "Oui, j'ai une couverture. Et j'ai faim !",
+            "Oui, mais j'ai très faim !"
+          ],
+          "mustHave": [
+            "oui",
+            "j'ai faim"
+          ],
+          "help": "Oui, mais…"
+        },
+        {
+          "id": "t4",
+          "speaker": "camille",
+          "cue": "Et dans le frigo ?",
+          "cuePt": "E na geladeira?",
+          "task": "Conte a triste verdade: a geladeira está vazia.",
+          "model": "Le frigo est vide !",
+          "alsoOk": [
+            "Il est vide !",
+            "Le frigo est vide.",
+            "Oh non, le frigo est vide !"
+          ],
+          "mustHave": [
+            "est vide"
+          ],
+          "help": "Le frigo…"
+        },
+        {
+          "id": "t5",
+          "speaker": "camille",
+          "cue": "Alors, une pizza pour toi ?",
+          "cuePt": "Então, uma pizza para você?",
+          "task": "Aceite, agradeça e diga que está com sede também.",
+          "model": "Oui, merci ! J'ai soif aussi.",
+          "alsoOk": [
+            "Oui, merci ! Et j'ai soif !",
+            "Oui, merci, Camille ! J'ai aussi soif."
+          ],
+          "mustHave": [
+            "oui",
+            "merci",
+            "j'ai soif"
+          ],
+          "help": "Oui, merci ! J'ai…"
+        }
+      ],
+      "done": "Frio, fome e sede, tudo dito em francês! E a pizza já está a caminho."
+    }
+  ]
+}

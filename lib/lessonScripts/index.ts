@@ -26,6 +26,17 @@ import numerosAte100 from './content/fr-a1-v6-003.json';
 import quiEstCe from './content/fr-a1-v6-004.json';
 import sonsNasais from './content/fr-a1-v6-005.json';
 import festa from './content/fr-a1-v6-006.json';
+import primeiraNoite from './content/fr-a1-v6-007.json';
+import jaiFaim from './content/fr-a1-v6-008.json';
+import objetos from './content/fr-a1-v6-009.json';
+import leOuLa from './content/fr-a1-v6-010.json';
+import letrasMudas from './content/fr-a1-v6-011.json';
+import apartamento from './content/fr-a1-v5-025.json';
+import comodos from './content/fr-a1-v5-026.json';
+import dansSurSous from './content/fr-a1-v5-027.json';
+import plural from './content/fr-a1-v5-028.json';
+import liaison from './content/fr-a1-v5-029.json';
+import minhaCasa from './content/fr-a1-v5-030.json';
 import cafe from './content/fr-a1-v5-043.json';
 import partitivos from './content/fr-a1-v5-044.json';
 import pedidos from './content/fr-a1-v5-046.json';
@@ -67,6 +78,17 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     quiEstCe,
     sonsNasais,
     festa,
+    primeiraNoite,
+    jaiFaim,
+    objetos,
+    leOuLa,
+    letrasMudas,
+    apartamento,
+    comodos,
+    dansSurSous,
+    plural,
+    liaison,
+    minhaCasa,
     cafe,
     partitivos,
     pedidos,

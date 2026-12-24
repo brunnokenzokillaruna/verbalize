@@ -1,6 +1,7 @@
 import type { NextConfig } from 'next';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { MEDIA_ORIGIN } from './lib/media';
 
 const projectRoot = path.dirname(fileURLToPath(import.meta.url));
 
@@ -35,9 +36,9 @@ const nextConfig: NextConfig = {
             value: [
               "default-src 'self'",
               "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://apis.google.com https://www.gstatic.com",
-              "connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://*.firebase.googleapis.com wss://*.firebaseio.com wss://*.googleapis.com wss://generativelanguage.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com",
+              `connect-src 'self' ${MEDIA_ORIGIN} https://*.googleapis.com https://*.firebaseio.com https://*.firebase.googleapis.com wss://*.firebaseio.com wss://*.googleapis.com wss://generativelanguage.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com`,
               "img-src 'self' data: blob: https:",
-              "media-src 'self' data: blob: https://*.public.blob.vercel-storage.com",
+              `media-src 'self' data: blob: ${MEDIA_ORIGIN} https://*.public.blob.vercel-storage.com`,
               "style-src 'self' 'unsafe-inline'",
               "font-src 'self' data:",
               "worker-src 'self' blob:",

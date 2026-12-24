@@ -1,0 +1,341 @@
+{
+  "lessonId": "fr-a1-v6-009",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "O que não pode faltar na bolsa?",
+  "goal": "Reconhecer 7 objetos do dia a dia e dizer o que você tem.",
+  "startLabel": "Procurar as coisas do Lucas",
+  "newItems": [
+    {
+      "word": "la clé",
+      "pt": "a chave",
+      "kind": "word",
+      "image": "/images/lessons/obj-cle.webp"
+    },
+    {
+      "word": "le téléphone",
+      "pt": "o telefone",
+      "kind": "word",
+      "image": "/images/lessons/obj-telephone.webp"
+    },
+    {
+      "word": "le chargeur",
+      "pt": "o carregador",
+      "kind": "word",
+      "image": "/images/lessons/obj-chargeur.webp"
+    },
+    {
+      "word": "le sac",
+      "pt": "a bolsa",
+      "kind": "word",
+      "image": "/images/lessons/obj-sac.webp"
+    },
+    {
+      "word": "le parapluie",
+      "pt": "o guarda-chuva",
+      "kind": "word",
+      "image": "/images/lessons/obj-parapluie.webp"
+    },
+    {
+      "word": "le manteau",
+      "pt": "o casaco",
+      "kind": "word",
+      "image": "/images/lessons/obj-manteau.webp"
+    },
+    {
+      "word": "la couverture",
+      "pt": "o cobertor",
+      "kind": "word",
+      "image": "/images/lessons/obj-couverture.webp"
+    },
+    {
+      "word": "mon chargeur, ma clé",
+      "pt": "o meu carregador, a minha chave",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/entrada-objetos.webp",
+    "alt": "Entrada de um apartamento: casaco no gancho, guarda-chuva, mesa com chave, telefone e carregador, bolsa no chão e um cobertor na cadeira.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "la clé",
+        "pt": "a chave",
+        "sentence": "Où est la clé de Lucas ?",
+        "sentencePt": "Onde está a chave do Lucas?",
+        "note": "Feminina, como em português. O é soa como em “você”.",
+        "image": "/images/lessons/obj-cle.webp",
+        "x": 36,
+        "y": 65,
+        "width": 11,
+        "height": 11,
+        "inBackground": true
+      },
+      {
+        "word": "le téléphone",
+        "pt": "o telefone",
+        "sentence": "Lucas a un téléphone.",
+        "sentencePt": "Lucas tem um telefone.",
+        "note": "O ph soa como f. Na conversa, muita gente diz só mon tel.",
+        "image": "/images/lessons/obj-telephone.webp",
+        "x": 50,
+        "y": 65,
+        "width": 13,
+        "height": 11,
+        "inBackground": true
+      },
+      {
+        "word": "le chargeur",
+        "pt": "o carregador",
+        "sentence": "Je n'ai pas mon chargeur !",
+        "sentencePt": "Estou sem o meu carregador!",
+        "note": "Soa “charjêr”. Quem nunca esqueceu um que atire a primeira pedra!",
+        "image": "/images/lessons/obj-chargeur.webp",
+        "x": 65.5,
+        "y": 65,
+        "width": 13,
+        "height": 12,
+        "inBackground": true
+      },
+      {
+        "word": "le sac",
+        "pt": "a bolsa",
+        "sentence": "C'est le sac de Lucas.",
+        "sentencePt": "É a bolsa do Lucas.",
+        "note": "Bolsa, sacola ou mochila: tudo pode ser sac. O c do fim soa.",
+        "image": "/images/lessons/obj-sac.webp",
+        "x": 64.5,
+        "y": 95,
+        "width": 18,
+        "height": 20,
+        "inBackground": true
+      },
+      {
+        "word": "le parapluie",
+        "pt": "o guarda-chuva",
+        "sentence": "Voilà mon parapluie !",
+        "sentencePt": "Aqui está o meu guarda-chuva!",
+        "note": "Pluie é chuva. É o que para a chuva!",
+        "image": "/images/lessons/obj-parapluie.webp",
+        "x": 23.8,
+        "y": 91,
+        "width": 10,
+        "height": 43,
+        "inBackground": true
+      },
+      {
+        "word": "le manteau",
+        "pt": "o casaco",
+        "sentence": "J'ai froid ! Où est mon manteau ?",
+        "sentencePt": "Estou com frio! Onde está o meu casaco?",
+        "note": "É o casaco grosso, de inverno. O eau do fim soa “ô”.",
+        "image": "/images/lessons/obj-manteau.webp",
+        "x": 12,
+        "y": 67,
+        "width": 14,
+        "height": 58,
+        "inBackground": true
+      },
+      {
+        "word": "la couverture",
+        "pt": "o cobertor",
+        "sentence": "La couverture est chaude.",
+        "sentencePt": "O cobertor é quente.",
+        "note": "Cobertor é masculino, mas la couverture é feminino!",
+        "image": "/images/lessons/obj-couverture.webp",
+        "x": 87,
+        "y": 82,
+        "width": 20,
+        "height": 22,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "há um manteau azul no gancho da parede",
+      "há um parapluie vermelho",
+      "há uma clé, um téléphone e um chargeur em cima da mesa",
+      "há um sac marrom no chão",
+      "há uma couverture xadrez na cadeira"
+    ],
+    "notInScene": [
+      "le frigo",
+      "la douche",
+      "le billet",
+      "le passeport"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "A entrada da casa do Lucas"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a imagem e a palavra",
+      "words": [
+        "la clé",
+        "le chargeur",
+        "le parapluie",
+        "le manteau",
+        "la couverture",
+        "le sac"
+      ],
+      "articles": {
+        "title": "Agora sem a imagem: le ou la?",
+        "options": [
+          "le",
+          "la"
+        ],
+        "items": [
+          {
+            "id": "a1",
+            "noun": "parapluie",
+            "answer": "le"
+          },
+          {
+            "id": "a2",
+            "noun": "couverture",
+            "answer": "la"
+          },
+          {
+            "id": "a3",
+            "noun": "chargeur",
+            "answer": "le"
+          },
+          {
+            "id": "a4",
+            "noun": "clé",
+            "answer": "la"
+          },
+          {
+            "id": "a5",
+            "noun": "manteau",
+            "answer": "le"
+          }
+        ]
+      }
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque no objeto",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Lucas, tu as ton chargeur ?",
+          "pt": "Lucas, você está com o seu carregador?",
+          "question": "O que a Camille quer saber se ele tem?",
+          "answer": "le chargeur"
+        },
+        {
+          "id": "e2",
+          "audio": "J'ai froid ! Où est la couverture ?",
+          "pt": "Estou com frio! Onde está o cobertor?",
+          "question": "O que ela procura para se esquentar?",
+          "answer": "la couverture"
+        },
+        {
+          "id": "e3",
+          "audio": "Et voilà le parapluie de Lucas.",
+          "pt": "E aqui está o guarda-chuva do Lucas.",
+          "question": "O que ela achou?",
+          "answer": "le parapluie"
+        },
+        {
+          "id": "e4",
+          "audio": "La clé est là, mais où est le sac ?",
+          "pt": "A chave está ali, mas onde está a bolsa?",
+          "question": "O que ainda falta achar?",
+          "answer": "le sac"
+        },
+        {
+          "id": "e5",
+          "audio": "Ce n'est pas mon téléphone. C'est mon manteau, là !",
+          "pt": "Esse não é o meu telefone. Meu é o casaco, ali!",
+          "question": "O que é da Camille?",
+          "answer": "le manteau"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Tudo pronto para sair?",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Mon téléphone est à plat ! Où est le ___ ?",
+          "pt": "Meu telefone está sem bateria! Onde está o carregador?",
+          "options": [
+            "chargeur",
+            "manteau",
+            "parapluie"
+          ],
+          "answer": "chargeur",
+          "hint": "Pense no que um telefone sem bateria pede!"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "J'ai froid ! Où est ___ manteau ?",
+          "pt": "Estou com frio! Onde está o casaco?",
+          "options": [
+            "la",
+            "le",
+            "l'"
+          ],
+          "answer": "le",
+          "hint": "Você separou esta palavra no jogo da memória!"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Je",
+            "n'ai pas",
+            "mon",
+            "parapluie."
+          ],
+          "pt": "Estou sem o meu guarda-chuva.",
+          "answer": "Je n'ai pas mon parapluie.",
+          "hint": "Quem fala vem primeiro. O “não” abraça o verbo, e o objeto fica no fim."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Você vai sair! Diga 3 coisas da cena que você tem.",
+          "model": [
+            "J'ai la clé, le sac et le parapluie."
+          ],
+          "mustHave": [
+            "j'ai",
+            "3 objetos da cena"
+          ],
+          "help": "J'ai la clé…"
+        }
+      ],
+      "done": "Chave, bolsa, guarda-chuva: pode sair! O Lucas não deixou nada para trás."
+    }
+  ]
+}

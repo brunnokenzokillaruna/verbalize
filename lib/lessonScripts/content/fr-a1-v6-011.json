@@ -1,0 +1,230 @@
+{
+  "lessonId": "fr-a1-v6-011",
+  "language": "fr",
+  "tag": "PRON",
+  "question": "Que letras o francês não fala?",
+  "goal": "Saber quais letras do fim ficam mudas e quando elas acordam.",
+  "startLabel": "Acordar as letras",
+  "newItems": [
+    {
+      "word": "petit, petite",
+      "pt": "pequeno, pequena",
+      "kind": "word"
+    },
+    {
+      "word": "grand, grande",
+      "pt": "grande",
+      "kind": "word"
+    },
+    {
+      "word": "froid, froide",
+      "pt": "frio, fria",
+      "kind": "word"
+    },
+    {
+      "word": "chaud, chaude",
+      "pt": "quente",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "contrast",
+      "label": "Diferença",
+      "cta": "Ver a boca",
+      "title": "Qual das duas você ouviu?",
+      "subtitle": "O Lucas está com sono, e algumas letras também! Ouça o fim de cada palavra.",
+      "items": [
+        {
+          "id": "o1",
+          "options": [
+            {
+              "word": "petit",
+              "pt": "pequeno"
+            },
+            {
+              "word": "petite",
+              "pt": "pequena"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o2",
+          "options": [
+            {
+              "word": "froid",
+              "pt": "frio"
+            },
+            {
+              "word": "froide",
+              "pt": "fria"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o3",
+          "options": [
+            {
+              "word": "chaud",
+              "pt": "quente (ele)"
+            },
+            {
+              "word": "chaude",
+              "pt": "quente (ela)"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o4",
+          "options": [
+            {
+              "word": "grand",
+              "pt": "grande (ele)"
+            },
+            {
+              "word": "grande",
+              "pt": "grande (ela)"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o5",
+          "options": [
+            {
+              "word": "gris",
+              "pt": "cinza (ele)"
+            },
+            {
+              "word": "grise",
+              "pt": "cinza (ela)"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o6",
+          "options": [
+            {
+              "word": "petit",
+              "pt": "pequeno"
+            },
+            {
+              "word": "petite",
+              "pt": "pequena"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "hint": "Preste atenção no finzinho: a palavra para na vogal ou termina com um t, d ou z?"
+    },
+    {
+      "type": "mouth",
+      "label": "Boca",
+      "cta": "Gravar a minha voz",
+      "title": "O e acorda a consoante",
+      "subtitle": "Em chaud, o d dorme. Em chaude, o e fica mudo, mas acorda o d!",
+      "sounds": [
+        {
+          "word": "chaud",
+          "pt": "quente (ele)",
+          "tongue": "back",
+          "caption": "Para na vogal"
+        },
+        {
+          "word": "chaude",
+          "pt": "quente (ela)",
+          "tongue": "front",
+          "caption": "A língua sobe"
+        }
+      ],
+      "trickTitle": "Truque para terminar no d",
+      "trick": [
+        "Diga “chô” e pare",
+        "Encoste a língua atrás dos dentes",
+        "Solte sem dizer “di”: chaude"
+      ],
+      "spellingsTitle": "Quem dorme e quem fala",
+      "spellingsSub": "No fim da palavra, é quase sempre assim.",
+      "spellings": [
+        {
+          "letters": "d t s x",
+          "sound": "mudas",
+          "words": [
+            "froid",
+            "petit",
+            "deux"
+          ]
+        },
+        {
+          "letters": "+ e",
+          "sound": "a consoante acorda",
+          "words": [
+            "froide",
+            "petite"
+          ]
+        },
+        {
+          "letters": "c f l r",
+          "sound": "costumam soar",
+          "words": [
+            "le sac",
+            "soif",
+            "bonjour"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "label": "Gravar",
+      "cta": "Ir para o trava-língua",
+      "title": "Grave e compare",
+      "subtitle": "Ouça a voz nativa, grave a sua e escute as duas.",
+      "items": [
+        {
+          "id": "g1",
+          "text": "Lucas a froi{d} et il est en retar{d}.",
+          "pt": "Lucas está com frio e está atrasado.",
+          "tip": "Os dois d estão dormindo. Não acorde nenhum!"
+        },
+        {
+          "id": "g2",
+          "text": "La chambre est peti{te} et froi{de}.",
+          "pt": "O quarto é pequeno e frio.",
+          "tip": "Agora o t e o d soam! Só o e do fim continua mudo."
+        },
+        {
+          "id": "g3",
+          "text": "J'ai soi{f} ! Où est mon sa{c} ?",
+          "pt": "Estou com sede! Onde está a minha bolsa?",
+          "tip": "F e c costumam soar no fim. Termine com o som bem curtinho."
+        }
+      ]
+    },
+    {
+      "type": "twister",
+      "label": "Trava-língua",
+      "cta": "Concluir a lição",
+      "title": "Gatos e letras que dormem",
+      "subtitle": "Vai enrolar, e a graça é essa! Comece devagar.",
+      "id": "tl",
+      "text": "Deu{x} peti{ts} cha{ts}, troi{s} gran{ds} li{ts} !",
+      "pt": "Dois gatos pequenos, três camas grandes!",
+      "tip": "Tudo o que está marcado é mudo!"
+    }
+  ]
+}

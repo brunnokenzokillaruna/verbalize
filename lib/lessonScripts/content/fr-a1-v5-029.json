@@ -1,0 +1,228 @@
+{
+  "lessonId": "fr-a1-v5-029",
+  "language": "fr",
+  "tag": "PRON",
+  "question": "Por que as palavras se dão as mãos?",
+  "goal": "Ligar uma palavra na outra: les amis, un appartement.",
+  "startLabel": "Juntar as palavras",
+  "newItems": [
+    {
+      "word": "ils ont",
+      "pt": "eles têm",
+      "kind": "chunk"
+    },
+    {
+      "word": "ils sont",
+      "pt": "eles são, eles estão",
+      "kind": "chunk"
+    },
+    {
+      "word": "un grand appartement",
+      "pt": "um apartamento grande",
+      "kind": "chunk"
+    },
+    {
+      "word": "deux heures",
+      "pt": "duas horas",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "contrast",
+      "label": "Diferença",
+      "cta": "Sentir na garganta",
+      "title": "Qual das duas você ouviu?",
+      "subtitle": "Agora uma letra muda acorda e gruda na palavra seguinte. Apure o ouvido!",
+      "items": [
+        {
+          "id": "o1",
+          "options": [
+            {
+              "word": "ils ont",
+              "pt": "eles têm"
+            },
+            {
+              "word": "ils sont",
+              "pt": "eles são"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o2",
+          "options": [
+            {
+              "word": "elle arrive",
+              "pt": "ela chega"
+            },
+            {
+              "word": "elles arrivent",
+              "pt": "elas chegam"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o3",
+          "options": [
+            {
+              "word": "deux heures",
+              "pt": "duas horas"
+            },
+            {
+              "word": "deux sœurs",
+              "pt": "duas irmãs"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o4",
+          "options": [
+            {
+              "word": "vous avez",
+              "pt": "vocês têm"
+            },
+            {
+              "word": "vous savez",
+              "pt": "vocês sabem"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o5",
+          "options": [
+            {
+              "word": "ils ont",
+              "pt": "eles têm"
+            },
+            {
+              "word": "ils sont",
+              "pt": "eles são"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o6",
+          "options": [
+            {
+              "word": "elle arrive",
+              "pt": "ela chega"
+            },
+            {
+              "word": "elles arrivent",
+              "pt": "elas chegam"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "hint": "Procure o som de z no meio: ils ont tem z, ils sont tem s. Em elle arrive, não tem nenhum!"
+    },
+    {
+      "type": "mouth",
+      "label": "Garganta",
+      "cta": "Gravar a minha voz",
+      "title": "Z vibra, S sopra",
+      "subtitle": "A boca é a mesma nas duas! Ponha a mão na garganta e sinta a diferença.",
+      "sounds": [
+        {
+          "word": "ils ont",
+          "pt": "eles têm",
+          "tongue": "front",
+          "caption": "Som de z: vibra"
+        },
+        {
+          "word": "ils sont",
+          "pt": "eles são",
+          "tongue": "front",
+          "caption": "Som de s: só ar"
+        }
+      ],
+      "trickTitle": "Truque para ligar as palavras",
+      "trick": [
+        "Diga les, sem o s",
+        "Diga “zami”, com z",
+        "Junte sem parar: les amis"
+      ],
+      "spellingsTitle": "Que som aparece?",
+      "spellingsSub": "Quando a próxima palavra começa com som de vogal, a letra acorda.",
+      "spellings": [
+        {
+          "letters": "-s, -x",
+          "sound": "som de z",
+          "words": [
+            "les amis",
+            "deux heures"
+          ]
+        },
+        {
+          "letters": "-n",
+          "sound": "som de n",
+          "words": [
+            "un ami",
+            "un appartement"
+          ]
+        },
+        {
+          "letters": "-d, -t",
+          "sound": "som de t",
+          "words": [
+            "un grand appartement",
+            "c'est un chat"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "label": "Gravar",
+      "cta": "Ir para o trava-língua",
+      "title": "Grave e compare",
+      "subtitle": "Ouça a voz nativa, grave a sua e escute as duas.",
+      "items": [
+        {
+          "id": "g1",
+          "text": "Le{s a}mis de Camille sont ici.",
+          "pt": "Os amigos da Camille estão aqui.",
+          "tip": "Um z liga as duas palavras: “lezamí”. Sem pausa no meio!"
+        },
+        {
+          "id": "g2",
+          "text": "J'ai u{n a}ppartement à Paris.",
+          "pt": "Eu tenho um apartamento em Paris.",
+          "tip": "O n de un acorda e gruda no a. Diga como se fosse uma palavra só."
+        },
+        {
+          "id": "g3",
+          "text": "Il{s o}nt u{n a}scenseur et deu{x a}rmoires.",
+          "pt": "Eles têm um elevador e dois guarda-roupas.",
+          "tip": "São três ligações: um z, um n e outro z. Vá sem pressa!"
+        }
+      ]
+    },
+    {
+      "type": "twister",
+      "label": "Trava-língua",
+      "cta": "Concluir a lição",
+      "title": "Todo mundo de mãos dadas",
+      "subtitle": "Vai enrolar, e a graça é essa! Comece devagar.",
+      "id": "tl",
+      "text": "Il{s o}nt u{n a}mi et troi{s a}nimaux !",
+      "pt": "Eles têm um amigo e três animais!",
+      "tip": "Três ligações: dois z e um n!"
+    }
+  ]
+}

@@ -270,7 +270,9 @@ async function main() {
     '[$1, $2]',
   );
   writeFileSync(episodePath, `${json}\n`);
-  console.log(`${episode.duration} s. Now run scripts/podcast-catalog.ts.`);
+  console.log(
+    `${episode.duration} s. Now run scripts/podcast-catalog.ts and scripts/upload-media.ts --write.`,
+  );
 }
 
 main().catch((error) => {

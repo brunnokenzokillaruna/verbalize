@@ -1,12 +1,13 @@
 import { recordedLinePath, type CharacterVoice } from '@/lib/characterVoices';
+import { mediaUrl } from '@/lib/media';
 
-/** The recording shipped with the app, as base64 MP3, or null when this line has none. */
+/** The recording made in advance, as base64 MP3, or null when this line has none. */
 export async function fetchRecordedLine(
   voice: CharacterVoice,
   text: string,
 ): Promise<string | null> {
   try {
-    const res = await fetch(recordedLinePath(voice, text));
+    const res = await fetch(mediaUrl(recordedLinePath(voice, text)));
     if (!res.ok || !res.headers.get('content-type')?.startsWith('audio/')) return null;
     const bytes = new Uint8Array(await res.arrayBuffer());
     let binary = '';

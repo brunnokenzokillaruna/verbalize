@@ -1,3 +1,7 @@
+# Recordings and videos live in Cloudflare R2 (scripts/upload-media.ts)
+/public/audio/
+/public/video/
+
 # Dependencies
 node_modules
 /.pnp
