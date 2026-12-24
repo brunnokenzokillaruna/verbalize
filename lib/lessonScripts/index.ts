@@ -20,6 +20,12 @@ import unUneDes from './content/fr-a1-v5-020.json';
 import numerosAte69 from './content/fr-a1-v5-021.json';
 import ilYA from './content/fr-a1-v5-022.json';
 import leLaLes from './content/fr-a1-v5-023.json';
+import vizinhos from './content/fr-a1-v6-001.json';
+import cestCeSont from './content/fr-a1-v6-002.json';
+import numerosAte100 from './content/fr-a1-v6-003.json';
+import quiEstCe from './content/fr-a1-v6-004.json';
+import sonsNasais from './content/fr-a1-v6-005.json';
+import festa from './content/fr-a1-v6-006.json';
 import cafe from './content/fr-a1-v5-043.json';
 import partitivos from './content/fr-a1-v5-044.json';
 import pedidos from './content/fr-a1-v5-046.json';
@@ -55,6 +61,12 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     numerosAte69,
     ilYA,
     leLaLes,
+    vizinhos,
+    cestCeSont,
+    numerosAte100,
+    quiEstCe,
+    sonsNasais,
+    festa,
     cafe,
     partitivos,
     pedidos,

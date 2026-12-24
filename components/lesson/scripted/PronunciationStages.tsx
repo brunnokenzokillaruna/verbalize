@@ -130,7 +130,7 @@ export function MouthStage({ script, stage, onNext }: StageProps<StageOf<'mouth'
           {stage.trickTitle}
         </StageTitle>
         <div className="mx-auto w-40 sm:w-52">
-          <MouthDrawing tongue="front" />
+          <MouthDrawing tongue="front" nasal={stage.nasal} />
         </div>
         <ol
           className="text-branco flex flex-col gap-3 rounded-3xl px-5 py-4"
@@ -168,7 +168,7 @@ export function MouthStage({ script, stage, onNext }: StageProps<StageOf<'mouth'
               } 14%, var(--color-surface))`,
             }}
           >
-            <MouthDrawing tongue={s.tongue} />
+            <MouthDrawing tongue={s.tongue} nasal={stage.nasal} />
             <span className="mt-1 flex items-center gap-2">
               <span lang={script.language} className="font-display text-[28px] font-bold">
                 {s.word}

@@ -1,0 +1,388 @@
+{
+  "lessonId": "fr-a1-v6-003",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Como dizer o seu telefone em francês?",
+  "goal": "Contar de 70 a 100 e dizer um telefone de dois em dois números.",
+  "startLabel": "Ver os bilhetes do sorteio",
+  "newItems": [
+    {
+      "word": "soixante-dix",
+      "pt": "setenta",
+      "kind": "word",
+      "image": "/images/lessons/bilhete-70.webp"
+    },
+    {
+      "word": "soixante et onze",
+      "pt": "setenta e um",
+      "kind": "word",
+      "image": "/images/lessons/bilhete-71.webp"
+    },
+    {
+      "word": "soixante-douze",
+      "pt": "setenta e dois",
+      "kind": "word",
+      "image": "/images/lessons/bilhete-72.webp"
+    },
+    {
+      "word": "soixante-quinze",
+      "pt": "setenta e cinco",
+      "kind": "word",
+      "image": "/images/lessons/bilhete-75.webp"
+    },
+    {
+      "word": "soixante-seize",
+      "pt": "setenta e seis",
+      "kind": "word",
+      "image": "/images/lessons/bilhete-76.webp"
+    },
+    {
+      "word": "quatre-vingts",
+      "pt": "oitenta",
+      "kind": "word",
+      "image": "/images/lessons/bilhete-80.webp"
+    },
+    {
+      "word": "quatre-vingt-un",
+      "pt": "oitenta e um",
+      "kind": "word",
+      "image": "/images/lessons/bilhete-81.webp"
+    },
+    {
+      "word": "quatre-vingt-cinq",
+      "pt": "oitenta e cinco",
+      "kind": "word",
+      "image": "/images/lessons/bilhete-85.webp"
+    },
+    {
+      "word": "quatre-vingt-dix",
+      "pt": "noventa",
+      "kind": "word",
+      "image": "/images/lessons/bilhete-90.webp"
+    },
+    {
+      "word": "quatre-vingt-onze",
+      "pt": "noventa e um",
+      "kind": "word",
+      "image": "/images/lessons/bilhete-91.webp"
+    },
+    {
+      "word": "quatre-vingt-dix-neuf",
+      "pt": "noventa e nove",
+      "kind": "word",
+      "image": "/images/lessons/bilhete-99.webp"
+    },
+    {
+      "word": "cent",
+      "pt": "cem",
+      "kind": "word",
+      "image": "/images/lessons/bilhete-100.webp"
+    },
+    {
+      "word": "mon numéro, c'est le…",
+      "pt": "o meu número é…",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/mural-bilhetes.webp",
+    "alt": "Mural de cortiça da festa, com 12 bilhetes de sorteio numerados entre 70 e 100.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "soixante-dix",
+        "pt": "setenta",
+        "sentence": "Elle a soixante-dix ans.",
+        "sentencePt": "Ela tem setenta anos.",
+        "note": "Prepare a calculadora! É uma soma: 60 + 10.",
+        "image": "/images/lessons/bilhete-70.webp",
+        "x": 18.5,
+        "y": 33,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "soixante et onze",
+        "pt": "setenta e um",
+        "sentence": "C'est le numéro soixante et onze.",
+        "sentencePt": "É o número setenta e um.",
+        "note": "60 + 11. O et aparece de novo, como em soixante et un.",
+        "image": "/images/lessons/bilhete-71.webp",
+        "x": 39.5,
+        "y": 33,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "soixante-douze",
+        "pt": "setenta e dois",
+        "sentence": "Où est le billet soixante-douze ?",
+        "sentencePt": "Onde está o bilhete setenta e dois?",
+        "note": "60 + 12. É só seguir a conta: 73 é soixante-treize.",
+        "image": "/images/lessons/bilhete-72.webp",
+        "x": 60.5,
+        "y": 33,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "soixante-quinze",
+        "pt": "setenta e cinco",
+        "sentence": "Voilà le billet soixante-quinze.",
+        "sentencePt": "Aqui está o bilhete setenta e cinco.",
+        "note": "60 + 15. É o número de Paris: os CEPs da cidade começam com 75.",
+        "image": "/images/lessons/bilhete-75.webp",
+        "x": 81.5,
+        "y": 33,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "soixante-seize",
+        "pt": "setenta e seis",
+        "sentence": "Monsieur Martin a soixante-seize ans.",
+        "sentencePt": "O senhor Martin tem setenta e seis anos.",
+        "note": "60 + 16. Depois vêm 60 + 17, 60 + 18 e 60 + 19.",
+        "image": "/images/lessons/bilhete-76.webp",
+        "x": 18.5,
+        "y": 61.5,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "quatre-vingts",
+        "pt": "oitenta",
+        "sentence": "Il a quatre-vingts ans.",
+        "sentencePt": "Ele tem oitenta anos.",
+        "note": "Quatro vezes vinte! Antes de ans, o s do fim soa como z.",
+        "image": "/images/lessons/bilhete-80.webp",
+        "x": 39.5,
+        "y": 61.5,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "quatre-vingt-un",
+        "pt": "oitenta e um",
+        "sentence": "Voilà le billet quatre-vingt-un.",
+        "sentencePt": "Aqui está o bilhete oitenta e um.",
+        "note": "Surpresa: aqui não tem et! E o t de vingt é mudo.",
+        "image": "/images/lessons/bilhete-81.webp",
+        "x": 60.5,
+        "y": 61.5,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "quatre-vingt-cinq",
+        "pt": "oitenta e cinco",
+        "sentence": "Où est le billet quatre-vingt-cinq ?",
+        "sentencePt": "Onde está o bilhete oitenta e cinco?",
+        "note": "Com outro número depois, vingt perde o s.",
+        "image": "/images/lessons/bilhete-85.webp",
+        "x": 81.5,
+        "y": 61.5,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "quatre-vingt-dix",
+        "pt": "noventa",
+        "sentence": "Elle a quatre-vingt-dix ans.",
+        "sentencePt": "Ela tem noventa anos.",
+        "note": "Respire e some: 80 + 10. E a conta segue: 98 é quatre-vingt-dix-huit.",
+        "image": "/images/lessons/bilhete-90.webp",
+        "x": 18.5,
+        "y": 90,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "quatre-vingt-onze",
+        "pt": "noventa e um",
+        "sentence": "C'est le billet quatre-vingt-onze.",
+        "sentencePt": "É o bilhete noventa e um.",
+        "note": "80 + 11, sem et. Depois de 80, o et some de vez.",
+        "image": "/images/lessons/bilhete-91.webp",
+        "x": 39.5,
+        "y": 90,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "quatre-vingt-dix-neuf",
+        "pt": "noventa e nove",
+        "sentence": "C'est le numéro quatre-vingt-dix-neuf.",
+        "sentencePt": "É o número noventa e nove.",
+        "note": "80 + 19. Na Bélgica e na Suíça é mais fácil: nonante-neuf!",
+        "image": "/images/lessons/bilhete-99.webp",
+        "x": 60.5,
+        "y": 90,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "cent",
+        "pt": "cem",
+        "sentence": "Il y a cent billets !",
+        "sentencePt": "Tem cem bilhetes!",
+        "note": "Ufa, uma palavra só! Sai pelo nariz, e o t do fim é mudo.",
+        "image": "/images/lessons/bilhete-100.webp",
+        "x": 81.5,
+        "y": 90,
+        "width": 19,
+        "height": 24
+      }
+    ],
+    "facts": [
+      "há 12 bilhetes (billets) de sorteio presos num mural",
+      "cada bilhete tem um número",
+      "os números são 70, 71, 72, 75, 76, 80, 81, 85, 90, 91, 99 e 100"
+    ],
+    "notInScene": [
+      "la clé",
+      "le sac",
+      "le téléphone"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Tem sorteio na festa!"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "60 + 10, 4 × 20… junte os pares",
+      "words": [
+        "soixante-dix",
+        "soixante et onze",
+        "quatre-vingts",
+        "quatre-vingt-un",
+        "quatre-vingt-dix",
+        "quatre-vingt-onze"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque no bilhete",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Le billet soixante-dix, s'il vous plaît.",
+          "pt": "O bilhete setenta, por favor.",
+          "question": "Que bilhete Camille pede?",
+          "answer": "soixante-dix"
+        },
+        {
+          "id": "e2",
+          "audio": "Pardon ! Le billet soixante et onze !",
+          "pt": "Desculpe! O bilhete setenta e um!",
+          "question": "E agora, que bilhete é?",
+          "answer": "soixante et onze"
+        },
+        {
+          "id": "e3",
+          "audio": "Il y a quatre-vingts voisins à la fête !",
+          "pt": "Tem oitenta vizinhos na festa!",
+          "question": "Quantos vizinhos tem na festa?",
+          "answer": "quatre-vingts"
+        },
+        {
+          "id": "e4",
+          "audio": "Nadia a le billet quatre-vingt-onze.",
+          "pt": "A Nadia tem o bilhete noventa e um.",
+          "question": "Qual é o bilhete da Nadia?",
+          "answer": "quatre-vingt-onze"
+        },
+        {
+          "id": "e5",
+          "audio": "Mon numéro, c'est le zéro six, trente-neuf, quatre-vingt-dix-neuf…",
+          "pt": "O meu número é zero seis, trinta e nove, noventa e nove…",
+          "question": "Que número vem depois do 39?",
+          "answer": "quatre-vingt-dix-neuf"
+        },
+        {
+          "id": "e6",
+          "audio": "Quatre-vingt-cinq ! C'est le billet de Lucas !",
+          "pt": "Oitenta e cinco! É o bilhete do Lucas!",
+          "question": "Que bilhete ganhou o sorteio?",
+          "answer": "quatre-vingt-cinq"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Contar",
+      "cta": "Concluir a lição",
+      "title": "Conte com a Camille",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Quatre-vingts, ___.",
+          "pt": "Oitenta, oitenta e um.",
+          "options": [
+            "quatre-vingt et un",
+            "quatre-vingt-onze",
+            "quatre-vingt-un"
+          ],
+          "answer": "quatre-vingt-un",
+          "hint": "Lembra da surpresa do bilhete 81? Tinha uma palavrinha que não aparecia lá!"
+        },
+        {
+          "kind": "complete",
+          "id": "d3",
+          "sentence": "Trente-neuf, ___.",
+          "pt": "Trinta e nove, noventa e oito.",
+          "options": [
+            "quatre-vingt-dix-huit",
+            "quatre-vingt-huit",
+            "soixante-dix-huit"
+          ],
+          "answer": "quatre-vingt-dix-huit",
+          "hint": "É um pedaço de telefone! Refaça a conta do 98: 80 + 18."
+        },
+        {
+          "kind": "order",
+          "id": "d4",
+          "words": [
+            "Monsieur Martin",
+            "a",
+            "soixante-seize",
+            "ans."
+          ],
+          "pt": "O senhor Martin tem setenta e seis anos.",
+          "answer": "Monsieur Martin a soixante-seize ans.",
+          "hint": "Comece por ele! Depois vem “tem”, e a idade fica no fim, como em português."
+        },
+        {
+          "kind": "speak",
+          "id": "d5",
+          "task": "O seu telefone na França é 06 39 98 71 80. Diga o número para a Camille.",
+          "model": [
+            "C'est le zéro six, trente-neuf, quatre-vingt-dix-huit, soixante et onze, quatre-vingts."
+          ],
+          "mustHave": [
+            "os números 06, 39, 98, 71 e 80, nessa ordem, em palavras ou em algarismos"
+          ],
+          "help": "Mon numéro, c'est le zéro six…"
+        }
+      ],
+      "done": "Um telefone inteiro em francês! Já pode ligar para a Camille."
+    }
+  ]
+}

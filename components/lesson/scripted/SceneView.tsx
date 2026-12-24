@@ -24,6 +24,10 @@ interface SceneViewProps {
   language: string;
 }
 
+/** A long word next to the edge of the scene grows inwards, so it is never cut. */
+const labelSide = (x: number) =>
+  x < 25 ? 'left-0' : x > 75 ? 'right-0' : 'left-1/2 -translate-x-1/2';
+
 /** The painted scene: background, characters and the objects laid on top, each one tappable. */
 export function SceneView({
   scene,
@@ -97,7 +101,7 @@ export function SceneView({
             type="button"
             onClick={() => onPick(o)}
             aria-label={showLabel ? `${o.word}: ${o.pt}` : o.pt}
-            className={`absolute rounded-xl ${wrong === o.word ? 'animate-shake outline-error outline-4' : ''} ${FOCUS_RING}`}
+            className={`absolute rounded-xl ${showLabel ? 'z-10' : ''} ${wrong === o.word ? 'animate-shake outline-error outline-4' : ''} ${FOCUS_RING}`}
             style={box}
           >
             {picture}
@@ -123,7 +127,7 @@ export function SceneView({
             {showLabel && (
               <span
                 lang={language}
-                className="animate-pop text-branco absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-lg px-2 py-1 text-[14px] font-bold whitespace-nowrap shadow-md sm:text-[16px]"
+                className={`animate-pop text-branco pointer-events-none absolute top-1/2 -translate-y-1/2 rounded-lg px-2 py-1 text-[14px] font-bold whitespace-nowrap shadow-md sm:text-[16px] ${labelSide(o.x)}`}
                 style={{ backgroundColor: color }}
               >
                 {o.word}
