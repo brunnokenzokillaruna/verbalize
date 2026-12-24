@@ -49,6 +49,7 @@ button.pf-row { cursor: pointer; }
 /* One small booklet per language */
 .pf-cover { position: relative; display: grid; place-items: center; flex-shrink: 0; width: 42px; height: 55px; border-radius: 4px 8px 8px 4px; background: linear-gradient(150deg, var(--c), var(--cd)); box-shadow: inset 4px 0 4px -3px color-mix(in srgb, var(--color-shadow) 55%, transparent), inset 0 0 0 1px color-mix(in srgb, var(--color-ocre-400) 45%, transparent), 2px 2px 0 var(--pp-edge); }
 .pf-cover img { width: 23px; height: 23px; border-radius: 9999px; object-fit: cover; box-shadow: 0 0 0 1.5px var(--color-ocre-400); }
+.pf-tag.is-paused { background: var(--color-ocre-400); color: var(--color-tinta-900); }
 .pf-tag { padding: 1px 9px; border-radius: 9999px; background: var(--color-success-bg); color: var(--pp-ink); font-size: 13px; font-weight: 700; }
 
 /* Questions about the learner */

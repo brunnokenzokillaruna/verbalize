@@ -29,6 +29,9 @@ export interface UserDocument {
   /** Songs finished in the optional music stops (lib/songs), one seal each. */
   songsDone?: string[];
 
+  /** Podcast episodes finished in the optional stops (lib/podcasts), one seal each. */
+  podcastsDone?: string[];
+
   /** Bumped when the lesson catalog changes in a breaking way (see lessonIdMigration). */
   curriculumVersion?: number;
 

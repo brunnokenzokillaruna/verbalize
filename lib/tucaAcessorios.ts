@@ -1,6 +1,6 @@
 /** Acessórios do Tuca e o calendário das ocasiões em que ele os usa sozinho. */
 
-export type TucaAccessory = 'natal' | 'festa' | 'junina' | 'boina' | 'capelo' | 'bruxa';
+export type TucaAccessory = 'natal' | 'festa' | 'junina' | 'boina' | 'capelo' | 'bruxa' | 'obra';
 
 type Occasion = {
   accessory: TucaAccessory;

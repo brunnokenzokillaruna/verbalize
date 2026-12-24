@@ -55,6 +55,7 @@ type PassportSpreadProps = {
   /** Lessons added behind the current one: open, optional, not stamped yet. */
   catchUp: ReadonlySet<string>;
   songsDone?: readonly string[];
+  podcastsDone?: readonly string[];
   currentStreak: number;
   /** Lessons completed across all languages. */
   totalLessonsCompleted: number;
@@ -70,6 +71,7 @@ export function PassportSpread({
   frontierIndex,
   catchUp,
   songsDone,
+  podcastsDone,
   currentStreak,
   totalLessonsCompleted,
   onOpenSkipModal,
@@ -237,7 +239,7 @@ export function PassportSpread({
   const isStamped = (lesson: LessonDefinition, globalIdx: number) =>
     globalIdx < frontierIndex && !catchUp.has(lesson.id);
   const stampsDone = theme.lessons.filter((l, i) => isStamped(l, theme.startIndex + i)).length;
-  const stops = buildPassportStops(theme, frontierIndex >= themeEnd, songsDone);
+  const stops = buildPassportStops(theme, frontierIndex >= themeEnd, songsDone, podcastsDone);
   const stop = stops.find((s) => s.kind === selectedStop)!;
   const lessonsDone = frontierIndex - catchUp.size;
   const defaultSelected =

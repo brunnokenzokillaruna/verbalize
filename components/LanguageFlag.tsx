@@ -14,6 +14,7 @@ const SIZE_CLASS = {
   '2xl': 'h-8 w-auto rounded-[4px]',
 } as const;
 
+/** The flags live in public/flags, so they never depend on another site. */
 type FlagSize = keyof typeof SIZE_CLASS;
 
 type CountryFlagProps = {
@@ -32,9 +33,9 @@ export function CountryFlag({
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={`https://flagcdn.com/w40/${countryCode}.png`}
+      src={`/flags/${countryCode}.svg`}
       alt={alt}
-      className={`inline-block shrink-0 object-cover ${SIZE_CLASS[size]} ${className}`}
+      className={`inline-block shrink-0 object-cover ${SIZE_CLASS[size]} ${countryCode === 'us' ? 'object-left' : ''} ${className}`}
     />
   );
 }

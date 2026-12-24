@@ -11,7 +11,7 @@ import { NavIcon } from '@/components/ui/NavIcon';
 import { NAV_CSS, NAV_ITEMS, isNavItemActive, navCoverVars } from '@/components/ui/navConfig';
 
 // Hide on lesson page — focused experience, no nav distractions
-const HIDDEN_ON = ['/lesson', '/music'];
+const HIDDEN_ON = ['/lesson', '/music', '/podcast'];
 
 /** The profile opens from the learner's card at the bottom, not from the list. */
 const PROFILE_HREF = '/profile';

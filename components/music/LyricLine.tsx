@@ -8,7 +8,7 @@ export function LyricLine({
   time,
   hidden,
 }: {
-  line: SongLine;
+  line: Pick<SongLine, 'text' | 'times'>;
   language: string;
   /** Song time while this verse is being sung, or null. */
   time: number | null;

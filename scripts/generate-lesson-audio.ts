@@ -1,5 +1,6 @@
 /**
- * Records every line of the prepared lessons, and the key words of the French songs, once, in public/audio/lessons.
+ * Records every line of the prepared lessons, and the key words of the French songs and
+ * podcasts, once, in public/audio/lessons.
  * Lines that already have a file are skipped, so running it again costs nothing.
  *
  *   npx tsx scripts/generate-lesson-audio.ts            shows what is missing and its cost
@@ -11,6 +12,7 @@ import { basename, dirname, join } from 'node:path';
 import { getCharacterVoice, recordedLinePath, spokenText } from '../lib/characterVoices';
 import { ELEVENLABS_MODEL_ID, LEARNER_VOICE_SETTINGS } from '../lib/elevenLabsModel';
 import { getSeedLessonScript, listSeedLessonIds } from '../lib/lessonScripts';
+import { listPodcasts } from '../lib/podcasts';
 import { listSongs } from '../lib/songs';
 import { SONG_READER } from '../lib/songs/catalog';
 import { listSpokenLines } from '../lib/lessonScripts/spokenLines';
@@ -54,6 +56,9 @@ for (const id of listSeedLessonIds()) {
 }
 for (const song of listSongs().filter((s) => s.language === 'fr')) {
   for (const { word } of song.keywords) addLine(song.id, SONG_READER, word);
+}
+for (const podcast of listPodcasts().filter((p) => p.language === 'fr')) {
+  for (const { word } of podcast.words) addLine(podcast.id, SONG_READER, word);
 }
 
 const missing = [...recordings.values()].filter((r) => !existsSync(r.file));
