@@ -114,7 +114,7 @@ export function StatsRow({ profile, lang, theme, onShowLangSheet }: StatsRowProp
         <div className="flex items-center justify-between">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={`https://flagcdn.com/w40/${lang.countryCode}.png`}
+            src={`/flags/${lang.countryCode}.svg`}
             alt={lang.name}
             className="h-7 w-auto object-contain rounded-sm"
           />

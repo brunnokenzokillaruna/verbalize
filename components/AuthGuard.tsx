@@ -5,6 +5,8 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useAuthStore } from '@/store/authStore';
 import { PassportLoader } from '@/components/ui/PassportLoader';
+import { CoursePaused } from '@/components/notice/CoursePaused';
+import { isCoursePaused } from '@/lib/pausedCourses';
 import { saveLastLanguage } from '@/lib/lastLanguage';
 
 export function AuthGuard({ children }: { children: React.ReactNode }) {
@@ -41,6 +43,7 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
   }
 
   if (!user || !profile) return null;
+  if (isCoursePaused(profile.currentTargetLanguage)) return <CoursePaused />;
 
   return <>{children}</>;
 }

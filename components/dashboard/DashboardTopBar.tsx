@@ -39,7 +39,7 @@ export function DashboardTopBar({
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={`https://flagcdn.com/w40/${countryCode}.png`}
+          src={`/flags/${countryCode}.svg`}
           alt={langName}
           className="h-4 w-auto rounded-[2px] sm:h-5 sm:rounded-[3px]"
         />

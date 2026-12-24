@@ -10,6 +10,8 @@ import { INITIAL_LESSON_PROGRESS } from '@/lib/curriculum/lessonProgress';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { LanguageFlag } from '@/components/LanguageFlag';
+import { Tuca } from '@/components/mascot/Tuca';
+import { isCoursePaused } from '@/lib/pausedCourses';
 import type { SupportedLanguage } from '@/types';
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
@@ -111,6 +113,25 @@ function LanguageCard({
   selected: boolean;
   onClick: () => void;
 }) {
+  if (isCoursePaused(lang)) {
+    return (
+      <div
+        className="flex w-full items-center gap-4 rounded-2xl border border-dashed px-5 py-4"
+        style={{ backgroundColor: 'var(--color-surface)', borderColor: 'var(--color-border-strong)' }}
+      >
+        <div className="min-w-0 flex-1">
+          <h3 className="font-display text-lg font-bold" style={{ color: 'var(--color-text-primary)' }}>
+            {title} em obras
+          </h3>
+          <p className="mt-1 text-sm leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>
+            Estamos refazendo este curso. Por enquanto, venha de francês!
+          </p>
+        </div>
+        <Tuca variant="cabeca" accessory="obra" size={104} className="shrink-0" />
+      </div>
+    );
+  }
+
   return (
     <button
       type="button"
@@ -198,7 +219,7 @@ export default function OnboardingPage() {
   const [profession, setProfession] = useState('');
   const [goal, setGoal] = useState('');
   const [interests, setInterests] = useState<string[]>([]);
-  const [language, setLanguage] = useState<SupportedLanguage | ''>('');
+  const [language, setLanguage] = useState<SupportedLanguage | ''>(isCoursePaused('en') ? 'fr' : '');
 
   // Guard: redirect if not authenticated, or if the user already has a
   // profile (returning users must never redo onboarding and overwrite it).
