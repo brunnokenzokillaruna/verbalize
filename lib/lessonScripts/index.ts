@@ -15,6 +15,11 @@ import contracoesA from './content/fr-a1-v5-015.json';
 import transportes from './content/fr-a1-v5-016.json';
 import contracoesDe from './content/fr-a1-v5-017.json';
 import bilhete from './content/fr-a1-v5-018.json';
+import reserva from './content/fr-a1-v5-019.json';
+import unUneDes from './content/fr-a1-v5-020.json';
+import numerosAte69 from './content/fr-a1-v5-021.json';
+import ilYA from './content/fr-a1-v5-022.json';
+import leLaLes from './content/fr-a1-v5-023.json';
 import cafe from './content/fr-a1-v5-043.json';
 import partitivos from './content/fr-a1-v5-044.json';
 import pedidos from './content/fr-a1-v5-046.json';
@@ -45,6 +50,11 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     transportes,
     contracoesDe,
     bilhete,
+    reserva,
+    unUneDes,
+    numerosAte69,
+    ilYA,
+    leLaLes,
     cafe,
     partitivos,
     pedidos,

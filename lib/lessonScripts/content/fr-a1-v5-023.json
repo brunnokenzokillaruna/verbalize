@@ -1,0 +1,289 @@
+{
+  "lessonId": "fr-a1-v5-023",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Uma chave ou a chave?",
+  "goal": "Falar de uma coisa que todos já sabem qual é, com le, la, l' e les.",
+  "startLabel": "Subir para o quarto 35",
+  "newItems": [
+    {
+      "word": "la réception",
+      "pt": "a recepção",
+      "kind": "word"
+    },
+    {
+      "word": "l'eau",
+      "pt": "a água",
+      "kind": "word"
+    },
+    {
+      "word": "c'est la clé de Lucas",
+      "pt": "é a chave do Lucas",
+      "kind": "chunk"
+    },
+    {
+      "word": "où sont les… ?",
+      "pt": "onde estão os…? onde estão as…?",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "De quem é cada coisa?",
+      "subtitle": "Dia de mudança para o 35! Toque nas frases e me ajude a achar tudo.",
+      "sentences": [
+        {
+          "before": "C'est",
+          "mark": "le",
+          "after": "sac de Lucas.",
+          "pt": "É a mochila do Lucas.",
+          "tone": "blue",
+          "base": "un sac"
+        },
+        {
+          "before": "C'est",
+          "mark": "la",
+          "after": "clé de Lucas.",
+          "pt": "É a chave do Lucas.",
+          "tone": "pink",
+          "base": "une clé"
+        },
+        {
+          "before": "C'est",
+          "mark": "l'",
+          "after": "hôtel de Lucas.",
+          "pt": "É o hotel do Lucas.",
+          "tone": "grey",
+          "base": "un hôtel"
+        },
+        {
+          "before": "Où sont",
+          "mark": "les",
+          "after": "bagages de Lucas ?",
+          "pt": "Onde estão as malas do Lucas?",
+          "tone": "yellow",
+          "base": "des bagages"
+        }
+      ],
+      "clue": "Na etiqueta, é uma coisa qualquer. Na frase, já tem dono! O que mudou?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "C'est ___ billet de Camille.",
+          "pt": "É o bilhete da Camille.",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "answer": "le",
+          "hint": "Quase! É un billet. Olhe o que aconteceu com un sac.",
+          "base": "un billet",
+          "right": "Boa! Primeiro un billet, depois le billet: agora a gente sabe qual é."
+        },
+        {
+          "id": "d2",
+          "sentence": "Où est ___ réception ?",
+          "pt": "Onde fica a recepção?",
+          "options": [
+            "le",
+            "la",
+            "l'"
+          ],
+          "answer": "la",
+          "hint": "Olha a pista: é une réception. O que aconteceu com une clé?",
+          "base": "une réception",
+          "right": "Achamos! Une réception, la réception."
+        },
+        {
+          "id": "d3",
+          "sentence": "C'est ___ idée de Camille !",
+          "pt": "É a ideia da Camille!",
+          "options": [
+            "le",
+            "la",
+            "l'"
+          ],
+          "answer": "l'",
+          "hint": "Essa engana mesmo! Idée começa com vogal. Lembre do hotel.",
+          "base": "une idée",
+          "right": "Ótima ideia! Antes de vogal, le e la viram l'."
+        },
+        {
+          "id": "d4",
+          "sentence": "Voilà ___ serviettes de Lucas.",
+          "pt": "Aqui estão as toalhas do Lucas.",
+          "options": [
+            "la",
+            "les",
+            "des"
+          ],
+          "answer": "les",
+          "hint": "São várias, e a gente já sabe de quem são. Lembre das malas.",
+          "base": "des serviettes",
+          "right": "Você juntou todas as pistas! Des serviettes, les serviettes."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Uma qualquer ou aquela?",
+      "subtitle": "Já sabemos qual é? A palavrinha muda! Toque em cada linha para ouvir.",
+      "rows": [
+        {
+          "from": "un",
+          "to": "le",
+          "example": "le lit",
+          "pt": "a cama",
+          "tone": "blue"
+        },
+        {
+          "from": "une",
+          "to": "la",
+          "example": "la chambre",
+          "pt": "o quarto",
+          "tone": "pink"
+        },
+        {
+          "from": "un, une",
+          "to": "l'",
+          "example": "l'hôtel",
+          "pt": "o hotel",
+          "tone": "grey"
+        },
+        {
+          "from": "des",
+          "to": "les",
+          "example": "les serviettes",
+          "pt": "as toalhas",
+          "tone": "yellow"
+        }
+      ],
+      "note": "L' é para antes de vogal ou de h mudo: l'hôtel. Assim ninguém tropeça!",
+      "tip": "Le pede bico, les é o nosso “lê”. Treine no espelho, eu treino o meu!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Uma das frases não serve. Você já tem tudo para fugir dela!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “onde fica o chuveiro?”.",
+          "options": [
+            "Où est la douche ?",
+            "Où est le douche ?"
+          ],
+          "answer": 0,
+          "right": "Escapou! Para a gente é “o chuveiro”, mas em francês é la douche.",
+          "hint": "Quase! Volte ao quarto 15: o chuveiro era un ou une?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “aqui está a água”.",
+          "options": [
+            "Voilà la eau.",
+            "Voilà l'eau."
+          ],
+          "answer": 1,
+          "right": "Isso! La antes de vogal vira l'. Saúde!",
+          "hint": "Diga em voz alta: o som trava, né? Eau começa com vogal."
+        },
+        {
+          "id": "a3",
+          "question": "Você quer a chave do seu quarto, e não uma chave qualquer.",
+          "options": [
+            "Une clé, s'il vous plaît.",
+            "La clé, s'il vous plaît."
+          ],
+          "answer": 1,
+          "right": "Na mosca! Não é uma chave qualquer, é a do seu quarto: la clé.",
+          "hint": "As duas existem, mas só uma chave abre a sua porta. Na recepção, já sabem qual é!"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Última subida até o 35! Agora todo mundo já sabe de que coisa você fala.",
+      "words": [
+        "clé",
+        "chambre",
+        "bagages",
+        "lit",
+        "serviettes"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Você está na recepção. Peça a chave do quarto 35.",
+          "models": [
+            "La clé de la chambre trente-cinq, s'il vous plaît.",
+            "Bonjour ! La clé de la chambre trente-cinq, s'il vous plaît."
+          ],
+          "mustHave": [
+            "la clé",
+            "de la chambre trente-cinq"
+          ],
+          "help": "La clé de…"
+        },
+        {
+          "id": "c2",
+          "task": "As malas sumiram de novo! Pergunte onde elas estão.",
+          "models": [
+            "Où sont les bagages ?",
+            "Où sont les bagages, s'il vous plaît ?"
+          ],
+          "mustHave": [
+            "où sont les bagages"
+          ],
+          "help": "Où sont…"
+        },
+        {
+          "id": "c3",
+          "task": "Achou! Diga à Camille que você tem a chave e as malas.",
+          "models": [
+            "J'ai la clé et les bagages."
+          ],
+          "mustHave": [
+            "j'ai",
+            "la clé",
+            "les bagages"
+          ],
+          "help": "J'ai…"
+        }
+      ],
+      "done": "Quarto certo, chave na mão e malas achadas. Você cuidou de tudo em francês!"
+    }
+  ]
+}

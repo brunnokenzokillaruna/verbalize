@@ -1,0 +1,403 @@
+{
+  "lessonId": "fr-a1-v5-021",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Qual é a nova chave do Lucas?",
+  "goal": "Contar de 21 a 69 e pedir a chave de um quarto pelo número.",
+  "startLabel": "Olhar o quadro de chaves",
+  "newItems": [
+    {
+      "word": "vingt et un",
+      "pt": "vinte e um",
+      "kind": "word",
+      "image": "/images/lessons/cle-21.webp"
+    },
+    {
+      "word": "vingt-cinq",
+      "pt": "vinte e cinco",
+      "kind": "word",
+      "image": "/images/lessons/cle-25.webp"
+    },
+    {
+      "word": "trente",
+      "pt": "trinta",
+      "kind": "word",
+      "image": "/images/lessons/cle-30.webp"
+    },
+    {
+      "word": "trente et un",
+      "pt": "trinta e um",
+      "kind": "word",
+      "image": "/images/lessons/cle-31.webp"
+    },
+    {
+      "word": "trente-cinq",
+      "pt": "trinta e cinco",
+      "kind": "word",
+      "image": "/images/lessons/cle-35.webp"
+    },
+    {
+      "word": "quarante",
+      "pt": "quarenta",
+      "kind": "word",
+      "image": "/images/lessons/cle-40.webp"
+    },
+    {
+      "word": "quarante-deux",
+      "pt": "quarenta e dois",
+      "kind": "word",
+      "image": "/images/lessons/cle-42.webp"
+    },
+    {
+      "word": "cinquante",
+      "pt": "cinquenta",
+      "kind": "word",
+      "image": "/images/lessons/cle-50.webp"
+    },
+    {
+      "word": "cinquante-quatre",
+      "pt": "cinquenta e quatro",
+      "kind": "word",
+      "image": "/images/lessons/cle-54.webp"
+    },
+    {
+      "word": "soixante",
+      "pt": "sessenta",
+      "kind": "word",
+      "image": "/images/lessons/cle-60.webp"
+    },
+    {
+      "word": "soixante et un",
+      "pt": "sessenta e um",
+      "kind": "word",
+      "image": "/images/lessons/cle-61.webp"
+    },
+    {
+      "word": "soixante-huit",
+      "pt": "sessenta e oito",
+      "kind": "word",
+      "image": "/images/lessons/cle-68.webp"
+    },
+    {
+      "word": "la clé de la chambre",
+      "pt": "a chave do quarto",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/cles-tableau.webp",
+    "alt": "Quadro de madeira da recepção do hotel, com 12 chaves numeradas entre 21 e 68.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "vingt et un",
+        "pt": "vinte e um",
+        "sentence": "Julie a vingt et un ans.",
+        "sentencePt": "Julie tem vinte e um anos.",
+        "note": "Com o 1 aparece o et, “e”. O t de vingt soa junto com ele.",
+        "image": "/images/lessons/cle-21.webp",
+        "x": 20,
+        "y": 33.5,
+        "width": 16.5,
+        "height": 25
+      },
+      {
+        "word": "vingt-cinq",
+        "pt": "vinte e cinco",
+        "sentence": "J'ai vingt-cinq ans.",
+        "sentencePt": "Eu tenho vinte e cinco anos.",
+        "note": "Sem o “e” do português: vingt + cinq. Aqui o t de vingt soa.",
+        "image": "/images/lessons/cle-25.webp",
+        "x": 40,
+        "y": 33.5,
+        "width": 16.5,
+        "height": 25
+      },
+      {
+        "word": "trente",
+        "pt": "trinta",
+        "sentence": "Où est la chambre trente ?",
+        "sentencePt": "Onde fica o quarto trinta?",
+        "note": "Vem de trois. O en sai pelo nariz.",
+        "image": "/images/lessons/cle-30.webp",
+        "x": 60,
+        "y": 33.5,
+        "width": 16.5,
+        "height": 25
+      },
+      {
+        "word": "trente et un",
+        "pt": "trinta e um",
+        "sentence": "Voilà la chambre trente et un.",
+        "sentencePt": "Aqui está o quarto trinta e um.",
+        "note": "Igual a vingt et un: só o 1 leva et.",
+        "image": "/images/lessons/cle-31.webp",
+        "x": 80,
+        "y": 33.5,
+        "width": 16.5,
+        "height": 25
+      },
+      {
+        "word": "trente-cinq",
+        "pt": "trinta e cinco",
+        "sentence": "Voilà la clé de la chambre trente-cinq.",
+        "sentencePt": "Aqui está a chave do quarto trinta e cinco.",
+        "note": "Trente + cinq, com um tracinho no meio.",
+        "image": "/images/lessons/cle-35.webp",
+        "x": 20,
+        "y": 62.5,
+        "width": 16.5,
+        "height": 25
+      },
+      {
+        "word": "quarante",
+        "pt": "quarenta",
+        "sentence": "Marc a quarante ans.",
+        "sentencePt": "Marc tem quarenta anos.",
+        "note": "Vem de quatre. O qu soa como k.",
+        "image": "/images/lessons/cle-40.webp",
+        "x": 40,
+        "y": 62.5,
+        "width": 16.5,
+        "height": 25
+      },
+      {
+        "word": "quarante-deux",
+        "pt": "quarenta e dois",
+        "sentence": "Où est le quai quarante-deux ?",
+        "sentencePt": "Onde fica a plataforma quarenta e dois?",
+        "note": "Quarante + deux. O x é mudo.",
+        "image": "/images/lessons/cle-42.webp",
+        "x": 60,
+        "y": 62.5,
+        "width": 16.5,
+        "height": 25
+      },
+      {
+        "word": "cinquante",
+        "pt": "cinquenta",
+        "sentence": "Elle a cinquante ans.",
+        "sentencePt": "Ela tem cinquenta anos.",
+        "note": "Vem de cinq. O qu soa como k: nada do nosso “kw”.",
+        "image": "/images/lessons/cle-50.webp",
+        "x": 80,
+        "y": 62.5,
+        "width": 16.5,
+        "height": 25
+      },
+      {
+        "word": "cinquante-quatre",
+        "pt": "cinquenta e quatro",
+        "sentence": "C'est le numéro cinquante-quatre.",
+        "sentencePt": "É o número cinquenta e quatro.",
+        "note": "Cinquante + quatre.",
+        "image": "/images/lessons/cle-54.webp",
+        "x": 20,
+        "y": 91.5,
+        "width": 16.5,
+        "height": 25
+      },
+      {
+        "word": "soixante",
+        "pt": "sessenta",
+        "sentence": "Il a soixante ans.",
+        "sentencePt": "Ele tem sessenta anos.",
+        "note": "Vem de six. Aqui o x soa como s: “suassant”.",
+        "image": "/images/lessons/cle-60.webp",
+        "x": 40,
+        "y": 91.5,
+        "width": 16.5,
+        "height": 25
+      },
+      {
+        "word": "soixante et un",
+        "pt": "sessenta e um",
+        "sentence": "Où est le casier soixante et un ?",
+        "sentencePt": "Onde fica o armário sessenta e um?",
+        "note": "De novo o et antes do 1, como em 21 e 31.",
+        "image": "/images/lessons/cle-61.webp",
+        "x": 60,
+        "y": 91.5,
+        "width": 16.5,
+        "height": 25
+      },
+      {
+        "word": "soixante-huit",
+        "pt": "sessenta e oito",
+        "sentence": "Voilà le numéro soixante-huit !",
+        "sentencePt": "Aqui está o número sessenta e oito!",
+        "note": "Soixante + huit. Continue assim até 69: soixante-neuf.",
+        "image": "/images/lessons/cle-68.webp",
+        "x": 80,
+        "y": 91.5,
+        "width": 16.5,
+        "height": 25
+      }
+    ],
+    "facts": [
+      "há 12 chaves (clés) penduradas num quadro de madeira",
+      "cada chave tem uma etiqueta com um número",
+      "os números são 21, 25, 30, 31, 35, 40, 42, 50, 54, 60, 61 e 68"
+    ],
+    "notInScene": [
+      "la porte",
+      "le sac",
+      "le lit"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "O chuveiro do 15 quebrou!"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Dezenas e números com et",
+      "words": [
+        "vingt et un",
+        "trente",
+        "trente et un",
+        "quarante",
+        "soixante",
+        "soixante et un"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque na chave",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "La chambre trente, s'il vous plaît.",
+          "pt": "O quarto trinta, por favor.",
+          "question": "Que quarto Camille pede?",
+          "answer": "trente"
+        },
+        {
+          "id": "e2",
+          "audio": "Non, la chambre trente et un !",
+          "pt": "Não, o quarto trinta e um!",
+          "question": "E agora, que quarto é?",
+          "answer": "trente et un"
+        },
+        {
+          "id": "e3",
+          "audio": "Pardon, où est la chambre quarante-deux ?",
+          "pt": "Com licença, onde fica o quarto quarenta e dois?",
+          "question": "Que quarto ela procura?",
+          "answer": "quarante-deux"
+        },
+        {
+          "id": "e4",
+          "audio": "Voilà la clé de la chambre cinquante-quatre.",
+          "pt": "Aqui está a chave do quarto cinquenta e quatro.",
+          "question": "De que quarto é a chave?",
+          "answer": "cinquante-quatre"
+        },
+        {
+          "id": "e5",
+          "audio": "Soixante et un ans ? Non, j'ai vingt et un ans !",
+          "pt": "Sessenta e um anos? Não, eu tenho vinte e um anos!",
+          "question": "Quantos anos ela diz que tem?",
+          "answer": "vingt et un"
+        },
+        {
+          "id": "e6",
+          "audio": "Lucas, voilà la clé ! Chambre trente-cinq.",
+          "pt": "Lucas, aqui está a chave! Quarto trinta e cinco.",
+          "question": "Qual é o novo quarto do Lucas?",
+          "answer": "trente-cinq"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Contar",
+      "cta": "Concluir a lição",
+      "title": "Conte com a Camille",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Vingt, trente, ___, cinquante.",
+          "pt": "Vinte, trinta, quarenta, cinquenta.",
+          "options": [
+            "quatorze",
+            "quarante",
+            "soixante"
+          ],
+          "answer": "quarante",
+          "hint": "Quase lá! Conte de dez em dez. Qual deles se parece com quatre?"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Quarante, ___.",
+          "pt": "Quarenta, quarenta e um.",
+          "options": [
+            "quarante et un",
+            "quarante-un",
+            "quatorze"
+          ],
+          "answer": "quarante et un",
+          "hint": "Esse 1 é cheio de manias! Lembre de vingt et un: o que aparece antes dele?"
+        },
+        {
+          "kind": "complete",
+          "id": "d3",
+          "sentence": "Soixante-cinq, ___.",
+          "pt": "Sessenta e cinco, sessenta e seis.",
+          "options": [
+            "soixante et six",
+            "soixante-six",
+            "cinquante-six"
+          ],
+          "answer": "soixante-six",
+          "hint": "Calma, você sabe esta! Em cada dezena, só um número leva et. É este?"
+        },
+        {
+          "kind": "order",
+          "id": "d4",
+          "words": [
+            "Voilà",
+            "la clé",
+            "de la chambre",
+            "trente-cinq."
+          ],
+          "pt": "Aqui está a chave do quarto trinta e cinco.",
+          "answer": "Voilà la clé de la chambre trente-cinq.",
+          "hint": "Mostre a chave primeiro! O número do quarto fica no fim, como em português."
+        },
+        {
+          "kind": "speak",
+          "id": "d5",
+          "task": "Peça a chave do quarto 42, por favor.",
+          "model": [
+            "La clé de la chambre quarante-deux, s'il vous plaît."
+          ],
+          "mustHave": [
+            "la clé",
+            "quarante-deux",
+            "s'il vous plaît"
+          ],
+          "help": "La clé de…"
+        }
+      ],
+      "done": "Você contou até 69 e achou a chave do 35! O banho do Lucas agradece."
+    }
+  ]
+}

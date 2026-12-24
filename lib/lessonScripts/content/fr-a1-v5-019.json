@@ -1,0 +1,373 @@
+{
+  "lessonId": "fr-a1-v5-019",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como fazer o check-in em francês?",
+  "goal": "Dizer que você tem uma reserva, dar o seu nome e pegar a chave.",
+  "startLabel": "Entrar no hotel",
+  "newItems": [
+    {
+      "word": "j'ai une réservation",
+      "pt": "eu tenho uma reserva",
+      "kind": "chunk"
+    },
+    {
+      "word": "à quel nom ?",
+      "pt": "em nome de quem?",
+      "kind": "expression"
+    },
+    {
+      "word": "la chambre",
+      "pt": "o quarto",
+      "kind": "word"
+    },
+    {
+      "word": "la clé",
+      "pt": "a chave",
+      "kind": "word",
+      "image": "/images/lessons/obj-cle.webp"
+    },
+    {
+      "word": "la nuit",
+      "pt": "a noite",
+      "kind": "word"
+    },
+    {
+      "word": "pour trois nuits",
+      "pt": "por três noites",
+      "kind": "chunk"
+    },
+    {
+      "word": "c'est ça",
+      "pt": "é isso mesmo",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "agente",
+      "name": "Agente",
+      "image": "/images/lessons/rosto-agente.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "agente",
+      "text": "Bonjour ! Bienvenue à l'hôtel !",
+      "pt": "Olá! Bem-vindos ao hotel!"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Bonjour, madame ! J'ai une réservation.",
+      "pt": "Olá, senhora! Eu tenho uma reserva."
+    },
+    {
+      "id": "l3",
+      "who": "agente",
+      "text": "Très bien. À quel nom, s'il vous plaît ?",
+      "pt": "Muito bem. Em nome de quem, por favor?"
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Gagné. Lucas Gagné.",
+      "pt": "Gagné. Lucas Gagné."
+    },
+    {
+      "id": "l5",
+      "who": "agente",
+      "text": "Comment ça s'écrit ?",
+      "pt": "Como se escreve?"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "G, A, G, N, E accent aigu.",
+      "pt": "G, A, G, N, E com acento agudo."
+    },
+    {
+      "id": "l7",
+      "who": "agente",
+      "text": "Merci ! C'est pour trois nuits ?",
+      "pt": "Obrigada! É por três noites?"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Oui, trois nuits, c'est ça.",
+      "pt": "Sim, três noites, é isso mesmo."
+    },
+    {
+      "id": "l9",
+      "who": "agente",
+      "text": "Voilà votre clé, monsieur. Chambre quinze.",
+      "pt": "Aqui está a sua chave, senhor. Quarto quinze.",
+      "sceneBreak": "Na hora da chave"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Merci ! Où est la chambre, s'il vous plaît ?",
+      "pt": "Obrigado! Onde fica o quarto, por favor?"
+    },
+    {
+      "id": "l11",
+      "who": "agente",
+      "text": "C'est tout droit, puis à gauche.",
+      "pt": "É em frente, depois à esquerda."
+    },
+    {
+      "id": "l12",
+      "who": "camille",
+      "text": "Lucas, tu as la clé ?",
+      "pt": "Lucas, você está com a chave?"
+    },
+    {
+      "id": "l13",
+      "who": "lucas",
+      "text": "Oui, j'ai la clé !",
+      "pt": "Sim, estou com a chave!"
+    },
+    {
+      "id": "l14",
+      "who": "camille",
+      "text": "Et les bagages ?",
+      "pt": "E as malas?"
+    },
+    {
+      "id": "l15",
+      "who": "lucas",
+      "text": "Oh non ! Où sont les bagages ?",
+      "pt": "Ah, não! Onde estão as malas?"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Ufa, achamos o hotel! Agora é o check-in. Só escute: o texto vem depois, sem pressa.",
+      "image": "/images/lessons/hotel-recepcao.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "réservation",
+        "passeport",
+        "chambre",
+        "clé",
+        "métro",
+        "bagages"
+      ],
+      "answers": [
+        "réservation",
+        "chambre",
+        "clé",
+        "bagages"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/hotel-recepcao.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Quantas noites Lucas vai ficar?",
+          "options": [
+            "Duas",
+            "Três",
+            "Quinze"
+          ],
+          "answer": 1,
+          "right": "Que ouvido! Trois nuits são três noites em Paris. Já estou com inveja!",
+          "hint": "Essa engana, tem mais de um número na cena! Ouça o que o Lucas repete junto com nuits."
+        },
+        {
+          "id": "q2",
+          "question": "O que tem o número quinze?",
+          "options": [
+            "O quarto",
+            "A rua",
+            "O ônibus"
+          ],
+          "answer": 0,
+          "right": "Na mosca! Chambre quinze é o quarto 15.",
+          "hint": "Quase! Ouça de novo o que a agente diz quando entrega a chave."
+        },
+        {
+          "id": "q3",
+          "question": "No fim, o que Lucas quase esquece?",
+          "options": [
+            "O passaporte",
+            "A chave",
+            "As malas"
+          ],
+          "answer": 2,
+          "right": "Boa! Les bagages ficaram para trás. Ainda bem que a Camille lembrou!",
+          "hint": "Volte ao finzinho: a Camille faz duas perguntas. Na segunda, ele leva um susto!"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l2",
+          "phrase": "J'ai une réservation",
+          "pt": "“Eu tenho uma reserva”. É a frase que abre qualquer check-in."
+        },
+        {
+          "line": "l3",
+          "phrase": "À quel nom",
+          "pt": "“Em nome de quem?”. Responda só com o nome da reserva."
+        },
+        {
+          "line": "l6",
+          "phrase": "E accent aigu",
+          "pt": "É o é de Gagné. Você já soletrou este nome no aeroporto."
+        },
+        {
+          "line": "l7",
+          "phrase": "pour trois nuits",
+          "pt": "“Por três noites”. Troque o número e a frase continua valendo."
+        },
+        {
+          "line": "l8",
+          "phrase": "c'est ça",
+          "pt": "“É isso mesmo”. Serve para confirmar qualquer coisa."
+        },
+        {
+          "line": "l9",
+          "phrase": "votre clé",
+          "pt": "“A sua chave”. Votre você já viu em votre nom."
+        },
+        {
+          "line": "l9",
+          "phrase": "Chambre quinze",
+          "pt": "“Quarto quinze”. O número vem depois, como em português."
+        },
+        {
+          "line": "l15",
+          "phrase": "Où sont les bagages",
+          "pt": "“Onde estão as malas?”. São várias: por isso sont, e não est."
+        }
+      ],
+      "tip": "Olha que legal: chambre, o quarto, é prima da nossa palavra “câmara”!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Respire fundo: quem chegou ao hotel agora é você! Responda em voz alta.",
+      "speaker": "agente",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "agente",
+          "cue": "Bonjour ! Bienvenue à l'hôtel !",
+          "cuePt": "Bom dia! Boas-vindas ao hotel!",
+          "task": "Cumprimente e diga que você tem uma reserva.",
+          "model": "Bonjour, madame ! J'ai une réservation.",
+          "alsoOk": [
+            "Bonjour ! J'ai une réservation.",
+            "Bonjour, madame ! J'ai une réservation, s'il vous plaît."
+          ],
+          "mustHave": [
+            "um cumprimento",
+            "j'ai une réservation"
+          ],
+          "help": "Bonjour ! J'ai…"
+        },
+        {
+          "id": "t2",
+          "speaker": "agente",
+          "cue": "Très bien. À quel nom, s'il vous plaît ?",
+          "cuePt": "Muito bem. Em nome de quem, por favor?",
+          "task": "Diga o seu nome.",
+          "model": "Je m'appelle Ana Silva.",
+          "alsoOk": [
+            "Ana Silva.",
+            "Silva. Bruno Silva.",
+            "Au nom de Silva."
+          ],
+          "mustHave": [
+            "um nome, qualquer que seja"
+          ],
+          "help": "Je m'appelle…"
+        },
+        {
+          "id": "t3",
+          "speaker": "agente",
+          "cue": "Merci ! C'est pour deux nuits ?",
+          "cuePt": "Obrigada! É por duas noites?",
+          "task": "Ela errou! Diga que não: são três noites.",
+          "model": "Non, pour trois nuits.",
+          "alsoOk": [
+            "Non, c'est pour trois nuits.",
+            "Non, trois nuits."
+          ],
+          "mustHave": [
+            "non",
+            "trois nuits"
+          ],
+          "help": "Non, pour…"
+        },
+        {
+          "id": "t4",
+          "speaker": "agente",
+          "cue": "D'accord ! Voilà votre clé.",
+          "cuePt": "Certo! Aqui está a sua chave.",
+          "task": "Agradeça e pergunte onde fica o quarto.",
+          "model": "Merci ! Où est la chambre, s'il vous plaît ?",
+          "alsoOk": [
+            "Merci, madame ! Où est la chambre ?",
+            "Merci ! Où est ma chambre ?"
+          ],
+          "mustHave": [
+            "merci",
+            "où est la chambre"
+          ],
+          "help": "Merci ! Où est…"
+        },
+        {
+          "id": "t5",
+          "speaker": "agente",
+          "cue": "C'est la chambre quinze, à gauche.",
+          "cuePt": "É o quarto quinze, à esquerda.",
+          "task": "Repita o número do quarto para conferir e agradeça.",
+          "model": "Chambre quinze. Merci, madame !",
+          "alsoOk": [
+            "Chambre quinze, à gauche. Merci !",
+            "La chambre quinze, merci !",
+            "Quinze, merci !"
+          ],
+          "mustHave": [
+            "quinze",
+            "merci"
+          ],
+          "help": "Chambre…"
+        }
+      ],
+      "done": "Você deu o nome, corrigiu a agente e pegou a chave, tudo em francês! Que orgulho!"
+    }
+  ]
+}

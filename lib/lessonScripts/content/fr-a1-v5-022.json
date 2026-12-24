@@ -1,0 +1,282 @@
+{
+  "lessonId": "fr-a1-v5-022",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Tem elevador neste hotel?",
+  "goal": "Dizer o que tem e o que não tem num lugar, com il y a.",
+  "startLabel": "Conhecer o hotel",
+  "newItems": [
+    {
+      "word": "il y a",
+      "pt": "tem, há",
+      "kind": "chunk"
+    },
+    {
+      "word": "il n'y a pas de",
+      "pt": "não tem, não há",
+      "kind": "chunk"
+    },
+    {
+      "word": "un ascenseur",
+      "pt": "um elevador",
+      "kind": "word"
+    },
+    {
+      "word": "une piscine",
+      "pt": "uma piscina",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Tem ou não tem?",
+      "subtitle": "Antes de fazer a mala, eu sempre confiro o que tem no hotel. Toque nas frases!",
+      "sentences": [
+        {
+          "before": "À l'hôtel,",
+          "mark": "il y a",
+          "after": "un café.",
+          "pt": "No hotel tem um café.",
+          "tone": "blue",
+          "base": "un café"
+        },
+        {
+          "before": "À la gare,",
+          "mark": "il y a",
+          "after": "des taxis.",
+          "pt": "Na estação tem táxis.",
+          "tone": "blue",
+          "base": "des taxis"
+        },
+        {
+          "before": "À l'hôtel,",
+          "mark": "il n'y a pas de",
+          "after": "piscine.",
+          "pt": "No hotel não tem piscina.",
+          "tone": "pink",
+          "base": "une piscine"
+        },
+        {
+          "before": "À l'hôtel,",
+          "mark": "il n'y a pas d'",
+          "after": "ascenseur.",
+          "pt": "No hotel não tem elevador.",
+          "tone": "yellow",
+          "base": "un ascenseur"
+        }
+      ],
+      "clue": "Compare a frase com a etiqueta. O que some quando a resposta é “não”?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "À la gare, ___ un café.",
+          "pt": "Na estação tem um café.",
+          "options": [
+            "il est",
+            "il y a",
+            "il a"
+          ],
+          "answer": "il y a",
+          "hint": "Quase! Volte à primeira frase, a do café do hotel. Como ela começa?",
+          "base": "un café",
+          "right": "Boa! Il y a é o nosso “tem”, quando a gente fala de um lugar."
+        },
+        {
+          "id": "d2",
+          "sentence": "À l'aéroport, ___ des trains.",
+          "pt": "No aeroporto tem trens.",
+          "options": [
+            "il y ont",
+            "ils ont",
+            "il y a"
+          ],
+          "answer": "il y a",
+          "hint": "São vários trens, eu sei! Mas o que aconteceu com des taxis?",
+          "base": "des trains",
+          "right": "Que alívio, né? Um trem ou vários: il y a não muda nunca!"
+        },
+        {
+          "id": "d3",
+          "sentence": "Il n'y a pas ___ taxi !",
+          "pt": "Não tem táxi!",
+          "options": [
+            "un",
+            "de",
+            "des"
+          ],
+          "answer": "de",
+          "hint": "Respire! Olhe o que aconteceu com une piscine.",
+          "base": "un taxi",
+          "right": "Isso! Depois de pas, un vira de. E a gente vai a pé!"
+        },
+        {
+          "id": "d4",
+          "sentence": "À la gare, il n'y a pas ___ hôtel.",
+          "pt": "Na estação não tem hotel.",
+          "options": [
+            "de",
+            "d'",
+            "un"
+          ],
+          "answer": "d'",
+          "hint": "Essa engana! O h não tem som. Olhe o que aconteceu com ascenseur.",
+          "base": "un hôtel",
+          "right": "Você descobriu a regra inteira! Antes de som de vogal, de vira d'."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Tem, não tem",
+      "subtitle": "A mesma forma serve para um e para vários. Que presente! Toque para ouvir.",
+      "rows": [
+        {
+          "from": "tem",
+          "to": "il y a",
+          "example": "Il y a des serviettes.",
+          "pt": "Tem toalhas.",
+          "tone": "blue"
+        },
+        {
+          "from": "não tem",
+          "to": "il n'y a pas de",
+          "example": "Il n'y a pas de piscine.",
+          "pt": "Não tem piscina.",
+          "tone": "pink"
+        },
+        {
+          "from": "+ vogal",
+          "to": "il n'y a pas d'",
+          "example": "Il n'y a pas d'ascenseur.",
+          "pt": "Não tem elevador.",
+          "tone": "yellow"
+        }
+      ],
+      "note": "É o ne… pas que você já conhece! Só que depois dele un, une e des viram de.",
+      "tip": "Para perguntar, só mude o tom: il y a un café ? E, falando rápido, il y a vira quase “iá”."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Uma das frases é cilada. Confie no que você já descobriu!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “tem um café no hotel”.",
+          "options": [
+            "Il y a un café à l'hôtel.",
+            "Il a un café à l'hôtel."
+          ],
+          "answer": 0,
+          "right": "Escapou! Sem o y, il a é “ele tem”. E esse café não é de ninguém!",
+          "hint": "Falta pouco! Uma pessoa tem o café, ou ele fica num lugar?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “não tem chuveiro”.",
+          "options": [
+            "Il n'y a pas une douche.",
+            "Il n'y a pas de douche."
+          ],
+          "answer": 1,
+          "right": "Na mosca! Depois de pas, une vira de. Pobre Lucas, sem banho!",
+          "hint": "Olhe bem o que vem depois de pas. Lembra da piscina?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “tem toalhas”.",
+          "options": [
+            "Il y a serviettes.",
+            "Il y a des serviettes."
+          ],
+          "answer": 1,
+          "right": "Boa! Sem o “não”, o des continua firme no lugar.",
+          "hint": "Lembra das malas, no quarto 15? Elas também não vinham sozinhas."
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "A Camille quer saber tudo do hotel, e o guia é você! Use il y a.",
+      "words": [
+        "un café",
+        "une piscine",
+        "un ascenseur",
+        "des serviettes"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Camille está com fome e pergunta do hotel. Diga que tem um café.",
+          "models": [
+            "Il y a un café.",
+            "Il y a un café à l'hôtel.",
+            "Oui, il y a un café."
+          ],
+          "mustHave": [
+            "il y a un café"
+          ],
+          "help": "Il y a…"
+        },
+        {
+          "id": "c2",
+          "task": "Ela quer nadar! Diga que não tem piscina.",
+          "models": [
+            "Il n'y a pas de piscine.",
+            "Non, il n'y a pas de piscine.",
+            "Il n'y a pas de piscine à l'hôtel."
+          ],
+          "mustHave": [
+            "il n'y a pas de piscine"
+          ],
+          "help": "Il n'y a…"
+        },
+        {
+          "id": "c3",
+          "task": "As malas estão pesadas. Pergunte à agente se tem elevador.",
+          "models": [
+            "Il y a un ascenseur, s'il vous plaît ?",
+            "Il y a un ascenseur ?",
+            "Pardon, il y a un ascenseur ?"
+          ],
+          "mustHave": [
+            "il y a un ascenseur, em tom de pergunta"
+          ],
+          "help": "Il y a…"
+        }
+      ],
+      "done": "Você já conta tudo o que tem num hotel! E, sem elevador, o Lucas vai de escada. Força!"
+    }
+  ]
+}
