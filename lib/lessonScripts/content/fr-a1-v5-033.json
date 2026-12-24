@@ -1,0 +1,356 @@
+{
+  "lessonId": "fr-a1-v5-033",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Um molde para milhares de verbos?",
+  "goal": "Falar, morar, trabalhar e gostar: os verbos em -er.",
+  "startLabel": "Ligar para a família",
+  "newItems": [
+    {
+      "word": "parler",
+      "pt": "falar",
+      "kind": "word"
+    },
+    {
+      "word": "habiter",
+      "pt": "morar",
+      "kind": "word"
+    },
+    {
+      "word": "travailler",
+      "pt": "trabalhar",
+      "kind": "word"
+    },
+    {
+      "word": "aimer",
+      "pt": "gostar, amar",
+      "kind": "word"
+    },
+    {
+      "word": "avec",
+      "pt": "com",
+      "kind": "word"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "parler",
+      "pt": "falar"
+    },
+    {
+      "infinitive": "habiter",
+      "pt": "morar"
+    },
+    {
+      "infinitive": "travailler",
+      "pt": "trabalhar"
+    },
+    {
+      "infinitive": "aimer",
+      "pt": "gostar, amar"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Quatro verbos, quatro cenas",
+      "subtitle": "A Camille está contando a vida de todo mundo! Toque em cada cena.",
+      "scenes": [
+        {
+          "image": "/images/lessons/musica-tema-23.webp",
+          "sentence": "Camille parle avec Julie.",
+          "pt": "Camille fala com a Julie."
+        },
+        {
+          "image": "/images/lessons/etre-paris.webp",
+          "sentence": "Elle habite à Paris.",
+          "pt": "Ela mora em Paris."
+        },
+        {
+          "image": "/images/lessons/aeroporto-agente.webp",
+          "sentence": "Elle travaille à l'aéroport.",
+          "pt": "Ela trabalha no aeroporto."
+        },
+        {
+          "image": "/images/lessons/avoir-froid.webp",
+          "sentence": "Il aime la musique !",
+          "pt": "Ele adora música!"
+        }
+      ],
+      "tip": "Parler, habiter, travailler, aimer: todos terminam em -er e seguem o mesmo molde."
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte parler, falar",
+      "subtitle": "Aprenda um e leve milhares! O começo é sempre parl.",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "parl",
+          "ending": "e",
+          "options": [
+            "e",
+            "es",
+            "ent"
+          ],
+          "audio": "je parle",
+          "hint": "É igual à forma da cena: Camille parle avec Julie."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "parl",
+          "ending": "es",
+          "options": [
+            "e",
+            "es",
+            "ez"
+          ],
+          "audio": "tu parles",
+          "hint": "Tu adora um s no fim: tu arrives, tu as."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "parl",
+          "ending": "e",
+          "options": [
+            "e",
+            "es",
+            "ent"
+          ],
+          "audio": "elle parle",
+          "hint": "Volte à cena do aeroporto: elle travaille."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "parl",
+          "ending": "ons",
+          "options": [
+            "ons",
+            "ez",
+            "ent"
+          ],
+          "audio": "nous parlons",
+          "hint": "Nous termina quase sempre igual: nous avons, nous arrivons."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "parl",
+          "ending": "ez",
+          "options": [
+            "ez",
+            "es",
+            "ons"
+          ],
+          "audio": "vous parlez",
+          "hint": "Lembre de vous avez e vous arrivez."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "parl",
+          "ending": "ent",
+          "options": [
+            "ent",
+            "es",
+            "ons"
+          ],
+          "audio": "ils parlent",
+          "hint": "Lembre dos pais da Camille: Ils habitent à Lyon."
+        }
+      ],
+      "tip": "Parle, parles, parlent soam iguais! O fim é mudo, até em -ent."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "habiter",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "j'",
+          "options": [
+            "habite",
+            "habites",
+            "habitez"
+          ],
+          "answer": "habite"
+        },
+        {
+          "id": "s2",
+          "subject": "nous",
+          "options": [
+            "habitez",
+            "habitons",
+            "habitent"
+          ],
+          "answer": "habitons"
+        },
+        {
+          "id": "s3",
+          "subject": "ma sœur",
+          "options": [
+            "habites",
+            "habite",
+            "habitent"
+          ],
+          "answer": "habite"
+        },
+        {
+          "id": "s4",
+          "subject": "mes parents",
+          "options": [
+            "habitent",
+            "habite",
+            "habitons"
+          ],
+          "answer": "habitent"
+        },
+        {
+          "id": "s5",
+          "subject": "tu",
+          "options": [
+            "habite",
+            "habitez",
+            "habites"
+          ],
+          "answer": "habites"
+        },
+        {
+          "id": "s6",
+          "subject": "vous",
+          "options": [
+            "habitez",
+            "habitons",
+            "habites"
+          ],
+          "answer": "habitez"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "habitons",
+            "habite",
+            "habitent"
+          ],
+          "answer": "habite"
+        },
+        {
+          "id": "s8",
+          "subject": "Paul et Julie",
+          "options": [
+            "habite",
+            "habitez",
+            "habitent"
+          ],
+          "answer": "habitent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Notícias da família",
+      "subtitle": "Lucas e Camille contam as novidades. Complete com a forma certa!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "J'___ ma famille !",
+          "pt": "Eu amo a minha família!",
+          "options": [
+            "aime",
+            "aimes",
+            "aimez"
+          ],
+          "answer": "aime",
+          "hint": "Quem fala é je, que aqui vira j'. Que final combina com je?",
+          "time": "10 h 00",
+          "image": "/images/lessons/musica-tema-15.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Nous ___ à Paris.",
+          "pt": "Nós moramos em Paris.",
+          "options": [
+            "habitez",
+            "habitons",
+            "habitent"
+          ],
+          "answer": "habitons",
+          "hint": "Procure o final preferido de nous!",
+          "time": "10 h 15",
+          "image": "/images/lessons/etre-paris.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Vous ___ à l'aéroport ?",
+          "pt": "A senhora trabalha no aeroporto?",
+          "options": [
+            "travaillez",
+            "travailles",
+            "travaillent"
+          ],
+          "answer": "travaillez",
+          "hint": "A pergunta é para vous. Pense em vous avez.",
+          "time": "14 h 00",
+          "image": "/images/lessons/aeroporto-agente.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Ils ___ avec Julie.",
+          "pt": "Eles falam com a Julie.",
+          "options": [
+            "parle",
+            "parlons",
+            "parlent"
+          ],
+          "answer": "parlent",
+          "hint": "São vários! O fim é mudo, mas aparece na escrita.",
+          "time": "20 h 00",
+          "image": "/images/lessons/musica-tema-23.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você? Diga em que cidade você mora e que você fala francês.",
+        "models": [
+          "J'habite à Recife et je parle français.",
+          "J'habite à São Paulo. Je parle français."
+        ],
+        "mustHave": [
+          "j'habite à com uma cidade",
+          "je parle français"
+        ],
+        "help": "J'habite à…"
+      },
+      "done": "Quatro verbos de uma vez, e o molde serve para milhares! Que economia!"
+    }
+  ]
+}

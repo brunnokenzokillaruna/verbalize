@@ -1,0 +1,253 @@
+{
+  "lessonId": "fr-a1-v5-035",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "E quando a família é de todos?",
+  "goal": "Dizer nosso, de vocês e deles.",
+  "startLabel": "Receber a família toda",
+  "newItems": [
+    {
+      "word": "notre tante, nos cousins",
+      "pt": "nossa tia, nossos primos",
+      "kind": "chunk"
+    },
+    {
+      "word": "votre photo, vos photos",
+      "pt": "a foto, as fotos de vocês",
+      "kind": "chunk"
+    },
+    {
+      "word": "leur chat, leurs cousins",
+      "pt": "o gato, os primos deles",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "De um ou de vários?",
+      "subtitle": "Paul e Julie vieram ver a Camille! Agora tudo é dos três. Toque e ouça.",
+      "sentences": [
+        {
+          "before": "Voici",
+          "mark": "notre",
+          "after": "père.",
+          "pt": "Este é o nosso pai.",
+          "tone": "blue",
+          "base": "le père"
+        },
+        {
+          "before": "Voici",
+          "mark": "notre",
+          "after": "mère.",
+          "pt": "Esta é a nossa mãe.",
+          "tone": "blue",
+          "base": "la mère"
+        },
+        {
+          "before": "Voici",
+          "mark": "nos",
+          "after": "cousins.",
+          "pt": "Estes são os nossos primos.",
+          "tone": "yellow",
+          "base": "les cousins"
+        }
+      ],
+      "clue": "Com mon e ma, le e la faziam diferença. E aqui? Quando é que muda?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Où est ___ tante ?",
+          "pt": "Onde está a nossa tia?",
+          "options": [
+            "notre",
+            "nos"
+          ],
+          "answer": "notre",
+          "hint": "É uma tia só. Compare com a frase da mãe.",
+          "base": "la tante",
+          "right": "Boa! Uma tia ou um tio, é sempre notre."
+        },
+        {
+          "id": "d2",
+          "sentence": "Où sont ___ photos ?",
+          "pt": "Onde estão as fotos de vocês?",
+          "options": [
+            "votre",
+            "vos"
+          ],
+          "answer": "vos",
+          "hint": "São várias! Nos cousins mostra o caminho.",
+          "base": "les photos",
+          "right": "Na mosca! Notre e nos, votre e vos: tudo rima."
+        },
+        {
+          "id": "d3",
+          "sentence": "Ils parlent avec ___ cousins.",
+          "pt": "Eles falam com os primos deles.",
+          "options": [
+            "leur",
+            "leurs"
+          ],
+          "answer": "leurs",
+          "hint": "São vários primos! Use o plural mais comum do francês.",
+          "base": "les cousins",
+          "right": "Você descobriu tudo! Vários primos: leurs, com s mudo."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "De um para vários",
+      "subtitle": "Só três pares, sem le nem la para atrapalhar! Toque para ouvir.",
+      "rows": [
+        {
+          "from": "notre",
+          "to": "nos",
+          "example": "nos parents",
+          "pt": "os nossos pais",
+          "tone": "blue"
+        },
+        {
+          "from": "votre",
+          "to": "vos",
+          "example": "vos photos",
+          "pt": "as fotos de vocês",
+          "tone": "pink"
+        },
+        {
+          "from": "leur",
+          "to": "leurs",
+          "example": "leurs cousins",
+          "pt": "os primos deles",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Votre também é “do senhor, da senhora”: votre clé, lá no hotel!",
+      "tip": "Leur e leurs soam iguais. Só antes de vogal o s acorda: leurs amis."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Em português, “seu” serve para tudo. Em francês, não!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “a mãe deles”, de Paul e Julie.",
+          "options": [
+            "Leur mère",
+            "Sa mère"
+          ],
+          "answer": 0,
+          "right": "Escapou! São dois donos, então é leur.",
+          "hint": "Uma das duas só serve quando o dono é uma pessoa só!"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “os nossos primos”.",
+          "options": [
+            "Notre cousins",
+            "Nos cousins"
+          ],
+          "answer": 1,
+          "right": "Boa! Vários primos, então nos.",
+          "hint": "Conte os primos! Um só ou vários?"
+        },
+        {
+          "id": "a3",
+          "question": "Você devolve a chave a um senhor: “a sua chave”.",
+          "options": [
+            "Ta clé",
+            "Votre clé"
+          ],
+          "answer": 1,
+          "right": "Muito elegante! Com desconhecidos, é vous e votre.",
+          "hint": "Com ele, você diria tu ou vous? Lembre da recepção do hotel!"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "A casa encheu! Fale de todo mundo sem confundir ninguém.",
+      "words": [
+        "notre",
+        "vos",
+        "leur",
+        "grand",
+        "où sont"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Finja que é o Paul. Mostre a foto e diga: “é o nosso avô”.",
+          "models": [
+            "C'est notre grand-père.",
+            "Voici notre grand-père."
+          ],
+          "mustHave": [
+            "notre grand-père"
+          ],
+          "help": "C'est…"
+        },
+        {
+          "id": "c2",
+          "task": "Pergunte a Paul e Julie: “Onde estão as fotos de vocês?”",
+          "models": [
+            "Où sont vos photos ?",
+            "Où sont vos photos, s'il vous plaît ?",
+            "Paul, Julie, où sont vos photos ?"
+          ],
+          "mustHave": [
+            "où sont",
+            "vos photos"
+          ],
+          "help": "Où sont…"
+        },
+        {
+          "id": "c3",
+          "task": "Conte ao Lucas que o apartamento deles é grande.",
+          "models": [
+            "Leur appartement est grand.",
+            "Leur appartement est très grand."
+          ],
+          "mustHave": [
+            "leur appartement",
+            "est grand"
+          ],
+          "help": "Leur…"
+        }
+      ],
+      "done": "Nosso, de vocês, deles: a família inteira coube em seis palavrinhas!"
+    }
+  ]
+}

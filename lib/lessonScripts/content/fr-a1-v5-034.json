@@ -1,0 +1,259 @@
+{
+  "lessonId": "fr-a1-v5-034",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Por que mon père, mas ma mère?",
+  "goal": "Dizer de quem é: meu, seu, dele e dela.",
+  "startLabel": "Dar nome aos retratos",
+  "newItems": [
+    {
+      "word": "mon père, ma mère, mes parents",
+      "pt": "meu pai, minha mãe, meus pais",
+      "kind": "chunk"
+    },
+    {
+      "word": "ton frère, ta sœur, tes parents",
+      "pt": "seu irmão, sua irmã, seus pais",
+      "kind": "chunk"
+    },
+    {
+      "word": "son père, sa mère, ses parents",
+      "pt": "o pai, a mãe, os pais dele ou dela",
+      "kind": "chunk"
+    },
+    {
+      "word": "mon amie",
+      "pt": "a minha amiga",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Meu, minha, meus",
+      "subtitle": "Camille apresenta os retratos da parede. Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Voici",
+          "mark": "mon",
+          "after": "père.",
+          "pt": "Este é o meu pai.",
+          "tone": "blue",
+          "base": "le père"
+        },
+        {
+          "before": "Voici",
+          "mark": "ma",
+          "after": "mère.",
+          "pt": "Esta é a minha mãe.",
+          "tone": "pink",
+          "base": "la mère"
+        },
+        {
+          "before": "Voici",
+          "mark": "mes",
+          "after": "parents.",
+          "pt": "Estes são os meus pais.",
+          "tone": "yellow",
+          "base": "les parents"
+        }
+      ],
+      "clue": "Olhe as etiquetas: le, la, les. O que acontece com a palavra colorida?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "C'est ___ sœur ?",
+          "pt": "É a sua irmã?",
+          "options": [
+            "ton",
+            "ta",
+            "tes"
+          ],
+          "answer": "ta",
+          "hint": "Agora é “seu, sua”, mas o molde é igual ao de ma mère.",
+          "base": "la sœur",
+          "right": "Boa! La sœur, ma sœur, ta sœur. O molde é o mesmo."
+        },
+        {
+          "id": "d2",
+          "sentence": "J'aime ___ cousins !",
+          "pt": "Eu adoro os meus primos!",
+          "options": [
+            "mon",
+            "ma",
+            "mes"
+          ],
+          "answer": "mes",
+          "hint": "São vários primos! Como a Camille falou dos pais dela?",
+          "base": "les cousins",
+          "right": "Na mosca! Com les, é sempre mes."
+        },
+        {
+          "id": "d3",
+          "sentence": "Lucas parle avec ___ mère.",
+          "pt": "O Lucas fala com a mãe dele.",
+          "options": [
+            "son",
+            "sa",
+            "ses"
+          ],
+          "answer": "sa",
+          "hint": "Não olhe para o Lucas, olhe para a etiqueta!",
+          "base": "la mère",
+          "right": "Essa é a chave! Quem manda é la mère, não o Lucas."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Quem manda é a palavra",
+      "subtitle": "O dono não importa, só o que vem depois! Toque em cada linha.",
+      "rows": [
+        {
+          "from": "le",
+          "to": "mon",
+          "example": "mon père",
+          "pt": "o meu pai",
+          "tone": "blue"
+        },
+        {
+          "from": "la",
+          "to": "ma",
+          "example": "ma mère",
+          "pt": "a minha mãe",
+          "tone": "pink"
+        },
+        {
+          "from": "les",
+          "to": "mes",
+          "example": "mes parents",
+          "pt": "os meus pais",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Troque o m: ton, ta, tes é “seu”. Son, sa, ses é “dele” e também “dela”.",
+      "tip": "Antes de vogal, ma vira mon para soar melhor: mon amie, a minha amiga."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O português tem um “a” sobrando. Fique de olho!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “a minha mãe”.",
+          "options": [
+            "La ma mère",
+            "Ma mère"
+          ],
+          "answer": 1,
+          "right": "Escapou! Ma já basta: nada de la na frente.",
+          "hint": "Em português dá para pôr “a” antes de “minha”. Como a Camille fez?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “o pai dela”.",
+          "options": [
+            "Son père",
+            "Sa père"
+          ],
+          "answer": 0,
+          "right": "Boa! A Julie é mulher, mas quem manda é le père.",
+          "hint": "É da Julie, eu sei! Mas pense: é le père ou la père?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “a minha amiga”.",
+          "options": [
+            "Ma amie",
+            "Mon amie"
+          ],
+          "answer": 1,
+          "right": "Que memória! Antes de vogal, até a amiga leva mon.",
+          "hint": "Diga as duas em voz alta. Em qual delas as vogais tropeçam?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Hora de montar a sua parede de retratos!",
+      "words": [
+        "mon",
+        "ma",
+        "mes",
+        "sa",
+        "voici"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Mostre uma foto e apresente a sua mãe.",
+          "models": [
+            "Voici ma mère.",
+            "C'est ma mère.",
+            "Je te présente ma mère."
+          ],
+          "mustHave": [
+            "ma mère"
+          ],
+          "help": "Voici…"
+        },
+        {
+          "id": "c2",
+          "task": "Lucas pergunta quem é a Julie. Diga que é a irmã da Camille: “é a irmã dela”.",
+          "models": [
+            "C'est sa sœur.",
+            "Julie ? C'est sa sœur."
+          ],
+          "mustHave": [
+            "sa sœur"
+          ],
+          "help": "C'est…"
+        },
+        {
+          "id": "c3",
+          "task": "Diga que você ama os seus pais.",
+          "models": [
+            "J'aime mes parents.",
+            "J'aime mes parents !"
+          ],
+          "mustHave": [
+            "j'aime mes parents"
+          ],
+          "help": "J'aime…"
+        }
+      ],
+      "done": "Meu, seu, dele, dela: ninguém mais troca as famílias nesta parede!"
+    }
+  ]
+}
