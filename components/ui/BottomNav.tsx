@@ -4,6 +4,7 @@ import type { CSSProperties } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useAuthStore } from '@/store/authStore';
+import { NavIcon } from '@/components/ui/NavIcon';
 import { NAV_CSS, NAV_ITEMS, isNavItemActive, navCoverVars } from '@/components/ui/navConfig';
 
 // Pages where the bottom nav should be hidden
@@ -40,7 +41,8 @@ export function BottomNav() {
             style={{ '--i': activeIndex, '--n': items.length } as CSSProperties}
           />
         )}
-        {items.map(({ href, label, Icon }) => {
+        {items.map((item) => {
+          const { href, label } = item;
           const isActive = isNavItemActive(pathname, href);
           return (
             <Link
@@ -49,8 +51,8 @@ export function BottomNav() {
               aria-current={isActive ? 'page' : undefined}
               className="vz-nav-link relative flex min-w-0 flex-1 flex-col items-center justify-center gap-[3px] rounded-[16px] py-2 min-h-[52px]"
             >
-              <Icon size={21} strokeWidth={isActive ? 2.3 : 1.8} className="vz-nav-icon" />
-              <span className={`max-w-full truncate text-[10.5px] leading-none ${isActive ? 'font-bold' : 'font-semibold'}`}>
+              <NavIcon item={item} size={27} />
+              <span className={`max-w-full truncate text-[11px] leading-none ${isActive ? 'font-bold' : 'font-semibold'}`}>
                 {label}
               </span>
             </Link>

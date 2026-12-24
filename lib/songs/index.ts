@@ -4,6 +4,9 @@ import { songLessonSchema, type SongLesson } from './schema';
 
 const SONGS: SongLesson[] = [songLessonSchema.parse(theme01)];
 
+/** Who reads the key words of a song. Each word is recorded once, in public/audio/lessons. */
+export const SONG_READER = 'Camille';
+
 export function listSongs(): SongLesson[] {
   return SONGS;
 }

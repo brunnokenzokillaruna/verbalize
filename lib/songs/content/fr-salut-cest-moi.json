@@ -7,10 +7,9 @@
   "goal": "Você vai reconhecer cumprimentos e formas de être numa música sobre a chegada ao aeroporto.",
   "audioSrc": "/audio/songs/fr-tema-01.mp3",
   "duration": 88.75,
-  "photo": {
-    "src": "https://images.pexels.com/photos/35150092/pexels-photo-35150092.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "alt": "Um rapaz anda pelo aeroporto puxando uma mala",
-    "credit": "Filipe Braggio"
+  "image": {
+    "src": "/images/lessons/musica-tema-01.webp",
+    "alt": "Camille toca violão e canta no aeroporto, e Lucas bate palmas ao lado da mala"
   },
   "keywords": [
     {

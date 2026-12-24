@@ -33,7 +33,7 @@ export const songLessonSchema = z.object({
   /** Null until the final recording exists: the song stays out of the passport. */
   audioSrc: z.string().nullable(),
   duration: z.number().positive(),
-  photo: z.object({ src: z.string(), alt: z.string(), credit: z.string() }).nullable(),
+  image: z.object({ src: z.string(), alt: z.string() }).nullable(),
   keywords: z
     .array(z.object({ word: z.string(), pt: z.string() }))
     .min(4)

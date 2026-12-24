@@ -132,6 +132,16 @@ Verbalize avoids heavy drop shadows as mere decorations. Instead, depth is conve
 - **Corner Style:** Medium-high radius (`rounded.lg` / 16px).
 - **Interactive Lift:** Cards on the dashboard apply `.card-lift`, elevating `3px` upward on hover with a soft ambient shadow.
 
+### The painted passport (dashboard)
+
+The dashboard follows the painted look of the mascot. It is an open passport on a blue painted table.
+
+- **Paints:** `oliva`, `jeans`, `ocre`, `tinta` and `creme` in `app/globals.css`. Olive is the French cover, navy denim the English one. Ochre belongs to the main action and to the chosen stamp.
+- **Scenes:** each theme opens with a painting from `public/dashboard/cenas`, chosen in `lib/passportScenes.ts`. Keep the left third of a new scene empty: that is where Tuca stands.
+- **Stamps:** a lesson is a postage stamp (`PostageStamp`), with one painted object and one ground colour per lesson type. The ground (`--paint-*`) keeps the hue of the type's ink (`--stamp-ink-*`). Finished lessons get a postmark.
+- **Passport cues:** guilloche rosette, punched number, data fields, machine-readable lines, sewn spine and page edges. They are decoration, so they are the first to go on short screens.
+- **One screen:** scene and stamps scale with the window height, so that the page fits a phone without scrolling.
+
 ## 6. Do's and Don'ts
 
 ### Do:

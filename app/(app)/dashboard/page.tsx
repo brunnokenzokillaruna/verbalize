@@ -3,9 +3,7 @@
 import { useState, useEffect, useMemo } from 'react';
 import { LanguageSwitcherSheet } from '@/components/dashboard/LanguageSwitcherSheet';
 import { PassportSpread } from '@/components/dashboard/PassportSpread';
-import { TucaGreeting } from '@/components/dashboard/TucaGreeting';
 import { LANG_LABEL } from '@/components/dashboard/constants';
-import { PassportDesk } from '@/components/ui/PassportDesk';
 import { useAuthStore } from '@/store/authStore';
 import { useDashboardPregen } from '@/hooks/useDashboardPregen';
 import { updateUser, syncUserProfile, logLesson, updateLessonStats } from '@/services/firestore';
@@ -117,34 +115,17 @@ export default function DashboardPage() {
   }
 
   return (
-    <PassportDesk
-      language={profile.currentTargetLanguage as SupportedLanguage}
-      className="animate-fade-in pb-[calc(6rem+env(safe-area-inset-bottom,0px))] md:pb-6"
-    >
-      <div className="relative w-full max-w-lg mx-auto md:max-w-2xl lg:max-w-4xl xl:max-w-5xl px-0 sm:px-4">
+    <div className="painted-desk animate-fade-in">
+      <div className="mx-auto flex w-full max-w-[1140px] flex-col gap-3">
         {curriculumSyncNotice && (
-          <div className="px-4 pt-3">
-            <CurriculumSyncNoticeBanner
-              notice={curriculumSyncNotice}
-              onDismiss={handleDismissCurriculumNotice}
-            />
-          </div>
+          <CurriculumSyncNoticeBanner notice={curriculumSyncNotice} onDismiss={handleDismissCurriculumNotice} />
         )}
-
-        <TucaGreeting
-          firstName={firstName}
-          currentStreak={currentStreak}
-          totalLessonsCompleted={profile.totalLessonsCompleted}
-          nextLessonTitle={activeLessonObj?.uiTitle}
-          lessonsDone={frontierIndex - catchUp.size}
-          lessonsTotal={allLessons.length}
-        />
 
         <PassportSpread
           language={profile.currentTargetLanguage as SupportedLanguage}
           langName={lang.name}
-          countryCode={lang.countryCode}
           firstName={firstName}
+          holderId={profile.uid}
           allLessons={allLessons}
           frontierIndex={frontierIndex}
           catchUp={catchUp}
@@ -155,7 +136,6 @@ export default function DashboardPage() {
           onOpenSkipModal={() => setShowSkipModal(true)}
           onOpenLanguageSheet={() => setShowLangSheet(true)}
         />
-
       </div>
 
       {showLangSheet && (
@@ -178,24 +158,20 @@ export default function DashboardPage() {
         onConfirm={handleConfirmSkip}
       />
 
-      <style
-        dangerouslySetInnerHTML={{
-          __html: `
-        @keyframes float {
-          0%, 100% { transform: translateY(0); }
-          50% { transform: translateY(-5px); }
-        }
-        @keyframes drawer-slide {
-          from { transform: translateX(100%); }
-          to { transform: translateX(0); }
-        }
-        .animate-drawer-slide {
-          animation: drawer-slide 300ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
-
-      `,
-        }}
-      />
-    </PassportDesk>
+      <style>{DESK_CSS}</style>
+    </div>
   );
 }
+
+/** The blue tabletop the passport lies on, painted like the mascot. */
+const DESK_CSS = `
+.painted-desk {
+  display: flex; align-items: center; min-height: 100dvh; overflow: clip; padding: 8px 8px calc(88px + env(safe-area-inset-bottom, 0px));
+  background: var(--color-jeans-500) url(/dashboard/mesa.webp) center / cover;
+}
+.dark .painted-desk {
+  background-image: linear-gradient(color-mix(in srgb, var(--color-tinta-950) 74%, transparent) 0 0), url(/dashboard/mesa.webp);
+}
+@media (min-width: 768px) { .painted-desk { padding: 24px; } }
+@media (max-width: 767px) { .painted-desk { align-items: flex-start; } }
+`;

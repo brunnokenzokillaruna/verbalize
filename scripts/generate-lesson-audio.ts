@@ -1,5 +1,5 @@
 /**
- * Records every line of the prepared lessons once, in public/audio/lessons.
+ * Records every line of the prepared lessons, and the key words of the French songs, once, in public/audio/lessons.
  * Lines that already have a file are skipped, so running it again costs nothing.
  *
  *   npx tsx scripts/generate-lesson-audio.ts            shows what is missing and its cost
@@ -11,6 +11,7 @@ import { basename, dirname, join } from 'node:path';
 import { getCharacterVoice, recordedLinePath, spokenText } from '../lib/characterVoices';
 import { ELEVENLABS_MODEL_ID, LEARNER_VOICE_SETTINGS } from '../lib/elevenLabsModel';
 import { getSeedLessonScript, listSeedLessonIds } from '../lib/lessonScripts';
+import { listSongs, SONG_READER } from '../lib/songs';
 import { listSpokenLines } from '../lib/lessonScripts/spokenLines';
 
 const PARALLEL = 3;
@@ -39,15 +40,19 @@ const SAY_AS: Record<string, string> = {
 const PUBLIC = join(__dirname, '..', 'public');
 
 const recordings = new Map<string, { file: string; voiceId: string; who: string; text: string }>();
+function addLine(id: string, speaker: string, text: string) {
+  const voice = getCharacterVoice('fr', speaker);
+  if (!voice) throw new Error(`${id}: no voice for ${speaker}`);
+  const file = join(PUBLIC, recordedLinePath(voice, text));
+  recordings.set(file, { file, voiceId: voice.id, who: speaker, text: spokenText(text) });
+}
 for (const id of listSeedLessonIds()) {
   const script = getSeedLessonScript(id);
   if (!script) throw new Error(`Invalid script: ${id}`);
-  for (const { speaker, text } of listSpokenLines(script)) {
-    const voice = getCharacterVoice('fr', speaker);
-    if (!voice) throw new Error(`${id}: no voice for ${speaker}`);
-    const file = join(PUBLIC, recordedLinePath(voice, text));
-    recordings.set(file, { file, voiceId: voice.id, who: speaker, text: spokenText(text) });
-  }
+  for (const { speaker, text } of listSpokenLines(script)) addLine(id, speaker, text);
+}
+for (const song of listSongs().filter((s) => s.language === 'fr')) {
+  for (const { word } of song.keywords) addLine(song.id, SONG_READER, word);
 }
 
 const missing = [...recordings.values()].filter((r) => !existsSync(r.file));
