@@ -1,7 +1,7 @@
 'use client';
 
-import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
-import { X } from 'lucide-react';
+import React, { createContext, useContext, useState, useEffect, useRef, ReactNode } from 'react';
+import { AUTH_CSS } from './authCss';
 import { LoginForm } from './LoginForm';
 import { SignupForm } from './SignupForm';
 
@@ -17,9 +17,17 @@ const AuthModalContext = createContext<AuthModalContextProps | undefined>(undefi
 
 export function AuthModalProvider({ children }: { children: ReactNode }) {
   const [modalType, setModalType] = useState<ModalType>(null);
+  const pressedOutside = useRef(false);
+  const opener = useRef<HTMLElement | null>(null);
 
-  const openModal = (type: ModalType) => setModalType(type);
-  const closeModal = () => setModalType(null);
+  const openModal = (type: ModalType) => {
+    if (!modalType) opener.current = document.activeElement as HTMLElement | null;
+    setModalType(type);
+  };
+  const closeModal = () => {
+    setModalType(null);
+    opener.current?.focus();
+  };
 
   useEffect(() => {
     if (!modalType) return;
@@ -44,29 +52,18 @@ export function AuthModalProvider({ children }: { children: ReactNode }) {
 
       {modalType && (
         <div
-          className="fixed inset-0 z-[110] flex items-center justify-center bg-scrim/60 backdrop-blur-sm animate-fade-in p-4"
-          onClick={closeModal}
+          className="au-backdrop animate-fade-in"
+          onPointerDown={(e) => {
+            pressedOutside.current = e.target === e.currentTarget;
+          }}
+          onClick={(e) => {
+            // Not when a text selection that began in a field ends out here
+            if (pressedOutside.current && e.target === e.currentTarget) closeModal();
+          }}
           role="presentation"
         >
-          <div
-            role="dialog"
-            aria-modal="true"
-            aria-label={modalType === 'login' ? 'Entrar na conta' : 'Criar conta'}
-            className="relative w-full max-w-md max-h-[min(90dvh,720px)] overflow-y-auto overscroll-contain scrollbar-hide animate-scale-in rounded-2xl sm:rounded-3xl shadow-2xl px-4 pt-12 pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:px-8 sm:pt-12 sm:pb-8 lg:px-10 [-webkit-overflow-scrolling:touch]"
-            style={{ backgroundColor: 'var(--color-bg)' }}
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              type="button"
-              onClick={closeModal}
-              className="absolute right-3 top-3 sm:right-4 sm:top-4 z-10 p-2 rounded-full hover:bg-surface-raised transition-colors"
-              aria-label="Fechar modal"
-            >
-              <X size={22} style={{ color: 'var(--color-text-primary)' }} />
-            </button>
-
-            {modalType === 'login' ? <LoginForm /> : <SignupForm />}
-          </div>
+          <style dangerouslySetInnerHTML={{ __html: AUTH_CSS }} />
+          {modalType === 'login' ? <LoginForm /> : <SignupForm />}
         </div>
       )}
     </AuthModalContext.Provider>

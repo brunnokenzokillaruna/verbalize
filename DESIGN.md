@@ -178,6 +178,12 @@ A lesson is one page of the same passport (`LessonDesk`, also used by the music 
 - Rows separated by lines, not cards inside cards. Answers are chips, ochre when chosen. Changes save on their own, and a pill at the bottom of the page says so.
 - Dialogs use `ProfileDialog`. The safe choice is the ochre button.
 
+### The public page and the sign-in sheets
+- **One painting, one screen.** `LandingHero` fills the viewport with a gouache view of Paris and London joined by a bridge (`public/landing/`, one landscape and one portrait file). It never scrolls. Headline and button stand in the empty sky; Tuca stands on the terrace.
+- **Night:** the same painting under a denim `multiply` wash, never a second file.
+- **Tuca proves the headline.** `LandingTuca` shows words that are nearly the same in Portuguese, French and English. A new word must be spelled identically in French and English.
+- **Sheets (`AuthSheet`, `authCss.ts`):** cream paper with Tuca's head over the top edge, from the bottom on phones, centered from 640px. He droops when the form fails and cheers while it loads. The Google button stays paper with the official icon; the only ochre button is the submit.
+
 ### Waiting screens
 
 Outside lessons, a whole-page wait is `PassportLoader`: the closed passport with Tuca behind it, on the painted table (`desk`) or inside a page (`page`). The title says what is being prepared. Waits inside a button or a card keep the small spinner.

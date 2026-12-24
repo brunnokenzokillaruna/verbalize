@@ -930,14 +930,6 @@ body {
   .vz-tactile button:not(:disabled):active { transform: none; }
 }
 
-/* Landing: hide Spline free-tier badge if runtime injects it as DOM */
-.spline-robot-scene a[href*='spline.design'] {
-  display: none !important;
-  visibility: hidden !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-}
-
 /* Scrollable regions without visible scrollbar */
 .scrollbar-hide {
   -ms-overflow-style: none;
