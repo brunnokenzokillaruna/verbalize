@@ -1,0 +1,282 @@
+{
+  "lessonId": "fr-a1-v6-002",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Quem são essas pessoas?",
+  "goal": "Dizer quem é alguém ou o que é uma coisa, com c'est e ce sont.",
+  "startLabel": "Olhar o mural da festa",
+  "newItems": [
+    {
+      "word": "c'est un ami",
+      "pt": "é um amigo",
+      "kind": "chunk"
+    },
+    {
+      "word": "ce sont des amis",
+      "pt": "são amigos",
+      "kind": "chunk"
+    },
+    {
+      "word": "une photo",
+      "pt": "uma foto",
+      "kind": "word"
+    },
+    {
+      "word": "les photos de la fête",
+      "pt": "as fotos da festa",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Quem é quem na festa?",
+      "subtitle": "Quanta gente nova! Toque nas frases e a Camille explica tudo.",
+      "sentences": [
+        {
+          "before": "Nadia ?",
+          "mark": "C'est",
+          "after": "une amie.",
+          "pt": "A Nadia? É uma amiga.",
+          "tone": "blue",
+          "base": "une amie"
+        },
+        {
+          "before": "Monsieur Martin ?",
+          "mark": "C'est",
+          "after": "un voisin.",
+          "pt": "O senhor Martin? É um vizinho.",
+          "tone": "blue",
+          "base": "un voisin"
+        },
+        {
+          "before": "Hugo et Inès ?",
+          "mark": "Ce sont",
+          "after": "des voisins.",
+          "pt": "O Hugo e a Inès? São vizinhos.",
+          "tone": "yellow",
+          "base": "des voisins"
+        },
+        {
+          "before": "Et là ?",
+          "mark": "Ce sont",
+          "after": "des photos.",
+          "pt": "E ali? São fotos.",
+          "tone": "yellow",
+          "base": "des photos"
+        }
+      ],
+      "clue": "Olhe un, une e des na etiqueta. Quando é que a palavra colorida muda?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Lucas ? ___ un ami.",
+          "pt": "O Lucas? É um amigo.",
+          "options": [
+            "C'est",
+            "Ce sont",
+            "Est"
+          ],
+          "answer": "C'est",
+          "hint": "É um amigo só! Olhe o que aconteceu com monsieur Martin.",
+          "base": "un ami",
+          "right": "Boa! Uma pessoa só: c'est. E que amigo, hein?"
+        },
+        {
+          "id": "d2",
+          "sentence": "Camille et Nadia ? ___ des amies.",
+          "pt": "Camille e Nadia? São amigas.",
+          "options": [
+            "C'est",
+            "Ce sont",
+            "Sont"
+          ],
+          "answer": "Ce sont",
+          "hint": "São duas pessoas. Volte ao Hugo e à Inès: como a frase começou?",
+          "base": "des amies",
+          "right": "Na mosca! Mais de uma pessoa: ce sont. E o s de des soa como z."
+        },
+        {
+          "id": "d3",
+          "sentence": "Et ici ? ___ une fête !",
+          "pt": "E aqui? É uma festa!",
+          "options": [
+            "C'est",
+            "Ce sont",
+            "Est"
+          ],
+          "answer": "C'est",
+          "hint": "Festa não é gente, eu sei! Mas é uma só. Siga o mesmo padrão.",
+          "base": "une fête",
+          "right": "Bora dançar! C'est serve para pessoa e para coisa."
+        },
+        {
+          "id": "d4",
+          "sentence": "Et là ? ___ les clés de Camille.",
+          "pt": "E ali? São as chaves da Camille.",
+          "options": [
+            "C'est",
+            "Ce sont",
+            "Sont"
+          ],
+          "answer": "Ce sont",
+          "hint": "Essa não tem un nem des! Mas é uma chave ou são várias?",
+          "base": "les clés de Camille",
+          "right": "Você descobriu a regra inteira! Com les também é ce sont."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "É ou são?",
+      "subtitle": "Só duas formas para apresentar o mundo todo! Toque em cada linha para ouvir.",
+      "rows": [
+        {
+          "from": "um só",
+          "to": "c'est",
+          "example": "C'est un voisin.",
+          "pt": "É um vizinho.",
+          "tone": "blue"
+        },
+        {
+          "from": "nome",
+          "to": "c'est",
+          "example": "C'est Nadia.",
+          "pt": "É a Nadia.",
+          "tone": "blue"
+        },
+        {
+          "from": "vários",
+          "to": "ce sont",
+          "example": "Ce sont des amis.",
+          "pt": "São amigos.",
+          "tone": "yellow"
+        }
+      ],
+      "note": "C'est e ce sont valem para homem, mulher e coisa. Um problema a menos!",
+      "tip": "Na conversa, você também vai ouvir c'est des amis. Para escrever, fique com ce sont."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O português se escondeu em uma das frases. Fuja dela!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “são vizinhos”.",
+          "options": [
+            "Sont des voisins.",
+            "Ce sont des voisins."
+          ],
+          "answer": 1,
+          "right": "Escapou! A gente diz só “são”. Em francês, o ce precisa aparecer.",
+          "hint": "Em português a frase começa direto no “são”. Em francês falta uma palavrinha!"
+        },
+        {
+          "id": "a2",
+          "question": "Você aponta para o Lucas: “ele é um amigo”.",
+          "options": [
+            "C'est un ami.",
+            "Il est un ami."
+          ],
+          "answer": 0,
+          "right": "Boa! Antes de un, une e des, use c'est, mesmo para falar de gente.",
+          "hint": "Muita gente cai nessa! Volte à frase da Nadia: a Camille usou elle est?"
+        },
+        {
+          "id": "a3",
+          "question": "Você fala do Lucas: “ele é canadense”.",
+          "options": [
+            "C'est canadien.",
+            "Il est canadien."
+          ],
+          "answer": 1,
+          "right": "Isso! Aqui não tem un. A nacionalidade vem direto: il est canadien.",
+          "hint": "Lembre da imigração! E repare: nesta frase não aparece un."
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Lucas esqueceu todos os nomes! Ajude com c'est e ce sont.",
+      "words": [
+        "une amie",
+        "un voisin",
+        "des voisins",
+        "les photos",
+        "la fête"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Lucas olha para a Nadia. Diga que é uma amiga.",
+          "models": [
+            "C'est une amie.",
+            "C'est Nadia. C'est une amie.",
+            "Nadia ? C'est une amie."
+          ],
+          "mustHave": [
+            "c'est une amie"
+          ],
+          "help": "C'est…"
+        },
+        {
+          "id": "c2",
+          "task": "Agora ele olha para o Hugo e a Inès. Diga que são vizinhos.",
+          "models": [
+            "Ce sont des voisins.",
+            "Hugo et Inès ? Ce sont des voisins.",
+            "Ce sont Hugo et Inès. Ce sont des voisins."
+          ],
+          "mustHave": [
+            "ce sont des voisins"
+          ],
+          "help": "Ce…"
+        },
+        {
+          "id": "c3",
+          "task": "E no mural? Diga que são as fotos da festa.",
+          "models": [
+            "Ce sont les photos de la fête."
+          ],
+          "mustHave": [
+            "ce sont",
+            "les photos de la fête"
+          ],
+          "help": "Ce sont les…"
+        }
+      ],
+      "done": "Lucas já sabe quem é quem, graças a você! Só falta trocar os telefones."
+    }
+  ]
+}

@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**28 prontas, 450 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**34 prontas, 444 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 25, Voici Camille (`fr-a1-v6-001`), Tema 5: Conhecendo os vizinhos.
+**Próxima a criar:** lição 31, Tu as faim? (`fr-a1-v6-007`), Tema 6: Fome, sede e frio.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 27 | 127 | 14 |
+| A1 | 33 | 121 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -63,12 +63,12 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 25 | ⬜ Falta | DIAL | Voici Camille | `fr-a1-v6-001` |
-| 26 | ⬜ Falta | GRAM | C'est un ami | `fr-a1-v6-002` |
-| 27 | ⬜ Falta | VOC | Qual é o seu número? | `fr-a1-v6-003` |
-| 28 | ⬜ Falta | GRAM | Qu'est-ce que c'est? | `fr-a1-v6-004` |
-| 29 | ⬜ Falta | PRON | Sons nasais | `fr-a1-v6-005` |
-| 30 | ⬜ Falta | MISS | Festa no corredor | `fr-a1-v6-006` |
+| 25 | ✅ Pronta | DIAL | Voici Camille | `fr-a1-v6-001` |
+| 26 | ✅ Pronta | GRAM | C'est un ami | `fr-a1-v6-002` |
+| 27 | ✅ Pronta | VOC | Qual é o seu número? | `fr-a1-v6-003` |
+| 28 | ✅ Pronta | GRAM | Qu'est-ce que c'est? | `fr-a1-v6-004` |
+| 29 | ✅ Pronta | PRON | Sons nasais | `fr-a1-v6-005` |
+| 30 | ✅ Pronta | MISS | Festa no corredor | `fr-a1-v6-006` |
 
 ## Tema 6: Fome, sede e frio (A1)
 

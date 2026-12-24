@@ -1,0 +1,234 @@
+{
+  "lessonId": "fr-a1-v6-005",
+  "language": "fr",
+  "tag": "PRON",
+  "question": "Como falar pelo nariz?",
+  "goal": "Separar os sons de vin, vent e bon, sem pronunciar o n.",
+  "startLabel": "Aquecer o nariz",
+  "newItems": [
+    {
+      "word": "le vin",
+      "pt": "o vinho",
+      "kind": "word"
+    },
+    {
+      "word": "le vent",
+      "pt": "o vento",
+      "kind": "word"
+    },
+    {
+      "word": "bon, bonne",
+      "pt": "bom, boa",
+      "kind": "word"
+    },
+    {
+      "word": "blanc",
+      "pt": "branco",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "contrast",
+      "label": "Diferença",
+      "cta": "Ver a boca",
+      "title": "Qual das duas você ouviu?",
+      "subtitle": "Na festa todo mundo fala ao mesmo tempo! Apure o ouvido, sem pressa.",
+      "items": [
+        {
+          "id": "o1",
+          "options": [
+            {
+              "word": "voisin",
+              "pt": "vizinho"
+            },
+            {
+              "word": "voisine",
+              "pt": "vizinha"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o2",
+          "options": [
+            {
+              "word": "vin",
+              "pt": "vinho"
+            },
+            {
+              "word": "vent",
+              "pt": "vento"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o3",
+          "options": [
+            {
+              "word": "bon",
+              "pt": "bom"
+            },
+            {
+              "word": "bonne",
+              "pt": "boa"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o4",
+          "options": [
+            {
+              "word": "blanc",
+              "pt": "branco"
+            },
+            {
+              "word": "blond",
+              "pt": "loiro"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o5",
+          "options": [
+            {
+              "word": "vin",
+              "pt": "vinho"
+            },
+            {
+              "word": "vent",
+              "pt": "vento"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o6",
+          "options": [
+            {
+              "word": "cent",
+              "pt": "cem"
+            },
+            {
+              "word": "son",
+              "pt": "som"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "hint": "Em voisine e bonne, o n soa. Em vent e blanc a boca abre bem. Em son e blond ela faz bico."
+    },
+    {
+      "type": "mouth",
+      "label": "Boca",
+      "cta": "Gravar a minha voz",
+      "title": "O ar sai pelo nariz",
+      "subtitle": "Nos dois sons, a boca fica aberta e o ar sobe para o nariz. A língua muda de lugar.",
+      "nasal": true,
+      "sounds": [
+        {
+          "word": "vin",
+          "pt": "vinho",
+          "tongue": "front",
+          "caption": "Língua na frente"
+        },
+        {
+          "word": "vent",
+          "pt": "vento",
+          "tongue": "back",
+          "caption": "Língua atrás"
+        }
+      ],
+      "trickTitle": "Truque para não dizer o n",
+      "trick": [
+        "Diga “é” e segure",
+        "Solte o ar pelo nariz também",
+        "Pare sem encostar a língua: vin!"
+      ],
+      "spellings": [
+        {
+          "letters": "an, en",
+          "sound": "“ã” com a boca bem aberta",
+          "words": [
+            "cent",
+            "blanc"
+          ]
+        },
+        {
+          "letters": "in",
+          "sound": "“é” pelo nariz",
+          "words": [
+            "voisin",
+            "vingt"
+          ]
+        },
+        {
+          "letters": "on",
+          "sound": "“õ”, com bico",
+          "words": [
+            "bon",
+            "bonjour"
+          ]
+        },
+        {
+          "letters": "un",
+          "sound": "em Paris, quase igual a in",
+          "words": [
+            "un"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "label": "Gravar",
+      "cta": "Ir para o trava-língua",
+      "title": "Grave e compare",
+      "subtitle": "Ouça a voz nativa, grave a sua e escute as duas.",
+      "items": [
+        {
+          "id": "g1",
+          "text": "Voici mon vois{in}, monsieur Mart{in}.",
+          "pt": "Este é o meu vizinho, o senhor Martin.",
+          "tip": "As letras marcadas são o som de vin. Termine sem encostar a língua."
+        },
+        {
+          "id": "g2",
+          "text": "Il a soix{an}te {an}s, elle a quar{an}te {an}s.",
+          "pt": "Ele tem sessenta anos, ela tem quarenta anos.",
+          "tip": "Agora é o som de vent: abra bem a boca, com a língua para trás."
+        },
+        {
+          "id": "g3",
+          "text": "B{on}soir ! M{on} n{om}, c'est Lucas.",
+          "pt": "Boa noite! O meu nome é Lucas.",
+          "tip": "Faça bico nas letras marcadas! Em nom, o m também não soa."
+        }
+      ]
+    },
+    {
+      "type": "twister",
+      "label": "Trava-língua",
+      "cta": "Concluir a lição",
+      "title": "Os quatro sons juntos",
+      "subtitle": "Vai enrolar, e a graça é essa! Comece devagar.",
+      "id": "tl",
+      "text": "M{on} vois{in} Mart{in} a {un} b{on} v{in} bl{an}c !",
+      "pt": "O meu vizinho Martin tem um bom vinho branco!",
+      "tip": "Tudo o que está marcado sai pelo nariz!"
+    }
+  ]
+}

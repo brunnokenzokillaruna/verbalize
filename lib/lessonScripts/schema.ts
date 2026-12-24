@@ -348,6 +348,8 @@ const mouthStage = z.object({
   sounds: z
     .array(z.object({ word: text, pt: text, tongue: z.enum(['front', 'back']), caption: text }))
     .length(2),
+  /** The air also goes out through the nose, with the lips open. */
+  nasal: z.boolean().optional(),
   trickTitle: text,
   trick: z.array(text).min(2),
   /** Only when the list is not about combinations of letters. */

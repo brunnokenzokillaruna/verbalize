@@ -1,0 +1,177 @@
+{
+  "lessonId": "fr-a1-v6-006",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "Você consegue animar esta festa?",
+  "goal": "Apresentar duas pessoas e trocar telefones.",
+  "startLabel": "Receber a missão",
+  "newItems": [
+    {
+      "word": "un numéro de téléphone",
+      "pt": "um número de telefone",
+      "kind": "chunk"
+    },
+    {
+      "word": "ton numéro",
+      "pt": "o seu número (para amigos)",
+      "kind": "chunk"
+    },
+    {
+      "word": "et toi ?",
+      "pt": "e você?",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "A festa está quase no fim",
+      "subtitle": "Agora é com você! Lucas quer conhecer todo mundo e não quer perder o contato com ninguém.",
+      "image": "/images/lessons/corredor-festa.webp",
+      "board": [],
+      "objectives": [
+        {
+          "id": "nadia",
+          "label": "Apresentar a Nadia"
+        },
+        {
+          "id": "martin",
+          "label": "Apresentar o senhor Martin"
+        },
+        {
+          "id": "telefone",
+          "label": "Trocar telefones"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "voici…",
+          "pt": "este é, esta é"
+        },
+        {
+          "word": "je te présente…",
+          "pt": "eu te apresento…"
+        },
+        {
+          "word": "c'est un voisin",
+          "pt": "é um vizinho"
+        },
+        {
+          "word": "c'est une amie",
+          "pt": "é uma amiga"
+        },
+        {
+          "word": "ton numéro",
+          "pt": "o seu número"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "No corredor, com o Lucas",
+      "speaker": "lucas",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "nadia",
+          "cue": "Salut ! Ça va ? Et là, qui est-ce ?",
+          "cuePt": "Oi! Tudo bem? E ali, quem é?",
+          "prompt": {
+            "task": "Ele aponta para a Nadia. Diga o nome dela e que é uma amiga.",
+            "models": [
+              "C'est Nadia. C'est une amie.",
+              "Voici Nadia, une amie.",
+              "Je te présente Nadia. C'est une amie."
+            ],
+            "mustHave": [
+              "Nadia",
+              "une amie"
+            ],
+            "help": "C'est Nadia…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "martin",
+          "cue": "Enchanté, Nadia ! Et le monsieur, là ?",
+          "cuePt": "Prazer, Nadia! E o senhor ali?",
+          "prompt": {
+            "task": "Apresente o senhor Martin ao Lucas e diga que é um vizinho.",
+            "models": [
+              "Je te présente monsieur Martin. C'est un voisin.",
+              "Voici monsieur Martin, un voisin.",
+              "C'est monsieur Martin. C'est un voisin."
+            ],
+            "mustHave": [
+              "monsieur Martin",
+              "un voisin"
+            ],
+            "help": "Je te présente…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "telefone",
+          "cue": "Il est gentil ! Et toi, ton numéro de téléphone ?",
+          "cuePt": "Ele é simpático! E você, qual é o seu telefone?",
+          "prompt": {
+            "task": "O seu número é 06 39 98 71 80. Diga para ele.",
+            "models": [
+              "C'est le zéro six, trente-neuf, quatre-vingt-dix-huit, soixante et onze, quatre-vingts.",
+              "Mon numéro, c'est le zéro six, trente-neuf, quatre-vingt-dix-huit, soixante et onze, quatre-vingts."
+            ],
+            "mustHave": [
+              "os números 06, 39, 98, 71 e 80, nessa ordem, em palavras ou em algarismos"
+            ],
+            "help": "C'est le zéro six…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "telefone",
+          "cue": "Merci ! Moi, c'est le zéro six, trente-neuf, quatre-vingt-dix-huit, quatre-vingt-dix, soixante-quinze.",
+          "cuePt": "Obrigado! O meu é 06 39 98 90 75.",
+          "prompt": {
+            "task": "Repita os dois últimos números para conferir e agradeça.",
+            "models": [
+              "Quatre-vingt-dix, soixante-quinze. Merci !",
+              "Quatre-vingt-dix, soixante-quinze. Merci, Lucas !"
+            ],
+            "mustHave": [
+              "90 e 75, nessa ordem, em palavras ou em algarismos",
+              "merci"
+            ],
+            "help": "Quatre-vingt…"
+          }
+        }
+      ],
+      "done": "Dois amigos apresentados e um contato novo. A festa foi um sucesso!"
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "Lucas saiu com novos amigos e com o seu número!",
+      "tip": "Na França, celular começa com 06 ou 07."
+    }
+  ]
+}

@@ -32,6 +32,7 @@ O que está pronto e o que falta: [francês](controle-frances.md) e [inglês](co
 Use o arquivo modelo do mesmo tipo como ponto de partida e copie a quantidade de itens por etapa.
 Em `newItems` vai o que entra na página de vocabulário quando a lição termina. Em `verbs` vão os verbos que a lição apresenta, no infinitivo e com tradução (`{ "infinitive": "arriver", "pt": "chegar" }`): é isso que aparece na página de verbos. Lição `VERB` sempre tem `verbs`; nas outras, só quando há verbo novo.
 Vocabulário com muitas palavras ou sem artigo (números, `fr-a1-v5-009`): em `memory`, escolha as cartas em `words` e deixe `articles` de fora.
+Pronúncia de sons nasais (`fr-a1-v6-005`): `nasal: true` na etapa `mouth` desenha a boca aberta e o ar saindo pelo nariz.
 Os campos estão em `lib/lessonScripts/schema.ts` e as regras de coerência em `lib/lessonScripts/check.ts`.
 
 ## Como escrever
@@ -105,6 +106,7 @@ O Tuca é um tucano viajante e parceiro de viagem do aluno: caloroso, brincalhã
 11. Rode `npx tsx test-lesson-scripts.ts`, `npx tsc --noEmit`, o eslint e o build. Abra o pull request e avise o dono.
 
 As chaves `GEMINI_API_KEY` e `ELEVENLABS_API_KEY` vêm do ambiente. Nunca peça uma chave na conversa.
+Quando o ambiente põe as chaves pelo proxy, rode os scripts com `NODE_USE_ENV_PROXY=1` e um valor qualquer nas duas variáveis.
 
 ## Podcast do tema
 

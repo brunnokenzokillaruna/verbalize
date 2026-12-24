@@ -1,0 +1,356 @@
+{
+  "lessonId": "fr-a1-v6-001",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como apresentar alguém em francês?",
+  "goal": "Apresentar uma pessoa a outra, com voici e je te présente.",
+  "startLabel": "Entrar na festa",
+  "newItems": [
+    {
+      "word": "voici",
+      "pt": "aqui está, este é, esta é",
+      "kind": "word"
+    },
+    {
+      "word": "je te présente…",
+      "pt": "eu te apresento…",
+      "kind": "chunk"
+    },
+    {
+      "word": "un voisin, une voisine",
+      "pt": "um vizinho, uma vizinha",
+      "kind": "word"
+    },
+    {
+      "word": "un ami, une amie",
+      "pt": "um amigo, uma amiga",
+      "kind": "word"
+    },
+    {
+      "word": "une fête",
+      "pt": "uma festa",
+      "kind": "word"
+    },
+    {
+      "word": "gentil, gentille",
+      "pt": "simpático, simpática",
+      "kind": "word"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "présenter",
+      "pt": "apresentar"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "camille",
+      "text": "Bonsoir, Lucas ! Bienvenue à la fête !",
+      "pt": "Boa noite, Lucas! Bem-vindo à festa!"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Bonsoir, Camille ! Merci !",
+      "pt": "Boa noite, Camille! Obrigado!"
+    },
+    {
+      "id": "l3",
+      "who": "camille",
+      "text": "Lucas, je te présente monsieur Martin, un voisin.",
+      "pt": "Lucas, eu te apresento o senhor Martin, um vizinho."
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Enchanté, monsieur !",
+      "pt": "Prazer, senhor!"
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Monsieur Martin, voici Lucas, un ami de Montréal.",
+      "pt": "Senhor Martin, este é o Lucas, um amigo de Montreal."
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "Camille, il est très gentil !",
+      "pt": "Camille, ele é muito simpático!"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Et voici Nadia !",
+      "pt": "E esta é a Nadia!",
+      "sceneBreak": "Perto da escada"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Enchanté, Nadia ! Tu es une voisine aussi ?",
+      "pt": "Prazer, Nadia! Você também é vizinha?"
+    },
+    {
+      "id": "l9",
+      "who": "camille",
+      "text": "Oui, une voisine et une amie !",
+      "pt": "Sim, uma vizinha e uma amiga!"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Bonsoir, Hugo ! Bonsoir, Inès ! Je vous présente Camille.",
+      "pt": "Boa noite, Hugo! Boa noite, Inès! Eu apresento a vocês a Camille.",
+      "sceneBreak": "Um pouco depois"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Mais Lucas… Hugo et Inès sont mes voisins !",
+      "pt": "Mas Lucas... O Hugo e a Inès são meus vizinhos!"
+    },
+    {
+      "id": "l12",
+      "who": "lucas",
+      "text": "Oh, pardon !",
+      "pt": "Ah, desculpe!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Festa no corredor do prédio da Camille! Só escute, eu cuido dos salgadinhos.",
+      "image": "/images/lessons/corredor-festa.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "fête",
+        "hôtel",
+        "voisin",
+        "ami",
+        "clé",
+        "gentil"
+      ],
+      "answers": [
+        "fête",
+        "voisin",
+        "ami",
+        "gentil"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/corredor-festa.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Quem é monsieur Martin?",
+          "options": [
+            "Um amigo de Montreal",
+            "Um vizinho",
+            "O pai da Camille"
+          ],
+          "answer": 1,
+          "right": "Que ouvido! Un voisin é um vizinho. E Lucas já gostou dele!",
+          "hint": "Quase! Ouça a primeira cena: o que a Camille diz logo depois do nome dele?"
+        },
+        {
+          "id": "q2",
+          "question": "E a Nadia, quem é?",
+          "options": [
+            "Vizinha e amiga da Camille",
+            "Irmã da Camille",
+            "Amiga do Lucas"
+          ],
+          "answer": 0,
+          "right": "Na mosca! Une voisine et une amie: sorte da Camille.",
+          "hint": "Lucas faz uma pergunta para a Nadia, e a Camille responde. Ouça essa parte!"
+        },
+        {
+          "id": "q3",
+          "question": "Que confusão o Lucas faz no fim?",
+          "options": [
+            "Esquece o nome da Camille",
+            "Entra na festa errada",
+            "Apresenta a Camille aos vizinhos dela"
+          ],
+          "answer": 2,
+          "right": "Boa! Ele se empolgou e apresentou a Camille para quem já a conhece!",
+          "hint": "Essa é divertida! Quem mora no prédio: o Lucas ou a Camille?"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "la fête",
+          "pt": "“A festa”. Soa “fét”, com o é de “café”."
+        },
+        {
+          "line": "l3",
+          "phrase": "je te présente",
+          "pt": "“Eu te apresento”, para um amigo. Depois vem o nome da pessoa."
+        },
+        {
+          "line": "l3",
+          "phrase": "un voisin",
+          "pt": "“Um vizinho”. Para uma mulher: une voisine."
+        },
+        {
+          "line": "l5",
+          "phrase": "voici Lucas",
+          "pt": "“Este é o Lucas”. Voici serve para homem, mulher, um ou vários."
+        },
+        {
+          "line": "l5",
+          "phrase": "un ami",
+          "pt": "“Um amigo”. Para uma mulher: une amie. Ami e amie soam igual; só un e une mudam."
+        },
+        {
+          "line": "l6",
+          "phrase": "gentil",
+          "pt": "“Simpático”. O l do fim é mudo. Para uma mulher: gentille."
+        },
+        {
+          "line": "l10",
+          "phrase": "je vous présente",
+          "pt": "“Eu apresento a vocês”. Com vous também dá para falar com um desconhecido."
+        },
+        {
+          "line": "l11",
+          "phrase": "mes voisins",
+          "pt": "“Meus vizinhos”. Você já viu mon passeport. Com vários, é mes."
+        }
+      ],
+      "tip": "Voici é prima de voilà! As duas mostram alguém ou alguma coisa que está na sua frente."
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "A porta abriu e a festa é sua! Respire fundo e responda em voz alta.",
+      "speaker": "lucas",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "camille",
+          "cue": "Bonsoir ! Bienvenue à la fête !",
+          "cuePt": "Boa noite! Boas-vindas à festa!",
+          "task": "É noite. Cumprimente a Camille e agradeça.",
+          "model": "Bonsoir, Camille ! Merci !",
+          "alsoOk": [
+            "Bonsoir ! Merci !",
+            "Bonsoir, merci !",
+            "Salut, Camille ! Merci !"
+          ],
+          "mustHave": [
+            "um cumprimento",
+            "merci"
+          ],
+          "help": "Bonsoir…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "Je te présente monsieur Martin, un voisin.",
+          "cuePt": "Eu te apresento o senhor Martin, um vizinho.",
+          "task": "Diga ao senhor Martin que é um prazer.",
+          "model": "Enchanté, monsieur !",
+          "alsoOk": [
+            "Enchantée, monsieur !",
+            "Enchanté !",
+            "Enchantée !",
+            "Bonsoir, monsieur ! Enchanté !"
+          ],
+          "mustHave": [
+            "enchanté ou enchantée"
+          ],
+          "help": "Enchant…"
+        },
+        {
+          "id": "t3",
+          "speaker": "lucas",
+          "cue": "Salut ! Moi, je suis Lucas, un ami de Camille.",
+          "cuePt": "Oi! Eu sou o Lucas, um amigo da Camille.",
+          "task": "A Nadia está ao seu lado. Apresente a Nadia ao Lucas.",
+          "model": "Lucas, je te présente Nadia.",
+          "alsoOk": [
+            "Je te présente Nadia.",
+            "Je te présente Nadia, une amie.",
+            "Voici Nadia !",
+            "Lucas, voici Nadia."
+          ],
+          "mustHave": [
+            "je te présente ou voici",
+            "Nadia"
+          ],
+          "help": "Lucas, je te…"
+        },
+        {
+          "id": "t4",
+          "speaker": "lucas",
+          "cue": "Enchanté, Nadia ! Tu es une amie de Camille ?",
+          "cuePt": "Prazer, Nadia! Você é amiga da Camille?",
+          "task": "Responda por ela: “Sim, uma amiga e uma vizinha”.",
+          "model": "Oui, une amie et une voisine.",
+          "alsoOk": [
+            "Oui, une voisine et une amie.",
+            "Oui, Nadia est une amie et une voisine.",
+            "Oui, c'est une amie et une voisine."
+          ],
+          "mustHave": [
+            "une amie",
+            "une voisine"
+          ],
+          "help": "Oui, une amie…"
+        },
+        {
+          "id": "t5",
+          "speaker": "lucas",
+          "cue": "Et elle ?",
+          "cuePt": "E ela?",
+          "task": "Lucas brinca: ele aponta para a Camille! Entre na brincadeira e diga “esta é a Camille”.",
+          "model": "Voici Camille !",
+          "alsoOk": [
+            "Lucas, voici Camille !",
+            "Voici Camille, une amie !",
+            "Je te présente Camille !"
+          ],
+          "mustHave": [
+            "voici ou je te présente",
+            "Camille"
+          ],
+          "help": "Voi…"
+        }
+      ],
+      "done": "Você apresentou todo mundo, até quem já se conhecia! Essa festa é sua!"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "lessonId": "fr-a1-v6-004",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "O que tem dentro do presente?",
+  "goal": "Perguntar quem é e o que é, com qui est-ce e qu'est-ce que c'est.",
+  "startLabel": "Buscar o prêmio do Lucas",
+  "newItems": [
+    {
+      "word": "qui est-ce ?",
+      "pt": "quem é?",
+      "kind": "expression"
+    },
+    {
+      "word": "qu'est-ce que c'est ?",
+      "pt": "o que é isso?",
+      "kind": "expression"
+    },
+    {
+      "word": "un cadeau",
+      "pt": "um presente",
+      "kind": "word"
+    },
+    {
+      "word": "un téléphone",
+      "pt": "um telefone",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Que pergunta combina?",
+      "subtitle": "Lucas ganhou o sorteio, e eu estou curioso! Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Et là,",
+          "mark": "qui est-ce ?",
+          "after": "C'est Nadia.",
+          "pt": "E ali, quem é? É a Nadia.",
+          "tone": "pink",
+          "base": "Nadia"
+        },
+        {
+          "before": "Et là,",
+          "mark": "qu'est-ce que c'est ?",
+          "after": "C'est un cadeau.",
+          "pt": "E ali, o que é isso? É um presente.",
+          "tone": "blue",
+          "base": "un cadeau"
+        },
+        {
+          "before": "Et là,",
+          "mark": "qui est-ce ?",
+          "after": "Ce sont des voisins.",
+          "pt": "E ali, quem é? São vizinhos.",
+          "tone": "pink",
+          "base": "des voisins"
+        }
+      ],
+      "clue": "Leia só as etiquetas: quais são gente? Quais são coisa? Agora olhe as cores!"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "___ C'est monsieur Martin.",
+          "pt": "Quem é? É o senhor Martin.",
+          "options": [
+            "Qu'est-ce que c'est ?",
+            "Qui est ?",
+            "Qui est-ce ?"
+          ],
+          "answer": "Qui est-ce ?",
+          "hint": "O senhor Martin não é um presente! Que pergunta serviu para a Nadia?",
+          "base": "monsieur Martin",
+          "right": "Boa! Para gente, a pergunta é qui est-ce."
+        },
+        {
+          "id": "d2",
+          "sentence": "___ C'est un téléphone.",
+          "pt": "O que é isso? É um telefone.",
+          "options": [
+            "Qu'est-ce que c'est ?",
+            "Qui est-ce ?",
+            "Que est ?"
+          ],
+          "answer": "Qu'est-ce que c'est ?",
+          "hint": "Telefone é coisa, mesmo quando fala! Olhe a frase do presente.",
+          "base": "un téléphone",
+          "right": "Alô? Acertou! Para coisa, é qu'est-ce que c'est."
+        },
+        {
+          "id": "d3",
+          "sentence": "___ Ce sont des photos.",
+          "pt": "O que é isso? São fotos.",
+          "options": [
+            "Qui est-ce ?",
+            "Qu'est-ce que c'est ?"
+          ],
+          "answer": "Qu'est-ce que c'est ?",
+          "hint": "São várias, mas são gente ou coisa? Lembre do presente.",
+          "base": "des photos",
+          "right": "Você descobriu tudo! Uma coisa ou várias, a pergunta não muda."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Gente ou coisa?",
+      "subtitle": "Duas perguntas prontas, e a resposta você já conhece! Toque para ouvir.",
+      "rows": [
+        {
+          "from": "gente",
+          "to": "qui est-ce ?",
+          "example": "Qui est-ce ?",
+          "pt": "Quem é?",
+          "tone": "pink"
+        },
+        {
+          "from": "coisa",
+          "to": "qu'est-ce que c'est ?",
+          "example": "Qu'est-ce que c'est ?",
+          "pt": "O que é isso?",
+          "tone": "blue"
+        }
+      ],
+      "note": "Uma pessoa ou várias, uma coisa ou várias: as duas perguntas nunca mudam.",
+      "tip": "Soa curtinho: “késs-que-cé”! Entre amigos, vale também c'est quoi ?"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Uma das perguntas é cilada. Você já tem tudo para fugir dela!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Batem à porta. Você quer dizer “quem é?”.",
+          "options": [
+            "Qui est ?",
+            "Qui est-ce ?"
+          ],
+          "answer": 1,
+          "right": "Pode abrir! Em francês, “quem é?” precisa do ce no fim.",
+          "hint": "“Quem é” parece completo para a gente. Em francês falta um pedacinho no fim!"
+        },
+        {
+          "id": "a2",
+          "question": "Você vê um objeto estranho e quer dizer “o que é isso?”.",
+          "options": [
+            "Qu'est-ce que c'est ?",
+            "Que c'est ça ?"
+          ],
+          "answer": 0,
+          "right": "Na mosca! É um bloco só: decore como se fosse uma palavra comprida.",
+          "hint": "Uma delas foi montada palavra por palavra. Qual você já ouviu na festa?"
+        },
+        {
+          "id": "a3",
+          "question": "Você vê o Hugo e a Inès e quer saber quem são.",
+          "options": [
+            "Qui sont-ce ?",
+            "Qui est-ce ?"
+          ],
+          "answer": 1,
+          "right": "Escapou! São dois, mas a pergunta continua a mesma.",
+          "hint": "São duas pessoas, sim. Mas lembra o que acontecia com a pergunta dos vizinhos?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Hora de matar a curiosidade! Pergunte sem medo: em festa pode.",
+      "words": [
+        "qui",
+        "est-ce",
+        "qu'est-ce que",
+        "un cadeau"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Chegou alguém que você não conhece. Pergunte à Camille quem é.",
+          "models": [
+            "Qui est-ce ?",
+            "Camille, qui est-ce ?",
+            "Et là, qui est-ce ?",
+            "C'est qui ?"
+          ],
+          "mustHave": [
+            "qui est-ce ou c'est qui"
+          ],
+          "help": "Qui…"
+        },
+        {
+          "id": "c2",
+          "task": "Tem uma coisa estranha em cima da mesa! Pergunte o que é.",
+          "models": [
+            "Qu'est-ce que c'est ?",
+            "Et là, qu'est-ce que c'est ?",
+            "C'est quoi ?"
+          ],
+          "mustHave": [
+            "qu'est-ce que c'est ou c'est quoi"
+          ],
+          "help": "Qu'est-ce…"
+        },
+        {
+          "id": "c3",
+          "task": "Agora Lucas quer saber o que é essa coisa. Diga que é um presente.",
+          "models": [
+            "C'est un cadeau.",
+            "Lucas, c'est un cadeau !"
+          ],
+          "mustHave": [
+            "c'est un cadeau"
+          ],
+          "help": "C'est…"
+        }
+      ],
+      "done": "Você já pode perguntar sobre tudo e todos! Só não me pergunte quem comeu o bolo."
+    }
+  ]
+}
