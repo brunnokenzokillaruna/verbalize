@@ -49,9 +49,9 @@ export function BottomNav() {
               key={href}
               href={href}
               aria-current={isActive ? 'page' : undefined}
-              className="vz-nav-link relative flex min-w-0 flex-1 flex-col items-center justify-center gap-[3px] rounded-[16px] py-2 min-h-[52px]"
+              className="vz-nav-link relative flex min-w-0 flex-1 flex-col items-center justify-center gap-[5px] rounded-[16px] py-2 min-h-[52px]"
             >
-              <NavIcon item={item} size={27} />
+              <NavIcon item={item} size={22} />
               <span className={`max-w-full truncate text-[11px] leading-none ${isActive ? 'font-bold' : 'font-semibold'}`}>
                 {label}
               </span>
