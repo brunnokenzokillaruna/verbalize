@@ -7,8 +7,6 @@ import type { TucaAccessory } from '@/lib/tucaAcessorios';
 type PaintedNoticeProps = {
   /** Painting behind it all: one for wide screens and one for upright phones. */
   art: { wide: string; tall: string };
-  /** `ground`: the painting sits at the bottom and its sky goes up behind the words. */
-  artPosition?: 'full' | 'ground';
   title: string;
   text: string;
   /** Buttons or links, with the classes `ld-btn` and `ld-btn is-main`. */
@@ -21,9 +19,9 @@ type PaintedNoticeProps = {
 };
 
 /** One painted screen with a message and Tuca in the scene, in the look of the public page. */
-export function PaintedNotice({ art, artPosition = 'full', title, text, actions, tuca, line, props }: PaintedNoticeProps) {
+export function PaintedNotice({ art, title, text, actions, tuca, line, props }: PaintedNoticeProps) {
   return (
-    <div className={`ld pn is-${artPosition}`}>
+    <div className="ld pn">
       <style dangerouslySetInnerHTML={{ __html: LANDING_CSS + NOTICE_CSS }} />
       <picture>
         <source media="(orientation: portrait)" srcSet={art.tall} />
@@ -73,14 +71,13 @@ const NOTICE_CSS = `
 .pn-barrier { height: clamp(76px, 14dvh, 200px); }
 .pn-cone { height: clamp(70px, 13dvh, 180px); margin: 0 0 -8px -26px; }
 .pn-cone.is-small { height: clamp(52px, 9.5dvh, 130px); margin: 0 -18px -12px 0; z-index: 1; }
+/* In front of the foot of the signpost */
+.pn-cone.is-front { z-index: 1; height: clamp(58px, 10dvh, 140px); margin: 0 0 -12px clamp(-58px, -5.5dvh, -40px); }
 
 /* The signpost: what is written on it is text, over a blank painted board */
 .pn-sign { position: relative; margin: 0 0 -6px 18px; }
 .pn-sign img { height: clamp(120px, 23dvh, 270px); }
 .pn-sign b { position: absolute; top: 38.6%; left: 50%; transform: translate(-50%, -50%); font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: clamp(27px, 5.2dvh, 60px); line-height: 1; letter-spacing: -0.02em; color: var(--color-tinta-900); }
-
-/* A painting with little sky: it goes to the bottom and melts into the paper above */
-.pn.is-ground .ld-art { inset: auto 0 0; height: 69%; object-position: 50% 100%; -webkit-mask-image: linear-gradient(transparent, var(--color-preto) 26%); mask-image: linear-gradient(transparent, var(--color-preto) 26%); }
 
 /* Upright phones: Tuca speaks over the scene, so the objects get the room beside him */
 @media (orientation: portrait) and (max-width: 599px) {
@@ -89,7 +86,7 @@ const NOTICE_CSS = `
   .pn .ld-bubble { position: absolute; right: 0; bottom: 100%; max-width: 262px; margin: 0; transform-origin: 20% 100%; }
   .pn .ld-bubble::after { top: 100%; right: auto; bottom: auto; left: 34px; border: 9px solid transparent; border-top-color: var(--color-creme-50); border-bottom-width: 0; }
   .pn-barrier { height: clamp(64px, 11dvh, 96px); }
-  .pn-cone:not(.is-small) { display: none; }
+  .pn-cone:not(.is-small, .is-front) { display: none; }
   .pn-sign { margin-left: 22px; }
   .pn-sign img { height: clamp(110px, 19dvh, 170px); }
   .pn-sign b { font-size: clamp(25px, 4.3dvh, 38px); }
@@ -101,7 +98,6 @@ const NOTICE_CSS = `
   .pn .ld-bubble { max-width: 300px; padding: 12px 18px 13px; }
 }
 @media (orientation: landscape) and (max-height: 520px) {
-  .pn.is-ground .ld-art { height: 60%; }
   .pn .ld-copy h1 { max-width: none; font-size: 26px; }
   .pn .ld-copy p { margin-top: 4px; font-size: 15px; }
 }

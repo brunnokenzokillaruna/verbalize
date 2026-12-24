@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { OPEN_COURSES } from '@/lib/pausedCourses';
 
 export const SITE_URL = 'https://verbalize.pineclair.com';
 
@@ -7,7 +6,7 @@ export const ogImage = {
   url: '/opengraph-image',
   width: 1200,
   height: 630,
-  alt: `Verbalize — Aprenda ${OPEN_COURSES} com micro-histórias`,
+  alt: 'Verbalize — Aprenda francês e inglês com micro-histórias',
 } as const;
 
 export function withOgImage(

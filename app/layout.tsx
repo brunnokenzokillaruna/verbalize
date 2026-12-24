@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { Fraunces, DM_Sans } from 'next/font/google';
 import { ThemeProvider } from '@/components/ThemeProvider';
-import { OPEN_COURSES } from '@/lib/pausedCourses';
 import { SITE_URL } from '@/lib/siteMetadata';
 import './globals.css';
 
@@ -22,18 +21,18 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `Verbalize — Aprenda ${OPEN_COURSES} com micro-histórias`,
+    default: 'Verbalize — Aprenda francês e inglês com micro-histórias',
     template: '%s | Verbalize',
   },
   description:
-    `Aprenda ${OPEN_COURSES} com micro-histórias, pontes gramaticais e revisão espaçada. Método Ponte Português para brasileiros.`,
+    'Aprenda francês e inglês com micro-histórias, pontes gramaticais e revisão espaçada. Método Ponte Português para brasileiros.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: `Verbalize — Aprenda ${OPEN_COURSES} com micro-histórias`,
+    title: 'Verbalize — Aprenda francês e inglês com micro-histórias',
     description:
-      `Micro-lições de ${OPEN_COURSES} para brasileiros: histórias contextuais, pontes gramaticais e revisão espaçada inteligente.`,
+      'Micro-lições de francês e inglês para brasileiros: histórias contextuais, pontes gramaticais e revisão espaçada inteligente.',
     url: SITE_URL,
     siteName: 'Verbalize',
     locale: 'pt_BR',
@@ -41,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `Verbalize — Aprenda ${OPEN_COURSES} com micro-histórias`,
+    title: 'Verbalize — Aprenda francês e inglês com micro-histórias',
     description:
-      `Micro-lições de ${OPEN_COURSES} para brasileiros: histórias contextuais, pontes gramaticais e revisão espaçada inteligente.`,
+      'Micro-lições de francês e inglês para brasileiros: histórias contextuais, pontes gramaticais e revisão espaçada inteligente.',
   },
 };
 

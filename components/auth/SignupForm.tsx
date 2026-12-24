@@ -15,7 +15,6 @@ import {
   AuthSheet,
   AuthSubmitButton,
 } from '@/components/auth/AuthFormLayout';
-import { OPEN_COURSES_TITLE } from '@/lib/pausedCourses';
 import { Input } from '@/components/ui/Input';
 
 /** The three things a good password has, ticked while the person types. */
@@ -126,7 +125,7 @@ export function SignupForm() {
   return (
     <AuthSheet
       title="Crie sua conta grátis"
-      description={`${OPEN_COURSES_TITLE} a partir do seu português.`}
+      description="Francês e inglês a partir do seu português."
       mood={error ? 'error' : loadingEmail || loadingGoogle ? 'loading' : 'idle'}
     >
 
