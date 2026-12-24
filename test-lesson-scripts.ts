@@ -5,7 +5,7 @@
  * Run: npx tsx test-lesson-scripts.ts
  */
 import assert from 'node:assert/strict';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { getLessonById } from './lib/curriculum';
 import { getSeedLessonScript, listSeedLessonIds } from './lib/lessonScripts';
 import { hasLessonScript } from './lib/lessonScripts/ids';
@@ -18,6 +18,7 @@ import {
 } from './lib/lessonScripts/lifecycle';
 import { getCharacterVoice, recordedLinePath } from './lib/characterVoices';
 import { listSpokenLines } from './lib/lessonScripts/spokenLines';
+import { renderLessonStatus, STATUS_FILES } from './scripts/lessons/statusReport';
 import { scriptToHook } from './lib/lessonScripts/toHook';
 
 const ids = listSeedLessonIds();
@@ -103,5 +104,13 @@ assert.deepEqual(healthAfterCheck(health, 'corrected'), { status: 'testing', cle
 health = healthAfterCheck(health, 'clean');
 assert.equal(health.status, 'stable');
 assert.equal(healthAfterReport().status, 'testing');
+
+// ── Tracking list ────────────────────────────────────────────────────────────
+for (const { language, file } of STATUS_FILES)
+  assert.equal(
+    readFileSync(file, 'utf8'),
+    renderLessonStatus(language).markdown,
+    `${file} is out of date: run npx tsx scripts/lessons/status.ts`,
+  );
 
 console.log('✅ lesson scripts');

@@ -90,7 +90,7 @@
             "–"
           ],
           "audio": "je suis",
-          "hint": "Je e tu terminam com a mesma letra neste verbo."
+          "hint": "Lembre da primeira cena: Je suis Lucas."
         },
         {
           "id": "b2",
@@ -129,7 +129,7 @@
             "ez"
           ],
           "audio": "nous sommes",
-          "hint": "Este verbo foge da regra: aqui não tem ons."
+          "hint": "Lembre da cena no aeroporto: Nous sommes à l'aéroport."
         },
         {
           "id": "b5",
@@ -142,7 +142,7 @@
             "ons"
           ],
           "audio": "vous êtes",
-          "hint": "Este verbo foge da regra: aqui não tem ez."
+          "hint": "Aqui o fim não é como em vous arrivez. Tem um s mudo."
         },
         {
           "id": "b6",
