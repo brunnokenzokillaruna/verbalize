@@ -26,15 +26,14 @@ export function ChatTranscript({
     return (
       <div className="flex flex-1 items-center justify-center px-6 py-10 text-center">
         <p className="text-[15px] leading-relaxed text-text-secondary max-w-xs">
-          Quando a sessão começar, a conversa aparece aqui com tradução e correções das suas
-          falas.
+          A conversa aparece aqui, com a tradução e as correções das suas falas.
         </p>
       </div>
     );
   }
 
   return (
-    <div className="flex flex-1 flex-col gap-4 overflow-y-auto px-4 py-5 sm:px-6">
+    <div className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto overscroll-contain px-4 py-5 sm:px-6">
       {messages.map((m) => (
         <MessageBubble
           key={m.id}

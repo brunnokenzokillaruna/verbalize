@@ -89,7 +89,7 @@ export function BriefingStage({ script, stage, onNext }: StageProps<StageOf<'bri
               <li
                 key={row.time}
                 className={`grid grid-cols-[4.75rem_minmax(0,1fr)_auto] gap-2 py-3 text-[17px] font-semibold tabular-nums ${
-                  row.gone ? 'opacity-65' : 'text-amarelo-400'
+                  row.gone ? 'opacity-65' : 'text-ocre-400'
                 }`}
               >
                 <span>{row.time}</span>

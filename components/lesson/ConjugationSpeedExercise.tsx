@@ -90,7 +90,7 @@ export function ConjugationSpeedExercise({
   const accentSoftEnd = isDrill ? 'color-mix(in srgb, var(--color-verb) 4%, transparent)' : 'color-mix(in srgb, var(--color-verb) 6%, transparent)';
 
   return (
-    <div className="flex flex-col gap-7">
+    <div className="flex flex-col gap-5">
       {!isDrill && (
         <div
           className="flex items-start gap-3 rounded-xl p-4"
@@ -102,7 +102,7 @@ export function ConjugationSpeedExercise({
           <BridgeIcon kind="raio" size="sm" />
           <div className="flex flex-col gap-1">
             <span
-              className="text-[9px] font-black uppercase tracking-[0.2em]"
+              className="text-[14px] font-bold"
               style={{ color: accent }}
             >
               Conjugação Relâmpago
@@ -125,25 +125,25 @@ export function ConjugationSpeedExercise({
           border: `2px solid ${accentBorder}`,
         }}
       >
-        <p className="text-[10px] font-black uppercase tracking-[0.25em] mb-3 opacity-60" style={{ color: 'var(--color-text-muted)' }}>
+        <p className="text-[15px] font-bold mb-2 text-text-secondary">
           {tenseLabel}
         </p>
         <div className="flex items-baseline justify-center gap-3 flex-wrap">
           <span
-            className="text-2xl font-black"
+            className="text-[26px] font-bold"
             style={{ color: accent }}
           >
             {data.pronoun}
           </span>
           <span className="text-lg text-[var(--color-text-muted)]">+</span>
           <span
-            className="text-2xl font-black italic"
+            className="text-[26px] font-bold italic"
             style={{ color: 'var(--color-text-primary)' }}
           >
             {data.verb}
           </span>
           <span className="text-lg text-[var(--color-text-muted)]">=</span>
-          <span className="text-2xl font-black text-[var(--color-text-muted)]">?</span>
+          <span className="text-[26px] font-bold text-[var(--color-text-muted)]">?</span>
         </div>
       </div>
 
@@ -182,7 +182,7 @@ export function ConjugationSpeedExercise({
               type="button"
               disabled={answered || selectedIndex !== null}
               onClick={() => handleSelect(i)}
-              className="rounded-xl px-4 py-3.5 text-center text-base font-bold transition-all duration-300 active:scale-[0.97]"
+              className="rounded-xl min-h-14 px-3 py-3 text-center text-[17px] font-bold transition-all duration-300 active:scale-[0.97]"
               style={{
                 backgroundColor: bgColor,
                 border: `2px solid ${borderColor}`,
@@ -209,7 +209,7 @@ export function ConjugationSpeedExercise({
             <p className="text-sm font-semibold italic leading-relaxed" style={{ color: 'var(--color-text-primary)' }}>
               {data.exampleSentence}
             </p>
-            <p className="mt-1.5 text-xs italic text-[var(--color-text-muted)]">
+            <p className="mt-1.5 text-[14px] text-[var(--color-text-muted)]">
               {data.translation}
             </p>
           </div>

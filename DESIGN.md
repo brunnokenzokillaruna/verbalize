@@ -132,6 +132,56 @@ Verbalize avoids heavy drop shadows as mere decorations. Instead, depth is conve
 - **Corner Style:** Medium-high radius (`rounded.lg` / 16px).
 - **Interactive Lift:** Cards on the dashboard apply `.card-lift`, elevating `3px` upward on hover with a soft ambient shadow.
 
+### The painted passport (dashboard)
+
+The dashboard follows the painted look of the mascot. It is an open passport on a blue painted table.
+
+- **Paints:** `oliva`, `jeans`, `ocre`, `tinta` and `creme` in `app/globals.css`. Olive is the French cover, navy denim the English one. Ochre belongs to the main action and to the chosen stamp.
+- **Scenes:** each theme opens with a painting from `public/dashboard/cenas`, chosen in `lib/passportScenes.ts`. Keep the left third of a new scene empty: that is where Tuca stands.
+- **Stamps:** a lesson is a postage stamp (`PostageStamp`), with one painted object and one ground colour per lesson type. The ground (`--paint-*`) keeps the hue of the type's ink (`--stamp-ink-*`). Finished lessons get a postmark.
+- **Passport cues:** guilloche rosette, punched number, data fields, machine-readable lines, sewn spine and page edges. They are decoration, so they are the first to go on short screens.
+- **One screen:** scene and stamps scale with the window height, so that the page fits a phone without scrolling.
+
+### The lesson page
+
+A lesson is one page of the same passport (`LessonDesk`, also used by the music lesson). On phones the paper fills the screen; from 1100px it lies on the painted table.
+
+- **Tokens:** `LessonDesk` swaps the shared tokens for paints, so lesson components keep using `bg-surface`, `text-primary` and so on. Lesson type colours (`--type-cover-*`, `--stamp-ink-*`) become the gouache of the stamps.
+- **Header:** a leather strip in the cover colour. Finished steps are gold, the current one is cream.
+- **Main button:** ochre (`LESSON_CTA_PAINT`), as on the dashboard. After an answer it takes the colour of the result.
+- **Opening:** the painting of the theme, Tuca, and the stamp the lesson earns. The same stamp gets its postmark on the final screen.
+
+### The conversation page (roleplay)
+
+- One spread of the passport (`.rp-*` in `features/roleplay-chat/roleplayCss.ts`) with the height of the window. The page never scrolls: the painting gives up space first, and in a live talk only the transcript scrolls.
+- Left page: the place of the chosen scene (`sceneArt.ts`), Tuca, the mission and the ochre button. Right page: every scene of the level at once, then the two practice settings. On phones the settings sit behind one button over the painting.
+- Each scene is a painted object (`public/roleplay/<id>.webp`) on a cream card, in the dark theme too. A new preset needs an object and a place.
+- `PaintedDesk` is the blue tabletop, `paintedThemeCss` gives the painted colour tokens to a page, and `LevelMenu` is the wax-seal level button.
+
+### The vocabulary page
+
+- One spread of the passport (`.vb-*` in `components/ui/passportBookCss.ts`) with the height of the window. Left page: the library painting, Tuca and today's review. Right page: the words, and only their list scrolls. Phones show one page at a time, behind two tabs.
+- A word is a card with its photo. Words with no photo show the painted luggage tag (`public/vocabulary/etiqueta.webp`), which always sits on cream.
+- Reviews open in `ReviewDesk`: one page on the painted table, with the leather strip on top (close, progress, count) and one ochre button at the bottom. Answers never sit on top of the card.
+- In "Em frases", the word is hidden until the learner answers when the word itself is the answer.
+
+### The verbs page
+
+- Same spread as the vocabulary (`PassportBook`). Left page: the workshop painting, Tuca and the one-minute drill. Right page: one field that filters the learner's verbs and conjugates any other, then the verbs.
+- An open verb (`.is-verb`) keeps the spread: photo, meaning and tenses on the left; forms and examples on the right, with the next tense pinned at the bottom. Phones stack them, and only the forms scroll.
+- Photos of verbs come from Pexels. Only fixed pieces are painted: the boot on a card without a photo, the workshop on an open verb without one.
+- The drill runs in `ReviewDesk`, with the time as the bar on the strap. Options never move when the answer appears.
+
+### The profile page
+
+- Same spread (`PassportBook`, plus `components/profile/profileCss.ts`). Left page: the stamping desk, Tuca, the holder of the passport, three numbers and "Continuar o curso". Right page: Progresso, Gostos or Conta. Phones show the four as tabs.
+- Rows separated by lines, not cards inside cards. Answers are chips, ochre when chosen. Changes save on their own, and a pill at the bottom of the page says so.
+- Dialogs use `ProfileDialog`. The safe choice is the ochre button.
+
+### Waiting screens
+
+Outside lessons, a whole-page wait is `PassportLoader`: the closed passport with Tuca behind it, on the painted table (`desk`) or inside a page (`page`). The title says what is being prepared. Waits inside a button or a card keep the small spinner.
+
 ## 6. Do's and Don'ts
 
 ### Do:

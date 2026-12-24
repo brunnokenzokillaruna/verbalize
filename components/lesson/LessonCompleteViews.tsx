@@ -9,6 +9,7 @@ import { useAuthStore } from '@/store/authStore';
 import { useLessonStore } from '@/store/lessonStore';
 import { fetchUserProfile } from '@/services/firestore';
 import { getWeeklyProductionBreakdown } from '@/lib/productionStatsHelpers';
+import { getPassportLessonNumber } from '@/lib/curriculum/passportThemes';
 import { JUST_STAMPED_KEY } from '@/components/dashboard/lessonStampConfig';
 
 type LessonCompleteViewsProps = {
@@ -83,6 +84,7 @@ export function LessonCompleteViews({ onExit }: LessonCompleteViewsProps) {
         weeklyProduction={weeklyProduction}
         lessonTag={store.lesson.tag}
         lessonId={store.lesson.id}
+        lessonNumber={getPassportLessonNumber(store.lesson)}
         onExit={onExit}
       />
     );
@@ -96,6 +98,7 @@ export function LessonCompleteViews({ onExit }: LessonCompleteViewsProps) {
       weeklyProduction={weeklyProduction}
       lessonTag={store.lesson?.tag}
       lessonId={store.lesson?.id}
+      lessonNumber={store.lesson ? getPassportLessonNumber(store.lesson) : undefined}
       onExit={onExit}
     />
   );

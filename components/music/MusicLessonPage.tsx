@@ -3,6 +3,7 @@
 import { useCallback } from 'react';
 import { useRouter } from 'next/navigation';
 import { OPEN_STOPS_KEY } from '@/components/dashboard/lessonStampConfig';
+import { LessonDesk } from '@/components/lesson/LessonDesk';
 import { MusicLesson } from '@/components/music/MusicLesson';
 import type { SongLesson } from '@/lib/songs/schema';
 import { updateUser } from '@/services/firestore';
@@ -30,5 +31,9 @@ export function MusicLessonPage({ song }: { song: SongLesson }) {
     router.push('/dashboard');
   }
 
-  return <MusicLesson song={song} onExit={exit} onFinish={finish} />;
+  return (
+    <LessonDesk language={song.language}>
+      <MusicLesson song={song} onExit={exit} onFinish={finish} />
+    </LessonDesk>
+  );
 }

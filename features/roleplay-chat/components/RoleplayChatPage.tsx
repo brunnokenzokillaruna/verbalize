@@ -1,33 +1,34 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
-import {
-  FileText,
-  Headphones,
-  Loader2,
-  Mic,
-} from 'lucide-react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { createPortal } from 'react-dom';
+import { FileText, Loader2, Mic } from 'lucide-react';
 import { generateRoleplayDebrief } from '@/app/actions/generateRoleplayDebrief';
 import { useAuthStore } from '@/store/authStore';
-import { PassportDesk, PassportPageHeader } from '@/components/ui/PassportDesk';
-import { CollapsibleSection } from '@/components/ui/CollapsibleSection';
+import { ALL_LEVELS } from '@/components/dashboard/constants';
+import { LevelHere, LevelMenu, PASSPORT_CONTROLS_CSS } from '@/components/dashboard/PassportControls';
+import { PASSPORT_COVERS } from '@/components/dashboard/passportCovers';
+import { PASSPORT_CSS } from '@/components/dashboard/passportCss';
+import { TucaScene } from '@/components/dashboard/TucaScene';
+import { useTucaTips, type TucaLine } from '@/components/dashboard/useTucaTips';
+import { PaintedDesk } from '@/components/ui/PaintedDesk';
 import { useLiveRoleplaySession } from '@/hooks/useLiveRoleplaySession';
 import { ChatTranscript } from '@/features/roleplay-chat/components/ChatTranscript';
 import { CustomScenarioSetup } from '@/features/roleplay-chat/components/CustomScenarioSetup';
-import { LevelSelector } from '@/features/roleplay-chat/components/LevelSelector';
+import { PracticeSettings, PracticeSettingsMenu } from '@/features/roleplay-chat/components/PracticeSettings';
 import { RoleplayDebrief } from '@/features/roleplay-chat/components/RoleplayDebrief';
-import { ScenarioBrief } from '@/features/roleplay-chat/components/ScenarioBrief';
-import { ScenarioPicker } from '@/features/roleplay-chat/components/ScenarioPicker';
-import { SegmentedControl } from '@/features/roleplay-chat/components/SegmentedControl';
-import { SessionContextBar } from '@/features/roleplay-chat/components/SessionContextBar';
+import { SceneMission } from '@/features/roleplay-chat/components/SceneMission';
+import { ScenePicker } from '@/features/roleplay-chat/components/ScenePicker';
 import { SessionControls } from '@/features/roleplay-chat/components/SessionControls';
 import { SupportButtons } from '@/features/roleplay-chat/components/SupportButtons';
-import { ThemeSceneCard } from '@/features/roleplay-chat/components/ThemeSceneCard';
 import { buildThemeScenario } from '@/features/roleplay-chat/curriculumContext';
 import { getLearnerCurriculumContext } from '@/features/roleplay-chat/learnerCurriculum';
+import { ROLEPLAY_CSS } from '@/features/roleplay-chat/roleplayCss';
+import { getRoleplayPlace } from '@/features/roleplay-chat/sceneArt';
+import { LEVEL_THEME_PT } from '@/features/roleplay-chat/scenarioText';
 import {
-  getScenarioById,
   getLearnerScenarios,
+  getScenarioById,
   sortScenariosForLearner,
 } from '@/features/roleplay-chat/scenarios';
 import type {
@@ -51,30 +52,16 @@ function defaultPresetFor(
   return sortScenariosForLearner(getLearnerScenarios(level, language), learnerTheme)[0] ?? null;
 }
 
-const CORRECTION_OPTIONS = [
-  { value: 'fluency' as CorrectionMode, labelPt: 'Fluência' },
-  { value: 'study' as CorrectionMode, labelPt: 'Estudo' },
+/** Tuca's tips before a conversation. */
+const TIPS: TucaLine[] = [
+  { text: 'Escolha a cena e fale do seu jeito. Pode errar à vontade!', expression: 'animado' },
+  { text: 'Travou? Dá para pedir ajuda no meio da conversa.', expression: 'piscadinha' },
+  { text: 'Fale alto e sem pressa. O personagem espera você terminar.', expression: 'feliz' },
 ];
 
-function labelFor<T extends string>(options: { value: T; labelPt: string }[], value: T): string {
-  return options.find((o) => o.value === value)?.labelPt ?? '';
-}
-
-const INTENSITY_OPTIONS = [
-  { value: 'gentle' as RoleplayIntensity, labelPt: 'Tranquilo' },
-  { value: 'normal' as RoleplayIntensity, labelPt: 'Normal' },
-  { value: 'challenging' as RoleplayIntensity, labelPt: 'Desafiador' },
-];
-
-const CORRECTION_HINT: Record<CorrectionMode, string> = {
-  fluency: 'Nada interrompe a cena — as correções aparecem no fim da conversa.',
-  study: 'A correção aparece embaixo de cada fala sua, durante a conversa.',
-};
-
-const INTENSITY_HINT: Record<RoleplayIntensity, string> = {
-  gentle: 'O personagem fala pouco por vez e ajuda antes de você pedir.',
-  normal: 'Ritmo natural para o seu nível.',
-  challenging: 'O personagem cobra respostas mais completas e cria imprevistos.',
+const CUSTOM_LINE: TucaLine = {
+  text: 'Conte onde vocês estão e o que você quer resolver. Eu cuido dos papéis.',
+  expression: 'animado',
 };
 
 export function RoleplayChatPage() {
@@ -266,253 +253,180 @@ export function RoleplayChatPage() {
     await reset();
   }
 
-  // The mobile dock covers the bottom ~4.625rem (incl. its margin). Keep CTAs and
-  // session controls above it.
-  const mobileNavClearance =
-    'pb-[calc(6rem+env(safe-area-inset-bottom,0px))] md:pb-8';
-  /** The scene picker gets two columns on wide screens; the chat keeps one. */
-  const wideSetup = showSetup && setupMode === 'presets';
-  const stickyAboveNav =
-    'bottom-[calc(4.625rem+env(safe-area-inset-bottom,0px))] md:bottom-0';
+  const customizing = showSetup && setupMode === 'custom';
+  const tuca = useTucaTips(TIPS, customizing ? CUSTOM_LINE : undefined);
+  const presets = useMemo(
+    () => sortScenariosForLearner(getLearnerScenarios(level, language), learnerTheme),
+    [level, language, learnerTheme],
+  );
+  const cover = PASSPORT_COVERS[language];
+  const place = getRoleplayPlace(customizing ? null : scenario, language, curriculum?.themeTitlePt ?? '');
 
   return (
-    <PassportDesk language={language} className={mobileNavClearance}>
-      <PassportPageHeader
-        Icon={Headphones}
-        language={language}
-        widthClass={wideSetup ? 'max-w-2xl lg:max-w-5xl' : 'max-w-2xl'}
-        title="Conversar"
-        subtitle="Escolha uma cena e converse por voz com um personagem. As correções aparecem na tela."
-      />
-    <div className={`mx-auto w-full max-w-2xl px-2.5 sm:px-5 ${wideSetup ? 'lg:max-w-5xl' : ''}`}>
-    <div className="vz-sheet">
-    <div className="vz-sheet-paper flex min-h-[60dvh] flex-col">
-
-      {showSetup ? (
-        <>
-          <div
-            className={`flex flex-1 flex-col gap-6 px-4 py-5 pb-6 sm:gap-8 sm:px-6 sm:py-6 ${
-              wideSetup ? 'lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:items-start lg:gap-x-8 lg:gap-y-6' : ''
-            }`}
-          >
-            {setupMode === 'custom' ? (
-              <CustomScenarioSetup
-                level={level}
-                onReady={handleCustomReady}
-                onCancel={() => setSetupMode('presets')}
-              />
-            ) : (
-              <>
-                <section aria-labelledby="scene-heading" className="flex flex-col gap-3">
-                  <div className="flex flex-col gap-1">
-                    <h2
-                      id="scene-heading"
-                      className="font-display text-[19px] sm:text-xl font-bold leading-tight tracking-tight text-text-primary"
-                    >
-                      Escolha a cena
-                    </h2>
-                    <LevelSelector
-                      level={level}
-                      fromProfile={!levelTouchedRef.current && profileLevel === level}
-                      onChange={handleLevelChange}
-                    />
-                  </div>
-                  {themeFitsLevel && (
-                    <ThemeSceneCard
-                      scenario={themeFitsLevel}
-                      active={scenario?.id === 'theme'}
-                      onSelect={handleThemeSelect}
+    <PaintedDesk className="rp-desk">
+      <style dangerouslySetInnerHTML={{ __html: PASSPORT_CSS + PASSPORT_CONTROLS_CSS + ROLEPLAY_CSS }} />
+      <h1 className="sr-only">Conversar</h1>
+      <div
+        className="pp-shell mx-auto max-w-[1140px]"
+        style={{ '--pp-cover': cover.cover, '--pp-cover-deep': cover.coverDeep, '--vz-cover': cover.cover, '--vz-cover-deep': cover.coverDeep } as CSSProperties}
+      >
+        <div className="pp-book rp-book">
+          <div className={`rp-sheet ${showSetup ? (customizing ? 'is-custom' : 'is-setup') : 'is-talk'}`}>
+            {/* The painting, on the left page */}
+            <div className="rp-scene">
+              <div key={place.src} className="rp-scene-art">
+                <TucaScene scene={place} {...tuca} />
+              </div>
+              {showSetup && (
+                <div className="pp-controls">
+                  <LevelMenu
+                    level={level}
+                    buttonSub={LEVEL_THEME_PT[level]}
+                    options={ALL_LEVELS.map((l) => ({
+                      level: l,
+                      sub: LEVEL_THEME_PT[l],
+                      trailing: l === profileLevel ? <LevelHere /> : null,
+                    }))}
+                    onPick={handleLevelChange}
+                  />
+                  {!customizing && (
+                    <PracticeSettingsMenu
+                      correctionMode={correctionMode}
+                      intensity={intensity}
+                      onCorrectionMode={setCorrectionMode}
+                      onIntensity={setIntensity}
                     />
                   )}
-                  <ScenarioPicker
-                    level={level}
-                    language={language}
-                    selectedId={scenario?.id ?? null}
+                </div>
+              )}
+            </div>
+
+            {customizing ? (
+              <div className="rp-custom">
+                <CustomScenarioSetup level={level} onReady={handleCustomReady} onCancel={() => setSetupMode('presets')} />
+              </div>
+            ) : (
+              scenario && (
+                <SceneMission
+                  key={scenario.id === 'custom' ? scenario.titlePt : scenario.id}
+                  scenario={scenario}
+                  completed={debrief?.completedGoalIndexes}
+                />
+              )
+            )}
+
+            {showSetup && !customizing && (
+              <>
+                <section className="rp-picker" aria-labelledby="scene-heading">
+                  <h2 id="scene-heading" className="rp-heading">
+                    Com quem você quer falar hoje?
+                  </h2>
+                  <ScenePicker
+                    themeScene={themeFitsLevel}
+                    presets={presets}
+                    selected={scenario}
                     learnerTheme={learnerTheme}
-                    onSelect={handlePresetSelect}
+                    onSelectTheme={handleThemeSelect}
+                    onSelectPreset={handlePresetSelect}
                     onCreateCustom={() => setSetupMode('custom')}
                   />
+                  <div className="rp-settings">
+                    <PracticeSettings
+                      correctionMode={correctionMode}
+                      intensity={intensity}
+                      onCorrectionMode={setCorrectionMode}
+                      onIntensity={setIntensity}
+                    />
+                  </div>
                 </section>
 
-                {/* Wide screens: the mission and settings sit beside the scenes. */}
-                <div className="flex flex-col gap-6 sm:gap-8 lg:gap-6">
-                  {scenario && <ScenarioBrief scenario={scenario} />}
-
-                  {/* Phones: folded into one row that shows the current choices. */}
-                  <CollapsibleSection
-                    title="Como você quer praticar"
-                    description="Dá para mudar a cada conversa."
-                    summary={`Correções: ${labelFor(CORRECTION_OPTIONS, correctionMode)} · Ritmo: ${labelFor(INTENSITY_OPTIONS, intensity)}`}
-                    gapClassName="gap-4"
-                  >
-                    <SegmentedControl
-                      label="Correções"
-                      hint={CORRECTION_HINT[correctionMode]}
-                      options={CORRECTION_OPTIONS}
-                      value={correctionMode}
-                      onChange={setCorrectionMode}
-                    />
-                    <SegmentedControl
-                      label="Ritmo do personagem"
-                      hint={INTENSITY_HINT[intensity]}
-                      options={INTENSITY_OPTIONS}
-                      value={intensity}
-                      onChange={setIntensity}
-                    />
-                  </CollapsibleSection>
+                <div className="rp-go">
+                  {error && (
+                    <p role="alert" className="bg-error-bg text-error mb-2.5 rounded-xl px-3.5 py-2 text-[14px] font-semibold">
+                      {error}
+                    </p>
+                  )}
+                  <button type="button" disabled={!scenario} onClick={() => void start()} className="pp-cta rp-cta">
+                    <Mic size={19} strokeWidth={2.4} aria-hidden="true" />
+                    Começar a conversa
+                  </button>
                 </div>
               </>
             )}
 
-            {error && (
-              <p
-                className="rounded-xl px-4 py-3 text-sm lg:col-span-2"
-                style={{
-                  backgroundColor: 'var(--color-error-bg)',
-                  color: 'var(--color-error)',
-                }}
-                role="alert"
-              >
-                {error}
-              </p>
+            {!showSetup && (
+              <div className="rp-talk">
+                {error && (
+                  <p role="alert" className="bg-error-bg text-error mx-4 mt-3 rounded-xl px-3.5 py-2 text-[14px] font-semibold">
+                    {error}
+                  </p>
+                )}
+                <ChatTranscript
+                  messages={messages}
+                  characterName={scenario?.characterName ?? 'Parceiro'}
+                  speakingMessageId={speakingMessageId}
+                  narratedRange={narratedRange}
+                />
+                {reviewingCorrections && (
+                  <p className="text-text-secondary flex items-center justify-center gap-2 px-4 pb-2 text-[14px]">
+                    <Loader2 size={14} className="animate-spin" aria-hidden="true" />
+                    Revisando suas falas…
+                  </p>
+                )}
+                {sessionFinished ? (
+                  <div className="rp-done">
+                    <p className="text-text-primary text-[15px] font-semibold">
+                      Conversa concluída. Releia suas falas ou veja o resumo.
+                    </p>
+                    <div className="mt-2.5 flex gap-2.5">
+                      <button type="button" onClick={() => void handleOpenDebrief()} className="pp-cta rp-cta">
+                        <FileText size={18} aria-hidden="true" />
+                        Ver resumo
+                      </button>
+                      <button type="button" onClick={() => void handleChangeScenario()} className="pp-ghost-btn">
+                        Outra cena
+                      </button>
+                    </div>
+                  </div>
+                ) : (
+                  <>
+                    <SupportButtons disabled={status !== 'live'} onSend={sendCoachNote} />
+                    <SessionControls
+                      status={status}
+                      micEnabled={micEnabled}
+                      isAssistantSpeaking={isAssistantSpeaking}
+                      onToggleMic={() => {
+                        playSound('tap');
+                        void toggleMic();
+                      }}
+                      onEnd={() => void stop()}
+                    />
+                  </>
+                )}
+              </div>
             )}
           </div>
+        </div>
+      </div>
 
-          {setupMode === 'presets' && (
-            <div
-              className={`sticky z-20 rounded-b-[16px] px-4 pt-3 pb-3 sm:px-6 ${stickyAboveNav}`}
-              style={{
-                backgroundColor: 'var(--vz-paper-2)',
-                borderTop: '1px solid var(--color-border)',
-              }}
-            >
-              {/* Primary CTA stays visible above the mobile nav */}
-              <button
-                type="button"
-                disabled={!scenario}
-                onClick={() => void start()}
-                className="flex h-[52px] w-full items-center justify-center gap-2 rounded-xl px-4 text-[15px] font-bold transition-transform active:translate-y-0.5 disabled:opacity-40 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-                style={{
-                  color: 'var(--color-on-cover)',
-                  background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
-                  boxShadow: '0 3px 0 var(--color-primary-dark)',
-                }}
-              >
-                <Mic size={18} className="shrink-0" aria-hidden />
-                <span className="truncate">
-                  Começar conversa{scenario ? `: ${scenario.titlePt}` : ''}
-                </span>
-              </button>
-            </div>
-          )}
-        </>
-      ) : (
-        <>
-          {scenario && (
-            <SessionContextBar
-              titlePt={scenario.titlePt}
-              userRolePt={scenario.userRolePt}
-              aiRolePt={scenario.characterRolePt}
-              objectivePt={scenario.objectivePt}
+      {/* On the body, so that it covers the phone dock */}
+      {showDebrief &&
+        createPortal(
+          <div className="rp-desk">
+            <RoleplayDebrief
+              isOpen={showDebrief}
+              debrief={debrief}
+              loading={debriefLoading}
               goalsPt={goalsPt}
-              level={level}
+              canIncreaseIntensity={intensity !== 'challenging'}
+              onClose={() => setShowDebrief(false)}
+              onAgain={() => void handleAgain()}
+              onAgainHarder={() => void handleAgain(intensity === 'gentle' ? 'normal' : 'challenging')}
+              onChangeScenario={() => void handleChangeScenario()}
             />
-          )}
-
-          {error && (
-            <p className="px-4 py-2 text-sm text-[var(--color-error,var(--color-error))]" role="alert">
-              {error}
-            </p>
-          )}
-
-          <ChatTranscript
-            messages={messages}
-            characterName={scenario?.characterName ?? 'Parceiro'}
-            speakingMessageId={speakingMessageId}
-            narratedRange={narratedRange}
-          />
-
-          {reviewingCorrections && (
-            <p className="flex items-center justify-center gap-2 px-4 pb-2 text-[13px] text-text-muted">
-              <Loader2 size={14} className="animate-spin" />
-              Revisando suas falas…
-            </p>
-          )}
-
-          {sessionFinished ? (
-            <div
-              className="mx-4 mb-3 rounded-2xl p-3.5"
-              style={{
-                backgroundColor: 'var(--color-surface)',
-                border: '1.5px solid var(--color-border)',
-              }}
-            >
-              <h2 className="font-display text-[19px] font-bold leading-tight text-text-primary">Conversa concluída</h2>
-              <p className="mt-1 text-sm text-text-secondary leading-snug">
-                Releia as falas e as correções acima. Quando quiser, veja seu resumo.
-              </p>
-              <div className="mt-3 flex gap-2">
-                <button
-                  type="button"
-                  onClick={() => void handleOpenDebrief()}
-                  className="flex min-h-[48px] flex-1 items-center justify-center gap-2 rounded-xl py-3 text-[15px] font-bold cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                  style={{
-                    color: 'var(--color-on-cover)',
-                    background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
-                    boxShadow: '0 3px 0 var(--color-primary-dark)',
-                  }}
-                >
-                  <FileText size={17} />
-                  Ver resumo
-                </button>
-                <button
-                  type="button"
-                  onClick={() => void handleChangeScenario()}
-                  className="rounded-xl px-4 py-3 text-sm font-bold cursor-pointer"
-                  style={{
-                    backgroundColor: 'var(--color-bg)',
-                    border: '1.5px solid var(--color-border)',
-                    color: 'var(--color-text-secondary)',
-                  }}
-                >
-                  Outra cena
-                </button>
-              </div>
-            </div>
-          ) : (
-            <>
-              <SupportButtons disabled={status !== 'live'} onSend={sendCoachNote} />
-              <SessionControls
-                status={status}
-                micEnabled={micEnabled}
-                isAssistantSpeaking={isAssistantSpeaking}
-                onToggleMic={() => {
-                  playSound('tap');
-                  void toggleMic();
-                }}
-                onEnd={() => void stop()}
-              />
-            </>
-          )}
-        </>
-      )}
-
-      <RoleplayDebrief
-        isOpen={showDebrief}
-        debrief={debrief}
-        loading={debriefLoading}
-        goalsPt={goalsPt}
-        canIncreaseIntensity={intensity !== 'challenging'}
-        onClose={() => setShowDebrief(false)}
-        onAgain={() => void handleAgain()}
-        onAgainHarder={() =>
-          void handleAgain(intensity === 'gentle' ? 'normal' : 'challenging')
-        }
-        onChangeScenario={() => void handleChangeScenario()}
-      />
-    </div>
-    </div>
-    </div>
-    </PassportDesk>
+          </div>,
+          document.body,
+        )}
+    </PaintedDesk>
   );
 }

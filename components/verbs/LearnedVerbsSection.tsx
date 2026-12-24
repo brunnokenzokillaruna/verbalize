@@ -2,13 +2,13 @@
 
 import { useMemo, useState } from 'react';
 import Image from 'next/image';
-import { ChevronRight, Search } from 'lucide-react';
-import { SectionHeading } from '@/components/ui/SectionHeading';
+import { ArrowDownAZ, Clock3, Search, X } from 'lucide-react';
 import { isVandertrampVerb } from '@/lib/pedagogy/vandertramp';
+import { normalizeForSearch } from '@/utils/vocabPageHelpers';
 import type { SupportedLanguage } from '@/types';
 
-/** Verbs shown before "Mostrar todos" in the recent view. */
-const PREVIEW_COUNT = 8;
+/** Verbs shown before "Mostrar mais" in the recent view. */
+const PREVIEW_COUNT = 24;
 
 export type LearnedVerb = {
   id: string;
@@ -23,244 +23,183 @@ type SortMode = 'recent' | 'alpha';
 type LearnedVerbsSectionProps = {
   verbs: LearnedVerb[];
   query: string;
+  placeholder: string;
+  error: string | null;
   language: SupportedLanguage;
-  /** Open one of the learner's verbs. */
+  onQueryChange: (query: string) => void;
+  /** Open the conjugation of any verb, from the list or typed. */
   onOpen: (word: string) => void;
-  /** Conjugate the typed text (a verb not in the list). */
-  onConjugate: (word: string) => void;
 };
 
-function normalize(value: string) {
-  return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-}
-
-function VerbRow({
-  verb,
-  showEtreBadge,
-  onClick,
-}: {
-  verb: LearnedVerb;
-  showEtreBadge: boolean;
-  onClick: () => void;
-}) {
-  const translation = verb.translation?.trim();
+function VerbCard({ verb, usesEtre, onClick }: { verb: LearnedVerb; usesEtre: boolean; onClick: () => void }) {
   return (
-    <li>
-      <button
-        type="button"
-        onClick={onClick}
-        className="group flex min-h-[60px] w-full items-center gap-3 rounded-xl border border-border bg-surface px-4 py-2.5 text-left transition-colors hover:border-border-strong active:translate-y-px cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-      >
-        <span
-          className="relative flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-lg"
-          style={{ backgroundColor: 'var(--color-verb-bg)' }}
-          aria-hidden
-        >
-          {verb.imageUrl ? (
-            <Image src={verb.imageUrl} alt="" fill sizes="44px" className="object-cover" />
-          ) : (
-            <span className="font-display text-[17px] font-bold" style={{ color: 'var(--color-verb)' }}>
-              {verb.word.charAt(0).toUpperCase()}
+    <button type="button" onClick={onClick} className="vb-card vb-verb">
+      <span className="vb-photo block w-full">
+        {verb.imageUrl ? (
+          <Image src={verb.imageUrl} alt="" fill sizes="(max-width: 768px) 45vw, 200px" className="object-cover" />
+        ) : (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src="/verbs/bota.webp" alt="" className="vb-photo-tag" draggable={false} />
+        )}
+      </span>
+      <span className="vb-card-text w-full">
+        <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <span className="vb-word">{verb.word}</span>
+          {usesEtre && (
+            <span className="vb-badge" title="Usa être no passé composé">
+              être
             </span>
           )}
         </span>
-        <span className="min-w-0 flex-1">
-          <span className="flex min-w-0 items-center gap-2">
-            <span className="truncate font-display text-[17px] font-bold leading-tight text-text-primary">
-              {verb.word}
-            </span>
-            {showEtreBadge && (
-              <span
-                className="shrink-0 rounded-md px-1.5 py-0.5 text-[11px] font-bold"
-                style={{ color: 'var(--color-verb)', backgroundColor: 'var(--color-verb-bg)' }}
-                title="Usa être no passé composé (DR MRS VANDERTRAMP)"
-              >
-                être
-              </span>
-            )}
-          </span>
-          <span
-            className={`mt-0.5 block truncate text-[13px] ${
-              translation ? 'text-text-secondary' : 'italic text-text-muted'
-            }`}
-          >
-            {translation || 'tradução a caminho…'}
-          </span>
+        <span className={`vb-meaning ${verb.translation ? '' : 'italic'}`}>
+          {verb.translation || 'tradução a caminho…'}
         </span>
-        <ChevronRight
-          size={18}
-          className="shrink-0 text-text-muted transition-transform group-hover:translate-x-0.5"
-          aria-hidden
-        />
-      </button>
-    </li>
+      </span>
+    </button>
   );
 }
 
-function SortToggle({ value, onChange }: { value: SortMode; onChange: (mode: SortMode) => void }) {
-  const options: { key: SortMode; label: string }[] = [
-    { key: 'recent', label: 'Recentes' },
-    { key: 'alpha', label: 'A–Z' },
-  ];
-  return (
-    <div className="flex rounded-lg border border-border bg-surface-raised p-0.5" role="group" aria-label="Ordenar verbos">
-      {options.map(({ key, label }) => {
-        const active = value === key;
-        return (
-          <button
-            key={key}
-            type="button"
-            aria-pressed={active}
-            onClick={() => onChange(key)}
-            className={`rounded-md px-3 py-1.5 text-[13px] font-semibold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
-              active ? 'bg-surface text-text-primary shadow-sm' : 'text-text-muted hover:text-text-primary'
-            }`}
-          >
-            {label}
-          </button>
-        );
-      })}
-    </div>
-  );
-}
-
+/** Right page: one field that filters the learner's verbs and conjugates any other, then the verbs. */
 export function LearnedVerbsSection({
   verbs,
   query,
+  placeholder,
+  error,
   language,
+  onQueryChange,
   onOpen,
-  onConjugate,
 }: LearnedVerbsSectionProps) {
   const [sort, setSort] = useState<SortMode>('recent');
   const [showAll, setShowAll] = useState(false);
 
-  const showEtre = (word: string) => language === 'fr' && isVandertrampVerb(word);
-
-  const byRecent = useMemo(() => [...verbs].sort((a, b) => b.firstSeen - a.firstSeen), [verbs]);
-  const byLetter = useMemo(() => {
-    const groups = new Map<string, LearnedVerb[]>();
-    const sorted = [...verbs].sort((a, b) => a.word.localeCompare(b.word, language));
-    for (const verb of sorted) {
-      const letter = normalize(verb.word).charAt(0).toUpperCase() || '#';
-      groups.set(letter, [...(groups.get(letter) ?? []), verb]);
-    }
-    return [...groups.entries()];
-  }, [verbs, language]);
-
   const trimmed = query.trim();
-  const needle = normalize(trimmed);
+  const needle = normalizeForSearch(trimmed);
+
+  const sorted = useMemo(
+    () =>
+      sort === 'recent'
+        ? [...verbs].sort((a, b) => b.firstSeen - a.firstSeen)
+        : [...verbs].sort((a, b) => a.word.localeCompare(b.word, language)),
+    [verbs, sort, language],
+  );
   const results = useMemo(() => {
-    if (!needle) return [];
+    if (!needle) return sorted;
     return verbs
-      .filter((v) => normalize(v.word).includes(needle) || normalize(v.translation ?? '').includes(needle))
+      .filter(
+        (v) => normalizeForSearch(v.word).includes(needle) || normalizeForSearch(v.translation ?? '').includes(needle),
+      )
       .sort((a, b) => {
         // Verbs that start with the query come first.
-        const aStarts = normalize(a.word).startsWith(needle) ? 0 : 1;
-        const bStarts = normalize(b.word).startsWith(needle) ? 0 : 1;
+        const aStarts = normalizeForSearch(a.word).startsWith(needle) ? 0 : 1;
+        const bStarts = normalizeForSearch(b.word).startsWith(needle) ? 0 : 1;
         return aStarts - bStarts || a.word.localeCompare(b.word, language);
       });
-  }, [verbs, needle, language]);
+  }, [verbs, sorted, needle, language]);
 
-  // ── Searching ───────────────────────────────────────────────────────────────
-  if (needle) {
-    const exact = results.some((v) => normalize(v.word) === needle);
-    return (
-      <section aria-labelledby="verbs-results-heading" className="flex flex-col gap-3 animate-fade-in">
-        <SectionHeading
-          id="verbs-results-heading"
-          title={results.length > 0 ? 'Nos seus verbos' : 'Fora da sua lista'}
-          description={
-            results.length > 0
-              ? `${results.length} ${results.length === 1 ? 'verbo combina' : 'verbos combinam'} com “${trimmed}”.`
-              : `Você ainda não viu “${trimmed}” nas lições, mas pode conjugar mesmo assim.`
-          }
-        />
-        <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-          {results.map((verb) => (
-            <VerbRow key={verb.id} verb={verb} showEtreBadge={showEtre(verb.word)} onClick={() => onOpen(verb.word)} />
-          ))}
-          {!exact && (
-            <li className="sm:col-span-2">
-              <button
-                type="button"
-                onClick={() => onConjugate(trimmed)}
-                className="flex min-h-[56px] w-full items-center gap-3 rounded-xl border border-dashed border-border-strong px-4 py-2.5 text-left transition-colors hover:bg-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-              >
-                <Search size={16} className="shrink-0 text-text-muted" aria-hidden />
-                <span className="min-w-0 flex-1 text-[15px] text-text-secondary">
-                  Conjugar <span className="font-display font-bold text-text-primary">{trimmed}</span>
-                </span>
-                <ChevronRight size={18} className="shrink-0 text-text-muted" aria-hidden />
-              </button>
-            </li>
-          )}
-        </ul>
-      </section>
-    );
-  }
-
-  if (verbs.length === 0) return null;
-
-  // ── Browsing ────────────────────────────────────────────────────────────────
-  const recentVisible = showAll ? byRecent : byRecent.slice(0, PREVIEW_COUNT);
-  const hiddenCount = byRecent.length - recentVisible.length;
+  const exact = results.some((v) => normalizeForSearch(v.word) === needle);
+  const visible = needle || showAll || sort === 'alpha' ? results : results.slice(0, PREVIEW_COUNT);
+  const hiddenCount = results.length - visible.length;
 
   return (
-    <section aria-labelledby="verbs-list-heading" className="flex flex-col gap-3">
-      <SectionHeading
-        id="verbs-list-heading"
-        title="Seus verbos"
-        description={`${verbs.length} ${verbs.length === 1 ? 'verbo visto' : 'verbos vistos'} nas lições.`}
-        aside={<SortToggle value={sort} onChange={setSort} />}
-      />
+    <section aria-labelledby="verbs-heading" className="vb-right">
+      <div className="vb-words-head">
+        <h2 id="verbs-heading" className="vb-title vb-words-title">
+          Seus verbos
+        </h2>
+        {verbs.length > 0 && (
+          <p className="vb-verbs-count">
+            {verbs.length} {verbs.length === 1 ? 'visto' : 'vistos'} nas lições
+          </p>
+        )}
+      </div>
 
-      {sort === 'recent' ? (
-        <>
-          <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-            {recentVisible.map((verb) => (
-              <VerbRow key={verb.id} verb={verb} showEtreBadge={showEtre(verb.word)} onClick={() => onOpen(verb.word)} />
-            ))}
-          </ul>
-          {hiddenCount > 0 && (
-            <button
-              type="button"
-              onClick={() => setShowAll(true)}
-              className="self-center rounded-xl px-4 py-2.5 text-sm font-bold text-primary hover:bg-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary dark:text-text-primary"
-            >
-              Mostrar mais {hiddenCount}
+      <form
+        role="search"
+        className="vb-tools pb-3"
+        onSubmit={(event) => {
+          event.preventDefault();
+          if (trimmed) onOpen(trimmed);
+        }}
+      >
+        <div className="vb-search">
+          <Search size={18} aria-hidden="true" />
+          <input
+            type="search"
+            enterKeyHint="search"
+            autoComplete="off"
+            autoCapitalize="none"
+            spellCheck={false}
+            value={query}
+            onChange={(event) => onQueryChange(event.target.value)}
+            placeholder={placeholder}
+            aria-label="Qual verbo você quer ver?"
+          />
+          {query && (
+            <button type="button" onClick={() => onQueryChange('')} aria-label="Limpar busca">
+              <X size={17} />
             </button>
           )}
-        </>
-      ) : (
-        <div className="flex flex-col gap-4">
-          {byLetter.length > 3 && (
-            <nav aria-label="Ir para a letra" className="flex flex-wrap gap-1.5">
-              {byLetter.map(([letter]) => (
-                <a
-                  key={letter}
-                  href={`#verbs-letter-${letter}`}
-                  className="flex h-9 min-w-9 items-center justify-center rounded-lg border border-border bg-surface px-2 text-sm font-bold text-text-secondary hover:border-border-strong hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                >
-                  {letter}
-                </a>
-              ))}
-            </nav>
-          )}
-          {byLetter.map(([letter, list]) => (
-            <div key={letter} id={`verbs-letter-${letter}`} className="flex scroll-mt-6 flex-col gap-2">
-              <h3 className="flex items-center gap-3 font-display text-base font-bold text-text-muted">
-                {letter}
-                <span className="h-px flex-1 bg-border" aria-hidden />
-              </h3>
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {list.map((verb) => (
-                  <VerbRow key={verb.id} verb={verb} showEtreBadge={showEtre(verb.word)} onClick={() => onOpen(verb.word)} />
-                ))}
-              </ul>
+        </div>
+        {trimmed ? (
+          <button type="submit" className="vb-conjugate">
+            Conjugar
+          </button>
+        ) : (
+          verbs.length > 1 && (
+            <div className="vb-seg" role="group" aria-label="Ordenar verbos">
+              <button type="button" aria-pressed={sort === 'recent'} aria-label="Recentes" title="Recentes" onClick={() => setSort('recent')}>
+                <Clock3 size={17} aria-hidden="true" />
+              </button>
+              <button type="button" aria-pressed={sort === 'alpha'} aria-label="De A a Z" title="De A a Z" onClick={() => setSort('alpha')}>
+                <ArrowDownAZ size={18} aria-hidden="true" />
+              </button>
             </div>
+          )
+        )}
+      </form>
+
+      <div key={sort} className="vb-list" tabIndex={-1}>
+        {error && (
+          <p role="alert" className="bg-error-bg text-error mb-3 rounded-xl px-4 py-3 text-[15px] font-semibold">
+            {error}
+          </p>
+        )}
+        {needle && !exact && !error && (
+          <p className="text-text-secondary mb-3 text-[15px] leading-snug" aria-live="polite">
+            {results.length > 0
+              ? `Não é nenhum destes? Toque em Conjugar para ver “${trimmed}”.`
+              : `Você ainda não viu “${trimmed}” nas lições. Toque em Conjugar para ver mesmo assim.`}
+          </p>
+        )}
+        {verbs.length === 0 && !needle && (
+          <div className="mx-auto flex max-w-xs flex-col items-center py-8 text-center">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/verbs/engrenagens.webp" alt="" className="bg-creme-100 w-32 rounded-[24px] p-3" draggable={false} />
+            <p className="text-text-secondary mt-4 text-[16px] leading-snug">
+              Digite qualquer verbo no campo acima para ver todas as formas dele.
+            </p>
+          </div>
+        )}
+        <div className="vb-cards">
+          {visible.map((verb) => (
+            <VerbCard
+              key={verb.id}
+              verb={verb}
+              usesEtre={language === 'fr' && isVandertrampVerb(verb.word)}
+              onClick={() => onOpen(verb.word)}
+            />
           ))}
         </div>
-      )}
+        {hiddenCount > 0 && (
+          <button
+            type="button"
+            onClick={() => setShowAll(true)}
+            className="text-text-primary hover:bg-surface-raised focus-visible:ring-primary mx-auto mt-3 block cursor-pointer rounded-xl px-4 py-2.5 text-[15px] font-bold focus-visible:ring-2 focus-visible:outline-none"
+          >
+            Mostrar mais {hiddenCount}
+          </button>
+        )}
+      </div>
     </section>
   );
 }

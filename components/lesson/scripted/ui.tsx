@@ -3,7 +3,7 @@
 import type { ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { ArrowRight, Loader2, Volume2 } from 'lucide-react';
-import { LESSON_PRIMARY_BUTTON } from '@/components/lesson/LessonBottomBar';
+import { LESSON_CTA_PAINT, LESSON_PRIMARY_BUTTON } from '@/components/lesson/LessonBottomBar';
 import { Tuca, type TucaExpression } from '@/components/mascot/Tuca';
 import { useLessonSlots } from './LessonFrame';
 
@@ -58,16 +58,8 @@ export function NextBar({
       className={`${LESSON_PRIMARY_BUTTON} min-h-14 !py-3 ${
         disabled
           ? 'border-border bg-surface-raised text-text-secondary cursor-not-allowed border'
-          : 'bg-primary text-on-accent hover:bg-primary-dark cursor-pointer border-b-4 active:translate-y-[2px] active:border-b-2'
+          : LESSON_CTA_PAINT
       }`}
-      style={
-        disabled
-          ? undefined
-          : {
-              borderBottomColor:
-                'color-mix(in srgb, var(--color-shadow) 35%, var(--color-primary-dark))',
-            }
-      }
     >
       <span>{disabledLabel ?? label}</span>
       {!disabled && <ArrowRight size={19} strokeWidth={2.5} aria-hidden />}
@@ -127,7 +119,7 @@ export type OptionState = 'idle' | 'selected' | 'right' | 'wrong';
 
 const OPTION_STYLE: Record<OptionState, string> = {
   idle: 'border-border-strong bg-surface text-text-primary hover:border-primary',
-  selected: 'border-primary bg-primary-light text-text-primary',
+  selected: 'border-highlight bg-primary-light text-text-primary',
   right: 'border-success bg-success-bg text-text-primary',
   wrong: 'border-error bg-error-bg text-text-primary',
 };

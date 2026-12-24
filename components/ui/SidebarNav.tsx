@@ -1,111 +1,110 @@
 'use client';
 
+import type { CSSProperties } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { LogOut } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
+import { useSignOut } from '@/hooks/useSignOut';
 import { Logo } from '@/components/ui/Logo';
+import { NavIcon } from '@/components/ui/NavIcon';
 import { NAV_CSS, NAV_ITEMS, isNavItemActive, navCoverVars } from '@/components/ui/navConfig';
 
 // Hide on lesson page — focused experience, no nav distractions
 const HIDDEN_ON = ['/lesson', '/music'];
 
-const LANGUAGE_NAMES = { fr: 'Francês', en: 'Inglês' } as const;
+const LANGUAGE_NAMES = { fr: 'francês', en: 'inglês' } as const;
 
 export function SidebarNav() {
   const pathname = usePathname();
   const { user, profile } = useAuthStore();
+  const { signOut, signingOut } = useSignOut();
   const isAdmin = user?.email === 'admin@gmail.com';
 
   if (HIDDEN_ON.some((p) => pathname.startsWith(p))) return null;
 
   const visibleItems = NAV_ITEMS.filter((item) => !item.adminOnly || isAdmin);
+  const activeIndex = visibleItems.findIndex((item) => isNavItemActive(pathname, item.href));
   const language = profile?.currentTargetLanguage ?? 'fr';
-  const firstName = (profile?.name?.split(' ')[0] ?? '').toUpperCase().replace(/[^A-Z]/g, '');
-  const mrz = `P<VRB<${language.toUpperCase()}<${firstName}`.padEnd(26, '<').slice(0, 26);
+  const firstName = profile?.name?.split(' ')[0];
 
   return (
     <aside
-      className="vz-leather relative hidden md:flex md:flex-col w-60 shrink-0 sticky top-0 h-screen overflow-y-auto"
+      className="vz-leather vz-side sticky top-0 hidden h-screen w-60 shrink-0 overflow-y-auto md:flex md:flex-col"
       style={navCoverVars(language)}
     >
       <style dangerouslySetInnerHTML={{ __html: NAV_CSS + SIDEBAR_CSS }} />
-      <span className="vz-leather-rule inset-2 rounded-[14px]" aria-hidden="true" />
 
-      {/* Brand, stamped on the cover */}
-      <Link
-        href="/dashboard"
-        className="vz-nav-brand relative mx-5 mt-8 mb-2 flex flex-col items-center gap-3 rounded-2xl pb-5 text-center"
-      >
-        <span className="vz-brand-emblem relative grid h-14 w-14 place-items-center rounded-full">
-          <Logo size={36} alt="" className="select-none" />
+      <Link href="/dashboard" className="vz-nav-brand mx-4 mt-6 flex items-center gap-3 rounded-2xl p-2">
+        <span className="vz-brand-emblem grid h-12 w-12 shrink-0 place-items-center rounded-full">
+          <Logo variant="paper" size={38} alt="" className="select-none" />
         </span>
-        <span>
-          <span className="vz-foil block font-display text-[26px] font-bold leading-none tracking-tight">
-            Verbalize
-          </span>
-          <span className="mt-2 block text-[9.5px] font-extrabold uppercase tracking-[0.28em] text-[color:var(--nav-text)]">
-            Passaporte de idiomas
-          </span>
-        </span>
+        <span className="font-display text-[25px] leading-none font-bold tracking-tight">Verbalize</span>
       </Link>
 
-      <div className="vz-nav-divider mx-7 mb-4" aria-hidden="true">
-        <span />
-      </div>
-
-      {/* Nav items */}
-      <nav aria-label="Navegação lateral" className="relative flex-1 px-[22px] flex flex-col gap-1">
-        {visibleItems.map(({ href, label, Icon }) => {
-          const isActive = isNavItemActive(pathname, href);
+      <nav aria-label="Navegação lateral" className="vz-side-list relative mx-4 mt-8 flex flex-col">
+        {/* The paper tab that slides to the current page */}
+        {activeIndex >= 0 && (
+          <span className="vz-side-tab" aria-hidden="true" style={{ '--i': activeIndex } as CSSProperties} />
+        )}
+        {visibleItems.map((item) => {
+          const isActive = isNavItemActive(pathname, item.href);
           return (
             <Link
-              key={href}
-              href={href}
+              key={item.href}
+              href={item.href}
               aria-current={isActive ? 'page' : undefined}
-              className="vz-nav-link flex items-center gap-3 px-3.5 py-2.5 min-h-[46px] rounded-xl"
+              className="vz-nav-link relative flex items-center gap-3 rounded-2xl px-3"
             >
-              <Icon size={19} strokeWidth={isActive ? 2.3 : 1.8} className="vz-nav-icon shrink-0" />
-              <span className={`text-[14px] ${isActive ? 'font-bold' : 'font-medium'}`}>{label}</span>
+              <NavIcon item={item} size={34} />
+              <span className="text-[16px] font-semibold">{item.label}</span>
             </Link>
           );
         })}
       </nav>
 
-      {/* Machine-readable zone, as printed at the foot of a passport page */}
-      <footer className="relative mx-[26px] mb-6 mt-6 border-t border-[color:color-mix(in_srgb,var(--nav-foil)_22%,transparent)] pt-4">
-        <p className="text-[9.5px] font-extrabold uppercase tracking-[0.22em] text-[color:var(--nav-text)]">
-          Estudando {LANGUAGE_NAMES[language]}
+      <footer className="vz-side-foot mx-4 mt-auto mb-5 flex flex-col gap-1 pt-4">
+        <p className="px-3 pb-1 leading-snug">
+          {firstName && <span className="block truncate text-[16px] font-bold">{firstName}</span>}
+          <span className="text-[14px] opacity-85">Aprendendo {LANGUAGE_NAMES[language]}</span>
         </p>
-        <p className="vz-mrz mt-2" aria-hidden="true">
-          {mrz}
-          <br />
-          {'<<VERBALIZE<<<<<<<<<<<<<<<'.slice(0, 26)}
-        </p>
+        <button type="button" onClick={signOut} disabled={signingOut} className="vz-side-out">
+          <LogOut size={19} strokeWidth={2.2} aria-hidden="true" />
+          {signingOut ? 'Saindo…' : 'Sair'}
+        </button>
       </footer>
     </aside>
   );
 }
 
 const SIDEBAR_CSS = `
-.vz-nav-brand:focus-visible { outline: 2px solid var(--nav-foil); outline-offset: 4px; }
-.vz-brand-emblem {
-  box-shadow: 0 0 0 1px color-mix(in srgb, var(--nav-foil) 55%, transparent),
-              0 0 0 4px color-mix(in srgb, var(--nav-foil) 10%, transparent),
-              0 0 0 5px color-mix(in srgb, var(--nav-foil) 30%, transparent);
-  background: var(--color-paper);
+.vz-side { color: var(--color-creme-50); box-shadow: inset -10px 0 18px -14px color-mix(in srgb, var(--color-shadow) 80%, transparent); }
+/* The stitching along the edge of the cover */
+.vz-side::after {
+  content: ''; position: absolute; top: 14px; bottom: 14px; right: 6px; width: 2px; pointer-events: none; opacity: 0.5;
+  background: repeating-linear-gradient(180deg, var(--nav-foil) 0 9px, transparent 9px 16px);
 }
-.vz-nav-divider { position: relative; height: 9px; }
-.vz-nav-divider::before {
-  content: ''; position: absolute; left: 0; right: 0; top: 4px; height: 1px;
-  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--nav-foil) 45%, transparent), transparent);
+.vz-nav-brand:focus-visible, .vz-side-out:focus-visible { outline: 3px solid var(--nav-foil); outline-offset: 2px; }
+.vz-brand-emblem { background: var(--color-creme-50); box-shadow: 0 0 0 2px var(--nav-foil), 0 5px 12px -4px color-mix(in srgb, var(--color-shadow) 60%, transparent); }
+.vz-side-list { --row: 54px; --gap: 6px; gap: var(--gap); }
+.vz-side-list .vz-nav-link { height: var(--row); }
+.vz-side-list .vz-nav-link[aria-current='page'] { background: transparent; box-shadow: none; }
+.vz-side-tab {
+  position: absolute; inset: 0 0 auto; height: var(--row); border-radius: 16px; background: var(--nav-paper);
+  box-shadow: 0 3px 0 var(--color-creme-300), 0 10px 18px -8px color-mix(in srgb, var(--color-shadow) 65%, transparent);
+  transform: translateY(calc(var(--i) * (var(--row) + var(--gap)))); transition: transform 320ms cubic-bezier(0.32, 0.72, 0, 1);
 }
-.vz-nav-divider span {
-  position: absolute; left: 50%; top: 0; width: 9px; height: 9px; transform: translateX(-50%) rotate(45deg);
-  border: 1px solid color-mix(in srgb, var(--nav-foil) 60%, transparent); background: var(--nav-cover-deep);
+.vz-side-foot { border-top: 1.5px solid color-mix(in srgb, var(--color-creme-100) 22%, transparent); }
+.vz-side-out {
+  display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 0 14px; border-radius: 14px; cursor: pointer;
+  font-size: 15.5px; font-weight: 600; transition: background-color 150ms ease, transform 140ms cubic-bezier(0.23, 1, 0.32, 1);
 }
-.vz-mrz {
-  font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
-  font-size: 10px; line-height: 1.5; letter-spacing: 0.06em; white-space: nowrap; overflow: hidden;
-  color: color-mix(in srgb, var(--nav-foil) 45%, transparent);
+.vz-side-out svg { transition: transform 180ms cubic-bezier(0.23, 1, 0.32, 1); }
+.vz-side-out:active { transform: scale(0.97); }
+.vz-side-out:disabled { opacity: 0.6; cursor: wait; }
+@media (hover: hover) and (pointer: fine) {
+  .vz-side-out:hover { background: color-mix(in srgb, var(--color-light) 10%, transparent); }
+  .vz-side-out:hover svg { transform: translateX(3px); }
 }
+@media (prefers-reduced-motion: reduce) { .vz-side-tab, .vz-side-out, .vz-side-out svg { transition: none; } }
 `;

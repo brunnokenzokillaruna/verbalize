@@ -19,10 +19,11 @@ import {
 import { getCharacterVoice, recordedLinePath } from './lib/characterVoices';
 import { listSpokenLines } from './lib/lessonScripts/spokenLines';
 import { renderLessonStatus, STATUS_FILES } from './scripts/lessons/statusReport';
+import { compareWords } from './components/lesson/scripted/useVoiceTake';
 import { scriptToHook } from './lib/lessonScripts/toHook';
 
 const ids = listSeedLessonIds();
-assert.equal(ids.length, 13);
+assert.equal(ids.length, 18);
 for (const id of ids) {
   assert.ok(hasLessonScript(id), `${id} is listed in ids.ts`);
   const script = getSeedLessonScript(id)!;
@@ -43,7 +44,7 @@ for (const id of ids) {
     assert.ok(existsSync(`public${path}`), `${path} exists`);
   }
 }
-assert.ok(!hasLessonScript('fr-a1-v5-007'));
+assert.ok(!hasLessonScript('fr-a1-v5-012'));
 assert.ok(!hasLessonScript(undefined));
 
 const cafe = getSeedLessonScript('fr-a1-v5-043')!;
@@ -104,6 +105,14 @@ assert.deepEqual(healthAfterCheck(health, 'corrected'), { status: 'testing', cle
 health = healthAfterCheck(health, 'clean');
 assert.equal(health.status, 'stable');
 assert.equal(healthAfterReport().status, 'testing');
+
+// ── Voice takes ──────────────────────────────────────────────────────────────
+const understood = (target: string, heard: string) =>
+  compareWords(target, heard).every((w) => w.understood);
+const spelled = "Ça s'écrit L, U, C, A, S.";
+assert.ok(understood(spelled, 'Ça s’écrit Lucas.'), 'letters may be transcribed as the name');
+assert.ok(understood(spelled, "Ça s'écrit L-U-C-A-S."));
+assert.ok(!understood(spelled, "Ça s'écrit Luc."));
 
 // ── Tracking list ────────────────────────────────────────────────────────────
 for (const { language, file } of STATUS_FILES)

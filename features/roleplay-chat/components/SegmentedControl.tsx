@@ -19,16 +19,12 @@ export function SegmentedControl<T extends string>({
   onChange: (next: T) => void;
 }) {
   return (
-    <div className="flex flex-col gap-1.5">
-      <p className="text-[15px] font-semibold text-text-primary">{label}</p>
+    <div className="min-w-0">
+      <p className="text-text-primary text-[14px] font-bold">{label}</p>
       <div
         role="radiogroup"
         aria-label={label}
-        className="flex gap-1 rounded-xl p-1"
-        style={{
-          backgroundColor: 'var(--color-surface)',
-          border: '1.5px solid var(--color-border)',
-        }}
+        className="bg-surface-raised mt-1 flex gap-1 rounded-xl p-1"
       >
         {options.map((option) => {
           const active = option.value === value;
@@ -39,20 +35,18 @@ export function SegmentedControl<T extends string>({
               role="radio"
               aria-checked={active}
               onClick={() => onChange(option.value)}
-              className="min-h-[40px] flex-1 rounded-lg px-2 py-2 text-[13px] font-semibold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-              style={{
-                background: active
-                  ? 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)'
-                  : 'transparent',
-                color: active ? 'var(--color-on-cover)' : 'var(--color-text-secondary)',
-              }}
+              className={`focus-visible:ring-primary min-h-10 flex-1 cursor-pointer rounded-lg px-1.5 text-[14px] font-bold transition-[background-color,color,box-shadow] duration-150 focus-visible:ring-2 focus-visible:outline-none ${
+                active
+                  ? 'bg-ocre-400 text-tinta-900 shadow-[0_2px_0_var(--color-ocre-700)]'
+                  : 'text-text-secondary hover:text-text-primary'
+              }`}
             >
               {option.labelPt}
             </button>
           );
         })}
       </div>
-      {hint ? <p className="text-[13px] leading-snug text-text-secondary">{hint}</p> : null}
+      {hint && <p className="text-text-secondary mt-1.5 text-[13.5px] leading-snug">{hint}</p>}
     </div>
   );
 }

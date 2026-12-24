@@ -35,6 +35,8 @@ export function SceneView({
   color,
   language,
 }: SceneViewProps) {
+  // Many small objects: a smaller dot at the foot, so it does not hide what they show.
+  const crowded = scene.objects.length > 10;
   return (
     <div
       className="relative overflow-hidden rounded-3xl"
@@ -101,16 +103,20 @@ export function SceneView({
             {picture}
             {dots && !showLabel && (
               <span
-                className="border-branco absolute top-1/2 left-1/2 grid h-7 w-7 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-[3px] shadow-md"
+                className={`border-branco absolute left-1/2 grid -translate-x-1/2 place-items-center rounded-full shadow-md ${
+                  crowded
+                    ? 'bottom-[5%] h-[18px] w-[18px] border-2'
+                    : 'top-1/2 h-7 w-7 -translate-y-1/2 border-[3px]'
+                }`}
                 style={{
                   backgroundColor: found.includes(o.word) ? 'var(--type-cover-green)' : color,
                 }}
                 aria-hidden
               >
                 {found.includes(o.word) ? (
-                  <Check size={14} strokeWidth={4} className="text-branco" />
+                  <Check size={crowded ? 10 : 14} strokeWidth={4} className="text-branco" />
                 ) : (
-                  <span className="bg-branco h-2 w-2 rounded-full" />
+                  <span className={`bg-branco rounded-full ${crowded ? 'h-1 w-1' : 'h-2 w-2'}`} />
                 )}
               </span>
             )}

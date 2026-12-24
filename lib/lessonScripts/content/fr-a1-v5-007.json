@@ -1,0 +1,340 @@
+{
+  "lessonId": "fr-a1-v5-007",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "O que a agente quer saber?",
+  "goal": "Mostrar o passaporte e dizer a sua nacionalidade, no masculino e no feminino.",
+  "startLabel": "Entrar na fila da imigração",
+  "newItems": [
+    {
+      "word": "mon passeport",
+      "pt": "o meu passaporte",
+      "kind": "chunk"
+    },
+    {
+      "word": "mon sac",
+      "pt": "a minha bolsa, a minha mochila",
+      "kind": "chunk"
+    },
+    {
+      "word": "canadien, canadienne",
+      "pt": "canadense",
+      "kind": "word"
+    },
+    {
+      "word": "français, française",
+      "pt": "francês, francesa",
+      "kind": "word"
+    },
+    {
+      "word": "brésilien, brésilienne",
+      "pt": "brasileiro, brasileira",
+      "kind": "word"
+    },
+    {
+      "word": "en vacances",
+      "pt": "de férias",
+      "kind": "chunk"
+    },
+    {
+      "word": "rebonjour",
+      "pt": "oi de novo",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "agente",
+      "name": "Agente",
+      "image": "/images/lessons/rosto-agente.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "agente",
+      "text": "Bonjour, monsieur ! Votre passeport, s'il vous plaît.",
+      "pt": "Bom dia, senhor! O seu passaporte, por favor."
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Bonjour, madame. Voilà mon passeport.",
+      "pt": "Bom dia, senhora. Aqui está o meu passaporte."
+    },
+    {
+      "id": "l3",
+      "who": "agente",
+      "text": "Merci. Vous êtes brésilien ?",
+      "pt": "Obrigada. O senhor é brasileiro?"
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Non, je suis canadien.",
+      "pt": "Não, eu sou canadense."
+    },
+    {
+      "id": "l5",
+      "who": "agente",
+      "text": "Vous êtes en vacances ?",
+      "pt": "O senhor está de férias?"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "Oui, je suis en vacances.",
+      "pt": "Sim, estou de férias."
+    },
+    {
+      "id": "l7",
+      "who": "agente",
+      "text": "Très bien. Bienvenue en France !",
+      "pt": "Muito bem. Bem-vindo à França!"
+    },
+    {
+      "id": "l8",
+      "who": "agente",
+      "text": "Rebonjour, monsieur ! Bonjour, madame !",
+      "pt": "Oi de novo, senhor! Bom dia, senhora!",
+      "sceneBreak": "No balcão de informações"
+    },
+    {
+      "id": "l9",
+      "who": "lucas",
+      "text": "Rebonjour ! Où est mon sac, s'il vous plaît ?",
+      "pt": "Oi de novo! Onde está a minha mochila, por favor?"
+    },
+    {
+      "id": "l10",
+      "who": "agente",
+      "text": "Un moment, monsieur. Et vous, madame, vous êtes brésilienne ?",
+      "pt": "Um momento, senhor. E a senhora, é brasileira?"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Non, je suis française. Et Lucas est canadien !",
+      "pt": "Não, eu sou francesa. E o Lucas é canadense!"
+    },
+    {
+      "id": "l12",
+      "who": "agente",
+      "text": "D'accord ! Votre nom, monsieur ?",
+      "pt": "Certo! O seu nome, senhor?"
+    },
+    {
+      "id": "l13",
+      "who": "lucas",
+      "text": "Je m'appelle Lucas Gagné.",
+      "pt": "Meu nome é Lucas Gagné."
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Ainda é a manhã da chegada. Antes de sair do aeroporto, Lucas passa pela imigração.",
+      "image": "/images/lessons/imigracao.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "passeport",
+        "hôtel",
+        "vacances",
+        "canadien",
+        "taxi",
+        "sac"
+      ],
+      "answers": [
+        "passeport",
+        "vacances",
+        "canadien",
+        "sac"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/balcao-mochila.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "De onde é o Lucas?",
+          "options": [
+            "Do Brasil",
+            "Do Canadá",
+            "Da França"
+          ],
+          "answer": 1,
+          "right": "Isso! Canadien é canadense.",
+          "hint": "Ouça o que ele responde logo depois de non."
+        },
+        {
+          "id": "q2",
+          "question": "No balcão, o que Lucas está procurando?",
+          "options": [
+            "O passaporte",
+            "A saída",
+            "A mochila"
+          ],
+          "answer": 2,
+          "right": "Isso! Sac serve para bolsa e para mochila.",
+          "hint": "Olhe a cena: o que está faltando no ombro dele?"
+        },
+        {
+          "id": "q3",
+          "question": "A agente pergunta se Camille é…",
+          "options": [
+            "brasileira",
+            "canadense",
+            "francesa"
+          ],
+          "answer": 0,
+          "right": "Isso! Para uma mulher, brésilien vira brésilienne.",
+          "hint": "É uma palavra que você usou para se apresentar no desembarque."
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "Votre passeport",
+          "pt": "“O seu passaporte”. Votre você já ouviu em votre nom."
+        },
+        {
+          "line": "l4",
+          "phrase": "canadien",
+          "pt": "“Canadense”, para um homem. Para uma mulher: canadienne."
+        },
+        {
+          "line": "l6",
+          "phrase": "en vacances",
+          "pt": "“De férias”. Em francês, vacances vem sempre no plural."
+        },
+        {
+          "line": "l8",
+          "phrase": "Rebonjour",
+          "pt": "“Oi de novo”, para quem você já cumprimentou no mesmo dia."
+        },
+        {
+          "line": "l10",
+          "phrase": "brésilienne",
+          "pt": "“Brasileira”. O fim soa como “éne”. Em brésilien, o som sai pelo nariz."
+        },
+        {
+          "line": "l11",
+          "phrase": "française",
+          "pt": "“Francesa”. Para um homem é français, com o s mudo."
+        }
+      ],
+      "tip": "Homem: brésilien, canadien, français. Mulher: brésilienne, canadienne, française. No feminino, a consoante do fim aparece na fala."
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Quem está na fila da imigração agora é você. Responda em voz alta.",
+      "speaker": "agente",
+      "turns": [
+        {
+          "id": "t1",
+          "cue": "Bonjour ! Votre passeport, s'il vous plaît.",
+          "cuePt": "Bom dia! O seu passaporte, por favor.",
+          "task": "Cumprimente a agente e entregue o seu passaporte.",
+          "model": "Bonjour, madame ! Voilà mon passeport.",
+          "alsoOk": [
+            "Bonjour ! Voilà mon passeport.",
+            "Bonjour, voilà !"
+          ],
+          "mustHave": [
+            "um cumprimento",
+            "voilà"
+          ],
+          "help": "Bonjour ! Voilà…"
+        },
+        {
+          "id": "t2",
+          "cue": "Vous arrivez de Montréal ?",
+          "cuePt": "Você está chegando de Montreal?",
+          "task": "Diga que não e conte a sua nacionalidade.",
+          "model": "Non, je suis brésilien.",
+          "alsoOk": [
+            "Non, je suis brésilienne."
+          ],
+          "mustHave": [
+            "non",
+            "je suis com uma nacionalidade"
+          ],
+          "help": "Non, je suis…"
+        },
+        {
+          "id": "t3",
+          "cue": "Vous êtes en vacances ?",
+          "cuePt": "Você está de férias?",
+          "task": "Diga que sim, com uma frase inteira.",
+          "model": "Oui, je suis en vacances.",
+          "alsoOk": [
+            "Oui, madame, je suis en vacances."
+          ],
+          "mustHave": [
+            "oui",
+            "je suis en vacances"
+          ],
+          "help": "Oui, je suis…"
+        },
+        {
+          "id": "t4",
+          "cue": "Et Lucas ? Il est français ?",
+          "cuePt": "E o Lucas? Ele é francês?",
+          "task": "Não é, não! Diga que ele é canadense.",
+          "model": "Non, il est canadien.",
+          "alsoOk": [
+            "Non, Lucas est canadien."
+          ],
+          "mustHave": [
+            "non",
+            "canadien, no masculino"
+          ],
+          "help": "Non, il est…"
+        },
+        {
+          "id": "t5",
+          "cue": "Et Camille ? Elle est canadienne ?",
+          "cuePt": "E a Camille? Ela é canadense?",
+          "task": "Também não! Diga que ela é francesa.",
+          "model": "Non, elle est française.",
+          "alsoOk": [
+            "Non, Camille est française."
+          ],
+          "mustHave": [
+            "non",
+            "française, no feminino"
+          ],
+          "help": "Non, elle est…"
+        }
+      ],
+      "done": "Passaporte carimbado! Você já diz de onde é cada pessoa, homem ou mulher."
+    }
+  ]
+}

@@ -79,9 +79,12 @@ export function findScriptProblems(script: LessonScript): string[] {
         if (objects.size === 0) problems.push('explorar: a cena não tem objetos');
         break;
       case 'memory':
-        for (const item of stage.articles.items) {
+        for (const word of stage.words ?? []) {
+          if (!objects.has(word)) problems.push(`memória: "${word}" não é um objeto da cena`);
+        }
+        for (const item of stage.articles?.items ?? []) {
           claim(item.id);
-          if (!stage.articles.options.includes(item.answer))
+          if (!stage.articles?.options.includes(item.answer))
             problems.push(`${item.id}: artigo fora das opções`);
           const full = item.answer.endsWith("'")
             ? `${item.answer}${item.noun}`
@@ -117,7 +120,7 @@ export function findScriptProblems(script: LessonScript): string[] {
           if (!row.options.includes(row.ending))
             problems.push(`${row.id}: terminação fora das opções`);
           const form = row.stem + (row.ending === NO_ENDING ? '' : row.ending);
-          if (!norm(row.audio).split(' ').includes(norm(form)))
+          if (!norm(row.audio).split(/[ '’]/).includes(norm(form)))
             problems.push(`${row.id}: o áudio não diz "${form}"`);
         }
         break;

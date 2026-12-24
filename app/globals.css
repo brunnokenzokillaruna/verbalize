@@ -84,6 +84,25 @@
   --color-vermelho-900: #4a1010;
   --color-vermelho-950: #2c0909;
 
+  /* Pintura: as tintas do Tuca e das cenas (capa, mesa, botões do passaporte) */
+  --color-oliva-300: #a9c07c;
+  --color-oliva-500: #5f7d3a;
+  --color-oliva-700: #48622c;
+  --color-oliva-900: #304420;
+  --color-jeans-300: #9db8d3;
+  --color-jeans-500: #426284;
+  --color-jeans-700: #33486b;
+  --color-jeans-900: #1d2a45;
+  --color-ocre-200: #f6dfa6;
+  --color-ocre-400: #e8b04a;
+  --color-ocre-700: #a96a17;
+  --color-tinta-900: #20243c;
+  --color-tinta-950: #161a2e;
+  --color-creme-50:  #fdf8ea;
+  --color-creme-100: #f7ecd2;
+  --color-creme-200: #ecdfbe;
+  --color-creme-300: #dccba2;
+
   /* Papel do passaporte */
   --color-papel-50:  #fdfcf5;
   --color-papel-100: #f4f6ec;
@@ -134,9 +153,6 @@
   --color-cover: var(--color-cover);
   --color-cover-deep: var(--color-cover-deep);
   --color-on-cover: var(--color-on-cover);
-  --color-logo-amarelo: var(--color-logo-amarelo);
-  --color-logo-verde: var(--color-logo-verde);
-  --color-logo-azul: var(--color-logo-azul);
 }
 
 /* ─── Light Mode Tokens ──────────────────────────────────────────────────────── */
@@ -181,6 +197,16 @@
   --type-cover-violet: #6a31b3;
   --type-cover-magenta: #a62473;
   --type-cover-sienna: #774b21;
+  /* The same hues in gouache: the ground of each painted postage stamp, in both themes. */
+  --paint-blue:    #4b6c8c;
+  --paint-red:     #b9553f;
+  --paint-green:   #4a6b38;
+  --paint-violet:  #6c5890;
+  --paint-orange:  #c9762f;
+  --paint-slate:   #8fa3b0;
+  --paint-teal:    #2f6b70;
+  --paint-magenta: #8f3f68;
+  --paint-sienna:  #a87b4c;
   --stamp-ink-blue:    #2456c9;
   --stamp-ink-red:     #c62839;
   --stamp-ink-green:   #138a4e;
@@ -220,11 +246,6 @@
   --color-cover:          var(--color-verde-700);
   --color-cover-deep:     var(--color-verde-800);
   --color-on-cover:       var(--color-amarelo-100);
-
-  /* Logo: as três asas, nas cores da bandeira */
-  --color-logo-amarelo:   var(--color-amarelo-500);
-  --color-logo-verde:     var(--color-verde-500);
-  --color-logo-azul:      var(--color-azul-500);
 }
 
 /* ─── Dark Mode Tokens ───────────────────────────────────────────────────────── */
@@ -293,11 +314,6 @@
   --color-cover:          var(--color-verde-700);
   --color-cover-deep:     var(--color-verde-900);
   --color-on-cover:       var(--color-amarelo-100);
-
-  /* Logo: tons mais claros para ler bem no fundo escuro */
-  --color-logo-amarelo:   var(--color-amarelo-400);
-  --color-logo-verde:     var(--color-verde-400);
-  --color-logo-azul:      var(--color-azul-300);
 }
 
 /* ─── Base Styles ────────────────────────────────────────────────────────────── */
@@ -379,6 +395,10 @@ body {
   color: var(--color-bridge);
   font-style: italic;
 }
+
+/* Logo: one painting per theme (components/ui/Logo.tsx) */
+.logo-escuro, .dark .logo-claro { display: none; }
+.dark .logo-escuro { display: block; }
 
 /* ─── Animations ─────────────────────────────────────────────────────────────── */
 

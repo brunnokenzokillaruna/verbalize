@@ -2,7 +2,7 @@
 
 import { ArrowRight, Flame, Loader2 } from 'lucide-react';
 import { Tuca } from '@/components/mascot/Tuca';
-import { LessonBottomBar, LESSON_PRIMARY_BUTTON } from './LessonBottomBar';
+import { LessonBottomBar, LESSON_CTA_PAINT, LESSON_PRIMARY_BUTTON } from './LessonBottomBar';
 
 export type CheckButtonState = 'idle' | 'disabled' | 'correct' | 'incorrect';
 
@@ -104,7 +104,7 @@ export function CheckButton({
   );
 
   const disabled = state === 'disabled' || loading;
-  const bg = isCorrect ? 'var(--color-success)' : state === 'incorrect' ? 'var(--color-error)' : 'var(--color-primary)';
+  const bg = `var(--color-${tone})`;
 
   return (
     <LessonBottomBar top={top} className={isResult ? 'border-t-0' : ''}>
@@ -116,11 +116,13 @@ export function CheckButton({
           LESSON_PRIMARY_BUTTON,
           disabled
             ? 'cursor-not-allowed border border-border bg-surface-raised text-text-muted'
-            : 'cursor-pointer text-on-accent border-b-4 active:translate-y-[2px] active:border-b-2',
+            : isResult
+              ? 'cursor-pointer text-on-accent border-b-4 active:translate-y-[2px] active:border-b-2'
+              : LESSON_CTA_PAINT,
           isResult ? (isCorrect ? 'animate-correct vz-shine' : 'animate-shake') : '',
         ].join(' ')}
         style={
-          disabled
+          disabled || !isResult
             ? undefined
             : {
                 backgroundColor: bg,

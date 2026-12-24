@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 8 96 96">
-  <style>
-    .y { fill: #f2c500 } .g { fill: #009c3b } .a { fill: #1a47a8 }
-    @media (prefers-color-scheme: dark) { .y { fill: #ffdf00 } .g { fill: #26ae62 } .a { fill: #6189da } }
-  </style>
-  <path class="y" d="M4 26C21 19 41 21 48 33C53 42 52 57 46.5 72C40 55 25 39 4 26Z"/>
-  <path class="g" d="M97 15C97 34 85 51 71 61C62 67 55 72 50 78C51 62 56 47 66 36C74 27 85 18 97 15Z"/>
-  <path class="a" d="M36 96.5C34 91 42 83 54 78.5C62 75.5 70 74 79 73.5C73 87 60 95.5 44 98C40 98.6 37 98 36 96.5Z"/>
-</svg>

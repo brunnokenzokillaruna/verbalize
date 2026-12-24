@@ -1,14 +1,12 @@
 'use client';
 
 import { useState, useEffect, useMemo } from 'react';
-import { LanguageSwitcherSheet } from '@/components/dashboard/LanguageSwitcherSheet';
+import { PaintedDesk } from '@/components/ui/PaintedDesk';
 import { PassportSpread } from '@/components/dashboard/PassportSpread';
-import { TucaGreeting } from '@/components/dashboard/TucaGreeting';
 import { LANG_LABEL } from '@/components/dashboard/constants';
-import { PassportDesk } from '@/components/ui/PassportDesk';
 import { useAuthStore } from '@/store/authStore';
 import { useDashboardPregen } from '@/hooks/useDashboardPregen';
-import { updateUser, syncUserProfile, logLesson, updateLessonStats } from '@/services/firestore';
+import { syncUserProfile, logLesson, updateLessonStats } from '@/services/firestore';
 import { SkipLessonModal } from '@/components/ui/SkipLessonModal';
 import { getLessonsForLanguage } from '@/lib/curriculum';
 import { resolveFrontierLessonId } from '@/lib/curriculum/lessonProgress';
@@ -43,9 +41,6 @@ export default function DashboardPage() {
   );
   const activeLessonObj = allLessons[frontierIndex] || allLessons[0];
 
-  const [showLangSheet, setShowLangSheet] = useState(false);
-  const [switchingLang, setSwitchingLang] = useState(false);
-  const [pendingLanguage, setPendingLanguage] = useState<SupportedLanguage | null>(null);
   const [showSkipModal, setShowSkipModal] = useState(false);
   const [isSkipping, setIsSkipping] = useState(false);
 
@@ -64,22 +59,6 @@ export default function DashboardPage() {
   }, [user?.uid]);
 
   useDashboardPregen(user, profile, activeLessonObj);
-
-  async function handleSwitchLanguage(lang: SupportedLanguage) {
-    if (!user || !profile || lang === profile.currentTargetLanguage || switchingLang) return;
-    setSwitchingLang(true);
-    setPendingLanguage(lang);
-    try {
-      await updateUser(user.uid, { currentTargetLanguage: lang });
-      setProfile({ ...profile, currentTargetLanguage: lang });
-      setShowLangSheet(false);
-    } catch (err) {
-      console.error('[Dashboard] Error switching language:', err);
-    } finally {
-      setSwitchingLang(false);
-      setPendingLanguage(null);
-    }
-  }
 
   async function handleConfirmSkip() {
     if (!user || !profile || !activeLessonObj) return;
@@ -117,58 +96,26 @@ export default function DashboardPage() {
   }
 
   return (
-    <PassportDesk
-      language={profile.currentTargetLanguage as SupportedLanguage}
-      className="animate-fade-in pb-[calc(6rem+env(safe-area-inset-bottom,0px))] md:pb-6"
-    >
-      <div className="relative w-full max-w-lg mx-auto md:max-w-2xl lg:max-w-4xl xl:max-w-5xl px-0 sm:px-4">
+    <PaintedDesk>
+      <div className="mx-auto flex w-full max-w-[1140px] flex-col gap-3">
         {curriculumSyncNotice && (
-          <div className="px-4 pt-3">
-            <CurriculumSyncNoticeBanner
-              notice={curriculumSyncNotice}
-              onDismiss={handleDismissCurriculumNotice}
-            />
-          </div>
+          <CurriculumSyncNoticeBanner notice={curriculumSyncNotice} onDismiss={handleDismissCurriculumNotice} />
         )}
-
-        <TucaGreeting
-          firstName={firstName}
-          currentStreak={currentStreak}
-          totalLessonsCompleted={profile.totalLessonsCompleted}
-          nextLessonTitle={activeLessonObj?.uiTitle}
-          lessonsDone={frontierIndex - catchUp.size}
-          lessonsTotal={allLessons.length}
-        />
 
         <PassportSpread
           language={profile.currentTargetLanguage as SupportedLanguage}
           langName={lang.name}
-          countryCode={lang.countryCode}
           firstName={firstName}
+          holderId={profile.uid}
           allLessons={allLessons}
           frontierIndex={frontierIndex}
           catchUp={catchUp}
           songsDone={profile.songsDone}
           currentStreak={currentStreak}
-          switchingLang={switchingLang}
           totalLessonsCompleted={profile.totalLessonsCompleted}
           onOpenSkipModal={() => setShowSkipModal(true)}
-          onOpenLanguageSheet={() => setShowLangSheet(true)}
         />
-
       </div>
-
-      {showLangSheet && (
-        <LanguageSwitcherSheet
-          currentTargetLanguage={profile.currentTargetLanguage as SupportedLanguage}
-          lessonProgress={profile.lessonProgress}
-          catchUpLessons={profile.catchUpLessons}
-          switchingLang={switchingLang}
-          pendingLanguage={pendingLanguage}
-          onSwitchLanguage={handleSwitchLanguage}
-          onClose={() => setShowLangSheet(false)}
-        />
-      )}
 
       <SkipLessonModal
         isOpen={showSkipModal}
@@ -178,24 +125,6 @@ export default function DashboardPage() {
         onConfirm={handleConfirmSkip}
       />
 
-      <style
-        dangerouslySetInnerHTML={{
-          __html: `
-        @keyframes float {
-          0%, 100% { transform: translateY(0); }
-          50% { transform: translateY(-5px); }
-        }
-        @keyframes drawer-slide {
-          from { transform: translateX(100%); }
-          to { transform: translateX(0); }
-        }
-        .animate-drawer-slide {
-          animation: drawer-slide 300ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
-
-      `,
-        }}
-      />
-    </PassportDesk>
+    </PaintedDesk>
   );
 }

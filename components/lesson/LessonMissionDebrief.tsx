@@ -3,6 +3,7 @@
 import { CheckCircle2, Circle, MapPin, Mic, Target, Sparkles } from 'lucide-react';
 import { AudioPlayerButton } from '@/components/lesson/AudioPlayerButton';
 import { MissionStepGuide } from '@/components/lesson/mission-roleplay/MissionStepGuide';
+import { LESSON_CTA_PAINT, LESSON_PRIMARY_BUTTON } from '@/components/lesson/LessonBottomBar';
 import { ProductionWeekStat } from '@/components/lesson/ProductionWeekStat';
 import type { MissionBriefingResult, SupportedLanguage } from '@/types';
 import type { WeeklyProductionBreakdown } from '@/lib/productionStatsHelpers';
@@ -70,15 +71,7 @@ export function LessonMissionDebrief({
   return (
     <div
       className="relative min-h-dvh overflow-hidden px-4 sm:px-5 py-8 sm:py-10"
-      style={{ backgroundColor: 'var(--color-bg)' }}
     >
-      <div
-        className="pointer-events-none absolute inset-0 overflow-hidden"
-        aria-hidden
-      >
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/3 h-96 w-96 rounded-full blur-3xl opacity-25 bg-success/40" />
-      </div>
-
       <div className="relative mx-auto flex max-w-lg flex-col gap-5 sm:gap-6">
         <div className="flex flex-col items-center gap-3 pt-2 animate-scale-in">
           <div className="relative flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-br from-success to-success shadow-lg shadow-success/30">
@@ -285,7 +278,7 @@ export function LessonMissionDebrief({
         <button
           type="button"
           onClick={onExit}
-          className="cta-shimmer relative w-full overflow-hidden rounded-2xl py-4 text-base font-bold text-on-accent transition-all active:scale-[0.98] min-h-[52px] bg-gradient-to-r from-success to-success shadow-lg shadow-success/25"
+          className={`${LESSON_PRIMARY_BUTTON} ${LESSON_CTA_PAINT}`}
         >
           Continuar
         </button>

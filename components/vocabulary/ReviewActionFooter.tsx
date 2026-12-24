@@ -3,10 +3,8 @@
 import { ChevronRight } from 'lucide-react';
 import { Tuca } from '@/components/mascot/Tuca';
 import { useReviewSoundFeedback } from '@/hooks/useReviewSoundFeedback';
-import type { ReviewTheme } from './reviewThemes';
 
 type ReviewActionFooterProps = {
-  theme: ReviewTheme;
   answered: boolean;
   lastCorrect: boolean | null;
   isExerciseReady: boolean;
@@ -18,7 +16,6 @@ type ReviewActionFooterProps = {
 };
 
 export function ReviewActionFooter({
-  theme,
   answered,
   lastCorrect,
   isExerciseReady,
@@ -41,13 +38,12 @@ export function ReviewActionFooter({
   }
 
   return (
-    <div style={{ paddingBottom: 'max(1rem, env(safe-area-inset-bottom))' }}>
+    <div style={{ paddingBottom: 'max(1.25rem, env(safe-area-inset-bottom))' }}>
       {answered && (
         <div
           className="px-5 py-3 flex items-center gap-3 animate-slide-up"
           style={{
             backgroundColor: lastCorrect ? 'var(--color-success-bg)' : 'var(--color-error-bg)',
-            borderTop: `2px solid ${lastCorrect ? 'var(--color-success)' : 'var(--color-error)'}`,
           }}
         >
           <Tuca
@@ -58,8 +54,7 @@ export function ReviewActionFooter({
             className={`-my-1 shrink-0 ${lastCorrect ? 'animate-correct' : ''}`}
           />
           <p
-            className="text-sm font-semibold leading-snug"
-            style={{ color: lastCorrect ? 'var(--color-success)' : 'var(--color-error)' }}
+            className="text-text-primary text-[15px] font-semibold leading-snug"
           >
             {lastCorrect ? feedbackCorrect : feedbackWrong}
           </p>
@@ -71,19 +66,7 @@ export function ReviewActionFooter({
           type="button"
           disabled={!answered && !isExerciseReady}
           onClick={handlePrimaryAction}
-          className="flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-base font-bold transition-all duration-150 active:scale-[0.98] cursor-pointer focus-visible:outline-none focus-visible:ring-2 disabled:cursor-not-allowed"
-          style={{
-            backgroundColor: !answered
-              ? isExerciseReady
-                ? theme.accent
-                : 'var(--color-surface-raised)'
-              : lastCorrect
-                ? 'var(--color-success)'
-                : theme.accent,
-            color: !answered && !isExerciseReady ? 'var(--color-text-muted)' : 'var(--color-light)',
-            boxShadow:
-              answered || isExerciseReady ? `0 3px 0 ${theme.accentDark}` : 'none',
-          }}
+          className="rv-cta"
         >
           {!answered ? (
             'Verificar resposta'

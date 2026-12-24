@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState, useTransition, type CSSProperties } from 'react';
+import { useEffect, useState, useTransition } from 'react';
 import { ArrowLeft } from 'lucide-react';
 import { suggestRoleplayRoles } from '@/app/actions/suggestRoleplayRoles';
 import { buildCustomScenario } from '@/features/roleplay-chat/buildCustomScenario';
@@ -8,11 +8,9 @@ import { userRolesForAiRole } from '@/features/roleplay-chat/roleSuggestions';
 import type { RoleplayRolePair, RoleplayScenario } from '@/features/roleplay-chat/types';
 import type { ProficiencyLevel } from '@/types';
 
-const fieldStyle: CSSProperties = {
-  backgroundColor: 'var(--color-surface)',
-  border: '1.5px solid var(--color-border)',
-  color: 'var(--color-text-primary)',
-};
+const FIELD =
+  'w-full rounded-xl border-2 border-border-strong bg-surface px-3.5 text-[16px] text-text-primary focus-visible:border-highlight focus-visible:outline-none disabled:opacity-50';
+const LABEL = 'text-[14px] font-bold text-text-primary';
 
 export function CustomScenarioSetup({
   level,
@@ -50,7 +48,7 @@ export function CustomScenarioSetup({
       setAiRole(result.pairs[0]?.aiRolePt ?? '');
       setUserRole('');
       if (result.usedFallback) {
-        setHint('Sugestões locais — você ainda pode escolher e ajustar.');
+        setHint('Estas são sugestões prontas. Escolha e ajuste como quiser.');
       }
     });
   }
@@ -69,31 +67,21 @@ export function CustomScenarioSetup({
   }
 
   return (
-    <div className="flex flex-col gap-5">
-      <div className="flex flex-col gap-1">
+    <div className="flex flex-col gap-3">
+      <div>
         <button
           type="button"
           onClick={onCancel}
-          className="-ml-2 inline-flex min-h-[44px] items-center gap-1.5 self-start rounded-lg px-2 text-sm font-semibold text-text-secondary hover:text-text-primary cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          className="text-text-secondary hover:text-text-primary focus-visible:ring-primary -ml-2 inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-lg px-2 text-[15px] font-semibold focus-visible:ring-2 focus-visible:outline-none"
         >
-          <ArrowLeft size={16} aria-hidden />
+          <ArrowLeft size={17} aria-hidden="true" />
           Voltar às cenas prontas
         </button>
-
-        <div>
-          <h2 className="font-display text-[19px] sm:text-xl font-bold leading-tight text-text-primary">
-            Criar a minha cena
-          </h2>
-          <p className="mt-1 text-[13px] text-text-secondary">
-            Descreva a situação; depois escolha os papéis.
-          </p>
-        </div>
+        <h2 className="rp-title">Criar a minha cena</h2>
       </div>
 
-      <label className="flex flex-col gap-1.5">
-        <span className="text-sm font-semibold text-text-primary">
-          Descreva a situação
-        </span>
+      <label className="flex flex-col gap-1">
+        <span className={LABEL}>Descreva a situação</span>
         <textarea
           value={text}
           onChange={(e) => {
@@ -102,92 +90,71 @@ export function CustomScenarioSetup({
             setAiRole('');
             setUserRole('');
           }}
-          rows={3}
+          rows={pairs.length > 0 ? 2 : 3}
           maxLength={280}
-          placeholder="Ex.: Quero praticar pedir comida num restaurante barato em Lyon…"
-          className="w-full resize-none rounded-2xl px-3.5 py-3 text-sm outline-none"
-          style={fieldStyle}
+          placeholder="Quero pedir comida num restaurante barato em Lyon"
+          className={`${FIELD} resize-none py-2.5 leading-snug`}
         />
       </label>
 
-      <button
-        type="button"
-        disabled={pending || text.trim().length < 8}
-        onClick={requestRoles}
-        className="w-full rounded-2xl py-3 text-sm font-bold cursor-pointer disabled:opacity-40"
-        style={{
-          backgroundColor: 'var(--color-surface)',
-          border: '1.5px solid var(--color-border)',
-          color: 'var(--color-text-primary)',
-          boxShadow: '0 2px 0 var(--color-border)',
-        }}
-      >
-        {pending ? 'Pensando nos papéis…' : 'Sugerir papéis'}
-      </button>
+      {hint && <p className="text-text-secondary text-[14px]">{hint}</p>}
 
-      {hint && <p className="text-[13px] text-text-secondary">{hint}</p>}
-
-      {pairs.length > 0 && (
+      {pairs.length === 0 ? (
+        <button
+          type="button"
+          disabled={pending || text.trim().length < 8}
+          onClick={requestRoles}
+          className="pp-cta rp-cta"
+        >
+          {pending ? 'Pensando nos papéis…' : 'Sugerir os papéis'}
+        </button>
+      ) : (
         <>
-          <label className="flex flex-col gap-1.5">
-            <span className="text-sm font-semibold text-text-primary">Papel da IA</span>
-            <select
-              value={aiRole}
-              onChange={(e) => setAiRole(e.target.value)}
-              className="w-full rounded-2xl px-3.5 py-3 text-sm cursor-pointer"
-              style={fieldStyle}
-            >
-              {pairs.map((p) => (
-                <option key={p.aiRolePt} value={p.aiRolePt}>
-                  {p.aiRolePt}
-                </option>
-              ))}
-            </select>
-          </label>
-
-          <label className="flex flex-col gap-1.5">
-            <span className="text-sm font-semibold text-text-primary">Seu papel</span>
-            <select
-              value={userRole}
-              onChange={(e) => setUserRole(e.target.value)}
-              disabled={!aiRole}
-              className="w-full rounded-2xl px-3.5 py-3 text-sm cursor-pointer disabled:opacity-40"
-              style={fieldStyle}
-            >
-              <option value="">Escolha…</option>
-              {userOptions.map((r) => (
-                <option key={r} value={r}>
-                  {r}
-                </option>
-              ))}
-            </select>
-          </label>
-
-          <label className="flex flex-col gap-1.5">
-            <span className="text-sm font-semibold text-text-primary">
-              Objetivo da conversa
-            </span>
+          <div className="grid grid-cols-2 gap-2.5">
+            <label className="flex min-w-0 flex-col gap-1">
+              <span className={LABEL}>O personagem é</span>
+              <select value={aiRole} onChange={(e) => setAiRole(e.target.value)} className={`${FIELD} h-12 cursor-pointer`}>
+                {pairs.map((p) => (
+                  <option key={p.aiRolePt} value={p.aiRolePt}>
+                    {p.aiRolePt}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="flex min-w-0 flex-col gap-1">
+              <span className={LABEL}>Você é</span>
+              <select
+                value={userRole}
+                onChange={(e) => setUserRole(e.target.value)}
+                disabled={!aiRole}
+                className={`${FIELD} h-12 cursor-pointer`}
+              >
+                <option value="">Escolha</option>
+                {userOptions.map((r) => (
+                  <option key={r} value={r}>
+                    {r}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
+          <label className="flex flex-col gap-1">
+            <span className={LABEL}>O que você quer conseguir</span>
             <input
               value={objective}
               onChange={(e) => setObjective(e.target.value)}
               maxLength={160}
-              placeholder="Ex.: Pedir o prato do dia e a conta"
-              className="w-full rounded-2xl px-3.5 py-3 text-sm outline-none"
-              style={fieldStyle}
+              placeholder="Pedir o prato do dia e a conta"
+              className={`${FIELD} h-12`}
             />
           </label>
-
           <button
             type="button"
             disabled={!aiRole || !userRole || objective.trim().length < 4}
             onClick={confirm}
-            className="w-full rounded-2xl py-3.5 text-sm font-extrabold text-on-accent cursor-pointer disabled:opacity-40"
-            style={{
-              backgroundColor: 'var(--color-primary)',
-              boxShadow: '0 4px 0 color-mix(in srgb, var(--color-primary) 70%, var(--color-shadow))',
-            }}
+            className="pp-cta rp-cta"
           >
-            Usar este cenário
+            Usar esta cena
           </button>
         </>
       )}

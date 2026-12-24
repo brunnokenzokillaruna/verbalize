@@ -12,6 +12,13 @@ export type PassportTheme = {
   startIndex: number;
 };
 
+const THEME_LABEL = /^Tema\s+(\d+)\s*:\s*(.+)$/i;
+
+/** A lesson's theme without the "Tema N:" prefix. */
+export function getThemeName(theme: string): string {
+  return theme.match(THEME_LABEL)?.[2]?.trim() ?? theme;
+}
+
 /** Groups the catalog into consecutive theme runs (each theme = one passport spread). */
 export function buildPassportThemes(lessons: LessonDefinition[]): PassportTheme[] {
   const themes: PassportTheme[] = [];
@@ -23,9 +30,9 @@ export function buildPassportThemes(lessons: LessonDefinition[]): PassportTheme[
       if (!last.levels.includes(lesson.level)) last.levels.push(lesson.level);
       return;
     }
-    const match = raw.match(/^Tema\s+(\d+)\s*:\s*(.+)$/i);
+    const match = raw.match(THEME_LABEL);
     themes.push({
-      name: match ? match[2]!.trim() : raw,
+      name: getThemeName(raw),
       number: match ? Number(match[1]) : themes.length + 1,
       levels: [lesson.level],
       lessons: [lesson],

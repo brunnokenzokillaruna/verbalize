@@ -20,10 +20,10 @@ export function MessageBubble({
 
   const translationStyle = {
     borderColor: isUser
-      ? 'color-mix(in srgb, var(--color-light) 28%, transparent)'
+      ? 'color-mix(in srgb, var(--color-on-accent) 28%, transparent)'
       : 'var(--color-border)',
     color: isUser
-      ? 'color-mix(in srgb, var(--color-light) 88%, transparent)'
+      ? 'color-mix(in srgb, var(--color-on-accent) 88%, transparent)'
       : 'var(--color-text-secondary)',
   } as const;
 
@@ -35,7 +35,7 @@ export function MessageBubble({
           isUser
             ? {
                 backgroundColor: 'var(--color-primary)',
-                color: 'var(--color-light)',
+                color: 'var(--color-on-accent)',
               }
             : {
                 backgroundColor: 'var(--color-surface-raised)',
@@ -59,7 +59,7 @@ export function MessageBubble({
             isUser
               ? {
                   backgroundColor: 'var(--color-primary)',
-                  color: 'var(--color-light)',
+                  color: 'var(--color-on-accent)',
                   border: '1.5px solid color-mix(in srgb, var(--color-primary) 75%, var(--color-shadow))',
                 }
               : {
@@ -78,7 +78,7 @@ export function MessageBubble({
             className="text-[12px] font-semibold mb-1"
             style={{
               color: isUser
-                ? 'color-mix(in srgb, var(--color-light) 82%, transparent)'
+                ? 'color-mix(in srgb, var(--color-on-accent) 82%, transparent)'
                 : 'var(--color-text-muted)',
             }}
           >
@@ -93,7 +93,7 @@ export function MessageBubble({
               className={`text-base leading-relaxed text-left ${narratedRange ? 'font-semibold' : ''}`}
             />
           ) : (
-            <p className="text-base leading-relaxed" style={{ color: 'var(--color-light)' }}>
+            <p className="text-base leading-relaxed" style={{ color: 'var(--color-on-accent)' }}>
               {message.text}
             </p>
           )}

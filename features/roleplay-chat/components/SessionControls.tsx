@@ -25,10 +25,10 @@ export function SessionControls({
 
   return (
     <div
-      className="sticky z-20 flex items-center justify-center gap-4 px-4 py-4 bottom-[calc(4.625rem+env(safe-area-inset-bottom,0px))] md:bottom-0"
+      className="sticky z-20 flex items-center justify-center gap-4 px-4 py-3 bottom-[calc(4.625rem+env(safe-area-inset-bottom,0px))] md:bottom-0"
       style={{
-        borderTop: '2px solid var(--color-border)',
-        backgroundColor: 'var(--vz-paper-2)',
+        borderTop: '1px solid var(--color-border)',
+        backgroundColor: 'var(--color-bg)',
       }}
     >
       <button
@@ -39,11 +39,10 @@ export function SessionControls({
         className="flex h-14 w-14 items-center justify-center rounded-full transition-transform active:scale-95 disabled:opacity-40 cursor-pointer"
         style={{
           background: micEnabled
-            ? 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)'
+            ? 'var(--color-ocre-400)'
             : 'var(--color-surface-raised)',
-          color: micEnabled ? 'var(--color-on-cover)' : 'var(--color-text-secondary)',
-          border: '1.5px solid var(--color-border)',
-          boxShadow: '0 3px 0 var(--color-border)',
+          color: micEnabled ? 'var(--color-tinta-900)' : 'var(--color-text-secondary)',
+          boxShadow: micEnabled ? '0 3px 0 var(--color-ocre-700)' : '0 3px 0 var(--color-border-strong)',
         }}
       >
         {micEnabled ? <Mic size={22} /> : <MicOff size={22} />}
@@ -60,7 +59,7 @@ export function SessionControls({
             {isAssistantSpeaking
               ? 'Falando…'
               : micEnabled
-                ? 'Sua vez — fale'
+                ? 'Sua vez, fale'
                 : 'Ouvindo a saudação…'}
           </p>
         )}
@@ -76,10 +75,9 @@ export function SessionControls({
         aria-label="Encerrar conversa"
         className="flex h-14 w-14 items-center justify-center rounded-full transition-transform active:scale-95 disabled:opacity-40 cursor-pointer"
         style={{
-          backgroundColor: 'color-mix(in srgb, var(--color-error, var(--color-error)) 15%, transparent)',
-          color: 'var(--color-error, var(--color-error))',
-          border: '1.5px solid var(--color-border)',
-          boxShadow: '0 3px 0 var(--color-border)',
+          backgroundColor: 'var(--color-error-bg)',
+          color: 'var(--color-error)',
+          boxShadow: '0 3px 0 color-mix(in srgb, var(--color-error) 45%, var(--color-error-bg))',
         }}
       >
         <PhoneOff size={22} />

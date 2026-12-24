@@ -186,8 +186,10 @@ function SpellingsView({
   const { speak } = useAudio(getSceneVoice(script.language, script.cast[0]?.name));
   return (
     <div className={STAGE}>
-      <StageTitle sub="Cada combinação tem o seu som. Toque nas palavras para ouvir.">
-        Como ler cada combinação
+      <StageTitle
+        sub={stage.spellingsSub ?? 'Cada combinação tem o seu som. Toque nas palavras para ouvir.'}
+      >
+        {stage.spellingsTitle ?? 'Como ler cada combinação'}
       </StageTitle>
       <ul className="border-border bg-surface divide-y divide-[var(--color-border)] rounded-2xl border">
         {stage.spellings.map((s) => (
@@ -461,7 +463,7 @@ export function TwisterStage({ script, stage, onItem, onNext }: StageProps<Stage
           lang={script.language}
           className="font-display short:text-[28px] mt-2 text-[32px] leading-tight font-bold text-balance sm:text-[42px]"
         >
-          <Marked text={stage.text} markClass="text-amarelo-400" />
+          <Marked text={stage.text} markClass="text-ocre-400" />
         </p>
         <p className="mt-2 text-[16px] opacity-90">{stage.pt}</p>
       </section>

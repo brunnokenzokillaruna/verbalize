@@ -1,0 +1,338 @@
+{
+  "lessonId": "fr-a1-v5-008",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Como dizer a idade em francês?",
+  "goal": "Dizer o que você tem e quantos anos tem, com avoir.",
+  "startLabel": "Preencher a ficha",
+  "newItems": [
+    {
+      "word": "avoir",
+      "pt": "ter",
+      "kind": "word"
+    },
+    {
+      "word": "j'ai",
+      "pt": "eu tenho",
+      "kind": "chunk"
+    },
+    {
+      "word": "j'ai vingt-huit ans",
+      "pt": "eu tenho 28 anos",
+      "kind": "chunk"
+    },
+    {
+      "word": "un problème",
+      "pt": "um problema",
+      "kind": "word"
+    },
+    {
+      "word": "une idée",
+      "pt": "uma ideia",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Um verbo, quatro cenas",
+      "subtitle": "A agente preenche a ficha da mochila perdida. Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/balcao-mochila.webp",
+          "sentence": "Nous avons un problème !",
+          "pt": "Nós temos um problema!"
+        },
+        {
+          "image": "/images/lessons/imigracao.webp",
+          "sentence": "J'ai mon passeport.",
+          "pt": "Eu estou com o meu passaporte."
+        },
+        {
+          "image": "/images/lessons/avoir-idade.webp",
+          "sentence": "J'ai vingt-huit ans.",
+          "pt": "Eu tenho 28 anos."
+        },
+        {
+          "image": "/images/lessons/avoir-ideia.webp",
+          "sentence": "Camille a une idée !",
+          "pt": "Camille tem uma ideia!"
+        }
+      ],
+      "tip": "Avoir é “ter”. A idade funciona como em português: em francês você também tem anos."
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte as seis formas",
+      "subtitle": "É curtinho, mas muda bastante de uma pessoa para outra.",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "j'",
+          "stem": "a",
+          "ending": "i",
+          "options": [
+            "i",
+            "s",
+            "–"
+          ],
+          "audio": "j'ai",
+          "hint": "Lembre da cena da idade: J'ai vingt-huit ans."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "a",
+          "ending": "s",
+          "options": [
+            "s",
+            "t",
+            "–"
+          ],
+          "audio": "tu as",
+          "hint": "Tu gosta de s no fim: tu arrives, tu es."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "a",
+          "ending": "–",
+          "options": [
+            "s",
+            "t",
+            "–"
+          ],
+          "audio": "il a",
+          "hint": "Lembre da última cena: Camille a une idée."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "av",
+          "ending": "ons",
+          "options": [
+            "ons",
+            "ez",
+            "ont"
+          ],
+          "audio": "nous avons",
+          "hint": "Lembre do balcão: Nous avons un problème."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "av",
+          "ending": "ez",
+          "options": [
+            "ez",
+            "es",
+            "ons"
+          ],
+          "audio": "vous avez",
+          "hint": "Termina como em vous arrivez."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "o",
+          "ending": "nt",
+          "options": [
+            "nt",
+            "ns",
+            "–"
+          ],
+          "audio": "ils ont",
+          "hint": "Parece com ils sont, mas sem o s da frente."
+        }
+      ],
+      "tip": "Ouça ils ont: o s de ils soa como z. Em ils sont, o som é de s. É só isso que separa “têm” de “são”."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "avoir",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "j'",
+          "options": [
+            "ai",
+            "as",
+            "a"
+          ],
+          "answer": "ai"
+        },
+        {
+          "id": "s2",
+          "subject": "nous",
+          "options": [
+            "avez",
+            "avons",
+            "ont"
+          ],
+          "answer": "avons"
+        },
+        {
+          "id": "s3",
+          "subject": "Camille",
+          "options": [
+            "as",
+            "ai",
+            "a"
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "s4",
+          "subject": "vous",
+          "options": [
+            "avez",
+            "avons",
+            "as"
+          ],
+          "answer": "avez"
+        },
+        {
+          "id": "s5",
+          "subject": "tu",
+          "options": [
+            "a",
+            "as",
+            "ai"
+          ],
+          "answer": "as"
+        },
+        {
+          "id": "s6",
+          "subject": "elles",
+          "options": [
+            "sont",
+            "a",
+            "ont"
+          ],
+          "answer": "ont"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "a",
+            "ont",
+            "avons"
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "s8",
+          "subject": "Camille et Lucas",
+          "options": [
+            "a",
+            "ont",
+            "avez"
+          ],
+          "answer": "ont"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "A ficha da mochila",
+      "subtitle": "Acompanhe Lucas e Camille no balcão. Complete com a forma certa.",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Madame, j'___ un problème !",
+          "pt": "Senhora, eu tenho um problema!",
+          "options": [
+            "ai",
+            "as",
+            "a"
+          ],
+          "answer": "ai",
+          "hint": "Lucas fala dele mesmo: je, que aqui vira j'.",
+          "time": "11 h 30",
+          "image": "/images/lessons/balcao-mochila.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Vous ___ votre passeport ?",
+          "pt": "O senhor está com o seu passaporte?",
+          "options": [
+            "avons",
+            "avez",
+            "ont"
+          ],
+          "answer": "avez",
+          "hint": "Quem recebe a pergunta é vous.",
+          "time": "11 h 35",
+          "image": "/images/lessons/imigracao.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Lucas ___ vingt-huit ans.",
+          "pt": "Lucas tem 28 anos.",
+          "options": [
+            "est",
+            "as",
+            "a"
+          ],
+          "answer": "a",
+          "hint": "Em português, ele “tem” 28 anos. Em francês também. E Lucas é il.",
+          "time": "11 h 40",
+          "image": "/images/lessons/avoir-idade.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Ils ___ une idée !",
+          "pt": "Eles têm uma ideia!",
+          "options": [
+            "sont",
+            "ont",
+            "avons"
+          ],
+          "answer": "ont",
+          "hint": "Eles “têm”, não “são”. Qual das formas é de avoir?",
+          "time": "11 h 45",
+          "image": "/images/lessons/avoir-ideia.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "Agora a ficha é sua! Você tem 28 anos, como o Lucas. Diga a sua idade e que você está com o seu passaporte.",
+        "models": [
+          "J'ai vingt-huit ans et j'ai mon passeport.",
+          "J'ai 28 ans. J'ai mon passeport."
+        ],
+        "mustHave": [
+          "j'ai com uma idade e ans",
+          "j'ai mon passeport"
+        ],
+        "help": "J'ai…"
+      },
+      "done": "Ficha pronta! Com avoir você já diz a idade, o que tem e até que teve uma ideia."
+    }
+  ]
+}
