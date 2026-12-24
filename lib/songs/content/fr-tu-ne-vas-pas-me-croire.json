@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer como contar um dia cheio de imprevistos com d'abord, ensuite e finalement.",
   "audioSrc": "/audio/songs/fr-tema-33.mp3",
   "duration": 183.35,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-33.webp",
+    "alt": "Lucas e o carteiro riem sentados na rua enquanto o ônibus vai embora"
+  },
   "keywords": [
     {
       "word": "d'abord",

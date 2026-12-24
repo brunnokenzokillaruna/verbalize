@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer pourquoi, parce que e pour + infinitivo num passeio à noite por Paris.",
   "audioSrc": "/audio/songs/fr-tema-26.mp3",
   "duration": 174.05,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-26.webp",
+    "alt": "Camille e Lucas olham o Sena à noite debaixo de um guarda-chuva"
+  },
   "keywords": [
     {
       "word": "pourquoi",

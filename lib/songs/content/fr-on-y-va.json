@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer planos com aller + infinitivo e os verbos sortir, partir e dormir.",
   "audioSrc": "/audio/songs/fr-tema-22.mp3",
   "duration": 126.04,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-22.webp",
+    "alt": "Camille e Lucas saem correndo para dançar na sexta à noite"
+  },
   "keywords": [
     {
       "word": "on y va ?",

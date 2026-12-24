@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer como descrever um objeto perdido e dizer de quem ele é.",
   "audioSrc": "/audio/songs/fr-tema-31.mp3",
   "duration": 152.71,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-31.webp",
+    "alt": "Lucas encontra a bolsa na prateleira dos achados e perdidos"
+  },
   "keywords": [
     {
       "word": "en cuir",

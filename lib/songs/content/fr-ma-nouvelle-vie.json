@@ -7,7 +7,10 @@
   "goal": "Você vai rever o A1 inteiro com Lucas: apresentação, rotina, países e planos.",
   "audioSrc": "/audio/songs/fr-tema-28.mp3",
   "duration": 132.46,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-28.webp",
+    "alt": "Lucas pula com uma guitarra num telhado de Paris, e os amigos comemoram"
+  },
   "keywords": [
     {
       "word": "j'habite",

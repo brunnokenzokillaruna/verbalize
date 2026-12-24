@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer uma ligação com venir de e être en train de.",
   "audioSrc": "/audio/songs/fr-tema-23.mp3",
   "duration": 74.501,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-23.webp",
+    "alt": "Camille ri ao telefone, deitada no sofá"
+  },
   "keywords": [
     {
       "word": "je viens d'arriver",
