@@ -53,7 +53,7 @@
       "label": "Em ação",
       "cta": "Montar as formas",
       "title": "Um verbo, quatro cenas",
-      "subtitle": "Lucas conta o dia da chegada. Toque em cada cena para ouvir.",
+      "subtitle": "Lucas conta o dia da chegada, e que dia! Toque em cada cena para ouvir.",
       "scenes": [
         {
           "image": "/images/lessons/etre-lucas.webp",
@@ -76,14 +76,14 @@
           "pt": "Camille está em Paris."
         }
       ],
-      "tip": "Boa notícia: être é “ser” e “estar” ao mesmo tempo. Você não precisa escolher."
+      "tip": "Boa notícia: être é “ser” e “estar” ao mesmo tempo. Uma dúvida a menos na vida!"
     },
     {
       "type": "build",
       "label": "Montar",
       "cta": "Ir para o sprint",
       "title": "Monte as seis formas",
-      "subtitle": "É o verbo mais irregular do francês, e o mais usado.",
+      "subtitle": "É o verbo mais irregular do francês, mas a gente dá conta!",
       "rows": [
         {
           "id": "b1",
@@ -96,7 +96,7 @@
             "–"
           ],
           "audio": "je suis",
-          "hint": "Lembre da primeira cena: Je suis Lucas."
+          "hint": "Volte à primeira cena na memória: Je suis Lucas."
         },
         {
           "id": "b2",
@@ -109,7 +109,7 @@
             "–"
           ],
           "audio": "tu es",
-          "hint": "Tu gosta muito de s no fim: tu arrives."
+          "hint": "Tu adora um s no fim: tu arrives."
         },
         {
           "id": "b3",
@@ -122,7 +122,7 @@
             "–"
           ],
           "audio": "il est",
-          "hint": "Você já viu esta forma: où est la sortie ?"
+          "hint": "Esta forma é sua velha conhecida: où est la sortie ?"
         },
         {
           "id": "b4",
@@ -148,7 +148,7 @@
             "ons"
           ],
           "audio": "vous êtes",
-          "hint": "Aqui o fim não é como em vous arrivez. Tem um s mudo."
+          "hint": "Aqui o fim não é como em vous arrivez. Tem um s mudo, bem quietinho."
         },
         {
           "id": "b6",
@@ -161,10 +161,10 @@
             "ons"
           ],
           "audio": "ils sont",
-          "hint": "Você já viu esta forma: où sont les bagages ?"
+          "hint": "Você já cruzou com esta forma: où sont les bagages ?"
         }
       ],
-      "tip": "Es e est têm o mesmo som. Em vous êtes, o s de vous soa como z e gruda no verbo."
+      "tip": "Você domou a fera! Es e est têm o mesmo som. Em vous êtes, o s de vous soa como z e gruda no verbo."
     },
     {
       "type": "sprint",
@@ -261,7 +261,7 @@
       "label": "Usar",
       "cta": "Concluir a lição",
       "title": "Lucas chega a Paris",
-      "subtitle": "Acompanhe a manhã dele. Complete com a forma certa.",
+      "subtitle": "Acompanhe a manhã corrida dele e complete com a forma certa.",
       "steps": [
         {
           "id": "u1",
@@ -273,7 +273,7 @@
             "est"
           ],
           "answer": "suis",
-          "hint": "Quem fala é je.",
+          "hint": "Quem fala é je. E está com pressa!",
           "time": "10 h 45",
           "image": "/images/lessons/etre-retard.webp"
         },
@@ -315,7 +315,7 @@
             "sommes"
           ],
           "answer": "sommes",
-          "hint": "Lucas e Camille juntos: nous.",
+          "hint": "Lucas e Camille, juntos: nous.",
           "time": "11 h 20",
           "image": "/images/lessons/aeroporto-chegada.webp"
         }
@@ -333,7 +333,7 @@
         ],
         "help": "Je suis…"
       },
-      "done": "Treino completo! Com être você já diz quem é, onde está e até que está atrasado."
+      "done": "Que treino! Com être você já diz quem é, onde está e até que está atrasado. O Lucas entende bem disso."
     }
   ]
 }

@@ -73,7 +73,7 @@
         "pt": "o metrô",
         "sentence": "Où est le métro ?",
         "sentencePt": "Onde fica o metrô?",
-        "note": "Muitas entradas têm a palavra Métro ou um M bem grande.",
+        "note": "Fácil de achar! Muitas entradas têm a palavra Métro ou um M bem grande.",
         "image": "/images/lessons/obj-metro.webp",
         "x": 69.5,
         "y": 68.5,
@@ -86,7 +86,7 @@
         "pt": "o ônibus",
         "sentence": "Je vais au centre en bus.",
         "sentencePt": "Eu vou ao centro de ônibus.",
-        "note": "O s do fim soa. E o u é o som de tu, com bico.",
+        "note": "O s do fim soa. E o u é o som de tu: olha o bico aí de novo!",
         "image": "/images/lessons/obj-bus.webp",
         "x": 21.8,
         "y": 84,
@@ -207,7 +207,7 @@
             "à"
           ],
           "answer": "en",
-          "hint": "Não siga o português. Lembre do que Camille disse: en taxi, en RER."
+          "hint": "O português engana aqui! Lembre do que Camille disse: en taxi, en RER."
         },
         {
           "kind": "complete",
@@ -249,7 +249,7 @@
           "help": "Je vais…"
         }
       ],
-      "done": "Você já conhece os transportes de Paris e sabe dizer como vai!"
+      "done": "Metrô, ônibus, táxi ou RER: Paris inteira ficou ao seu alcance!"
     }
   ]
 }

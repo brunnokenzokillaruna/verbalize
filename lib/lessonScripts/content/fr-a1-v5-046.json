@@ -70,8 +70,8 @@
           "Ele pede para Camille esperar."
         ],
         "answer": 1,
-        "right": "Isso! É a resposta educada para merci.",
-        "hint": "O que você responderia, em português, a quem acabou de agradecer?"
+        "right": "Bom palpite! É a resposta educada para merci.",
+        "hint": "Pense em português: o que você responderia a quem acabou de agradecer?"
       }
     },
     {
@@ -79,7 +79,7 @@
       "label": "Segredo",
       "cta": "Ver com quem usar",
       "title": "O que cada fórmula esconde",
-      "subtitle": "Toque em cada carta para virar e ouvir.",
+      "subtitle": "Cada carta guarda um segredo. Toque para virar e ouvir!",
       "cards": [
         {
           "phrase": "s'il vous plaît",
@@ -91,13 +91,13 @@
           "phrase": "je voudrais",
           "literal": "eu quereria",
           "meaning": "eu gostaria de",
-          "story": "É o verbo querer num tom mais suave. Je veux, “eu quero”, soa como uma ordem."
+          "story": "É o verbo querer num tom mais doce. Je veux, “eu quero”, soa como uma ordem."
         },
         {
           "phrase": "l'addition",
           "literal": "a soma",
           "meaning": "a conta",
-          "story": "O garçom soma tudo o que você pediu. É a mesma palavra da matemática."
+          "story": "O garçom soma tudo o que você pediu. Sim, é a mesma palavra da matemática!"
         },
         {
           "phrase": "je vous en prie",
@@ -112,7 +112,7 @@
       "label": "Com quem",
       "cta": "Responder mensagens",
       "title": "Dá para falar assim?",
-      "subtitle": "Veja com quem você está falando antes de responder.",
+      "subtitle": "Antes de responder, repare em com quem você está falando. Muda tudo!",
       "items": [
         {
           "id": "r1",
@@ -184,7 +184,7 @@
             "Oui, l'addition !"
           ],
           "answer": 0,
-          "hint": "Lucas é seu amigo: use a forma com te."
+          "hint": "Entre amigos, use a forma com te."
         },
         {
           "id": "m2",
@@ -228,7 +228,7 @@
           "help": "L'addition…"
         }
       },
-      "done": "Você ajudou o Lucas! Agora você sabe pedir, agradecer e responder em qualquer café."
+      "done": "Lucas ficou devendo um croissant! Agora você sabe pedir, agradecer e responder em qualquer café."
     }
   ]
 }

@@ -53,7 +53,7 @@
       "label": "Em ação",
       "cta": "Montar as formas",
       "title": "Um verbo, quatro cenas",
-      "subtitle": "Lucas e Camille estão a caminho. Toque em cada cena para ouvir.",
+      "subtitle": "Malas na mão! Lucas e Camille estão a caminho. Toque em cada cena para ouvir.",
       "scenes": [
         {
           "image": "/images/lessons/aller-gare.webp",
@@ -76,14 +76,14 @@
           "pt": "Eu vou para a Gare du Nord."
         }
       ],
-      "tip": "Aller é “ir”. Você já usa este verbo desde a primeira lição: ça va ?"
+      "tip": "Aller é “ir”. E surpresa: você já usa este verbo desde a primeira lição. Ça va ?"
     },
     {
       "type": "build",
       "label": "Montar",
       "cta": "Ir para o sprint",
       "title": "Monte as seis formas",
-      "subtitle": "Quatro formas começam com v. As outras duas parecem com aller.",
+      "subtitle": "Quatro formas começam com v. As outras duas parecem com aller. Vamos lá!",
       "rows": [
         {
           "id": "b1",
@@ -122,7 +122,7 @@
             "ont"
           ],
           "audio": "il va",
-          "hint": "Você já conhece esta forma: ça va ?"
+          "hint": "Você diz esta forma desde o primeiro dia: ça va ?"
         },
         {
           "id": "b4",
@@ -261,7 +261,7 @@
       "label": "Usar",
       "cta": "Concluir a lição",
       "title": "A caminho de Paris",
-      "subtitle": "Acompanhe Lucas e Camille. Complete com a forma certa.",
+      "subtitle": "Vá junto com Lucas e Camille! Complete com a forma certa.",
       "steps": [
         {
           "id": "u1",
@@ -315,7 +315,7 @@
             "sont"
           ],
           "answer": "vont",
-          "hint": "Eles “vão”. Não são nem “têm”: falta uma letra na frente de ont.",
+          "hint": "Quase! Eles “vão”, não “têm”: falta uma letra na frente de ont.",
           "time": "14 h 20",
           "image": "/images/lessons/musica-tema-03.webp"
         }

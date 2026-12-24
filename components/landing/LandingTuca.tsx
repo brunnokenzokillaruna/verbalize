@@ -13,13 +13,13 @@ type LandingLine = {
 
 /** Words a Portuguese speaker already half knows, with a push between them for who is still in doubt. */
 const LINES: readonly LandingLine[] = [
-  { title: 'possible', text: 'É “possível” em francês. Viu? Você já sabia!', isWord: true, expression: 'animado' },
-  { title: 'nation', text: 'É “nação”. Quase todo “-ção” vira “-tion”. Que presente!', isWord: true },
+  { title: 'possible', text: 'É “possível” em francês e em inglês. Viu só?', isWord: true, expression: 'animado' },
+  { title: 'nation', text: 'É “nação” em francês e em inglês. Já é sua!', isWord: true },
   { title: 'Medo de errar?', text: 'Aqui a gente erra, ri e tenta de novo. Eu vou com você!', expression: 'piscadinha' },
-  { title: 'restaurant', text: 'É “restaurante”. De fome você já não passa!', isWord: true, expression: 'piscadinha' },
-  { title: 'important', text: 'É “importante”, só que sem o “e”. Fácil, né?', isWord: true },
+  { title: 'restaurant', text: 'É “restaurante” nas duas línguas. Fome, nunca!', isWord: true, expression: 'piscadinha' },
+  { title: 'important', text: 'É “importante” nas duas línguas. Fácil, né?', isWord: true },
   { title: 'Sem tempo?', text: 'Uma lição curtinha por dia já leva você longe.', expression: 'feliz' },
-  { title: 'culture', text: 'É “cultura”. Mais uma que você ganhou de graça!', isWord: true, expression: 'animado' },
+  { title: 'culture', text: 'É “cultura” nas duas línguas. Mais uma de graça!', isWord: true, expression: 'animado' },
 ];
 const GREETING: LandingLine = {
   title: 'Oi! Eu sou o Tuca.',
@@ -69,7 +69,7 @@ export function LandingTuca() {
         <Tuca expression={motion === 'comemorar' ? 'animado' : (line.expression ?? 'feliz')} motion={motion} />
       </button>
       <p key={index} className="ld-bubble">
-        <b lang={line.isWord ? 'fr' : undefined}>{line.title}</b>
+        <b lang={line.isWord ? 'en' : undefined}>{line.title}</b>
         <span>{line.text}</span>
       </p>
     </div>

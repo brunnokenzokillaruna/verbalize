@@ -58,7 +58,7 @@
       "label": "Em ação",
       "cta": "Montar as formas",
       "title": "Um verbo, quatro cenas",
-      "subtitle": "A agente preenche a ficha da mochila perdida. Toque em cada cena para ouvir.",
+      "subtitle": "A mochila sumiu, e a agente preenche a ficha. Toque em cada cena para ouvir.",
       "scenes": [
         {
           "image": "/images/lessons/balcao-mochila.webp",
@@ -81,14 +81,14 @@
           "pt": "Camille tem uma ideia!"
         }
       ],
-      "tip": "Avoir é “ter”. A idade funciona como em português: em francês você também tem anos."
+      "tip": "Avoir é “ter”. E olha que bom: a idade funciona como em português. Em francês você também tem anos!"
     },
     {
       "type": "build",
       "label": "Montar",
       "cta": "Ir para o sprint",
       "title": "Monte as seis formas",
-      "subtitle": "É curtinho, mas muda bastante de uma pessoa para outra.",
+      "subtitle": "É curtinho, mas muda bastante de uma pessoa para outra. Uma forma de cada vez!",
       "rows": [
         {
           "id": "b1",
@@ -114,7 +114,7 @@
             "–"
           ],
           "audio": "tu as",
-          "hint": "Tu gosta de s no fim: tu arrives, tu es."
+          "hint": "Tu continua adorando um s no fim: tu arrives, tu es."
         },
         {
           "id": "b3",
@@ -127,7 +127,7 @@
             "–"
           ],
           "audio": "il a",
-          "hint": "Lembre da última cena: Camille a une idée."
+          "hint": "Pense na última cena, a da ideia: Camille a une idée."
         },
         {
           "id": "b4",
@@ -266,7 +266,7 @@
       "label": "Usar",
       "cta": "Concluir a lição",
       "title": "A ficha da mochila",
-      "subtitle": "Acompanhe Lucas e Camille no balcão. Complete com a forma certa.",
+      "subtitle": "Lucas e Camille estão no balcão. Ajude os dois com a forma certa!",
       "steps": [
         {
           "id": "u1",
@@ -320,7 +320,7 @@
             "avons"
           ],
           "answer": "ont",
-          "hint": "Eles “têm”, não “são”. Qual das formas é de avoir?",
+          "hint": "Essa engana! Eles “têm”, não “são”. Qual das formas é de avoir?",
           "time": "11 h 45",
           "image": "/images/lessons/avoir-ideia.webp"
         }

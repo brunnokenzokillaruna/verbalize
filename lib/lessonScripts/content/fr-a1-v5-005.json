@@ -42,7 +42,7 @@
       "label": "Diferença",
       "cta": "Ver a boca",
       "title": "Qual das duas você ouviu?",
-      "subtitle": "Para o ouvido brasileiro elas parecem iguais. Ouça quantas vezes quiser.",
+      "subtitle": "Parecem iguais? Para o ouvido brasileiro, parecem mesmo! Ouça quantas vezes quiser.",
       "items": [
         {
           "id": "o1",
@@ -136,7 +136,7 @@
       "label": "Boca",
       "cta": "Gravar a minha voz",
       "title": "O segredo está na língua",
-      "subtitle": "Nos dois sons os lábios fazem bico. Só a língua muda de lugar.",
+      "subtitle": "Faça bico, sem vergonha! Os lábios não mudam. Só a língua muda de lugar.",
       "sounds": [
         {
           "word": "tu",
@@ -203,19 +203,19 @@
           "id": "g1",
           "text": "Sal{u}t, t{u} es français ?",
           "pt": "Oi, você é francês?",
-          "tip": "Faça bico nas letras marcadas, com a língua na frente."
+          "tip": "Bico nas letras marcadas, com a língua na frente."
         },
         {
           "id": "g2",
           "text": "Bonj{ou}r, v{ou}s êtes à T{ou}l{ou}se ?",
           "pt": "Bom dia, vocês estão em Toulouse?",
-          "tip": "Aqui é o nosso “u”: a língua vai para trás."
+          "tip": "Respire: aqui é o nosso “u”. A língua vai para trás."
         },
         {
           "id": "g3",
           "text": "T{u} es {où}, à T{ou}rs ?",
           "pt": "Você está onde, em Tours?",
-          "tip": "Agora os dois sons juntos: língua na frente em tu, atrás em où e Tours."
+          "tip": "Agora o desafio, os dois sons juntos! Língua na frente em tu, atrás em où e Tours."
         }
       ]
     },
@@ -224,7 +224,7 @@
       "label": "Trava-língua",
       "cta": "Concluir a lição",
       "title": "Encare o trava-língua",
-      "subtitle": "Comece devagar. A velocidade vem depois.",
+      "subtitle": "Vai enrolar, e a graça é essa! Comece devagar.",
       "id": "tl",
       "text": "T{u} as v{u} la tort{u}e dans la r{u}e ?",
       "pt": "Você viu a tartaruga na rua?",

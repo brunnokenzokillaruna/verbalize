@@ -333,7 +333,7 @@ export function OpinionStage({ script, stage, onItem, onNext }: StageProps<Stage
       {picked && !answer && (
         <>
           <TucaSays expression="feliz" tone="info">
-            {stage.task} Estas ideias dão uma mãozinha.
+            {stage.task} Estas ideias ajudam!
           </TucaSays>
           <ul className="grid grid-cols-2 gap-2" aria-label="Ideias para usar">
             {stage.reasons.map((r) => (

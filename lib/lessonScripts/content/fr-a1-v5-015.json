@@ -47,7 +47,7 @@
       "label": "Observar",
       "cta": "Achei uma pista",
       "title": "O que muda antes do lugar?",
-      "subtitle": "No aeroporto, cada um vai para um lado. Toque nas frases para ouvir.",
+      "subtitle": "No aeroporto, cada um vai para um lado. Toque nas frases e siga todo mundo!",
       "sentences": [
         {
           "before": "Nous allons",
@@ -82,14 +82,14 @@
           "base": "les arrivées"
         }
       ],
-      "clue": "A etiqueta mostra o lugar sozinho. Compare com a palavra colorida."
+      "clue": "A etiqueta mostra o lugar sozinho. Compare com a palavra colorida. O que mudou?"
     },
     {
       "type": "discover",
       "label": "Descobrir",
       "cta": "Conferir a regra",
       "title": "Teste a sua teoria",
-      "subtitle": "Ninguém contou a regra ainda. Siga o padrão que você viu.",
+      "subtitle": "Ninguém contou a regra ainda, e você nem vai precisar. Siga o padrão que viu!",
       "items": [
         {
           "id": "d1",
@@ -117,7 +117,7 @@
           "answer": "à la",
           "hint": "O lugar é la sortie. Olhe o que aconteceu com la gare.",
           "base": "la sortie",
-          "right": "Isso! Com la nada muda: à la sortie."
+          "right": "Boa! Com la nada muda: à la sortie."
         },
         {
           "id": "d3",
@@ -131,7 +131,7 @@
           "answer": "aux",
           "hint": "Les départs vem no plural. Olhe o que aconteceu com les arrivées.",
           "base": "les départs",
-          "right": "Isso! Les départs vira aux départs."
+          "right": "Que beleza! Les départs vira aux départs."
         },
         {
           "id": "d4",
@@ -145,7 +145,7 @@
           "answer": "à l'",
           "hint": "Aéroport começa com vogal: l'aéroport. Olhe o que aconteceu com l'hôtel.",
           "base": "l'aéroport",
-          "right": "Você descobriu a regra inteira! L'aéroport vira à l'aéroport."
+          "right": "Você descobriu a regra inteira, e ninguém contou! L'aéroport vira à l'aéroport."
         }
       ]
     },
@@ -154,7 +154,7 @@
       "label": "Regra",
       "cta": "Ver a armadilha",
       "title": "Dois se juntam, dois não",
-      "subtitle": "Só le e les se juntam com à. Toque em cada linha para ouvir.",
+      "subtitle": "Só le e les se juntam com à. Os outros ficam na deles! Toque em cada linha para ouvir.",
       "rows": [
         {
           "from": "le",
@@ -193,7 +193,7 @@
       "label": "Armadilha",
       "cta": "Criar a minha frase",
       "title": "As armadilhas do brasileiro",
-      "subtitle": "Uma das frases está errada. Fuja dela.",
+      "subtitle": "Olho vivo! Uma das frases está errada. Fuja dela.",
       "items": [
         {
           "id": "a1",
@@ -204,7 +204,7 @@
           ],
           "answer": 1,
           "right": "Escapou! Em português, “a” e “o” viram “ao”. Em francês, à e le viram au.",
-          "hint": "Em português você não diz “a o centro”. Aqui também se juntam."
+          "hint": "A gente não diz “a o centro”, né? Aqui também se juntam."
         },
         {
           "id": "a2",
@@ -214,7 +214,7 @@
             "Je vais au hôtel."
           ],
           "answer": 0,
-          "right": "Isso! O h é mudo, então hôtel começa com som de vogal: à l'hôtel.",
+          "right": "Na mosca! O h é mudo, então hôtel começa com som de vogal: à l'hôtel.",
           "hint": "O h de hôtel não tem som. Com que som a palavra começa?"
         },
         {
@@ -225,7 +225,7 @@
             "Je vais à Paris."
           ],
           "answer": 1,
-          "right": "Isso! Paris não leva le nem la: é só à, como em à Montréal.",
+          "right": "Boa! Paris não leva le nem la: é só à, como em à Montréal.",
           "hint": "Paris é uma cidade. Você já viu le antes de Paris?"
         }
       ]
@@ -235,7 +235,7 @@
       "label": "Criar",
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
-      "subtitle": "Diga para onde cada um vai. Troque le, la, l' e les pela forma certa.",
+      "subtitle": "Diga para onde cada um vai. Troque le, la, l' e les pela forma certa. Você consegue!",
       "words": [
         "le centre",
         "le café",
@@ -285,7 +285,7 @@
           "help": "On va…"
         }
       ],
-      "done": "Perfeito! Centro, estação, hotel ou banheiro: você já sabe dizer aonde vai."
+      "done": "Centro, estação, hotel ou banheiro: você já sabe dizer aonde vai. Rumo a Paris!"
     }
   ]
 }
