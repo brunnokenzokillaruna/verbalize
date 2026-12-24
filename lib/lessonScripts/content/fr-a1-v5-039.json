@@ -1,0 +1,351 @@
+{
+  "lessonId": "fr-a1-v5-039",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Por que je me lève, e não je lève?",
+  "goal": "Levantar, tomar banho, se vestir e ir dormir.",
+  "startLabel": "Tocar o despertador",
+  "newItems": [
+    {
+      "word": "se lever",
+      "pt": "se levantar",
+      "kind": "word"
+    },
+    {
+      "word": "se laver",
+      "pt": "se lavar, tomar banho",
+      "kind": "word"
+    },
+    {
+      "word": "s'habiller",
+      "pt": "se vestir",
+      "kind": "word"
+    },
+    {
+      "word": "se coucher",
+      "pt": "se deitar, ir dormir",
+      "kind": "word"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "se lever",
+      "pt": "se levantar"
+    },
+    {
+      "infinitive": "se laver",
+      "pt": "se lavar, tomar banho"
+    },
+    {
+      "infinitive": "s'habiller",
+      "pt": "se vestir"
+    },
+    {
+      "infinitive": "se coucher",
+      "pt": "se deitar, ir dormir"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Do sol até a lua",
+      "subtitle": "Um dia inteiro em quatro cenas! Toque em cada uma para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/musica-tema-09.webp",
+          "sentence": "Camille se lève.",
+          "pt": "A Camille se levanta."
+        },
+        {
+          "image": "/images/lessons/prendre-douche.webp",
+          "sentence": "Elle se lave.",
+          "pt": "Ela toma banho."
+        },
+        {
+          "image": "/images/lessons/rotina-s-habille.webp",
+          "sentence": "Lucas s'habille.",
+          "pt": "O Lucas se veste."
+        },
+        {
+          "image": "/images/lessons/avoir-sommeil.webp",
+          "sentence": "Il se couche.",
+          "pt": "Ele vai dormir."
+        }
+      ],
+      "tip": "Viu o se em todas? É igual ao de “se levanta”: a pessoa faz a ação em si mesma."
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte se lever, se levantar",
+      "subtitle": "Je me, tu te, il se… Cada pessoa tem o seu par! Escolha o final.",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je me",
+          "stem": "lèv",
+          "ending": "e",
+          "options": [
+            "e",
+            "es",
+            "ent"
+          ],
+          "audio": "je me lève",
+          "hint": "O final é o mesmo de je parle."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu te",
+          "stem": "lèv",
+          "ending": "es",
+          "options": [
+            "e",
+            "es",
+            "ez"
+          ],
+          "audio": "tu te lèves",
+          "hint": "Lembre de tu parles e tu habites."
+        },
+        {
+          "id": "b3",
+          "pronoun": "elle se",
+          "stem": "lèv",
+          "ending": "e",
+          "options": [
+            "e",
+            "es",
+            "ent"
+          ],
+          "audio": "elle se lève",
+          "hint": "Volte à primeira cena: Camille se lève."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous nous",
+          "stem": "lev",
+          "ending": "ons",
+          "options": [
+            "ons",
+            "ez",
+            "ent"
+          ],
+          "audio": "nous nous levons",
+          "hint": "Nous duas vezes, sim! O final é o de nous parlons."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous vous",
+          "stem": "lev",
+          "ending": "ez",
+          "options": [
+            "ez",
+            "es",
+            "ons"
+          ],
+          "audio": "vous vous levez",
+          "hint": "Pense em vous parlez."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils se",
+          "stem": "lèv",
+          "ending": "ent",
+          "options": [
+            "ent",
+            "es",
+            "ons"
+          ],
+          "audio": "ils se lèvent",
+          "hint": "São vários, como em ils parlent. E esse final é mudo!"
+        }
+      ],
+      "tip": "Viu a cor mudar? Com nous e vous, o acento some: levons, levez."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "se coucher",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": [
+            "me couche",
+            "te couches",
+            "se couche"
+          ],
+          "answer": "me couche"
+        },
+        {
+          "id": "s2",
+          "subject": "tu",
+          "options": [
+            "se couche",
+            "te couches",
+            "me couche"
+          ],
+          "answer": "te couches"
+        },
+        {
+          "id": "s3",
+          "subject": "Lucas",
+          "options": [
+            "se couche",
+            "me couche",
+            "se couchent"
+          ],
+          "answer": "se couche"
+        },
+        {
+          "id": "s4",
+          "subject": "nous",
+          "options": [
+            "se couchent",
+            "vous couchez",
+            "nous couchons"
+          ],
+          "answer": "nous couchons"
+        },
+        {
+          "id": "s5",
+          "subject": "mes parents",
+          "options": [
+            "se couchent",
+            "se couche",
+            "nous couchons"
+          ],
+          "answer": "se couchent"
+        },
+        {
+          "id": "s6",
+          "subject": "vous",
+          "options": [
+            "te couches",
+            "vous couchez",
+            "se couchent"
+          ],
+          "answer": "vous couchez"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "nous couchons",
+            "se couche",
+            "me couche"
+          ],
+          "answer": "se couche"
+        },
+        {
+          "id": "s8",
+          "subject": "Paul et Julie",
+          "options": [
+            "se couche",
+            "te couches",
+            "se couchent"
+          ],
+          "answer": "se couchent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Um dia com o Croissant",
+      "subtitle": "O gato acordou com fome! Complete o dia do Lucas.",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Oh non, je ___ lève !",
+          "pt": "Ah, não, eu me levanto!",
+          "options": [
+            "me",
+            "te",
+            "se"
+          ],
+          "answer": "me",
+          "hint": "Quem fala é je. Qual é o par dele?",
+          "time": "5 h 00",
+          "image": "/images/lessons/rotina-reveil-chat.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Lucas ___ à sept heures.",
+          "pt": "O Lucas se veste às sete.",
+          "options": [
+            "s'habille",
+            "se habille",
+            "habille"
+          ],
+          "answer": "s'habille",
+          "hint": "O h é mudo, e duas vogais tropeçam. Lembra de l'hôtel?",
+          "time": "7 h 00",
+          "image": "/images/lessons/rotina-s-habille.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Camille, tu ___ lèves ?",
+          "pt": "Camille, você está se levantando?",
+          "options": [
+            "se",
+            "me",
+            "te"
+          ],
+          "answer": "te",
+          "hint": "A pergunta é para tu. Quem anda de mãos dadas com tu?",
+          "time": "8 h 00",
+          "image": "/images/lessons/musica-tema-09.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Il se ___ à onze heures.",
+          "pt": "Ele vai dormir às onze.",
+          "options": [
+            "couches",
+            "couche",
+            "couchent"
+          ],
+          "answer": "couche",
+          "hint": "É só o Lucas. Pense em Camille se lève.",
+          "time": "23 h 00",
+          "image": "/images/lessons/avoir-sommeil.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você? Diga a que horas se levanta e a que horas vai dormir.",
+        "models": [
+          "Je me lève à sept heures et je me couche à onze heures.",
+          "Je me lève à six heures. Je me couche à dix heures."
+        ],
+        "mustHave": [
+          "je me lève à com uma hora",
+          "je me couche à com uma hora"
+        ],
+        "help": "Je me lève à…"
+      },
+      "done": "Do despertador ao travesseiro, tudo em francês! Merece uma soneca."
+    }
+  ]
+}

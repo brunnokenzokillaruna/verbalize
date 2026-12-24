@@ -1,0 +1,273 @@
+{
+  "lessonId": "fr-a1-v5-040",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Onde colocar sempre e nunca?",
+  "goal": "Dizer com que frequência você faz as coisas.",
+  "startLabel": "Abrir o calendário",
+  "newItems": [
+    {
+      "word": "toujours",
+      "pt": "sempre",
+      "kind": "word"
+    },
+    {
+      "word": "souvent",
+      "pt": "muitas vezes",
+      "kind": "word"
+    },
+    {
+      "word": "parfois",
+      "pt": "às vezes",
+      "kind": "word"
+    },
+    {
+      "word": "ne… jamais",
+      "pt": "nunca",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Sempre, às vezes, nunca",
+      "subtitle": "A semana do Lucas tem sete dias. Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Je me lève",
+          "mark": "toujours",
+          "after": "à sept heures.",
+          "pt": "Eu sempre me levanto às sete.",
+          "tone": "blue",
+          "base": "7/7"
+        },
+        {
+          "before": "Je mange",
+          "mark": "souvent",
+          "after": "au café.",
+          "pt": "Eu como no café muitas vezes.",
+          "tone": "yellow",
+          "base": "5/7"
+        },
+        {
+          "before": "Je ne travaille",
+          "mark": "jamais",
+          "after": "le soir.",
+          "pt": "Eu nunca trabalho à noite.",
+          "tone": "pink",
+          "base": "0/7"
+        }
+      ],
+      "clue": "As etiquetas contam os dias. E a palavra colorida, fica antes ou depois da ação?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Camille mange ___ à midi.",
+          "pt": "A Camille sempre come ao meio-dia.",
+          "options": [
+            "toujours",
+            "jamais",
+            "souvent"
+          ],
+          "answer": "toujours",
+          "hint": "Sete dias em sete! Que palavra o Lucas usou para isso?",
+          "base": "7/7",
+          "right": "Boa! Todos os dias da semana: toujours."
+        },
+        {
+          "id": "d2",
+          "sentence": "Je vais ___ au centre.",
+          "pt": "Às vezes eu vou ao centro.",
+          "options": [
+            "toujours",
+            "parfois",
+            "jamais"
+          ],
+          "answer": "parfois",
+          "hint": "Não é sempre nem nunca. Sobrou a palavra nova!",
+          "base": "2/7",
+          "right": "Na mosca! Parfois é “às vezes”."
+        },
+        {
+          "id": "d3",
+          "sentence": "Croissant ___ travaille jamais.",
+          "pt": "O Croissant nunca trabalha.",
+          "options": [
+            "se",
+            "ne",
+            "est"
+          ],
+          "answer": "ne",
+          "hint": "Olhe a frase do Lucas com jamais. O que vem antes da ação?",
+          "base": "0/7",
+          "right": "Você descobriu tudo! Jamais sempre traz o ne junto."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Quantos dias por semana?",
+      "subtitle": "A ação vem primeiro, a frequência vem logo depois. Toque para ouvir.",
+      "rows": [
+        {
+          "from": "toujours",
+          "to": "7/7",
+          "example": "je vais toujours",
+          "pt": "eu sempre vou",
+          "tone": "blue"
+        },
+        {
+          "from": "souvent",
+          "to": "5/7",
+          "example": "je vais souvent",
+          "pt": "eu vou muitas vezes",
+          "tone": "yellow"
+        },
+        {
+          "from": "parfois",
+          "to": "2/7",
+          "example": "je vais parfois",
+          "pt": "eu vou às vezes",
+          "tone": "yellow"
+        },
+        {
+          "from": "jamais",
+          "to": "0/7",
+          "example": "je ne vais jamais",
+          "pt": "eu nunca vou",
+          "tone": "pink"
+        },
+        {
+          "from": "pas",
+          "to": "não",
+          "example": "je ne vais pas",
+          "pt": "eu não vou",
+          "tone": "pink"
+        }
+      ],
+      "note": "Em português dá para dizer “eu sempre vou”. Em francês, a ação vai na frente!",
+      "tip": "Jamais toma o lugar do pas: je ne vais pas, je ne vais jamais."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "A ordem do português insiste em aparecer. Fique de olho!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “eu sempre como ao meio-dia”.",
+          "options": [
+            "Je mange toujours à midi",
+            "Je toujours mange à midi"
+          ],
+          "answer": 0,
+          "right": "Escapou! Primeiro a ação, depois toujours.",
+          "hint": "Volte ao Lucas: Je me lève… Onde ele pôs a palavra?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “eu nunca trabalho à noite”.",
+          "options": [
+            "Je ne travaille pas jamais le soir",
+            "Je ne travaille jamais le soir"
+          ],
+          "answer": 1,
+          "right": "Boa! Jamais já basta, o pas pode descansar.",
+          "hint": "Numa das frases há duas palavras brigando pelo mesmo lugar!"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “o Lucas nunca se levanta ao meio-dia”.",
+          "options": [
+            "Lucas ne se lève jamais à midi",
+            "Lucas jamais se lève à midi"
+          ],
+          "answer": 0,
+          "right": "Que beleza! Ne e jamais abraçam se lève inteiro.",
+          "hint": "Jamais nunca anda só. Em qual frase está o par dele?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Conte a sua semana! Sempre, às vezes ou nunca?",
+      "words": [
+        "toujours",
+        "souvent",
+        "parfois",
+        "ne",
+        "jamais"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que você sempre se levanta às oito.",
+          "models": [
+            "Je me lève toujours à huit heures."
+          ],
+          "mustHave": [
+            "je me lève toujours",
+            "à huit heures"
+          ],
+          "help": "Je me lève…"
+        },
+        {
+          "id": "c2",
+          "task": "Conte que você vai muitas vezes ao café.",
+          "models": [
+            "Je vais souvent au café."
+          ],
+          "mustHave": [
+            "je vais souvent",
+            "au café"
+          ],
+          "help": "Je vais…"
+        },
+        {
+          "id": "c3",
+          "task": "Diga que você nunca trabalha à noite.",
+          "models": [
+            "Je ne travaille jamais le soir.",
+            "Le soir, je ne travaille jamais."
+          ],
+          "mustHave": [
+            "je ne travaille jamais",
+            "le soir"
+          ],
+          "help": "Je ne…"
+        }
+      ],
+      "done": "Sempre, às vezes, nunca: a sua semana inteira cabe em quatro palavras!"
+    }
+  ]
+}

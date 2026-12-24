@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**50 prontas, 428 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**56 prontas, 422 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 49, Um dia normal (`fr-a1-v5-037`), Tema 9: Rotina diária.
+**Próxima a criar:** lição 57, Comidas e bebidas (`fr-a1-v5-045`), Tema 10: Café da manhã.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 49 | 105 | 14 |
+| A1 | 55 | 99 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -107,12 +107,12 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 49 | ⬜ Falta | DIAL | Um dia normal | `fr-a1-v5-037` |
-| 50 | ⬜ Falta | VOC | Que horas são? | `fr-a1-v5-038` |
-| 51 | ⬜ Falta | VERB | Je me lève | `fr-a1-v5-039` |
-| 52 | ⬜ Falta | GRAM | Toujours, souvent, jamais | `fr-a1-v5-040` |
-| 53 | ⬜ Falta | VERB | J'achète, je préfère | `fr-a1-v5-041` |
-| 54 | ⬜ Falta | MISS | Minha rotina | `fr-a1-v5-042` |
+| 49 | ✅ Pronta | DIAL | Um dia normal | `fr-a1-v5-037` |
+| 50 | ✅ Pronta | VOC | Que horas são? | `fr-a1-v5-038` |
+| 51 | ✅ Pronta | VERB | Je me lève | `fr-a1-v5-039` |
+| 52 | ✅ Pronta | GRAM | Toujours, souvent, jamais | `fr-a1-v5-040` |
+| 53 | ✅ Pronta | VERB | J'achète, je préfère | `fr-a1-v5-041` |
+| 54 | ✅ Pronta | MISS | Minha rotina | `fr-a1-v5-042` |
 
 ## Tema 10: Café da manhã (A1)
 

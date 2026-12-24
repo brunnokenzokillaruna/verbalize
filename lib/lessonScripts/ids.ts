@@ -51,6 +51,12 @@ const PREPARED_LESSON_IDS: ReadonlySet<string> = new Set([
   'fr-a1-v5-033',
   'fr-a1-v5-034',
   'fr-a1-v5-035',
+  'fr-a1-v5-037',
+  'fr-a1-v5-038',
+  'fr-a1-v5-039',
+  'fr-a1-v5-040',
+  'fr-a1-v5-041',
+  'fr-a1-v5-042',
   'fr-a1-v6-016',
   'fr-b1-v5-299',
 ]);
