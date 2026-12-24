@@ -17,6 +17,8 @@ export interface SongPlayer {
   /** Plays one stretch and stops. */
   playRange: (start: number, end: number) => void;
   pause: () => void;
+  /** Stops and goes back to the beginning. */
+  reset: () => void;
 }
 
 /** One recorded song, played whole or verse by verse. */
@@ -102,8 +104,17 @@ export function useSongPlayer(src: string | null): SongPlayer {
   );
   const pause = useCallback(() => audioRef.current?.pause(), []);
 
+  const reset = useCallback(() => {
+    const audio = audioRef.current;
+    if (audio) {
+      audio.pause();
+      audio.currentTime = 0;
+    }
+    setTime(0);
+  }, []);
+
   return useMemo(
-    () => ({ isPlaying, isLoading, failed, time, play, playRange, pause }),
-    [isPlaying, isLoading, failed, time, play, playRange, pause],
+    () => ({ isPlaying, isLoading, failed, time, play, playRange, pause, reset }),
+    [isPlaying, isLoading, failed, time, play, playRange, pause, reset],
   );
 }

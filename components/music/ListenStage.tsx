@@ -1,5 +1,6 @@
 'use client';
 
+import { STAGE } from '@/components/lesson/scripted/LessonFrame';
 import { useEffect, useState } from 'react';
 import { NextBar, OptionButton, StageTitle, TucaSays } from '@/components/lesson/scripted/ui';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
@@ -27,15 +28,18 @@ export function ListenStage({ song, player, onNext }: MusicStageProps) {
   }
 
   return (
-    <div className="flex flex-col gap-5">
-      <StageTitle sub="Não precisa entender tudo. Preste atenção em quem canta e no lugar.">
-        Primeiro, só ouça
+    <div className={STAGE}>
+      <StageTitle
+        sub={
+          heard ? undefined : 'Não precisa entender tudo. Preste atenção em quem canta e no lugar.'
+        }
+      >
+        {heard ? question.text : 'Primeiro, só ouça'}
       </StageTitle>
-      <SongPlayerCard song={song} player={player} />
+      <SongPlayerCard song={song} player={player} compact={heard} />
 
       {heard && (
         <section className="animate-rise flex flex-col gap-3" aria-label="Pergunta">
-          <h2 className="text-text-primary text-[18px] font-bold">{question.text}</h2>
           <div className="grid gap-2.5 sm:grid-cols-3">
             {question.options.map((option) => (
               <OptionButton

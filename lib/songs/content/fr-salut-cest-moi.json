@@ -7,7 +7,11 @@
   "goal": "Você vai reconhecer cumprimentos e formas de être numa música sobre a chegada ao aeroporto.",
   "audioSrc": null,
   "duration": 82.76,
-  "photo": null,
+  "photo": {
+    "src": "https://images.pexels.com/photos/35150092/pexels-photo-35150092.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "alt": "Um rapaz anda pelo aeroporto puxando uma mala",
+    "credit": "Filipe Braggio"
+  },
   "keywords": [
     {
       "word": "les arrivées",

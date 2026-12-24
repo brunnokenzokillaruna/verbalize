@@ -1,5 +1,6 @@
 'use client';
 
+import { STAGE } from '@/components/lesson/scripted/LessonFrame';
 import { useEffect, useState } from 'react';
 import { Loader2, Mic, Pause } from 'lucide-react';
 import { FOCUS_RING, NextBar, StageTitle } from '@/components/lesson/scripted/ui';
@@ -34,14 +35,14 @@ export function SingStage({ song, player, onDetail, onNext }: MusicStageProps) {
   }
 
   return (
-    <div className="flex flex-col gap-5">
+    <div className={STAGE}>
       <StageTitle sub={ROUNDS[round].sub}>{ROUNDS[round].title}</StageTitle>
-      <ol className="border-border bg-surface flex flex-col gap-3.5 rounded-2xl border p-5">
+      <ol className="border-border bg-surface short:gap-1 short:py-2.5 flex flex-col gap-2.5 rounded-2xl border px-4 py-3.5">
         {lines.map((line) => {
           const active = player.isPlaying && player.time >= lineStart(line);
           return (
             <li key={line.id}>
-              <p className="text-text-primary text-[22px] leading-snug font-semibold">
+              <p className="text-text-primary text-[20px] leading-snug font-semibold">
                 <LyricLine
                   line={line}
                   language={song.language}
@@ -58,7 +59,7 @@ export function SingStage({ song, player, onDetail, onNext }: MusicStageProps) {
         type="button"
         disabled={player.isLoading}
         onClick={() => (player.isPlaying ? player.pause() : player.playRange(start, end))}
-        className={`text-branco inline-flex min-h-14 items-center justify-center gap-2.5 self-center rounded-full px-7 text-[17px] font-bold active:translate-y-px ${FOCUS_RING}`}
+        className={`text-branco inline-flex min-h-12 items-center justify-center gap-2.5 self-center rounded-full px-7 text-[17px] font-bold active:translate-y-px ${FOCUS_RING}`}
         style={{ backgroundColor: MUSIC_COVER }}
       >
         {player.isLoading ? (

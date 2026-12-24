@@ -16,7 +16,9 @@ export function LyricLine({
 }) {
   return (
     <span lang={language}>
-      {songWords(line.text).map((word, i) => {
+      {songWords(line.text).map((raw, i) => {
+        // Keeps French "!" and "?" on the same row as their word.
+        const word = raw.replace(/\s/g, '\u00a0');
         const sung = time !== null && time >= line.times[i][0];
         return (
           <span key={i}>

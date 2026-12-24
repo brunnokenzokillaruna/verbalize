@@ -1,5 +1,6 @@
 'use client';
 
+import { STAGE } from '@/components/lesson/scripted/LessonFrame';
 import { useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import { FOCUS_RING, NextBar, StageTitle } from '@/components/lesson/scripted/ui';
@@ -12,9 +13,9 @@ export function PrepareStage({ song, onNext }: MusicStageProps) {
   const { speak, stop, isLoading } = useAudio(getSceneVoice(song.language, undefined));
   const [current, setCurrent] = useState<string | null>(null);
   return (
-    <div className="flex flex-col gap-5">
+    <div className={STAGE}>
       <StageTitle sub="Toque em cada uma para ouvir.">Palavras que vão aparecer</StageTitle>
-      <ul className="grid gap-2.5 sm:grid-cols-2">
+      <ul className="grid grid-cols-2 gap-2.5">
         {song.keywords.map(({ word, pt }) => (
           <li key={word}>
             <button
@@ -23,7 +24,7 @@ export function PrepareStage({ song, onNext }: MusicStageProps) {
                 setCurrent(word);
                 void speak(word, song.language);
               }}
-              className={`border-border bg-surface hover:border-border-strong flex w-full items-center gap-3 rounded-2xl border px-4 py-3 text-left active:translate-y-px ${FOCUS_RING}`}
+              className={`border-border bg-surface hover:border-border-strong flex h-full w-full items-center gap-2.5 rounded-2xl border px-3 py-3 text-left active:translate-y-px ${FOCUS_RING}`}
             >
               <Volume2
                 size={21}

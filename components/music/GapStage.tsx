@@ -1,5 +1,6 @@
 'use client';
 
+import { STAGE } from '@/components/lesson/scripted/LessonFrame';
 import { useEffect, useState } from 'react';
 import { Loader2, Volume2 } from 'lucide-react';
 import {
@@ -49,12 +50,12 @@ export function GapStage({ song, player, onDetail, onNext }: MusicStageProps) {
   }
 
   return (
-    <div className="flex flex-col gap-5">
+    <div className={STAGE}>
       <StageTitle sub="Ouça o verso quantas vezes quiser e escolha a palavra que falta.">
         Complete o verso
       </StageTitle>
 
-      <section className="border-border bg-surface flex flex-col items-start gap-4 rounded-2xl border p-5">
+      <section className="border-border bg-surface flex flex-col items-start gap-3 rounded-2xl border p-4">
         <div>
           <p className="text-text-primary text-[24px] leading-snug font-semibold">
             <LyricLine

@@ -27,19 +27,21 @@ export function SongPlayerCard({
   const progress = Math.min(1, time / song.duration);
   return (
     <section
-      className="text-branco overflow-hidden rounded-3xl"
+      className={`text-branco flex flex-col overflow-hidden rounded-3xl ${
+        compact || !song.photo ? '' : 'min-h-0 flex-1'
+      }`}
       style={{ backgroundColor: MUSIC_COVER }}
       aria-label={`Música: ${song.title}`}
     >
       {song.photo && !compact && (
-        <div className="relative aspect-[16/9] w-full sm:aspect-[21/9]">
+        <div className="relative min-h-24 w-full flex-1">
           <Image
             src={song.photo.src}
             alt={song.photo.alt}
             fill
             priority
             sizes="(min-width: 1024px) 848px, 100vw"
-            className="object-cover"
+            className="object-cover object-[50%_45%]"
           />
           <p className="bg-scrim/60 absolute right-2 bottom-2 rounded-md px-2 py-0.5 text-[12px]">
             Foto: {song.photo.credit} · Pexels
