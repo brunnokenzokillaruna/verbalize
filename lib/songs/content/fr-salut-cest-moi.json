@@ -1,0 +1,371 @@
+{
+  "id": "fr-salut-cest-moi",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-001",
+  "title": "Salut, c'est moi !",
+  "titlePt": "Oi, sou eu!",
+  "goal": "Você vai reconhecer cumprimentos e formas de être numa música sobre a chegada ao aeroporto.",
+  "audioSrc": "/audio/songs/fr-tema-01.mp3",
+  "duration": 88.75,
+  "photo": {
+    "src": "https://images.pexels.com/photos/35150092/pexels-photo-35150092.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "alt": "Um rapaz anda pelo aeroporto puxando uma mala",
+    "credit": "Filipe Braggio"
+  },
+  "keywords": [
+    {
+      "word": "les arrivées",
+      "pt": "as chegadas"
+    },
+    {
+      "word": "les bagages",
+      "pt": "as bagagens"
+    },
+    {
+      "word": "la sortie",
+      "pt": "a saída"
+    },
+    {
+      "word": "ici",
+      "pt": "aqui"
+    },
+    {
+      "word": "et toi ?",
+      "pt": "e você?"
+    }
+  ],
+  "question": {
+    "text": "De onde é o Lucas?",
+    "options": ["Da França", "Do Brasil", "Do Canadá"],
+    "answer": "Do Brasil",
+    "why": "Na música, Lucas responde “je suis brésilien”: eu sou brasileiro."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Bonjour, bonjour, je m'appelle Camille,",
+      "pt": "Oi, oi, eu me chamo Camille,",
+      "times": [
+        [4.76, 5.2],
+        [5.6, 6.16],
+        [7.02, 7.12],
+        [7.2, 7.78],
+        [7.88, 8.6]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "je suis à Paris, je suis ici.",
+      "pt": "estou em Paris, estou aqui.",
+      "times": [
+        [9.3, 9.4],
+        [9.54, 9.76],
+        [9.84, 9.92],
+        [10.08, 10.7],
+        [11.84, 11.98],
+        [12.14, 12.36],
+        [12.44, 12.98]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Salut, Lucas ! Tu es brésilien ?",
+      "pt": "Oi, Lucas! Você é brasileiro?",
+      "times": [
+        [13.86, 14.32],
+        [14.7, 15.48],
+        [16.18, 16.32],
+        [16.38, 16.52],
+        [16.58, 17.32]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "Oui, oui, oui, je suis brésilien !",
+      "pt": "Sim, sim, sim, eu sou brasileiro!",
+      "times": [
+        [18.42, 18.66],
+        [19.02, 19.28],
+        [19.54, 19.88],
+        [20.7, 20.84],
+        [21, 21.16],
+        [21.22, 22.04]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Salut, salut, c'est moi !",
+      "pt": "Oi, oi, sou eu!",
+      "times": [
+        [22.74, 23.18],
+        [23.32, 23.74],
+        [23.88, 24.04],
+        [24.16, 24.44]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "Je suis ici, et toi ?",
+      "pt": "Eu estou aqui, e você?",
+      "times": [
+        [25, 25.14],
+        [25.3, 25.6],
+        [25.7, 26.12],
+        [26.2, 26.36],
+        [26.42, 26.64]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Bonjour, Paris, bonjour, bonjour !",
+      "pt": "Bom dia, Paris, bom dia, bom dia!",
+      "times": [
+        [27.32, 27.76],
+        [27.9, 28.36],
+        [28.48, 28.94],
+        [29.02, 29.5]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "Nous sommes ici, et vous, et vous ?",
+      "pt": "Nós estamos aqui, e vocês, e vocês?",
+      "times": [
+        [29.6, 29.76],
+        [29.88, 30.2],
+        [30.28, 30.72],
+        [31.36, 31.54],
+        [31.62, 31.84],
+        [31.96, 32.08],
+        [32.18, 32.38]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Les arrivées, les bagages,",
+      "pt": "As chegadas, as bagagens,",
+      "times": [
+        [34.18, 34.46],
+        [34.52, 35.3],
+        [35.62, 35.76],
+        [35.8, 36.4]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "la porte et la sortie.",
+      "pt": "a porta e a saída.",
+      "times": [
+        [36.46, 36.56],
+        [36.76, 37.04],
+        [37.08, 37.14],
+        [37.2, 37.32],
+        [37.46, 38.14]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Il est ici, elle est ici,",
+      "pt": "Ele está aqui, ela está aqui,",
+      "times": [
+        [38.82, 39],
+        [39.06, 39.22],
+        [39.3, 39.78],
+        [39.96, 40.14],
+        [40.2, 40.36],
+        [40.44, 40.88]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "ils sont ici, à Paris !",
+      "pt": "eles estão aqui, em Paris!",
+      "times": [
+        [41.08, 41.22],
+        [41.32, 41.6],
+        [41.7, 42.42],
+        [42.58, 42.64],
+        [43.08, 43.88]
+      ]
+    },
+    {
+      "id": "d1",
+      "section": "chorus",
+      "text": "Salut, salut, c'est moi !",
+      "pt": "Oi, oi, sou eu!",
+      "times": [
+        [45.6, 46.06],
+        [46.2, 46.62],
+        [46.74, 46.9],
+        [47.02, 47.3]
+      ]
+    },
+    {
+      "id": "d2",
+      "section": "chorus",
+      "text": "Je suis ici, et toi ?",
+      "pt": "Eu estou aqui, e você?",
+      "times": [
+        [47.9, 48.02],
+        [48.14, 48.46],
+        [48.56, 48.98],
+        [49.06, 49.2],
+        [49.28, 49.48]
+      ]
+    },
+    {
+      "id": "d3",
+      "section": "chorus",
+      "text": "Bonjour, Paris, bonjour, bonjour !",
+      "pt": "Bom dia, Paris, bom dia, bom dia!",
+      "times": [
+        [50.18, 50.62],
+        [50.76, 51.24],
+        [51.34, 51.78],
+        [51.88, 52.36]
+      ]
+    },
+    {
+      "id": "d4",
+      "section": "chorus",
+      "text": "Nous sommes ici, et vous, et vous ?",
+      "pt": "Nós estamos aqui, e vocês, e vocês?",
+      "times": [
+        [52.46, 52.62],
+        [52.74, 53.06],
+        [53.14, 53.58],
+        [54.24, 54.4],
+        [54.5, 54.72],
+        [54.8, 54.96],
+        [55.06, 55.26]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Je suis, tu es, il est, elle est,",
+      "pt": "Eu sou, você é, ele é, ela é,",
+      "times": [
+        [57.02, 57.16],
+        [57.28, 57.58],
+        [58.2, 58.44],
+        [58.54, 58.7],
+        [59.4, 59.58],
+        [59.66, 59.88],
+        [60.48, 60.74],
+        [60.8, 61]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "nous sommes, vous êtes, ils sont ici !",
+      "pt": "nós somos, vocês são, eles estão aqui!",
+      "times": [
+        [61.6, 61.76],
+        [61.9, 62.62],
+        [62.72, 63.02],
+        [63.16, 63.62],
+        [63.84, 64.06],
+        [64.2, 64.74],
+        [64.98, 65.58]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Je suis, tu es, il est, elle est,",
+      "pt": "Eu sou, você é, ele é, ela é,",
+      "times": [
+        [66.16, 66.32],
+        [66.44, 66.72],
+        [67.32, 67.58],
+        [67.66, 67.84],
+        [68.52, 68.74],
+        [68.8, 69],
+        [69.64, 69.88],
+        [69.94, 70.12]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "nous sommes, vous êtes, elles sont ici !",
+      "pt": "nós somos, vocês são, elas estão aqui!",
+      "times": [
+        [70.74, 70.9],
+        [71.04, 71.78],
+        [71.88, 72.16],
+        [72.28, 72.76],
+        [72.84, 73.18],
+        [73.32, 73.58],
+        [73.94, 74.72]
+      ]
+    },
+    {
+      "id": "o1",
+      "section": "outro",
+      "text": "Bonsoir, Lucas ! Bonsoir, Paris !",
+      "pt": "Boa noite, Lucas! Boa noite, Paris!",
+      "times": [
+        [75.88, 76.42],
+        [76.48, 77.02],
+        [78.18, 78.62],
+        [78.74, 79.3]
+      ]
+    },
+    {
+      "id": "o2",
+      "section": "outro",
+      "text": "Au revoir, à bientôt, à bientôt !",
+      "pt": "Tchau, até logo, até logo!",
+      "times": [
+        [80.8, 81],
+        [81.08, 81.58],
+        [81.94, 81.98],
+        [82.04, 82.74],
+        [85.38, 85.44],
+        [85.5, 86.14]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "c2",
+      "answer": "suis",
+      "options": ["es", "suis", "sommes"],
+      "why": "Com je, o verbo être é suis."
+    },
+    {
+      "lineId": "c4",
+      "answer": "sommes",
+      "options": ["sommes", "êtes", "sont"],
+      "why": "Com nous, o verbo être é sommes."
+    },
+    {
+      "lineId": "v6",
+      "answer": "sortie",
+      "options": ["porte", "bagages", "sortie"],
+      "why": "La sortie é a saída do aeroporto."
+    },
+    {
+      "lineId": "o2",
+      "answer": "revoir",
+      "options": ["bonjour", "revoir", "salut"],
+      "why": "Au revoir é como se despedir em francês."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

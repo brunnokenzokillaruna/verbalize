@@ -7,7 +7,7 @@ import { Logo } from '@/components/ui/Logo';
 import { NAV_CSS, NAV_ITEMS, isNavItemActive, navCoverVars } from '@/components/ui/navConfig';
 
 // Hide on lesson page — focused experience, no nav distractions
-const HIDDEN_ON = ['/lesson'];
+const HIDDEN_ON = ['/lesson', '/music'];
 
 const LANGUAGE_NAMES = { fr: 'Francês', en: 'Inglês' } as const;
 

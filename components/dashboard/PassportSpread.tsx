@@ -11,9 +11,11 @@ import {
   STAMP_VARIANTS,
   stampVariantIndex,
 } from '@/components/dashboard/lessonStampConfig';
+import { SongTicket } from '@/components/music/SongTicket';
 import { CountUp } from '@/components/ui/CountUp';
 import { getCheckpointPopoverCopy } from '@/lib/curriculum/checkpointPresentation';
 import { getTopicStage } from '@/lib/curriculum/lessonTopic';
+import { getSongForTheme } from '@/lib/songs';
 import type { LessonDefinition, LessonTag, ProficiencyLevel, SupportedLanguage } from '@/types';
 import { buildPassportThemes } from '@/lib/curriculum/passportThemes';
 
@@ -54,6 +56,7 @@ type PassportSpreadProps = {
   frontierIndex: number;
   /** Lessons added behind the current one: open, optional, not stamped yet. */
   catchUp: ReadonlySet<string>;
+  songsDone?: readonly string[];
   currentStreak: number;
   /** Lessons completed across all languages. */
   totalLessonsCompleted: number;
@@ -70,6 +73,7 @@ export function PassportSpread({
   allLessons,
   frontierIndex,
   catchUp,
+  songsDone,
   currentStreak,
   totalLessonsCompleted,
   switchingLang,
@@ -252,6 +256,7 @@ export function PassportSpread({
   const isStamped = (lesson: LessonDefinition, globalIdx: number) =>
     globalIdx < frontierIndex && !catchUp.has(lesson.id);
   const stampsDone = theme.lessons.filter((l, i) => isStamped(l, theme.startIndex + i)).length;
+  const song = getSongForTheme(theme.lessons);
   const lessonsDone = frontierIndex - catchUp.size;
   const defaultSelected =
     frontierIndex >= theme.startIndex && frontierIndex < themeEnd
@@ -686,6 +691,14 @@ export function PassportSpread({
                 );
               })}
             </ol>
+
+            {song && (
+              <SongTicket
+                song={song}
+                locked={frontierIndex < themeEnd}
+                done={songsDone?.includes(song.id) ?? false}
+              />
+            )}
 
             <footer className="pp-pager">
               <button

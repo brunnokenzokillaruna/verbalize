@@ -37,7 +37,7 @@ const nextConfig: NextConfig = {
               "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://apis.google.com https://www.gstatic.com",
               "connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://*.firebase.googleapis.com wss://*.firebaseio.com wss://*.googleapis.com wss://generativelanguage.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://*.spline.design https://unpkg.com",
               "img-src 'self' data: blob: https:",
-              "media-src 'self' data: blob:",
+              "media-src 'self' data: blob: https://*.public.blob.vercel-storage.com",
               "style-src 'self' 'unsafe-inline'",
               "font-src 'self' data:",
               "worker-src 'self' blob:",
