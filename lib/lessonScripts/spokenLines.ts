@@ -34,10 +34,7 @@ function stageLines(
   const objects = script.scene?.objects ?? [];
   switch (stage.type) {
     case 'act':
-      return by(
-        nameOf(stage.speaker),
-        stage.turns.map((t) => t.cue),
-      );
+      return stage.turns.map((t) => ({ speaker: nameOf(t.speaker ?? stage.speaker), text: t.cue }));
     case 'explore':
       return by(
         main,

@@ -1,0 +1,333 @@
+{
+  "lessonId": "fr-a1-v5-004",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Um verbo só para ser e estar?",
+  "goal": "Dizer quem você é e onde você está, com être.",
+  "startLabel": "Começar o treino",
+  "newItems": [
+    {
+      "word": "être",
+      "pt": "ser, estar",
+      "kind": "word"
+    },
+    {
+      "word": "je suis",
+      "pt": "eu sou, eu estou",
+      "kind": "chunk"
+    },
+    {
+      "word": "être en retard",
+      "pt": "estar atrasado",
+      "kind": "collocation"
+    },
+    {
+      "word": "à l'aéroport",
+      "pt": "no aeroporto",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Um verbo, quatro cenas",
+      "subtitle": "Lucas conta o dia da chegada. Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/etre-lucas.webp",
+          "sentence": "Je suis Lucas.",
+          "pt": "Eu sou o Lucas."
+        },
+        {
+          "image": "/images/lessons/etre-retard.webp",
+          "sentence": "Je suis en retard !",
+          "pt": "Estou atrasado!"
+        },
+        {
+          "image": "/images/lessons/aeroporto-chegada.webp",
+          "sentence": "Nous sommes à l'aéroport.",
+          "pt": "Nós estamos no aeroporto."
+        },
+        {
+          "image": "/images/lessons/etre-paris.webp",
+          "sentence": "Camille est à Paris.",
+          "pt": "Camille está em Paris."
+        }
+      ],
+      "tip": "Boa notícia: être é “ser” e “estar” ao mesmo tempo. Você não precisa escolher."
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte as seis formas",
+      "subtitle": "É o verbo mais irregular do francês, e o mais usado.",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "sui",
+          "ending": "s",
+          "options": [
+            "s",
+            "t",
+            "–"
+          ],
+          "audio": "je suis",
+          "hint": "Je e tu terminam com a mesma letra neste verbo."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "e",
+          "ending": "s",
+          "options": [
+            "s",
+            "t",
+            "–"
+          ],
+          "audio": "tu es",
+          "hint": "Tu gosta muito de s no fim: tu arrives."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "es",
+          "ending": "t",
+          "options": [
+            "s",
+            "t",
+            "–"
+          ],
+          "audio": "il est",
+          "hint": "Você já viu esta forma: où est la sortie ?"
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "som",
+          "ending": "mes",
+          "options": [
+            "mes",
+            "ons",
+            "ez"
+          ],
+          "audio": "nous sommes",
+          "hint": "Este verbo foge da regra: aqui não tem ons."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "êt",
+          "ending": "es",
+          "options": [
+            "es",
+            "ez",
+            "ons"
+          ],
+          "audio": "vous êtes",
+          "hint": "Este verbo foge da regra: aqui não tem ez."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "s",
+          "ending": "ont",
+          "options": [
+            "ont",
+            "ent",
+            "ons"
+          ],
+          "audio": "ils sont",
+          "hint": "Você já viu esta forma: où sont les bagages ?"
+        }
+      ],
+      "tip": "Es e est têm o mesmo som. Em vous êtes, o s de vous soa como z e gruda no verbo."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "être",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": [
+            "suis",
+            "es",
+            "sont"
+          ],
+          "answer": "suis"
+        },
+        {
+          "id": "s2",
+          "subject": "vous",
+          "options": [
+            "êtes",
+            "sommes",
+            "est"
+          ],
+          "answer": "êtes"
+        },
+        {
+          "id": "s3",
+          "subject": "Camille",
+          "options": [
+            "es",
+            "est",
+            "suis"
+          ],
+          "answer": "est"
+        },
+        {
+          "id": "s4",
+          "subject": "nous",
+          "options": [
+            "sont",
+            "êtes",
+            "sommes"
+          ],
+          "answer": "sommes"
+        },
+        {
+          "id": "s5",
+          "subject": "tu",
+          "options": [
+            "es",
+            "est",
+            "êtes"
+          ],
+          "answer": "es"
+        },
+        {
+          "id": "s6",
+          "subject": "elles",
+          "options": [
+            "est",
+            "sont",
+            "sommes"
+          ],
+          "answer": "sont"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "sommes",
+            "sont",
+            "est"
+          ],
+          "answer": "est"
+        },
+        {
+          "id": "s8",
+          "subject": "Camille et Lucas",
+          "options": [
+            "est",
+            "êtes",
+            "sont"
+          ],
+          "answer": "sont"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Lucas chega a Paris",
+      "subtitle": "Acompanhe a manhã dele. Complete com a forma certa.",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Je ___ en retard !",
+          "pt": "Estou atrasado!",
+          "options": [
+            "suis",
+            "es",
+            "est"
+          ],
+          "answer": "suis",
+          "hint": "Quem fala é je.",
+          "time": "10 h 45",
+          "image": "/images/lessons/etre-retard.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Les bagages ___ là !",
+          "pt": "As malas estão ali!",
+          "options": [
+            "est",
+            "sont",
+            "êtes"
+          ],
+          "answer": "sont",
+          "hint": "Les bagages são várias malas: pense em ils.",
+          "time": "11 h 00",
+          "image": "/images/lessons/aeroporto-placas.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Camille, tu ___ où ?",
+          "pt": "Camille, onde você está?",
+          "options": [
+            "est",
+            "es",
+            "êtes"
+          ],
+          "answer": "es",
+          "hint": "Quem recebe a pergunta é tu.",
+          "time": "11 h 10",
+          "image": "/images/lessons/etre-lucas.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Nous ___ à l'aéroport !",
+          "pt": "Nós estamos no aeroporto!",
+          "options": [
+            "sont",
+            "êtes",
+            "sommes"
+          ],
+          "answer": "sommes",
+          "hint": "Lucas e Camille juntos: nous.",
+          "time": "11 h 20",
+          "image": "/images/lessons/aeroporto-chegada.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você? Diga quem você é e em que cidade está.",
+        "models": [
+          "Je suis Ana et je suis à Montréal.",
+          "Je suis Bruno. Je suis à São Paulo."
+        ],
+        "mustHave": [
+          "je suis com um nome",
+          "je suis à com uma cidade"
+        ],
+        "help": "Je suis…"
+      },
+      "done": "Treino completo! Com être você já diz quem é, onde está e até que está atrasado."
+    }
+  ]
+}

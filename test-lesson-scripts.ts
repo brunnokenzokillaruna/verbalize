@@ -21,7 +21,7 @@ import { listSpokenLines } from './lib/lessonScripts/spokenLines';
 import { scriptToHook } from './lib/lessonScripts/toHook';
 
 const ids = listSeedLessonIds();
-assert.equal(ids.length, 8);
+assert.equal(ids.length, 13);
 for (const id of ids) {
   assert.ok(hasLessonScript(id), `${id} is listed in ids.ts`);
   const script = getSeedLessonScript(id)!;
@@ -42,7 +42,7 @@ for (const id of ids) {
     assert.ok(existsSync(`public${path}`), `${path} exists`);
   }
 }
-assert.ok(!hasLessonScript('fr-a1-v5-001'));
+assert.ok(!hasLessonScript('fr-a1-v5-007'));
 assert.ok(!hasLessonScript(undefined));
 
 const cafe = getSeedLessonScript('fr-a1-v5-043')!;
@@ -80,8 +80,15 @@ assert.equal(
   'a correction that breaks the answer key is refused',
 );
 
-const extra = applyCorrections(cafe, fix('stages.3.turns.3.alsoOk.1', '', 'Je peux payer par carte ?'))!;
-assert.equal((extra.stages[3] as { turns: Array<{ alsoOk: string[] }> }).turns[3].alsoOk.length, 2, 'accepted answers can grow');
+const extra = applyCorrections(
+  cafe,
+  fix('stages.3.turns.3.alsoOk.1', '', 'Je peux payer par carte ?'),
+)!;
+assert.equal(
+  (extra.stages[3] as { turns: Array<{ alsoOk: string[] }> }).turns[3].alsoOk.length,
+  2,
+  'accepted answers can grow',
+);
 
 const broken = structuredClone(cafe);
 (broken.stages[1] as { items: Array<{ answer: number }> }).items[0].answer = 9;

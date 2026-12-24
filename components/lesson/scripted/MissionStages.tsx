@@ -30,12 +30,15 @@ export function BriefingStage({ script, stage, onNext }: StageProps<StageOf<'bri
         <StageTitle sub="Toque nas palavras para ouvir. Elas ajudam na conversa.">
           Seus objetivos
         </StageTitle>
-        <section className="border-border bg-surface rounded-2xl border px-4 py-3">
-          <ul className="flex flex-col gap-2">
+        <section className="border-border bg-surface short:py-2 rounded-2xl border px-4 py-3">
+          <ul className="short:gap-0.5 flex flex-col gap-2">
             {stage.objectives.map((o) => (
-              <li key={o.id} className="text-text-primary flex items-center gap-3 text-[17px]">
+              <li
+                key={o.id}
+                className="text-text-primary short:text-[16px] flex items-center gap-3 text-[17px]"
+              >
                 <span
-                  className="h-6 w-6 shrink-0 rounded-md border-2"
+                  className="short:h-5 short:w-5 h-6 w-6 shrink-0 rounded-md border-2"
                   style={{ borderColor: ink }}
                   aria-hidden
                 />
@@ -46,16 +49,16 @@ export function BriefingStage({ script, stage, onNext }: StageProps<StageOf<'bri
         </section>
         <section>
           <h2 className="text-text-primary text-[17px] font-bold">Palavras para a mochila</h2>
-          <ul className="mt-2 flex flex-wrap gap-2">
+          <ul className="short:mt-1.5 short:gap-1.5 mt-2 flex flex-wrap gap-2">
             {stage.backpack.map((b) => (
               <li key={b.word}>
                 <button
                   type="button"
                   onClick={() => void speak(b.word.replace('…', ''), script.language)}
-                  className={`text-branco flex min-h-12 items-center gap-2 rounded-xl px-3 py-1.5 text-left ${FOCUS_RING}`}
+                  className={`text-branco short:min-h-11 short:px-2.5 short:py-1 flex min-h-12 items-center gap-2 rounded-xl px-3 py-1.5 text-left ${FOCUS_RING}`}
                   style={{ backgroundColor: cover }}
                 >
-                  <Volume2 size={17} aria-label="Ouvir" />
+                  <Volume2 size={17} aria-label="Ouvir" className="short:hidden shrink-0" />
                   <span>
                     <span
                       lang={script.language}
@@ -296,20 +299,25 @@ export function OutcomeStage({
   return (
     <div className={STAGE}>
       <section
-        className="text-branco flex shrink-0 items-end gap-2 overflow-hidden rounded-3xl short:pt-2 pt-3 pl-5"
+        className="text-branco short:pt-2 flex shrink-0 items-end gap-2 overflow-hidden rounded-3xl pt-3 pl-5"
         style={{ backgroundColor: cover }}
       >
-        <div className="flex-1 short:pb-2 pb-3">
-          <h1 className="font-display text-[26px] leading-tight font-bold">{stage.title}</h1>
-          <p className="mt-1 text-[16px] leading-snug">{stage.subtitle}</p>
+        <div className="short:pb-2 flex-1 pb-3">
+          <h1 className="font-display short:text-[22px] text-[26px] leading-tight font-bold">
+            {stage.title}
+          </h1>
+          <p className="short:text-[15px] mt-1 text-[16px] leading-snug">{stage.subtitle}</p>
         </div>
-        <Tuca expression="animado" motion="comemorar" size={84} className="shrink-0" />
+        <Tuca expression="animado" motion="comemorar" size={84} className="short:-mb-2 shrink-0" />
       </section>
       <ul className="short:gap-1 flex flex-col gap-2">
         {objectives.map((o) => {
           const helped = turns.some((t) => t.objective === o.id && answers[t.id]?.helped);
           return (
-            <li key={o.id} className="text-text-primary flex items-center gap-3 text-[17px]">
+            <li
+              key={o.id}
+              className="text-text-primary short:text-[16px] flex items-center gap-3 text-[17px]"
+            >
               <Check size={22} strokeWidth={3} className="text-success shrink-0" aria-hidden />
               <span>
                 {o.label}
@@ -320,7 +328,7 @@ export function OutcomeStage({
         })}
       </ul>
       {best && (
-        <section className="border-success bg-success-bg rounded-2xl border px-4 py-2">
+        <section className="border-success bg-success-bg short:py-1 rounded-2xl border px-4 py-2">
           <h2 className="text-text-primary text-[15px] font-bold">Sua frase mais completa</h2>
           <p
             lang={script.language}

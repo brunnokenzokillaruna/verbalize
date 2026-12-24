@@ -3,7 +3,12 @@
  * so the browser can ask "is this one prepared?" without downloading them.
  */
 const PREPARED_LESSON_IDS: ReadonlySet<string> = new Set([
+  'fr-a1-v5-001',
+  'fr-a1-v5-002',
+  'fr-a1-v5-003',
+  'fr-a1-v5-004',
   'fr-a1-v5-005',
+  'fr-a1-v5-006',
   'fr-a1-v5-018',
   'fr-a1-v5-043',
   'fr-a1-v5-044',

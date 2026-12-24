@@ -102,7 +102,10 @@ export function ReadStage({ script, stage, audio, onDetail, onNext }: StageProps
         </button>
       </div>
 
-      <ol key={pageIndex} className="animate-rise flex flex-1 flex-col justify-center gap-4">
+      <ol
+        key={pageIndex}
+        className="animate-rise short:gap-2 flex flex-1 flex-col justify-center gap-4"
+      >
         {page.map(({ line, index }) => {
           const speaker = script.cast.find((c) => c.id === line.who);
           const lineNote = stage.notes.find((n) => n.line === line.id);
@@ -141,7 +144,11 @@ export function ReadStage({ script, stage, audio, onDetail, onNext }: StageProps
                     line.text
                   )}
                 </p>
-                {showPt && <p className="text-text-secondary mt-1 text-[16px]">{line.pt}</p>}
+                {showPt && (
+                  <p className="text-text-secondary short:mt-0 short:text-[15px] mt-1 text-[16px]">
+                    {line.pt}
+                  </p>
+                )}
               </Bubble>
             </li>
           );
