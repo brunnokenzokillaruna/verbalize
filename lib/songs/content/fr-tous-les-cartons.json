@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer tout, toute, tous, toutes e os verbos em -ir e -re num dia de mudança.",
   "audioSrc": "/audio/songs/fr-tema-37.mp3",
   "duration": 141.13,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-37.webp",
+    "alt": "Os vizinhos ajudam Camille e Lucas a subir as caixas da mudança"
+  },
   "keywords": [
     {
       "word": "les cartons",

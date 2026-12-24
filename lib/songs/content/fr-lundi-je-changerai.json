@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer o futuro simples nas promessas de uma segunda-feira no escritório.",
   "audioSrc": "/audio/songs/fr-tema-44.mp3",
   "duration": 162.11,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-44.webp",
+    "alt": "Camille sonha acordada em cima da mesa do escritório cheia de papéis"
+  },
   "keywords": [
     {
       "word": "le bureau",

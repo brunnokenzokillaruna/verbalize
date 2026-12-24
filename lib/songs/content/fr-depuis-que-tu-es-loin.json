@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer depuis, pendant, il y a e dans numa carta para um amigo distante.",
   "audioSrc": "/audio/songs/fr-tema-43.mp3",
   "duration": 190.5,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-43.webp",
+    "alt": "Lucas toca piano sozinho à noite, com uma carta por perto"
+  },
   "keywords": [
     {
       "word": "depuis",

@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer comparações com plus, moins, aussi, meilleur e mieux.",
   "audioSrc": null,
   "duration": 154.8,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-36.webp",
+    "alt": "Camille mostra um suéter vermelho e Lucas um azul, sentados no sofá"
+  },
   "keywords": [
     {
       "word": "plus cher",

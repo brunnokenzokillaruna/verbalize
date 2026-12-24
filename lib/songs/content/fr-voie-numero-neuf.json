@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer os pronomes le, la, les numa plataforma de trem.",
   "audioSrc": null,
   "duration": 148.34,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-38.webp",
+    "alt": "Camille e Lucas esperam o trem com uma mala azul e um sanduíche"
+  },
   "keywords": [
     {
       "word": "la voie",

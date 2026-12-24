@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer o contraste entre imparfait e passé composé numa história à noite.",
   "audioSrc": "/audio/songs/fr-tema-35.mp3",
   "duration": 166.58,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-35.webp",
+    "alt": "Lucas devolve um guarda-chuva velho a Camille numa noite de chuva"
+  },
   "keywords": [
     {
       "word": "soudain",

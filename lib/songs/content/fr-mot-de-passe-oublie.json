@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer advérbios em -ment e a diferença entre savoir e connaître com um celular travado.",
   "audioSrc": "/audio/songs/fr-tema-45.mp3",
   "duration": 157.17,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-45.webp",
+    "alt": "Lucas puxa os cabelos diante de um celular travado com um cadeado"
+  },
   "keywords": [
     {
       "word": "le mot de passe",

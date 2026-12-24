@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer conselhos de saúde com il faut e o imperativo, como repose-toi.",
   "audioSrc": "/audio/songs/fr-tema-40.mp3",
   "duration": 178.7,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-40.webp",
+    "alt": "Lucas está doente no sofá e a médica dá conselhos"
+  },
   "keywords": [
     {
       "word": "la fièvre",

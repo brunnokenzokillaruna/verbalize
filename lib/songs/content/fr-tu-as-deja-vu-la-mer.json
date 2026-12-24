@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer déjà, jamais, pas encore e toujours falando de experiências de vida.",
   "audioSrc": "/audio/songs/fr-tema-42.mp3",
   "duration": 159.39,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-42.webp",
+    "alt": "Camille aponta para o horizonte na proa de um barco"
+  },
   "keywords": [
     {
       "word": "déjà",

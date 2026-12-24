@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer os pronomes y e en resolvendo coisas no banco e no correio.",
   "audioSrc": "/audio/songs/fr-tema-41.mp3",
   "duration": 158.38,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-41.webp",
+    "alt": "Lucas dança na fila do correio com encomendas no ombro"
+  },
   "keywords": [
     {
       "word": "la banque",
