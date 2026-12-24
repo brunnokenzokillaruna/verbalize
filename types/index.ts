@@ -26,6 +26,9 @@ export interface UserDocument {
   /** Lessons added to the catalog behind the learner's current one: open, optional, not done yet. */
   catchUpLessons?: string[];
 
+  /** Songs finished in the optional music stops (lib/songs), one seal each. */
+  songsDone?: string[];
+
   /** Bumped when the lesson catalog changes in a breaking way (see lessonIdMigration). */
   curriculumVersion?: number;
 

@@ -7,7 +7,7 @@ import { useAuthStore } from '@/store/authStore';
 import { NAV_CSS, NAV_ITEMS, isNavItemActive, navCoverVars } from '@/components/ui/navConfig';
 
 // Pages where the bottom nav should be hidden
-const HIDDEN_ON = ['/lesson', '/review'];
+const HIDDEN_ON = ['/lesson', '/review', '/music'];
 
 /** Mobile navigation: a floating leather dock in the colour of the current passport. */
 export function BottomNav() {

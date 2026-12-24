@@ -171,6 +171,7 @@
   /* Full-bleed colour of a lesson type, under white text in both themes. */
   --type-cover-blue:   #1d49ab;
   --type-cover-red:    #b01e2f;
+  --type-cover-indigo: #322f7a;
   --stamp-ink-blue:    #2456c9;
   --stamp-ink-red:     #c62839;
   --stamp-ink-green:   #138a4e;
@@ -180,6 +181,7 @@
   --stamp-ink-teal:    #0d8288;
   --stamp-ink-magenta: #bf2f86;
   --stamp-ink-sienna:  #8a5a2b;
+  --stamp-ink-indigo:  #4a45a8;
   --color-info-bg:        var(--color-azul-50);
   --color-highlight:      var(--color-amarelo-400);
   --color-highlight-bg:   var(--color-amarelo-100);
@@ -254,6 +256,7 @@
   --stamp-ink-teal:    #4fd1d6;
   --stamp-ink-magenta: #f57cc4;
   --stamp-ink-sienna:  #d6a574;
+  --stamp-ink-indigo:  #a9a5f7;
   --color-info-bg:        color-mix(in srgb, var(--color-azul-400) 20%, var(--color-neutro-900));
   --color-highlight:      var(--color-amarelo-400);
   --color-highlight-bg:   color-mix(in srgb, var(--color-amarelo-400) 16%, var(--color-neutro-900));

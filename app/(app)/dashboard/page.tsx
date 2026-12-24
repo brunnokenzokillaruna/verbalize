@@ -148,6 +148,7 @@ export default function DashboardPage() {
           allLessons={allLessons}
           frontierIndex={frontierIndex}
           catchUp={catchUp}
+          songsDone={profile.songsDone}
           currentStreak={currentStreak}
           switchingLang={switchingLang}
           totalLessonsCompleted={profile.totalLessonsCompleted}
