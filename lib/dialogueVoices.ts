@@ -49,43 +49,47 @@ export interface ElevenLabsDialogueVoice {
 }
 
 /**
- * ElevenLabs default voices (the only ones the free plan can use through
- * the API). The free plan has 6 female default voices, so both languages
- * share them; male voices differ per language.
+ * Voices from the ElevenLabs library (paid plan). French alternates Paris and
+ * Québec: each Québec voice was checked on eleven_v4 for the "tsu / dzi" sounds.
  */
-const ELEVENLABS_FEMALE: readonly ElevenLabsDialogueVoice[] = [
-  { id: 'EXAVITQu4vr4xnSDxMaL', name: 'Sarah' },
-  { id: 'FGY2WhTYpPnrIDTdsKH5', name: 'Laura' },
-  { id: 'Xb7hH8MSUJpSbSDYk0k2', name: 'Alice' },
-  { id: 'XrExE9yKIg1WjnnlVkGX', name: 'Matilda' },
-  { id: 'cgSgspJ2msm6clMCkdW9', name: 'Jessica' },
-  { id: 'pFZP5JQG7iQjIQuC4Bku', name: 'Lily' },
-];
-
 export const ELEVENLABS_DIALOGUE_VOICES: Record<
   SupportedLanguage,
   Record<SpeakerGender, readonly ElevenLabsDialogueVoice[]>
 > = {
   fr: {
-    female: ELEVENLABS_FEMALE,
+    female: [
+      { id: 'x10MLxaAmShMYt7vs7pl', name: 'Maevys' },
+      { id: 'K7gx0ylJdff0yjM2uVQS', name: 'Jeanne Mance' },
+      { id: 'i6ke7jvmGEVUyV4zjSaT', name: 'Emilie' },
+      { id: '2CjvGoUw3yLswYUbWLpH', name: 'Maude' },
+      { id: '6FXyooAOTqUK8m2HWm32', name: 'Marine' },
+      { id: 'u5l0VNCfzO5oqrKTuA1e', name: 'Marie Line' },
+    ],
     male: [
-      { id: 'IKne3meq5aSn9XLyUdCD', name: 'Charlie' },
-      { id: 'JBFqnCBsd6RMkjVDRZzb', name: 'George' },
-      { id: 'N2lVS1w4EtoT3dr4eOWO', name: 'Callum' },
-      { id: 'TX3LPaxmHKxFdv7VOQHJ', name: 'Liam' },
-      { id: 'bIHbv24MWmeRgasZH58o', name: 'Will' },
-      { id: 'cjVigY5qzO86Huf0OWal', name: 'Eric' },
+      { id: '1a3lMdKLUcfcMtvN772u', name: 'Antoine' },
+      { id: 'j9RedbMRSNQ74PyikQwD', name: 'Louis' },
+      { id: 'aQROLel5sQbj1vuIVi6B', name: 'Nicolas' },
+      { id: '0Z7Lo7cYVyjM6WL0AP0n', name: 'Tremblay' },
+      { id: 'jUHQdLfy668sllNiNTSW', name: 'Clément' },
+      { id: 'vB6a2kqKn8Uola8QAlvL', name: 'Max' },
     ],
   },
   en: {
-    female: ELEVENLABS_FEMALE,
+    female: [
+      { id: 'tnSpp4vdxKPjI9w0GnoV', name: 'Hope' },
+      { id: 'jqcCZkN6Knx8BJ5TBdYR', name: 'Zara' },
+      { id: 'g6xIsTj2HwM6VR4iXFCw', name: 'Jessica' },
+      { id: 'XfNU2rGpBa01ckF309OY', name: 'Nichalia' },
+      { id: 'kdmDKE6EkgrWrrykO9Qt', name: 'Alexandra' },
+      { id: 'yM93hbw8Qtvdma2wCnJG', name: 'Ivanna' },
+    ],
     male: [
-      { id: 'CwhRBWXzGAHq8TQ4Fs17', name: 'Roger' },
-      { id: 'iP95p4xoKVk53GoZ742B', name: 'Chris' },
-      { id: 'nPczCjzI2devNBz1zQrb', name: 'Brian' },
-      { id: 'onwK4e9ZLuTAKqWW03F9', name: 'Daniel' },
-      { id: 'pqHfZKP75CvOlQylNhV4', name: 'Bill' },
-      { id: 'SOYHLrjzK2X1ezoPC6cr', name: 'Harry' },
+      { id: 'UgBBYS2sOqTuMpoF3BR0', name: 'Mark' },
+      { id: 'MFZUKuGQUsGJPQjTS4wC', name: 'Jon' },
+      { id: 'EkK5I93UQWFDigLMpZcX', name: 'James' },
+      { id: 'uju3wxzG5OhpWcoi3SMy', name: 'Michael' },
+      { id: 'ZthjuvLPty3kTMaNKVKb', name: 'Peter' },
+      { id: 'Gubgw9l4dtIoQA9YZHgx', name: 'Brian' },
     ],
   },
 };
@@ -121,11 +125,12 @@ export function pickFreshVoice<T>(
   pool: readonly T[],
   nameOf: (voice: T) => string,
   avoid: readonly string[] = [],
+  random: () => number = Math.random,
 ): T {
   const avoidSet = new Set(avoid);
   const fresh = pool.filter((v) => !avoidSet.has(nameOf(v)));
   const choices = fresh.length > 0 ? fresh : pool;
-  return choices[Math.floor(Math.random() * choices.length)]!;
+  return choices[Math.floor(random() * choices.length)]!;
 }
 
 /**
@@ -137,6 +142,7 @@ export function assignDialogueVoices<T>(
   pools: Record<SpeakerGender, readonly T[]>,
   nameOf: (voice: T) => string,
   avoid: readonly string[] = [],
+  random: () => number = Math.random,
 ): Map<string, T> {
   const taken = [...avoid];
   const result = new Map<string, T>();
@@ -144,9 +150,24 @@ export function assignDialogueVoices<T>(
     const pool = pools[gender];
     const inDialogue = new Set(result.values());
     const unused = pool.filter((v) => !inDialogue.has(v));
-    const voice = pickFreshVoice(unused.length > 0 ? unused : pool, nameOf, taken);
+    const voice = pickFreshVoice(unused.length > 0 ? unused : pool, nameOf, taken, random);
     taken.push(nameOf(voice));
     result.set(speaker, voice);
   }
   return result;
+}
+
+/**
+ * Random numbers that depend only on the text: the same dialogue always gets
+ * the same voices, so its saved audio is found instead of generated again.
+ */
+export function seededRandom(text: string): () => number {
+  let state = 2166136261;
+  for (let i = 0; i < text.length; i++) state = Math.imul(state ^ text.charCodeAt(i), 16777619);
+  return () => {
+    state = (state + 0x6d2b79f5) | 0;
+    let t = Math.imul(state ^ (state >>> 15), 1 | state);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
 }

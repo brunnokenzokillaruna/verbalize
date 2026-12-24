@@ -5,6 +5,7 @@ import { useAudio } from '@/hooks/useAudio';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import type { StageOf } from '@/lib/lessonScripts/schema';
 import { SceneLayout, SceneView } from './SceneView';
+import { STAGE } from './LessonFrame';
 import { getLessonTypeTheme } from './theme';
 import type { StageProps } from './types';
 import { useFirstTry } from './useFirstTry';
@@ -73,7 +74,7 @@ export function ListenTapStage({
   const textVisible = solved || showText || misses >= 2;
 
   return (
-    <div className="flex flex-col gap-5">
+    <div className={STAGE}>
       <div className="flex items-center gap-4">
         <SoundButton
           label="Ouvir a frase"

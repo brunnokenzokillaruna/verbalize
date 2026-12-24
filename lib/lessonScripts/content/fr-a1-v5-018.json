@@ -1,0 +1,189 @@
+{
+  "lessonId": "fr-a1-v5-018",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "Como chegar a Paris saindo do aeroporto?",
+  "goal": "Comprar o bilhete do RER e achar a plataforma certa.",
+  "startLabel": "Receber a missão",
+  "newItems": [
+    {
+      "word": "un billet",
+      "pt": "um bilhete",
+      "kind": "word"
+    },
+    {
+      "word": "le quai",
+      "pt": "a plataforma",
+      "kind": "word"
+    },
+    {
+      "word": "à gauche",
+      "pt": "à esquerda",
+      "kind": "chunk"
+    },
+    {
+      "word": "Où est le quai ?",
+      "pt": "Onde fica a plataforma?",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "agente",
+      "name": "Agente",
+      "image": "/images/lessons/rosto-agente.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "O próximo trem sai daqui a pouco",
+      "subtitle": "Você acabou de chegar ao aeroporto. O seu hotel fica perto da Gare du Nord, em Paris.",
+      "image": "/images/lessons/gare-guichet.webp",
+      "board": [
+        {
+          "time": "14 h 10",
+          "place": "Gare du Nord",
+          "info": "Partiu",
+          "gone": true
+        },
+        {
+          "time": "14 h 25",
+          "place": "Gare du Nord",
+          "info": "Quai ?",
+          "gone": false
+        }
+      ],
+      "objectives": [
+        {
+          "id": "destino",
+          "label": "Dizer para onde você vai"
+        },
+        {
+          "id": "bilhete",
+          "label": "Comprar o bilhete"
+        },
+        {
+          "id": "plataforma",
+          "label": "Descobrir a plataforma"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "un billet",
+          "pt": "um bilhete"
+        },
+        {
+          "word": "le quai",
+          "pt": "a plataforma"
+        },
+        {
+          "word": "je vais à…",
+          "pt": "eu vou para…"
+        },
+        {
+          "word": "où est… ?",
+          "pt": "onde fica…?"
+        },
+        {
+          "word": "à gauche",
+          "pt": "à esquerda"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "No guichê da estação",
+      "speaker": "agente",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "destino",
+          "cue": "Bonjour ! Vous allez où ?",
+          "cuePt": "Bom dia! Para onde o senhor ou a senhora vai?",
+          "prompt": {
+            "task": "Cumprimente e diga que você vai para a Gare du Nord.",
+            "models": [
+              "Bonjour ! Je vais à la gare du Nord.",
+              "Bonjour, à la gare du Nord, s'il vous plaît."
+            ],
+            "mustHave": [
+              "cumprimento",
+              "gare du Nord"
+            ],
+            "help": "Bonjour ! Je vais…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "bilhete",
+          "cue": "D'accord. C'est le RER B.",
+          "cuePt": "Certo. É o RER B.",
+          "prompt": {
+            "task": "Peça um bilhete, com educação.",
+            "models": [
+              "Un billet, s'il vous plaît.",
+              "Je voudrais un billet, s'il vous plaît."
+            ],
+            "mustHave": [
+              "un billet",
+              "s'il vous plaît"
+            ],
+            "help": "Un billet…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "plataforma",
+          "cue": "Voilà votre billet. Bon voyage !",
+          "cuePt": "Aqui está o seu bilhete. Boa viagem!",
+          "prompt": {
+            "task": "Ainda falta uma coisa! Pergunte onde fica a plataforma.",
+            "models": [
+              "Où est le quai, s'il vous plaît ?",
+              "Pardon, où est le quai ?"
+            ],
+            "mustHave": [
+              "pergunta com où",
+              "le quai"
+            ],
+            "help": "Où est…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "plataforma",
+          "cue": "C'est le quai douze, à gauche.",
+          "cuePt": "É a plataforma doze, à esquerda.",
+          "prompt": {
+            "task": "Repita o número da plataforma que você ouviu e agradeça.",
+            "models": [
+              "Le quai douze, merci !",
+              "Quai douze, à gauche. Merci, au revoir !"
+            ],
+            "mustHave": [
+              "douze (12)",
+              "merci"
+            ],
+            "help": "Le quai…"
+          }
+        }
+      ],
+      "done": "O trem está chegando. Corra para a plataforma!"
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "Você embarca às 14h25, na plataforma 12, e desce na Gare du Nord.",
+      "tip": "Guarde o bilhete até o fim da viagem: você pode precisar dele para sair da estação."
+    }
+  ]
+}

@@ -12,6 +12,9 @@
  *
  * To restyle the app, change the values here; components never hold raw colours.
  */
+/* Short windows: small phones, and any phone with the browser bars showing. */
+@custom-variant short (@media (max-height: 700px));
+
 @theme static {
   --color-*: initial;
 
@@ -172,6 +175,12 @@
   --type-cover-blue:   #1d49ab;
   --type-cover-red:    #b01e2f;
   --type-cover-indigo: #322f7a;
+  --type-cover-green:  #0f7441;
+  --type-cover-teal:   #0b6b70;
+  --type-cover-orange: #ad4c08;
+  --type-cover-violet: #6a31b3;
+  --type-cover-magenta: #a62473;
+  --type-cover-sienna: #774b21;
   --stamp-ink-blue:    #2456c9;
   --stamp-ink-red:     #c62839;
   --stamp-ink-green:   #138a4e;

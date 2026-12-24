@@ -6,6 +6,7 @@ import { Ticket } from 'lucide-react';
 import { useAudio } from '@/hooks/useAudio';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import type { StageOf } from '@/lib/lessonScripts/schema';
+import { STAGE } from './LessonFrame';
 import { getLessonTypeTheme } from './theme';
 import type { StageProps } from './types';
 import { useFirstTry } from './useFirstTry';
@@ -86,7 +87,7 @@ function CardsRound({ script, stage, onDetail, onNext }: StageProps<StageOf<'mem
   }
 
   return (
-    <div className="flex flex-col gap-5">
+    <div className={STAGE}>
       <StageTitle>{stage.title}</StageTitle>
       <div className="mx-auto flex w-full max-w-md flex-wrap justify-center gap-2.5 md:max-w-2xl">
         {cards.map((card, i) => {
@@ -122,7 +123,7 @@ function CardsRound({ script, stage, onDetail, onNext }: StageProps<StageOf<'mem
               ) : (
                 <span
                   lang={script.language}
-                  className="text-text-primary text-center text-[15px] leading-tight font-bold break-words sm:text-[18px]"
+                  className="text-text-primary text-center text-[13px] leading-tight font-bold min-[380px]:text-[15px] sm:text-[18px]"
                 >
                   {card.word}
                 </span>
@@ -185,7 +186,7 @@ function ArticlesRound({ script, stage, onItem, onDetail, onNext }: StageProps<S
   }
 
   return (
-    <div className="flex flex-col gap-6">
+    <div className={STAGE}>
       <StageTitle>{title}</StageTitle>
       <p
         lang={script.language}

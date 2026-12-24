@@ -20,6 +20,10 @@ const LOCKED_KEYS = new Set([
   'who',
   'line',
   'speaker',
+  'narrator',
+  'objective',
+  'tone',
+  'tongue',
   'image',
   'background',
   // What the picture shows: only a person looking at it can change these.

@@ -1,16 +1,32 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Check } from 'lucide-react';
 import { useAudio } from '@/hooks/useAudio';
 import type { StageOf } from '@/lib/lessonScripts/schema';
 import { Bubble } from './Bubble';
 import { SpokenAnswer, type AcceptedAnswer } from './SpokenAnswer';
+import { STAGE } from './LessonFrame';
 import { getLessonTypeTheme } from './theme';
 import type { StageProps } from './types';
 import { useFirstTry } from './useFirstTry';
 import { NextBar, SoundButton, StageTitle, TucaSays } from './ui';
 import { getSceneVoice } from './voices';
+
+/** What Tuca says about the line before, while the conversation goes on. */
+export function Praise({ answer, language }: { answer: AcceptedAnswer; language: string }) {
+  return (
+    <TucaSays expression="feliz">
+      {answer.polished ? (
+        <>
+          Boa! Fica ainda melhor assim: <strong lang={language}>{answer.polished}</strong>
+        </>
+      ) : (
+        'Boa! Agora responda à próxima fala.'
+      )}
+    </TucaSays>
+  );
+}
 
 export function ActStage({ script, stage, onItem, onDetail, onNext }: StageProps<StageOf<'act'>>) {
   const { cover, ink } = getLessonTypeTheme(script.tag);
@@ -18,7 +34,6 @@ export function ActStage({ script, stage, onItem, onDetail, onNext }: StageProps
   const { speak, stop, isLoading } = useAudio(getSceneVoice(script.language, npc?.name));
   const { miss, done } = useFirstTry(onItem);
   const [answers, setAnswers] = useState<AcceptedAnswer[]>([]);
-  const turnRef = useRef<HTMLDivElement>(null);
 
   const index = answers.length;
   const turn = stage.turns[index];
@@ -33,12 +48,8 @@ export function ActStage({ script, stage, onItem, onDetail, onNext }: StageProps
   useEffect(() => {
     if (!turn) return;
     void speak(turn.cue, script.language);
-    if (index > 0) {
-      const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      turnRef.current?.scrollIntoView({ block: 'center', behavior: smooth ? 'smooth' : 'auto' });
-    }
     return stop;
-  }, [turn, index, script.language, speak, stop]);
+  }, [turn, script.language, speak, stop]);
 
   const context = useMemo(
     () =>
@@ -65,80 +76,78 @@ export function ActStage({ script, stage, onItem, onDetail, onNext }: StageProps
   }
 
   return (
-    <div className="flex flex-col gap-5">
-      <StageTitle sub={stage.setup}>{stage.title}</StageTitle>
+    <div className={STAGE}>
+      <StageTitle sub={stage.setup} optional={!!turn}>
+        {stage.title}
+      </StageTitle>
 
-      {stage.turns.slice(0, index + 1).map((t, i) => (
-        <div key={t.id} className="flex flex-col gap-3" ref={i === index ? turnRef : undefined}>
+      {turn ? (
+        <div key={turn.id} className="animate-rise flex flex-1 flex-col justify-center gap-3.5">
           <Bubble name={npc?.name ?? stage.speaker} face={npc?.image} side="left">
             <div className="flex items-center gap-3">
               <div className="min-w-0 flex-1">
-                <p lang={script.language} className="text-text-primary text-[17px] font-semibold">
-                  {t.cue}
+                <p
+                  lang={script.language}
+                  className="text-text-primary text-[18px] leading-snug font-semibold"
+                >
+                  {turn.cue}
                 </p>
-                <p className="text-text-secondary mt-0.5 text-[15px]">{t.cuePt}</p>
+                <p className="text-text-secondary mt-0.5 text-[15px]">{turn.cuePt}</p>
               </div>
-              {i === index && (
-                <SoundButton
-                  label="Ouvir de novo"
-                  color={cover}
-                  size={44}
-                  loading={isLoading}
-                  onClick={() => void speak(t.cue, script.language)}
-                />
-              )}
+              <SoundButton
+                label="Ouvir de novo"
+                color={cover}
+                size={44}
+                loading={isLoading}
+                onClick={() => void speak(turn.cue, script.language)}
+              />
             </div>
           </Bubble>
-          {answers[i] ? (
-            <Bubble name="Você" side="right">
-              <p
+          <Bubble name="Sua vez" side="right" dashed accent={ink}>
+            <p className="text-text-primary text-[17px] leading-snug">{turn.task}</p>
+          </Bubble>
+          {answers.length > 0 && <Praise answer={answers[index - 1]} language={script.language} />}
+          <SpokenAnswer
+            language={script.language}
+            task={turn.task}
+            models={models}
+            criteria={`Precisa ter: ${turn.mustHave.join('; ')}. Também valem: ${turn.alsoOk.join(' / ')}. Aceite outras formas naturais de dizer a mesma coisa.`}
+            promptLine={turn.cue}
+            context={context}
+            help={turn.help}
+            color={cover}
+            onAccept={accept}
+            onRefuse={refuse}
+            onGiveUp={giveUp}
+          />
+        </div>
+      ) : (
+        <>
+          <h2 className="text-text-primary text-[17px] font-bold">O que você disse</h2>
+          <ul className="flex flex-col gap-2.5">
+            {answers.map((answer, i) => (
+              <li
+                key={stage.turns[i].id}
                 lang={script.language}
-                className="text-text-primary flex items-start gap-2 text-[17px] font-semibold"
+                className="text-text-primary flex items-start gap-2 text-[17px] leading-snug font-semibold"
               >
                 <Check
                   size={19}
                   strokeWidth={3}
-                  className="text-success mt-1 shrink-0"
+                  className="text-success mt-0.5 shrink-0"
                   aria-hidden
                 />
-                {answers[i].said}
-              </p>
-              {answers[i].polished && (
-                <p className="text-text-secondary mt-1 text-[15px]">
-                  Fica ainda melhor assim: <span lang={script.language}>{answers[i].polished}</span>
-                </p>
-              )}
-            </Bubble>
-          ) : (
-            <Bubble name="Sua vez" side="right" dashed accent={ink}>
-              <p className="text-text-primary text-[17px]">{t.task}</p>
-            </Bubble>
-          )}
-        </div>
-      ))}
-
-      {turn ? (
-        <SpokenAnswer
-          key={turn.id}
-          language={script.language}
-          task={turn.task}
-          models={models}
-          criteria={`Precisa ter: ${turn.mustHave.join('; ')}. Também valem: ${turn.alsoOk.join(' / ')}. Aceite outras formas naturais de dizer a mesma coisa.`}
-          promptLine={turn.cue}
-          context={context}
-          help={turn.help}
-          color={cover}
-          onAccept={accept}
-          onRefuse={refuse}
-          onGiveUp={giveUp}
-        />
-      ) : (
-        <TucaSays expression="animado">{stage.done}</TucaSays>
+                {answer.polished ?? answer.said}
+              </li>
+            ))}
+          </ul>
+          <TucaSays expression="animado">{stage.done}</TucaSays>
+        </>
       )}
 
       <NextBar
         label={stage.cta}
-        disabledLabel={turn ? `Responda para continuar (${index + 1} de ${total})` : null}
+        disabledLabel={turn ? 'Responda para continuar' : null}
         onClick={onNext}
       />
     </div>
