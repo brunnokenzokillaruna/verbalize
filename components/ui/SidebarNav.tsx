@@ -38,14 +38,14 @@ export function SidebarNav() {
     >
       <style dangerouslySetInnerHTML={{ __html: NAV_CSS + SIDEBAR_CSS }} />
 
-      <Link href="/dashboard" className="vz-nav-brand mx-4 mt-6 flex items-center gap-3 rounded-2xl p-2">
-        <span className="vz-brand-emblem grid h-12 w-12 shrink-0 place-items-center rounded-full">
-          <Logo variant="paper" size={38} alt="" className="select-none" />
+      <Link href="/dashboard" className="vz-nav-brand mx-4 mt-6 flex items-center gap-2.5 rounded-2xl p-2">
+        <span className="vz-brand-emblem grid h-9 w-9 shrink-0 place-items-center rounded-full">
+          <Logo variant="paper" size={28} alt="" className="select-none" />
         </span>
-        <span className="font-display text-[25px] leading-none font-bold tracking-tight">Verbalize</span>
+        <span className="font-display text-[20px] leading-none font-bold tracking-tight">Verbalize</span>
       </Link>
 
-      <nav aria-label="Navegação lateral" className="vz-side-list relative mx-4 mt-8 flex flex-col">
+      <nav aria-label="Navegação lateral" className="vz-side-list relative mx-4 mt-6 flex flex-col">
         {/* The paper tab that slides to the current page */}
         {activeIndex >= 0 && (
           <span className="vz-side-tab" aria-hidden="true" style={{ '--i': activeIndex } as CSSProperties} />
@@ -57,10 +57,10 @@ export function SidebarNav() {
               key={item.href}
               href={item.href}
               aria-current={isActive ? 'page' : undefined}
-              className="vz-nav-link relative flex items-center gap-3 rounded-2xl px-3"
+              className="vz-nav-link relative flex items-center gap-3 rounded-[14px] px-3.5"
             >
-              <NavIcon item={item} size={34} />
-              <span className="text-[16px] font-semibold">{item.label}</span>
+              <NavIcon item={item} size={24} />
+              <span className="text-[15px] font-semibold">{item.label}</span>
             </Link>
           );
         })}
@@ -78,13 +78,13 @@ export function SidebarNav() {
             {firstName[0]!.toUpperCase()}
           </span>
           <span className="min-w-0 flex-1 leading-snug">
-            <span className="block truncate text-[16px] font-bold">{firstName}</span>
+            <span className="block truncate text-[15px] font-bold">{firstName}</span>
             <span className="block truncate text-[13px]">Aprendendo {LANGUAGE_NAMES[language]}</span>
           </span>
-          <ChevronRight size={18} strokeWidth={2.6} aria-hidden="true" />
+          <ChevronRight size={16} strokeWidth={2.2} aria-hidden="true" />
         </Link>
         <button type="button" onClick={signOut} disabled={signingOut} className="vz-side-out">
-          <LogOut size={19} strokeWidth={2.2} aria-hidden="true" />
+          <LogOut size={17} strokeWidth={2} aria-hidden="true" />
           {signingOut ? 'Saindo…' : 'Sair'}
         </button>
       </footer>
@@ -100,19 +100,19 @@ const SIDEBAR_CSS = `
   background: repeating-linear-gradient(180deg, var(--nav-foil) 0 9px, transparent 9px 16px);
 }
 .vz-nav-brand:focus-visible, .vz-side-me:focus-visible, .vz-side-out:focus-visible { outline: 3px solid var(--nav-foil); outline-offset: 2px; }
-.vz-brand-emblem { background: var(--color-creme-50); box-shadow: 0 0 0 2px var(--nav-foil), 0 5px 12px -4px color-mix(in srgb, var(--color-shadow) 60%, transparent); }
-.vz-side-list { --row: 54px; --gap: 6px; gap: var(--gap); }
+.vz-brand-emblem { background: var(--color-creme-50); box-shadow: 0 0 0 1.5px var(--nav-foil), 0 4px 10px -4px color-mix(in srgb, var(--color-shadow) 60%, transparent); }
+.vz-side-list { --row: 46px; --gap: 4px; gap: var(--gap); }
 .vz-side-list .vz-nav-link { height: var(--row); }
 .vz-side-list .vz-nav-link[aria-current='page'] { background: transparent; box-shadow: none; }
 .vz-side-tab {
-  position: absolute; inset: 0 0 auto; height: var(--row); border-radius: 16px; background: var(--nav-paper);
+  position: absolute; inset: 0 0 auto; height: var(--row); border-radius: 14px; background: var(--nav-paper);
   box-shadow: 0 3px 0 var(--color-creme-300), 0 10px 18px -8px color-mix(in srgb, var(--color-shadow) 65%, transparent);
   transform: translateY(calc(var(--i) * (var(--row) + var(--gap)))); transition: transform 320ms cubic-bezier(0.32, 0.72, 0, 1);
 }
 .vz-side-foot { border-top: 1.5px solid color-mix(in srgb, var(--color-creme-100) 22%, transparent); }
 /* The learner's card: opens the profile, and turns to paper while it is open */
 .vz-side-me {
-  display: flex; align-items: center; gap: 10px; min-height: 62px; padding: 7px 8px 7px 10px; border-radius: 16px;
+  display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 6px 8px 6px 10px; border-radius: 16px;
   background: color-mix(in srgb, var(--color-light) 11%, transparent);
   box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--color-creme-100) 26%, transparent);
   transition: background-color 150ms ease, transform 140ms cubic-bezier(0.23, 1, 0.32, 1);
@@ -121,14 +121,14 @@ const SIDEBAR_CSS = `
 .vz-side-me:active { transform: scale(0.97); }
 .vz-side-me[aria-current='page'] { background: var(--nav-paper); color: var(--nav-ink); box-shadow: 0 3px 0 var(--color-creme-300), 0 10px 18px -8px color-mix(in srgb, var(--color-shadow) 65%, transparent); }
 .vz-side-photo {
-  display: grid; place-items: center; flex-shrink: 0; width: 34px; height: 42px; border-radius: 6px; transform: rotate(-3deg);
-  font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 18px; font-weight: 700; color: var(--color-creme-50);
+  display: grid; place-items: center; flex-shrink: 0; width: 28px; height: 35px; border-radius: 5px; transform: rotate(-3deg);
+  font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 15px; font-weight: 700; color: var(--color-creme-50);
   background: linear-gradient(160deg, var(--nav-cover), var(--nav-cover-deep));
-  box-shadow: 0 0 0 2.5px var(--color-creme-50), 0 0 0 3.5px var(--color-creme-300), 0 4px 9px -3px color-mix(in srgb, var(--color-shadow) 60%, transparent);
+  box-shadow: 0 0 0 2px var(--color-creme-50), 0 0 0 3px var(--color-creme-300), 0 4px 9px -3px color-mix(in srgb, var(--color-shadow) 60%, transparent);
 }
 .vz-side-out {
-  display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 0 14px; border-radius: 14px; cursor: pointer;
-  font-size: 15.5px; font-weight: 600; transition: background-color 150ms ease, transform 140ms cubic-bezier(0.23, 1, 0.32, 1);
+  display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 14px; border-radius: 14px; cursor: pointer;
+  font-size: 14.5px; font-weight: 600; transition: background-color 150ms ease, transform 140ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 .vz-side-out svg { transition: transform 180ms cubic-bezier(0.23, 1, 0.32, 1); }
 .vz-side-out:active { transform: scale(0.97); }
