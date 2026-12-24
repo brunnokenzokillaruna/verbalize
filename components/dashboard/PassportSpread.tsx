@@ -8,16 +8,24 @@ import { LessonStamp } from '@/components/dashboard/LessonStamp';
 import { PASSPORT_COVERS } from '@/components/dashboard/passportCovers';
 import {
   JUST_STAMPED_KEY,
+  OPEN_STOPS_KEY,
   STAMP_VARIANTS,
   stampVariantIndex,
 } from '@/components/dashboard/lessonStampConfig';
-import { SongTicket } from '@/components/music/SongTicket';
+import {
+  STOP_STATUS_LABEL,
+  StopList,
+  StopStamp,
+  buildPassportStops,
+  stopInk,
+  themeHasStops,
+  type StopKind,
+} from '@/components/dashboard/PassportStops';
 import { CountUp } from '@/components/ui/CountUp';
 import { getCheckpointPopoverCopy } from '@/lib/curriculum/checkpointPresentation';
 import { getTopicStage } from '@/lib/curriculum/lessonTopic';
-import { getSongForTheme } from '@/lib/songs';
 import type { LessonDefinition, LessonTag, ProficiencyLevel, SupportedLanguage } from '@/types';
-import { buildPassportThemes } from '@/lib/curriculum/passportThemes';
+import { buildPassportThemes, type PassportTheme } from '@/lib/curriculum/passportThemes';
 
 export { PASSPORT_COVERS };
 
@@ -89,7 +97,27 @@ export function PassportSpread({
     return idx === -1 ? 0 : idx;
   }, [themes, frontierIndex]);
 
-  const [themeIdx, setThemeIdx] = useState(frontierThemeIdx);
+  /** Each theme is one opening of the passport, followed by its optional stops when it has any. */
+  const pages = useMemo(
+    () =>
+      themes.flatMap((t, themeIdx) => [
+        { themeIdx, stops: false },
+        ...(themeHasStops(t) ? [{ themeIdx, stops: true }] : []),
+      ]),
+    [themes],
+  );
+  const pageOfTheme = useCallback(
+    (themeIdx: number) => Math.max(0, pages.findIndex((p) => p.themeIdx === themeIdx)),
+    [pages],
+  );
+  const frontierPageIdx = pageOfTheme(frontierThemeIdx);
+
+  const [pageIdx, setPageIdx] = useState(() => {
+    const themeIdx = takesToStopsOf(themes);
+    const stopsPage = pages.findIndex((p) => p.stops && p.themeIdx === themeIdx);
+    return stopsPage === -1 ? frontierPageIdx : stopsPage;
+  });
+  const [selectedStop, setSelectedStop] = useState<StopKind>('music');
   const [flipDir, setFlipDir] = useState<'next' | 'prev' | null>(null);
   /** HTML of both pages right before a page turn, painted on the turning leaf. */
   const [snap, setSnap] = useState<{ left: string; right: string } | null>(null);
@@ -111,6 +139,7 @@ export function PassportSpread({
   useEffect(() => {
     let clearTimer = 0;
     try {
+      sessionStorage.removeItem(OPEN_STOPS_KEY);
       const id = sessionStorage.getItem(JUST_STAMPED_KEY);
       if (id) {
         sessionStorage.removeItem(JUST_STAMPED_KEY);
@@ -136,14 +165,20 @@ export function PassportSpread({
   }, [currentStreak]);
 
   // Follow the learner when their frontier moves (lesson finished/skipped, language switched).
+  const followedRef = useRef(`${language}-${frontierPageIdx}`);
   useEffect(() => {
-    setThemeIdx(frontierThemeIdx);
+    const frontier = `${language}-${frontierPageIdx}`;
+    if (followedRef.current === frontier) return;
+    followedRef.current = frontier;
+    setPageIdx(frontierPageIdx);
     setSelectedId(null);
     setFlipDir(null);
     setSnap(null);
-  }, [frontierThemeIdx, language]);
+  }, [frontierPageIdx, language]);
 
-  const theme = themes[Math.min(themeIdx, themes.length - 1)];
+  const page = pages[Math.min(pageIdx, pages.length - 1)];
+  const theme = themes[page?.themeIdx ?? 0];
+  const onStops = page?.stops ?? false;
   const userLevel = (allLessons[frontierIndex]?.level ?? 'A1') as ProficiencyLevel;
   /** Lessons per CEFR level and how many of them are done. */
   const levelStats = useMemo(() => {
@@ -179,13 +214,14 @@ export function PassportSpread({
 
   const goTo = useCallback(
     (next: number) => {
-      if (next < 0 || next >= themes.length || next === themeIdx) return;
+      if (next < 0 || next >= pages.length || next === pageIdx) return;
       setSnap(capturePages(spreadRef.current));
-      setFlipDir(next > themeIdx ? 'next' : 'prev');
-      setThemeIdx(next);
+      setFlipDir(next > pageIdx ? 'next' : 'prev');
+      setPageIdx(next);
       setSelectedId(null);
+      setSelectedStop('music');
     },
-    [themeIdx, themes.length],
+    [pageIdx, pages.length],
   );
 
   /** True while the spread shows one page at a time (it scrolls sideways). */
@@ -206,7 +242,7 @@ export function PassportSpread({
   useLayoutEffect(() => {
     const el = spreadRef.current;
     if (el && mobilePageRef.current > 0) el.scrollLeft = mobilePageRef.current * el.clientWidth;
-  }, [themeIdx, language]);
+  }, [pageIdx, language]);
 
   function onSpreadScroll() {
     const el = spreadRef.current;
@@ -223,19 +259,19 @@ export function PassportSpread({
     if (!snap || !flipDir || !leafNewFaceRef.current) return;
     const pages = capturePages(spreadRef.current);
     leafNewFaceRef.current.innerHTML = flipDir === 'next' ? pages.left : pages.right;
-  }, [snap, flipDir, themeIdx]);
+  }, [snap, flipDir, pageIdx]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
       if (target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName)) return;
       if (levelMenuOpen) return;
-      if (e.key === 'ArrowRight') goTo(themeIdx + 1);
-      if (e.key === 'ArrowLeft') goTo(themeIdx - 1);
+      if (e.key === 'ArrowRight') goTo(pageIdx + 1);
+      if (e.key === 'ArrowLeft') goTo(pageIdx - 1);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [goTo, themeIdx, levelMenuOpen]);
+  }, [goTo, pageIdx, levelMenuOpen]);
 
   if (!theme) {
     return (
@@ -256,7 +292,9 @@ export function PassportSpread({
   const isStamped = (lesson: LessonDefinition, globalIdx: number) =>
     globalIdx < frontierIndex && !catchUp.has(lesson.id);
   const stampsDone = theme.lessons.filter((l, i) => isStamped(l, theme.startIndex + i)).length;
-  const song = getSongForTheme(theme.lessons);
+  const stops = buildPassportStops(theme, frontierIndex >= themeEnd, songsDone);
+  const stop = stops.find((s) => s.kind === selectedStop)!;
+  const stopsDone = stops.filter((s) => s.status === 'done').length;
   const lessonsDone = frontierIndex - catchUp.size;
   const defaultSelected =
     frontierIndex >= theme.startIndex && frontierIndex < themeEnd
@@ -304,7 +342,7 @@ export function PassportSpread({
     const target = themes.findIndex((t) => t.lessons.some((l) => catchUp.has(l.id)));
     const lesson = themes[target]?.lessons.find((l) => catchUp.has(l.id));
     if (!lesson) return;
-    goTo(target);
+    goTo(pageOfTheme(target));
     setSelectedId(lesson.id);
   }
 
@@ -331,7 +369,7 @@ export function PassportSpread({
       <div className="pp-book">
         <div
           ref={spreadRef}
-          key={`${language}-${theme.number}`}
+          key={`${language}-${pageIdx}`}
           className={`pp-spread ${flipClass}`}
           onScroll={onSpreadScroll}
         >
@@ -444,7 +482,11 @@ export function PassportSpread({
                           className={`pp-level-option ${isViewing ? 'is-viewing' : ''}`}
                           onClick={() => {
                             const target = themes.findIndex((t) => t.levels[0] === level);
-                            goTo(target === -1 ? themes.findIndex((t) => t.levels.includes(level)) : target);
+                            goTo(
+                              pageOfTheme(
+                                target === -1 ? themes.findIndex((t) => t.levels.includes(level)) : target,
+                              ),
+                            );
                             setLevelMenuOpen(false);
                             levelButtonRef.current?.focus();
                           }}
@@ -524,7 +566,51 @@ export function PassportSpread({
             </div>
           </section>
 
-          {/* ── Left page · selected lesson ────────────────────────────── */}
+          {/* ── Left page · selected stop ──────────────────────────────── */}
+          {onStops ? (
+          <section className="pp-block pp-area-lesson scroll-mt-20" aria-label="Parada selecionada" aria-live="polite">
+            <div className="pp-rule">
+              <span>
+                Parada {stops.indexOf(stop) + 1} de {stops.length}
+              </span>
+            </div>
+            <div className="mt-4 flex items-start gap-3.5">
+              <StopStamp stop={stop} size={60} />
+              <div className="min-w-0 flex-1">
+                <p className="pp-kicker" style={{ color: stopInk(stop) }}>
+                  {stop.label}
+                </p>
+                <h2 lang={stop.titleLang} className="pp-lesson-title">
+                  {stop.title}
+                </h2>
+                <p className="pp-lesson-sub">{stop.detail}</p>
+              </div>
+            </div>
+            <div className="mt-3.5 flex flex-wrap items-center gap-1.5">
+              <span className="pp-chip" style={{ color: stopInk(stop), borderColor: 'currentColor' }}>
+                {stop.status === 'locked' && <Lock size={11} strokeWidth={2.6} aria-hidden="true" />}
+                {STOP_STATUS_LABEL[stop.status]}
+              </span>
+              {stop.time && <span className="pp-chip">{stop.time}</span>}
+            </div>
+            <div className="pp-actions">
+              <button
+                type="button"
+                onClick={() => stop.href && router.push(stop.href)}
+                disabled={!stop.href || stop.status === 'locked' || switchingLang}
+                className="pp-cta"
+              >
+                {stop.status === 'locked' ? 'Bloqueada' : (stop.cta ?? 'Em breve')}
+              </button>
+              {pageIdx < pages.length - 1 && (
+                <button type="button" onClick={() => goTo(pageIdx + 1)} className="pp-ghost-btn">
+                  Próximo tema
+                  <ChevronRight size={15} strokeWidth={2.5} aria-hidden="true" />
+                </button>
+              )}
+            </div>
+          </section>
+          ) : (
           <section
             ref={lessonCardRef}
             className="pp-block pp-area-lesson scroll-mt-20"
@@ -605,6 +691,7 @@ export function PassportSpread({
               )}
             </div>
           </section>
+          )}
 
           <footer className="pp-block pp-area-mrz" aria-hidden="true">
             <div className="pp-mrz">
@@ -618,21 +705,32 @@ export function PassportSpread({
             <header className="flex items-start justify-between gap-3">
               <div className="min-w-0">
                 <p className="pp-eyebrow">
-                  Tema {pad2(theme.number)} · {levelLabel}
+                  Tema {pad2(theme.number)} · {onStops ? theme.name : levelLabel}
                 </p>
                 <h1 id="pp-theme-title" className="pp-theme-title">
-                  {theme.name}
+                  {onStops ? 'Música, podcast e vídeo' : theme.name}
                 </h1>
               </div>
               <div className="shrink-0 text-right">
-                <p className="pp-label">Carimbos</p>
+                <p className="pp-label">{onStops ? 'Selos' : 'Carimbos'}</p>
                 <p className="pp-theme-count">
-                  {stampsDone}
-                  <span className="pp-dim">/{theme.lessons.length}</span>
+                  {onStops ? stopsDone : stampsDone}
+                  <span className="pp-dim">/{onStops ? stops.length : theme.lessons.length}</span>
                 </p>
               </div>
             </header>
 
+            {onStops ? (
+              <StopList
+                stops={stops}
+                selected={stop.kind}
+                onSelect={(kind) => {
+                  setSelectedStop(kind);
+                  if (isPaged()) showPage(0);
+                }}
+              />
+            ) : (
+              <>
             <div className="pp-meter" aria-hidden="true">
               {theme.lessons.map((lesson, i) => (
                 <span
@@ -691,40 +789,34 @@ export function PassportSpread({
                 );
               })}
             </ol>
-
-            {song && (
-              <SongTicket
-                song={song}
-                locked={frontierIndex < themeEnd}
-                done={songsDone?.includes(song.id) ?? false}
-              />
+              </>
             )}
 
             <footer className="pp-pager">
               <button
                 type="button"
-                onClick={() => goTo(themeIdx - 1)}
-                disabled={themeIdx === 0}
-                aria-label="Tema anterior"
+                onClick={() => goTo(pageIdx - 1)}
+                disabled={pageIdx === 0}
+                aria-label="Página anterior"
                 className="pp-nav-btn"
               >
                 <ChevronLeft size={18} strokeWidth={2.6} aria-hidden="true" />
               </button>
               <div className="flex min-w-0 flex-col items-center gap-1">
                 <span className="pp-page-no">
-                  Página {theme.number} de {themes.length}
+                  Página {pageIdx + 1} de {pages.length}
                 </span>
-                {themeIdx !== frontierThemeIdx && (
-                  <button type="button" onClick={() => goTo(frontierThemeIdx)} className="pp-link">
+                {pageIdx !== frontierPageIdx && (
+                  <button type="button" onClick={() => goTo(frontierPageIdx)} className="pp-link">
                     Voltar ao tema atual
                   </button>
                 )}
               </div>
               <button
                 type="button"
-                onClick={() => goTo(themeIdx + 1)}
-                disabled={themeIdx >= themes.length - 1}
-                aria-label="Próximo tema"
+                onClick={() => goTo(pageIdx + 1)}
+                disabled={pageIdx >= pages.length - 1}
+                aria-label="Próxima página"
                 className="pp-nav-btn"
               >
                 <ChevronRight size={18} strokeWidth={2.6} aria-hidden="true" />
@@ -737,8 +829,12 @@ export function PassportSpread({
       {/* Narrow screens: one page at a time, swipe or tap to turn. */}
       <nav className="pp-pages" aria-label="Páginas do passaporte">
         {[
-          { label: 'Sua lição', detail: selectedTitle },
-          { label: 'Carimbos', detail: `${stampsDone}/${theme.lessons.length} · Tema ${pad2(theme.number)}` },
+          onStops
+            ? { label: 'Sua parada', detail: stop.title }
+            : { label: 'Sua lição', detail: selectedTitle },
+          onStops
+            ? { label: 'Paradas', detail: `${stopsDone}/${stops.length} · Tema ${pad2(theme.number)}` }
+            : { label: 'Carimbos', detail: `${stampsDone}/${theme.lessons.length} · Tema ${pad2(theme.number)}` },
         ].map((page, i) => (
           <button
             key={page.label}
@@ -760,6 +856,22 @@ export function PassportSpread({
       <style>{PASSPORT_CSS}</style>
     </section>
   );
+}
+
+/**
+ * The theme whose stops page opens first: the learner just finished its last
+ * lesson, or is coming back from one of its stops.
+ */
+function takesToStopsOf(themes: PassportTheme[]): number {
+  try {
+    const openId = sessionStorage.getItem(OPEN_STOPS_KEY);
+    const stampedId = sessionStorage.getItem(JUST_STAMPED_KEY);
+    return themes.findIndex(
+      (t) => t.lessons.some((l) => l.id === openId) || t.lessons.at(-1)?.id === stampedId,
+    );
+  } catch {
+    return -1;
+  }
 }
 
 /*
@@ -1105,6 +1217,13 @@ const PASSPORT_CSS = `
   margin-top: 2px; font-size: 12.5px; font-weight: 600; line-height: 1.3; text-align: center; color: var(--pp-ink-soft);
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
+.pp-stops { margin-top: 1rem; flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; gap: 0.5rem; }
+.pp-stop { flex-direction: row; gap: 1.1rem; padding: 12px 14px; }
+.pp-stop-title {
+  display: block; margin-top: 2px; font-family: var(--font-display, 'Fraunces', Georgia, serif);
+  font-size: 1.2rem; font-weight: 700; line-height: 1.2; color: var(--pp-ink);
+}
+.pp-stop-status { margin-top: 4px; display: flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 600; color: var(--pp-ink-soft); }
 .pp-pager { margin-top: 1rem; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
 .pp-nav-btn {
   display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; flex-shrink: 0;
