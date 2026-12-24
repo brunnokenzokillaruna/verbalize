@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useRef, useCallback, useMemo } from 'react';
-import { Loader2, Languages, AlertCircle, BookMarked } from 'lucide-react';
+import { Languages, AlertCircle, BookMarked } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
 import { getVerbConjugation, getVerbWithExamples } from '@/app/actions/getVerbConjugation';
 import { getUserVocabulary, updateVocabImage, updateVocabTranslation } from '@/services/firestore';
@@ -20,6 +20,7 @@ import { useVocabWordClasses } from '@/hooks/useVocabWordClasses';
 import { isVerbItem } from '@/lib/vocabWordClass';
 import { pickBatchTranslation } from '@/lib/vocabTranslation';
 import { isMissingImage, isMissingTranslation } from '@/utils/vocabHelpers';
+import { PassportLoader } from '@/components/ui/PassportLoader';
 import { PassportDesk, PassportPageHeader, PassportSheet } from '@/components/ui/PassportDesk';
 import {
   readVerbFromCache,
@@ -373,10 +374,7 @@ export default function VerbsPage() {
               {error && <ErrorNote message={error} />}
 
               {verbsLoading ? (
-                <div className="flex flex-col items-center gap-3 py-12 text-center" role="status">
-                  <Loader2 size={18} className="animate-spin" style={{ color: 'var(--color-primary)' }} aria-hidden />
-                  <p className="text-sm font-medium text-text-muted">Carregando seus verbos…</p>
-                </div>
+                <PassportLoader surface="page" title="Carregando seus verbos…" />
               ) : (
                 <>
                   {!input.trim() &&
@@ -404,18 +402,11 @@ export default function VerbsPage() {
           )}
 
           {loading && (
-            <div className="flex flex-col items-center gap-4 py-16 text-center animate-fade-in" role="status">
-              <div
-                className="flex h-14 w-14 items-center justify-center rounded-full animate-pulse"
-                style={{ backgroundColor: 'var(--color-primary-light)' }}
-              >
-                <Languages size={24} style={{ color: 'var(--color-primary)' }} aria-hidden />
-              </div>
-              <div>
-                <p className="font-display text-xl font-bold text-text-primary">Conjugando {input.trim()}…</p>
-                <p className="mt-1 text-sm text-text-muted">Isso leva alguns segundos na primeira vez.</p>
-              </div>
-            </div>
+            <PassportLoader
+              surface="page"
+              title={`Conjugando ${input.trim()}…`}
+              detail="Isso leva alguns segundos na primeira vez."
+            />
           )}
 
           {verb && !loading && (

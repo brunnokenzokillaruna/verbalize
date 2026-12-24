@@ -142,6 +142,10 @@ The dashboard follows the painted look of the mascot. It is an open passport on 
 - **Passport cues:** guilloche rosette, punched number, data fields, machine-readable lines, sewn spine and page edges. They are decoration, so they are the first to go on short screens.
 - **One screen:** scene and stamps scale with the window height, so that the page fits a phone without scrolling.
 
+### Waiting screens
+
+Outside lessons, a whole-page wait is `PassportLoader`: the closed passport with Tuca behind it, on the painted table (`desk`) or inside a page (`page`). The title says what is being prepared. Waits inside a button or a card keep the small spinner.
+
 ## 6. Do's and Don'ts
 
 ### Do:
