@@ -13,6 +13,7 @@ export type AudioCachePayload = {
   mimeType: 'audio/mpeg' | 'audio/wav';
   monolithic?: boolean;
   speakerVoices?: Array<{ speaker: string; voiceName: string }>;
+  alignment?: string;
 };
 
 export function buildAudioCacheId(
@@ -50,6 +51,7 @@ export function toAudioCacheWriteData(
     mimeType: payload.mimeType,
     monolithic: payload.monolithic,
     speakerVoices: payload.speakerVoices,
+    alignment: payload.alignment,
     byteSize: estimateAudioCacheByteSize(payload.chunks),
   };
 }

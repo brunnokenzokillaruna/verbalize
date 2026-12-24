@@ -2,6 +2,9 @@
 
 import { useState, useCallback, useRef } from 'react';
 import { synthesizeSpeech } from '@/app/actions/synthesizeSpeech';
+import { synthesizeCharacterLine } from '@/app/actions/synthesizeElevenLabs';
+import type { CharacterVoice } from '@/lib/characterVoices';
+import { fetchRecordedLine } from '@/lib/recordedLines';
 import { playTrimmedMp3Base64, type TtsPlaybackHandle } from '@/utils/ttsPlayback';
 import { trackVoiceElement } from '@/hooks/useSoundEffects';
 import type { SupportedLanguage } from '@/types';
@@ -11,14 +14,19 @@ import type { SupportedLanguage } from '@/types';
  *
  * @param fixedVoice  If provided, every call to `speak` will use this exact
  *                    Google TTS voice name instead of picking a random one.
+ *                    A character's voice plays its recording first, then
+ *                    ElevenLabs, and Google only when both are missing.
  */
-export function useAudio(fixedVoice?: string) {
+export function useAudio(fixedVoice?: string | CharacterVoice) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playbackRef = useRef<TtsPlaybackHandle | null>(null);
   const audioContextRef = useRef<AudioContext | null>(null);
   const cacheRef = useRef<Map<string, string>>(new Map());
+
+  const character = typeof fixedVoice === 'object' ? fixedVoice : null;
+  const googleVoice = typeof fixedVoice === 'object' ? fixedVoice.google : fixedVoice;
 
   const stop = useCallback(() => {
     playbackRef.current?.stop();
@@ -31,13 +39,18 @@ export function useAudio(fixedVoice?: string) {
   /** `rate` below 1 slows the voice down without changing its pitch. */
   const speak = useCallback(async (text: string, lang: SupportedLanguage, rate = 1) => {
     stop();
-    const key = `${lang}:${fixedVoice ?? 'auto'}:${text}:v2`;
+    const key = `${lang}:${character?.id ?? googleVoice ?? 'auto'}:${text}:v2`;
     let base64 = cacheRef.current.get(key) ?? null;
 
     if (!base64) {
       setIsLoading(true);
       try {
-        base64 = await synthesizeSpeech(text, lang, fixedVoice);
+        if (character) {
+          base64 =
+            (await fetchRecordedLine(character, text)) ??
+            (await synthesizeCharacterLine(text, lang, character.id).catch(() => null));
+        }
+        base64 ??= await synthesizeSpeech(text, lang, googleVoice);
         if (base64) cacheRef.current.set(key, base64);
       } catch {
         // silently fail — button resets to idle
@@ -80,7 +93,7 @@ export function useAudio(fixedVoice?: string) {
     audio.onended = onEnded;
     audio.onerror = onEnded;
     audio.play().catch(onEnded);
-  }, [stop, fixedVoice]);
+  }, [stop, character, googleVoice]);
 
   const toggle = useCallback(
     (text: string, lang: SupportedLanguage) => {

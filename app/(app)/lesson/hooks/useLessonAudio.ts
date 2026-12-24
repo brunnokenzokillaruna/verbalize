@@ -13,6 +13,9 @@ import {
   type TimedNarratedRange,
 } from '@/lib/dialogueNarration';
 import type { DialogueSpeakerVoice } from '@/lib/dialogueVoiceAvatars';
+import { getCharacterVoice } from '@/lib/characterVoices';
+import { fetchRecordedLine } from '@/lib/recordedLines';
+import { parseSpeakerName, stripSpeakerPrefix } from '@/lib/speakerGender';
 import { getRecentDialogueVoices, rememberDialogueVoices } from '@/lib/recentDialogueVoices';
 import { trackVoiceElement } from '@/hooks/useSoundEffects';
 import type { SupportedLanguage, HookResult, LessonDefinition } from '@/types';
@@ -26,13 +29,14 @@ type FetchedDialogueAudio = {
  * Manages dialogue audio playback for the lesson hook screen.
  *
  * Provider priority:
+ *   0. Recordings shipped with the app (prepared lessons)
  *   1. ElevenLabs (if ELEVENLABS_API_KEY is set server-side)
  *   2. Google Cloud TTS (Chirp 3: HD) — when ElevenLabs is out of free
  *      credits or fails for any other reason; France / Québec accents
  *   3. Gemini TTS — multi-speaker, 1 API call (last resort)
  *
- * Voices are drawn at random (6 female + 6 male per language and provider),
- * skipping the voices of the previous lessons (lib/recentDialogueVoices).
+ * ElevenLabs voices are fixed by the text of the dialogue. The other providers
+ * draw them at random, skipping the voices of the previous lessons.
  *
  * Caching strategy (two layers — zero wasted credits on replay):
  *   • Server-side: in-memory Maps in synthesizeElevenLabs.ts /
@@ -204,9 +208,25 @@ export function useLessonAudio(
       rememberDialogueVoices(voices.map((v) => v.voiceName));
     };
 
-    // 1️⃣ ElevenLabs — default voices
+    // 0️⃣ Prepared lessons ship with their recordings
+    const readRecording = async (line: string) => {
+      const voice = getCharacterVoice(language, parseSpeakerName(line) ?? undefined);
+      return voice && fetchRecordedLine(voice, stripSpeakerPrefix(line));
+    };
+    // The first line tells whether this dialogue was recorded, before asking for the rest.
+    const first = lines[0] ? await readRecording(lines[0]) : null;
+    if (first) {
+      const rest = await Promise.all(lines.slice(1).map(readRecording));
+      if (rest.every((chunk) => chunk !== null)) {
+        audioMimeRef.current = 'audio/mpeg';
+        monolithicAudioRef.current = false;
+        return { chunks: [first, ...rest], alignments: [] };
+      }
+    }
+
+    // 1️⃣ ElevenLabs
     try {
-      const elevenLabsResult = await synthesizeDialogueElevenLabsWithVoices(lines, language, avoidVoices);
+      const elevenLabsResult = await synthesizeDialogueElevenLabsWithVoices(lines, language);
       if (elevenLabsResult.chunks.length === expectedLines) {
         audioMimeRef.current = 'audio/mpeg';
         monolithicAudioRef.current = false;
