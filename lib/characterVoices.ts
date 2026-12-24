@@ -21,9 +21,10 @@ const FRENCH: Record<string, CharacterVoice> = {
     portrait: '/images/lessons/rosto-camille.webp',
   },
   // Young man, newly arrived from Montréal. His accent only survives on eleven_v4: v3 flattens it.
+  // Do not use the voice "Thomas" (4FLkNETtL5THnClfpjpb): rejected for its harsh sound.
   lucas: {
-    id: '4FLkNETtL5THnClfpjpb',
-    name: 'Thomas',
+    id: '93nuHbke4dTER9x2pDwE',
+    name: 'Adam',
     accent: 'Québec',
     google: 'fr-CA-Chirp3-HD-Puck',
     portrait: '/images/lessons/rosto-lucas.webp',

@@ -69,7 +69,7 @@ export const ELEVENLABS_DIALOGUE_VOICES: Record<
       { id: '1a3lMdKLUcfcMtvN772u', name: 'Antoine' },
       { id: 'j9RedbMRSNQ74PyikQwD', name: 'Louis' },
       { id: 'aQROLel5sQbj1vuIVi6B', name: 'Nicolas' },
-      { id: '93nuHbke4dTER9x2pDwE', name: 'Adam' },
+      { id: '0Z7Lo7cYVyjM6WL0AP0n', name: 'Tremblay' },
       { id: 'jUHQdLfy668sllNiNTSW', name: 'Clément' },
       { id: 'vB6a2kqKn8Uola8QAlvL', name: 'Max' },
     ],
