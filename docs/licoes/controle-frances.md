@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**13 prontas, 465 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**18 prontas, 460 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 7, Na imigração (`fr-a1-v5-007`), Tema 2: Documentos e identidade.
+**Próxima a criar:** lição 13, Como chego ao centro? (`fr-a1-v5-013`), Tema 3: Do aeroporto ao centro.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 12 | 142 | 14 |
+| A1 | 17 | 137 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -30,11 +30,11 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 7 | ⬜ Falta | DIAL | Na imigração | `fr-a1-v5-007` |
-| 8 | ⬜ Falta | VERB | J'ai 28 ans | `fr-a1-v5-008` |
-| 9 | ⬜ Falta | VOC | Números de 0 a 20 | `fr-a1-v5-009` |
-| 10 | ⬜ Falta | GRAM | Je ne suis pas | `fr-a1-v5-010` |
-| 11 | ⬜ Falta | PRON | Como se escreve? | `fr-a1-v5-011` |
+| 7 | ✅ Pronta | DIAL | Na imigração | `fr-a1-v5-007` |
+| 8 | ✅ Pronta | VERB | J'ai 28 ans | `fr-a1-v5-008` |
+| 9 | ✅ Pronta | VOC | Números de 0 a 20 | `fr-a1-v5-009` |
+| 10 | ✅ Pronta | GRAM | Je ne suis pas | `fr-a1-v5-010` |
+| 11 | ✅ Pronta | PRON | Como se escreve? | `fr-a1-v5-011` |
 | 12 | 🔁 Automática | REVIEW | Revisão dos temas 1 e 2 | `fr-a1-v5-012` |
 
 ## Tema 3: Do aeroporto ao centro (A1)
