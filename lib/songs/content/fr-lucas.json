@@ -1,0 +1,415 @@
+{
+  "id": "fr-lucas",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-007",
+  "title": "L, U, C, A, S",
+  "titlePt": "L, U, C, A, S",
+  "goal": "Você vai reconhecer nacionalidades, idades e os números de 0 a 20 numa música em que Lucas se apresenta.",
+  "audioSrc": "/audio/songs/fr-tema-02.mp3",
+  "duration": 90.775,
+  "image": {
+    "src": "/images/lessons/musica-tema-02.webp",
+    "alt": "Lucas dança com o passaporte na mão diante do balcão"
+  },
+  "keywords": [
+    {
+      "word": "un passeport",
+      "pt": "um passaporte"
+    },
+    {
+      "word": "brésilien",
+      "pt": "brasileiro"
+    },
+    {
+      "word": "j'ai … ans",
+      "pt": "tenho … anos"
+    },
+    {
+      "word": "vingt-huit",
+      "pt": "vinte e oito"
+    },
+    {
+      "word": "tout va bien",
+      "pt": "está tudo bem"
+    }
+  ],
+  "question": {
+    "text": "Quantos anos o Lucas tem?",
+    "options": ["18", "20", "28"],
+    "answer": "28",
+    "why": "Ele canta “j'ai vingt-huit ans”: tenho vinte e oito anos."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Bonjour, madame, je m'appelle Lucas,",
+      "pt": "Bom dia, senhora, eu me chamo Lucas,",
+      "times": [
+        [7.02, 7.4],
+        [7.46, 8],
+        [8.32, 8.52],
+        [8.74, 9.14],
+        [9.18, 9.78]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "je suis brésilien, j'ai un passeport.",
+      "pt": "sou brasileiro, tenho um passaporte.",
+      "times": [
+        [10.06, 10.2],
+        [10.42, 10.6],
+        [10.64, 11.42],
+        [11.52, 11.74],
+        [12.02, 12.14],
+        [12.22, 13.04]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Je ne suis pas français, non, je ne suis pas français,",
+      "pt": "Não sou francês, não, não sou francês,",
+      "times": [
+        [13.48, 13.58],
+        [13.7, 13.78],
+        [13.86, 14.02],
+        [14.12, 14.24],
+        [14.28, 14.72],
+        [14.78, 15.12],
+        [15.22, 15.32],
+        [15.42, 15.5],
+        [15.58, 15.78],
+        [15.82, 15.96],
+        [16, 16.54]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "je suis brésilien, j'ai un passeport !",
+      "pt": "sou brasileiro, tenho um passaporte!",
+      "times": [
+        [17.12, 17.22],
+        [17.3, 17.46],
+        [17.5, 18.2],
+        [18.4, 18.7],
+        [18.88, 19.02],
+        [19.08, 19.9]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "L, U, C, A, S, c'est moi !",
+      "pt": "L, U, C, A, S, sou eu!",
+      "times": [
+        [21.6, 21.95],
+        [21.95, 22.3],
+        [22.3, 22.66],
+        [22.66, 23.01],
+        [23.01, 23.36],
+        [23.4, 23.58],
+        [23.76, 24]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "J'ai vingt-huit ans, et toi, et toi ?",
+      "pt": "Tenho vinte e oito anos, e você, e você?",
+      "times": [
+        [24.6, 24.78],
+        [24.88, 25.72],
+        [25.76, 26.1],
+        [26.22, 26.36],
+        [26.52, 26.78],
+        [26.88, 27],
+        [27.2, 27.4]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Un, deux, trois, quatre, cinq et six,",
+      "pt": "Um, dois, três, quatro, cinco e seis,",
+      "times": [
+        [28.38, 28.66],
+        [28.76, 28.94],
+        [29.08, 29.38],
+        [29.58, 29.86],
+        [30, 30.24],
+        [30.3, 30.44],
+        [30.64, 31.04]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "sept, huit, neuf et dix !",
+      "pt": "sete, oito, nove e dez!",
+      "times": [
+        [31.68, 32],
+        [32.52, 32.86],
+        [33.42, 33.66],
+        [33.74, 34],
+        [34.06, 34.4]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Elle est française, il est français,",
+      "pt": "Ela é francesa, ele é francês,",
+      "times": [
+        [34.58, 34.72],
+        [34.76, 34.82],
+        [34.88, 35.58],
+        [36.32, 36.44],
+        [36.48, 36.56],
+        [36.62, 37.08]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "elle est brésilienne, je suis brésilien.",
+      "pt": "ela é brasileira, eu sou brasileiro.",
+      "times": [
+        [37.78, 37.94],
+        [37.98, 38.06],
+        [38.1, 39],
+        [39.24, 39.42],
+        [39.62, 39.8],
+        [39.84, 40.68]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Tu n'as pas vingt ans ? Non, je n'ai pas vingt ans.",
+      "pt": "Você não tem vinte anos? Não, não tenho vinte anos.",
+      "times": [
+        [41.2, 41.3],
+        [41.34, 41.52],
+        [41.58, 41.72],
+        [41.78, 42.04],
+        [42.1, 42.28],
+        [42.46, 42.78],
+        [42.9, 43.04],
+        [43.1, 43.28],
+        [43.34, 43.48],
+        [43.54, 43.78],
+        [43.84, 44.08]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "Tu as un passeport ? Oui, tout va bien !",
+      "pt": "Você tem um passaporte? Sim, está tudo bem!",
+      "times": [
+        [44.64, 44.8],
+        [44.9, 45.02],
+        [45.08, 45.18],
+        [45.22, 45.72],
+        [45.8, 46.12],
+        [46.72, 46.86],
+        [46.9, 47.02],
+        [47.08, 47.4]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "L, U, C, A, S, c'est moi !",
+      "pt": "L, U, C, A, S, sou eu!",
+      "times": [
+        [49.06, 49.41],
+        [49.41, 49.76],
+        [49.76, 50.12],
+        [50.12, 50.47],
+        [50.47, 50.82],
+        [50.86, 51.02],
+        [51.22, 51.46]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "J'ai vingt-huit ans, et toi, et toi ?",
+      "pt": "Tenho vinte e oito anos, e você, e você?",
+      "times": [
+        [52.06, 52.24],
+        [52.32, 53.16],
+        [53.24, 53.56],
+        [53.66, 53.8],
+        [53.98, 54.22],
+        [54.34, 54.44],
+        [54.64, 54.86]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Un, deux, trois, quatre, cinq et six,",
+      "pt": "Um, dois, três, quatro, cinco e seis,",
+      "times": [
+        [55.84, 56.08],
+        [56.18, 56.38],
+        [56.52, 56.82],
+        [57.02, 57.3],
+        [57.44, 57.68],
+        [57.74, 57.88],
+        [58.08, 58.48]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "sept, huit, neuf et dix !",
+      "pt": "sete, oito, nove e dez!",
+      "times": [
+        [59.14, 59.44],
+        [59.98, 60.3],
+        [60.86, 61.12],
+        [61.18, 61.44],
+        [61.52, 61.96]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Onze, douze, treize, quatorze,",
+      "pt": "Onze, doze, treze, quatorze,",
+      "times": [
+        [62.68, 63.02],
+        [63.48, 63.9],
+        [64.26, 64.62],
+        [64.72, 65.44]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "quinze, seize, dix-sept,",
+      "pt": "quinze, dezesseis, dezessete,",
+      "times": [
+        [66.02, 66.46],
+        [66.88, 67.38],
+        [68.18, 68.82]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "dix-huit, dix-neuf et vingt !",
+      "pt": "dezoito, dezenove e vinte!",
+      "times": [
+        [69.48, 69.96],
+        [70.12, 70.7],
+        [70.82, 70.92],
+        [71, 72.7]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "Dix-huit, dix-neuf et vingt !",
+      "pt": "Dezoito, dezenove e vinte!",
+      "times": [
+        [72.9, 73.32],
+        [73.54, 74.14],
+        [74.22, 74.34],
+        [74.42, 74.76]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "L, U, C, A, S, c'est moi !",
+      "pt": "L, U, C, A, S, sou eu!",
+      "times": [
+        [76.54, 76.88],
+        [76.88, 77.22],
+        [77.22, 77.56],
+        [77.56, 77.9],
+        [77.9, 78.24],
+        [78.3, 78.48],
+        [78.64, 78.92]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "J'ai vingt-huit ans, et toi, et toi ?",
+      "pt": "Tenho vinte e oito anos, e você, e você?",
+      "times": [
+        [79.52, 79.7],
+        [79.78, 80.62],
+        [80.7, 81],
+        [81.12, 81.26],
+        [81.42, 81.7],
+        [81.82, 81.9],
+        [82.08, 82.32]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Un, deux, trois, quatre, cinq et six,",
+      "pt": "Um, dois, três, quatro, cinco e seis,",
+      "times": [
+        [83.3, 83.54],
+        [83.64, 83.84],
+        [83.98, 84.28],
+        [84.48, 84.76],
+        [84.9, 85.16],
+        [85.2, 85.34],
+        [85.52, 85.96]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "sept, huit, neuf et dix !",
+      "pt": "sete, oito, nove e dez!",
+      "times": [
+        [86.6, 86.9],
+        [87.34, 87.76],
+        [88.32, 88.56],
+        [88.62, 88.88],
+        [88.98, 89.4]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "c2",
+      "answer": "vingt-huit",
+      "options": ["dix-huit", "vingt", "vingt-huit"],
+      "why": "Vingt-huit é 28. Dix-huit é 18."
+    },
+    {
+      "lineId": "v5",
+      "answer": "française",
+      "options": ["français", "française", "brésilienne"],
+      "why": "Com elle, a nacionalidade vai para o feminino: française."
+    },
+    {
+      "lineId": "v7",
+      "answer": "n'ai",
+      "options": ["n'ai", "n'as", "n'est"],
+      "why": "Com je, o verbo avoir é ai: je n'ai pas."
+    },
+    {
+      "lineId": "b1",
+      "answer": "treize",
+      "options": ["trois", "seize", "treize"],
+      "why": "Treize é 13. Seize é 16."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

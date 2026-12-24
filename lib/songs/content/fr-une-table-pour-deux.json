@@ -1,0 +1,432 @@
+{
+  "id": "fr-une-table-pour-deux",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-109",
+  "title": "Une table pour deux",
+  "titlePt": "Uma mesa para dois",
+  "goal": "Você vai reconhecer como pedir, elogiar e reclamar num restaurante.",
+  "audioSrc": "/audio/songs/fr-tema-27.mp3",
+  "duration": 163.47,
+  "image": null,
+  "keywords": [
+    {
+      "word": "une entrée",
+      "pt": "uma entrada"
+    },
+    {
+      "word": "la soupe du jour",
+      "pt": "a sopa do dia"
+    },
+    {
+      "word": "à point",
+      "pt": "ao ponto"
+    },
+    {
+      "word": "une cuillère",
+      "pt": "uma colher"
+    },
+    {
+      "word": "il manque",
+      "pt": "está faltando"
+    }
+  ],
+  "question": {
+    "text": "Como ele quer o bife?",
+    "options": ["Malpassado", "Ao ponto", "Bem-passado"],
+    "answer": "Ao ponto",
+    "why": "“À point, s'il vous plaît, avec du pain.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Bonsoir, une table pour deux,",
+      "pt": "Boa noite, uma mesa para dois,",
+      "times": [
+        [17.22, 18.1],
+        [18.34, 18.5],
+        [18.64, 19],
+        [19.12, 19.32],
+        [19.38, 19.64]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "près de la fenêtre, si c'est possible.",
+      "pt": "perto da janela, se possível.",
+      "times": [
+        [20.64, 20.9],
+        [20.96, 21.04],
+        [21.1, 21.22],
+        [21.34, 22.08],
+        [22.68, 22.84],
+        [22.96, 23.14],
+        [23.22, 24.08]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Vous prenez une entrée, monsieur ?",
+      "pt": "O senhor vai querer uma entrada?",
+      "times": [
+        [25.48, 25.64],
+        [25.72, 26.16],
+        [26.26, 26.38],
+        [26.44, 26.98],
+        [27.26, 27.76]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "La soupe du jour est irrésistible.",
+      "pt": "A sopa do dia é irresistível.",
+      "times": [
+        [28.5, 28.62],
+        [28.8, 29.28],
+        [29.32, 29.48],
+        [29.56, 30.18],
+        [30.24, 30.54],
+        [30.66, 32.38]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Une table pour deux, une bougie, un plat,",
+      "pt": "Uma mesa para dois, uma vela, um prato,",
+      "times": [
+        [32.62, 32.8],
+        [32.92, 33.42],
+        [33.6, 33.9],
+        [33.94, 34.16],
+        [34.7, 34.9],
+        [35, 35.58],
+        [35.68, 35.78],
+        [35.94, 36.24]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "je ne comprends pas tout, mais je comprends ça.",
+      "pt": "eu não entendo tudo, mas isto eu entendo.",
+      "times": [
+        [36.66, 36.78],
+        [36.82, 36.92],
+        [37.02, 37.58],
+        [37.66, 37.88],
+        [38.06, 38.34],
+        [38.72, 39.02],
+        [39.1, 39.24],
+        [39.38, 39.94],
+        [40.08, 40.44]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "C'est délicieux, c'est délicieux,",
+      "pt": "Está delicioso, está delicioso,",
+      "times": [
+        [41.06, 41.36],
+        [41.44, 42.44],
+        [43.12, 43.38],
+        [43.48, 44.52]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "un petit dessert et deux cuillères pour deux.",
+      "pt": "uma sobremesinha e duas colheres para dois.",
+      "times": [
+        [44.92, 45.04],
+        [45.22, 45.78],
+        [45.84, 46.9],
+        [46.96, 47.42],
+        [47.5, 47.7],
+        [47.8, 49.18],
+        [49.28, 49.9],
+        [50, 50.32]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Le steak, saignant ou à point ?",
+      "pt": "O bife, malpassado ou ao ponto?",
+      "times": [
+        [54.04, 54.18],
+        [54.28, 54.82],
+        [56.08, 56.74],
+        [57.84, 57.98],
+        [58.06, 58.16],
+        [58.28, 58.8]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "À point, s'il vous plaît, avec du pain.",
+      "pt": "Ao ponto, por favor, com pão.",
+      "times": [
+        [61.96, 62.04],
+        [62.12, 62.58],
+        [63.88, 64.08],
+        [64.12, 64.26],
+        [64.34, 64.62],
+        [65.8, 66.14],
+        [66.2, 66.34],
+        [66.6, 67.24]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Il manque du sel, il manque un couteau,",
+      "pt": "Está faltando sal, está faltando uma faca,",
+      "times": [
+        [69.46, 69.64],
+        [69.74, 70.26],
+        [70.32, 70.48],
+        [70.64, 71.12],
+        [73.2, 73.36],
+        [73.46, 74.18],
+        [74.28, 74.46],
+        [74.54, 75.32]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "il ne manque rien quand il y a du gâteau.",
+      "pt": "não falta nada quando tem bolo.",
+      "times": [
+        [77.68, 77.84],
+        [77.94, 78.08],
+        [78.24, 78.7],
+        [78.8, 79.24],
+        [80.3, 80.6],
+        [80.74, 80.84],
+        [81.06, 81.1],
+        [81.12, 81.62],
+        [81.7, 82.26],
+        [82.34, 83.38]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Une table pour deux, une bougie, un plat,",
+      "pt": "Uma mesa para dois, uma vela, um prato,",
+      "times": [
+        [85.86, 86.06],
+        [86.16, 86.6],
+        [86.82, 87.1],
+        [87.16, 87.42],
+        [87.9, 88.1],
+        [88.18, 88.78],
+        [88.9, 89.08],
+        [89.14, 89.52]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "je ne comprends pas tout, mais je comprends ça.",
+      "pt": "eu não entendo tudo, mas isto eu entendo.",
+      "times": [
+        [89.86, 89.94],
+        [90, 90.08],
+        [90.22, 90.74],
+        [90.82, 91.04],
+        [91.24, 91.78],
+        [91.9, 92.2],
+        [92.28, 92.48],
+        [92.56, 93.1],
+        [93.26, 93.62]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "C'est délicieux, c'est délicieux,",
+      "pt": "Está delicioso, está delicioso,",
+      "times": [
+        [94.26, 94.56],
+        [94.64, 95.58],
+        [96.32, 96.56],
+        [96.66, 97.58]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "un petit dessert et deux cuillères pour deux.",
+      "pt": "uma sobremesinha e duas colheres para dois.",
+      "times": [
+        [98.14, 98.32],
+        [98.38, 98.98],
+        [99.06, 100.06],
+        [100.14, 100.64],
+        [100.72, 100.9],
+        [101, 102.4],
+        [102.48, 103.12],
+        [103.2, 103.52]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Je peux te dire « tu », tu peux me dire « tu ».",
+      "pt": "Eu posso te chamar de “tu”, você pode me chamar de “tu”.",
+      "times": [
+        [105.9, 106.04],
+        [106.22, 106.46],
+        [106.58, 106.84],
+        [106.92, 107.36],
+        [107.58, 107.86],
+        [107.96, 108.08],
+        [108.26, 108.5],
+        [108.62, 108.88],
+        [108.96, 109.3],
+        [109.46, 109.66]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "Avec le serveur, on se dit « vous ».",
+      "pt": "Com o garçom, a gente usa “vous”.",
+      "times": [
+        [110.5, 110.84],
+        [110.88, 111.02],
+        [111.16, 111.7],
+        [112.44, 112.88],
+        [113.04, 113.24],
+        [113.32, 113.66],
+        [113.74, 114.66]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "J'apprends les mots, tu apprends la carte,",
+      "pt": "Eu aprendo as palavras, você aprende o cardápio,",
+      "times": [
+        [114.72, 115.36],
+        [115.42, 115.54],
+        [115.76, 116.04],
+        [116.46, 116.76],
+        [116.88, 117.38],
+        [117.44, 117.56],
+        [117.8, 118.26]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "l'addition arrive, et on la partage.",
+      "pt": "a conta chega, e a gente divide.",
+      "times": [
+        [118.52, 119.46],
+        [119.72, 120.18],
+        [120.62, 120.88],
+        [120.96, 121.16],
+        [121.26, 121.46],
+        [121.56, 122.96]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Une table pour deux, une bougie, un plat,",
+      "pt": "Uma mesa para dois, uma vela, um prato,",
+      "times": [
+        [124.76, 124.96],
+        [125.06, 125.64],
+        [125.72, 126],
+        [126.08, 126.32],
+        [126.82, 127.02],
+        [127.1, 127.7],
+        [127.82, 127.98],
+        [128.04, 128.44]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "je ne comprends pas tout, mais je comprends ça.",
+      "pt": "eu não entendo tudo, mas isto eu entendo.",
+      "times": [
+        [128.78, 128.86],
+        [128.9, 129.06],
+        [129.14, 129.68],
+        [129.76, 129.96],
+        [130.16, 130.7],
+        [130.82, 131.14],
+        [131.2, 131.4],
+        [131.5, 132.02],
+        [132.18, 132.54]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "C'est délicieux, c'est délicieux,",
+      "pt": "Está delicioso, está delicioso,",
+      "times": [
+        [133.2, 133.48],
+        [133.56, 134.54],
+        [135.24, 135.5],
+        [135.58, 136.5]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "un petit dessert et deux cuillères pour deux.",
+      "pt": "uma sobremesinha e duas colheres para dois.",
+      "times": [
+        [137.1, 137.28],
+        [137.38, 137.96],
+        [138.04, 139.52],
+        [139.56, 139.84],
+        [139.96, 140.18],
+        [140.26, 141.82],
+        [141.92, 142.88],
+        [143, 146]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "fenêtre",
+      "options": ["fenêtre", "porte", "cuisine"],
+      "why": "La fenêtre é a janela."
+    },
+    {
+      "lineId": "c1",
+      "answer": "bougie",
+      "options": ["bouteille", "soupe", "bougie"],
+      "why": "Une bougie é uma vela."
+    },
+    {
+      "lineId": "v7",
+      "answer": "couteau",
+      "options": ["gâteau", "couteau", "verre"],
+      "why": "Un couteau é uma faca."
+    },
+    {
+      "lineId": "b2",
+      "answer": "serveur",
+      "options": ["serveur", "docteur", "voisin"],
+      "why": "Le serveur é o garçom. Com ele, usamos vous."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

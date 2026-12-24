@@ -3,7 +3,7 @@ import { Check, Lock } from 'lucide-react';
 import { SongStamp } from '@/components/music/SongStamp';
 import { MUSIC_INK } from '@/components/music/theme';
 import type { PassportTheme } from '@/lib/curriculum/passportThemes';
-import { formatSongTime, getSongForTheme } from '@/lib/songs';
+import { formatSongTime, getSongForTheme } from '@/lib/songs/catalog';
 
 export type StopKind = 'music' | 'podcast' | 'video';
 export type StopStatus = 'done' | 'open' | 'locked' | 'soon';

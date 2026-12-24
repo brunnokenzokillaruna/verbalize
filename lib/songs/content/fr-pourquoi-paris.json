@@ -1,0 +1,418 @@
+{
+  "id": "fr-pourquoi-paris",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v6-043",
+  "title": "Pourquoi Paris ?",
+  "titlePt": "Por que Paris?",
+  "goal": "Você vai reconhecer pourquoi, parce que e pour + infinitivo num passeio à noite por Paris.",
+  "audioSrc": "/audio/songs/fr-tema-26.mp3",
+  "duration": 174.05,
+  "image": null,
+  "keywords": [
+    {
+      "word": "pourquoi",
+      "pt": "por que"
+    },
+    {
+      "word": "parce que",
+      "pt": "porque"
+    },
+    {
+      "word": "la pluie",
+      "pt": "a chuva"
+    },
+    {
+      "word": "un rêve",
+      "pt": "um sonho"
+    },
+    {
+      "word": "depuis longtemps",
+      "pt": "há muito tempo"
+    }
+  ],
+  "question": {
+    "text": "Por que ela aprende francês?",
+    "options": ["Para trabalhar num hotel", "Para passar numa prova", "Para falar com alguém"],
+    "answer": "Para falar com alguém",
+    "why": "“Pour te parler, pour te comprendre”: para falar com você e te entender."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Pourquoi Paris ? Pourquoi la nuit ?",
+      "pt": "Por que Paris? Por que a noite?",
+      "times": [
+        [15.5, 15.9],
+        [16.02, 16.54],
+        [17.58, 18.02],
+        [18.08, 18.18],
+        [18.28, 18.58]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "Parce que la ville est belle sous la pluie.",
+      "pt": "Porque a cidade é bonita debaixo da chuva.",
+      "times": [
+        [19.38, 19.84],
+        [19.88, 20.08],
+        [20.16, 20.3],
+        [20.36, 20.9],
+        [20.92, 21.06],
+        [21.14, 21.76],
+        [21.9, 22.12],
+        [22.18, 22.3],
+        [22.38, 22.82]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Pourquoi le français ? Pour apprendre,",
+      "pt": "Por que o francês? Para aprender,",
+      "times": [
+        [23.7, 24.14],
+        [24.22, 24.32],
+        [24.4, 25.24],
+        [26.02, 26.28],
+        [26.34, 27.1]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "pour te parler, pour te comprendre.",
+      "pt": "para falar com você, para te entender.",
+      "times": [
+        [27.82, 27.98],
+        [28.04, 28.16],
+        [28.32, 28.84],
+        [29.38, 30.02],
+        [30.1, 30.2],
+        [30.32, 31.2]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Je vois la lumière, je vois les gens,",
+      "pt": "Eu vejo a luz, eu vejo as pessoas,",
+      "times": [
+        [31.62, 31.74],
+        [31.84, 32.12],
+        [32.18, 32.36],
+        [32.42, 32.92],
+        [33.94, 34.1],
+        [34.18, 34.42],
+        [34.48, 34.62],
+        [34.68, 35.16]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "je crois que je suis ici depuis longtemps.",
+      "pt": "acho que estou aqui há muito tempo.",
+      "times": [
+        [35.24, 35.32],
+        [35.42, 35.7],
+        [35.76, 35.92],
+        [36, 36.12],
+        [36.2, 36.54],
+        [36.68, 37.36],
+        [38.04, 38.46],
+        [38.54, 39.22]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Avez-vous un rêve, avez-vous une clé ?",
+      "pt": "Você tem um sonho, você tem uma chave?",
+      "times": [
+        [39.86, 40.6],
+        [40.66, 40.82],
+        [40.88, 41.54],
+        [41.9, 42.6],
+        [42.62, 42.74],
+        [42.82, 43.14]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "Moi, je suis venue pour rester.",
+      "pt": "Eu vim para ficar.",
+      "times": [
+        [43.92, 44.16],
+        [44.92, 45.02],
+        [45.14, 45.54],
+        [46.22, 47.16],
+        [47.22, 47.56],
+        [48.52, 49.26]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Êtes-vous d'ici ? Voulez-vous danser ?",
+      "pt": "Você é daqui? Quer dançar?",
+      "times": [
+        [64.56, 65],
+        [65.04, 65.56],
+        [66.32, 67.02],
+        [67.08, 67.6]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "Voyez-vous le pont, là, juste à côté ?",
+      "pt": "Está vendo a ponte, ali, bem ao lado?",
+      "times": [
+        [68.32, 69.08],
+        [69.12, 69.22],
+        [69.36, 69.82],
+        [69.9, 70.06],
+        [70.64, 70.9],
+        [70.96, 71.06],
+        [71.14, 71.64]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Nous voyons la Seine, nous croyons au matin,",
+      "pt": "Nós vemos o Sena, nós acreditamos na manhã,",
+      "times": [
+        [72.4, 72.58],
+        [72.64, 73.12],
+        [73.16, 73.3],
+        [73.44, 73.7],
+        [74.36, 74.38],
+        [74.38, 75],
+        [75.04, 75.12],
+        [75.2, 75.74]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "et je vois des amis sur mon chemin.",
+      "pt": "e eu vejo amigos no meu caminho.",
+      "times": [
+        [76.3, 76.42],
+        [76.48, 76.64],
+        [76.7, 76.96],
+        [77.02, 77.26],
+        [77.32, 78.12],
+        [78.28, 78.64],
+        [78.76, 79.16],
+        [79.22, 79.76]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Je vois la lumière, je vois les gens,",
+      "pt": "Eu vejo a luz, eu vejo as pessoas,",
+      "times": [
+        [80.56, 80.7],
+        [80.78, 81.06],
+        [81.1, 81.28],
+        [81.34, 81.84],
+        [82.82, 83],
+        [83.08, 83.34],
+        [83.38, 83.52],
+        [83.58, 83.88]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "je crois que je suis ici depuis longtemps.",
+      "pt": "acho que estou aqui há muito tempo.",
+      "times": [
+        [84.14, 84.26],
+        [84.32, 84.6],
+        [84.64, 84.84],
+        [84.9, 85.02],
+        [85.08, 85.4],
+        [85.46, 86.08],
+        [86.92, 87.34],
+        [87.48, 88.1]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Avez-vous un rêve, avez-vous une clé ?",
+      "pt": "Você tem um sonho, você tem uma chave?",
+      "times": [
+        [88.72, 89.48],
+        [89.54, 89.7],
+        [89.76, 90.42],
+        [90.8, 91.4],
+        [91.46, 91.64],
+        [91.7, 92.02]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "Moi, je suis venue pour rester.",
+      "pt": "Eu vim para ficar.",
+      "times": [
+        [92.78, 93.02],
+        [93.78, 93.88],
+        [93.98, 94.3],
+        [95.08, 96.02],
+        [96.08, 96.56],
+        [97.4, 98.34]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Pourquoi ? Parce que, parce que",
+      "pt": "Por quê? Porque, porque",
+      "times": [
+        [102.16, 103.2],
+        [103.74, 104.14],
+        [104.22, 104.46],
+        [105.52, 105.94],
+        [106, 106.24]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "la vie commence quand on veut.",
+      "pt": "a vida começa quando a gente quer.",
+      "times": [
+        [110.32, 110.38],
+        [111, 111.68],
+        [111.82, 113.04],
+        [113.12, 113.62],
+        [113.68, 114],
+        [114.1, 114.5]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Pourquoi ? Pour voir, pour croire,",
+      "pt": "Por quê? Para ver, para acreditar,",
+      "times": [
+        [118.42, 119.44],
+        [119.96, 120.32],
+        [120.46, 120.72],
+        [121.72, 122.08],
+        [122.16, 122.72]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "pour une chanson, pour un soir.",
+      "pt": "por uma canção, por uma noite.",
+      "times": [
+        [126.54, 127.32],
+        [127.4, 127.84],
+        [127.94, 128.86],
+        [129.58, 129.84],
+        [129.9, 130.1],
+        [130.3, 130.78]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Je vois la lumière, je vois les gens,",
+      "pt": "Eu vejo a luz, eu vejo as pessoas,",
+      "times": [
+        [133.36, 133.5],
+        [133.6, 133.84],
+        [133.9, 134.08],
+        [134.14, 134.62],
+        [135.62, 135.76],
+        [135.84, 136.1],
+        [136.16, 136.3],
+        [136.36, 136.8]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "je crois que je suis ici depuis longtemps.",
+      "pt": "acho que estou aqui há muito tempo.",
+      "times": [
+        [136.88, 136.98],
+        [137.04, 137.32],
+        [137.4, 137.58],
+        [137.64, 137.76],
+        [137.84, 138.16],
+        [138.32, 138.88],
+        [139.68, 140.14],
+        [140.2, 140.82]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Avez-vous un rêve, avez-vous une clé ?",
+      "pt": "Você tem um sonho, você tem uma chave?",
+      "times": [
+        [141.5, 142.24],
+        [142.32, 142.44],
+        [142.5, 143.14],
+        [143.6, 144.16],
+        [144.22, 144.38],
+        [144.42, 144.74]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "Moi, je suis venue pour rester.",
+      "pt": "Eu vim para ficar.",
+      "times": [
+        [145.54, 145.8],
+        [146.5, 146.62],
+        [146.74, 147.66],
+        [147.78, 148.74],
+        [148.82, 149.32],
+        [150.12, 150.84]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "pluie",
+      "options": ["nuit", "lune", "pluie"],
+      "why": "Sous la pluie é debaixo da chuva."
+    },
+    {
+      "lineId": "c4",
+      "answer": "rester",
+      "options": ["rentrer", "rester", "danser"],
+      "why": "Rester é ficar."
+    },
+    {
+      "lineId": "v6",
+      "answer": "pont",
+      "options": ["pont", "port", "parc"],
+      "why": "Le pont é a ponte."
+    },
+    {
+      "lineId": "v7",
+      "answer": "croyons",
+      "options": ["voyons", "voulons", "croyons"],
+      "why": "Nous croyons vem de croire: nós acreditamos."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

@@ -1,0 +1,403 @@
+{
+  "id": "fr-j-ai-faim",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v6-007",
+  "title": "J'ai faim, j'ai froid",
+  "titlePt": "Estou com fome, estou com frio",
+  "goal": "Você vai reconhecer fome, sede, frio e sono com o verbo avoir.",
+  "audioSrc": "/audio/songs/fr-tema-06.mp3",
+  "duration": 108.46,
+  "image": {
+    "src": "/images/lessons/musica-tema-06.webp",
+    "alt": "Lucas, enrolado num cobertor, toca violão ao lado da geladeira vazia"
+  },
+  "keywords": [
+    {
+      "word": "j'ai faim",
+      "pt": "estou com fome"
+    },
+    {
+      "word": "j'ai soif",
+      "pt": "estou com sede"
+    },
+    {
+      "word": "j'ai froid",
+      "pt": "estou com frio"
+    },
+    {
+      "word": "j'ai sommeil",
+      "pt": "estou com sono"
+    },
+    {
+      "word": "le parapluie",
+      "pt": "o guarda-chuva"
+    }
+  ],
+  "question": {
+    "text": "O que ele não tem em casa?",
+    "options": ["Uma chave", "Chocolate", "Uma bolsa"],
+    "answer": "Chocolate",
+    "why": "“Je n'ai pas de chocolat”: não tenho chocolate."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "C'est la nuit, je suis chez moi,",
+      "pt": "É noite, estou em casa,",
+      "times": [
+        [12.82, 12.96],
+        [13, 13.12],
+        [13.18, 13.46],
+        [14.06, 14.14],
+        [14.22, 14.42],
+        [14.48, 14.72],
+        [14.84, 15.14]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "j'ai faim, j'ai soif, j'ai froid.",
+      "pt": "estou com fome, com sede, com frio.",
+      "times": [
+        [16.24, 16.42],
+        [16.54, 16.82],
+        [17.08, 17.24],
+        [17.32, 17.78],
+        [17.9, 18.08],
+        [18.14, 18.48]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "J'ai une clé, j'ai un sac,",
+      "pt": "Tenho uma chave, tenho uma bolsa,",
+      "times": [
+        [19.42, 19.6],
+        [19.68, 19.86],
+        [19.98, 20.36],
+        [20.8, 21.08],
+        [21.16, 21.3],
+        [21.5, 21.96]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "mais je n'ai pas de chocolat !",
+      "pt": "mas não tenho chocolate!",
+      "times": [
+        [22.76, 22.88],
+        [22.92, 23.1],
+        [23.14, 23.28],
+        [23.34, 23.6],
+        [23.74, 23.98],
+        [24.12, 25.18]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Tu as faim ? Oui, j'ai faim !",
+      "pt": "Você está com fome? Sim, estou com fome!",
+      "times": [
+        [26.1, 26.22],
+        [26.3, 26.42],
+        [26.52, 26.78],
+        [27.3, 27.48],
+        [27.88, 28.08],
+        [28.2, 28.48]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "Tu as soif ? Oui, j'ai soif !",
+      "pt": "Você está com sede? Sim, estou com sede!",
+      "times": [
+        [29.4, 29.48],
+        [29.6, 29.7],
+        [29.78, 30.2],
+        [30.64, 30.8],
+        [31.18, 31.36],
+        [31.42, 31.92]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Tu as froid ? Oui, j'ai froid !",
+      "pt": "Você está com frio? Sim, estou com frio!",
+      "times": [
+        [32.72, 32.82],
+        [32.92, 33.02],
+        [33.08, 33.44],
+        [33.94, 34.12],
+        [34.48, 34.68],
+        [34.74, 35.12]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "Et j'ai sommeil, bonsoir, bonsoir !",
+      "pt": "E estou com sono, boa noite, boa noite!",
+      "times": [
+        [36.06, 36.14],
+        [36.18, 36.36],
+        [36.42, 36.94],
+        [37.04, 37.76],
+        [37.86, 38.54]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Où est le chargeur ? Où est le sac ?",
+      "pt": "Onde está o carregador? Onde está a bolsa?",
+      "times": [
+        [39.82, 40.2],
+        [40.26, 40.34],
+        [40.38, 40.5],
+        [40.56, 41.16],
+        [41.5, 41.82],
+        [41.92, 42.02],
+        [42.04, 42.12],
+        [42.28, 42.64]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "Où est la clé ? Où est le parapluie ?",
+      "pt": "Onde está a chave? Onde está o guarda-chuva?",
+      "times": [
+        [43.16, 43.54],
+        [43.58, 43.68],
+        [43.72, 43.82],
+        [43.94, 44.2],
+        [44.42, 44.54],
+        [44.58, 44.76],
+        [44.8, 44.86],
+        [44.96, 45.88]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Le chargeur n'est pas dans le sac,",
+      "pt": "O carregador não está na bolsa,",
+      "times": [
+        [46.6, 46.72],
+        [46.82, 47.78],
+        [47.82, 48.04],
+        [48.1, 48.22],
+        [48.26, 48.5],
+        [48.56, 48.72],
+        [48.92, 49.36]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "et le chauffage est en vacances aussi !",
+      "pt": "e o aquecimento também está de férias!",
+      "times": [
+        [49.4, 49.48],
+        [49.52, 49.64],
+        [49.7, 50.36],
+        [50.4, 50.78],
+        [50.82, 51.08],
+        [51.18, 52],
+        [52.04, 52.6]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Tu as faim ? Oui, j'ai faim !",
+      "pt": "Você está com fome? Sim, estou com fome!",
+      "times": [
+        [52.7, 52.82],
+        [52.88, 53],
+        [53.12, 53.36],
+        [53.92, 54.08],
+        [54.46, 54.66],
+        [54.76, 55.02]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "Tu as soif ? Oui, j'ai soif !",
+      "pt": "Você está com sede? Sim, estou com sede!",
+      "times": [
+        [56, 56.1],
+        [56.18, 56.28],
+        [56.36, 56.56],
+        [57.22, 57.38],
+        [57.76, 57.94],
+        [58.02, 58.34]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Tu as froid ? Oui, j'ai froid !",
+      "pt": "Você está com frio? Sim, estou com frio!",
+      "times": [
+        [59.32, 59.44],
+        [59.5, 59.6],
+        [59.68, 60.04],
+        [60.56, 60.7],
+        [61.08, 61.26],
+        [61.34, 61.72]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "Et j'ai sommeil, bonsoir, bonsoir !",
+      "pt": "E estou com sono, boa noite, boa noite!",
+      "times": [
+        [62.66, 62.74],
+        [62.76, 62.94],
+        [63.06, 63.5],
+        [63.62, 64.32],
+        [64.46, 65.12]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Le fromage, le chauffage,",
+      "pt": "O queijo, o aquecimento,",
+      "times": [
+        [66.54, 66.66],
+        [66.88, 67.76],
+        [68.2, 68.3],
+        [68.42, 69.38]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "la réservation, la question,",
+      "pt": "a reserva, a pergunta,",
+      "times": [
+        [69.48, 69.64],
+        [69.7, 70.82],
+        [71.52, 71.64],
+        [71.78, 72.54]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "le garage, l'appartement,",
+      "pt": "a garagem, o apartamento,",
+      "times": [
+        [73.18, 73.32],
+        [73.46, 74.38],
+        [74.66, 75.9]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "j'ai très faim, maintenant, maintenant !",
+      "pt": "estou com muita fome, agora, agora!",
+      "times": [
+        [76.44, 76.66],
+        [76.88, 77.18],
+        [77.34, 77.68],
+        [77.78, 78.38],
+        [78.46, 79.18]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Tu as faim ? Oui, j'ai faim !",
+      "pt": "Você está com fome? Sim, estou com fome!",
+      "times": [
+        [79.26, 79.4],
+        [79.46, 79.6],
+        [79.7, 79.92],
+        [80.48, 80.8],
+        [81.02, 81.24],
+        [81.34, 81.64]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "Tu as soif ? Oui, j'ai soif !",
+      "pt": "Você está com sede? Sim, estou com sede!",
+      "times": [
+        [82.56, 82.68],
+        [82.74, 82.86],
+        [82.94, 83.14],
+        [83.78, 83.96],
+        [84.34, 84.52],
+        [84.6, 85.06]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Tu as froid ? Oui, j'ai froid !",
+      "pt": "Você está com frio? Sim, estou com frio!",
+      "times": [
+        [85.9, 86.02],
+        [86.08, 86.16],
+        [86.24, 86.6],
+        [87.12, 87.28],
+        [87.66, 87.84],
+        [87.9, 88.3]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "Et j'ai sommeil, bonsoir, bonsoir !",
+      "pt": "E estou com sono, boa noite, boa noite!",
+      "times": [
+        [89.22, 89.3],
+        [89.34, 89.5],
+        [89.62, 90.1],
+        [90.2, 90.92],
+        [91.04, 91.72]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v3",
+      "answer": "sac",
+      "options": ["sac", "lit", "chat"],
+      "why": "Un sac é uma bolsa ou mochila."
+    },
+    {
+      "lineId": "v8",
+      "answer": "vacances",
+      "options": ["panne", "retard", "vacances"],
+      "why": "Être en vacances é estar de férias."
+    },
+    {
+      "lineId": "c4",
+      "answer": "sommeil",
+      "options": ["soleil", "sommeil", "soif"],
+      "why": "Avoir sommeil é estar com sono."
+    },
+    {
+      "lineId": "v6",
+      "answer": "parapluie",
+      "options": ["parapluie", "chargeur", "chocolat"],
+      "why": "Le parapluie é o guarda-chuva."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

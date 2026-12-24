@@ -1,0 +1,430 @@
+{
+  "id": "fr-samedi-dimanche",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-121",
+  "title": "Samedi, dimanche",
+  "titlePt": "Sábado, domingo",
+  "goal": "Você vai reconhecer o passado com avoir contando um fim de semana.",
+  "audioSrc": "/audio/songs/fr-tema-29.mp3",
+  "duration": 128.07,
+  "image": null,
+  "keywords": [
+    {
+      "word": "le ménage",
+      "pt": "a faxina"
+    },
+    {
+      "word": "le week-end dernier",
+      "pt": "o fim de semana passado"
+    },
+    {
+      "word": "hier soir",
+      "pt": "ontem à noite"
+    },
+    {
+      "word": "une glace",
+      "pt": "um sorvete"
+    },
+    {
+      "word": "une sieste",
+      "pt": "uma soneca"
+    }
+  ],
+  "question": {
+    "text": "O que ela fez no sábado de manhã?",
+    "options": ["Uma viagem", "Compras", "Faxina"],
+    "answer": "Faxina",
+    "why": "“Samedi matin, j'ai fait le ménage.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Samedi matin, j'ai fait le ménage,",
+      "pt": "Sábado de manhã, fiz faxina,",
+      "times": [
+        [7.72, 8.2],
+        [8.26, 8.74],
+        [9.22, 9.52],
+        [9.76, 9.98],
+        [10.06, 10.18],
+        [10.26, 11.02]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "j'ai lavé le sol, j'ai pris un café.",
+      "pt": "lavei o chão, tomei um café.",
+      "times": [
+        [11.5, 11.7],
+        [11.8, 12.16],
+        [12.2, 12.3],
+        [12.46, 12.92],
+        [13.28, 13.54],
+        [13.78, 14.06],
+        [14.12, 14.24],
+        [14.3, 14.88]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "J'ai mis de l'ordre dans les bagages,",
+      "pt": "Coloquei ordem nas malas,",
+      "times": [
+        [15.8, 16.06],
+        [16.12, 16.3],
+        [16.36, 16.54],
+        [16.6, 17.22],
+        [17.64, 17.94],
+        [18.02, 18.3],
+        [18.36, 19.26]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "j'ai écrit une liste et je l'ai oubliée !",
+      "pt": "escrevi uma lista e a esqueci!",
+      "times": [
+        [19.6, 19.86],
+        [19.94, 20.28],
+        [20.28, 20.44],
+        [20.5, 20.96],
+        [21.46, 21.6],
+        [21.64, 21.84],
+        [21.9, 22.14],
+        [22.24, 23]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Qu'est-ce que tu as fait le week-end dernier ?",
+      "pt": "O que você fez no fim de semana passado?",
+      "times": [
+        [23.64, 23.88],
+        [23.92, 24.08],
+        [24.18, 24.4],
+        [24.48, 24.6],
+        [24.66, 25.02],
+        [25.46, 25.64],
+        [25.92, 26.4],
+        [26.46, 26.94]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "J'ai dansé, j'ai chanté, j'ai cuisiné !",
+      "pt": "Eu dancei, eu cantei, eu cozinhei!",
+      "times": [
+        [27.42, 27.56],
+        [27.7, 28.12],
+        [28.18, 28.34],
+        [28.4, 28.96],
+        [29.94, 30.1],
+        [30.2, 30.9]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Qu'est-ce que tu as fait ? J'ai pris le temps,",
+      "pt": "O que você fez? Eu fui com calma,",
+      "times": [
+        [31.46, 31.94],
+        [32, 32.1],
+        [32.2, 32.36],
+        [32.44, 32.64],
+        [32.72, 33.06],
+        [33.96, 34.12],
+        [34.22, 34.42],
+        [34.46, 34.64],
+        [34.74, 35.12]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "j'ai regardé le ciel, tout simplement.",
+      "pt": "olhei o céu, simplesmente.",
+      "times": [
+        [35.48, 35.7],
+        [35.78, 36.38],
+        [36.42, 36.52],
+        [36.68, 37.14],
+        [38.04, 38.2],
+        [38.28, 39]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Hier soir, on a visité un musée,",
+      "pt": "Ontem à noite, a gente visitou um museu,",
+      "times": [
+        [48.06, 48.24],
+        [48.34, 48.62],
+        [48.68, 48.84],
+        [48.92, 49.1],
+        [49.26, 50.36],
+        [50.44, 50.56],
+        [50.62, 51.12]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "on a mangé une glace sur les quais.",
+      "pt": "tomou um sorvete na beira do rio.",
+      "times": [
+        [52.18, 52.34],
+        [52.42, 52.48],
+        [52.54, 53.24],
+        [53.34, 53.56],
+        [53.6, 54.14],
+        [54.38, 54.6],
+        [54.64, 54.8],
+        [54.88, 55.2]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Il y a deux jours, tu as dit : « Je m'ennuie »,",
+      "pt": "Há dois dias, você disse: “Estou entediado”,",
+      "times": [
+        [56.2, 56.26],
+        [56.44, 56.46],
+        [56.46, 56.52],
+        [56.56, 56.82],
+        [56.9, 57.2],
+        [57.3, 57.4],
+        [57.72, 57.86],
+        [57.94, 58.12],
+        [58.38, 58.5],
+        [58.56, 59.12]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "et ce matin, tu as dit : « Merci ».",
+      "pt": "e hoje de manhã, você disse: “Obrigado”.",
+      "times": [
+        [60.18, 60.28],
+        [60.38, 60.5],
+        [60.56, 61.16],
+        [61.54, 61.66],
+        [61.74, 61.88],
+        [61.92, 62.12],
+        [62.42, 63.1]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Qu'est-ce que tu as fait le week-end dernier ?",
+      "pt": "O que você fez no fim de semana passado?",
+      "times": [
+        [63.9, 64.16],
+        [64.18, 64.34],
+        [64.42, 64.56],
+        [64.64, 64.8],
+        [64.92, 65.16],
+        [65.7, 65.92],
+        [66.18, 66.64],
+        [66.68, 67.18]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "J'ai dansé, j'ai chanté, j'ai cuisiné !",
+      "pt": "Eu dancei, eu cantei, eu cozinhei!",
+      "times": [
+        [67.64, 67.8],
+        [67.94, 68.32],
+        [68.42, 68.56],
+        [68.64, 69.16],
+        [70.16, 70.32],
+        [70.4, 71.18]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Qu'est-ce que tu as fait ? J'ai pris le temps,",
+      "pt": "O que você fez? Eu fui com calma,",
+      "times": [
+        [71.68, 72.18],
+        [72.22, 72.32],
+        [72.42, 72.58],
+        [72.64, 72.84],
+        [72.96, 73.3],
+        [74.18, 74.34],
+        [74.42, 74.6],
+        [74.64, 74.86],
+        [74.96, 75.3]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "j'ai regardé le ciel, tout simplement.",
+      "pt": "olhei o céu, simplesmente.",
+      "times": [
+        [75.68, 75.92],
+        [75.98, 76.58],
+        [76.64, 76.72],
+        [76.9, 77.34],
+        [78.24, 78.4],
+        [78.5, 79.2]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "La semaine dernière, j'ai travaillé,",
+      "pt": "Na semana passada, eu trabalhei,",
+      "times": [
+        [79.98, 80.1],
+        [80.24, 80.68],
+        [80.74, 82.16],
+        [82.22, 82.38],
+        [82.44, 83.2]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "la semaine dernière, j'ai couru, couru.",
+      "pt": "na semana passada, eu corri, corri.",
+      "times": [
+        [84, 84.12],
+        [84.22, 84.7],
+        [84.76, 85.44],
+        [85.48, 85.66],
+        [85.74, 86.2],
+        [86.74, 87.32]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Mais dimanche, j'ai fait une sieste,",
+      "pt": "Mas domingo, tirei uma soneca,",
+      "times": [
+        [87.74, 87.92],
+        [87.98, 88.54],
+        [88.7, 88.9],
+        [88.98, 89.34],
+        [90.54, 90.82],
+        [90.94, 91.48]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "et toi, tu as disparu !",
+      "pt": "e você, você sumiu!",
+      "times": [
+        [92.58, 92.86],
+        [92.94, 93.26],
+        [93.96, 94.12],
+        [94.2, 94.42],
+        [94.48, 95.22]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Qu'est-ce que tu as fait le week-end dernier ?",
+      "pt": "O que você fez no fim de semana passado?",
+      "times": [
+        [95.96, 96.2],
+        [96.24, 96.4],
+        [96.48, 96.64],
+        [96.7, 96.86],
+        [96.98, 97.24],
+        [97.76, 97.92],
+        [98.22, 98.68],
+        [98.74, 99.2]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "J'ai dansé, j'ai chanté, j'ai cuisiné !",
+      "pt": "Eu dancei, eu cantei, eu cozinhei!",
+      "times": [
+        [99.7, 99.84],
+        [99.98, 100.38],
+        [100.44, 100.6],
+        [100.68, 101.2],
+        [102.18, 102.36],
+        [102.42, 103.18]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Qu'est-ce que tu as fait ? J'ai pris le temps,",
+      "pt": "O que você fez? Eu fui com calma,",
+      "times": [
+        [103.7, 104.18],
+        [104.22, 104.32],
+        [104.44, 104.6],
+        [104.68, 104.82],
+        [104.96, 105.26],
+        [106.18, 106.34],
+        [106.4, 106.6],
+        [106.64, 106.84],
+        [106.96, 107.32]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "j'ai regardé le ciel, tout simplement.",
+      "pt": "olhei o céu, simplesmente.",
+      "times": [
+        [107.68, 107.9],
+        [107.96, 108.56],
+        [108.6, 108.72],
+        [108.88, 109.44],
+        [110.22, 110.36],
+        [110.46, 111.18]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "pris",
+      "options": ["pu", "bu", "pris"],
+      "why": "Pris é o particípio de prendre."
+    },
+    {
+      "lineId": "c2",
+      "answer": "cuisiné",
+      "options": ["dessiné", "cuisiné", "voyagé"],
+      "why": "J'ai cuisiné: eu cozinhei."
+    },
+    {
+      "lineId": "v6",
+      "answer": "glace",
+      "options": ["glace", "pomme", "tarte"],
+      "why": "Une glace é um sorvete."
+    },
+    {
+      "lineId": "b3",
+      "answer": "sieste",
+      "options": ["fête", "liste", "sieste"],
+      "why": "Faire une sieste é tirar uma soneca."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

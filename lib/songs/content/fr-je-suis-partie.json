@@ -1,0 +1,387 @@
+{
+  "id": "fr-je-suis-partie",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-127",
+  "title": "Je suis partie",
+  "titlePt": "Eu parti",
+  "goal": "Você vai reconhecer o passado com être numa viagem de trem para Lyon.",
+  "audioSrc": "/audio/songs/fr-tema-30.mp3",
+  "duration": 130.97,
+  "image": null,
+  "keywords": [
+    {
+      "word": "je suis partie",
+      "pt": "eu parti"
+    },
+    {
+      "word": "ma valise",
+      "pt": "minha mala"
+    },
+    {
+      "word": "à pied",
+      "pt": "a pé"
+    },
+    {
+      "word": "un séjour",
+      "pt": "uma estadia"
+    },
+    {
+      "word": "l'église",
+      "pt": "a igreja"
+    }
+  ],
+  "question": {
+    "text": "Quanto tempo durou a viagem?",
+    "options": ["Uma semana", "Duas noites e três dias", "Um dia só"],
+    "answer": "Duas noites e três dias",
+    "why": "“Un petit séjour, deux nuits, trois jours.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Samedi matin, six heures et demie,",
+      "pt": "Sábado de manhã, seis e meia,",
+      "times": [
+        [10.96, 11.48],
+        [11.62, 12.16],
+        [13.42, 13.66],
+        [13.7, 14.08],
+        [14.12, 14.2],
+        [14.24, 14.7]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "j'ai pris ma valise, je suis partie.",
+      "pt": "peguei minha mala, parti.",
+      "times": [
+        [15.84, 16],
+        [16.06, 16.22],
+        [16.3, 16.48],
+        [16.54, 17.48],
+        [18.36, 18.5],
+        [18.6, 18.82],
+        [18.9, 19.64]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Je suis allée à la gare à pied,",
+      "pt": "Fui para a estação a pé,",
+      "times": [
+        [20.84, 20.94],
+        [21.14, 21.5],
+        [21.56, 22.1],
+        [23.1, 23.18],
+        [23.24, 23.4],
+        [23.48, 23.96],
+        [24, 24.08],
+        [24.16, 24.58]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "le train est arrivé, je suis montée.",
+      "pt": "o trem chegou, eu subi.",
+      "times": [
+        [25.18, 25.3],
+        [25.38, 25.8],
+        [25.84, 26.12],
+        [26.18, 26.98],
+        [28.26, 28.38],
+        [28.54, 28.72],
+        [28.78, 29.52]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Je suis partie, je suis arrivée,",
+      "pt": "Eu parti, eu cheguei,",
+      "times": [
+        [30.74, 30.86],
+        [31.02, 31.22],
+        [31.38, 31.94],
+        [32.9, 33.04],
+        [33.18, 33.54],
+        [33.58, 34.34]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "je suis tombée et j'ai dansé !",
+      "pt": "eu caí e dancei!",
+      "times": [
+        [35.66, 35.82],
+        [35.94, 36.18],
+        [36.28, 36.92],
+        [38.22, 38.32],
+        [38.4, 38.58],
+        [38.64, 39.38]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Un petit séjour, deux nuits, trois jours,",
+      "pt": "Uma estadia curta, duas noites, três dias,",
+      "times": [
+        [40.34, 40.44],
+        [40.6, 41.06],
+        [41.2, 41.82],
+        [43.08, 43.26],
+        [43.32, 43.54],
+        [43.6, 43.84],
+        [43.92, 44.3]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "et mon cœur est resté là-bas pour toujours.",
+      "pt": "e meu coração ficou lá para sempre.",
+      "times": [
+        [44.94, 45.06],
+        [45.22, 45.42],
+        [45.52, 45.86],
+        [45.88, 45.98],
+        [46.04, 47.02],
+        [47.1, 48.22],
+        [48.32, 48.54],
+        [48.62, 49.24]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "À Lyon, je suis descendue,",
+      "pt": "Em Lyon, eu desci,",
+      "times": [
+        [51.14, 51.22],
+        [51.26, 51.68],
+        [52.64, 52.76],
+        [52.88, 53.18],
+        [53.24, 54.14]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "j'ai marché dans les petites rues.",
+      "pt": "andei pelas ruazinhas.",
+      "times": [
+        [55.96, 56.14],
+        [56.28, 57.18],
+        [57.26, 57.82],
+        [57.88, 58.1],
+        [58.18, 58.62],
+        [58.72, 59.06]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "La pluie est tombée sur ma valise,",
+      "pt": "A chuva caiu na minha mala,",
+      "times": [
+        [60.92, 61.02],
+        [61.14, 61.8],
+        [61.86, 62.04],
+        [62.12, 62.62],
+        [62.74, 62.98],
+        [63.06, 63.32],
+        [63.38, 64.3]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "j'ai bu un café près de l'église.",
+      "pt": "tomei um café perto da igreja.",
+      "times": [
+        [65.16, 65.34],
+        [65.4, 65.54],
+        [65.62, 65.78],
+        [65.84, 66.44],
+        [67.6, 67.96],
+        [68.02, 68.12],
+        [68.18, 69.24]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Je suis partie, je suis arrivée,",
+      "pt": "Eu parti, eu cheguei,",
+      "times": [
+        [70.12, 70.28],
+        [70.4, 70.68],
+        [70.76, 71.24],
+        [72.28, 72.42],
+        [72.54, 72.9],
+        [73, 73.76]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "je suis tombée et j'ai dansé !",
+      "pt": "eu caí e dancei!",
+      "times": [
+        [75.02, 75.16],
+        [75.3, 75.54],
+        [75.64, 76.24],
+        [77.64, 77.66],
+        [77.74, 77.92],
+        [77.98, 78.7]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Un petit séjour, deux nuits, trois jours,",
+      "pt": "Uma estadia curta, duas noites, três dias,",
+      "times": [
+        [79.7, 79.86],
+        [79.96, 80.4],
+        [80.56, 81.12],
+        [82.4, 82.6],
+        [82.66, 82.86],
+        [82.92, 83.16],
+        [83.24, 83.62]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "et mon cœur est resté là-bas pour toujours.",
+      "pt": "e meu coração ficou lá para sempre.",
+      "times": [
+        [84.26, 84.4],
+        [84.46, 84.74],
+        [84.84, 85.18],
+        [85.22, 85.3],
+        [85.36, 86.32],
+        [86.44, 87.52],
+        [87.62, 87.8],
+        [87.9, 88.52]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Tu es venu, nous sommes sortis,",
+      "pt": "Você veio, nós saímos,",
+      "times": [
+        [89.76, 90.04],
+        [90.16, 90.3],
+        [90.38, 90.86],
+        [92.2, 92.36],
+        [92.5, 92.72],
+        [92.82, 93.42]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "nous avons chanté jusqu'à minuit.",
+      "pt": "nós cantamos até meia-noite.",
+      "times": [
+        [94.62, 94.78],
+        [94.86, 95.1],
+        [95.18, 95.86],
+        [97.06, 97.62],
+        [97.68, 98.26]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Lundi matin, un dernier merci,",
+      "pt": "Segunda de manhã, um último obrigada,",
+      "times": [
+        [99.52, 99.98],
+        [100.08, 100.72],
+        [101.74, 101.94],
+        [101.94, 102.36],
+        [102.42, 103.14]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "le train est parti, et moi aussi.",
+      "pt": "o trem partiu, e eu também.",
+      "times": [
+        [104.06, 104.2],
+        [104.28, 104.6],
+        [104.64, 104.78],
+        [104.86, 105.28],
+        [106.82, 106.96],
+        [107.08, 107.34],
+        [107.4, 108]
+      ]
+    },
+    {
+      "id": "o1",
+      "section": "outro",
+      "text": "Je suis partie, je suis rentrée,",
+      "pt": "Eu parti, eu voltei para casa,",
+      "times": [
+        [109.22, 109.36],
+        [109.48, 109.74],
+        [109.82, 110.34],
+        [111.64, 111.78],
+        [111.92, 112.1],
+        [112.16, 112.86]
+      ]
+    },
+    {
+      "id": "o2",
+      "section": "outro",
+      "text": "et mon cœur, mon cœur est resté.",
+      "pt": "e meu coração, meu coração ficou.",
+      "times": [
+        [114.46, 114.54],
+        [114.6, 114.88],
+        [114.96, 115.6],
+        [115.92, 116.1],
+        [116.24, 116.82],
+        [116.84, 116.96],
+        [117.02, 117.74]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v3",
+      "answer": "allée",
+      "options": ["allée", "arrivée", "montée"],
+      "why": "Allée leva -e porque quem fala é uma mulher."
+    },
+    {
+      "lineId": "c2",
+      "answer": "dansé",
+      "options": ["chanté", "mangé", "dansé"],
+      "why": "Danser usa avoir: j'ai dansé."
+    },
+    {
+      "lineId": "v5",
+      "answer": "descendue",
+      "options": ["partie", "descendue", "venue"],
+      "why": "Je suis descendue: eu desci do trem."
+    },
+    {
+      "lineId": "b1",
+      "answer": "sortis",
+      "options": ["sortis", "partis", "venus"],
+      "why": "Sortis leva -s porque são duas pessoas: nous."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

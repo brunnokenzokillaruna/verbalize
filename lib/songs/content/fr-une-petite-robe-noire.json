@@ -1,0 +1,385 @@
+{
+  "id": "fr-une-petite-robe-noire",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-055",
+  "title": "Une petite robe noire",
+  "titlePt": "Um vestidinho preto",
+  "goal": "Você vai reconhecer roupas, cores e ce, cet, cette, ces dentro de uma loja.",
+  "audioSrc": "/audio/songs/fr-tema-14.mp3",
+  "duration": 120.81,
+  "image": {
+    "src": "/images/lessons/musica-tema-14.webp",
+    "alt": "Camille escolhe um vestido preto numa loja com globo de discoteca"
+  },
+  "keywords": [
+    {
+      "word": "une robe",
+      "pt": "um vestido"
+    },
+    {
+      "word": "un pull",
+      "pt": "um suéter"
+    },
+    {
+      "word": "des chaussures",
+      "pt": "sapatos"
+    },
+    {
+      "word": "quelle taille ?",
+      "pt": "qual tamanho?"
+    },
+    {
+      "word": "la cabine",
+      "pt": "o provador"
+    }
+  ],
+  "question": {
+    "text": "O que ela procura na loja?",
+    "options": ["Um casaco azul", "Um chapéu verde", "Um vestido preto"],
+    "answer": "Um vestido preto",
+    "why": "“Je cherche une petite robe noire”: um vestidinho preto."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Bonjour, je cherche une robe,",
+      "pt": "Bom dia, estou procurando um vestido,",
+      "times": [
+        [15.16, 15.86],
+        [16.8, 16.94],
+        [17.02, 17.3],
+        [17.34, 17.48],
+        [17.54, 18.36]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "une petite robe noire.",
+      "pt": "um vestidinho preto.",
+      "times": [
+        [19.26, 19.78],
+        [19.9, 20.4],
+        [20.62, 20.96],
+        [21.02, 21.54]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Quelle taille ? Petite ou grande ?",
+      "pt": "Qual tamanho? Pequeno ou grande?",
+      "times": [
+        [22.5, 22.86],
+        [22.98, 23.44],
+        [24.4, 24.86],
+        [24.88, 24.96],
+        [25.02, 25.86]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "La cabine est près du miroir.",
+      "pt": "O provador fica perto do espelho.",
+      "times": [
+        [26.3, 26.38],
+        [26.5, 27.26],
+        [27.28, 27.44],
+        [27.6, 27.9],
+        [27.96, 28.1],
+        [28.18, 29.12]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Cette robe noire, ce pull blanc,",
+      "pt": "Este vestido preto, este suéter branco,",
+      "times": [
+        [30.06, 30.26],
+        [30.34, 30.64],
+        [30.72, 31.22],
+        [31.94, 32.08],
+        [32.2, 32.36],
+        [32.42, 32.76]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "ces chaussures rouges, ce beau manteau !",
+      "pt": "estes sapatos vermelhos, este belo casaco!",
+      "times": [
+        [33.82, 33.98],
+        [34.04, 34.5],
+        [34.56, 35.12],
+        [35.48, 35.66],
+        [35.72, 35.88],
+        [35.96, 36.58]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Cette petite robe noire,",
+      "pt": "Este vestidinho preto",
+      "times": [
+        [37.14, 37.36],
+        [37.42, 37.8],
+        [37.86, 38.18],
+        [38.24, 38.56]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "c'est un très beau cadeau !",
+      "pt": "é um presente muito bonito!",
+      "times": [
+        [39.98, 40.24],
+        [40.34, 40.54],
+        [40.62, 41.04],
+        [41.18, 41.52],
+        [41.64, 42.32]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Un pantalon bleu, une jupe bleue,",
+      "pt": "Uma calça azul, uma saia azul,",
+      "times": [
+        [44.74, 44.88],
+        [44.96, 45.58],
+        [45.64, 45.88],
+        [46.68, 47],
+        [47.08, 47.44],
+        [47.52, 47.76]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "un bon manteau, un joli chapeau.",
+      "pt": "um bom casaco, um chapéu bonito.",
+      "times": [
+        [48.58, 48.88],
+        [48.96, 49.16],
+        [49.22, 49.88],
+        [49.98, 50.5],
+        [50.64, 50.98],
+        [51.04, 51.54]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Cet anorak vert, cette veste verte,",
+      "pt": "Este anoraque verde, esta jaqueta verde,",
+      "times": [
+        [52.26, 52.5],
+        [52.62, 53.16],
+        [53.22, 53.66],
+        [54.14, 54.54],
+        [54.6, 55],
+        [55.08, 55.74]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "ces chaussettes jaunes, c'est rigolo !",
+      "pt": "estas meias amarelas, é engraçado!",
+      "times": [
+        [56, 56.14],
+        [56.22, 56.84],
+        [56.96, 57.6],
+        [58.14, 58.34],
+        [58.4, 59.1]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Cette robe noire, ce pull blanc,",
+      "pt": "Este vestido preto, este suéter branco,",
+      "times": [
+        [60.26, 60.44],
+        [60.52, 60.84],
+        [60.92, 61.44],
+        [62.14, 62.28],
+        [62.4, 62.56],
+        [62.62, 62.86]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "ces chaussures rouges, ce beau manteau !",
+      "pt": "estes sapatos vermelhos, este belo casaco!",
+      "times": [
+        [64.02, 64.16],
+        [64.24, 64.66],
+        [64.76, 65.22],
+        [65.68, 65.86],
+        [65.92, 66.1],
+        [66.16, 66.64]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Cette petite robe noire,",
+      "pt": "Este vestidinho preto",
+      "times": [
+        [67.32, 67.54],
+        [67.6, 67.98],
+        [68.06, 68.36],
+        [68.42, 69.82]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "c'est un très beau cadeau !",
+      "pt": "é um presente muito bonito!",
+      "times": [
+        [70.16, 70.42],
+        [70.52, 70.74],
+        [70.82, 71.12],
+        [71.36, 71.76],
+        [71.82, 72.52]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Ce, cet, cette, ces,",
+      "pt": "Este, este, esta, estes,",
+      "times": [
+        [76.06, 76.26],
+        [76.52, 76.82],
+        [77, 77.28],
+        [77.7, 77.94]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "on essaie, on essaie !",
+      "pt": "a gente experimenta, a gente experimenta!",
+      "times": [
+        [79.18, 79.3],
+        [79.38, 80],
+        [81.06, 81.22],
+        [81.26, 82.14]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Ce, cet, cette, ces,",
+      "pt": "Este, este, esta, estes,",
+      "times": [
+        [83.58, 83.92],
+        [84.04, 84.32],
+        [84.52, 84.8],
+        [85.2, 85.44]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "c'est parfait, c'est parfait !",
+      "pt": "está perfeito, está perfeito!",
+      "times": [
+        [86.62, 86.78],
+        [86.86, 87.32],
+        [88.5, 88.68],
+        [88.74, 89.44]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Cette robe noire, ce pull blanc,",
+      "pt": "Este vestido preto, este suéter branco,",
+      "times": [
+        [90.38, 90.58],
+        [90.64, 90.94],
+        [91.02, 91.54],
+        [92.26, 92.38],
+        [92.52, 92.66],
+        [92.72, 92.96]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "ces chaussures rouges, ce beau manteau !",
+      "pt": "estes sapatos vermelhos, este belo casaco!",
+      "times": [
+        [94.12, 94.26],
+        [94.34, 94.78],
+        [94.84, 95.32],
+        [95.78, 95.98],
+        [96.04, 96.16],
+        [96.26, 96.74]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Cette petite robe noire,",
+      "pt": "Este vestidinho preto",
+      "times": [
+        [97.42, 97.62],
+        [97.7, 98.08],
+        [98.14, 98.44],
+        [98.5, 98.84]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "c'est un très beau cadeau !",
+      "pt": "é um presente muito bonito!",
+      "times": [
+        [100.26, 100.5],
+        [100.6, 100.82],
+        [100.9, 101.36],
+        [101.44, 101.72],
+        [101.92, 102.58]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v4",
+      "answer": "miroir",
+      "options": ["manteau", "magasin", "miroir"],
+      "why": "Le miroir é o espelho."
+    },
+    {
+      "lineId": "c2",
+      "answer": "rouges",
+      "options": ["jaunes", "rouges", "vertes"],
+      "why": "Rouges é vermelhos: ces chaussures rouges."
+    },
+    {
+      "lineId": "v5",
+      "answer": "jupe",
+      "options": ["jupe", "robe", "veste"],
+      "why": "Une jupe é uma saia."
+    },
+    {
+      "lineId": "v7",
+      "answer": "Cet",
+      "options": ["Cette", "Ces", "Cet"],
+      "why": "Antes de vogal, ce vira cet: cet anorak."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

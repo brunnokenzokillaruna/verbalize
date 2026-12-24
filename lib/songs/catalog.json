@@ -1,0 +1,266 @@
+[
+  {
+    "id": "fr-salut-cest-moi",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-001",
+    "title": "Salut, c'est moi !",
+    "goal": "Você vai reconhecer cumprimentos e formas de être numa música sobre a chegada ao aeroporto.",
+    "duration": 88.75
+  },
+  {
+    "id": "fr-lucas",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-007",
+    "title": "L, U, C, A, S",
+    "goal": "Você vai reconhecer nacionalidades, idades e os números de 0 a 20 numa música em que Lucas se apresenta.",
+    "duration": 90.775
+  },
+  {
+    "id": "fr-je-vais-a-paris",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-013",
+    "title": "Je vais à Paris",
+    "goal": "Você vai reconhecer o verbo aller e os lugares do caminho entre o aeroporto e o centro.",
+    "duration": 117.02
+  },
+  {
+    "id": "fr-chambre-vingt-deux",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-019",
+    "title": "Chambre vingt-deux",
+    "goal": "Você vai reconhecer il y a, il n'y a pas de e os números na chegada a um hotel.",
+    "duration": 114.99
+  },
+  {
+    "id": "fr-voici-mes-voisins",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-001",
+    "title": "Voici mes voisins",
+    "goal": "Você vai reconhecer como apresentar pessoas com c'est e ce sont, e os números de 70 a 100.",
+    "duration": 93.257
+  },
+  {
+    "id": "fr-j-ai-faim",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-007",
+    "title": "J'ai faim, j'ai froid",
+    "goal": "Você vai reconhecer fome, sede, frio e sono com o verbo avoir.",
+    "duration": 108.46
+  },
+  {
+    "id": "fr-le-chat-est-sous-le-lit",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-025",
+    "title": "Le chat est sous le lit",
+    "goal": "Você vai reconhecer os cômodos, os móveis e as preposições de lugar procurando um gato pela casa.",
+    "duration": 128.07
+  },
+  {
+    "id": "fr-ma-famille",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-031",
+    "title": "Ma famille",
+    "goal": "Você vai reconhecer a família e os possessivos olhando uma foto antiga.",
+    "duration": 142.86
+  },
+  {
+    "id": "fr-sept-heures-et-quart",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-037",
+    "title": "Sept heures et quart",
+    "goal": "Você vai reconhecer as horas e os verbos da rotina, como se lever e se coucher.",
+    "duration": 90.044
+  },
+  {
+    "id": "fr-un-cafe",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-043",
+    "title": "Un café, s'il vous plaît",
+    "goal": "Você vai reconhecer como pedir no café com je voudrais e com du, de la e des.",
+    "duration": 126.45
+  },
+  {
+    "id": "fr-chez-moi-chez-toi",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-019",
+    "title": "Chez moi, chez toi",
+    "goal": "Você vai reconhecer chez e os pronomes moi, toi, lui, elle numa visita à casa de um amigo.",
+    "duration": 147.64
+  },
+  {
+    "id": "fr-un-kilo-de-soleil",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-049",
+    "title": "Un kilo de soleil",
+    "goal": "Você vai reconhecer frutas, legumes e quantidades numa feira, com o verbo vouloir.",
+    "duration": 89.26
+  },
+  {
+    "id": "fr-une-petite-robe-noire",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-055",
+    "title": "Une petite robe noire",
+    "goal": "Você vai reconhecer roupas, cores e ce, cet, cette, ces dentro de uma loja.",
+    "duration": 120.81
+  },
+  {
+    "id": "fr-qui-est-ce-sur-la-photo",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-025",
+    "title": "Qui est-ce sur la photo ?",
+    "goal": "Você vai reconhecer como descrever pessoas e femininos irregulares, como beau e belle.",
+    "duration": 91.533
+  },
+  {
+    "id": "fr-c-est-trop-cher",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-031",
+    "title": "C'est trop cher !",
+    "goal": "Você vai reconhecer como falar de preços e exagerar com trop, beaucoup e assez.",
+    "duration": 104.46
+  },
+  {
+    "id": "fr-du-lundi-au-dimanche",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-061",
+    "title": "Du lundi au dimanche",
+    "goal": "Você vai reconhecer os dias, os meses e hier, aujourd'hui, demain enquanto duas pessoas marcam um encontro.",
+    "duration": 123.66
+  },
+  {
+    "id": "fr-quel-temps-fait-il",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-067",
+    "title": "Quel temps fait-il ?",
+    "goal": "Você vai reconhecer o clima, as estações e perguntas com est-ce que.",
+    "duration": 141.97
+  },
+  {
+    "id": "fr-tournez-a-gauche",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-073",
+    "title": "Tournez à gauche",
+    "goal": "Você vai reconhecer como pedir e dar direções na cidade com o imperativo.",
+    "duration": 94.85
+  },
+  {
+    "id": "fr-d-ou-viens-tu",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-079",
+    "title": "D'où viens-tu ?",
+    "goal": "Você vai reconhecer profissões, o verbo venir e perguntas com où, quand e comment.",
+    "duration": 120.03
+  },
+  {
+    "id": "fr-j-aime-nager",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-085",
+    "title": "J'aime nager",
+    "goal": "Você vai reconhecer gostos, esportes e o verbo pouvoir.",
+    "duration": 109.24
+  },
+  {
+    "id": "fr-on-y-va",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-091",
+    "title": "On y va ?",
+    "goal": "Você vai reconhecer planos com aller + infinitivo e os verbos sortir, partir e dormir.",
+    "duration": 126.04
+  },
+  {
+    "id": "fr-allo-c-est-moi",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-097",
+    "title": "Allô ? C'est moi",
+    "goal": "Você vai reconhecer uma ligação com venir de e être en train de.",
+    "duration": 74.501
+  },
+  {
+    "id": "fr-aie-aie-aie",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-103",
+    "title": "Aïe, aïe, aïe",
+    "goal": "Você vai reconhecer as partes do corpo e avoir mal à numa consulta bem dançante.",
+    "duration": 119.98
+  },
+  {
+    "id": "fr-la-lecon-du-lundi",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-037",
+    "title": "La leçon du lundi",
+    "goal": "Você vai reconhecer lire, écrire e devoir numa aula de francês.",
+    "duration": 92.499
+  },
+  {
+    "id": "fr-pourquoi-paris",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-043",
+    "title": "Pourquoi Paris ?",
+    "goal": "Você vai reconhecer pourquoi, parce que e pour + infinitivo num passeio à noite por Paris.",
+    "duration": 174.05
+  },
+  {
+    "id": "fr-une-table-pour-deux",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-109",
+    "title": "Une table pour deux",
+    "goal": "Você vai reconhecer como pedir, elogiar e reclamar num restaurante.",
+    "duration": 163.47
+  },
+  {
+    "id": "fr-ma-nouvelle-vie",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-115",
+    "title": "Ma nouvelle vie",
+    "goal": "Você vai rever o A1 inteiro com Lucas: apresentação, rotina, países e planos.",
+    "duration": 132.46
+  },
+  {
+    "id": "fr-samedi-dimanche",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-121",
+    "title": "Samedi, dimanche",
+    "goal": "Você vai reconhecer o passado com avoir contando um fim de semana.",
+    "duration": 128.07
+  },
+  {
+    "id": "fr-je-suis-partie",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-127",
+    "title": "Je suis partie",
+    "goal": "Você vai reconhecer o passado com être numa viagem de trem para Lyon.",
+    "duration": 130.97
+  },
+  {
+    "id": "fr-as-tu-vu-mon-sac",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v6-049",
+    "title": "As-tu vu mon sac ?",
+    "goal": "Você vai reconhecer como descrever um objeto perdido e dizer de quem ele é.",
+    "duration": 152.71
+  },
+  {
+    "id": "fr-la-valise-de-grand-mere",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v6-055",
+    "title": "La valise de grand-mère",
+    "goal": "Você vai reconhecer o passado com être e avant de na história de uma avó.",
+    "duration": 181.57
+  },
+  {
+    "id": "fr-tu-ne-vas-pas-me-croire",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-133",
+    "title": "Tu ne vas pas me croire",
+    "goal": "Você vai reconhecer como contar um dia cheio de imprevistos com d'abord, ensuite e finalement.",
+    "duration": 183.35
+  },
+  {
+    "id": "fr-quand-j-etais-petit",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-139",
+    "title": "Quand j'étais petit",
+    "goal": "Você vai reconhecer o imparfait nas lembranças de infância e o contraste entre avant e maintenant.",
+    "duration": 208.11
+  }
+]

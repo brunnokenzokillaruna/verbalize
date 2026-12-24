@@ -42,7 +42,7 @@ export function SingStage({ song, player, onDetail, onNext }: MusicStageProps) {
           const active = player.isPlaying && player.time >= lineStart(line);
           return (
             <li key={line.id}>
-              <p className="text-text-primary text-[20px] leading-snug font-semibold">
+              <p className="text-text-primary short:text-[18px] text-[20px] leading-snug font-semibold">
                 <LyricLine
                   line={line}
                   language={song.language}
@@ -50,7 +50,7 @@ export function SingStage({ song, player, onDetail, onNext }: MusicStageProps) {
                   hidden={isHidden}
                 />
               </p>
-              <p className="text-text-secondary mt-0.5 text-[15px]">{line.pt}</p>
+              <p className="text-text-secondary short:hidden mt-0.5 text-[15px]">{line.pt}</p>
             </li>
           );
         })}

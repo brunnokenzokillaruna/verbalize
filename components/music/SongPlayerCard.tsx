@@ -5,7 +5,7 @@ import Image from 'next/image';
 import type { ReactNode } from 'react';
 import { FOCUS_RING } from '@/components/lesson/scripted/ui';
 import type { SongPlayer } from '@/hooks/useSongPlayer';
-import { formatSongTime } from '@/lib/songs';
+import { formatSongTime } from '@/lib/songs/catalog';
 import type { SongLesson } from '@/lib/songs/schema';
 import { MUSIC_COVER } from './theme';
 
@@ -28,7 +28,7 @@ export function SongPlayerCard({
   return (
     <section
       className={`text-branco flex flex-col overflow-hidden rounded-3xl ${
-        compact || !song.image ? '' : 'min-h-0 flex-1'
+        compact || !song.image ? 'shrink-0' : 'min-h-0 flex-1'
       }`}
       style={{ backgroundColor: MUSIC_COVER }}
       aria-label={`Música: ${song.title}`}
@@ -63,7 +63,10 @@ export function SongPlayerCard({
           )}
         </button>
         <div className="min-w-0 flex-1">
-          <p lang={song.language} className="font-display truncate text-[20px] font-bold">
+          <p
+            lang={song.language}
+            className={`font-display truncate text-[20px] font-bold ${compact ? 'short:hidden' : ''}`}
+          >
             {song.title}
           </p>
           <div className="bg-branco/25 mt-2 h-1.5 overflow-hidden rounded-full" aria-hidden>

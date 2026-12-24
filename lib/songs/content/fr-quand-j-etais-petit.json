@@ -1,0 +1,476 @@
+{
+  "id": "fr-quand-j-etais-petit",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-139",
+  "title": "Quand j'étais petit",
+  "titlePt": "Quando eu era pequeno",
+  "goal": "Você vai reconhecer o imparfait nas lembranças de infância e o contraste entre avant e maintenant.",
+  "audioSrc": "/audio/songs/fr-tema-34.mp3",
+  "duration": 208.11,
+  "image": {
+    "src": "/images/lessons/musica-tema-34.webp",
+    "alt": "Lucas ouve música na janela e lembra de quando era menino"
+  },
+  "keywords": [
+    {
+      "word": "quand j'étais petit",
+      "pt": "quando eu era pequeno"
+    },
+    {
+      "word": "chaque été",
+      "pt": "todo verão"
+    },
+    {
+      "word": "dehors",
+      "pt": "lá fora"
+    },
+    {
+      "word": "la récré",
+      "pt": "o recreio"
+    },
+    {
+      "word": "nos jouets",
+      "pt": "nossos brinquedos"
+    }
+  ],
+  "question": {
+    "text": "Aonde ele ia todo verão?",
+    "options": ["À casa da tia", "À casa da avó", "À praia no Canadá"],
+    "answer": "À casa da tia",
+    "why": "“Nous allions chez ma tante, à côté.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Quand j'étais petit, chaque été,",
+      "pt": "Quando eu era pequeno, todo verão,",
+      "times": [
+        [11.16, 11.46],
+        [11.52, 12.08],
+        [12.26, 12.84],
+        [14.24, 14.58],
+        [14.7, 15.14]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "nous allions chez ma tante, à côté.",
+      "pt": "nós íamos à casa da minha tia, aqui perto.",
+      "times": [
+        [16.76, 16.94],
+        [17, 17.36],
+        [17.42, 17.64],
+        [17.68, 17.84],
+        [17.98, 19.06],
+        [19.92, 20.02],
+        [20.12, 20.68]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Il faisait chaud, on jouait dehors,",
+      "pt": "Fazia calor, a gente brincava lá fora,",
+      "times": [
+        [22.36, 22.52],
+        [22.64, 23.06],
+        [23.16, 23.52],
+        [23.9, 23.98],
+        [24.04, 24.38],
+        [24.42, 24.92]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "on courait, on riait très fort.",
+      "pt": "a gente corria, a gente ria bem alto.",
+      "times": [
+        [25.46, 25.64],
+        [25.76, 26.34],
+        [26.7, 26.78],
+        [26.84, 27.1],
+        [27.16, 27.4],
+        [27.54, 27.9]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Avant, je jouais, maintenant, je travaille,",
+      "pt": "Antes eu brincava, agora eu trabalho,",
+      "times": [
+        [29.7, 30.72],
+        [32, 32.22],
+        [32.56, 33.38],
+        [33.74, 34.74],
+        [34.74, 35.06],
+        [35.28, 36.34]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "avant, j'avais un vieux chapeau de paille.",
+      "pt": "antes eu tinha um velho chapéu de palha.",
+      "times": [
+        [37.48, 37.5],
+        [37.5, 38.22],
+        [38.28, 38.48],
+        [38.54, 38.84],
+        [38.9, 39.5],
+        [39.54, 39.7],
+        [39.84, 40.54]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Avant, tu étais loin, maintenant, tu es là,",
+      "pt": "Antes você estava longe, agora você está aqui,",
+      "times": [
+        [40.78, 41.7],
+        [43.06, 43.28],
+        [43.4, 43.9],
+        [44.02, 44.48],
+        [44.84, 45.84],
+        [45.84, 46.08],
+        [46.46, 46.72],
+        [46.88, 47.26]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "et l'enfant que j'étais chante avec moi.",
+      "pt": "e a criança que eu era canta comigo.",
+      "times": [
+        [47.62, 47.78],
+        [47.82, 48.42],
+        [48.66, 48.82],
+        [48.92, 49.52],
+        [49.64, 50.42],
+        [50.48, 50.9],
+        [50.96, 51.32]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "À l'école, il y avait la récré,",
+      "pt": "Na escola tinha o recreio,",
+      "times": [
+        [59.84, 60.02],
+        [60.06, 60.84],
+        [61.2, 61.3],
+        [61.36, 61.4],
+        [61.4, 61.66],
+        [61.72, 61.82],
+        [61.86, 62.36]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "la maîtresse avait un sifflet doré.",
+      "pt": "a professora tinha um apito dourado.",
+      "times": [
+        [62.86, 62.98],
+        [63.1, 63.78],
+        [63.84, 64.06],
+        [64.1, 64.2],
+        [64.22, 64.58],
+        [64.62, 65.14]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "D'habitude, on échangeait nos jouets,",
+      "pt": "Normalmente, a gente trocava os brinquedos,",
+      "times": [
+        [65.62, 66.48],
+        [66.74, 66.88],
+        [66.94, 67.36],
+        [67.4, 67.58],
+        [67.62, 68]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "un robot, une bille, un secret.",
+      "pt": "um robô, uma bolinha de gude, um segredo.",
+      "times": [
+        [68.46, 68.62],
+        [68.68, 69.26],
+        [69.54, 69.76],
+        [69.82, 70],
+        [70.06, 70.14],
+        [70.22, 70.84]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Avant, je jouais, maintenant, je travaille,",
+      "pt": "Antes eu brincava, agora eu trabalho,",
+      "times": [
+        [71.22, 71.98],
+        [73.58, 73.74],
+        [74.18, 75],
+        [75.36, 76.36],
+        [76.36, 76.44],
+        [76.9, 77.94]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "avant, j'avais un vieux chapeau de paille.",
+      "pt": "antes eu tinha um velho chapéu de palha.",
+      "times": [
+        [79.22, 79.46],
+        [79.52, 79.84],
+        [79.92, 80.12],
+        [80.18, 80.44],
+        [80.52, 81.12],
+        [81.16, 81.26],
+        [81.48, 82.1]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Avant, tu étais loin, maintenant, tu es là,",
+      "pt": "Antes você estava longe, agora você está aqui,",
+      "times": [
+        [82.36, 83.32],
+        [84.7, 84.92],
+        [85.04, 85.54],
+        [85.72, 86.1],
+        [86.5, 87.5],
+        [87.5, 87.7],
+        [88.06, 88.18],
+        [88.5, 88.88]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "et l'enfant que j'étais chante avec moi.",
+      "pt": "e a criança que eu era canta comigo.",
+      "times": [
+        [89.24, 89.4],
+        [89.44, 90.04],
+        [90.3, 90.48],
+        [90.58, 91.14],
+        [91.26, 92.04],
+        [92.08, 92.52],
+        [92.58, 92.86]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "C'était simple, c'était grand,",
+      "pt": "Era simples, era grande,",
+      "times": [
+        [93.36, 93.8],
+        [93.96, 95.16],
+        [96.12, 96.6],
+        [96.7, 97.2]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "c'était long, un jour d'enfant.",
+      "pt": "era longo, um dia de criança.",
+      "times": [
+        [98.88, 99.38],
+        [99.5, 99.86],
+        [101, 101.02],
+        [101.02, 101.62],
+        [101.7, 102.76]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "La mer au Brésil, la neige ici,",
+      "pt": "O mar no Brasil, a neve aqui,",
+      "times": [
+        [104.16, 104.4],
+        [104.46, 104.78],
+        [104.88, 105.08],
+        [105.14, 105.84],
+        [106.94, 107.14],
+        [107.24, 107.66],
+        [107.76, 108.22]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "nos souvenirs sont devenus amis.",
+      "pt": "nossas lembranças ficaram amigas.",
+      "times": [
+        [109.7, 109.92],
+        [110.02, 111.32],
+        [111.46, 112],
+        [112.12, 113.06],
+        [113.14, 113.68]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Avant, je jouais, maintenant, je travaille,",
+      "pt": "Antes eu brincava, agora eu trabalho,",
+      "times": [
+        [126.78, 127.92],
+        [129.12, 129.42],
+        [129.68, 130.5],
+        [130.86, 131.86],
+        [131.86, 131.98],
+        [132.42, 133.46]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "avant, j'avais un vieux chapeau de paille.",
+      "pt": "antes eu tinha um velho chapéu de palha.",
+      "times": [
+        [133.68, 134.44],
+        [134.62, 135.3],
+        [135.4, 135.6],
+        [135.68, 135.94],
+        [136, 136.62],
+        [136.66, 136.82],
+        [136.96, 137.68]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Avant, tu étais loin, maintenant, tu es là,",
+      "pt": "Antes você estava longe, agora você está aqui,",
+      "times": [
+        [137.86, 139.06],
+        [140.2, 140.38],
+        [140.52, 141.06],
+        [141.14, 141.58],
+        [142, 143],
+        [143, 143.1],
+        [143.6, 143.84],
+        [144.06, 144.5]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "et l'enfant que j'étais chante avec moi.",
+      "pt": "e a criança que eu era canta comigo.",
+      "times": [
+        [144.76, 144.9],
+        [144.94, 145.56],
+        [145.76, 146.02],
+        [146.08, 146.64],
+        [146.76, 147.52],
+        [147.56, 148.02],
+        [148.08, 148.4]
+      ]
+    },
+    {
+      "id": "c13",
+      "section": "chorus",
+      "text": "Avant, je jouais, maintenant, je travaille,",
+      "pt": "Antes eu brincava, agora eu trabalho,",
+      "times": [
+        [160.08, 161.12],
+        [162.38, 162.48],
+        [162.96, 163.78],
+        [164.16, 165.16],
+        [165.16, 165.26],
+        [165.7, 166.72]
+      ]
+    },
+    {
+      "id": "c14",
+      "section": "chorus",
+      "text": "avant, j'avais un vieux chapeau de paille.",
+      "pt": "antes eu tinha um velho chapéu de palha.",
+      "times": [
+        [166.98, 167.58],
+        [167.92, 168.64],
+        [168.7, 168.9],
+        [168.98, 169.24],
+        [169.32, 169.9],
+        [169.96, 170.1],
+        [170.26, 170.72]
+      ]
+    },
+    {
+      "id": "c15",
+      "section": "chorus",
+      "text": "Avant, tu étais loin, maintenant, tu es là,",
+      "pt": "Antes você estava longe, agora você está aqui,",
+      "times": [
+        [171.16, 172.08],
+        [173.52, 173.78],
+        [173.9, 174.26],
+        [174.32, 174.8],
+        [175.28, 176.28],
+        [176.28, 176.38],
+        [176.86, 177.16],
+        [177.3, 177.4]
+      ]
+    },
+    {
+      "id": "c16",
+      "section": "chorus",
+      "text": "et l'enfant que j'étais chante avec moi.",
+      "pt": "e a criança que eu era canta comigo.",
+      "times": [
+        [178.04, 178.2],
+        [178.26, 178.94],
+        [179.08, 179.3],
+        [179.38, 179.92],
+        [180.08, 180.82],
+        [180.9, 181.3],
+        [181.36, 181.8]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "tante",
+      "options": ["mère", "tante", "sœur"],
+      "why": "Ma tante é minha tia."
+    },
+    {
+      "lineId": "c2",
+      "answer": "chapeau",
+      "options": ["chapeau", "manteau", "bateau"],
+      "why": "Un chapeau de paille é um chapéu de palha."
+    },
+    {
+      "lineId": "v6",
+      "answer": "sifflet",
+      "options": ["robot", "chapeau", "sifflet"],
+      "why": "Un sifflet é um apito."
+    },
+    {
+      "lineId": "b3",
+      "answer": "neige",
+      "options": ["pluie", "neige", "mer"],
+      "why": "La neige é a neve."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

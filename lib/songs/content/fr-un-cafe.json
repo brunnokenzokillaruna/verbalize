@@ -1,0 +1,355 @@
+{
+  "id": "fr-un-cafe",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-043",
+  "title": "Un café, s'il vous plaît",
+  "titlePt": "Um café, por favor",
+  "goal": "Você vai reconhecer como pedir no café com je voudrais e com du, de la e des.",
+  "audioSrc": "/audio/songs/fr-tema-10.mp3",
+  "duration": 126.45,
+  "image": {
+    "src": "/images/lessons/musica-tema-10.webp",
+    "alt": "Lucas toca violão com Camille na mesa de um café"
+  },
+  "keywords": [
+    {
+      "word": "je voudrais",
+      "pt": "eu gostaria de"
+    },
+    {
+      "word": "du pain",
+      "pt": "pão"
+    },
+    {
+      "word": "du beurre",
+      "pt": "manteiga"
+    },
+    {
+      "word": "un jus d'orange",
+      "pt": "um suco de laranja"
+    },
+    {
+      "word": "l'addition",
+      "pt": "a conta"
+    }
+  ],
+  "question": {
+    "text": "O que ele pede no final?",
+    "options": ["A conta e mais um café", "Um sanduíche", "Um copo de vinho"],
+    "answer": "A conta e mais um café",
+    "why": "“L'addition, s'il vous plaît… et encore un café.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Au café, le matin, je prends une table,",
+      "pt": "No café, de manhã, eu pego uma mesa,",
+      "times": [
+        [7.4, 7.48],
+        [7.58, 8.12],
+        [8.38, 8.5],
+        [8.6, 9.3],
+        [9.58, 9.68],
+        [9.82, 10.34],
+        [10.44, 10.68],
+        [10.84, 11.46]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "bonjour, madame, je voudrais un café.",
+      "pt": "bom dia, senhora, eu gostaria de um café.",
+      "times": [
+        [11.78, 12.44],
+        [12.54, 13.26],
+        [15.26, 15.42],
+        [15.48, 15.96],
+        [18.76, 19.16],
+        [19.4, 20.16]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Du pain, du beurre, de la confiture,",
+      "pt": "Pão, manteiga, geleia,",
+      "times": [
+        [23.6, 23.7],
+        [23.86, 24.26],
+        [24.34, 24.46],
+        [24.58, 25.02],
+        [25.1, 25.24],
+        [25.34, 25.46],
+        [25.58, 27.04]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "et de l'eau, s'il vous plaît.",
+      "pt": "e água, por favor.",
+      "times": [
+        [27.1, 27.22],
+        [27.28, 27.42],
+        [27.5, 27.76],
+        [30.66, 30.94],
+        [30.98, 31.18],
+        [31.36, 31.92]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Je prends du pain, tu prends du thé,",
+      "pt": "Eu tomo pão, você toma chá,",
+      "times": [
+        [34.4, 34.56],
+        [34.62, 35.1],
+        [35.18, 35.34],
+        [35.66, 35.9],
+        [36.38, 36.48],
+        [36.6, 36.88],
+        [36.94, 37.1],
+        [37.36, 37.62]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "nous prenons du lait dans le café.",
+      "pt": "nós colocamos leite no café.",
+      "times": [
+        [38.36, 38.5],
+        [38.56, 39.06],
+        [39.12, 39.32],
+        [39.58, 40.24],
+        [40.34, 40.52],
+        [40.58, 40.74],
+        [40.84, 41.54]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Je voudrais, je voudrais, s'il vous plaît,",
+      "pt": "Eu gostaria, eu gostaria, por favor,",
+      "times": [
+        [42.78, 42.96],
+        [43.02, 43.5],
+        [43.78, 43.94],
+        [44, 44.6],
+        [44.72, 44.94],
+        [44.96, 45.12],
+        [45.2, 45.48]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "un petit matin avec du soleil et du lait.",
+      "pt": "uma manhãzinha com sol e leite.",
+      "times": [
+        [46.3, 46.42],
+        [46.48, 46.88],
+        [46.96, 47.44],
+        [48.38, 48.68],
+        [48.72, 48.86],
+        [48.94, 49.66],
+        [50.48, 50.84],
+        [50.92, 51.06],
+        [51.14, 51.6]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Il prend un jus d'orange,",
+      "pt": "Ele toma um suco de laranja,",
+      "times": [
+        [55.1, 55.24],
+        [55.3, 55.8],
+        [55.9, 56.04],
+        [56.12, 56.5],
+        [56.54, 57.54]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "elles prennent des croissants.",
+      "pt": "elas comem croissants.",
+      "times": [
+        [59, 59.18],
+        [59.24, 59.92],
+        [60, 60.22],
+        [60.32, 61.22]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Vous prenez du chocolat ?",
+      "pt": "Você toma chocolate?",
+      "times": [
+        [62.7, 62.84],
+        [62.9, 63.64],
+        [63.72, 63.9],
+        [64.12, 65]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "Oui, avec plaisir, on a le temps.",
+      "pt": "Sim, com prazer, a gente tem tempo.",
+      "times": [
+        [65.38, 65.68],
+        [66.54, 66.8],
+        [66.86, 67.56],
+        [67.92, 68.12],
+        [68.2, 68.38],
+        [68.44, 68.62],
+        [68.88, 69.34]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Je prends du pain, tu prends du thé,",
+      "pt": "Eu tomo pão, você toma chá,",
+      "times": [
+        [69.84, 69.98],
+        [70.06, 70.54],
+        [70.62, 70.8],
+        [71.1, 71.3],
+        [71.82, 71.94],
+        [72.02, 72.3],
+        [72.36, 72.5],
+        [72.78, 73.02]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "nous prenons du lait dans le café.",
+      "pt": "nós colocamos leite no café.",
+      "times": [
+        [73.78, 73.9],
+        [73.96, 74.48],
+        [74.56, 74.74],
+        [75, 75.24],
+        [75.76, 75.96],
+        [76.02, 76.16],
+        [76.26, 76.96]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Je voudrais, je voudrais, s'il vous plaît,",
+      "pt": "Eu gostaria, eu gostaria, por favor,",
+      "times": [
+        [78.2, 78.36],
+        [78.44, 78.92],
+        [79.18, 79.36],
+        [79.42, 79.9],
+        [80.14, 80.34],
+        [80.38, 80.56],
+        [80.62, 80.88]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "un petit matin avec du soleil et du lait.",
+      "pt": "uma manhãzinha com sol e leite.",
+      "times": [
+        [81.72, 81.84],
+        [81.9, 82.3],
+        [82.38, 82.86],
+        [83.76, 84.08],
+        [84.12, 84.24],
+        [84.36, 85.06],
+        [85.88, 86.24],
+        [86.32, 86.46],
+        [86.56, 87.02]
+      ]
+    },
+    {
+      "id": "o1",
+      "section": "outro",
+      "text": "L'addition, s'il vous plaît,",
+      "pt": "A conta, por favor,",
+      "times": [
+        [102.82, 103.6],
+        [103.78, 103.98],
+        [104.02, 104.18],
+        [104.26, 104.72]
+      ]
+    },
+    {
+      "id": "o2",
+      "section": "outro",
+      "text": "merci, bonne journée !",
+      "pt": "obrigado, tenha um bom dia!",
+      "times": [
+        [106.76, 107.4],
+        [107.7, 107.92],
+        [108, 108.44]
+      ]
+    },
+    {
+      "id": "o3",
+      "section": "outro",
+      "text": "L'addition, s'il vous plaît,",
+      "pt": "A conta, por favor,",
+      "times": [
+        [110.68, 111.38],
+        [111.64, 111.86],
+        [111.88, 112.06],
+        [112.12, 112.54]
+      ]
+    },
+    {
+      "id": "o4",
+      "section": "outro",
+      "text": "et encore un café.",
+      "pt": "e mais um café.",
+      "times": [
+        [113.68, 113.82],
+        [113.88, 114.8],
+        [117.38, 117.54],
+        [117.78, 118.52]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v3",
+      "answer": "confiture",
+      "options": ["viande", "confiture", "farine"],
+      "why": "La confiture é a geleia."
+    },
+    {
+      "lineId": "c2",
+      "answer": "prenons",
+      "options": ["prenons", "prenez", "prends"],
+      "why": "Com nous, o verbo prendre é prenons."
+    },
+    {
+      "lineId": "v6",
+      "answer": "croissants",
+      "options": ["bonbons", "oranges", "croissants"],
+      "why": "Elles prennent des croissants."
+    },
+    {
+      "lineId": "v8",
+      "answer": "plaisir",
+      "options": ["sucre", "plaisir", "lait"],
+      "why": "Avec plaisir é com prazer."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}
