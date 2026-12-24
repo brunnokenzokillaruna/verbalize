@@ -1,0 +1,415 @@
+{
+  "id": "fr-allo-c-est-moi",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-097",
+  "title": "Allô ? C'est moi",
+  "titlePt": "Alô? Sou eu",
+  "goal": "Você vai reconhecer uma ligação com venir de e être en train de.",
+  "audioSrc": "/audio/songs/fr-tema-23.mp3",
+  "duration": 74.501,
+  "image": null,
+  "keywords": [
+    {
+      "word": "je viens d'arriver",
+      "pt": "acabei de chegar"
+    },
+    {
+      "word": "en train de lire",
+      "pt": "lendo agora"
+    },
+    {
+      "word": "la batterie",
+      "pt": "a bateria"
+    },
+    {
+      "word": "ne quitte pas",
+      "pt": "não desligue"
+    },
+    {
+      "word": "rappelle-moi",
+      "pt": "me ligue de volta"
+    }
+  ],
+  "question": {
+    "text": "Por que a ligação fica ruim?",
+    "options": ["Ela está na rua", "O telefone é antigo", "A bateria está acabando"],
+    "answer": "A bateria está acabando",
+    "why": "“La batterie est à deux pour cent”: a bateria está em dois por cento."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Allô ? C'est de la part de qui ?",
+      "pt": "Alô? Quem gostaria?",
+      "times": [
+        [11.48, 11.74],
+        [12.06, 12.16],
+        [12.18, 12.22],
+        [12.26, 12.32],
+        [12.38, 12.66],
+        [12.72, 12.86],
+        [13.02, 13.22]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "C'est Lucas ! Je viens d'arriver.",
+      "pt": "É o Lucas! Acabei de chegar.",
+      "times": [
+        [13.84, 13.96],
+        [13.98, 14.46],
+        [14.62, 14.7],
+        [14.76, 14.9],
+        [14.96, 15.76]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Tu fais quoi ? Je suis en train de lire,",
+      "pt": "O que você está fazendo? Estou lendo,",
+      "times": [
+        [16.38, 16.46],
+        [16.52, 16.64],
+        [16.68, 16.86],
+        [17.18, 17.24],
+        [17.32, 17.48],
+        [17.52, 17.62],
+        [17.66, 17.84],
+        [17.88, 17.92],
+        [18, 18.3]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "je suis en train de me reposer.",
+      "pt": "estou descansando.",
+      "times": [
+        [18.98, 19.04],
+        [19.08, 19.24],
+        [19.26, 19.36],
+        [19.4, 19.58],
+        [19.62, 19.68],
+        [19.76, 20],
+        [20.08, 20.9]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Je viens d'écrire un message,",
+      "pt": "Acabei de escrever uma mensagem,",
+      "times": [
+        [21.94, 22.06],
+        [22.1, 22.26],
+        [22.3, 22.64],
+        [22.7, 22.86],
+        [22.94, 23.88]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "je suis en train de t'appeler.",
+      "pt": "estou te ligando.",
+      "times": [
+        [24.36, 24.48],
+        [24.68, 24.84],
+        [24.86, 24.94],
+        [24.98, 25.14],
+        [25.2, 25.3],
+        [25.46, 26.08]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Tu dis oui, tu dis non, tu dis peut-être,",
+      "pt": "Você diz sim, você diz não, você diz talvez,",
+      "times": [
+        [26.62, 26.7],
+        [26.74, 26.88],
+        [26.92, 27.08],
+        [27.38, 27.48],
+        [27.54, 27.64],
+        [27.7, 27.82],
+        [27.88, 27.98],
+        [28.02, 28.14],
+        [28.18, 28.72]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "après le bip, tu peux parler !",
+      "pt": "depois do bipe, você pode falar!",
+      "times": [
+        [28.9, 29.3],
+        [29.36, 29.48],
+        [29.64, 29.88],
+        [30.1, 30.22],
+        [30.26, 30.52],
+        [30.6, 31.12]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Ne quitte pas, je viens de rentrer,",
+      "pt": "Não desligue, acabei de voltar,",
+      "times": [
+        [31.74, 31.82],
+        [31.88, 32.14],
+        [32.22, 32.4],
+        [32.5, 32.6],
+        [32.64, 32.8],
+        [32.88, 33.06],
+        [33.16, 33.62]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "la batterie est à deux pour cent.",
+      "pt": "a bateria está em dois por cento.",
+      "times": [
+        [34.28, 34.36],
+        [34.4, 34.8],
+        [35.08, 35.22],
+        [35.28, 35.34],
+        [35.4, 35.64],
+        [35.72, 35.9],
+        [36, 36.32]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Qu'est-ce que tu dis ? Je n'entends pas !",
+      "pt": "O que você está dizendo? Não estou ouvindo!",
+      "times": [
+        [36.5, 36.8],
+        [36.84, 36.92],
+        [37, 37.14],
+        [37.32, 37.56],
+        [37.78, 37.86],
+        [37.92, 38.38],
+        [38.44, 38.72]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "Je dis : rappelle-moi dans un moment !",
+      "pt": "Estou dizendo: me ligue daqui a pouco!",
+      "times": [
+        [39.04, 39.14],
+        [39.2, 39.46],
+        [39.52, 40.18],
+        [40.34, 40.5],
+        [40.58, 40.76],
+        [40.84, 41.42]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Je viens d'écrire un message,",
+      "pt": "Acabei de escrever uma mensagem,",
+      "times": [
+        [42.38, 42.5],
+        [42.54, 42.7],
+        [42.72, 43.08],
+        [43.16, 43.3],
+        [43.38, 44.44]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "je suis en train de t'appeler.",
+      "pt": "estou te ligando.",
+      "times": [
+        [44.82, 44.94],
+        [45.12, 45.28],
+        [45.3, 45.38],
+        [45.42, 45.56],
+        [45.62, 45.72],
+        [45.9, 46.54]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Tu dis oui, tu dis non, tu dis peut-être,",
+      "pt": "Você diz sim, você diz não, você diz talvez,",
+      "times": [
+        [47.04, 47.14],
+        [47.18, 47.3],
+        [47.36, 47.5],
+        [47.82, 47.92],
+        [47.96, 48.06],
+        [48.14, 48.26],
+        [48.32, 48.42],
+        [48.46, 48.58],
+        [48.62, 49.16]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "après le bip, tu peux parler !",
+      "pt": "depois do bipe, você pode falar!",
+      "times": [
+        [49.36, 49.72],
+        [49.78, 49.9],
+        [50.08, 50.36],
+        [50.54, 50.64],
+        [50.72, 50.96],
+        [51.04, 51.56]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Je dis, tu dis, il dit,",
+      "pt": "Eu digo, você diz, ele diz,",
+      "times": [
+        [52.3, 52.4],
+        [52.48, 52.62],
+        [52.94, 53.06],
+        [53.14, 53.34],
+        [53.64, 53.72],
+        [53.78, 54.02]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "nous disons, vous dites, ils disent !",
+      "pt": "nós dizemos, vocês dizem, eles dizem!",
+      "times": [
+        [54.54, 54.68],
+        [54.74, 55.26],
+        [55.5, 55.64],
+        [55.7, 55.98],
+        [56.2, 56.4],
+        [56.48, 56.92]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Bip, bip, bip, un message,",
+      "pt": "Bip, bip, bip, uma mensagem,",
+      "times": [
+        [57.12, 57.3],
+        [57.44, 57.72],
+        [57.78, 57.88],
+        [58.3, 58.6],
+        [58.7, 59.48]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "bip, bip, bip, une surprise !",
+      "pt": "bip, bip, bip, uma surpresa!",
+      "times": [
+        [59.68, 59.94],
+        [60, 60.26],
+        [60.32, 60.52],
+        [60.86, 61.08],
+        [61.24, 62.32]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Je viens d'écrire un message,",
+      "pt": "Acabei de escrever uma mensagem,",
+      "times": [
+        [62.84, 62.94],
+        [62.98, 63.14],
+        [63.18, 63.54],
+        [63.6, 63.74],
+        [63.82, 64.74]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "je suis en train de t'appeler.",
+      "pt": "estou te ligando.",
+      "times": [
+        [65.24, 65.38],
+        [65.54, 65.72],
+        [65.74, 65.82],
+        [65.86, 66],
+        [66.06, 66.16],
+        [66.34, 66.98]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Tu dis oui, tu dis non, tu dis peut-être,",
+      "pt": "Você diz sim, você diz não, você diz talvez,",
+      "times": [
+        [67.5, 67.6],
+        [67.64, 67.76],
+        [67.8, 67.94],
+        [68.28, 68.36],
+        [68.4, 68.52],
+        [68.58, 68.7],
+        [68.78, 68.86],
+        [68.9, 69.02],
+        [69.08, 69.62]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "après le bip, tu peux parler !",
+      "pt": "depois do bipe, você pode falar!",
+      "times": [
+        [69.8, 70.18],
+        [70.24, 70.36],
+        [70.52, 70.78],
+        [70.98, 71.06],
+        [71.16, 71.4],
+        [71.48, 72]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "d'arriver",
+      "options": ["d'appeler", "de lire", "d'arriver"],
+      "why": "Je viens d'arriver: acabei de chegar."
+    },
+    {
+      "lineId": "c1",
+      "answer": "message",
+      "options": ["roman", "message", "café"],
+      "why": "Un message é uma mensagem."
+    },
+    {
+      "lineId": "v6",
+      "answer": "deux",
+      "options": ["deux", "dix", "douze"],
+      "why": "Deux pour cent é dois por cento."
+    },
+    {
+      "lineId": "b2",
+      "answer": "dites",
+      "options": ["disons", "disent", "dites"],
+      "why": "Com vous, o verbo dire é dites, sem -ez."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

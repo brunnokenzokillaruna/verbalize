@@ -5,7 +5,7 @@ import Image from 'next/image';
 import type { ReactNode } from 'react';
 import { FOCUS_RING } from '@/components/lesson/scripted/ui';
 import type { SongPlayer } from '@/hooks/useSongPlayer';
-import { formatSongTime } from '@/lib/songs';
+import { formatSongTime } from '@/lib/songs/catalog';
 import type { SongLesson } from '@/lib/songs/schema';
 import { MUSIC_COVER } from './theme';
 

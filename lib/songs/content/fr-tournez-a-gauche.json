@@ -1,0 +1,402 @@
+{
+  "id": "fr-tournez-a-gauche",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-073",
+  "title": "Tournez à gauche",
+  "titlePt": "Vire à esquerda",
+  "goal": "Você vai reconhecer como pedir e dar direções na cidade com o imperativo.",
+  "audioSrc": "/audio/songs/fr-tema-19.mp3",
+  "duration": 94.85,
+  "image": {
+    "src": "/images/lessons/musica-tema-19.webp",
+    "alt": "Camille segura um mapa e uma senhora mostra o caminho"
+  },
+  "keywords": [
+    {
+      "word": "à gauche",
+      "pt": "à esquerda"
+    },
+    {
+      "word": "à droite",
+      "pt": "à direita"
+    },
+    {
+      "word": "tout droit",
+      "pt": "em frente"
+    },
+    {
+      "word": "à côté de",
+      "pt": "ao lado de"
+    },
+    {
+      "word": "la mairie",
+      "pt": "a prefeitura"
+    }
+  ],
+  "question": {
+    "text": "Aonde a pessoa quer chegar?",
+    "options": ["Ao museu", "À farmácia", "À estação"],
+    "answer": "Ao museu",
+    "why": "“Je cherche le musée”: estou procurando o museu."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Pardon, madame, je cherche le musée.",
+      "pt": "Com licença, senhora, estou procurando o museu.",
+      "times": [
+        [8.02, 8.36],
+        [8.4, 8.96],
+        [9.8, 9.9],
+        [9.98, 10.5],
+        [10.62, 10.7],
+        [10.78, 11.3]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "Le musée ? C'est près du café !",
+      "pt": "O museu? Fica perto do café!",
+      "times": [
+        [12.04, 12.14],
+        [12.2, 12.72],
+        [13.42, 13.6],
+        [13.64, 13.86],
+        [13.92, 14.02],
+        [14.06, 14.6]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Traversez la place, prenez la rue,",
+      "pt": "Atravesse a praça, pegue a rua,",
+      "times": [
+        [15.3, 15.82],
+        [15.94, 16.04],
+        [16.12, 16.64],
+        [17.42, 17.82],
+        [17.86, 18],
+        [18.08, 18.4]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "et regardez bien la statue.",
+      "pt": "e olhe bem para a estátua.",
+      "times": [
+        [19.86, 19.98],
+        [20.06, 20.7],
+        [20.76, 21.16],
+        [21.26, 21.44],
+        [21.54, 22.18]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Tournez à gauche, tournez à droite,",
+      "pt": "Vire à esquerda, vire à direita,",
+      "times": [
+        [23.14, 23.52],
+        [23.56, 23.64],
+        [23.72, 24],
+        [24.1, 24.44],
+        [24.5, 24.56],
+        [24.62, 24.94]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "allez tout droit, allez tout droit !",
+      "pt": "siga em frente, siga em frente!",
+      "times": [
+        [25.1, 25.36],
+        [25.4, 25.5],
+        [25.58, 25.72],
+        [25.94, 26.4],
+        [26.46, 26.6],
+        [26.64, 26.86]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "La première rue, la deuxième rue,",
+      "pt": "A primeira rua, a segunda rua,",
+      "times": [
+        [26.92, 27.02],
+        [27.08, 27.46],
+        [27.52, 27.82],
+        [27.9, 28.04],
+        [28.08, 28.4],
+        [28.46, 28.78]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "et la troisième, c'est là-bas !",
+      "pt": "e a terceira, é lá!",
+      "times": [
+        [28.86, 29],
+        [29.08, 29.14],
+        [29.2, 29.96],
+        [30.44, 30.84],
+        [30.92, 31.5]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "En face de la boulangerie,",
+      "pt": "Em frente à padaria,",
+      "times": [
+        [34.94, 35.04],
+        [35.2, 35.52],
+        [35.92, 36.04],
+        [36.12, 36.22],
+        [36.26, 37.04]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "à côté de la pharmacie,",
+      "pt": "ao lado da farmácia,",
+      "times": [
+        [38.74, 38.82],
+        [38.96, 39.38],
+        [39.44, 39.6],
+        [39.66, 39.76],
+        [39.86, 40.92]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "loin de la gare, près de la mairie,",
+      "pt": "longe da estação, perto da prefeitura,",
+      "times": [
+        [41.96, 42.22],
+        [42.28, 42.34],
+        [42.4, 42.52],
+        [42.6, 43.42],
+        [43.6, 43.78],
+        [43.84, 43.98],
+        [44.04, 44.2],
+        [44.28, 44.84]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "encore un tour, et c'est ici !",
+      "pt": "mais uma volta, e é aqui!",
+      "times": [
+        [45.84, 46.18],
+        [46.22, 46.32],
+        [46.4, 46.94],
+        [47.6, 47.7],
+        [47.78, 47.96],
+        [48.06, 48.6]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Tournez à gauche, tournez à droite,",
+      "pt": "Vire à esquerda, vire à direita,",
+      "times": [
+        [49.58, 49.94],
+        [50.02, 50.1],
+        [50.18, 50.46],
+        [50.54, 50.88],
+        [50.96, 51],
+        [51.08, 51.44]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "allez tout droit, allez tout droit !",
+      "pt": "siga em frente, siga em frente!",
+      "times": [
+        [51.54, 51.78],
+        [51.84, 51.94],
+        [52, 52.26],
+        [52.36, 52.82],
+        [52.9, 53.04],
+        [53.08, 53.32]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "La première rue, la deuxième rue,",
+      "pt": "A primeira rua, a segunda rua,",
+      "times": [
+        [53.38, 53.44],
+        [53.52, 53.88],
+        [53.96, 54.24],
+        [54.32, 54.48],
+        [54.52, 54.84],
+        [54.92, 55.22]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "et la troisième, c'est là-bas !",
+      "pt": "e a terceira, é lá!",
+      "times": [
+        [55.28, 55.42],
+        [55.52, 55.58],
+        [55.66, 56.4],
+        [56.88, 57.22],
+        [57.38, 57.94]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Tourne, tourne, tourne à gauche,",
+      "pt": "Vire, vire, vire à esquerda,",
+      "times": [
+        [62.12, 62.14],
+        [62.14, 62.42],
+        [62.6, 62.8],
+        [62.84, 62.88],
+        [62.92, 63.24]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "tourne, tourne, tourne à droite !",
+      "pt": "vire, vire, vire à direita!",
+      "times": [
+        [65.42, 65.7],
+        [65.9, 66.16],
+        [66.36, 66.56],
+        [66.6, 66.62],
+        [66.66, 67.04]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Mais où sommes-nous, mais où sommes-nous ?",
+      "pt": "Mas onde estamos, mas onde estamos?",
+      "times": [
+        [68.46, 68.66],
+        [68.68, 68.8],
+        [68.92, 69.42],
+        [70.36, 70.56],
+        [70.62, 70.72],
+        [70.8, 71.5]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "Devant ta porte, à la case départ !",
+      "pt": "Na frente da sua porta, de volta ao começo!",
+      "times": [
+        [72.24, 72.62],
+        [72.7, 72.78],
+        [72.96, 73.42],
+        [73.56, 73.6],
+        [73.66, 73.76],
+        [73.9, 74.3],
+        [74.38, 75.9]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Tournez à gauche, tournez à droite,",
+      "pt": "Vire à esquerda, vire à direita,",
+      "times": [
+        [76.02, 76.38],
+        [76.44, 76.5],
+        [76.6, 76.88],
+        [76.96, 77.32],
+        [77.38, 77.46],
+        [77.5, 77.82]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "allez tout droit, allez tout droit !",
+      "pt": "siga em frente, siga em frente!",
+      "times": [
+        [77.98, 78.24],
+        [78.28, 78.4],
+        [78.44, 78.6],
+        [78.8, 79.26],
+        [79.32, 79.48],
+        [79.52, 79.74]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "La première rue, la deuxième rue,",
+      "pt": "A primeira rua, a segunda rua,",
+      "times": [
+        [79.8, 79.88],
+        [79.96, 80.32],
+        [80.4, 80.7],
+        [80.76, 80.9],
+        [80.96, 81.28],
+        [81.36, 81.66]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "et la troisième, c'est là-bas !",
+      "pt": "e a terceira, é lá!",
+      "times": [
+        [81.74, 81.8],
+        [81.88, 82.02],
+        [82.06, 82.8],
+        [84.26, 84.48],
+        [85.72, 86.14]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v3",
+      "answer": "rue",
+      "options": ["gare", "rue", "porte"],
+      "why": "Prenez la rue é pegue a rua."
+    },
+    {
+      "lineId": "c1",
+      "answer": "gauche",
+      "options": ["gauche", "côté", "pied"],
+      "why": "À gauche é à esquerda."
+    },
+    {
+      "lineId": "c4",
+      "answer": "troisième",
+      "options": ["première", "deuxième", "troisième"],
+      "why": "La troisième é a terceira."
+    },
+    {
+      "lineId": "v5",
+      "answer": "boulangerie",
+      "options": ["pharmacie", "boulangerie", "mairie"],
+      "why": "La boulangerie é a padaria."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

@@ -54,9 +54,9 @@ export type SongLesson = z.infer<typeof songLessonSchema>;
 export type SongLine = SongLesson['lines'][number];
 export type SongGap = SongLesson['gaps'][number];
 
-/** Splits a line into sung words. French "!" and "?" stay with the word before them. */
+/** Splits a line into sung words. French "!", "?" and "« »" stay with their word. */
 export function songWords(text: string): string[] {
-  return text.match(/\S+(?:\s[!?;:])?/g) ?? [];
+  return text.match(/(?:«\s)?\S+(?:\s[!?;:»]\S*)*/g) ?? [];
 }
 
 /** The word without the punctuation around it, for comparing with an answer. */

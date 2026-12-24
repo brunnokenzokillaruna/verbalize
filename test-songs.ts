@@ -3,14 +3,22 @@
  * the final chorus point at real lines. Run: npx tsx test-songs.ts
  */
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import { getLessonById, getLessonsForLanguage } from './lib/curriculum';
 import { buildPassportThemes } from './lib/curriculum/passportThemes';
-import { getSongForTheme, listSongs } from './lib/songs';
+import { listSongs } from './lib/songs';
+import catalog from './lib/songs/catalog.json';
+import { getSongForTheme } from './lib/songs/catalog';
 import { bareWord, lineEnd, songWords } from './lib/songs/schema';
+import { summarizeSongs } from './lib/songs/summarize';
 
 assert.deepEqual(songWords("Salut, salut, c'est moi !"), ['Salut,', 'salut,', "c'est", 'moi !']);
 assert.equal(bareWord('moi !'), 'moi');
 assert.equal(bareWord('bientôt,'), 'bientôt');
+assert.deepEqual(songWords('dire « tu », et'), ['dire', '« tu »,', 'et']);
+assert.deepEqual(songWords('Je dis : « Merci ».'), ['Je', 'dis :', '« Merci ».']);
+
+assert.deepEqual(catalog, summarizeSongs(listSongs()), 'run scripts/song-catalog.ts');
 
 const ids = new Set<string>();
 for (const song of listSongs()) {
@@ -27,6 +35,10 @@ for (const song of listSongs()) {
     }
   }
   assert.ok(lineEnd(song.lines.at(-1)!) <= song.duration, `${song.id} ends inside the audio`);
+
+  for (const src of [song.audioSrc, song.image?.src]) {
+    assert.ok(!src?.startsWith('/') || existsSync(`public${src}`), `${song.id}: no file ${src}`);
+  }
 
   assert.ok(song.question.options.includes(song.question.answer));
   for (const gap of song.gaps) {

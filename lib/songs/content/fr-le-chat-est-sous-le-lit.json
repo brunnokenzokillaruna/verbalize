@@ -1,0 +1,448 @@
+{
+  "id": "fr-le-chat-est-sous-le-lit",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-025",
+  "title": "Le chat est sous le lit",
+  "titlePt": "O gato está debaixo da cama",
+  "goal": "Você vai reconhecer os cômodos, os móveis e as preposições de lugar procurando um gato pela casa.",
+  "audioSrc": "/audio/songs/fr-tema-07.mp3",
+  "duration": 128.07,
+  "image": {
+    "src": "/images/lessons/musica-tema-07.webp",
+    "alt": "Camille procura o gato, que espia atrás da cortina"
+  },
+  "keywords": [
+    {
+      "word": "sous",
+      "pt": "debaixo de"
+    },
+    {
+      "word": "sur",
+      "pt": "em cima de"
+    },
+    {
+      "word": "derrière",
+      "pt": "atrás de"
+    },
+    {
+      "word": "devant",
+      "pt": "na frente de"
+    },
+    {
+      "word": "les rideaux",
+      "pt": "as cortinas"
+    }
+  ],
+  "question": {
+    "text": "Onde o gato está no fim da segunda parte?",
+    "options": ["Atrás das cortinas", "Dentro da cozinha", "Em cima da cama"],
+    "answer": "Atrás das cortinas",
+    "why": "“Le chat est derrière les rideaux”: atrás das cortinas."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Voici l'appartement, entre, entre ici !",
+      "pt": "Aqui está o apartamento, entre, entre aqui!",
+      "times": [
+        [6.68, 7.24],
+        [7.4, 8.34],
+        [9.12, 9.58],
+        [9.8, 10],
+        [10.1, 10.54]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "La cuisine, le salon, la chambre et le lit.",
+      "pt": "A cozinha, a sala, o quarto e a cama.",
+      "times": [
+        [11.04, 11.12],
+        [11.22, 11.82],
+        [11.96, 12.06],
+        [12.14, 12.66],
+        [13.48, 13.62],
+        [13.7, 14.18],
+        [14.22, 14.3],
+        [14.34, 14.46],
+        [14.52, 15.14]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Il y a des chaises, il y a des tableaux,",
+      "pt": "Tem cadeiras, tem quadros,",
+      "times": [
+        [15.84, 16.02],
+        [16.1, 16.34],
+        [16.36, 16.44],
+        [16.48, 16.64],
+        [16.72, 17.32],
+        [17.9, 18.1],
+        [18.14, 18.22],
+        [18.3, 18.42],
+        [18.48, 18.62],
+        [18.72, 19.48]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "il y a deux fenêtres et des rideaux.",
+      "pt": "tem duas janelas e cortinas.",
+      "times": [
+        [19.92, 20.3],
+        [20.34, 20.4],
+        [20.48, 20.56],
+        [20.68, 20.88],
+        [20.96, 21.86],
+        [22.7, 22.86],
+        [22.92, 23.12],
+        [23.2, 23.72]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Le chat est dans la chambre, le chat est sous le lit,",
+      "pt": "O gato está no quarto, o gato está debaixo da cama,",
+      "times": [
+        [24.32, 24.42],
+        [24.52, 24.82],
+        [24.9, 25.1],
+        [25.16, 25.3],
+        [25.34, 25.46],
+        [25.52, 26.1],
+        [26.52, 26.62],
+        [26.72, 26.96],
+        [27.08, 27.22],
+        [27.34, 27.5],
+        [27.54, 27.68],
+        [27.78, 28.14]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "le chat est sur la table, le chat n'est pas ici !",
+      "pt": "o gato está em cima da mesa, o gato não está aqui!",
+      "times": [
+        [28.72, 28.82],
+        [28.92, 29.18],
+        [29.26, 29.4],
+        [29.5, 29.66],
+        [29.7, 29.82],
+        [29.94, 30.44],
+        [30.78, 31.02],
+        [31.1, 31.38],
+        [31.42, 31.64],
+        [31.72, 31.92],
+        [31.98, 32.5]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Devant la porte, derrière le lit,",
+      "pt": "Na frente da porta, atrás da cama,",
+      "times": [
+        [33.62, 34.04],
+        [34.08, 34.22],
+        [34.34, 35.16],
+        [35.68, 36.3],
+        [36.36, 36.52],
+        [36.62, 37.16]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "où est le chat ? Le chat est parti !",
+      "pt": "onde está o gato? O gato foi embora!",
+      "times": [
+        [37.72, 38.26],
+        [38.3, 38.4],
+        [38.44, 38.56],
+        [38.72, 38.96],
+        [39.8, 39.9],
+        [40.02, 40.34],
+        [40.48, 40.64],
+        [40.72, 41.16]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Les amis, les enfants, les appartements,",
+      "pt": "Os amigos, as crianças, os apartamentos,",
+      "times": [
+        [47.26, 47.56],
+        [47.62, 47.98],
+        [48.1, 48.28],
+        [48.32, 49.2],
+        [49.64, 50.02],
+        [50.1, 51.1]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "sur la table, il y a deux verres blancs.",
+      "pt": "em cima da mesa tem dois copos brancos.",
+      "times": [
+        [51.94, 52.46],
+        [52.54, 52.94],
+        [53.04, 53.64],
+        [53.74, 53.84],
+        [54.08, 54.1],
+        [54.12, 54.26],
+        [54.66, 54.8],
+        [54.84, 55.1],
+        [55.18, 55.48]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Un canapé, des journaux, des gâteaux,",
+      "pt": "Um sofá, jornais, bolos,",
+      "times": [
+        [56.64, 56.74],
+        [56.88, 57.68],
+        [57.98, 58.1],
+        [58.14, 58.98],
+        [59.04, 59.18],
+        [59.24, 59.88]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "et le chat est derrière les rideaux !",
+      "pt": "e o gato está atrás das cortinas!",
+      "times": [
+        [61.04, 61.22],
+        [61.26, 61.38],
+        [61.46, 61.72],
+        [62.12, 62.3],
+        [62.4, 63.4],
+        [63.48, 63.66],
+        [63.72, 64.26]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Le chat est dans la chambre, le chat est sous le lit,",
+      "pt": "O gato está no quarto, o gato está debaixo da cama,",
+      "times": [
+        [64.82, 64.94],
+        [65.02, 65.38],
+        [65.42, 65.62],
+        [65.68, 65.82],
+        [65.86, 65.98],
+        [66.04, 66.48],
+        [67.06, 67.14],
+        [67.26, 67.56],
+        [67.62, 67.74],
+        [67.88, 68],
+        [68.06, 68.2],
+        [68.28, 68.66]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "le chat est sur la table, le chat n'est pas ici !",
+      "pt": "o gato está em cima da mesa, o gato não está aqui!",
+      "times": [
+        [69.24, 69.38],
+        [69.44, 69.74],
+        [69.78, 69.92],
+        [70.04, 70.18],
+        [70.24, 70.38],
+        [70.46, 71.02],
+        [71.34, 71.56],
+        [71.64, 71.92],
+        [71.98, 72.2],
+        [72.26, 72.44],
+        [72.52, 73.06]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Devant la porte, derrière le lit,",
+      "pt": "Na frente da porta, atrás da cama,",
+      "times": [
+        [74.2, 74.6],
+        [74.64, 74.78],
+        [74.98, 75.58],
+        [76.28, 76.86],
+        [76.92, 77.08],
+        [77.16, 77.46]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "où est le chat ? Le chat est parti !",
+      "pt": "onde está o gato? O gato foi embora!",
+      "times": [
+        [78.36, 78.84],
+        [78.88, 78.98],
+        [79.02, 79.16],
+        [79.3, 79.56],
+        [80.36, 80.5],
+        [80.6, 81],
+        [81.06, 81.2],
+        [81.28, 81.8]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Dans, sur, sous,",
+      "pt": "Dentro, em cima, embaixo,",
+      "times": [
+        [82.7, 82.9],
+        [83.8, 84.32],
+        [84.9, 85.16]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "devant, derrière,",
+      "pt": "na frente, atrás,",
+      "times": [
+        [87.14, 88.68],
+        [88.78, 89.84]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "dans, sur, sous,",
+      "pt": "dentro, em cima, embaixo,",
+      "times": [
+        [91.5, 91.76],
+        [92.58, 93.1],
+        [93.68, 93.96]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "sur la table de ma mère !",
+      "pt": "em cima da mesa da minha mãe!",
+      "times": [
+        [95.32, 95.54],
+        [95.6, 95.74],
+        [95.88, 96.5],
+        [97.02, 97.48],
+        [97.58, 97.92],
+        [98.1, 99.2]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Le chat est dans la chambre, le chat est sous le lit,",
+      "pt": "O gato está no quarto, o gato está debaixo da cama,",
+      "times": [
+        [100, 100.12],
+        [100.24, 100.54],
+        [100.6, 100.78],
+        [100.86, 100.98],
+        [101.04, 101.18],
+        [101.24, 101.86],
+        [102.24, 102.34],
+        [102.46, 102.76],
+        [102.82, 102.96],
+        [103.08, 103.22],
+        [103.26, 103.4],
+        [103.5, 103.86]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "le chat est sur la table, le chat n'est pas ici !",
+      "pt": "o gato está em cima da mesa, o gato não está aqui!",
+      "times": [
+        [104.44, 104.58],
+        [104.64, 104.94],
+        [105, 105.14],
+        [105.24, 105.38],
+        [105.44, 105.54],
+        [105.68, 106.24],
+        [106.54, 106.78],
+        [106.86, 107.14],
+        [107.2, 107.4],
+        [107.48, 107.66],
+        [107.74, 108.28]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Devant la porte, derrière le lit,",
+      "pt": "Na frente da porta, atrás da cama,",
+      "times": [
+        [109.4, 109.78],
+        [109.84, 109.94],
+        [110.18, 110.78],
+        [111.46, 112.06],
+        [112.12, 112.3],
+        [112.38, 112.68]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "où est le chat ? Le chat est parti !",
+      "pt": "onde está o gato? O gato foi embora!",
+      "times": [
+        [113.56, 114.04],
+        [114.12, 114.22],
+        [114.26, 114.4],
+        [114.52, 114.78],
+        [117.82, 117.92],
+        [118.04, 118.44],
+        [118.48, 118.62],
+        [118.74, 119.28]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "cuisine",
+      "options": ["table", "cuisine", "fenêtre"],
+      "why": "La cuisine é a cozinha."
+    },
+    {
+      "lineId": "c1",
+      "answer": "sous",
+      "options": ["sous", "sur", "devant"],
+      "why": "Sous é debaixo de. Sur é em cima de."
+    },
+    {
+      "lineId": "v7",
+      "answer": "gâteaux",
+      "options": ["rideaux", "tableaux", "gâteaux"],
+      "why": "Des gâteaux são bolos."
+    },
+    {
+      "lineId": "v8",
+      "answer": "derrière",
+      "options": ["devant", "derrière", "sous"],
+      "why": "Derrière é atrás de."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

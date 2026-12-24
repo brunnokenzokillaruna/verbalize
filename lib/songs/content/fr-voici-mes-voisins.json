@@ -1,0 +1,387 @@
+{
+  "id": "fr-voici-mes-voisins",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v6-001",
+  "title": "Voici mes voisins",
+  "titlePt": "Estes são meus vizinhos",
+  "goal": "Você vai reconhecer como apresentar pessoas com c'est e ce sont, e os números de 70 a 100.",
+  "audioSrc": "/audio/songs/fr-tema-05.mp3",
+  "duration": 93.257,
+  "image": {
+    "src": "/images/lessons/musica-tema-05.webp",
+    "alt": "Camille apresenta Lucas aos vizinhos, que tocam e dançam no pátio"
+  },
+  "keywords": [
+    {
+      "word": "un voisin",
+      "pt": "um vizinho"
+    },
+    {
+      "word": "un ami",
+      "pt": "um amigo"
+    },
+    {
+      "word": "une amie",
+      "pt": "uma amiga"
+    },
+    {
+      "word": "je te présente",
+      "pt": "eu te apresento"
+    },
+    {
+      "word": "bienvenue",
+      "pt": "bem-vindo"
+    }
+  ],
+  "question": {
+    "text": "Quem é apresentado na música?",
+    "options": ["Os colegas de trabalho", "Os pais", "Os vizinhos"],
+    "answer": "Os vizinhos",
+    "why": "“Ce sont des voisins”: são vizinhos."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Qui est-ce ? C'est un ami.",
+      "pt": "Quem é? É um amigo.",
+      "times": [
+        [7.48, 7.68],
+        [7.78, 8.16],
+        [8.54, 8.78],
+        [8.84, 9],
+        [9.06, 9.42]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "Qui est-ce ? C'est une amie.",
+      "pt": "Quem é? É uma amiga.",
+      "times": [
+        [10.86, 11.06],
+        [11.16, 11.58],
+        [11.94, 12.16],
+        [12.22, 12.38],
+        [12.46, 12.8]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Voici Camille, voici Martin,",
+      "pt": "Aqui está Camille, aqui está Martin,",
+      "times": [
+        [13.62, 13.96],
+        [14.04, 14.64],
+        [15.3, 15.66],
+        [15.74, 16.28]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "je te présente un bon voisin !",
+      "pt": "eu te apresento um bom vizinho!",
+      "times": [
+        [17, 17.12],
+        [17.22, 17.32],
+        [17.4, 18.1],
+        [18.18, 18.4],
+        [18.52, 18.82],
+        [18.9, 19.64]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "C'est un ami, c'est une amie,",
+      "pt": "É um amigo, é uma amiga,",
+      "times": [
+        [20.38, 20.62],
+        [20.7, 20.82],
+        [20.88, 21.2],
+        [22.08, 22.3],
+        [22.38, 22.52],
+        [22.58, 23.02]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "ce sont des voisins, bienvenue ici !",
+      "pt": "são vizinhos, bem-vindo aqui!",
+      "times": [
+        [23.54, 23.66],
+        [23.76, 23.94],
+        [24, 24.14],
+        [24.18, 24.82],
+        [25.04, 25.86],
+        [25.96, 26.3]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "C'est un ami, c'est une amie,",
+      "pt": "É um amigo, é uma amiga,",
+      "times": [
+        [27.14, 27.36],
+        [27.44, 27.58],
+        [27.64, 28],
+        [28.82, 28.98],
+        [29.14, 29.28],
+        [29.34, 29.68]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "bonsoir, bonsoir, bienvenue ici !",
+      "pt": "boa noite, boa noite, bem-vindo aqui!",
+      "times": [
+        [29.9, 30.64],
+        [30.76, 31.56],
+        [31.8, 32.62],
+        [32.72, 33.06]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Qu'est-ce que c'est ? C'est un téléphone.",
+      "pt": "O que é isso? É um telefone.",
+      "times": [
+        [34.72, 34.92],
+        [34.96, 35.04],
+        [35.18, 35.52],
+        [36.02, 36.44],
+        [36.48, 36.58],
+        [36.66, 37.72]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "Le numéro, c'est le soixante-dix,",
+      "pt": "O número é o setenta,",
+      "times": [
+        [38.16, 38.3],
+        [38.38, 38.96],
+        [39.4, 39.78],
+        [39.84, 39.9],
+        [40, 40.86]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "quatre-vingts, quatre-vingt-dix,",
+      "pt": "oitenta, noventa,",
+      "times": [
+        [41.32, 42.26],
+        [42.78, 44.26]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "quatre-vingt-dix-neuf et cent !",
+      "pt": "noventa e nove e cem!",
+      "times": [
+        [44.68, 45.94],
+        [46, 46.16],
+        [46.36, 46.8]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "C'est un ami, c'est une amie,",
+      "pt": "É um amigo, é uma amiga,",
+      "times": [
+        [47.44, 47.66],
+        [47.74, 47.88],
+        [47.96, 48.24],
+        [49.12, 49.32],
+        [49.46, 49.56],
+        [49.66, 50.16]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "ce sont des voisins, bienvenue ici !",
+      "pt": "são vizinhos, bem-vindo aqui!",
+      "times": [
+        [50.58, 50.72],
+        [50.8, 50.98],
+        [51.06, 51.18],
+        [51.22, 52.02],
+        [52.08, 52.9],
+        [53.02, 53.36]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "C'est un ami, c'est une amie,",
+      "pt": "É um amigo, é uma amiga,",
+      "times": [
+        [54.18, 54.42],
+        [54.52, 54.64],
+        [54.74, 55.04],
+        [55.88, 56.08],
+        [56.24, 56.32],
+        [56.42, 56.9]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "bonsoir, bonsoir, bienvenue ici !",
+      "pt": "boa noite, boa noite, bem-vindo aqui!",
+      "times": [
+        [56.96, 57.68],
+        [57.8, 58.62],
+        [58.84, 59.66],
+        [59.76, 60.12]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Un, on, an, un bon voisin,",
+      "pt": "Um, a gente, ano, um bom vizinho,",
+      "times": [
+        [61.68, 62],
+        [62.1, 62.42],
+        [62.52, 62.74],
+        [63.16, 63.44],
+        [63.52, 63.8],
+        [63.88, 64.54]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "un, on, an, un grand jardin,",
+      "pt": "um, a gente, ano, um jardim grande,",
+      "times": [
+        [65.48, 65.62],
+        [65.8, 65.82],
+        [65.9, 66.2],
+        [66.54, 66.78],
+        [66.84, 67.16],
+        [67.26, 67.92]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "un, on, an, enfin, enfin,",
+      "pt": "um, a gente, ano, enfim, enfim,",
+      "times": [
+        [68.44, 68.56],
+        [68.86, 69.18],
+        [69.3, 69.42],
+        [69.78, 70.22],
+        [70.56, 71.1]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "cent voisins, bonsoir, à demain !",
+      "pt": "cem vizinhos, boa noite, até amanhã!",
+      "times": [
+        [71.14, 71.44],
+        [71.5, 72.1],
+        [72.16, 72.92],
+        [73.32, 73.42],
+        [73.86, 74.42]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "C'est un ami, c'est une amie,",
+      "pt": "É um amigo, é uma amiga,",
+      "times": [
+        [74.5, 74.7],
+        [74.8, 74.92],
+        [75, 75.3],
+        [76.16, 76.38],
+        [76.5, 76.6],
+        [76.7, 77.12]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "ce sont des voisins, bienvenue ici !",
+      "pt": "são vizinhos, bem-vindo aqui!",
+      "times": [
+        [77.62, 77.74],
+        [77.86, 78.02],
+        [78.08, 78.22],
+        [78.26, 79.06],
+        [79.12, 79.98],
+        [80.06, 80.46]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "C'est un ami, c'est une amie,",
+      "pt": "É um amigo, é uma amiga,",
+      "times": [
+        [81.22, 81.46],
+        [81.56, 81.68],
+        [81.76, 82.18],
+        [82.92, 83.12],
+        [83.26, 83.36],
+        [83.46, 83.94]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "bonsoir, bonsoir, bienvenue ici !",
+      "pt": "boa noite, boa noite, bem-vindo aqui!",
+      "times": [
+        [84, 84.72],
+        [84.86, 85.66],
+        [87.56, 88.5],
+        [88.6, 88.84]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v3",
+      "answer": "Martin",
+      "options": ["madame", "demain", "Martin"],
+      "why": "Ele apresenta Camille e Martin."
+    },
+    {
+      "lineId": "c2",
+      "answer": "sont",
+      "options": ["est", "sont", "sommes"],
+      "why": "Com mais de uma pessoa, c'est vira ce sont."
+    },
+    {
+      "lineId": "v5",
+      "answer": "téléphone",
+      "options": ["téléphone", "numéro", "jardin"],
+      "why": "Un téléphone é um telefone."
+    },
+    {
+      "lineId": "v8",
+      "answer": "cent",
+      "options": ["cinq", "sept", "cent"],
+      "why": "Depois de 99 vem cent: 100."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

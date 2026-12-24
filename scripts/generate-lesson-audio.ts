@@ -11,7 +11,8 @@ import { basename, dirname, join } from 'node:path';
 import { getCharacterVoice, recordedLinePath, spokenText } from '../lib/characterVoices';
 import { ELEVENLABS_MODEL_ID, LEARNER_VOICE_SETTINGS } from '../lib/elevenLabsModel';
 import { getSeedLessonScript, listSeedLessonIds } from '../lib/lessonScripts';
-import { listSongs, SONG_READER } from '../lib/songs';
+import { listSongs } from '../lib/songs';
+import { SONG_READER } from '../lib/songs/catalog';
 import { listSpokenLines } from '../lib/lessonScripts/spokenLines';
 
 const PARALLEL = 3;

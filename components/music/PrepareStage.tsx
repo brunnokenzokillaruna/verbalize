@@ -6,7 +6,7 @@ import { Volume2 } from 'lucide-react';
 import { FOCUS_RING, NextBar, StageTitle } from '@/components/lesson/scripted/ui';
 import { getSceneVoice } from '@/components/lesson/scripted/voices';
 import { useAudio } from '@/hooks/useAudio';
-import { SONG_READER } from '@/lib/songs';
+import { SONG_READER } from '@/lib/songs/catalog';
 import type { MusicStageProps } from './types';
 import { MUSIC_INK } from './theme';
 

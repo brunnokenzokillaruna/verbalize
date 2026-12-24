@@ -1,0 +1,424 @@
+{
+  "id": "fr-ma-famille",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-031",
+  "title": "Ma famille",
+  "titlePt": "Minha família",
+  "goal": "Você vai reconhecer a família e os possessivos olhando uma foto antiga.",
+  "audioSrc": "/audio/songs/fr-tema-08.mp3",
+  "duration": 142.86,
+  "image": {
+    "src": "/images/lessons/musica-tema-08.webp",
+    "alt": "Lucas olha uma foto antiga ao lado da avó, que canta"
+  },
+  "keywords": [
+    {
+      "word": "ma sœur",
+      "pt": "minha irmã"
+    },
+    {
+      "word": "mes frères",
+      "pt": "meus irmãos"
+    },
+    {
+      "word": "grand-mère",
+      "pt": "avó"
+    },
+    {
+      "word": "la voix",
+      "pt": "a voz"
+    },
+    {
+      "word": "les chansons",
+      "pt": "as canções"
+    }
+  ],
+  "question": {
+    "text": "Onde mora a irmã dele?",
+    "options": ["Em Paris", "No Rio", "Em São Paulo"],
+    "answer": "Em São Paulo",
+    "why": "“Ma sœur habite à São Paulo.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Sur la photo, voici ma mère,",
+      "pt": "Na foto, aqui está minha mãe,",
+      "times": [
+        [16.28, 16.62],
+        [16.68, 16.8],
+        [16.94, 17.34],
+        [18.3, 18.94],
+        [19.02, 19.14],
+        [19.22, 19.8]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "voici mon père et mes deux frères.",
+      "pt": "aqui estão meu pai e meus dois irmãos.",
+      "times": [
+        [20.34, 20.96],
+        [21.02, 21.22],
+        [21.38, 22.4],
+        [22.46, 22.62],
+        [22.72, 22.96],
+        [23.04, 23.2],
+        [23.32, 23.88]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Ma sœur habite à São Paulo,",
+      "pt": "Minha irmã mora em São Paulo,",
+      "times": [
+        [24.4, 24.54],
+        [24.64, 25.08],
+        [25.1, 25.84],
+        [26.44, 26.56],
+        [26.64, 27.01],
+        [27.01, 27.62]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "elle travaille, elle chante à la radio.",
+      "pt": "ela trabalha, ela canta no rádio.",
+      "times": [
+        [28.1, 28.3],
+        [28.38, 28.98],
+        [29.02, 29.2],
+        [29.36, 30.46],
+        [30.6, 30.74],
+        [30.8, 31.04],
+        [31.1, 31.78]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "J'aime ma famille, j'aime ma maison,",
+      "pt": "Eu amo minha família, amo minha casa,",
+      "times": [
+        [34.46, 34.84],
+        [34.92, 35.06],
+        [35.26, 35.9],
+        [36.58, 36.9],
+        [36.98, 37.2],
+        [37.28, 37.96]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "mon père, ma mère, leurs voix, leurs chansons.",
+      "pt": "meu pai, minha mãe, as vozes deles, as canções deles.",
+      "times": [
+        [38.32, 38.5],
+        [38.64, 39.2],
+        [39.3, 39.42],
+        [39.48, 40.02],
+        [40.16, 40.5],
+        [40.58, 40.84],
+        [40.98, 41.2],
+        [41.24, 41.96]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Tu aimes ta famille, tu aimes ta maison,",
+      "pt": "Você ama sua família, ama sua casa,",
+      "times": [
+        [42.32, 42.48],
+        [42.58, 42.92],
+        [43.02, 43.16],
+        [43.32, 43.88],
+        [44.32, 44.5],
+        [44.6, 44.94],
+        [45.02, 45.26],
+        [45.34, 46]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "ton père, ta mère, vos vieilles chansons.",
+      "pt": "seu pai, sua mãe, as velhas canções de vocês.",
+      "times": [
+        [46.34, 46.6],
+        [46.68, 47.06],
+        [47.34, 47.48],
+        [47.54, 48.06],
+        [48.36, 48.52],
+        [48.56, 49.16],
+        [49.28, 50.34]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Notre grand-mère habite là-bas,",
+      "pt": "Nossa avó mora lá,",
+      "times": [
+        [54.74, 55.18],
+        [55.24, 56.44],
+        [56.48, 57.12],
+        [57.44, 57.9]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "elle regarde nos photos, elle parle tout bas.",
+      "pt": "ela olha nossas fotos, fala bem baixinho.",
+      "times": [
+        [58.44, 58.58],
+        [58.62, 59.06],
+        [59.12, 59.34],
+        [59.4, 60.28],
+        [60.38, 60.64],
+        [60.82, 61.26],
+        [61.46, 61.6],
+        [61.66, 62.12]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Et vos cousins, et votre tante,",
+      "pt": "E os primos de vocês, e a tia de vocês,",
+      "times": [
+        [62.9, 63.08],
+        [63.16, 63.38],
+        [63.46, 64.1],
+        [64.86, 65.1],
+        [65.16, 65.56],
+        [65.7, 66.36]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "sa voix est douce quand elle chante.",
+      "pt": "a voz dela é suave quando ela canta.",
+      "times": [
+        [66.84, 67],
+        [67.06, 67.46],
+        [67.52, 67.66],
+        [67.72, 68.78],
+        [68.84, 69.22],
+        [69.3, 69.64],
+        [69.8, 71.22]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "J'aime ma famille, j'aime ma maison,",
+      "pt": "Eu amo minha família, amo minha casa,",
+      "times": [
+        [72.9, 73.24],
+        [73.32, 73.5],
+        [73.64, 74.26],
+        [74.98, 75.3],
+        [75.38, 75.62],
+        [75.7, 76.38]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "mon père, ma mère, leurs voix, leurs chansons.",
+      "pt": "meu pai, minha mãe, as vozes deles, as canções deles.",
+      "times": [
+        [76.74, 76.96],
+        [77.06, 77.6],
+        [77.72, 77.84],
+        [77.9, 78.48],
+        [78.58, 78.92],
+        [79.02, 79.32],
+        [79.4, 79.62],
+        [79.68, 80.4]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Tu aimes ta famille, tu aimes ta maison,",
+      "pt": "Você ama sua família, ama sua casa,",
+      "times": [
+        [80.76, 80.94],
+        [81.02, 81.38],
+        [81.46, 81.6],
+        [81.78, 82.32],
+        [82.76, 82.94],
+        [83.04, 83.38],
+        [83.48, 83.72],
+        [83.8, 84.46]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "ton père, ta mère, vos vieilles chansons.",
+      "pt": "seu pai, sua mãe, as velhas canções de vocês.",
+      "times": [
+        [84.8, 84.98],
+        [85.16, 85.5],
+        [85.8, 85.94],
+        [86, 86.52],
+        [86.82, 86.96],
+        [87.02, 87.64],
+        [87.76, 88.82]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Mon, ma, mes, ton, ta, tes,",
+      "pt": "Meu, minha, meus, teu, tua, teus,",
+      "times": [
+        [90.22, 90.52],
+        [90.9, 91.14],
+        [91.24, 91.54],
+        [92.24, 92.54],
+        [92.9, 93.14],
+        [93.24, 93.54]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "son, sa, ses, je les ai comptés !",
+      "pt": "seu, sua, seus, eu contei todos!",
+      "times": [
+        [94.26, 94.52],
+        [94.92, 95.06],
+        [95.26, 95.8],
+        [95.94, 96.06],
+        [96.12, 96.58],
+        [96.62, 96.84],
+        [96.92, 97.58]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Notre, nos, votre, vos,",
+      "pt": "Nosso, nossos, vosso, vossos,",
+      "times": [
+        [98.3, 99],
+        [99.32, 99.6],
+        [100.3, 100.96],
+        [101.28, 101.58]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "leur famille est sur la photo.",
+      "pt": "a família deles está na foto.",
+      "times": [
+        [101.66, 101.88],
+        [101.98, 102.64],
+        [102.68, 102.78],
+        [102.96, 103.26],
+        [103.32, 103.8],
+        [103.96, 104.5]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "J'aime ma famille, j'aime ma maison,",
+      "pt": "Eu amo minha família, amo minha casa,",
+      "times": [
+        [107.38, 107.76],
+        [107.84, 108.04],
+        [108.2, 108.7],
+        [109.5, 109.84],
+        [109.9, 110.12],
+        [110.2, 110.88]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "mon père, ma mère, leurs voix, leurs chansons.",
+      "pt": "meu pai, minha mãe, as vozes deles, as canções deles.",
+      "times": [
+        [111.26, 111.42],
+        [111.6, 112.14],
+        [112.26, 112.38],
+        [112.44, 113.02],
+        [113.12, 113.46],
+        [113.54, 113.86],
+        [113.96, 114.16],
+        [114.22, 114.86]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Tu aimes ta famille, tu aimes ta maison,",
+      "pt": "Você ama sua família, ama sua casa,",
+      "times": [
+        [115.32, 115.48],
+        [115.58, 115.94],
+        [116.04, 116.18],
+        [116.38, 116.92],
+        [117.36, 117.56],
+        [117.64, 118.02],
+        [118.08, 118.32],
+        [118.4, 119.04]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "ton père, ta mère, vos vieilles chansons.",
+      "pt": "seu pai, sua mãe, as velhas canções de vocês.",
+      "times": [
+        [119.44, 119.64],
+        [119.8, 120.16],
+        [120.48, 120.6],
+        [120.68, 121.2],
+        [121.52, 121.68],
+        [121.74, 122.34],
+        [122.5, 123.6]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "frères",
+      "options": ["sœurs", "cousins", "frères"],
+      "why": "Mes deux frères são meus dois irmãos."
+    },
+    {
+      "lineId": "v3",
+      "answer": "sœur",
+      "options": ["mère", "sœur", "tante"],
+      "why": "Ma sœur é minha irmã."
+    },
+    {
+      "lineId": "v5",
+      "answer": "habite",
+      "options": ["habite", "travaille", "chante"],
+      "why": "Habiter là-bas é morar lá."
+    },
+    {
+      "lineId": "v8",
+      "answer": "douce",
+      "options": ["rouge", "grande", "douce"],
+      "why": "Uma voz douce é uma voz suave."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

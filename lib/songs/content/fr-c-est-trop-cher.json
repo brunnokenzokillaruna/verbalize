@@ -1,0 +1,413 @@
+{
+  "id": "fr-c-est-trop-cher",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v6-031",
+  "title": "C'est trop cher !",
+  "titlePt": "É caro demais!",
+  "goal": "Você vai reconhecer como falar de preços e exagerar com trop, beaucoup e assez.",
+  "audioSrc": "/audio/songs/fr-tema-16.mp3",
+  "duration": 104.46,
+  "image": {
+    "src": "/images/lessons/musica-tema-16.webp",
+    "alt": "Lucas se espanta com o preço de uma luminária no mercado de pulgas"
+  },
+  "keywords": [
+    {
+      "word": "trop cher",
+      "pt": "caro demais"
+    },
+    {
+      "word": "une lampe",
+      "pt": "uma luminária"
+    },
+    {
+      "word": "une montre",
+      "pt": "um relógio de pulso"
+    },
+    {
+      "word": "un tapis",
+      "pt": "um tapete"
+    },
+    {
+      "word": "beaucoup de",
+      "pt": "muito, muitos"
+    }
+  ],
+  "question": {
+    "text": "Quanto ele paga no fim?",
+    "options": ["30 dólares", "100 dólares", "13 dólares"],
+    "answer": "30 dólares",
+    "why": "“Trente dollars ? Oui, trente dollars.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Comme c'est beau, cette vieille lampe !",
+      "pt": "Como é bonita esta luminária antiga!",
+      "times": [
+        [6.42, 6.72],
+        [6.86, 7],
+        [7.06, 7.36],
+        [8.12, 8.3],
+        [8.36, 8.68],
+        [8.74, 9.24]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "C'est combien ? Cent dollars, madame.",
+      "pt": "Quanto é? Cem dólares, senhora.",
+      "times": [
+        [9.88, 10.02],
+        [10.06, 10.48],
+        [10.98, 11.16],
+        [11.2, 11.9],
+        [12.04, 12.7]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Cent dollars ? C'est trop cher !",
+      "pt": "Cem dólares? É caro demais!",
+      "times": [
+        [13.48, 13.64],
+        [13.68, 14.22],
+        [15.1, 15.22],
+        [15.28, 15.48],
+        [15.54, 16]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "Elle est très vieille, elle a une âme !",
+      "pt": "Ela é muito antiga, ela tem alma!",
+      "times": [
+        [16.86, 16.96],
+        [17, 17.08],
+        [17.16, 17.36],
+        [17.42, 17.94],
+        [18.18, 18.3],
+        [18.38, 18.54],
+        [18.82, 18.98],
+        [19.1, 19.56]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "C'est trop cher, c'est trop cher !",
+      "pt": "É caro demais, é caro demais!",
+      "times": [
+        [20.26, 20.36],
+        [20.4, 20.6],
+        [20.66, 21.04],
+        [21.96, 22.08],
+        [22.12, 22.3],
+        [22.38, 22.84]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "Un peu de respect pour ma grand-mère !",
+      "pt": "Um pouco de respeito pela minha avó!",
+      "times": [
+        [23.74, 23.82],
+        [23.88, 24.06],
+        [24.12, 24.24],
+        [24.3, 24.94],
+        [24.98, 25.14],
+        [25.18, 25.38],
+        [25.42, 26.26]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Trop de zéros, pas assez de sous,",
+      "pt": "Zeros demais, dinheiro de menos,",
+      "times": [
+        [27.06, 27.26],
+        [27.32, 27.42],
+        [27.52, 27.94],
+        [28.18, 28.42],
+        [28.46, 28.88],
+        [28.94, 29.06],
+        [29.3, 29.88]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "je paie vingt dollars, et vous ?",
+      "pt": "eu pago vinte dólares, e você?",
+      "times": [
+        [30.54, 30.68],
+        [30.74, 31.02],
+        [31.14, 31.54],
+        [31.6, 32.4],
+        [32.48, 32.6],
+        [32.68, 32.96]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Quelle belle montre ! J'essaie, j'essaie.",
+      "pt": "Que belo relógio! Vou experimentar, vou experimentar.",
+      "times": [
+        [33.98, 34.16],
+        [34.2, 34.42],
+        [34.5, 35.02],
+        [35.2, 35.76],
+        [36.06, 36.72]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "Vous payez comment ? Je paie en monnaie.",
+      "pt": "Como o senhor paga? Pago em moedas.",
+      "times": [
+        [37, 37.16],
+        [37.4, 37.74],
+        [37.82, 38.18],
+        [38.42, 38.54],
+        [38.74, 39.04],
+        [39.22, 39.5],
+        [39.56, 40.02]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Il y a beaucoup de livres ici,",
+      "pt": "Tem muitos livros aqui,",
+      "times": [
+        [40.9, 40.98],
+        [41.02, 41.08],
+        [41.16, 41.24],
+        [41.3, 41.86],
+        [41.92, 42.06],
+        [42.14, 42.7],
+        [42.78, 43.44]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "beaucoup de chaises et trop de tapis !",
+      "pt": "muitas cadeiras e tapetes demais!",
+      "times": [
+        [43.86, 44.42],
+        [44.46, 44.6],
+        [44.68, 45.28],
+        [45.32, 45.42],
+        [45.48, 45.78],
+        [45.84, 45.92],
+        [46.18, 46.88]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "C'est trop cher, c'est trop cher !",
+      "pt": "É caro demais, é caro demais!",
+      "times": [
+        [47.68, 47.8],
+        [47.84, 48.04],
+        [48.1, 48.5],
+        [49.4, 49.52],
+        [49.56, 49.76],
+        [49.82, 50.28]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "Un peu de respect pour ma grand-mère !",
+      "pt": "Um pouco de respeito pela minha avó!",
+      "times": [
+        [51.16, 51.26],
+        [51.3, 51.5],
+        [51.56, 51.68],
+        [51.74, 52.34],
+        [52.42, 52.56],
+        [52.62, 52.8],
+        [52.84, 53.72]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Trop de zéros, pas assez de sous,",
+      "pt": "Zeros demais, dinheiro de menos,",
+      "times": [
+        [54.52, 54.68],
+        [54.74, 54.86],
+        [55, 55.4],
+        [55.62, 55.84],
+        [55.92, 56.28],
+        [56.34, 56.46],
+        [56.72, 57.16]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "je paie vingt dollars, et vous ?",
+      "pt": "eu pago vinte dólares, e você?",
+      "times": [
+        [57.98, 58.1],
+        [58.18, 58.48],
+        [58.58, 58.96],
+        [59.04, 59.84],
+        [59.9, 60.04],
+        [60.14, 60.3]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Quel chapeau ! Qu'est-ce que c'est drôle !",
+      "pt": "Que chapéu! Como é engraçado!",
+      "times": [
+        [61.4, 61.7],
+        [61.8, 62.3],
+        [62.48, 63.08],
+        [63.12, 63.26],
+        [63.34, 63.48],
+        [63.54, 64.06]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "Quel tableau ! Qu'est-ce que c'est grand !",
+      "pt": "Que quadro! Como é grande!",
+      "times": [
+        [64.86, 65.12],
+        [65.26, 65.72],
+        [65.88, 66.5],
+        [66.56, 66.64],
+        [66.78, 66.92],
+        [66.98, 67.48]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Trente dollars ? Oui, trente dollars.",
+      "pt": "Trinta dólares? Sim, trinta dólares.",
+      "times": [
+        [68, 68.34],
+        [68.48, 68.88],
+        [69.12, 69.54],
+        [69.68, 70.12],
+        [70.2, 71.06]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "Merci, madame ! Je suis content !",
+      "pt": "Obrigado, senhora! Estou contente!",
+      "times": [
+        [71.24, 71.72],
+        [71.9, 72.64],
+        [72.72, 72.82],
+        [73.04, 73.34],
+        [73.58, 74.28]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "C'est trop cher, c'est trop cher !",
+      "pt": "É caro demais, é caro demais!",
+      "times": [
+        [75.14, 75.24],
+        [75.28, 75.44],
+        [75.52, 75.74],
+        [76.82, 76.94],
+        [76.98, 77.16],
+        [77.22, 77.64]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "Un peu de respect pour ma grand-mère !",
+      "pt": "Um pouco de respeito pela minha avó!",
+      "times": [
+        [78.6, 78.68],
+        [78.74, 78.9],
+        [78.96, 79.08],
+        [79.14, 79.78],
+        [79.84, 79.98],
+        [80.04, 80.2],
+        [80.26, 81.1]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Trop de zéros, pas assez de sous,",
+      "pt": "Zeros demais, dinheiro de menos,",
+      "times": [
+        [81.92, 82.1],
+        [82.14, 82.28],
+        [82.4, 82.8],
+        [83.02, 83.26],
+        [83.3, 83.7],
+        [83.76, 83.88],
+        [84.14, 84.58]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "je paie vingt dollars, et vous ?",
+      "pt": "eu pago vinte dólares, e você?",
+      "times": [
+        [85.4, 85.52],
+        [85.6, 85.88],
+        [86, 86.4],
+        [86.46, 87.26],
+        [87.34, 87.48],
+        [87.56, 87.84]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "lampe",
+      "options": ["montre", "lampe", "table"],
+      "why": "Une vieille lampe é uma luminária antiga."
+    },
+    {
+      "lineId": "c3",
+      "answer": "assez",
+      "options": ["assez", "trop", "peu"],
+      "why": "Pas assez de é não ter o suficiente."
+    },
+    {
+      "lineId": "v5",
+      "answer": "montre",
+      "options": ["chaise", "robe", "montre"],
+      "why": "Une montre é um relógio de pulso."
+    },
+    {
+      "lineId": "v7",
+      "answer": "livres",
+      "options": ["tapis", "livres", "tableaux"],
+      "why": "Des livres são livros."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

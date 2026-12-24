@@ -1,0 +1,420 @@
+{
+  "id": "fr-la-valise-de-grand-mere",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v6-055",
+  "title": "La valise de grand-mère",
+  "titlePt": "A mala da vovó",
+  "goal": "Você vai reconhecer o passado com être e avant de na história de uma avó.",
+  "audioSrc": "/audio/songs/fr-tema-32.mp3",
+  "duration": 181.57,
+  "image": null,
+  "keywords": [
+    {
+      "word": "elle est née",
+      "pt": "ela nasceu"
+    },
+    {
+      "word": "le port",
+      "pt": "o porto"
+    },
+    {
+      "word": "un inconnu",
+      "pt": "um desconhecido"
+    },
+    {
+      "word": "le bateau",
+      "pt": "o barco"
+    },
+    {
+      "word": "un sourire",
+      "pt": "um sorriso"
+    }
+  ],
+  "question": {
+    "text": "Onde a avó conheceu o avô?",
+    "options": ["Num trem", "Num baile", "Num barco"],
+    "answer": "Num barco",
+    "why": "“Elle est montée dans le même bateau qu'un autre, un inconnu.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Ma grand-mère est née au bord de la mer,",
+      "pt": "Minha avó nasceu à beira do mar,",
+      "times": [
+        [11.62, 11.74],
+        [11.78, 12.2],
+        [12.22, 12.32],
+        [12.4, 12.6],
+        [13.12, 13.22],
+        [13.3, 13.76],
+        [13.84, 13.92],
+        [13.98, 14.1],
+        [14.24, 14.58]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "elle est restée vingt ans près du port.",
+      "pt": "ela ficou vinte anos perto do porto.",
+      "times": [
+        [15.28, 15.44],
+        [15.46, 15.56],
+        [15.62, 16.14],
+        [16.22, 16.62],
+        [16.66, 17.14],
+        [17.2, 17.84],
+        [17.92, 18.06],
+        [18.22, 18.66]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Avant de partir, elle a fermé la porte,",
+      "pt": "Antes de partir, ela fechou a porta,",
+      "times": [
+        [19.32, 19.58],
+        [19.64, 19.74],
+        [19.92, 20.56],
+        [20.96, 21.12],
+        [21.18, 21.32],
+        [21.54, 21.96],
+        [22.02, 22.14],
+        [22.26, 22.74]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "et la porte se souvient encore.",
+      "pt": "e a porta ainda se lembra.",
+      "times": [
+        [23.62, 23.86],
+        [23.92, 24.06],
+        [24.24, 24.74],
+        [24.88, 25.02],
+        [25.12, 25.7],
+        [25.92, 26.58]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Elle est montée dans le même bateau",
+      "pt": "Ela subiu no mesmo barco",
+      "times": [
+        [27.6, 27.94],
+        [27.98, 28.14],
+        [28.24, 29.18],
+        [29.3, 29.84],
+        [29.96, 30.1],
+        [30.28, 30.84],
+        [30.92, 31.52]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "qu'un autre, un inconnu, sans manteau.",
+      "pt": "que um outro, um desconhecido, sem casaco.",
+      "times": [
+        [31.92, 32.2],
+        [32.36, 32.96],
+        [33.38, 33.62],
+        [33.72, 34.44],
+        [34.58, 34.8],
+        [34.92, 35.48]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Quelques mots, un sourire, un matin,",
+      "pt": "Algumas palavras, um sorriso, uma manhã,",
+      "times": [
+        [35.58, 36.1],
+        [36.28, 36.5],
+        [37.6, 37.78],
+        [37.9, 38.62],
+        [38.68, 38.84],
+        [38.92, 39.52]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "et ma famille est née sur ce chemin.",
+      "pt": "e minha família nasceu nesse caminho.",
+      "times": [
+        [40.3, 40.5],
+        [40.6, 40.78],
+        [40.94, 41.56],
+        [41.66, 41.84],
+        [41.96, 42.16],
+        [42.28, 42.54],
+        [42.62, 42.82],
+        [42.88, 43.54]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Avant de parler, ils ont dansé,",
+      "pt": "Antes de falar, eles dançaram,",
+      "times": [
+        [46, 46.54],
+        [46.62, 46.74],
+        [46.9, 47.54],
+        [50.24, 50.58],
+        [50.64, 50.84],
+        [50.94, 51.92]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "avant de danser, ils ont ri.",
+      "pt": "antes de dançar, eles riram.",
+      "times": [
+        [54, 54.74],
+        [54.8, 54.88],
+        [54.96, 55.56],
+        [58.32, 58.9],
+        [58.96, 59.2],
+        [59.3, 59.56]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Le mariage, la naissance de ma mère,",
+      "pt": "O casamento, o nascimento da minha mãe,",
+      "times": [
+        [62.58, 62.7],
+        [62.78, 63.7],
+        [63.8, 63.9],
+        [63.96, 64.74],
+        [64.82, 64.92],
+        [64.98, 65.16],
+        [65.3, 65.84]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "la retraite et le jardin fleuri.",
+      "pt": "a aposentadoria e o jardim florido.",
+      "times": [
+        [66.58, 66.86],
+        [66.92, 67.62],
+        [67.66, 67.76],
+        [67.82, 67.94],
+        [68.02, 68.78],
+        [68.9, 69.56]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Elle est montée dans le même bateau",
+      "pt": "Ela subiu no mesmo barco",
+      "times": [
+        [70.6, 70.96],
+        [70.98, 71.16],
+        [71.26, 72.2],
+        [72.28, 72.84],
+        [72.94, 73.1],
+        [73.28, 73.8],
+        [73.92, 74.46]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "qu'un autre, un inconnu, sans manteau.",
+      "pt": "que um outro, um desconhecido, sem casaco.",
+      "times": [
+        [74.92, 75.3],
+        [75.36, 75.98],
+        [76.58, 76.62],
+        [76.66, 77.26],
+        [77.58, 77.84],
+        [77.92, 78.44]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Quelques mots, un sourire, un matin,",
+      "pt": "Algumas palavras, um sorriso, uma manhã,",
+      "times": [
+        [78.58, 79.06],
+        [79.24, 79.5],
+        [80.58, 80.76],
+        [80.86, 81.62],
+        [81.68, 81.82],
+        [81.94, 82.52]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "et ma famille est née sur ce chemin.",
+      "pt": "e minha família nasceu nesse caminho.",
+      "times": [
+        [83.34, 83.52],
+        [83.6, 83.78],
+        [83.94, 84.6],
+        [84.64, 84.88],
+        [84.96, 85.16],
+        [85.28, 85.56],
+        [85.62, 85.78],
+        [85.88, 86.56]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Elle est tombée, elle est descendue,",
+      "pt": "Ela caiu, ela desceu,",
+      "times": [
+        [105.58, 105.76],
+        [105.8, 105.9],
+        [105.98, 106.48],
+        [107.28, 107.44],
+        [107.48, 107.58],
+        [107.66, 108.46]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "elle est remontée, elle est revenue.",
+      "pt": "ela subiu de novo, ela voltou.",
+      "times": [
+        [109.26, 109.42],
+        [109.46, 109.56],
+        [109.62, 110.48],
+        [111.1, 111.28],
+        [111.32, 111.58],
+        [111.66, 112.56]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Un autre temps, la même chanson,",
+      "pt": "Um outro tempo, a mesma canção,",
+      "times": [
+        [113.32, 113.58],
+        [113.64, 114.04],
+        [114.22, 114.58],
+        [115.26, 115.48],
+        [115.6, 115.84],
+        [115.9, 116.52]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "quelques photos dans la maison.",
+      "pt": "algumas fotos na casa.",
+      "times": [
+        [117.28, 117.84],
+        [117.96, 118.6],
+        [118.96, 119.2],
+        [119.3, 119.54],
+        [119.96, 120.6]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Elle est montée dans le même bateau",
+      "pt": "Ela subiu no mesmo barco",
+      "times": [
+        [121.64, 121.94],
+        [121.98, 122.16],
+        [122.26, 123.2],
+        [123.28, 123.88],
+        [123.96, 124.14],
+        [124.28, 124.82],
+        [124.94, 125.56]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "qu'un autre, un inconnu, sans manteau.",
+      "pt": "que um outro, um desconhecido, sem casaco.",
+      "times": [
+        [125.94, 126.2],
+        [126.36, 126.98],
+        [127.36, 127.62],
+        [127.72, 128.38],
+        [128.58, 128.86],
+        [128.94, 129.46]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Quelques mots, un sourire, un matin,",
+      "pt": "Algumas palavras, um sorriso, uma manhã,",
+      "times": [
+        [129.58, 130.14],
+        [130.26, 130.5],
+        [131.6, 131.72],
+        [131.88, 132.52],
+        [132.66, 132.88],
+        [132.96, 133.54]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "et ma famille est née sur ce chemin.",
+      "pt": "e minha família nasceu nesse caminho.",
+      "times": [
+        [134.28, 134.52],
+        [134.6, 134.74],
+        [134.94, 135.56],
+        [135.62, 135.86],
+        [135.96, 136.12],
+        [136.26, 136.52],
+        [136.62, 136.78],
+        [136.88, 137.28]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "port",
+      "options": ["pont", "parc", "port"],
+      "why": "Le port é o porto."
+    },
+    {
+      "lineId": "v3",
+      "answer": "fermé",
+      "options": ["ouvert", "fermé", "trouvé"],
+      "why": "Fermer la porte é fechar a porta."
+    },
+    {
+      "lineId": "c3",
+      "answer": "sourire",
+      "options": ["sourire", "regard", "soupir"],
+      "why": "Un sourire é um sorriso."
+    },
+    {
+      "lineId": "v7",
+      "answer": "naissance",
+      "options": ["retraite", "maison", "naissance"],
+      "why": "La naissance é o nascimento."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}
