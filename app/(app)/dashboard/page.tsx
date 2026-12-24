@@ -1,13 +1,12 @@
 'use client';
 
 import { useState, useEffect, useMemo } from 'react';
-import { LanguageSwitcherSheet } from '@/components/dashboard/LanguageSwitcherSheet';
 import { PaintedDesk } from '@/components/ui/PaintedDesk';
 import { PassportSpread } from '@/components/dashboard/PassportSpread';
 import { LANG_LABEL } from '@/components/dashboard/constants';
 import { useAuthStore } from '@/store/authStore';
 import { useDashboardPregen } from '@/hooks/useDashboardPregen';
-import { updateUser, syncUserProfile, logLesson, updateLessonStats } from '@/services/firestore';
+import { syncUserProfile, logLesson, updateLessonStats } from '@/services/firestore';
 import { SkipLessonModal } from '@/components/ui/SkipLessonModal';
 import { getLessonsForLanguage } from '@/lib/curriculum';
 import { resolveFrontierLessonId } from '@/lib/curriculum/lessonProgress';
@@ -42,9 +41,6 @@ export default function DashboardPage() {
   );
   const activeLessonObj = allLessons[frontierIndex] || allLessons[0];
 
-  const [showLangSheet, setShowLangSheet] = useState(false);
-  const [switchingLang, setSwitchingLang] = useState(false);
-  const [pendingLanguage, setPendingLanguage] = useState<SupportedLanguage | null>(null);
   const [showSkipModal, setShowSkipModal] = useState(false);
   const [isSkipping, setIsSkipping] = useState(false);
 
@@ -63,22 +59,6 @@ export default function DashboardPage() {
   }, [user?.uid]);
 
   useDashboardPregen(user, profile, activeLessonObj);
-
-  async function handleSwitchLanguage(lang: SupportedLanguage) {
-    if (!user || !profile || lang === profile.currentTargetLanguage || switchingLang) return;
-    setSwitchingLang(true);
-    setPendingLanguage(lang);
-    try {
-      await updateUser(user.uid, { currentTargetLanguage: lang });
-      setProfile({ ...profile, currentTargetLanguage: lang });
-      setShowLangSheet(false);
-    } catch (err) {
-      console.error('[Dashboard] Error switching language:', err);
-    } finally {
-      setSwitchingLang(false);
-      setPendingLanguage(null);
-    }
-  }
 
   async function handleConfirmSkip() {
     if (!user || !profile || !activeLessonObj) return;
@@ -132,24 +112,10 @@ export default function DashboardPage() {
           catchUp={catchUp}
           songsDone={profile.songsDone}
           currentStreak={currentStreak}
-          switchingLang={switchingLang}
           totalLessonsCompleted={profile.totalLessonsCompleted}
           onOpenSkipModal={() => setShowSkipModal(true)}
-          onOpenLanguageSheet={() => setShowLangSheet(true)}
         />
       </div>
-
-      {showLangSheet && (
-        <LanguageSwitcherSheet
-          currentTargetLanguage={profile.currentTargetLanguage as SupportedLanguage}
-          lessonProgress={profile.lessonProgress}
-          catchUpLessons={profile.catchUpLessons}
-          switchingLang={switchingLang}
-          pendingLanguage={pendingLanguage}
-          onSwitchLanguage={handleSwitchLanguage}
-          onClose={() => setShowLangSheet(false)}
-        />
-      )}
 
       <SkipLessonModal
         isOpen={showSkipModal}

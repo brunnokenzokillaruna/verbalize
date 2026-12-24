@@ -1,11 +1,9 @@
 'use client';
 
-import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Check, ChevronDown, Lock } from 'lucide-react';
-import { LanguageFlag } from '@/components/LanguageFlag';
 import { ALL_LEVELS } from '@/components/dashboard/constants';
-import { PASSPORT_COVERS } from '@/components/dashboard/passportCovers';
-import type { ProficiencyLevel, SupportedLanguage } from '@/types';
+import type { ProficiencyLevel } from '@/types';
 
 const LEVEL_NAMES: Record<ProficiencyLevel, string> = {
   A1: 'Iniciante',
@@ -145,12 +143,11 @@ type LevelPickerProps = {
   viewLevel: ProficiencyLevel;
   userLevel: ProficiencyLevel;
   stats: ReadonlyMap<ProficiencyLevel, LevelStat>;
-  disabled: boolean;
   onPick: (level: ProficiencyLevel) => void;
 };
 
 /** The passport's levels, with how much of each one is done. */
-export function LevelPicker({ viewLevel, userLevel, stats, disabled, onPick }: LevelPickerProps) {
+export function LevelPicker({ viewLevel, userLevel, stats, onPick }: LevelPickerProps) {
   const viewStat = stats.get(viewLevel);
   const options = ALL_LEVELS.map((level): LevelMenuOption => {
     const stat = stats.get(level);
@@ -187,7 +184,6 @@ export function LevelPicker({ viewLevel, userLevel, stats, disabled, onPick }: L
       level={viewLevel}
       options={options}
       buttonSub={viewStat && `${viewStat.done} de ${viewStat.total} lições`}
-      disabled={disabled}
       onPick={onPick}
     />
   );
@@ -196,37 +192,6 @@ export function LevelPicker({ viewLevel, userLevel, stats, disabled, onPick }: L
 /** Marks the learner's own level in the list. */
 export function LevelHere() {
   return <span className="pc-here">Você está aqui</span>;
-}
-
-type LanguageButtonProps = {
-  language: SupportedLanguage;
-  langName: string;
-  disabled: boolean;
-  onClick: () => void;
-};
-
-/** The booklet in use, as a small cover. Opens the choice of passports. */
-export function LanguageButton({ language, langName, disabled, onClick }: LanguageButtonProps) {
-  const cover = PASSPORT_COVERS[language];
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      disabled={disabled}
-      className="pc-btn pc-lang"
-      aria-haspopup="dialog"
-      aria-label={`Idioma: ${langName}. Trocar idioma`}
-    >
-      <span className="pc-cover" style={{ '--c': cover.cover, '--cd': cover.coverDeep } as CSSProperties}>
-        <LanguageFlag language={language} size="xs" alt="" />
-      </span>
-      <span className="pc-text">
-        <span className="pc-main">{langName}</span>
-        <span className="pc-sub">Trocar idioma</span>
-      </span>
-      <ChevronDown size={16} strokeWidth={2.8} aria-hidden="true" className="pc-chevron" />
-    </button>
-  );
 }
 
 export const PASSPORT_CONTROLS_CSS = `
@@ -256,15 +221,6 @@ export const PASSPORT_CONTROLS_CSS = `
 .pc-ring { stroke: var(--pp-line); }
 .pc-ring-done { stroke: var(--pp-accent); stroke-linecap: round; transition: stroke-dasharray 500ms cubic-bezier(0.23, 1, 0.32, 1); }
 
-.pc-lang { padding-left: 9px; }
-.pc-cover {
-  position: relative; display: grid; place-items: center; width: 29px; height: 38px; flex-shrink: 0; border-radius: 3px 6px 6px 3px;
-  background: linear-gradient(150deg, var(--c), var(--cd));
-  box-shadow: inset 3px 0 3px -2px color-mix(in srgb, var(--color-shadow) 55%, transparent), inset 0 0 0 1px color-mix(in srgb, var(--color-ocre-400) 45%, transparent), 2px 2px 0 var(--pp-edge);
-  transform-origin: left center; transition: transform 220ms cubic-bezier(0.23, 1, 0.32, 1);
-}
-.pc-cover img { width: 17px; height: 17px; border-radius: 9999px; object-fit: cover; box-shadow: 0 0 0 1.5px var(--color-ocre-400); }
-
 .pc-menu {
   position: absolute; z-index: 40; top: calc(100% + 10px); left: 0; width: min(300px, calc(100vw - 2.5rem)); padding: 6px; border-radius: 20px;
   background: var(--pp-paper); color: var(--pp-ink);
@@ -279,17 +235,15 @@ export const PASSPORT_CONTROLS_CSS = `
 .pc-done { color: var(--pp-accent); }
 @media (hover: hover) and (pointer: fine) {
   .pc-option:hover:not(:disabled) { background: var(--pp-tint); }
-  .pc-lang:hover .pc-cover { transform: perspective(160px) rotateY(-24deg); }
 }
 @container (max-width: 759px) {
   .pc-btn { height: 46px; padding-right: 9px; gap: 7px; border-radius: 14px; }
   .pc-btn .pc-sub, .pc-level .pc-text { display: none; }
+  .pp-controls .pc-level .pc-text { display: flex; }
   .pc-btn .pc-seal { width: 38px; height: 38px; font-size: 14.5px; }
-  .pc-cover { width: 25px; height: 33px; }
-  .pc-cover img { width: 15px; height: 15px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .pc-btn, .pc-chevron, .pc-cover, .pc-ring-done { transition: none; }
+  .pc-btn, .pc-chevron, .pc-ring-done { transition: none; }
   .pc-menu { animation-name: fade-in; }
 }
 `;
