@@ -91,7 +91,6 @@ export function LanguageSwitcherSheet({
 
         <header className="flex items-start justify-between gap-4">
           <div>
-            <p className="lsw-eyebrow">Seus passaportes</p>
             <h2 id="lsw-title" className="lsw-title">
               Qual idioma você quer praticar?
             </h2>
@@ -192,12 +191,12 @@ export function LanguageSwitcherSheet({
 const LSW_CSS = `
 .lsw-backdrop { background: color-mix(in srgb, var(--color-shadow) 55%, transparent); backdrop-filter: blur(6px); }
 .lsw-panel {
-  background: var(--color-surface); color: var(--color-text-primary);
+  background: var(--color-creme-50); color: var(--color-tinta-900);
   border-radius: 28px 28px 0 0; padding: 14px 20px calc(24px + env(safe-area-inset-bottom, 0px));
   box-shadow: 0 -12px 48px color-mix(in srgb, var(--color-shadow) 25%, transparent); max-height: 92dvh; overflow-y: auto;
 }
+.dark .lsw-panel { background: var(--color-tinta-900); color: var(--color-creme-50); }
 @media (min-width: 768px) { .lsw-panel { border-radius: 28px; padding: 28px; margin: 0 1rem; } }
-.lsw-eyebrow { font-size: 10px; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-text-muted); }
 .lsw-title {
   margin-top: 4px; font-family: var(--font-display, 'Fraunces', Georgia, serif);
   font-size: clamp(1.35rem, 4vw, 1.6rem); font-weight: 700; line-height: 1.15; text-wrap: balance;
@@ -209,14 +208,14 @@ const LSW_CSS = `
   transition: background 150ms;
 }
 .lsw-close:hover:not(:disabled) { background: var(--color-surface-raised); }
-.lsw-close:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
+.lsw-close:focus-visible { outline: 2px solid var(--color-ocre-400); outline-offset: 2px; }
 .lsw-grid { margin-top: 20px; display: grid; gap: 14px; grid-template-columns: 1fr; }
 @media (min-width: 560px) { .lsw-grid { grid-template-columns: 1fr 1fr; } }
 
 /* Passport cover card */
 .lsw-cover {
   position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; text-align: center;
-  padding: 18px 18px 16px; border-radius: 10px 18px 18px 10px; cursor: pointer; color: var(--color-on-cover); overflow: hidden;
+  padding: 18px 18px 16px; border-radius: 10px 18px 18px 10px; cursor: pointer; color: var(--color-creme-50); overflow: hidden;
   background:
     radial-gradient(120% 80% at 20% 0%, color-mix(in srgb, var(--color-light) 10%, transparent), transparent 60%),
     linear-gradient(160deg, var(--c) 0%, var(--cd) 100%);
@@ -232,43 +231,43 @@ const LSW_CSS = `
 .lsw-cover:active:not(:disabled) { transform: translateY(1px); }
 .lsw-cover:disabled { cursor: progress; }
 .lsw-cover:disabled:not(.is-pending) { filter: saturate(0.9); }
-.lsw-cover:focus-visible { outline: 3px solid var(--color-gold); outline-offset: 3px; }
-.lsw-cover.is-current { box-shadow: inset 8px 0 10px -8px color-mix(in srgb, var(--color-shadow) 60%, transparent), 0 3px 0 var(--cd), 0 0 0 3px var(--color-gold), 0 14px 28px -16px color-mix(in srgb, var(--color-shadow) 60%, transparent); }
-.lsw-foil-frame { position: absolute; inset: 8px 8px 8px 12px; border: 1px solid color-mix(in srgb, var(--color-gold) 45%, transparent); border-radius: 6px 12px 12px 6px; pointer-events: none; }
+.lsw-cover:focus-visible { outline: 3px solid var(--color-ocre-400); outline-offset: 3px; }
+.lsw-cover.is-current { box-shadow: inset 8px 0 10px -8px color-mix(in srgb, var(--color-shadow) 60%, transparent), 0 3px 0 var(--cd), 0 0 0 3px var(--color-ocre-400), 0 14px 28px -16px color-mix(in srgb, var(--color-shadow) 60%, transparent); }
+.lsw-foil-frame { position: absolute; inset: 8px 8px 8px 12px; border: 1px solid color-mix(in srgb, var(--color-ocre-400) 45%, transparent); border-radius: 6px 12px 12px 6px; pointer-events: none; }
 .lsw-cover-top { position: relative; width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 0 4px; }
-.lsw-foil-text { font-size: 10px; font-weight: 800; letter-spacing: 0.28em; text-transform: uppercase; color: var(--color-gold); }
-.lsw-code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: 0.12em; color: color-mix(in srgb, var(--color-gold) 80%, transparent); }
+.lsw-foil-text { font-size: 13px; font-weight: 700; color: var(--color-ocre-400); }
+.lsw-code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: 0.12em; color: color-mix(in srgb, var(--color-ocre-400) 80%, transparent); }
 .lsw-badge {
   display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px; border-radius: 9999px;
-  background: var(--color-gold); color: var(--color-surface); font-size: 10px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+  background: var(--color-ocre-400); color: var(--color-tinta-900); font-size: 12px; font-weight: 700;
 }
 .lsw-emblem {
   position: relative; margin-top: 14px; width: 64px; height: 64px; border-radius: 9999px; display: flex; align-items: center; justify-content: center;
-  border: 1.5px solid color-mix(in srgb, var(--color-gold) 80%, transparent); box-shadow: inset 0 0 0 4px color-mix(in srgb, var(--color-shadow) 12%, transparent), inset 0 0 0 5px color-mix(in srgb, var(--color-gold) 45%, transparent);
+  border: 1.5px solid color-mix(in srgb, var(--color-ocre-400) 80%, transparent); box-shadow: inset 0 0 0 4px color-mix(in srgb, var(--color-shadow) 12%, transparent), inset 0 0 0 5px color-mix(in srgb, var(--color-ocre-400) 45%, transparent);
 }
-.lsw-emblem img { width: 34px; height: 34px; object-fit: cover; border-radius: 9999px; box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-gold) 60%, transparent); }
-.lsw-lang { position: relative; margin-top: 10px; font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 1.45rem; font-weight: 700; line-height: 1.1; color: var(--color-gold-light); }
-.lsw-native { position: relative; font-size: 12px; font-style: italic; color: color-mix(in srgb, var(--color-on-cover) 70%, transparent); }
+.lsw-emblem img { width: 34px; height: 34px; object-fit: cover; border-radius: 9999px; box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-ocre-400) 60%, transparent); }
+.lsw-lang { position: relative; margin-top: 10px; font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 1.45rem; font-weight: 700; line-height: 1.1; color: var(--color-ocre-200); }
+.lsw-native { position: relative; font-size: 13px; color: color-mix(in srgb, var(--color-creme-50) 70%, transparent); }
 .lsw-stats {
   position: relative; margin-top: 14px; width: 100%; display: flex; align-items: center; gap: 12px; text-align: left;
-  padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--color-shadow) 18%, transparent); border: 1px solid color-mix(in srgb, var(--color-gold) 25%, transparent);
+  padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--color-shadow) 18%, transparent); border: 1px solid color-mix(in srgb, var(--color-ocre-400) 25%, transparent);
 }
 .lsw-level {
   display: flex; flex-direction: column; align-items: center; justify-content: center; width: 46px; height: 46px; flex-shrink: 0;
-  border-radius: 9999px; border: 1.5px solid var(--color-gold); color: var(--color-gold-light);
+  border-radius: 9999px; border: 1.5px solid var(--color-ocre-400); color: var(--color-ocre-200);
   font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 17px; font-weight: 800; line-height: 1;
 }
-.lsw-level-cap { font-family: var(--font-body, 'DM Sans', system-ui, sans-serif); font-size: 7.5px; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 2px; color: color-mix(in srgb, var(--color-gold) 85%, transparent); }
-.lsw-progress-row { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 600; color: color-mix(in srgb, var(--color-on-cover) 85%, transparent); }
-.lsw-pct { font-weight: 800; color: var(--color-gold-light); }
-.lsw-track { display: block; margin-top: 6px; height: 6px; border-radius: 9999px; background: color-mix(in srgb, var(--color-on-cover) 15%, transparent); overflow: hidden; }
-.lsw-track span { display: block; height: 100%; border-radius: inherit; background: var(--color-gold); }
+.lsw-level-cap { font-family: var(--font-body, 'DM Sans', system-ui, sans-serif); font-size: 7.5px; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 2px; color: color-mix(in srgb, var(--color-ocre-400) 85%, transparent); }
+.lsw-progress-row { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 600; color: color-mix(in srgb, var(--color-creme-50) 85%, transparent); }
+.lsw-pct { font-weight: 800; color: var(--color-ocre-200); }
+.lsw-track { display: block; margin-top: 6px; height: 6px; border-radius: 9999px; background: color-mix(in srgb, var(--color-creme-50) 15%, transparent); overflow: hidden; }
+.lsw-track span { display: block; height: 100%; border-radius: inherit; background: var(--color-ocre-400); }
 .lsw-action {
   position: relative; margin-top: 14px; width: 100%; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  border-radius: 12px; font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
-  background: var(--color-gold); color: var(--color-surface); box-shadow: 0 2px 0 var(--color-gold-dark);
+  border-radius: 12px; font-size: 15px; font-weight: 700;
+  background: var(--color-ocre-400); color: var(--color-tinta-900); box-shadow: 0 3px 0 var(--color-ocre-700);
 }
-.lsw-cover.is-current .lsw-action { background: transparent; color: var(--color-gold-light); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--color-gold) 60%, transparent); }
+.lsw-cover.is-current .lsw-action { background: transparent; color: var(--color-ocre-200); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--color-ocre-400) 60%, transparent); }
 @media (max-width: 559px) {
   .lsw-cover { padding: 14px 16px 14px; }
   .lsw-emblem { margin-top: 8px; width: 52px; height: 52px; }
