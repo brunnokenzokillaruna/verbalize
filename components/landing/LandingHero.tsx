@@ -22,9 +22,6 @@ export function LandingHero() {
           <Logo size={44} alt="" />
           Verbalize
         </p>
-        <button type="button" className="ld-login" onClick={() => openModal('login')}>
-          Entrar
-        </button>
       </header>
 
       <main id="main-content" className="ld-main">
@@ -32,9 +29,14 @@ export function LandingHero() {
           <h1>Seu português já é meio caminho andado</h1>
           <p>Aprenda francês e inglês a partir do que você já sabe, com lições curtas e no seu ritmo.</p>
         </div>
-        <button type="button" className="ld-cta" onClick={() => openModal('signup')}>
-          Criar conta grátis
-        </button>
+        <div className="ld-actions">
+          <button type="button" className="ld-btn is-main" onClick={() => openModal('signup')}>
+            Criar conta grátis
+          </button>
+          <button type="button" className="ld-btn" onClick={() => openModal('login')}>
+            Entrar
+          </button>
+        </div>
         <LandingTuca />
       </main>
     </div>
