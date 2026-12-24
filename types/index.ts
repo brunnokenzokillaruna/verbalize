@@ -151,6 +151,8 @@ export interface AudioCacheDocument {
   mimeType: 'audio/mpeg' | 'audio/wav';
   monolithic?: boolean;
   speakerVoices?: Array<{ speaker: string; voiceName: string }>;
+  /** Character timings of the line as JSON, for the word highlight. */
+  alignment?: string;
   byteSize: number;
   createdAt: Timestamp;
 }

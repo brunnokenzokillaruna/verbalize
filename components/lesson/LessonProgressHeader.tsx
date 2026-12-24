@@ -124,7 +124,7 @@ export function LessonProgressHeader({
               title="Tirar dúvida"
             >
               <Tuca variant="cabeca" size={26} expression="feliz" motion="nenhum" className="-ml-1" />
-              <span className="hidden min-[360px]:inline">Dúvida</span>
+              <span className="hidden min-[380px]:inline">Dúvida</span>
             </button>
           )}
 

@@ -1,0 +1,234 @@
+{
+  "lessonId": "fr-a1-v5-005",
+  "language": "fr",
+  "tag": "PRON",
+  "question": "Você ouve a diferença?",
+  "goal": "Separar o som de tu do som de tout e ler ou, u, ai, au e eau.",
+  "startLabel": "Afinar o ouvido",
+  "newItems": [
+    {
+      "word": "tout",
+      "pt": "tudo",
+      "kind": "word"
+    },
+    {
+      "word": "la rue",
+      "pt": "a rua",
+      "kind": "word"
+    },
+    {
+      "word": "dessus",
+      "pt": "em cima",
+      "kind": "word"
+    },
+    {
+      "word": "dessous",
+      "pt": "embaixo",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "contrast",
+      "label": "Diferença",
+      "cta": "Ver a boca",
+      "title": "Qual das duas você ouviu?",
+      "subtitle": "Para o ouvido brasileiro elas parecem iguais. Ouça quantas vezes quiser.",
+      "items": [
+        {
+          "id": "o1",
+          "options": [
+            {
+              "word": "tu",
+              "pt": "você"
+            },
+            {
+              "word": "tout",
+              "pt": "tudo"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o2",
+          "options": [
+            {
+              "word": "rue",
+              "pt": "rua"
+            },
+            {
+              "word": "roue",
+              "pt": "roda"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o3",
+          "options": [
+            {
+              "word": "vu",
+              "pt": "visto"
+            },
+            {
+              "word": "vous",
+              "pt": "vocês"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o4",
+          "options": [
+            {
+              "word": "pull",
+              "pt": "suéter"
+            },
+            {
+              "word": "poule",
+              "pt": "galinha"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o5",
+          "options": [
+            {
+              "word": "dessus",
+              "pt": "em cima"
+            },
+            {
+              "word": "dessous",
+              "pt": "embaixo"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o6",
+          "options": [
+            {
+              "word": "tu",
+              "pt": "você"
+            },
+            {
+              "word": "tout",
+              "pt": "tudo"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "hint": "O som de tu é mais agudo, perto do nosso “i”. O de tout é o nosso “u”."
+    },
+    {
+      "type": "mouth",
+      "label": "Boca",
+      "cta": "Gravar a minha voz",
+      "title": "O segredo está na língua",
+      "subtitle": "Nos dois sons os lábios fazem bico. Só a língua muda de lugar.",
+      "sounds": [
+        {
+          "word": "tu",
+          "pt": "você",
+          "tongue": "front",
+          "caption": "Língua na frente"
+        },
+        {
+          "word": "tout",
+          "pt": "tudo",
+          "tongue": "back",
+          "caption": "Língua atrás"
+        }
+      ],
+      "trickTitle": "Truque para acertar o som de tu",
+      "trick": [
+        "Diga “iii” e segure",
+        "Sem mexer a língua, faça bico",
+        "Saiu o u francês"
+      ],
+      "spellings": [
+        {
+          "letters": "u",
+          "sound": "“i” com bico",
+          "words": [
+            "tu",
+            "salut"
+          ]
+        },
+        {
+          "letters": "ou",
+          "sound": "o nosso “u”",
+          "words": [
+            "bonjour",
+            "vous"
+          ]
+        },
+        {
+          "letters": "ai",
+          "sound": "“é”, como em pé",
+          "words": [
+            "français",
+            "mais"
+          ]
+        },
+        {
+          "letters": "au, eau",
+          "sound": "“ô”, como em avô",
+          "words": [
+            "chaud",
+            "eau"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "label": "Gravar",
+      "cta": "Ir para o trava-língua",
+      "title": "Grave e compare",
+      "subtitle": "Ouça a voz nativa, grave a sua e escute as duas.",
+      "items": [
+        {
+          "id": "g1",
+          "text": "Sal{u}t, t{u} es français ?",
+          "pt": "Oi, você é francês?",
+          "tip": "Faça bico nas letras marcadas, com a língua na frente."
+        },
+        {
+          "id": "g2",
+          "text": "Bonj{ou}r, v{ou}s êtes à T{ou}l{ou}se ?",
+          "pt": "Bom dia, vocês estão em Toulouse?",
+          "tip": "Aqui é o nosso “u”: a língua vai para trás."
+        },
+        {
+          "id": "g3",
+          "text": "T{u} es {où}, à T{ou}rs ?",
+          "pt": "Você está onde, em Tours?",
+          "tip": "Agora os dois sons juntos: língua na frente em tu, atrás em où e Tours."
+        }
+      ]
+    },
+    {
+      "type": "twister",
+      "label": "Trava-língua",
+      "cta": "Concluir a lição",
+      "title": "Encare o trava-língua",
+      "subtitle": "Comece devagar. A velocidade vem depois.",
+      "id": "tl",
+      "text": "T{u} as v{u} la tort{u}e dans la r{u}e ?",
+      "pt": "Você viu a tartaruga na rua?",
+      "tip": "Todas as letras marcadas têm o mesmo som. O bico não sai do lugar!"
+    }
+  ]
+}

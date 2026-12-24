@@ -1,0 +1,333 @@
+{
+  "lessonId": "fr-a1-v5-047",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Você aguenta o ritmo?",
+  "goal": "Usar prendre para falar de transporte, comida, fotos e banho.",
+  "startLabel": "Começar o treino",
+  "newItems": [
+    {
+      "word": "prendre le métro",
+      "pt": "pegar o metrô",
+      "kind": "collocation"
+    },
+    {
+      "word": "prendre un café",
+      "pt": "tomar um café",
+      "kind": "collocation"
+    },
+    {
+      "word": "prendre une photo",
+      "pt": "tirar uma foto",
+      "kind": "collocation"
+    },
+    {
+      "word": "prendre une douche",
+      "pt": "tomar banho",
+      "kind": "collocation"
+    }
+  ],
+  "cast": [
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Um verbo, quatro cenas",
+      "subtitle": "Prendre é pegar, tomar e tirar. Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/prendre-metro.webp",
+          "sentence": "Lucas prend le métro.",
+          "pt": "Lucas pega o metrô."
+        },
+        {
+          "image": "/images/lessons/prendre-cafe.webp",
+          "sentence": "Ils prennent un café.",
+          "pt": "Eles tomam um café."
+        },
+        {
+          "image": "/images/lessons/prendre-photo.webp",
+          "sentence": "Camille prend une photo.",
+          "pt": "Camille tira uma foto."
+        },
+        {
+          "image": "/images/lessons/prendre-douche.webp",
+          "sentence": "Je prends une douche.",
+          "pt": "Eu tomo banho."
+        }
+      ],
+      "tip": "Com comida e bebida, prendre é “tomar” ou “comer”. É muito usado para fazer pedidos."
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte as seis formas",
+      "subtitle": "A primeira parte muda no plural. Fique de olho.",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "prend",
+          "ending": "s",
+          "options": [
+            "s",
+            "t",
+            "–"
+          ],
+          "audio": "je prends",
+          "hint": "Je e tu terminam igual neste verbo."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "prend",
+          "ending": "s",
+          "options": [
+            "s",
+            "t",
+            "–"
+          ],
+          "audio": "tu prends",
+          "hint": "Tu quase sempre termina com s: tu parles, tu vas."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "prend",
+          "ending": "–",
+          "options": [
+            "s",
+            "t",
+            "–"
+          ],
+          "audio": "il prend",
+          "hint": "A raiz já termina em d. Não precisa de mais nada."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "pren",
+          "ending": "ons",
+          "options": [
+            "ons",
+            "ez",
+            "ent"
+          ],
+          "audio": "nous prenons",
+          "hint": "Pense em outros verbos: nous parlons, nous habitons."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "pren",
+          "ending": "ez",
+          "options": [
+            "ons",
+            "ez",
+            "ent"
+          ],
+          "audio": "vous prenez",
+          "hint": "Pense em outros verbos: vous parlez, vous habitez."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "prenn",
+          "ending": "ent",
+          "options": [
+            "ons",
+            "ez",
+            "ent"
+          ],
+          "audio": "ils prennent",
+          "hint": "Pense em outros verbos: ils parlent, elles habitent."
+        }
+      ],
+      "tip": "Prends e prend têm o mesmo som: o d e o s são mudos. Em prennent você ouve o n, mas não o ent."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "prendre",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "nous",
+          "options": [
+            "prenons",
+            "prenez",
+            "prennent"
+          ],
+          "answer": "prenons"
+        },
+        {
+          "id": "s2",
+          "subject": "tu",
+          "options": [
+            "prend",
+            "prends",
+            "prenez"
+          ],
+          "answer": "prends"
+        },
+        {
+          "id": "s3",
+          "subject": "elles",
+          "options": [
+            "prend",
+            "prenons",
+            "prennent"
+          ],
+          "answer": "prennent"
+        },
+        {
+          "id": "s4",
+          "subject": "on",
+          "options": [
+            "prenons",
+            "prend",
+            "prends"
+          ],
+          "answer": "prend"
+        },
+        {
+          "id": "s5",
+          "subject": "vous",
+          "options": [
+            "prenez",
+            "prends",
+            "prennent"
+          ],
+          "answer": "prenez"
+        },
+        {
+          "id": "s6",
+          "subject": "je",
+          "options": [
+            "prend",
+            "prenons",
+            "prends"
+          ],
+          "answer": "prends"
+        },
+        {
+          "id": "s7",
+          "subject": "Camille",
+          "options": [
+            "prends",
+            "prend",
+            "prennent"
+          ],
+          "answer": "prend"
+        },
+        {
+          "id": "s8",
+          "subject": "Lucas et Camille",
+          "options": [
+            "prennent",
+            "prend",
+            "prenez"
+          ],
+          "answer": "prennent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "O sábado do Lucas",
+      "subtitle": "Lucas conta a manhã dele. Complete com a forma certa.",
+      "steps": [
+        {
+          "id": "u1",
+          "time": "8 h 00",
+          "image": "/images/lessons/prendre-douche.webp",
+          "sentence": "Je ___ une douche.",
+          "pt": "Eu tomo banho.",
+          "options": [
+            "prends",
+            "prend",
+            "prenons"
+          ],
+          "answer": "prends",
+          "hint": "Quem fala é je. Je e tu terminam com s."
+        },
+        {
+          "id": "u2",
+          "time": "9 h 00",
+          "image": "/images/lessons/prendre-cafe.webp",
+          "sentence": "Camille et moi, nous ___ un café.",
+          "pt": "Camille e eu tomamos um café.",
+          "options": [
+            "prennent",
+            "prenez",
+            "prenons"
+          ],
+          "answer": "prenons",
+          "hint": "Camille et moi é a mesma coisa que nous."
+        },
+        {
+          "id": "u3",
+          "time": "9 h 40",
+          "image": "/images/lessons/prendre-metro.webp",
+          "sentence": "On ___ le métro.",
+          "pt": "A gente pega o metrô.",
+          "options": [
+            "prends",
+            "prend",
+            "prenons"
+          ],
+          "answer": "prend",
+          "hint": "On é “a gente”: segue il e elle."
+        },
+        {
+          "id": "u4",
+          "time": "10 h 30",
+          "image": "/images/lessons/prendre-photo.webp",
+          "sentence": "Camille ___ une photo.",
+          "pt": "Camille tira uma foto.",
+          "options": [
+            "prend",
+            "prennent",
+            "prends"
+          ],
+          "answer": "prend",
+          "hint": "Camille é elle."
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E a sua manhã? Diga duas coisas que você toma ou pega, com prendre.",
+        "models": [
+          "Le matin, je prends une douche et je prends un café.",
+          "Je prends un café et je prends le bus."
+        ],
+        "mustHave": [
+          "je prends",
+          "duas coisas diferentes que combinam com prendre"
+        ],
+        "help": "Le matin, je prends…"
+      },
+      "done": "Treino completo! Prendre já serve para o café, o banho, o metrô e as fotos."
+    }
+  ]
+}

@@ -125,10 +125,10 @@ export function useOralProduction({
     outcomeLoggedRef.current = false;
     setPhase('requesting-mic');
 
-    await recorder.start();
-    if (recorder.error) {
+    const startError = await recorder.start();
+    if (startError) {
       setPhase('idle');
-      setRecordError(recorder.error);
+      setRecordError(startError);
       return;
     }
     setPhase('recording');

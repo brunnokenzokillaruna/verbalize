@@ -1,0 +1,275 @@
+{
+  "lessonId": "fr-a1-v5-044",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Você consegue descobrir a regra?",
+  "goal": "Dizer o que você come e bebe com du, de la, de l' e des.",
+  "startLabel": "Começar a investigar",
+  "newItems": [
+    {
+      "word": "du pain",
+      "pt": "pão",
+      "kind": "chunk"
+    },
+    {
+      "word": "de la confiture",
+      "pt": "geleia",
+      "kind": "chunk"
+    },
+    {
+      "word": "de l'eau",
+      "pt": "água",
+      "kind": "chunk"
+    },
+    {
+      "word": "des céréales",
+      "pt": "cereais",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "O que muda antes da comida?",
+      "subtitle": "Toque nas frases para ouvir. Em português, nada aparece antes de “pão”, “geleia” ou “água”.",
+      "sentences": [
+        {
+          "before": "Je mange",
+          "mark": "du",
+          "after": "pain.",
+          "pt": "Eu como pão.",
+          "tone": "blue",
+          "base": "le pain"
+        },
+        {
+          "before": "Je mange",
+          "mark": "de la",
+          "after": "confiture.",
+          "pt": "Eu como geleia.",
+          "tone": "pink",
+          "base": "la confiture"
+        },
+        {
+          "before": "Je mange",
+          "mark": "des",
+          "after": "céréales.",
+          "pt": "Eu como cereais.",
+          "tone": "yellow",
+          "base": "les céréales"
+        },
+        {
+          "before": "Je voudrais",
+          "mark": "de l'",
+          "after": "eau.",
+          "pt": "Eu gostaria de água.",
+          "tone": "grey",
+          "base": "l'eau"
+        }
+      ],
+      "clue": "Compare as cores. Será que o le, o la, o les e o l' têm algo a ver com isso?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Ninguém contou a regra ainda. Siga o padrão que você viu.",
+      "items": [
+        {
+          "id": "d1",
+          "base": "le beurre",
+          "sentence": "Je mange ___ beurre.",
+          "pt": "Eu como manteiga.",
+          "options": [
+            "du",
+            "de la",
+            "des"
+          ],
+          "answer": "du",
+          "hint": "A palavra é le beurre. Olhe o que aconteceu com le pain.",
+          "right": "Isso! Le beurre vira du beurre."
+        },
+        {
+          "id": "d2",
+          "base": "la salade de fruits",
+          "sentence": "Elle mange ___ salade de fruits.",
+          "pt": "Ela come salada de frutas.",
+          "options": [
+            "du",
+            "de la",
+            "des"
+          ],
+          "answer": "de la",
+          "hint": "A palavra é la salade. Olhe o que aconteceu com la confiture.",
+          "right": "Isso! La salade vira de la salade."
+        },
+        {
+          "id": "d3",
+          "base": "les œufs",
+          "sentence": "Tu manges ___ œufs ?",
+          "pt": "Você come ovos?",
+          "options": [
+            "du",
+            "de l'",
+            "des"
+          ],
+          "answer": "des",
+          "hint": "São vários: les œufs. Olhe o que aconteceu com les céréales.",
+          "right": "Isso! Les œufs vira des œufs."
+        },
+        {
+          "id": "d4",
+          "base": "l'ananas",
+          "sentence": "Il mange ___ ananas.",
+          "pt": "Ele come abacaxi.",
+          "options": [
+            "du",
+            "de la",
+            "de l'"
+          ],
+          "answer": "de l'",
+          "hint": "Ananas começa com vogal: l'ananas. Olhe o que aconteceu com l'eau.",
+          "right": "Você descobriu a regra inteira! L'ananas vira de l'ananas."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "A regra cabe em uma tela",
+      "subtitle": "Para falar de uma quantidade que você não conta: “um pouco de”, “alguns”.",
+      "rows": [
+        {
+          "from": "le",
+          "to": "du",
+          "example": "du beurre",
+          "pt": "manteiga",
+          "tone": "blue"
+        },
+        {
+          "from": "la",
+          "to": "de la",
+          "example": "de la confiture",
+          "pt": "geleia",
+          "tone": "pink"
+        },
+        {
+          "from": "l'",
+          "to": "de l'",
+          "example": "de l'eau",
+          "pt": "água",
+          "tone": "grey"
+        },
+        {
+          "from": "les",
+          "to": "des",
+          "example": "des céréales",
+          "pt": "cereais",
+          "tone": "yellow"
+        }
+      ],
+      "note": "De l' aparece antes de vogal ou de h mudo, no masculino e no feminino.",
+      "tip": "Du pain é pão, um pouco de pão. Un pain é um pão inteiro."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Uma das frases é a tradução ao pé da letra. Fuja dela.",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “eu como pão”.",
+          "options": [
+            "Je mange pain.",
+            "Je mange du pain."
+          ],
+          "answer": 1,
+          "right": "Escapou! Em francês, a comida quase nunca vem sozinha.",
+          "hint": "Em português dizemos só “como pão”. Em francês falta uma palavrinha antes."
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “pão com manteiga”.",
+          "options": [
+            "du pain avec du beurre",
+            "du pain avec de le beurre"
+          ],
+          "answer": 0,
+          "right": "Isso! De + le não existe em francês: vira sempre du.",
+          "hint": "Lembre da regra: le beurre vira…"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “eu adoro geleia”.",
+          "options": [
+            "J'adore de la confiture.",
+            "J'adore la confiture."
+          ],
+          "answer": 1,
+          "right": "Isso! Com aimer e adorer você fala do gosto em geral, e usa le, la, l' ou les.",
+          "hint": "Aqui não é um pouco de geleia. É geleia em geral, sempre."
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Troque le, la, l' e les pela forma certa.",
+      "words": [
+        "le pain",
+        "le beurre",
+        "la confiture",
+        "les céréales",
+        "les œufs",
+        "le yaourt",
+        "la salade de fruits"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Conte o que você come de manhã. Use pelo menos duas comidas.",
+          "models": [
+            "Le matin, je mange du pain avec de la confiture.",
+            "Je mange des céréales et du yaourt."
+          ],
+          "mustHave": [
+            "je mange",
+            "pelo menos duas comidas, com du, de la, de l' ou des quando a quantidade não é contada"
+          ],
+          "help": "Le matin, je mange…"
+        },
+        {
+          "id": "c2",
+          "task": "Você está no café. Peça água e pão com educação.",
+          "models": [
+            "Je voudrais de l'eau et du pain, s'il vous plaît.",
+            "De l'eau et du pain, s'il vous plaît."
+          ],
+          "mustHave": [
+            "de l'eau",
+            "du pain",
+            "s'il vous plaît"
+          ],
+          "help": "Je voudrais…"
+        }
+      ],
+      "done": "Perfeito! Você já sabe dizer o que come e o que bebe sem contar pedaço por pedaço."
+    }
+  ]
+}

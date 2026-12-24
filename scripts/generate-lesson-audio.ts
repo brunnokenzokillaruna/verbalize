@@ -1,0 +1,101 @@
+/**
+ * Records every line of the prepared lessons once, in public/audio/lessons.
+ * Lines that already have a file are skipped, so running it again costs nothing.
+ *
+ *   npx tsx scripts/generate-lesson-audio.ts            shows what is missing and its cost
+ *   npx tsx scripts/generate-lesson-audio.ts --write    records it (needs ELEVENLABS_API_KEY and ffmpeg)
+ */
+import { spawnSync } from 'node:child_process';
+import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { basename, dirname, join } from 'node:path';
+import { getCharacterVoice, recordedLinePath, spokenText } from '../lib/characterVoices';
+import { ELEVENLABS_MODEL_ID, LEARNER_VOICE_SETTINGS } from '../lib/elevenLabsModel';
+import { getSeedLessonScript, listSeedLessonIds } from '../lib/lessonScripts';
+import { listSpokenLines } from '../lib/lessonScripts/spokenLines';
+
+const PARALLEL = 3;
+/** Mean volume of every file, so the waiter is as loud as the station agent. */
+const TARGET_DB = -20;
+/** Words the voice misreads when they stand alone, spelled the way they sound. */
+const SAY_AS: Record<string, string> = { pull: 'pul', eau: 'ô' };
+const PUBLIC = join(__dirname, '..', 'public');
+
+const recordings = new Map<string, { file: string; voiceId: string; who: string; text: string }>();
+for (const id of listSeedLessonIds()) {
+  const script = getSeedLessonScript(id);
+  if (!script) throw new Error(`Invalid script: ${id}`);
+  for (const { speaker, text } of listSpokenLines(script)) {
+    const voice = getCharacterVoice('fr', speaker);
+    if (!voice) throw new Error(`${id}: no voice for ${speaker}`);
+    const file = join(PUBLIC, recordedLinePath(voice, text));
+    recordings.set(file, { file, voiceId: voice.id, who: speaker, text: spokenText(text) });
+  }
+}
+
+const missing = [...recordings.values()].filter((r) => !existsSync(r.file));
+const credits = missing.reduce((sum, r) => sum + r.text.length, 0);
+console.log(`${recordings.size} lines, ${missing.length} to record, about ${credits} credits`);
+
+const folder = join(PUBLIC, 'audio', 'lessons');
+const unused = existsSync(folder)
+  ? readdirSync(folder).filter((f) => !recordings.has(join(folder, f)))
+  : [];
+if (unused.length > 0) console.log(`${unused.length} files no lesson uses any more`);
+
+function ffmpeg(args: string[], input: Buffer) {
+  const run = spawnSync('ffmpeg', ['-hide_banner', '-i', '-', ...args], { input });
+  if (run.status !== 0) throw new Error(`ffmpeg: ${run.error ?? run.stderr}`);
+  return run;
+}
+
+function evenVolume(audio: Buffer): Buffer {
+  const report = ffmpeg(['-af', 'volumedetect', '-f', 'null', '-'], audio).stderr.toString();
+  const mean = Number(/mean_volume: (-?[\d.]+)/.exec(report)?.[1]);
+  if (Number.isNaN(mean)) throw new Error('ffmpeg: no volume found');
+  const filter = `volume=${(TARGET_DB - mean).toFixed(1)}dB,alimiter=limit=0.89:level=false`;
+  return ffmpeg(['-af', filter, '-b:a', '64k', '-f', 'mp3', '-'], audio).stdout;
+}
+
+async function record({ file, voiceId, who, text }: (typeof missing)[number]) {
+  const url = `https://api.elevenlabs.io/v1/text-to-speech/${voiceId}?output_format=mp3_44100_128`;
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: {
+        'xi-api-key': process.env.ELEVENLABS_API_KEY ?? '',
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        text: SAY_AS[text] ?? text,
+        model_id: ELEVENLABS_MODEL_ID,
+        language_code: 'fr',
+        voice_settings: LEARNER_VOICE_SETTINGS,
+      }),
+    });
+    if (res.ok) {
+      mkdirSync(dirname(file), { recursive: true });
+      writeFileSync(file, evenVolume(Buffer.from(await res.arrayBuffer())));
+      console.log(`${basename(file)}  ${who}: ${text}`);
+      return;
+    }
+    const busy = res.status === 429 || res.status === 409 || res.status >= 500;
+    if (!busy || attempt === 4) throw new Error(`${res.status} ${await res.text()}`);
+    await new Promise((resolve) => setTimeout(resolve, 2000 * attempt));
+  }
+}
+
+async function main() {
+  if (!process.argv.includes('--write')) return;
+  for (const name of unused) rmSync(join(folder, name));
+  const queue = [...missing];
+  await Promise.all(
+    Array.from({ length: PARALLEL }, async () => {
+      for (let next = queue.shift(); next; next = queue.shift()) await record(next);
+    }),
+  );
+}
+
+main().catch((error) => {
+  console.error(error);
+  process.exit(1);
+});

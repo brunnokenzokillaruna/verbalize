@@ -1,22 +1,30 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 import { LessonProgressHeader } from '@/components/lesson/LessonProgressHeader';
 import { LessonStepBoundary } from '@/components/lesson/LessonStepBoundary';
 import type { LoadedLessonScript, ScriptItemSignal, ScriptStage } from '@/lib/lessonScripts/schema';
 import { useLessonStore } from '@/store/lessonStore';
 import { ActStage } from './ActStage';
+import { CompareStage, OpinionStage, StoryStage, TrueFalseStage } from './CultureStages';
 import { DescribeStage } from './DescribeStage';
 import { ExploreStage } from './ExploreStage';
+import { ChatStage, HunchStage, OriginStage, RegisterStage } from './ExpressionStages';
+import type { FreeAnswer } from './FreePrompt';
+import { CreateStage, DiscoverStage, ObserveStage, RuleStage, TrapStage } from './GrammarStages';
 import { GuessStage } from './GuessStage';
+import { LessonFrame } from './LessonFrame';
 import { ListenStage } from './ListenStage';
 import { ListenTapStage } from './ListenTapStage';
 import { MemoryStage } from './MemoryStage';
+import { BriefingStage, MissionStage, OutcomeStage } from './MissionStages';
 import { Opening } from './Opening';
+import { ContrastStage, MouthStage, RecordStage, TwisterStage } from './PronunciationStages';
 import { ReadStage } from './ReadStage';
 import { ReportError } from './ReportError';
 import { getLessonTypeTheme } from './theme';
 import type { DialogueAudio, StageProps } from './types';
+import { ActionStage, BuildStage, SprintStage, UseStage } from './VerbStages';
 
 interface ScriptedLessonProps {
   loaded: LoadedLessonScript;
@@ -48,6 +56,54 @@ function StageContent(props: StageProps<ScriptStage>) {
       return <ListenTapStage {...props} stage={stage} />;
     case 'describe':
       return <DescribeStage {...props} stage={stage} />;
+    case 'observe':
+      return <ObserveStage {...props} stage={stage} />;
+    case 'discover':
+      return <DiscoverStage {...props} stage={stage} />;
+    case 'rule':
+      return <RuleStage {...props} stage={stage} />;
+    case 'trap':
+      return <TrapStage {...props} stage={stage} />;
+    case 'create':
+      return <CreateStage {...props} stage={stage} />;
+    case 'action':
+      return <ActionStage {...props} stage={stage} />;
+    case 'build':
+      return <BuildStage {...props} stage={stage} />;
+    case 'sprint':
+      return <SprintStage {...props} stage={stage} />;
+    case 'use':
+      return <UseStage {...props} stage={stage} />;
+    case 'hunch':
+      return <HunchStage {...props} stage={stage} />;
+    case 'origin':
+      return <OriginStage {...props} stage={stage} />;
+    case 'register':
+      return <RegisterStage {...props} stage={stage} />;
+    case 'chat':
+      return <ChatStage {...props} stage={stage} />;
+    case 'contrast':
+      return <ContrastStage {...props} stage={stage} />;
+    case 'mouth':
+      return <MouthStage {...props} stage={stage} />;
+    case 'record':
+      return <RecordStage {...props} stage={stage} />;
+    case 'twister':
+      return <TwisterStage {...props} stage={stage} />;
+    case 'briefing':
+      return <BriefingStage {...props} stage={stage} />;
+    case 'mission':
+      return <MissionStage {...props} stage={stage} />;
+    case 'outcome':
+      return <OutcomeStage {...props} stage={stage} />;
+    case 'story':
+      return <StoryStage {...props} stage={stage} />;
+    case 'truefalse':
+      return <TrueFalseStage {...props} stage={stage} />;
+    case 'compare':
+      return <CompareStage {...props} stage={stage} />;
+    case 'opinion':
+      return <OpinionStage {...props} stage={stage} />;
   }
 }
 
@@ -65,17 +121,23 @@ export function ScriptedLesson({
   const stageIndex = useLessonStore((s) => s.scriptStage);
   const setStageIndex = useLessonStore((s) => s.setScriptStage);
   const [detail, setDetail] = useState<string | undefined>();
+  const [answers, setAnswers] = useState<Record<string, FreeAnswer>>({});
   const signals = useRef(new Map<string, ScriptItemSignal>());
   const { ink } = getLessonTypeTheme(script.tag);
   const stage = script.stages[stageIndex];
 
-  useEffect(() => {
-    window.scrollTo({ top: 0 });
-  }, [stageIndex]);
-
   const onItem = useCallback((signal: ScriptItemSignal) => {
     if (!signals.current.has(signal.itemId)) signals.current.set(signal.itemId, signal);
   }, []);
+
+  const onAnswer = useCallback((turnId: string, answer: FreeAnswer) => {
+    setAnswers((now) => ({ ...now, [turnId]: answer }));
+  }, []);
+
+  function goBack() {
+    setDetail(undefined);
+    setStageIndex(stageIndex - 1);
+  }
 
   function goNext() {
     audio.stop();
@@ -96,37 +158,38 @@ export function ScriptedLesson({
     );
 
   return (
-    <>
-      <LessonProgressHeader
-        currentStage={stage.type}
-        stages={script.stages.map((s) => ({ key: s.type, label: s.label }))}
-        accent={ink}
-        title={title}
-        stageDetail={detail}
-        onExit={onExit}
-        onAskTutor={onAskTutor}
-      />
-      <main className="vz-tactile mx-auto max-w-lg px-4 pt-5 pb-40 sm:px-6 sm:pt-8 md:max-w-2xl lg:max-w-4xl">
-        <LessonStepBoundary stepKey={`scripted-${stage.type}`}>
-          <StageContent
-            key={stage.type}
-            script={script}
-            stage={stage}
-            audio={audio}
-            onItem={onItem}
-            onDetail={setDetail}
-            onNext={goNext}
-          />
-          {canReport && (
-            <ReportError
-              key={`report-${stage.type}`}
-              lessonId={script.lessonId}
-              version={version}
-              stage={stage.label}
-            />
-          )}
-        </LessonStepBoundary>
-      </main>
-    </>
+    <LessonFrame
+      key={stage.type}
+      header={
+        <LessonProgressHeader
+          currentStage={stage.type}
+          stages={script.stages.map((s) => ({ key: s.type, label: s.label }))}
+          accent={ink}
+          title={title}
+          stageDetail={detail}
+          onExit={onExit}
+          onAskTutor={onAskTutor}
+        />
+      }
+      extra={
+        canReport && (
+          <ReportError lessonId={script.lessonId} version={version} stage={stage.label} />
+        )
+      }
+    >
+      <LessonStepBoundary stepKey={`scripted-${stage.type}`}>
+        <StageContent
+          script={script}
+          stage={stage}
+          audio={audio}
+          onItem={onItem}
+          onDetail={setDetail}
+          onNext={goNext}
+          answers={answers}
+          onAnswer={onAnswer}
+          onBack={goBack}
+        />
+      </LessonStepBoundary>
+    </LessonFrame>
   );
 }

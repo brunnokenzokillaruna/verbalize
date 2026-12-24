@@ -16,10 +16,12 @@ import {
   healthAfterReport,
   type ScriptHealth,
 } from './lib/lessonScripts/lifecycle';
+import { getCharacterVoice, recordedLinePath } from './lib/characterVoices';
+import { listSpokenLines } from './lib/lessonScripts/spokenLines';
 import { scriptToHook } from './lib/lessonScripts/toHook';
 
 const ids = listSeedLessonIds();
-assert.equal(ids.length, 2);
+assert.equal(ids.length, 8);
 for (const id of ids) {
   assert.ok(hasLessonScript(id), `${id} is listed in ids.ts`);
   const script = getSeedLessonScript(id)!;
@@ -28,6 +30,14 @@ for (const id of ids) {
   assert.equal(lesson.tag, script.tag, `${id} keeps the tag of the curriculum`);
   const raw = JSON.stringify(script);
   assert.ok(!/euro|€/i.test(raw), `${id} has no euros`);
+  for (const { speaker, text } of listSpokenLines(script)) {
+    const voice = getCharacterVoice('fr', speaker);
+    assert.ok(voice, `${id}: ${speaker} has a voice`);
+    assert.ok(
+      existsSync(`public${recordedLinePath(voice, text)}`),
+      `${id}: "${text}" (${speaker}) is recorded; run scripts/generate-lesson-audio.ts --write`,
+    );
+  }
   for (const [path] of raw.matchAll(/\/images\/[\w-]+\/[\w-]+\.webp/g)) {
     assert.ok(existsSync(`public${path}`), `${path} exists`);
   }

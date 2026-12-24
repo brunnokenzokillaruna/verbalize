@@ -12,6 +12,7 @@ import {
   GOOGLE_DIALOGUE_VOICES,
   assignDialogueVoices,
   getDialogueVoicePortrait,
+  seededRandom,
 } from '../lib/dialogueVoices';
 
 let failed = 0;
@@ -86,9 +87,8 @@ for (const language of ['fr', 'en'] as const) {
     }
   }
 }
-// ElevenLabs female voices are shared by both languages (free plan has 6).
 const uniqueNames = new Set(allNames);
-assert('Voice names are unique per voice', uniqueNames.size === allNames.length - 6, `${uniqueNames.size}/${allNames.length}`);
+assert('Voice names are unique per voice', uniqueNames.size === allNames.length, `${uniqueNames.size}/${allNames.length}`);
 
 const pair = new Map([
   ['Lucas', 'male' as const],
@@ -111,6 +111,16 @@ const seen = new Set(
   Array.from({ length: 60 }, () => assignDialogueVoices(pair, GOOGLE_DIALOGUE_VOICES.fr, (n) => n).get('Camille')),
 );
 assert('Random pick spreads over the female pool', seen.size >= 5, `${seen.size}`);
+
+const draw = (text: string) =>
+  [...assignDialogueVoices(pair, ELEVENLABS_DIALOGUE_VOICES.fr, (v) => v.name, [], seededRandom(text)).values()]
+    .map((v) => v.name)
+    .join();
+assert('The same dialogue always gets the same voices', draw('Bonjour !') === draw('Bonjour !'));
+assert(
+  'Different dialogues get different voices',
+  new Set(Array.from({ length: 40 }, (_, i) => draw(`Bonjour ${i}`))).size > 10,
+);
 
 if (failed > 0) {
   console.error(`\n${failed} failed`);

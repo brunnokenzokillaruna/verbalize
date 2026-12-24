@@ -5,8 +5,10 @@ import { Check } from 'lucide-react';
 import { useAudio } from '@/hooks/useAudio';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import type { LessonScript, StageOf } from '@/lib/lessonScripts/schema';
+import { GapQuestion } from './GapQuestion';
 import { SceneLayout, SceneView } from './SceneView';
 import { SpokenAnswer, type AcceptedAnswer } from './SpokenAnswer';
+import { STAGE } from './LessonFrame';
 import { getLessonTypeTheme } from './theme';
 import type { StageProps } from './types';
 import { useFirstTry } from './useFirstTry';
@@ -65,12 +67,12 @@ export function DescribeStage({
   }
 
   return (
-    <div className="flex flex-col gap-5">
+    <div className={STAGE}>
       <StageTitle>{stage.title}</StageTitle>
       <SceneLayout
         scene={<SceneView scene={script.scene!} language={script.language} color={cover} />}
       >
-        {finished.length > 0 && (
+        {solved && isLast && (
           <ul className="flex flex-col gap-1.5">
             {finished.map((sentence, i) => (
               <li
@@ -85,9 +87,9 @@ export function DescribeStage({
           </ul>
         )}
         {!solved && step.kind === 'complete' && (
-          <CompleteStep
+          <GapQuestion
             key={step.id}
-            step={step}
+            item={step}
             language={script.language}
             onRight={answered}
             onWrong={mistaken}
@@ -125,11 +127,7 @@ export function DescribeStage({
       <NextBar
         label={isLast ? stage.cta : 'Próxima'}
         disabledLabel={
-          solved
-            ? null
-            : step.kind === 'speak'
-              ? 'Fale ou escreva para concluir'
-              : 'Complete a frase'
+          solved ? null : step.kind === 'speak' ? 'Fale ou escreva' : 'Complete a frase'
         }
         onClick={next}
       />
@@ -142,38 +140,6 @@ interface StepProps<K extends Step['kind']> {
   language: string;
   onRight: (sentence: string) => void;
   onWrong: () => void;
-}
-
-function CompleteStep({ step, language, onRight, onWrong }: StepProps<'complete'>) {
-  const [wrong, setWrong] = useState<string[]>([]);
-  return (
-    <div className="flex flex-col gap-4">
-      <div>
-        <p lang={language} className="text-text-primary text-[22px] font-bold">
-          {step.sentence}
-        </p>
-        <p className="text-text-secondary text-[16px]">{step.pt}</p>
-      </div>
-      <div className="grid grid-cols-3 gap-2.5">
-        {step.options.map((option) => (
-          <OptionButton
-            key={option}
-            lang={language}
-            state={wrong.includes(option) ? 'wrong' : 'idle'}
-            disabled={wrong.includes(option)}
-            onClick={() => {
-              if (option === step.answer) return onRight(step.sentence.replace('___', option));
-              setWrong((now) => [...now, option]);
-              onWrong();
-            }}
-          >
-            {option}
-          </OptionButton>
-        ))}
-      </div>
-      {wrong.length > 0 && <TucaSays expression="quase">{step.hint}</TucaSays>}
-    </div>
-  );
 }
 
 function OrderStep({ step, language, onRight, onWrong }: StepProps<'order'>) {

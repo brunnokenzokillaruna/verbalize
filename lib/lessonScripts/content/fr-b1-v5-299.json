@@ -1,0 +1,242 @@
+{
+  "lessonId": "fr-b1-v5-299",
+  "language": "fr",
+  "tag": "CULT",
+  "question": "Por que o sexto ano deles é antes do quinto?",
+  "goal": "Contar como funciona a escola na França e comparar com a do Brasil.",
+  "startLabel": "Abrir a história",
+  "newItems": [
+    {
+      "word": "passer un examen",
+      "pt": "fazer uma prova",
+      "kind": "collocation"
+    },
+    {
+      "word": "avoir la moyenne",
+      "pt": "tirar a média",
+      "kind": "collocation"
+    },
+    {
+      "word": "le collège",
+      "pt": "a escola dos 11 aos 15 anos",
+      "kind": "word"
+    },
+    {
+      "word": "le lycée",
+      "pt": "o ensino médio",
+      "kind": "word"
+    },
+    {
+      "word": "s'inscrire à l'université",
+      "pt": "se inscrever na universidade",
+      "kind": "collocation"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "story",
+      "label": "História",
+      "cta": "Terminei de ler",
+      "title": "A escola de Camille",
+      "narrator": "camille",
+      "pages": [
+        {
+          "title": "Le premier jour",
+          "image": "/images/lessons/ecole-album.webp",
+          "text": "Regarde, Lucas : là, j'ai six ans, et c'est mon premier jour au CP. Avant, j'étais à la maternelle, parce qu'en France, l'école est obligatoire dès trois ans. Ensuite, on passe cinq ans à l'école élémentaire, où on apprend à lire, à écrire et à compter.",
+          "pt": "Olha, Lucas: aqui eu tenho seis anos, e é o meu primeiro dia no CP. Antes, eu estava na maternelle, porque na França a escola é obrigatória a partir dos três anos. Depois, a gente passa cinco anos na école élémentaire, onde aprende a ler, a escrever e a contar.",
+          "notes": [
+            {
+              "phrase": "CP",
+              "pt": "Cours préparatoire: o primeiro ano da école élémentaire."
+            },
+            {
+              "phrase": "la maternelle",
+              "pt": "A educação infantil, dos 3 aos 6 anos."
+            },
+            {
+              "phrase": "dès trois ans",
+              "pt": "“A partir dos três anos.” Dès marca o momento em que algo começa."
+            }
+          ]
+        },
+        {
+          "title": "Les numéros à l'envers",
+          "image": "/images/lessons/ecole-college.webp",
+          "text": "À onze ans, je suis entrée au collège, en sixième. C'est drôle, non ? On commence en sixième et on finit en troisième : les numéros descendent ! À midi, je mangeais à la cantine avec mes amies. Et à la fin du collège, on passe le brevet, notre premier grand examen.",
+          "pt": "Aos onze anos, entrei no collège, na sixième. É engraçado, não? A gente começa na sexta e termina na terceira: os números descem! Ao meio-dia, eu comia na cantina com as minhas amigas. E no fim do collège a gente faz o brevet, a nossa primeira grande prova.",
+          "notes": [
+            {
+              "phrase": "collège",
+              "pt": "Não é “colégio” em geral: é a etapa dos 11 aos 15 anos, mais ou menos."
+            },
+            {
+              "phrase": "on passe le brevet",
+              "pt": "Passer un examen é fazer a prova, e não ser aprovado. Ser aprovado é réussir."
+            },
+            {
+              "phrase": "la cantine",
+              "pt": "O refeitório da escola, com almoço completo."
+            }
+          ]
+        },
+        {
+          "title": "Le bac",
+          "image": "/images/lessons/ecole-bac.webp",
+          "text": "Après, j'ai passé trois ans au lycée : la seconde, la première et la terminale. À la fin, tout le monde ne parle que du bac. Les notes vont de zéro à vingt, et il faut avoir dix de moyenne pour réussir. Moi, j'ai eu douze ! Avec le bac, on peut s'inscrire à l'université.",
+          "pt": "Depois, passei três anos no lycée: a seconde, a première e a terminale. No fim, todo mundo só fala do bac. As notas vão de zero a vinte, e é preciso ter média dez para passar. Eu tirei doze! Com o bac, dá para se inscrever na universidade.",
+          "notes": [
+            {
+              "phrase": "ne parle que du bac",
+              "pt": "Ne… que é “só”: todo mundo só fala do bac."
+            },
+            {
+              "phrase": "du bac",
+              "pt": "Le bac é o baccalauréat, o exame e o diploma do fim do lycée."
+            },
+            {
+              "phrase": "dix de moyenne",
+              "pt": "Média dez, de um total de vinte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "label": "V ou F",
+      "cta": "Comparar com o Brasil",
+      "title": "Verdadeiro ou falso?",
+      "subtitle": "Pense na história da Camille.",
+      "items": [
+        {
+          "id": "v1",
+          "statement": "En France, l'école est obligatoire dès six ans.",
+          "pt": "Na França, a escola é obrigatória a partir dos seis anos.",
+          "isTrue": false,
+          "explain": "É a partir dos três anos, já na maternelle."
+        },
+        {
+          "id": "v2",
+          "statement": "La première année du collège s'appelle la sixième.",
+          "pt": "O primeiro ano do collège se chama sixième.",
+          "isTrue": true,
+          "explain": "E a última é a troisième: os números descem."
+        },
+        {
+          "id": "v3",
+          "statement": "On passe le brevet à la fin du lycée.",
+          "pt": "Faz-se o brevet no fim do lycée.",
+          "isTrue": false,
+          "explain": "O brevet é no fim do collège. No fim do lycée vem o bac."
+        },
+        {
+          "id": "v4",
+          "statement": "Avec douze de moyenne, on réussit le bac.",
+          "pt": "Com média doze, passa-se no bac.",
+          "isTrue": true,
+          "explain": "Dez já é suficiente. Quem fica entre oito e dez ainda faz provas orais de recuperação."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "label": "No Brasil",
+      "cta": "Dar a minha opinião",
+      "title": "E no Brasil, como é?",
+      "subtitle": "Toque em uma linha para ouvir a frase em francês.",
+      "there": "Na França",
+      "rows": [
+        {
+          "topic": "Idade obrigatória",
+          "there": "Dos 3 aos 16 anos",
+          "brazil": "Dos 4 aos 17 anos",
+          "phrase": "L'école est obligatoire.",
+          "phrasePt": "A escola é obrigatória."
+        },
+        {
+          "topic": "Dos 11 aos 15 anos",
+          "there": "Collège, da sixième à troisième",
+          "brazil": "Anos finais do ensino fundamental, do 6º ao 9º ano",
+          "phrase": "Je suis entrée au collège à onze ans.",
+          "phrasePt": "Entrei no collège aos onze anos."
+        },
+        {
+          "topic": "Notas",
+          "there": "Em geral de 0 a 20, com média 10",
+          "brazil": "Em geral de 0 a 10; a média muda de escola para escola",
+          "phrase": "J'ai eu douze sur vingt.",
+          "phrasePt": "Tirei doze de vinte."
+        },
+        {
+          "topic": "Fim da escola",
+          "there": "Le bac dá o diploma e abre a universidade",
+          "brazil": "O diploma vem da escola; para a universidade, Enem ou vestibular",
+          "phrase": "Il a réussi son bac.",
+          "phrasePt": "Ele passou no bac."
+        }
+      ],
+      "tip": "Cuidado com os números: a sixième francesa parece o nosso sexto ano, mas a troisième é o nosso nono."
+    },
+    {
+      "type": "opinion",
+      "label": "Opinião",
+      "cta": "Concluir a lição",
+      "title": "E você, o que acha?",
+      "id": "op",
+      "subtitle": "Um grande exame no fim da escola é uma boa ideia? Não tem resposta certa.",
+      "choices": [
+        {
+          "label": "Je suis pour.",
+          "pt": "Sou a favor.",
+          "model": "Je suis pour un grand examen parce que c'est juste pour tout le monde.",
+          "help": "Je suis pour parce que…"
+        },
+        {
+          "label": "Je suis contre.",
+          "pt": "Sou contra.",
+          "model": "Je suis contre un grand examen parce que c'est trop stressant.",
+          "help": "Je suis contre parce que…"
+        }
+      ],
+      "reasons": [
+        {
+          "phrase": "c'est juste pour tout le monde",
+          "pt": "é justo para todos"
+        },
+        {
+          "phrase": "ça motive les élèves",
+          "pt": "motiva os alunos"
+        },
+        {
+          "phrase": "c'est trop stressant",
+          "pt": "é estressante demais"
+        },
+        {
+          "phrase": "un examen ne montre pas tout",
+          "pt": "uma prova não mostra tudo"
+        }
+      ],
+      "task": "Diga se você é a favor ou contra e explique por quê.",
+      "mustHave": [
+        "uma opinião, a favor ou contra",
+        "um motivo, com parce que, car ou outra ligação"
+      ],
+      "done": "Boa! Você explicou a sua opinião em francês, como numa conversa de verdade."
+    }
+  ]
+}

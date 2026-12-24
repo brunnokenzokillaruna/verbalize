@@ -9,10 +9,13 @@ import {
 } from '@/lib/speakerGender';
 import type { DialogueSpeakerVoice } from '@/lib/dialogueVoiceAvatars';
 import type { CharacterAlignment } from '@/lib/dialogueNarration';
+import { findCharacterVoiceById, getCharacterVoice } from '@/lib/characterVoices';
+import { ELEVENLABS_MODEL_ID, LEARNER_VOICE_SETTINGS } from '@/lib/elevenLabsModel';
 import { buildAudioCacheId } from '@/lib/audioCache';
 import {
   ELEVENLABS_DIALOGUE_VOICES,
   assignDialogueVoices,
+  seededRandom,
   type ElevenLabsDialogueVoice,
 } from '@/lib/dialogueVoices';
 import {
@@ -31,23 +34,13 @@ import { getCachedAudio, saveAudioCache } from '@/services/firestore';
 /* ------------------------------------------------------------------ */
 
 const ELEVENLABS_API_URL = 'https://api.elevenlabs.io/v1/text-to-speech';
-const ELEVENLABS_MODEL_ID = 'eleven_v3';
 /** Per line. Past this, the dialogue falls back to the Google voices. */
 const REQUEST_TIMEOUT_MS = 15_000;
 
-/** Learner-safe delivery: clearer, less theatrical than default v3 expressiveness. */
-const LEARNER_VOICE_SETTINGS = {
-  stability: 0.68,
-  similarity_boost: 0.75,
-  style: 0.25,
-  speed: 1.0,
-  use_speaker_boost: true,
-} as const;
-
 /* ── Voice configuration ─────────────────────────────────────────────
-   6 female + 6 male voices per language (lib/dialogueVoices.ts). Every
-   dialogue gets one female + one male voice (see resolveSpeakerGenders),
-   picked at random while skipping the voices of the previous lessons.  */
+   6 female + 6 male voices per language (lib/dialogueVoices.ts), plus the
+   fixed voices of the recurring characters (lib/characterVoices.ts). The
+   text of a dialogue decides its voices, so saved audio is always reused. */
 
 type ElevenLabsVoice = ElevenLabsDialogueVoice;
 
@@ -57,10 +50,10 @@ export type ElevenLabsDialogueResult = {
   speakerVoices: DialogueSpeakerVoice[];
 };
 
-/** Default voice for single phrases (unchanged per language). */
+/** Default voice for single phrases. */
 const SINGLE_SPEAKER_VOICE: Record<SupportedLanguage, ElevenLabsVoice> = {
-  fr: ELEVENLABS_DIALOGUE_VOICES.fr.male[0]!, // Charlie
-  en: ELEVENLABS_DIALOGUE_VOICES.fr.male[1]!, // George
+  fr: ELEVENLABS_DIALOGUE_VOICES.fr.female[0]!,
+  en: ELEVENLABS_DIALOGUE_VOICES.en.female[0]!,
 };
 
 const LANG_CODES: Record<SupportedLanguage, string> = {
@@ -93,6 +86,7 @@ async function persistElevenLabsLine(
   sourceKey: string,
   language: SupportedLanguage,
   audioBase64: string,
+  alignment?: CharacterAlignment | null,
 ): Promise<void> {
   const id = buildAudioCacheId('elevenlabs', ELEVENLABS_MODEL_ID, language, sourceKey);
   await saveAudioCache(id, {
@@ -103,17 +97,19 @@ async function persistElevenLabsLine(
     chunks: [audioBase64],
     mimeType: 'audio/mpeg',
     monolithic: false,
+    alignment: alignment ? JSON.stringify(alignment) : undefined,
   });
 }
 
 async function readPersistedElevenLabsLine(
   sourceKey: string,
   language: SupportedLanguage,
-): Promise<string | null> {
+): Promise<{ audioBase64: string; alignment: CharacterAlignment | null } | null> {
   const id = buildAudioCacheId('elevenlabs', ELEVENLABS_MODEL_ID, language, sourceKey);
   const doc = await getCachedAudio(id);
   const chunk = doc?.chunks?.[0];
-  return chunk?.length ? chunk : null;
+  if (!chunk?.length) return null;
+  return { audioBase64: chunk, alignment: doc?.alignment ? JSON.parse(doc.alignment) : null };
 }
 
 async function callElevenLabs(
@@ -136,11 +132,11 @@ async function callElevenLabs(
   // 2️⃣ Firestore hit
   const persisted = await readPersistedElevenLabsLine(key, language);
   if (persisted) {
-    audioCache.set(key, persisted);
+    audioCache.set(key, persisted.audioBase64);
     console.log(
       `⚡ [ElevenLabs Firestore Cache] HIT for: "${text.substring(0, 40)}..."`,
     );
-    return persisted;
+    return persisted.audioBase64;
   }
 
   // 3️⃣ API miss
@@ -173,7 +169,7 @@ async function callElevenLabs(
     const base64 = Buffer.from(buffer).toString('base64');
 
     audioCache.set(key, base64);
-    void persistElevenLabsLine(key, language, base64);
+    await persistElevenLabsLine(key, language, base64);
     console.log(
       `💾 [ElevenLabs Server Cache] SUCCESS: Generated & cached audio under key: "${key}" (Saved for future replays!)`
     );
@@ -195,12 +191,11 @@ async function callElevenLabsWithTimestamps(
   const cached = alignedAudioCache.get(key);
   if (cached) return cached;
 
-  // Firestore stores audio only (alignments stay in-memory / regenerated).
   const persisted = await readPersistedElevenLabsLine(key, language);
   if (persisted) {
-    const result = { audioBase64: persisted, alignment: null };
+    const result = persisted;
     alignedAudioCache.set(key, result);
-    audioCache.set(key, persisted);
+    audioCache.set(key, persisted.audioBase64);
     console.log(
       `⚡ [ElevenLabs Firestore Cache] HIT (timestamps path) for: "${text.substring(0, 40)}..."`,
     );
@@ -249,7 +244,8 @@ async function callElevenLabsWithTimestamps(
     };
     alignedAudioCache.set(key, result);
     audioCache.set(key, result.audioBase64);
-    void persistElevenLabsLine(key, language, result.audioBase64);
+    // Awaited: the server may stop right after the answer, and a lost write is paid for again.
+    await persistElevenLabsLine(key, language, result.audioBase64, result.alignment);
     return result;
   } catch (err) {
     console.error('[ElevenLabs timestamps] Fetch error:', err);
@@ -271,7 +267,6 @@ async function callElevenLabsWithTimestamps(
 async function synthesizeDialogueElevenLabsResult(
   lines: string[],
   language: SupportedLanguage,
-  avoidVoices: readonly string[] = [],
 ): Promise<ElevenLabsDialogueResult> {
   const apiKey = process.env.ELEVENLABS_API_KEY;
   if (!apiKey) {
@@ -286,8 +281,14 @@ async function synthesizeDialogueElevenLabsResult(
     genders,
     ELEVENLABS_DIALOGUE_VOICES[language],
     (voice) => voice.name,
-    avoidVoices,
+    [],
+    seededRandom(`${language}|${nonEmpty.join('\n')}`),
   );
+  // Recurring characters keep their own voice in every lesson.
+  for (const speaker of voices.keys()) {
+    const own = getCharacterVoice(language, speaker);
+    if (own) voices.set(speaker, own);
+  }
   const voiceBySpeaker = new Map<string, string>();
 
   // Free accounts have a limit of 2 concurrent requests.
@@ -350,9 +351,8 @@ export async function synthesizeDialogueElevenLabs(
 export async function synthesizeDialogueElevenLabsWithVoices(
   lines: string[],
   language: SupportedLanguage,
-  avoidVoices: string[] = [],
 ): Promise<ElevenLabsDialogueResult> {
-  return synthesizeDialogueElevenLabsResult(lines, language, avoidVoices);
+  return synthesizeDialogueElevenLabsResult(lines, language);
 }
 
 /**
@@ -368,6 +368,18 @@ export async function synthesizeSpeechElevenLabs(
 
   const voice = SINGLE_SPEAKER_VOICE[language];
   return callElevenLabs(text, voice.id, language, apiKey);
+}
+
+/** One line of a recurring character, for texts without a recording. Cached. */
+export async function synthesizeCharacterLine(
+  text: string,
+  language: SupportedLanguage,
+  voiceId: string,
+): Promise<string | null> {
+  const apiKey = process.env.ELEVENLABS_API_KEY;
+  const voice = findCharacterVoiceById(voiceId);
+  if (!apiKey || !voice || text.length > 600) return null;
+  return (await callElevenLabsWithTimestamps(text, voice.id, language, apiKey))?.audioBase64 ?? null;
 }
 
 /**

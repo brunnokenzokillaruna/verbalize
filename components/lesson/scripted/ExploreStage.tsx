@@ -6,9 +6,10 @@ import { useAudio } from '@/hooks/useAudio';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import type { StageOf } from '@/lib/lessonScripts/schema';
 import { SceneLayout, SceneView } from './SceneView';
+import { STAGE } from './LessonFrame';
 import { getLessonTypeTheme } from './theme';
 import type { StageProps } from './types';
-import { NextBar, SoundButton, StageTitle, TucaSays } from './ui';
+import { FOCUS_RING, NextBar, SoundButton, StageTitle, TucaSays } from './ui';
 import { getSceneVoice } from './voices';
 
 export function ExploreStage({ script, stage, onDetail, onNext }: StageProps<StageOf<'explore'>>) {
@@ -25,8 +26,13 @@ export function ExploreStage({ script, stage, onDetail, onNext }: StageProps<Sta
   useEffect(() => onDetail(`${seen.length} de ${total} palavras`), [seen.length, total, onDetail]);
 
   return (
-    <div className="flex flex-col gap-5">
-      <StageTitle>{stage.title}</StageTitle>
+    <div className={STAGE}>
+      <StageTitle
+        optional={!!object}
+        sub={`Toque nos pontos da cena para descobrir as ${total} palavras novas.`}
+      >
+        {stage.title}
+      </StageTitle>
       <SceneLayout
         scene={
           <SceneView
@@ -34,7 +40,8 @@ export function ExploreStage({ script, stage, onDetail, onNext }: StageProps<Sta
             language={script.language}
             color={cover}
             dots
-            labelled={seen}
+            labelled={open ? [open] : []}
+            found={seen}
             onPick={(o) => {
               play('tap');
               setOpen(o.word);
@@ -45,51 +52,53 @@ export function ExploreStage({ script, stage, onDetail, onNext }: StageProps<Sta
         }
       >
         {object ? (
-          <section className="flex flex-col gap-3" aria-live="polite">
+          <section
+            className="border-border bg-surface flex flex-col rounded-2xl border px-4 py-2.5"
+            aria-live="polite"
+          >
             <div className="flex items-center gap-3">
               <SoundButton
                 label={`Ouvir ${object.word}`}
                 color={cover}
+                size={44}
                 loading={isLoading}
                 onClick={() => void speak(object.word, script.language)}
               />
-              <div>
-                <p
+              <p className="text-text-secondary text-[16px]">
+                <strong
                   lang={script.language}
-                  className="text-text-primary text-[22px] leading-tight font-bold"
+                  className="text-text-primary block text-[21px] leading-tight"
                 >
                   {object.word}
-                </p>
-                <p className="text-text-secondary text-[16px]">{object.pt}</p>
-              </div>
+                </strong>
+                {object.pt}
+              </p>
             </div>
             <button
               type="button"
               onClick={() => void speak(object.sentence, script.language)}
-              className="border-border bg-surface hover:border-primary focus-visible:ring-primary flex items-center gap-3 rounded-2xl border px-4 py-3 text-left transition-colors focus-visible:ring-2 focus-visible:outline-none"
+              className={`border-border mt-2 flex items-center gap-3 border-t pt-2 text-left ${FOCUS_RING}`}
             >
               <Volume2
                 size={20}
-                className="text-text-secondary shrink-0"
+                className="text-text-secondary mx-3 shrink-0"
                 aria-label="Ouvir a frase"
               />
               <span>
                 <span
                   lang={script.language}
-                  className="text-text-primary block text-[17px] font-semibold"
+                  className="text-text-primary block text-[17px] leading-snug font-semibold"
                 >
                   {object.sentence}
                 </span>
                 <span className="text-text-secondary block text-[15px]">{object.sentencePt}</span>
               </span>
             </button>
-            <p className="text-text-primary text-[16px]">{object.note}</p>
+            <TucaSays key={object.word} expression="feliz" tone="info">
+              {object.note}
+            </TucaSays>
           </section>
-        ) : (
-          <TucaSays expression="feliz">
-            Toque nos pontos da cena para descobrir as {total} palavras novas.
-          </TucaSays>
-        )}
+        ) : null}
       </SceneLayout>
       <NextBar
         label={stage.cta}
