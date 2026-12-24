@@ -1,0 +1,344 @@
+{
+  "lessonId": "fr-a1-v5-041",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Para onde foi o acento?",
+  "goal": "Dizer o que você compra e o que prefere.",
+  "startLabel": "Ir à padaria",
+  "newItems": [
+    {
+      "word": "acheter",
+      "pt": "comprar",
+      "kind": "word"
+    },
+    {
+      "word": "préférer",
+      "pt": "preferir",
+      "kind": "word"
+    },
+    {
+      "word": "le pain",
+      "pt": "o pão",
+      "kind": "word",
+      "image": "/images/lessons/obj-pain.webp"
+    },
+    {
+      "word": "la boulangerie",
+      "pt": "a padaria",
+      "kind": "word"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "acheter",
+      "pt": "comprar"
+    },
+    {
+      "infinitive": "préférer",
+      "pt": "preferir"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Compras do dia",
+      "subtitle": "O Lucas saiu cedo: vai à boulangerie, a padaria! Toque em cada cena.",
+      "scenes": [
+        {
+          "image": "/images/lessons/rotina-boulangerie.webp",
+          "sentence": "Lucas achète le pain.",
+          "pt": "O Lucas compra o pão."
+        },
+        {
+          "image": "/images/lessons/rotina-petit-dejeuner.webp",
+          "sentence": "Il préfère les croissants.",
+          "pt": "Ele prefere os croissants."
+        },
+        {
+          "image": "/images/lessons/gare-guichet.webp",
+          "sentence": "Lucas achète un billet.",
+          "pt": "O Lucas compra um bilhete."
+        },
+        {
+          "image": "/images/lessons/aller-gare.webp",
+          "sentence": "Camille préfère le train.",
+          "pt": "A Camille prefere o trem."
+        }
+      ],
+      "tip": "Achète, préfère: o è é bem aberto, como em “pé”. Mas ele adora sumir!"
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte acheter, comprar",
+      "subtitle": "Lembra de je me lève e nous nous levons? O truque é o mesmo!",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "j'",
+          "stem": "ach",
+          "ending": "ète",
+          "options": [
+            "ète",
+            "ete",
+            "ètes"
+          ],
+          "audio": "j'achète",
+          "hint": "Com je, o acento aparece, como em je me lève."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "ach",
+          "ending": "ètes",
+          "options": [
+            "etes",
+            "ète",
+            "ètes"
+          ],
+          "audio": "tu achètes",
+          "hint": "Tu pede o s, e o acento fica: tu te lèves."
+        },
+        {
+          "id": "b3",
+          "pronoun": "elle",
+          "stem": "ach",
+          "ending": "ète",
+          "options": [
+            "ète",
+            "ètent",
+            "ete"
+          ],
+          "audio": "elle achète",
+          "hint": "É igual à cena da padaria: Lucas achète le pain."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "ach",
+          "ending": "etons",
+          "options": [
+            "ètons",
+            "etons",
+            "etez"
+          ],
+          "audio": "nous achetons",
+          "hint": "Lembre de nous nous levons. O acento ficou?"
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "ach",
+          "ending": "etez",
+          "options": [
+            "etez",
+            "ètes",
+            "ètez"
+          ],
+          "audio": "vous achetez",
+          "hint": "Pense em vous vous levez."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils",
+          "stem": "ach",
+          "ending": "ètent",
+          "options": [
+            "etent",
+            "etons",
+            "ètent"
+          ],
+          "audio": "ils achètent",
+          "hint": "São vários, como em ils se lèvent."
+        }
+      ],
+      "tip": "Nous e vous não gostam do è. Nas outras pessoas, ele volta correndo!"
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "préférer",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": [
+            "préfère",
+            "préfére",
+            "préfères"
+          ],
+          "answer": "préfère"
+        },
+        {
+          "id": "s2",
+          "subject": "nous",
+          "options": [
+            "préfèrons",
+            "préférons",
+            "préfèrent"
+          ],
+          "answer": "préférons"
+        },
+        {
+          "id": "s3",
+          "subject": "tu",
+          "options": [
+            "préfère",
+            "préférez",
+            "préfères"
+          ],
+          "answer": "préfères"
+        },
+        {
+          "id": "s4",
+          "subject": "Camille",
+          "options": [
+            "préfère",
+            "préfèrent",
+            "préfére"
+          ],
+          "answer": "préfère"
+        },
+        {
+          "id": "s5",
+          "subject": "vous",
+          "options": [
+            "préfèrez",
+            "préfères",
+            "préférez"
+          ],
+          "answer": "préférez"
+        },
+        {
+          "id": "s6",
+          "subject": "mes parents",
+          "options": [
+            "préfèrent",
+            "préfère",
+            "préférent"
+          ],
+          "answer": "préfèrent"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "préférons",
+            "préfère",
+            "préfères"
+          ],
+          "answer": "préfère"
+        },
+        {
+          "id": "s8",
+          "subject": "Paul et Julie",
+          "options": [
+            "préfère",
+            "préférons",
+            "préfèrent"
+          ],
+          "answer": "préfèrent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "O dia de compras",
+      "subtitle": "Padaria, café e estação: complete o dia do Lucas!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "J'___ le pain.",
+          "pt": "Eu compro o pão.",
+          "options": [
+            "achète",
+            "achete",
+            "achètes"
+          ],
+          "answer": "achète",
+          "hint": "Com je, o acento aparece ou some?",
+          "time": "8 h 00",
+          "image": "/images/lessons/rotina-boulangerie.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Je ___ les croissants !",
+          "pt": "Eu prefiro os croissants!",
+          "options": [
+            "préfères",
+            "préfère",
+            "préfére"
+          ],
+          "answer": "préfère",
+          "hint": "O segundo acento muda, igual ao de achète.",
+          "time": "8 h 30",
+          "image": "/images/lessons/rotina-petit-dejeuner.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Vous ___ un billet, monsieur ?",
+          "pt": "O senhor compra um bilhete?",
+          "options": [
+            "achètez",
+            "achètes",
+            "achetez"
+          ],
+          "answer": "achetez",
+          "hint": "A pergunta é para vous. Lembra do que ele não gosta?",
+          "time": "10 h 00",
+          "image": "/images/lessons/gare-guichet.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Nous ___ le train !",
+          "pt": "Nós preferimos o trem!",
+          "options": [
+            "préférons",
+            "préfèrons",
+            "préfèrent"
+          ],
+          "answer": "préférons",
+          "hint": "Com nous, o è não fica. Que acento entra no lugar?",
+          "time": "10 h 15",
+          "image": "/images/lessons/aller-gare.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você, prefere o metrô ou o ônibus? Responda com a frase inteira.",
+        "models": [
+          "Je préfère le métro.",
+          "Je préfère le bus."
+        ],
+        "mustHave": [
+          "je préfère",
+          "le métro ou le bus"
+        ],
+        "help": "Je préfère…"
+      },
+      "done": "O acento some, volta, muda de lado… e você não perdeu nenhum de vista!"
+    }
+  ]
+}

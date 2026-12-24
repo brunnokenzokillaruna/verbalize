@@ -1,0 +1,186 @@
+{
+  "lessonId": "fr-a1-v5-042",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "Você consegue contar a sua rotina?",
+  "goal": "Contar o seu dia com horários, do despertar à hora de dormir.",
+  "startLabel": "Atender a Camille",
+  "newItems": [
+    {
+      "word": "vers sept heures",
+      "pt": "lá pelas sete",
+      "kind": "chunk"
+    },
+    {
+      "word": "tous les jours",
+      "pt": "todos os dias",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "A Camille está ligando!",
+      "subtitle": "Ela já conhece o dia do Lucas de cor. Agora quer conhecer o seu!",
+      "image": "/images/lessons/relogios-parede.webp",
+      "board": [],
+      "objectives": [
+        {
+          "id": "manha",
+          "label": "Contar a sua manhã"
+        },
+        {
+          "id": "noite",
+          "label": "Contar o resto do dia"
+        },
+        {
+          "id": "nunca",
+          "label": "Dizer o que nunca faz"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "vers sept heures",
+          "pt": "lá pelas sete"
+        },
+        {
+          "word": "tous les jours",
+          "pt": "todos os dias"
+        },
+        {
+          "word": "je me lève",
+          "pt": "eu me levanto"
+        },
+        {
+          "word": "je me couche",
+          "pt": "eu vou dormir"
+        },
+        {
+          "word": "souvent",
+          "pt": "muitas vezes"
+        },
+        {
+          "word": "ne… jamais",
+          "pt": "nunca"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "No telefone, com a Camille",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "manha",
+          "cue": "Allô ! Tu te lèves à quelle heure ?",
+          "cuePt": "Alô! A que horas você se levanta?",
+          "prompt": {
+            "task": "Cumprimente e diga a que horas você se levanta.",
+            "models": [
+              "Salut, Camille ! Je me lève à sept heures.",
+              "Bonjour ! Je me lève vers huit heures."
+            ],
+            "mustHave": [
+              "um cumprimento",
+              "je me lève com uma hora"
+            ],
+            "help": "Salut ! Je me…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "manha",
+          "cue": "Et après ?",
+          "cuePt": "E depois?",
+          "prompt": {
+            "task": "Diga duas coisas que você faz de manhã.",
+            "models": [
+              "Je me lave et je m'habille.",
+              "Je m'habille et je mange un croissant."
+            ],
+            "mustHave": [
+              "duas ações da manhã"
+            ],
+            "help": "Je me lave…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "noite",
+          "cue": "Et à midi, tu manges où ?",
+          "cuePt": "E ao meio-dia, onde você come?",
+          "prompt": {
+            "task": "Diga que você come muitas vezes no café.",
+            "models": [
+              "Je mange souvent au café.",
+              "À midi, je mange souvent au café."
+            ],
+            "mustHave": [
+              "je mange souvent",
+              "au café"
+            ],
+            "help": "Je mange…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "noite",
+          "cue": "Très bien ! Et tu te couches à quelle heure ?",
+          "cuePt": "Muito bem! E a que horas você vai dormir?",
+          "prompt": {
+            "task": "Diga que você vai dormir às dez e meia.",
+            "models": [
+              "Je me couche à dix heures et demie.",
+              "À dix heures et demie."
+            ],
+            "mustHave": [
+              "dix heures et demie (dix heures trente também vale)"
+            ],
+            "help": "Je me couche…"
+          }
+        },
+        {
+          "id": "t5",
+          "objective": "nunca",
+          "cue": "Croissant se lève à cinq heures, tous les jours ! Et toi ?",
+          "cuePt": "O Croissant se levanta às cinco, todos os dias! E você?",
+          "prompt": {
+            "task": "Diga que você nunca se levanta às cinco.",
+            "models": [
+              "Je ne me lève jamais à cinq heures !",
+              "Non, je ne me lève jamais à cinq heures."
+            ],
+            "mustHave": [
+              "je ne me lève jamais (je me lève jamais também vale)",
+              "à cinq heures"
+            ],
+            "help": "Je ne me…"
+          }
+        }
+      ],
+      "done": "Camille já sabe a sua rotina inteira. E nunca vai ligar às cinco da manhã!"
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "Você contou o seu dia com horários, do despertador ao travesseiro!",
+      "tip": "Em trens e lojas, a França conta 24 horas: 19 h 30 é dix-neuf heures trente."
+    }
+  ]
+}

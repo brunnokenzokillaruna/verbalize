@@ -1,0 +1,355 @@
+{
+  "lessonId": "fr-a1-v5-037",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como é o dia do Lucas em Paris?",
+  "goal": "Contar o seu dia, da manhã à noite.",
+  "startLabel": "Puxar uma cadeira",
+  "newItems": [
+    {
+      "word": "à quelle heure ?",
+      "pt": "a que horas?",
+      "kind": "expression"
+    },
+    {
+      "word": "je me lève",
+      "pt": "eu me levanto",
+      "kind": "chunk"
+    },
+    {
+      "word": "je me couche",
+      "pt": "eu vou dormir",
+      "kind": "chunk"
+    },
+    {
+      "word": "manger",
+      "pt": "comer",
+      "kind": "word"
+    },
+    {
+      "word": "et après ?",
+      "pt": "e depois?",
+      "kind": "expression"
+    },
+    {
+      "word": "le matin",
+      "pt": "a manhã, de manhã",
+      "kind": "word"
+    },
+    {
+      "word": "le soir",
+      "pt": "a noite, à noite",
+      "kind": "word"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "manger",
+      "pt": "comer"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "camille",
+      "text": "Alors, Lucas, tu te lèves à quelle heure ?",
+      "pt": "E aí, Lucas, a que horas você se levanta?"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Je me lève à sept heures.",
+      "pt": "Eu me levanto às sete horas."
+    },
+    {
+      "id": "l3",
+      "who": "camille",
+      "text": "Et après ?",
+      "pt": "E depois?"
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Je me lave, je m'habille et je mange un croissant.",
+      "pt": "Eu tomo banho, me visto e como um croissant."
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Tu travailles le matin ?",
+      "pt": "Você trabalha de manhã?"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "Oui, chez moi. À midi, je vais au café.",
+      "pt": "Sim, em casa. Ao meio-dia, eu vou ao café."
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Et le soir ?",
+      "pt": "E à noite?"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Je parle avec ma famille. Je me couche à onze heures.",
+      "pt": "Eu falo com a minha família. Vou dormir às onze horas."
+    },
+    {
+      "id": "l9",
+      "who": "camille",
+      "text": "Et Croissant, mon chat, ça va ?",
+      "pt": "E o Croissant, meu gato, está bem?",
+      "sceneBreak": "Um café depois"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Ton chat ? Il a faim à cinq heures du matin !",
+      "pt": "O seu gato? Ele fica com fome às cinco da manhã!"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Oh non ! Tu te lèves à cinq heures ?",
+      "pt": "Ah, não! Você se levanta às cinco?"
+    },
+    {
+      "id": "l12",
+      "who": "lucas",
+      "text": "Oui ! À cinq heures… et à sept heures !",
+      "pt": "Sim! Às cinco… e às sete!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Camille quer saber tudo sobre a vida nova do Lucas. Só escute a conversa!",
+      "image": "/images/lessons/prendre-cafe.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "matin",
+        "gare",
+        "soir",
+        "clé",
+        "heures",
+        "chat"
+      ],
+      "answers": [
+        "matin",
+        "soir",
+        "heures",
+        "chat"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/prendre-cafe.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "A que horas o Lucas diz que se levanta?",
+          "options": [
+            "Às seis",
+            "Às sete",
+            "Às oito"
+          ],
+          "answer": 1,
+          "right": "Que ouvido! Sept heures são sete horas.",
+          "hint": "Ouça a primeira resposta dele. O número vem logo antes de heures!"
+        },
+        {
+          "id": "q2",
+          "question": "O que o Lucas faz de manhã?",
+          "options": [
+            "Trabalha em casa",
+            "Vai para a escola",
+            "Visita a mãe"
+          ],
+          "answer": 0,
+          "right": "Na mosca! Chez moi é “na minha casa”.",
+          "hint": "Ele responde chez moi. Lembra da casa sem aquecimento?"
+        },
+        {
+          "id": "q3",
+          "question": "Por que ele também se levanta às cinco?",
+          "options": [
+            "O trem sai cedo",
+            "O telefone toca",
+            "O gato está com fome"
+          ],
+          "answer": 2,
+          "right": "Coitado do Lucas! O Croissant é que manda na casa.",
+          "hint": "Camille pergunta por um morador peludo. O que ele tem?"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "à quelle heure",
+          "pt": "“A que horas”. O h é mudo: “kelér”."
+        },
+        {
+          "line": "l2",
+          "phrase": "Je me lève",
+          "pt": "“Eu me levanto”. O è é aberto, como em “pé”."
+        },
+        {
+          "line": "l3",
+          "phrase": "Et après",
+          "pt": "“E depois”. Ótimo para puxar conversa!"
+        },
+        {
+          "line": "l4",
+          "phrase": "Je me lave",
+          "pt": "“Eu me lavo”, ou seja, “tomo banho”."
+        },
+        {
+          "line": "l4",
+          "phrase": "je m'habille",
+          "pt": "“Eu me visto”. Antes de vogal, me vira m'."
+        },
+        {
+          "line": "l5",
+          "phrase": "le matin",
+          "pt": "“De manhã”. Só le, sem outra palavrinha."
+        },
+        {
+          "line": "l6",
+          "phrase": "À midi",
+          "pt": "“Ao meio-dia”."
+        },
+        {
+          "line": "l8",
+          "phrase": "Je me couche",
+          "pt": "“Eu vou dormir”. Ao pé da letra, “eu me deito”."
+        },
+        {
+          "line": "l10",
+          "phrase": "du matin",
+          "pt": "“Da manhã”. O gato acorda antes do sol!"
+        }
+      ],
+      "tip": "Je me lève, tu te lèves: apareceu uma palavrinha extra. Logo você vai saber por quê!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Camille quer saber do seu dia também! Pode inventar, ela nem vai conferir.",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "camille",
+          "cue": "Et toi, tu te lèves à quelle heure ?",
+          "cuePt": "E você, a que horas se levanta?",
+          "task": "Diga que você se levanta às sete.",
+          "model": "Je me lève à sept heures.",
+          "alsoOk": [
+            "Moi, je me lève à sept heures.",
+            "À sept heures."
+          ],
+          "mustHave": [
+            "à sept heures"
+          ],
+          "help": "Je me lève…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "D'accord ! Et après ?",
+          "cuePt": "Certo! E depois?",
+          "task": "Diga que você toma banho e se veste.",
+          "model": "Je me lave et je m'habille.",
+          "alsoOk": [
+            "Après, je me lave et je m'habille.",
+            "Je me lave, je m'habille."
+          ],
+          "mustHave": [
+            "je me lave",
+            "je m'habille"
+          ],
+          "help": "Je me lave…"
+        },
+        {
+          "id": "t3",
+          "speaker": "camille",
+          "cue": "Tu travailles le matin ?",
+          "cuePt": "Você trabalha de manhã?",
+          "task": "Diga que sim, em casa.",
+          "model": "Oui, chez moi.",
+          "alsoOk": [
+            "Oui, je travaille chez moi.",
+            "Oui, le matin, je travaille chez moi."
+          ],
+          "mustHave": [
+            "oui",
+            "chez moi"
+          ],
+          "help": "Oui, chez…"
+        },
+        {
+          "id": "t4",
+          "speaker": "camille",
+          "cue": "Et le soir ?",
+          "cuePt": "E à noite?",
+          "task": "Diga que você fala com a sua família.",
+          "model": "Je parle avec ma famille.",
+          "alsoOk": [
+            "Le soir, je parle avec ma famille."
+          ],
+          "mustHave": [
+            "je parle",
+            "ma famille"
+          ],
+          "help": "Je parle…"
+        },
+        {
+          "id": "t5",
+          "speaker": "camille",
+          "cue": "Et tu te couches à quelle heure ?",
+          "cuePt": "E a que horas você vai dormir?",
+          "task": "Diga que você vai dormir às onze.",
+          "model": "Je me couche à onze heures.",
+          "alsoOk": [
+            "À onze heures."
+          ],
+          "mustHave": [
+            "à onze heures"
+          ],
+          "help": "Je me couche…"
+        }
+      ],
+      "done": "Você contou o seu dia inteiro em francês, do nascer do sol até a cama!"
+    }
+  ]
+}

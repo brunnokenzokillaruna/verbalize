@@ -1,0 +1,323 @@
+{
+  "lessonId": "fr-a1-v5-038",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Que horas são em Paris?",
+  "goal": "Dizer as horas: em ponto, e quinze, e meia, quinze para.",
+  "startLabel": "Olhar os relógios",
+  "newItems": [
+    {
+      "word": "il est quelle heure ?",
+      "pt": "que horas são?",
+      "kind": "expression"
+    },
+    {
+      "word": "une heure",
+      "pt": "uma hora",
+      "kind": "chunk",
+      "image": "/images/lessons/relogio-1h00.webp"
+    },
+    {
+      "word": "deux heures et quart",
+      "pt": "duas e quinze",
+      "kind": "chunk",
+      "image": "/images/lessons/relogio-2h15.webp"
+    },
+    {
+      "word": "sept heures et demie",
+      "pt": "sete e meia",
+      "kind": "chunk",
+      "image": "/images/lessons/relogio-7h30.webp"
+    },
+    {
+      "word": "huit heures moins le quart",
+      "pt": "quinze para as oito",
+      "kind": "chunk",
+      "image": "/images/lessons/relogio-7h45.webp"
+    },
+    {
+      "word": "dix heures dix",
+      "pt": "dez e dez",
+      "kind": "chunk",
+      "image": "/images/lessons/relogio-10h10.webp"
+    },
+    {
+      "word": "onze heures moins cinq",
+      "pt": "cinco para as onze",
+      "kind": "chunk",
+      "image": "/images/lessons/relogio-10h55.webp"
+    },
+    {
+      "word": "midi",
+      "pt": "meio-dia",
+      "kind": "word",
+      "image": "/images/lessons/relogio-midi.webp"
+    },
+    {
+      "word": "minuit",
+      "pt": "meia-noite",
+      "kind": "word",
+      "image": "/images/lessons/relogio-minuit.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/relogios-parede.webp",
+    "alt": "Parede com oito relógios redondos, cada um marcando uma hora diferente.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "une heure",
+        "pt": "uma hora",
+        "sentence": "Il est une heure.",
+        "sentencePt": "É uma hora.",
+        "note": "Para as horas, é sempre il est. Uma hora ou onze, tanto faz!",
+        "image": "/images/lessons/relogio-1h00.webp",
+        "x": 13.8,
+        "y": 38.7,
+        "width": 22.6,
+        "height": 30.4,
+        "inBackground": true
+      },
+      {
+        "word": "deux heures et quart",
+        "pt": "duas e quinze",
+        "sentence": "Il est deux heures et quart.",
+        "sentencePt": "São duas e quinze.",
+        "note": "Quart é um quarto de hora. O x de deux soa como z!",
+        "image": "/images/lessons/relogio-2h15.webp",
+        "x": 38,
+        "y": 38.7,
+        "width": 22.6,
+        "height": 30.4,
+        "inBackground": true
+      },
+      {
+        "word": "sept heures et demie",
+        "pt": "sete e meia",
+        "sentence": "Je me lève à sept heures et demie.",
+        "sentencePt": "Eu me levanto às sete e meia.",
+        "note": "Et demie é “e meia”, igualzinho ao português!",
+        "image": "/images/lessons/relogio-7h30.webp",
+        "x": 62.2,
+        "y": 38.7,
+        "width": 22.6,
+        "height": 30.4,
+        "inBackground": true
+      },
+      {
+        "word": "huit heures moins le quart",
+        "pt": "quinze para as oito",
+        "sentence": "Il est huit heures moins le quart.",
+        "sentencePt": "São quinze para as oito.",
+        "note": "Oito menos um quarto: faltam 15 minutos.",
+        "image": "/images/lessons/relogio-7h45.webp",
+        "x": 86.3,
+        "y": 38.7,
+        "width": 22.6,
+        "height": 30.4,
+        "inBackground": true
+      },
+      {
+        "word": "dix heures dix",
+        "pt": "dez e dez",
+        "sentence": "Il est dix heures dix.",
+        "sentencePt": "São dez e dez.",
+        "note": "Passou da hora? Diga os minutos direto, sem et.",
+        "image": "/images/lessons/relogio-10h10.webp",
+        "x": 13.8,
+        "y": 75.6,
+        "width": 22.6,
+        "height": 30.4,
+        "inBackground": true
+      },
+      {
+        "word": "onze heures moins cinq",
+        "pt": "cinco para as onze",
+        "sentence": "Il est onze heures moins cinq.",
+        "sentencePt": "São cinco para as onze.",
+        "note": "Moins é “menos”: onze menos cinco minutos.",
+        "image": "/images/lessons/relogio-10h55.webp",
+        "x": 38,
+        "y": 75.6,
+        "width": 22.6,
+        "height": 30.4,
+        "inBackground": true
+      },
+      {
+        "word": "midi",
+        "pt": "meio-dia",
+        "sentence": "À midi, je vais au café.",
+        "sentencePt": "Ao meio-dia, eu vou ao café.",
+        "note": "Olha o sol no relógio! Midi vem sozinho, sem heures.",
+        "image": "/images/lessons/relogio-midi.webp",
+        "x": 62.2,
+        "y": 75.6,
+        "width": 22.6,
+        "height": 30.4,
+        "inBackground": true
+      },
+      {
+        "word": "minuit",
+        "pt": "meia-noite",
+        "sentence": "Il est minuit.",
+        "sentencePt": "É meia-noite.",
+        "note": "Hora da lua! Também vem sem heures, e o t é mudo.",
+        "image": "/images/lessons/relogio-minuit.webp",
+        "x": 86.3,
+        "y": 75.6,
+        "width": 22.6,
+        "height": 30.4,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "na fileira de cima, os relógios marcam 1 h 00, 2 h 15, 7 h 30 e 7 h 45",
+      "na fileira de baixo, marcam 10 h 10, 10 h 55, meio-dia (com um sol) e meia-noite (com uma lua)"
+    ],
+    "notInScene": [
+      "le téléphone",
+      "le chat",
+      "la fenêtre"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "A parede dos relógios"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte o relógio e a hora",
+      "words": [
+        "deux heures et quart",
+        "sept heures et demie",
+        "huit heures moins le quart",
+        "dix heures dix",
+        "onze heures moins cinq",
+        "midi"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque no relógio",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Lucas se lève à sept heures et demie.",
+          "pt": "O Lucas se levanta às sete e meia.",
+          "question": "A que horas o Lucas se levanta?",
+          "answer": "sept heures et demie"
+        },
+        {
+          "id": "e2",
+          "audio": "Le train est à dix heures dix.",
+          "pt": "O trem é às dez e dez.",
+          "question": "A que horas é o trem?",
+          "answer": "dix heures dix"
+        },
+        {
+          "id": "e3",
+          "audio": "Il est deux heures et quart, je suis en retard !",
+          "pt": "São duas e quinze, estou atrasada!",
+          "question": "Camille está com pressa! Que horas são?",
+          "answer": "deux heures et quart"
+        },
+        {
+          "id": "e4",
+          "audio": "On mange à midi ?",
+          "pt": "Vamos comer ao meio-dia?",
+          "question": "Que convite bom! Para que horas?",
+          "answer": "midi"
+        },
+        {
+          "id": "e5",
+          "audio": "Il est huit heures moins le quart.",
+          "pt": "São quinze para as oito.",
+          "question": "Essa é de pensar! Que horas são?",
+          "answer": "huit heures moins le quart"
+        },
+        {
+          "id": "e6",
+          "audio": "Il est minuit et Croissant a faim !",
+          "pt": "É meia-noite e o Croissant está com fome!",
+          "question": "O gato de novo! Que horas são?",
+          "answer": "minuit"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Que horas são?",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Il est trois heures et ___.",
+          "pt": "São três e meia.",
+          "options": [
+            "quart",
+            "demie",
+            "midi"
+          ],
+          "answer": "demie",
+          "hint": "Pense no relógio com o ponteiro grande no 6."
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Il est neuf heures ___ le quart.",
+          "pt": "São quinze para as nove.",
+          "options": [
+            "et",
+            "moins",
+            "à"
+          ],
+          "answer": "moins",
+          "hint": "Ainda não são nove! Você soma ou tira 15 minutos?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Je me lève",
+            "à sept heures",
+            "et quart."
+          ],
+          "pt": "Eu me levanto às sete e quinze.",
+          "answer": "Je me lève à sept heures et quart.",
+          "hint": "Comece pela ação. Os minutos ficam por último."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Camille pergunta as horas. O seu relógio marca 8 h 30.",
+          "model": [
+            "Il est huit heures et demie."
+          ],
+          "mustHave": [
+            "il est",
+            "huit heures et demie (huit heures trente também vale)"
+          ],
+          "help": "Il est huit…"
+        }
+      ],
+      "done": "Agora você lê qualquer relógio de Paris. Chega de perder o trem!"
+    }
+  ]
+}
