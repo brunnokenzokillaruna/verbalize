@@ -1,0 +1,657 @@
+{
+  "id": "fr-la-star-de-la-famille",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-031",
+  "title": "La star de la famille",
+  "titlePt": "A estrela da família",
+  "goal": "Conheça a família do Lucas e a avó mais barulhenta de Montreal.",
+  "image": {
+    "src": "/images/lessons/ecole-album.webp",
+    "alt": "Camille e Lucas olham um álbum de fotos no sofá"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-08.mp3",
+  "duration": 81.88,
+  "words": [
+    {
+      "word": "jeune",
+      "pt": "jovem"
+    },
+    {
+      "word": "chanter",
+      "pt": "cantar"
+    },
+    {
+      "word": "un groupe de rock",
+      "pt": "uma banda de rock"
+    },
+    {
+      "word": "tricoter",
+      "pt": "fazer tricô"
+    },
+    {
+      "word": "devine !",
+      "pt": "adivinhe!"
+    }
+  ],
+  "question": {
+    "text": "O que surpreende Camille?",
+    "options": [
+      "O pai do Lucas mora em Paris.",
+      "A avó do Lucas é francesa.",
+      "A avó do Lucas canta numa banda de rock."
+    ],
+    "answer": "A avó do Lucas canta numa banda de rock.",
+    "why": "Ela esperava uma avó de tricô, e não uma roqueira."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "C'est ta famille, sur la photo ?",
+      "pt": "É a sua família na foto?",
+      "times": [
+        [5.45, 5.61],
+        [5.69, 5.77],
+        [5.81, 6.17],
+        [6.25, 6.33],
+        [6.37, 6.41],
+        [6.49, 6.95]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Oui ! Voilà mon père et ma mère.",
+      "pt": "Sim! Estes são o meu pai e a minha mãe.",
+      "times": [
+        [7.3, 7.78],
+        [8.02, 8.26],
+        [8.38, 8.5],
+        [8.61, 8.82],
+        [8.9, 8.98],
+        [9.06, 9.14],
+        [9.18, 9.76]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Ton père est grand ! Il travaille où ?",
+      "pt": "Seu pai é alto! Onde ele trabalha?",
+      "times": [
+        [10.03, 10.27],
+        [10.31, 10.51],
+        [10.59, 10.67],
+        [10.91, 11.6],
+        [11.66, 11.71],
+        [11.75, 12.03],
+        [12.11, 12.51]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Il travaille dans une école. Et ma mère aussi.",
+      "pt": "Ele trabalha numa escola. E a minha mãe também.",
+      "times": [
+        [12.84, 12.92],
+        [12.96, 13.24],
+        [13.29, 13.4],
+        [13.44, 13.48],
+        [13.56, 14.36],
+        [14.4, 14.44],
+        [14.52, 14.6],
+        [14.64, 14.76],
+        [14.88, 15.28]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Ils habitent où ?",
+      "pt": "Onde eles moram?",
+      "times": [
+        [15.65, 15.81],
+        [15.89, 16.21],
+        [16.25, 16.67]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Ils habitent à Montréal, avec ma sœur.",
+      "pt": "Moram em Montreal, com a minha irmã.",
+      "say": "[warmly] Ils habitent à Montréal, avec ma sœur.",
+      "times": [
+        [17.01, 17.1],
+        [17.18, 17.42],
+        [17.5, 17.58],
+        [17.62, 18.3],
+        [18.42, 18.54],
+        [18.62, 18.7],
+        [18.74, 19.22]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Et toi, tu parles avec tes parents ?",
+      "pt": "E você fala com os seus pais?",
+      "times": [
+        [19.67, 19.83],
+        [19.95, 20.31],
+        [20.39, 20.47],
+        [20.51, 20.63],
+        [20.71, 20.87],
+        [20.95, 21.03],
+        [21.15, 21.53]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Oui, le dimanche. Ma mère parle, et moi, j'écoute !",
+      "pt": "Sim, no domingo. Minha mãe fala, e eu escuto!",
+      "times": [
+        [21.84, 22.32],
+        [22.4, 22.44],
+        [22.48, 23.44],
+        [23.52, 23.6],
+        [23.64, 23.92],
+        [24.04, 24.48],
+        [24.56, 24.64],
+        [24.72, 25.12],
+        [25.16, 25.78]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Et cette dame, c'est ta grand-mère ?",
+      "pt": "E essa senhora, é a sua avó?",
+      "say": "[laughs] Et cette dame, c'est ta grand-mère ?",
+      "times": [
+        [27.09, 27.13],
+        [27.21, 27.45],
+        [27.49, 27.93],
+        [27.98, 28.09],
+        [28.13, 28.17],
+        [28.25, 28.87]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Oui, c'est ma grand-mère. Elle s'appelle Rose.",
+      "pt": "Sim, é a minha avó. Ela se chama Rose.",
+      "times": [
+        [29.26, 29.7],
+        [29.74, 29.86],
+        [29.9, 29.94],
+        [30.02, 30.82],
+        [30.86, 30.98],
+        [31.02, 31.38],
+        [31.46, 32.06]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Elle est mignonne ! Elle a quel âge ?",
+      "pt": "Que fofa! Quantos anos ela tem?",
+      "say": "[excited] Elle est mignonne ! Elle a quel âge ?",
+      "times": [
+        [32.5, 32.59],
+        [32.67, 32.75],
+        [32.83, 33.9],
+        [33.92, 33.99],
+        [34.03, 34.11],
+        [34.19, 34.27],
+        [34.35, 34.79]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Elle a soixante-dix-huit ans.",
+      "pt": "Tem setenta e oito anos.",
+      "times": [
+        [35.12, 35.24],
+        [35.36, 35.48],
+        [35.52, 36.36],
+        [36.44, 36.64]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Elle est jeune ! Ma grand-mère a quatre-vingts ans.",
+      "pt": "Ela é jovem! Minha avó tem oitenta anos.",
+      "times": [
+        [37.01, 37.17],
+        [37.29, 37.41],
+        [37.49, 38.26],
+        [38.32, 38.37],
+        [38.45, 38.85],
+        [38.93, 39.01],
+        [39.09, 39.65],
+        [39.73, 40.05]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Et elle aime quoi, ta grand-mère ?",
+      "pt": "E do que a sua avó gosta?",
+      "times": [
+        [40.3, 40.38],
+        [40.46, 40.54],
+        [40.59, 40.7],
+        [40.78, 40.94],
+        [40.98, 41.02],
+        [41.1, 41.64]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Elle aime tricoter et regarder la télé.",
+      "pt": "Ela gosta de fazer tricô e de ver TV.",
+      "times": [
+        [42.03, 42.15],
+        [42.2, 42.31],
+        [42.39, 43.03],
+        [43.19, 43.35],
+        [43.43, 43.75],
+        [43.83, 43.91],
+        [43.99, 44.43]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Ah… Ma grand-mère, c'est différent.",
+      "pt": "Ah... A minha avó é diferente.",
+      "say": "[mischievously] Ah… Ma grand-mère, c'est différent.",
+      "times": [
+        [44.8, 45.68],
+        [45.76, 45.84],
+        [45.96, 46.64],
+        [46.72, 46.88],
+        [46.96, 47.7]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Elle aime tricoter, non ?",
+      "pt": "Ela gosta de fazer tricô, não é?",
+      "times": [
+        [48.09, 48.21],
+        [48.25, 48.33],
+        [48.41, 48.93],
+        [48.97, 49.35]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Non, elle déteste tricoter !",
+      "pt": "Não, ela detesta fazer tricô!",
+      "say": "[laughs] Non, elle déteste tricoter !",
+      "times": [
+        [50.22, 50.74],
+        [50.86, 50.98],
+        [51.14, 51.7],
+        [51.78, 52.46]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Elle regarde la télé ?",
+      "pt": "Ela vê televisão?",
+      "times": [
+        [52.91, 53.03],
+        [53.07, 53.39],
+        [53.43, 53.47],
+        [53.55, 53.95]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Non. Elle travaille le soir.",
+      "pt": "Não. Ela trabalha à noite.",
+      "times": [
+        [54.36, 54.92],
+        [55, 55.08],
+        [55.16, 55.56],
+        [55.6, 55.64],
+        [55.72, 56.24]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "À soixante-dix-huit ans ? Elle travaille où ?",
+      "pt": "Aos setenta e oito anos? Onde ela trabalha?",
+      "say": "[surprised] À soixante-dix-huit ans ? Elle travaille où ?",
+      "times": [
+        [56.75, 56.77],
+        [56.85, 57.65],
+        [57.73, 58.32],
+        [58.34, 58.45],
+        [58.53, 58.85],
+        [58.93, 59.25]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Dans un groupe de rock. Elle chante !",
+      "pt": "Numa banda de rock. Ela canta!",
+      "say": "[proud] Dans un groupe de rock. Elle chante !",
+      "times": [
+        [59.78, 59.82],
+        [59.86, 59.9],
+        [60.06, 60.3],
+        [60.38, 60.46],
+        [60.66, 61.02],
+        [61.18, 61.26],
+        [61.42, 62.12]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Avec un micro ? Et une guitare ?",
+      "pt": "Com microfone? E guitarra?",
+      "times": [
+        [62.43, 62.63],
+        [62.71, 62.79],
+        [62.99, 63.62],
+        [63.64, 63.67],
+        [63.75, 63.83],
+        [63.91, 64.49]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Oui ! Et ses amis jouent de la batterie. Ils ont quatre-vingts ans !",
+      "pt": "Sim! E os amigos dela tocam bateria. Têm oitenta anos!",
+      "times": [
+        [64.84, 65.55],
+        [65.57, 65.6],
+        [65.68, 65.84],
+        [65.92, 66.08],
+        [66.16, 66.32],
+        [66.35, 66.37],
+        [66.4, 66.44],
+        [66.48, 67.28],
+        [67.33, 67.44],
+        [67.56, 67.68],
+        [67.76, 68.32],
+        [68.4, 68.59]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Ta grand-mère chante du rock ?",
+      "pt": "A sua avó canta rock?",
+      "say": "[excited] Ta grand-mère chante du rock ?",
+      "times": [
+        [69.05, 69.21],
+        [69.29, 69.85],
+        [69.93, 70.25],
+        [70.29, 70.33],
+        [70.49, 71.07]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Oui ! Et mon grand-père ferme les fenêtres.",
+      "pt": "Sim! E o meu avô fecha as janelas.",
+      "say": "[laughs] Oui ! Et mon grand-père ferme les fenêtres.",
+      "times": [
+        [71.7, 72.55],
+        [72.61, 72.66],
+        [72.74, 72.82],
+        [72.9, 73.3],
+        [73.46, 73.7],
+        [73.74, 73.78],
+        [73.86, 74.34]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Pourquoi ? Il n'aime pas la musique ?",
+      "pt": "Por quê? Ele não gosta de música?",
+      "times": [
+        [74.75, 75.5],
+        [75.52, 75.55],
+        [75.63, 75.79],
+        [75.83, 75.87],
+        [75.91, 75.95],
+        [76.03, 76.59]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Si, il aime sa femme. Mais les voisins aiment dormir !",
+      "pt": "Gosta, ele ama a mulher dele. Mas os vizinhos amam dormir!",
+      "times": [
+        [77, 77.56],
+        [77.64, 77.72],
+        [77.77, 77.88],
+        [77.96, 78.04],
+        [78.08, 78.84],
+        [78.88, 78.92],
+        [79, 79.08],
+        [79.12, 79.56],
+        [79.64, 79.88],
+        [79.96, 80.68]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Onde moram os pais do Lucas?",
+      "options": ["Em Montreal", "Em Paris", "Em São Paulo"],
+      "answer": "Em Montreal",
+      "why": "Ils habitent à Montréal.",
+      "lineId": "l8"
+    },
+    {
+      "text": "Quantos anos tem a avó?",
+      "options": ["78", "68", "88"],
+      "answer": "78",
+      "why": "Soixante-dix-huit: sessenta mais dezoito.",
+      "lineId": "l14"
+    },
+    {
+      "text": "O que o avô faz quando ela canta?",
+      "options": ["Dança", "Toca guitarra", "Fecha as janelas"],
+      "answer": "Fecha as janelas",
+      "why": "Mon grand-père ferme les fenêtres.",
+      "lineId": "l28"
+    }
+  ],
+  "choice": {
+    "prompt": "Camille acha outra foto. Ouça e diga quem é a mulher.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-08-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Et sur cette photo, qui est-ce ? Elle est jeune !",
+        "pt": "E nesta foto, quem é? Ela é jovem!",
+        "times": [
+          [0.3, 0.46],
+          [0.62, 0.78],
+          [0.83, 0.94],
+          [1.02, 1.58],
+          [1.66, 1.74],
+          [1.82, 2.49],
+          [2.51, 2.58],
+          [2.62, 2.78],
+          [2.86, 3.5]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Elle habite avec mes parents. Elle a quinze ans.",
+        "pt": "Ela mora com os meus pais. Tem quinze anos.",
+        "times": [
+          [3.75, 3.91],
+          [3.95, 4.15],
+          [4.23, 4.31],
+          [4.39, 4.47],
+          [4.55, 5.11],
+          [5.19, 5.27],
+          [5.31, 5.35],
+          [5.43, 5.59],
+          [5.67, 6.03]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Leur fille, c'est… allez, devine !",
+        "pt": "A filha deles é... vai, adivinha!",
+        "times": [
+          [6.52, 6.72],
+          [6.8, 7.12],
+          [7.2, 8],
+          [8.12, 8.48],
+          [8.6, 9.12]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "C'est ta tante !",
+        "pt": "É a sua tia!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Ma tante a cinquante ans ! Mais merci pour elle !",
+            "pt": "A minha tia tem cinquenta anos! Mas ela agradece!",
+            "say": "[sighs] Ma tante a cinquante ans ! Mais merci pour elle !",
+            "times": [
+              [10.84, 11],
+              [11.16, 11.4],
+              [11.48, 11.56],
+              [11.64, 12.2],
+              [12.32, 13.08],
+              [13.16, 13.24],
+              [13.4, 13.72],
+              [13.8, 13.96],
+              [14.08, 14.44]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "C'est ta grand-mère !",
+        "pt": "É a sua avó!",
+        "right": false,
+        "image": {
+          "src": "/images/lessons/musica-tema-08.webp",
+          "alt": "Lucas ao lado da avó, que canta com a mão no peito"
+        },
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Ma grand-mère ? À quinze ans ? Non !",
+            "pt": "A minha avó? Com quinze anos? Não!",
+            "say": "[surprised] Ma grand-mère ? À quinze ans ? Non !",
+            "times": [
+              [15.6, 15.68],
+              [15.76, 16.77],
+              [16.83, 16.88],
+              [16.96, 17.2],
+              [17.28, 17.97],
+              [18.11, 18.64]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "C'est ta sœur !",
+        "pt": "É a sua irmã!",
+        "right": true,
+        "image": {
+          "src": "/images/lessons/musica-tema-15.webp",
+          "alt": "Camille e Lucas no sofá, com retratos da família em volta"
+        },
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Oui ! C'est ma sœur. Elle aussi, elle chante… mais mal !",
+            "pt": "Isso! É a minha irmã. Ela também canta... mas mal!",
+            "say": "[excited] Oui ! C'est ma sœur. Elle aussi, elle chante… mais mal !",
+            "times": [
+              [19.8, 20.39],
+              [20.41, 20.52],
+              [20.6, 20.68],
+              [20.72, 21.4],
+              [21.44, 21.56],
+              [21.68, 21.88],
+              [21.96, 22.04],
+              [22.08, 22.76],
+              [22.8, 23],
+              [23.2, 23.6]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Camille",
+            "text": "Pauvre grand-père !",
+            "pt": "Coitado do seu avô!",
+            "times": [
+              [24.05, 24.45],
+              [24.53, 25.41]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
