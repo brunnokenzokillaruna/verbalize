@@ -1,12 +1,12 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { ChevronLeft, ChevronRight, Languages } from 'lucide-react';
 import { STAGE } from '@/components/lesson/scripted/LessonFrame';
 import { FOCUS_RING, NextBar, StageTitle } from '@/components/lesson/scripted/ui';
+import { PageTurner } from '@/components/stops/PageTurner';
+import { TranslationToggle } from '@/components/stops/TranslationToggle';
 import { lineStart, type SongLine } from '@/lib/songs/schema';
 import { LyricLine } from './LyricLine';
-import { MUSIC_COVER } from './theme';
 import { SongPlayerCard } from './SongPlayerCard';
 import type { MusicStageProps } from './types';
 
@@ -20,8 +20,6 @@ function toStanzas(lines: SongLine[]): SongLine[][] {
   }
   return stanzas;
 }
-
-const TURN_BUTTON = `border-border-strong bg-surface text-text-primary grid h-11 w-11 shrink-0 place-items-center rounded-full border disabled:opacity-35 ${FOCUS_RING}`;
 
 /** Second time through: the lyrics light up word by word, with the translation on demand. */
 export function LyricsStage({ song, player, onDetail, onNext }: MusicStageProps) {
@@ -59,20 +57,7 @@ export function LyricsStage({ song, player, onDetail, onNext }: MusicStageProps)
         song={song}
         player={player}
         compact
-        action={
-          <button
-            type="button"
-            onClick={() => setShowPt((v) => !v)}
-            aria-pressed={showPt}
-            className={`inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full border px-3 text-[14px] font-bold ${
-              showPt ? 'border-branco bg-branco' : 'border-branco/50'
-            } ${FOCUS_RING}`}
-            style={showPt ? { color: MUSIC_COVER } : undefined}
-          >
-            <Languages size={17} aria-hidden />
-            Tradução
-          </button>
-        }
+        action={<TranslationToggle on={showPt} onToggle={() => setShowPt((v) => !v)} />}
       />
 
       <ol key={page} className="animate-rise short:gap-0 flex flex-1 flex-col justify-center gap-1">
@@ -102,34 +87,7 @@ export function LyricsStage({ song, player, onDetail, onNext }: MusicStageProps)
         })}
       </ol>
 
-      <div className="flex items-center justify-between gap-3">
-        <button
-          type="button"
-          onClick={() => turnTo(page - 1)}
-          disabled={page === 0}
-          aria-label="Parte anterior"
-          className={TURN_BUTTON}
-        >
-          <ChevronLeft size={20} aria-hidden />
-        </button>
-        <span className="flex gap-1.5" aria-hidden>
-          {stanzas.map((stanza, i) => (
-            <span
-              key={stanza[0].id}
-              className={`h-2 rounded-full transition-all ${i === page ? 'bg-text-primary w-5' : 'bg-border-strong w-2'}`}
-            />
-          ))}
-        </span>
-        <button
-          type="button"
-          onClick={() => turnTo(page + 1)}
-          disabled={page === stanzas.length - 1}
-          aria-label="Próxima parte"
-          className={TURN_BUTTON}
-        >
-          <ChevronRight size={20} aria-hidden />
-        </button>
-      </div>
+      <PageTurner page={page} pages={stanzas.length} onTurn={turnTo} />
       <NextBar label="Completar a letra" onClick={onNext} />
     </div>
   );

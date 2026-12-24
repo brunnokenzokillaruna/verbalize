@@ -64,5 +64,6 @@ export function bareWord(word: string): string {
   return word.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, '');
 }
 
-export const lineStart = (line: SongLine) => line.times[0][0];
-export const lineEnd = (line: SongLine) => line.times[line.times.length - 1][1];
+type Timed = Pick<SongLine, 'times'>;
+export const lineStart = (line: Timed) => line.times[0][0];
+export const lineEnd = (line: Timed) => line.times[line.times.length - 1][1];

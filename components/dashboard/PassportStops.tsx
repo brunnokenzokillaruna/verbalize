@@ -1,8 +1,10 @@
-import type { ReactNode } from 'react';
 import { Check, Lock } from 'lucide-react';
 import { SongStamp } from '@/components/music/SongStamp';
 import { MUSIC_INK } from '@/components/music/theme';
+import { PodcastStamp } from '@/components/podcast/PodcastStamp';
+import { OutlineStamp } from '@/components/stops/OutlineStamp';
 import type { PassportTheme } from '@/lib/curriculum/passportThemes';
+import { getPodcastForTheme } from '@/lib/podcasts/catalog';
 import { formatSongTime, getSongForTheme } from '@/lib/songs/catalog';
 
 export type StopKind = 'music' | 'podcast' | 'video';
@@ -24,15 +26,19 @@ export type PassportStop = {
 
 /** A theme gets its stops page as soon as one of the three is ready. */
 export function themeHasStops(theme: PassportTheme): boolean {
-  return !!getSongForTheme(theme.lessons);
+  return !!getSongForTheme(theme.lessons) || !!getPodcastForTheme(theme.lessons);
 }
 
 export function buildPassportStops(
   theme: PassportTheme,
   themeFinished: boolean,
   songsDone: readonly string[] = [],
+  podcastsDone: readonly string[] = [],
 ): PassportStop[] {
   const song = getSongForTheme(theme.lessons);
+  const podcast = getPodcastForTheme(theme.lessons);
+  const statusOf = (done: boolean): StopStatus =>
+    done ? 'done' : themeFinished ? 'open' : 'locked';
   return [
     song
       ? {
@@ -41,7 +47,7 @@ export function buildPassportStops(
           title: song.title,
           titleLang: song.language,
           detail: song.goal,
-          status: songsDone.includes(song.id) ? 'done' : themeFinished ? 'open' : 'locked',
+          status: statusOf(songsDone.includes(song.id)),
           time: formatSongTime(song.duration),
           href: `/music/${song.id}`,
           cta: songsDone.includes(song.id) ? 'Ouvir de novo' : 'Ouvir música',
@@ -53,13 +59,25 @@ export function buildPassportStops(
           detail: 'Uma canção com as palavras e a gramática deste tema.',
           status: 'soon',
         },
-    {
-      kind: 'podcast',
-      label: 'Podcast',
-      title: 'Podcast do tema',
-      detail: 'Uma conversa para ouvir com o que você aprendeu neste tema.',
-      status: 'soon',
-    },
+    podcast
+      ? {
+          kind: 'podcast',
+          label: 'Podcast',
+          title: podcast.title,
+          titleLang: podcast.language,
+          detail: podcast.goal,
+          status: statusOf(podcastsDone.includes(podcast.id)),
+          time: formatSongTime(podcast.duration),
+          href: `/podcast/${podcast.id}`,
+          cta: podcastsDone.includes(podcast.id) ? 'Ouvir de novo' : 'Ouvir',
+        }
+      : {
+          kind: 'podcast',
+          label: 'Podcast',
+          title: 'Podcast do tema',
+          detail: 'Uma conversa para ouvir com o que você aprendeu neste tema.',
+          status: 'soon',
+        },
     {
       kind: 'video',
       label: 'Vídeo',
@@ -91,12 +109,7 @@ export function StopStamp({ stop, size }: { stop: PassportStop; size: number }) 
       {stop.kind === 'music' ? (
         <SongStamp size={size} seed={stop.title} />
       ) : stop.kind === 'podcast' ? (
-        <OutlineStamp size={size} rotate={5}>
-          <rect x="8" y="8" width="84" height="84" rx="24" strokeWidth="4" />
-          <rect x="15" y="15" width="70" height="70" rx="18" strokeWidth="1.5" />
-          <rect x="41" y="25" width="18" height="30" rx="9" fill="currentColor" stroke="none" />
-          <path d="M33 46a17 17 0 0 0 34 0M50 63v11M40 74h20" strokeWidth="4" />
-        </OutlineStamp>
+        <PodcastStamp size={size} />
       ) : (
         <OutlineStamp size={size} rotate={-4}>
           <rect x="4" y="16" width="92" height="68" rx="8" strokeWidth="4" />
@@ -109,32 +122,6 @@ export function StopStamp({ stop, size }: { stop: PassportStop; size: number }) 
         </OutlineStamp>
       )}
     </span>
-  );
-}
-
-function OutlineStamp({
-  size,
-  rotate,
-  children,
-}: {
-  size: number;
-  rotate: number;
-  children: ReactNode;
-}) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 100 100"
-      fill="none"
-      stroke="currentColor"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden
-      style={{ transform: `rotate(${rotate}deg)` }}
-    >
-      {children}
-    </svg>
   );
 }
 
