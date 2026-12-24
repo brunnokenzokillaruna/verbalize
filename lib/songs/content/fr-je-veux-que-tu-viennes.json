@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer sentimentos e pedidos com o subjonctif.",
   "audioSrc": "/audio/songs/fr-tema-56.mp3",
   "duration": 191.13,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-56.webp",
+    "alt": "Camille olha para a rua chuvosa pela porta aberta, perto de um piano"
+  },
   "keywords": [
     {
       "word": "il faut que",

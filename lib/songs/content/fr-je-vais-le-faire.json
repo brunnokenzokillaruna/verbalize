@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer a posição do pronome com dois verbos e contar um dia na cidade.",
   "audioSrc": "/audio/songs/fr-tema-48.mp3",
   "duration": 162.37,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-48.webp",
+    "alt": "Lucas desce a escada da prefeitura com uma encomenda e um papel na mão"
+  },
   "keywords": [
     {
       "word": "la mairie",

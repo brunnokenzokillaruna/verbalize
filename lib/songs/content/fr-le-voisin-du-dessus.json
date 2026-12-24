@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer je le lui ai dit, je lui en ai parlé e os pedidos com je veux que.",
   "audioSrc": "/audio/songs/fr-tema-61.mp3",
   "duration": 145.73,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-61.webp",
+    "alt": "Lucas tapa os ouvidos na cama enquanto o vizinho de cima toca tambor"
+  },
   "keywords": [
     {
       "word": "le voisin du dessus",

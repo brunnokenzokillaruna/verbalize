@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer celui, celle, ceux e as opiniões nas redes sociais.",
   "audioSrc": "/audio/songs/fr-tema-55.mp3",
   "duration": 174.68,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-55.webp",
+    "alt": "Lucas fotografa um gato que dorme num prato e Camille se espanta"
+  },
   "keywords": [
     {
       "word": "les abonnés",

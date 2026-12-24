@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer il a dit que e os tempos do discurso indireto numa negociação.",
   "audioSrc": "/audio/songs/fr-tema-69.mp3",
   "duration": 154.14,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-69.webp",
+    "alt": "Camille negocia num restaurante com um homem que chegou atrasado"
+  },
   "keywords": [
     {
       "word": "le contrat",

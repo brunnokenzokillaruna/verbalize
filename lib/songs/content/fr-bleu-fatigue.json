@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer ayant fini, en s'approchant e a descrição de um quadro.",
   "audioSrc": "/audio/songs/fr-tema-72.mp3",
   "duration": 229.79,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-72.webp",
+    "alt": "Camille diante de um quadro azul do mar num museu"
+  },
   "keywords": [
     {
       "word": "la toile",

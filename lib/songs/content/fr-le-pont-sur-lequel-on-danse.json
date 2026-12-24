@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer sur lequel, auquel e pour laquelle numa viagem pelo mundo francófono.",
   "audioSrc": "/audio/songs/fr-tema-71.mp3",
   "duration": 146.02,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-71.webp",
+    "alt": "Camille e Lucas dançam com muita gente numa ponte de pedra"
+  },
   "keywords": [
     {
       "word": "le pont",

@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer qui, que e o futuro irregular num passeio na montanha.",
   "audioSrc": "/audio/songs/fr-tema-46.mp3",
   "duration": 145.26,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-46.webp",
+    "alt": "Camille e Lucas ouvem uma marmota cantar diante de um lago na montanha"
+  },
   "keywords": [
     {
       "word": "le sentier",

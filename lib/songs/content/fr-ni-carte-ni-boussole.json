@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer ni… ni, aucun e o passé composé com être e avoir numa viagem de carro.",
   "audioSrc": "/audio/songs/fr-tema-62.mp3",
   "duration": 173.55,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-62.webp",
+    "alt": "Camille e Lucas viajam de carro aberto numa estrada à beira-mar"
+  },
   "keywords": [
     {
       "word": "la boussole",

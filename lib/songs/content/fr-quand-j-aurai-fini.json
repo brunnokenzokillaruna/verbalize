@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer quand j'aurai fini e après avoir para falar do que vem depois do trabalho.",
   "audioSrc": "/audio/songs/fr-tema-68.mp3",
   "duration": 190.43,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-68.webp",
+    "alt": "Lucas fecha o computador e dança sob um globo de espelhos"
+  },
   "keywords": [
     {
       "word": "le télétravail",

@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer avant que, pour que e as opiniões com je pense e je ne crois pas.",
   "audioSrc": "/audio/songs/fr-tema-60.mp3",
   "duration": 155.21,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-60.webp",
+    "alt": "Lucas chega correndo ao auditório onde Camille está com um caderno"
+  },
   "keywords": [
     {
       "word": "la cloche",

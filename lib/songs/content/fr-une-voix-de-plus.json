@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer cependant, toutefois, en revanche e d'une part… d'autre part.",
   "audioSrc": "/audio/songs/fr-tema-73.mp3",
   "duration": 205.11,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-73.webp",
+    "alt": "Lucas deposita um voto na urna e a praça comemora"
+  },
   "keywords": [
     {
       "word": "une voix",

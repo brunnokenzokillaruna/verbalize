@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer convites, felicitações e verbos com à e de numa festa.",
   "audioSrc": "/audio/songs/fr-tema-47.mp3",
   "duration": 146.07,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-47.webp",
+    "alt": "Camille e Lucas dançam com os vizinhos numa festa em casa"
+  },
   "keywords": [
     {
       "word": "félicitations",

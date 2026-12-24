@@ -448,6 +448,14 @@
     "duration": 191.13
   },
   {
+    "id": "fr-en-regardant-l-ecran",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-277",
+    "title": "En regardant l'écran",
+    "goal": "Você vai reconhecer o gérondif e tant, tellement e si numa noite de cinema.",
+    "duration": 180.87
+  },
+  {
     "id": "fr-j-avais-tout-prevu",
     "language": "fr",
     "themeLessonId": "fr-b1-v5-283",
@@ -494,6 +502,14 @@
     "title": "Chacun son souffle",
     "goal": "Você vai reconhecer le mien, le tien, la nôtre e chacun numa música para relaxar.",
     "duration": 187.55
+  },
+  {
+    "id": "fr-un-an-deja",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-307",
+    "title": "Un an déjà",
+    "goal": "Você vai reconhecer comme, puisque, pourtant e donc no balanço de um ano na França.",
+    "duration": 194.29
   },
   {
     "id": "fr-bien-que-tu-cries",

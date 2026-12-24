@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer a ordem de dois pronomes juntos numa reclamação na loja.",
   "audioSrc": "/audio/songs/fr-tema-59.mp3",
   "duration": 146.83,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-59.webp",
+    "alt": "Lucas e uma vendedora dançam tango segurando uma torradeira"
+  },
   "keywords": [
     {
       "word": "le grille-pain",

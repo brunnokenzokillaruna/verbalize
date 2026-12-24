@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer o plus-que-parfait, même si e au lieu de numa viagem que deu errado.",
   "audioSrc": "/audio/songs/fr-tema-58.mp3",
   "duration": 146.75,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-58.webp",
+    "alt": "Camille ri de braços abertos no aeroporto enquanto o avião decola"
+  },
   "keywords": [
     {
       "word": "prévoir",

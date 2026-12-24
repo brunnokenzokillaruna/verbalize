@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer a voz passiva no futuro e os substantivos que nascem de verbos.",
   "audioSrc": "/audio/songs/fr-tema-66.mp3",
   "duration": 176.56,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-66.webp",
+    "alt": "Lucas mostra uma luz na palma da mão a Camille num observatório"
+  },
   "keywords": [
     {
       "word": "la découverte",

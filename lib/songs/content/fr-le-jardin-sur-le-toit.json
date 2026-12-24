@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer a voz passiva, grâce à e à cause de num jardim da cidade.",
   "audioSrc": "/audio/songs/fr-tema-54.mp3",
   "duration": 150.25,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-54.webp",
+    "alt": "Camille, Lucas e três crianças plantam uma árvore num telhado"
+  },
   "keywords": [
     {
       "word": "le toit",

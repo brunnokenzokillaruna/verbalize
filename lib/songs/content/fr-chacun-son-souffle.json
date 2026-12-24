@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer le mien, le tien, la nôtre e chacun numa música para relaxar.",
   "audioSrc": "/audio/songs/fr-tema-63.mp3",
   "duration": 187.55,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-63.webp",
+    "alt": "Camille e Lucas meditam num píer diante do mar calmo"
+  },
   "keywords": [
     {
       "word": "le souffle",
