@@ -2,13 +2,16 @@
 
 import { useState, type ReactNode } from 'react';
 import { X } from 'lucide-react';
+import { POSTAGE_STAMP_CSS, PostageStamp } from '@/components/dashboard/PostageStamp';
+import type { StopKind } from '@/components/dashboard/lessonStampConfig';
 import { LessonProgressHeader } from '@/components/lesson/LessonProgressHeader';
 import { LessonStepBoundary } from '@/components/lesson/LessonStepBoundary';
 import { LessonFrame } from '@/components/lesson/scripted/LessonFrame';
 import { FOCUS_RING, NextBar } from '@/components/lesson/scripted/ui';
 import { Tuca } from '@/components/mascot/Tuca';
-import { MUSIC_COVER, MUSIC_INK } from '@/components/music/theme';
+import { MUSIC_COVER } from '@/components/music/theme';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
+import type { PassportScene } from '@/lib/passportScenes';
 import type { SupportedLanguage } from '@/types';
 
 export interface StopStage {
@@ -27,8 +30,11 @@ export interface StopStageControls {
 }
 
 interface StopLessonProps {
-  /** For error reports, e.g. "music". */
-  name: string;
+  /** Of the song or episode. */
+  id: string;
+  kind: StopKind;
+  /** The painting of the theme. */
+  scene: PassportScene;
   heading: string;
   /** Under the heading, e.g. how long it takes. */
   note: string;
@@ -36,20 +42,19 @@ interface StopLessonProps {
   title: string;
   goal: string;
   language: SupportedLanguage;
-  stamp: (size: number) => ReactNode;
   stages: readonly StopStage[];
   doneTitle: string;
   doneText: ReactNode;
   /** Before each stage: stops what is still playing. */
   onStageChange: () => void;
   onExit: () => void;
-  /** Saves the seal. Rejects when it could not be saved. */
+  /** Saves the stamp. Rejects when it could not be saved. */
   onFinish: () => Promise<void>;
 }
 
-/** An optional stop after a theme: opening screen, stages, and the seal at the end. */
+/** An optional stop after a theme: opening screen, stages, and the stamp at the end. */
 export function StopLesson(props: StopLessonProps) {
-  const { name, title, stages, stamp, onStageChange, onExit, onFinish } = props;
+  const { id, kind, title, stages, onStageChange, onExit, onFinish } = props;
   /** -1: opening screen. stages.length: the end. */
   const [index, setIndex] = useState(-1);
   const [detail, setDetail] = useState<string | undefined>();
@@ -63,7 +68,7 @@ export function StopLesson(props: StopLessonProps) {
     try {
       await onFinish();
     } catch (error) {
-      console.error(`[StopLesson] Could not save the ${name} seal:`, error);
+      console.error(`[StopLesson] Could not save the ${kind} stamp:`, error);
       setSaveFailed(true);
     } finally {
       setSaving(false);
@@ -86,10 +91,13 @@ export function StopLesson(props: StopLessonProps) {
     return (
       <LessonFrame key="done">
         <div className="short:gap-3 mx-auto flex min-h-full max-w-lg flex-col items-center justify-center gap-5 text-center">
-          <Tuca expression="animado" motion="comemorar" size={150} />
-          <span className="animate-stamp-slam" style={{ color: MUSIC_INK }}>
-            {stamp(104)}
-          </span>
+          <style dangerouslySetInnerHTML={{ __html: POSTAGE_STAMP_CSS }} />
+          <div className="flex items-end gap-3">
+            <Tuca expression="animado" motion="comemorar" size={150} />
+            <div className="animate-rise mb-5 [--stamp-w:112px]" aria-hidden="true">
+              <PostageStamp tag={kind} status="completed" seed={id} justStamped />
+            </div>
+          </div>
           <h1 className="font-display text-text-primary text-[30px] leading-tight font-bold">
             {props.doneTitle}
           </h1>
@@ -122,7 +130,7 @@ export function StopLesson(props: StopLessonProps) {
         />
       }
     >
-      <LessonStepBoundary stepKey={`${name}-${key}`}>
+      <LessonStepBoundary stepKey={`${kind}-${key}`}>
         {render({ onDetail: setDetail, onNext: goNext })}
       </LessonStepBoundary>
     </LessonFrame>
@@ -130,41 +138,49 @@ export function StopLesson(props: StopLessonProps) {
 }
 
 function Opening({
+  id,
+  kind,
+  scene,
   heading,
   note,
   exitLabel,
   title,
   goal,
   language,
-  stamp,
   stages,
   onExit,
   onStart,
 }: StopLessonProps & { onStart: () => void }) {
   return (
     <LessonFrame bleed>
-      <div className="flex min-h-full flex-col" style={{ backgroundColor: MUSIC_COVER }}>
-        <header className="text-branco mx-auto flex w-full max-w-lg items-center gap-3 px-4 pt-3 sm:px-6 md:max-w-2xl lg:max-w-4xl">
-          <button
-            type="button"
-            onClick={onExit}
-            aria-label={exitLabel}
-            className={`bg-surface text-text-primary grid h-11 w-11 shrink-0 place-items-center rounded-full ${FOCUS_RING}`}
-          >
-            <X size={20} strokeWidth={2.25} />
-          </button>
-          <div>
-            <p className="text-[16px] leading-tight font-bold">{heading}</p>
-            <p className="text-[15px] leading-tight opacity-90">{note}</p>
+      <style dangerouslySetInnerHTML={{ __html: POSTAGE_STAMP_CSS }} />
+      <div className="flex min-h-full flex-col">
+        <div className="lesson-scene short:min-h-40 min-h-52 flex-1">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={scene.src} alt="" draggable={false} style={{ objectPosition: `${scene.focus} 60%` }} />
+          <header className="absolute inset-x-0 top-0 z-10 mx-auto flex w-full max-w-lg items-center gap-2.5 px-4 pt-3 sm:px-6 md:max-w-2xl lg:max-w-4xl">
+            <button
+              type="button"
+              onClick={onExit}
+              aria-label={exitLabel}
+              className={`bg-bg text-text-primary grid h-11 w-11 shrink-0 place-items-center rounded-full shadow-md ${FOCUS_RING}`}
+            >
+              <X size={20} strokeWidth={2.25} />
+            </button>
+            <div className="bg-bg text-text-primary min-w-0 rounded-2xl px-3.5 py-1.5 shadow-md">
+              <p className="text-[14px] leading-tight font-bold">{heading}</p>
+              <p className="text-text-secondary truncate text-[14px] leading-tight">{note}</p>
+            </div>
+          </header>
+          <div className="lesson-scene-tuca">
+            <Tuca expression="animado" motion="acenar" />
           </div>
-        </header>
-        <div className="text-branco short:min-h-28 relative mx-auto flex min-h-40 w-full max-w-lg flex-1 items-end justify-center overflow-hidden">
-          <span className="absolute inset-0 grid place-items-center opacity-25" aria-hidden>
-            {stamp(300)}
-          </span>
-          <Tuca expression="animado" motion="falar" size={176} className="relative" />
+          {/* The stamp this stop earns. */}
+          <div className="lesson-scene-stamp" aria-hidden="true">
+            <PostageStamp tag={kind} status="new" seed={id} />
+          </div>
         </div>
-        <div className="bg-bg short:pb-3 rounded-t-[28px] pb-5">
+        <div className="lesson-paper-over short:pb-3 pb-5">
           <div className="short:pt-4 mx-auto w-full max-w-lg px-5 pt-5 sm:px-6 md:max-w-2xl lg:max-w-4xl">
             <h1
               lang={language}

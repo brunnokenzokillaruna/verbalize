@@ -1,17 +1,15 @@
-import { Check, Lock } from 'lucide-react';
-import { SongStamp } from '@/components/music/SongStamp';
-import { MUSIC_INK } from '@/components/music/theme';
-import { PodcastStamp } from '@/components/podcast/PodcastStamp';
-import { OutlineStamp } from '@/components/stops/OutlineStamp';
+import { PostageStamp } from '@/components/dashboard/PostageStamp';
+import type { StopKind } from '@/components/dashboard/lessonStampConfig';
 import type { PassportTheme } from '@/lib/curriculum/passportThemes';
 import { getPodcastForTheme } from '@/lib/podcasts/catalog';
 import { formatSongTime, getSongForTheme } from '@/lib/songs/catalog';
 
-export type StopKind = 'music' | 'podcast' | 'video';
 export type StopStatus = 'done' | 'open' | 'locked' | 'soon';
 
 /** One of the three optional stops on the page after a theme's lessons. */
 export type PassportStop = {
+  /** Of the song or episode, once there is one. */
+  id?: string;
   kind: StopKind;
   label: string;
   title: string;
@@ -42,6 +40,7 @@ export function buildPassportStops(
   return [
     song
       ? {
+          id: song.id,
           kind: 'music',
           label: 'Música',
           title: song.title,
@@ -61,6 +60,7 @@ export function buildPassportStops(
         },
     podcast
       ? {
+          id: podcast.id,
           kind: 'podcast',
           label: 'Podcast',
           title: podcast.title,
@@ -88,51 +88,58 @@ export function buildPassportStops(
   ];
 }
 
-export const STOP_STATUS_LABEL: Record<StopStatus, string> = {
-  done: 'Concluída',
+const STOP_STATUS_LABEL: Record<Exclude<StopStatus, 'done'>, string> = {
   open: 'Opcional',
   locked: 'Abre no fim do tema',
   soon: 'Em breve',
 };
 
-export function stopInk({ status }: PassportStop): string {
-  return status === 'done' || status === 'open' ? MUSIC_INK : 'var(--pp-ink-faint)';
+export function stopStatusLabel({ kind, status }: PassportStop): string {
+  if (status === 'done') return kind === 'music' ? 'Concluída' : 'Concluído';
+  return STOP_STATUS_LABEL[status];
 }
 
-/** The seal of a stop: full ink once done, a faded preview before that. */
-export function StopStamp({ stop, size }: { stop: PassportStop; size: number }) {
+const STAMP_STATUS = { done: 'completed', open: 'new', locked: 'locked', soon: 'soon' } as const;
+
+/** The postage stamp of a stop, postmarked once done. Its width comes from `--stamp-w`. */
+export function StopStamp({
+  stop,
+  selected,
+  justStamped,
+}: {
+  stop: PassportStop;
+  selected?: boolean;
+  justStamped?: boolean;
+}) {
   return (
-    <span
-      className="inline-flex shrink-0"
-      style={{ color: stopInk(stop), opacity: stop.status === 'done' ? 1 : 0.55 }}
-    >
-      {stop.kind === 'music' ? (
-        <SongStamp size={size} seed={stop.title} />
-      ) : stop.kind === 'podcast' ? (
-        <PodcastStamp size={size} />
-      ) : (
-        <OutlineStamp size={size} rotate={-4}>
-          <rect x="4" y="16" width="92" height="68" rx="8" strokeWidth="4" />
-          <path d="M20 16v68M80 16v68" strokeWidth="1.5" />
-          <path
-            d="M12 27v4M12 42v4M12 57v4M12 72v2M88 27v4M88 42v4M88 57v4M88 72v2"
-            strokeWidth="5"
-          />
-          <path d="M42 36l22 14-22 14z" fill="currentColor" strokeWidth="4" />
-        </OutlineStamp>
-      )}
-    </span>
+    <PostageStamp
+      tag={stop.kind}
+      status={STAMP_STATUS[stop.status]}
+      seed={stop.id ?? stop.kind}
+      selected={selected}
+      justStamped={justStamped}
+    />
   );
+}
+
+/** Which kind of stop a finished song or episode is. Null for a lesson. */
+export function stopKindOf(id: string | null, themes: readonly PassportTheme[]): StopKind | null {
+  if (!id) return null;
+  if (themes.some((t) => getSongForTheme(t.lessons)?.id === id)) return 'music';
+  if (themes.some((t) => getPodcastForTheme(t.lessons)?.id === id)) return 'podcast';
+  return null;
 }
 
 /** The three stops, on the right page. */
 export function StopList({
   stops,
   selected,
+  justStampedId,
   onSelect,
 }: {
   stops: PassportStop[];
   selected: StopKind;
+  justStampedId: string | null;
   onSelect: (kind: StopKind) => void;
 }) {
   return (
@@ -143,20 +150,22 @@ export function StopList({
             type="button"
             onClick={() => onSelect(stop.kind)}
             aria-pressed={stop.kind === selected}
-            className={`pp-slot pp-stop ${stop.kind === selected ? 'is-selected' : ''}`}
+            className="pp-slot pp-stop"
           >
-            <StopStamp stop={stop} size={84} />
+            <span className="shrink-0">
+              <StopStamp
+                stop={stop}
+                selected={stop.kind === selected}
+                justStamped={stop.status === 'done' && stop.id === justStampedId}
+              />
+            </span>
             <span className="min-w-0 flex-1 text-left">
-              <span className="pp-slot-tag block" style={{ color: stopInk(stop), marginTop: 0 }}>
-                {stop.label}
-              </span>
+              <span className="pp-stop-kind">{stop.label}</span>
               <span lang={stop.titleLang} className="pp-stop-title">
                 {stop.title}
               </span>
               <span className="pp-stop-status">
-                {stop.status === 'locked' && <Lock size={12} strokeWidth={2.6} aria-hidden />}
-                {stop.status === 'done' && <Check size={14} strokeWidth={3} aria-hidden />}
-                {STOP_STATUS_LABEL[stop.status]}
+                {stopStatusLabel(stop)}
                 {stop.status === 'open' && stop.time ? `, ${stop.time}` : ''}
               </span>
             </span>

@@ -96,7 +96,7 @@ export const PASSPORT_CSS = `
 
 .pp-actions { display: flex; gap: 10px; margin-top: 12px; }
 .pp-cta, .pp-ghost-btn { min-height: 50px; border-radius: 16px; cursor: pointer; font-weight: 700; transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 140ms cubic-bezier(0.23, 1, 0.32, 1), background-color 150ms ease; }
-.pp-cta { flex: 1; padding: 0 20px; font-size: 17px; background: var(--color-ocre-400); color: var(--color-tinta-900); box-shadow: 0 4px 0 var(--color-ocre-700); }
+.pp-cta { flex: 1; padding: 0 10px; font-size: 17px; background: var(--color-ocre-400); color: var(--color-tinta-900); box-shadow: 0 4px 0 var(--color-ocre-700); }
 .pp-cta:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 0 0 var(--color-ocre-700); }
 .pp-cta:disabled { background: var(--pp-tint); color: var(--pp-ink-soft); box-shadow: none; cursor: not-allowed; }
 .pp-ghost-btn { display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0; padding: 0 16px; font-size: 15px; color: var(--pp-ink-soft); box-shadow: inset 0 0 0 2px var(--pp-line); }
@@ -124,12 +124,11 @@ export const PASSPORT_CSS = `
 .pp-open .pp-grid li { animation: pp-stamp-in 300ms cubic-bezier(0.23, 1, 0.32, 1) backwards; animation-delay: calc(120ms + var(--i) * 40ms); }
 @keyframes pp-stamp-in { from { opacity: 0; transform: translateY(8px) scale(0.95); } }
 
-.pp-stops { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; gap: 4px; margin-top: 8px; }
-.pp-stop { flex-direction: row; gap: 16px; padding: 10px 12px; transition: background-color 150ms ease, transform 140ms cubic-bezier(0.23, 1, 0.32, 1); }
-.pp-stop.is-selected { background: var(--pp-tint); }
-.pp-stop .pp-slot-tag { font-size: 14px; font-weight: 700; }
+.pp-stops { --stamp-w: clamp(54px, 9.2dvh, 78px); position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; gap: 4px; margin-top: 8px; }
+.pp-stop { flex-direction: row; gap: calc(var(--stamp-w) * 0.3); padding: 8px 12px; transition: background-color 150ms ease, transform 140ms cubic-bezier(0.23, 1, 0.32, 1); }
+.pp-stop-kind { display: block; font-size: 14px; font-weight: 700; color: var(--pp-accent); }
 .pp-stop-title { display: block; font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 19px; font-weight: 700; line-height: 1.2; }
-.pp-stop-status { display: flex; align-items: center; gap: 5px; margin-top: 2px; font-size: 14px; color: var(--pp-ink-soft); }
+.pp-stop-status { display: block; margin-top: 2px; font-size: 14px; color: var(--pp-ink-soft); }
 
 .pp-foot { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 24px; margin-top: 2px; padding: 0 8px; }
 .pp-punched { fill: color-mix(in srgb, var(--color-shadow) 42%, var(--pp-paper-2)); }
@@ -204,6 +203,9 @@ export const PASSPORT_CSS = `
   .pp-theme-no { font-size: 15px; }
   .pp-theme-title { font-size: clamp(23px, 2.7cqi, 30px); }
   .pp-grid { flex: 1; align-content: space-evenly; gap: 6px 8px; --stamp-w: clamp(78px, 14.2dvh, 128px); }
+  .pp-stops { --stamp-w: clamp(78px, 15.5dvh, 138px); }
+  .pp-stop-title { font-size: 22px; }
+  .pp-stop-kind, .pp-stop-status { font-size: 15px; }
   .pp-slot-title { font-size: 15px; margin-top: 12px; }
   .pp-slot-kind { display: block; }
   .pp-foot { padding: 0 2px; }

@@ -26,10 +26,10 @@ export interface UserDocument {
   /** Lessons added to the catalog behind the learner's current one: open, optional, not done yet. */
   catchUpLessons?: string[];
 
-  /** Songs finished in the optional music stops (lib/songs), one seal each. */
+  /** Songs finished in the optional music stops (lib/songs), one stamp each. */
   songsDone?: string[];
 
-  /** Podcast episodes finished in the optional stops (lib/podcasts), one seal each. */
+  /** Podcast episodes finished in the optional stops (lib/podcasts), one stamp each. */
   podcastsDone?: string[];
 
   /** Bumped when the lesson catalog changes in a breaking way (see lessonIdMigration). */

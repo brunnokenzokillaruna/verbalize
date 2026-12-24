@@ -1,6 +1,7 @@
 import { redirect } from 'next/navigation';
 import { MusicLessonPage } from '@/components/music/MusicLessonPage';
 import { getSong, listSongs } from '@/lib/songs';
+import { getStopScene } from '@/lib/stopScene';
 
 export function generateStaticParams() {
   return listSongs()
@@ -12,5 +13,5 @@ export default async function MusicPage({ params }: { params: Promise<{ id: stri
   const { id } = await params;
   const song = getSong(id);
   if (!song?.audioSrc) redirect('/dashboard');
-  return <MusicLessonPage song={song} />;
+  return <MusicLessonPage song={song} scene={getStopScene(song)} />;
 }
