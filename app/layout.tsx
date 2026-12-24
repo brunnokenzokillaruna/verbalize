@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Fraunces, DM_Sans } from 'next/font/google';
 import { ThemeProvider } from '@/components/ThemeProvider';
+import { SITE_URL } from '@/lib/siteMetadata';
 import './globals.css';
 
 const fraunces = Fraunces({
@@ -18,7 +19,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://verbalize-one.vercel.app'),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: 'Verbalize — Aprenda francês e inglês com micro-histórias',
     template: '%s | Verbalize',
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
     title: 'Verbalize — Aprenda francês e inglês com micro-histórias',
     description:
       'Micro-lições de francês e inglês para brasileiros: histórias contextuais, pontes gramaticais e revisão espaçada inteligente.',
-    url: 'https://verbalize-one.vercel.app',
+    url: SITE_URL,
     siteName: 'Verbalize',
     locale: 'pt_BR',
     type: 'website',

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-export const SITE_URL = 'https://verbalize-one.vercel.app';
+export const SITE_URL = 'https://verbalize.pineclair.com';
 
 export const ogImage = {
   url: '/opengraph-image',
