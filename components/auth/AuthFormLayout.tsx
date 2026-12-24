@@ -1,74 +1,88 @@
-import type { ReactNode } from 'react';
-import { Logo } from '@/components/ui/Logo';
+import { useRef, type ReactNode } from 'react';
+import { AlertCircle, X } from 'lucide-react';
+import { useAuthModal } from '@/components/auth/AuthModalProvider';
+import { Tuca, type TucaExpression, type TucaMotion } from '@/components/mascot/Tuca';
+import { useFocusTrap } from '@/hooks/useFocusTrap';
 
-interface AuthFormHeaderProps {
+type AuthMood = 'idle' | 'loading' | 'error';
+
+const MOODS: Record<AuthMood, { expression: TucaExpression; motion: TucaMotion }> = {
+  idle: { expression: 'feliz', motion: 'parado' },
+  loading: { expression: 'animado', motion: 'parado' },
+  error: { expression: 'quase', motion: 'errar' },
+};
+
+type AuthSheetProps = {
   title: string;
   description: string;
-}
+  /** Tuca reacts to what the form is doing. */
+  mood: AuthMood;
+  children: ReactNode;
+};
 
-export function AuthFormHeader({ title, description }: AuthFormHeaderProps) {
+/** A sheet of cream paper with Tuca looking over it: from the bottom on phones, centered on wide screens. */
+export function AuthSheet({ title, description, mood, children }: AuthSheetProps) {
+  const { closeModal } = useAuthModal();
+  const ref = useRef<HTMLDivElement>(null);
+  useFocusTrap(ref, true);
+
   return (
-    <>
-      <div className="mb-4 sm:mb-6 flex flex-col items-center text-center">
-        <Logo size={72} alt="" className="mb-2 h-14 w-14 sm:h-18 sm:w-18" />
-        <p
-          className="font-display text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight"
-          style={{ color: 'var(--color-primary)' }}
-        >
-          Verbalize
-        </p>
-        <p
-          className="mt-1 text-xs sm:text-sm italic"
-          style={{ color: 'var(--color-text-muted)' }}
-        >
-          Aprenda o mundo.
-        </p>
+    <div ref={ref} role="dialog" aria-modal="true" aria-labelledby="auth-title" className="au-dialog">
+      <div className="au-tuca">
+        <Tuca variant="cabeca" {...MOODS[mood]} />
       </div>
-
-      <div className="mb-4 sm:mb-6">
-        <h1
-          className="font-display text-xl sm:text-2xl md:text-3xl font-semibold leading-snug"
-          style={{ color: 'var(--color-text-primary)' }}
-        >
+      <div className="au-sheet">
+        <h2 id="auth-title" className="au-title">
           {title}
-        </h1>
-        <p
-          className="mt-1.5 sm:mt-2 text-xs sm:text-sm md:text-base leading-relaxed"
-          style={{ color: 'var(--color-text-secondary)' }}
-        >
-          {description}
-        </p>
+        </h2>
+        <p className="au-lead">{description}</p>
+        {children}
       </div>
-    </>
+      {/* Last in the DOM, so that the focus starts on the form */}
+      <button type="button" onClick={closeModal} className="au-close" aria-label="Fechar">
+        <X size={22} aria-hidden="true" />
+      </button>
+    </div>
   );
 }
 
 export function AuthFormFooter({ children }: { children: ReactNode }) {
-  return (
-    <p
-      className="mt-5 sm:mt-6 pt-4 sm:pt-5 text-center text-xs sm:text-sm leading-relaxed border-t border-[var(--color-border)]/40"
-      style={{ color: 'var(--color-text-secondary)' }}
-    >
-      {children}
-    </p>
-  );
+  return <p className="au-foot">{children}</p>;
 }
 
 export function AuthFormDivider() {
+  return <p className="au-divider">ou com e-mail</p>;
+}
+
+export function AuthFormError({ message }: { message: string }) {
   return (
-    <div className="my-4 sm:my-5 flex items-center gap-2.5 sm:gap-3">
-      <div className="h-px flex-1" style={{ backgroundColor: 'var(--color-border)' }} />
-      <span
-        className="shrink-0 rounded-full px-2.5 sm:px-3 py-0.5 sm:py-1 text-[10px] sm:text-xs font-medium"
-        style={{
-          backgroundColor: 'var(--color-surface-raised)',
-          color: 'var(--color-text-muted)',
-        }}
-      >
-        ou com e-mail
-      </span>
-      <div className="h-px flex-1" style={{ backgroundColor: 'var(--color-border)' }} />
+    <div role="alert">
+      {message && (
+        <p className="au-error animate-fade-in">
+          <AlertCircle size={18} aria-hidden="true" />
+          {message}
+        </p>
+      )}
     </div>
+  );
+}
+
+export function AuthSubmitButton({
+  label,
+  loadingLabel,
+  loading,
+  disabled,
+}: {
+  label: string;
+  loadingLabel: string;
+  loading: boolean;
+  disabled: boolean;
+}) {
+  return (
+    <button type="submit" disabled={disabled} className="au-submit">
+      {loading && <span className="au-spin" aria-hidden="true" />}
+      {loading ? loadingLabel : label}
+    </button>
   );
 }
 
@@ -84,22 +98,8 @@ export function AuthGoogleButton({
   onClick: () => void;
 }) {
   return (
-    <button
-      type="button"
-      onClick={onClick}
-      disabled={disabled}
-      className="card-lift flex w-full items-center justify-center gap-2.5 sm:gap-3 rounded-xl sm:rounded-2xl px-4 sm:px-5 py-3 sm:py-3.5 text-sm font-semibold transition-all duration-150 active:scale-[0.98] disabled:opacity-60 disabled:cursor-not-allowed"
-      style={{
-        backgroundColor: 'var(--color-surface)',
-        border: '1.5px solid var(--color-border)',
-        color: 'var(--color-text-primary)',
-      }}
-    >
-      {loading ? (
-        <span className="h-4 w-4 rounded-full border-2 border-current border-t-transparent animate-spin" />
-      ) : (
-        <GoogleIcon />
-      )}
+    <button type="button" onClick={onClick} disabled={disabled} className="au-google">
+      {loading ? <span className="au-spin" aria-hidden="true" /> : <GoogleIcon />}
       {label}
     </button>
   );

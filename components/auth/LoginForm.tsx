@@ -2,16 +2,18 @@
 
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import { Mail, Lock, AlertCircle } from 'lucide-react';
+import { Mail, Lock } from 'lucide-react';
 import { signInWithEmail, signInWithGoogle } from '@/services/auth';
 import { getUser } from '@/services/firestore';
 import { useAuthStore } from '@/store/authStore';
 import { useAuthModal } from '@/components/auth/AuthModalProvider';
 import {
   AuthFormDivider,
+  AuthFormError,
   AuthFormFooter,
-  AuthFormHeader,
   AuthGoogleButton,
+  AuthSheet,
+  AuthSubmitButton,
 } from '@/components/auth/AuthFormLayout';
 import { Input } from '@/components/ui/Input';
 
@@ -74,11 +76,11 @@ export function LoginForm() {
   if (initialized && user) return null;
 
   return (
-    <div className="w-full max-w-sm mx-auto">
-      <AuthFormHeader
-        title="Bem-vindo de volta"
-        description="Continue sua jornada de francês e inglês com micro-lições personalizadas."
-      />
+    <AuthSheet
+      title="Que bom te ver de novo"
+      description="Entre para continuar sua viagem."
+      mood={error ? 'error' : loadingEmail || loadingGoogle ? 'loading' : 'idle'}
+    >
 
       <AuthGoogleButton
         label="Entrar com Google"
@@ -89,7 +91,7 @@ export function LoginForm() {
 
       <AuthFormDivider />
 
-      <form onSubmit={handleEmailLogin} className="flex flex-col gap-3 sm:gap-4">
+      <form onSubmit={handleEmailLogin} className="au-form">
         <Input
           label="E-mail"
           type="email"
@@ -111,38 +113,14 @@ export function LoginForm() {
           required
         />
 
-        {error && (
-          <div
-            className="flex items-start gap-2.5 rounded-xl sm:rounded-2xl px-3.5 sm:px-4 py-2.5 sm:py-3 text-xs sm:text-sm animate-scale-in"
-            style={{
-              backgroundColor: 'var(--color-error-bg)',
-              color: 'var(--color-error)',
-              border: '1px solid var(--color-error)',
-            }}
-          >
-            <AlertCircle size={16} className="shrink-0 mt-0.5" />
-            {error}
-          </div>
-        )}
+        <AuthFormError message={error} />
 
-        <button
-          type="submit"
+        <AuthSubmitButton
+          label="Entrar"
+          loadingLabel="Entrando…"
+          loading={loadingEmail}
           disabled={loadingEmail || loadingGoogle}
-          className="cta-shimmer relative mt-1 sm:mt-2 w-full overflow-hidden rounded-xl sm:rounded-2xl py-3 sm:py-3.5 text-sm font-bold text-on-accent transition-all duration-150 active:scale-[0.98] disabled:opacity-60 disabled:cursor-not-allowed"
-          style={{
-            backgroundColor: 'var(--color-primary)',
-            boxShadow: '0 6px 20px color-mix(in srgb, var(--color-primary) 30%, transparent)',
-          }}
-        >
-          {loadingEmail ? (
-            <span className="flex items-center justify-center gap-2">
-              <span className="h-4 w-4 rounded-full border-2 border-light border-t-transparent animate-spin" />
-              Entrando…
-            </span>
-          ) : (
-            'Entrar'
-          )}
-        </button>
+        />
       </form>
 
       <AuthFormFooter>
@@ -150,12 +128,10 @@ export function LoginForm() {
         <button
           type="button"
           onClick={() => openModal('signup')}
-          className="font-bold transition-opacity hover:opacity-70"
-          style={{ color: 'var(--color-primary)' }}
         >
-          Cadastre-se grátis →
+          Criar conta grátis
         </button>
       </AuthFormFooter>
-    </div>
+    </AuthSheet>
   );
 }

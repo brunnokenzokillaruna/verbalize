@@ -2,77 +2,41 @@
 
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import { Mail, Lock, User, AlertCircle } from 'lucide-react';
+import { Mail, Lock, User, Check } from 'lucide-react';
 import { signUpWithEmail, signInWithGoogle } from '@/services/auth';
 import { getUser } from '@/services/firestore';
 import { useAuthStore } from '@/store/authStore';
 import { useAuthModal } from '@/components/auth/AuthModalProvider';
 import {
   AuthFormDivider,
+  AuthFormError,
   AuthFormFooter,
-  AuthFormHeader,
   AuthGoogleButton,
+  AuthSheet,
+  AuthSubmitButton,
 } from '@/components/auth/AuthFormLayout';
 import { Input } from '@/components/ui/Input';
 
-function PasswordStrength({ password }: { password: string }) {
-  if (!password) return null;
-
+/** The three things a good password has, ticked while the person types. */
+function PasswordChecks({ password }: { password: string }) {
   const checks = [
-    { label: 'Mín. 8 caracteres', ok: password.length >= 8 },
-    { label: 'Maiúscula', ok: /[A-Z]/.test(password) },
-    { label: 'Número', ok: /\d/.test(password) },
+    { label: '8 caracteres', ok: password.length >= 8 },
+    { label: 'Uma maiúscula', ok: /[A-Z]/.test(password) },
+    { label: 'Um número', ok: /\d/.test(password) },
   ];
-  const passedCount = checks.filter((c) => c.ok).length;
-
-  const barColors = ['var(--color-error)', 'var(--color-warning)', 'var(--color-success)'];
-  const strengthLabel = ['Fraca', 'Média', 'Forte'];
-  const activeColor = barColors[passedCount - 1] ?? 'var(--color-border)';
 
   return (
-    <div className="flex flex-col gap-2 animate-fade-in">
-      <div className="flex items-center gap-1.5">
-        {[0, 1, 2].map((i) => (
-          <div
-            key={i}
-            className="h-1 flex-1 rounded-full transition-all duration-300"
-            style={{
-              backgroundColor: i < passedCount ? activeColor : 'var(--color-border)',
-            }}
-          />
-        ))}
-        {passedCount > 0 && (
-          <span
-            className="ml-1 text-[10px] sm:text-xs font-semibold transition-colors duration-300"
-            style={{ color: activeColor }}
-          >
-            {strengthLabel[passedCount - 1]}
+    <ul className="au-checks" aria-label="Uma senha forte tem">
+      {checks.map((c) => (
+        <li key={c.label} data-ok={c.ok}>
+          <span className="au-tick" aria-hidden="true">
+            <Check size={11} strokeWidth={4} />
           </span>
-        )}
-      </div>
-
-      <div className="flex flex-wrap gap-x-3 sm:gap-x-4 gap-y-1">
-        {checks.map((c) => (
-          <div key={c.label} className="flex items-center gap-1 text-[10px] sm:text-xs">
-            <span
-              className="flex h-3 w-3 sm:h-3.5 sm:w-3.5 items-center justify-center rounded-full text-[8px] sm:text-[9px] font-bold transition-all duration-200"
-              style={{
-                backgroundColor: c.ok ? 'var(--color-success)' : 'var(--color-border)',
-                color: c.ok ? 'var(--color-text-inverse)' : 'var(--color-text-muted)',
-              }}
-            >
-              {c.ok ? '✓' : '·'}
-            </span>
-            <span
-              className="transition-colors duration-200"
-              style={{ color: c.ok ? 'var(--color-success)' : 'var(--color-text-muted)' }}
-            >
-              {c.label}
-            </span>
-          </div>
-        ))}
-      </div>
-    </div>
+          {c.label}
+          {c.ok && <span className="sr-only">, pronto</span>}
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -159,11 +123,11 @@ export function SignupForm() {
   if (initialized && user) return null;
 
   return (
-    <div className="w-full max-w-sm mx-auto">
-      <AuthFormHeader
-        title="Comece agora"
-        description="Crie sua conta gratuita e aprenda francês e inglês com o Método Ponte Português."
-      />
+    <AuthSheet
+      title="Crie sua conta grátis"
+      description="Francês e inglês a partir do seu português."
+      mood={error ? 'error' : loadingEmail || loadingGoogle ? 'loading' : 'idle'}
+    >
 
       <AuthGoogleButton
         label="Cadastrar com Google"
@@ -174,7 +138,7 @@ export function SignupForm() {
 
       <AuthFormDivider />
 
-      <form onSubmit={handleEmailSignup} className="flex flex-col gap-3 sm:gap-4">
+      <form onSubmit={handleEmailSignup} className="au-form">
         <Input
           label="Nome"
           type="text"
@@ -206,42 +170,17 @@ export function SignupForm() {
             onChange={(e) => setPassword(e.target.value)}
             required
           />
-          <PasswordStrength password={password} />
+          <PasswordChecks password={password} />
         </div>
 
-        {error && (
-          <div
-            className="flex items-start gap-2.5 rounded-xl sm:rounded-2xl px-3.5 sm:px-4 py-2.5 sm:py-3 text-xs sm:text-sm animate-scale-in"
-            style={{
-              backgroundColor: 'var(--color-error-bg)',
-              color: 'var(--color-error)',
-              border: '1px solid',
-              borderColor: 'color-mix(in srgb, var(--color-error) 20%, transparent)',
-            }}
-          >
-            <AlertCircle size={16} className="shrink-0 mt-0.5" />
-            {error}
-          </div>
-        )}
+        <AuthFormError message={error} />
 
-        <button
-          type="submit"
+        <AuthSubmitButton
+          label="Criar conta grátis"
+          loadingLabel="Criando conta…"
+          loading={loadingEmail}
           disabled={loadingEmail || loadingGoogle}
-          className="cta-shimmer relative mt-1 sm:mt-2 w-full overflow-hidden rounded-xl sm:rounded-2xl py-3 sm:py-3.5 text-sm font-bold text-on-accent transition-all duration-150 active:scale-[0.98] disabled:opacity-60 disabled:cursor-not-allowed"
-          style={{
-            backgroundColor: 'var(--color-primary)',
-            boxShadow: '0 6px 20px color-mix(in srgb, var(--color-primary) 30%, transparent)',
-          }}
-        >
-          {loadingEmail ? (
-            <span className="flex items-center justify-center gap-2">
-              <span className="h-4 w-4 rounded-full border-2 border-light border-t-transparent animate-spin" />
-              Criando conta…
-            </span>
-          ) : (
-            'Criar conta grátis'
-          )}
-        </button>
+        />
       </form>
 
       <AuthFormFooter>
@@ -249,12 +188,10 @@ export function SignupForm() {
         <button
           type="button"
           onClick={() => openModal('login')}
-          className="font-bold transition-opacity hover:opacity-70"
-          style={{ color: 'var(--color-primary)' }}
         >
-          Entrar →
+          Entrar
         </button>
       </AuthFormFooter>
-    </div>
+    </AuthSheet>
   );
 }

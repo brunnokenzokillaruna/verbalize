@@ -5,7 +5,7 @@
 product
 
 ## Users
-Estudantes de idiomas buscando fluência prática e interativa de forma envolvente. Pessoas que desejam aprender ouvindo áudios de altíssima qualidade (ElevenLabs), praticando conversação, exercícios de arrastar-e-soltar e interagindo com elementos visuais ricos (3D/Spline).
+Estudantes de idiomas buscando fluência prática e interativa de forma envolvente. Pessoas que desejam aprender ouvindo áudios de altíssima qualidade (ElevenLabs), praticando conversação, exercícios de arrastar-e-soltar e interagindo com cenas pintadas com o mascote Tuca.
 
 ## Product Purpose
 Prover uma plataforma interativa de aprendizado de idiomas rápida, viva, envolvendo e pedagogicamente sólida, com foco no engajamento por meio de feedback imediato, áudio cristalino e alta fidelidade visual.
