@@ -121,7 +121,7 @@ export const PASSPORT_CSS = `
 .pp-slot-title { display: -webkit-box; margin-top: 9px; font-size: 12.5px; font-weight: 700; line-height: 1.2; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .pp-slot-kind { display: none; margin-top: 2px; font-size: 13.5px; color: var(--pp-ink-soft); }
 .pp-slot-kind.is-next { font-weight: 700; color: var(--pp-accent); }
-.pp-open .pp-grid li { animation: pp-stamp-in 300ms cubic-bezier(0.23, 1, 0.32, 1) both; animation-delay: calc(120ms + var(--i) * 40ms); }
+.pp-open .pp-grid li { animation: pp-stamp-in 300ms cubic-bezier(0.23, 1, 0.32, 1) backwards; animation-delay: calc(120ms + var(--i) * 40ms); }
 @keyframes pp-stamp-in { from { opacity: 0; transform: translateY(8px) scale(0.95); } }
 
 .pp-stops { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; gap: 4px; margin-top: 8px; }
