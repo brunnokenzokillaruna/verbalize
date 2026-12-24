@@ -1,0 +1,723 @@
+{
+  "id": "fr-monsieur-gagne",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-007",
+  "title": "Monsieur Gagné",
+  "titlePt": "Senhor Gagné",
+  "goal": "Ouça a maior confusão de sobrenome que um balcão de aeroporto já viu.",
+  "image": {
+    "src": "/images/lessons/imigracao.webp",
+    "alt": "Lucas entrega o passaporte à agente no balcão"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-02.mp3",
+  "duration": 105.06,
+  "words": [
+    {
+      "word": "gagné",
+      "pt": "ganhou"
+    },
+    {
+      "word": "bravo",
+      "pt": "parabéns"
+    },
+    {
+      "word": "un numéro",
+      "pt": "um número"
+    },
+    {
+      "word": "rouge",
+      "pt": "vermelho"
+    }
+  ],
+  "question": {
+    "text": "Qual foi a confusão no balcão?",
+    "options": [
+      "Lucas deu o nome de outra pessoa.",
+      "A agente achou que Lucas tinha ganhado alguma coisa.",
+      "A agente achou que Lucas era francês."
+    ],
+    "answer": "A agente achou que Lucas tinha ganhado alguma coisa.",
+    "why": "O sobrenome dele é Gagné, e gagné também quer dizer “ganhou”."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Agente",
+      "text": "Bonjour, monsieur. Votre nom, s'il vous plaît ?",
+      "pt": "Bom dia, senhor. O seu nome, por favor?",
+      "times": [
+        [5.45, 5.85],
+        [5.93, 6.25],
+        [6.81, 6.97],
+        [7.05, 7.29],
+        [7.34, 7.45],
+        [7.53, 7.61],
+        [7.65, 7.95]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Bonjour, madame. Gagné.",
+      "pt": "Bom dia, senhora. Gagné.",
+      "times": [
+        [8.34, 8.71],
+        [8.77, 9.3],
+        [9.54, 10.18]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Agente",
+      "text": "Gagné ? Bravo, monsieur !",
+      "pt": "Ganhou? Parabéns, senhor!",
+      "say": "[excited] Gagné ? Bravo, monsieur !",
+      "times": [
+        [10.59, 11.51],
+        [11.55, 12.07],
+        [12.11, 12.89]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Bravo ? Pourquoi ?",
+      "pt": "Parabéns? Por quê?",
+      "times": [
+        [13.32, 14.2],
+        [14.28, 14.82]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Agente",
+      "text": "Vous avez gagné ! C'est super !",
+      "pt": "O senhor ganhou! Que ótimo!",
+      "times": [
+        [15.17, 15.25],
+        [15.33, 15.57],
+        [15.65, 16.41],
+        [16.45, 16.69],
+        [16.77, 17.57]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Euh… merci. Mais non ! Je suis Gagné.",
+      "pt": "É... obrigado. Mas não! Eu sou Gagné.",
+      "say": "[confused] Euh… merci. Mais non ! Je suis Gagné.",
+      "times": [
+        [17.98, 18.7],
+        [18.82, 19.58],
+        [19.66, 19.74],
+        [19.82, 20.41],
+        [20.43, 20.46],
+        [20.62, 20.86],
+        [20.9, 21.62]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Agente",
+      "text": "Oui, oui, vous avez gagné. Bravo !",
+      "pt": "Sim, sim, o senhor ganhou. Parabéns!",
+      "say": "[laughs] Oui, oui, vous avez gagné. Bravo !",
+      "times": [
+        [22.71, 23.03],
+        [23.15, 23.51],
+        [23.59, 23.75],
+        [23.91, 24.07],
+        [24.15, 24.95],
+        [25.03, 25.73]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Non, madame. Je n'ai pas gagné. C'est mon nom !",
+      "pt": "Não, senhora. Eu não ganhei. É o meu nome!",
+      "say": "[sighs] Non, madame. Je n'ai pas gagné. C'est mon nom !",
+      "times": [
+        [27.12, 27.24],
+        [27.28, 28],
+        [28.04, 28.08],
+        [28.16, 28.32],
+        [28.4, 28.48],
+        [28.56, 29.28],
+        [29.32, 29.52],
+        [29.64, 29.76],
+        [29.88, 30.26]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Agente",
+      "text": "Votre nom, c'est « bravo » ?",
+      "pt": "O seu nome é “parabéns”?",
+      "times": [
+        [30.77, 30.97],
+        [31.05, 31.45],
+        [31.49, 31.77],
+        [32.01, 32.67]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Non ! Mon nom, c'est Gagné !",
+      "pt": "Não! O meu nome é Gagné!",
+      "times": [
+        [33.14, 33.91],
+        [33.97, 34.02],
+        [34.1, 34.34],
+        [34.38, 34.58],
+        [34.66, 35.4]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Agente",
+      "text": "Ah ! Votre nom ! Pardon.",
+      "pt": "Ah! O seu nome! Desculpe.",
+      "times": [
+        [35.79, 36.47],
+        [36.51, 36.83],
+        [36.99, 37.66],
+        [37.68, 38.19]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "G, A, G, N, É. Lucas Gagné.",
+      "pt": "G, A, G, N, É. Lucas Gagné.",
+      "times": [
+        [38.68, 39.32],
+        [39.4, 39.64],
+        [40.04, 40.44],
+        [40.6, 41],
+        [41.08, 41.24],
+        [41.72, 42.12],
+        [42.36, 42.94]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Agente",
+      "text": "G, A, G, N… E ?",
+      "pt": "G, A, G, N... E?",
+      "times": [
+        [43.41, 43.81],
+        [44.13, 44.53],
+        [44.77, 45.29],
+        [45.49, 46.29],
+        [46.37, 46.71]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "É, madame. Avec un accent.",
+      "pt": "É, senhora. Com acento.",
+      "times": [
+        [47.1, 47.22],
+        [47.26, 47.98],
+        [48.02, 48.22],
+        [48.26, 48.3],
+        [48.38, 48.88]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Agente",
+      "text": "Ah, oui ! Vous aussi, vous avez un accent !",
+      "pt": "Ah, sim! O senhor também tem sotaque!",
+      "say": "[laughs] Ah, oui ! Vous aussi, vous avez un accent !",
+      "times": [
+        [50.07, 50.31],
+        [50.39, 51],
+        [51.06, 51.11],
+        [51.23, 51.48],
+        [51.54, 51.59],
+        [51.71, 51.83],
+        [51.87, 51.91],
+        [51.99, 52.53]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Merci, madame.",
+      "pt": "Obrigado, senhora.",
+      "say": "[sighs] Merci, madame.",
+      "times": [
+        [53.76, 54.04],
+        [54.08, 54.74]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Agente",
+      "text": "D'accord. Vous êtes français ?",
+      "pt": "Certo. O senhor é francês?",
+      "times": [
+        [55.05, 55.73],
+        [55.93, 56.09],
+        [56.17, 56.25],
+        [56.29, 56.75]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Non, je ne suis pas français. Je suis canadien.",
+      "pt": "Não, não sou francês. Sou canadense.",
+      "times": [
+        [57.26, 57.62],
+        [57.7, 57.74],
+        [57.78, 57.82],
+        [57.86, 58.02],
+        [58.06, 58.1],
+        [58.18, 58.9],
+        [58.94, 58.98],
+        [59.06, 59.22],
+        [59.3, 59.88]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Agente",
+      "text": "Et vous avez quel âge ?",
+      "pt": "E quantos anos o senhor tem?",
+      "times": [
+        [60.27, 60.51],
+        [60.59, 60.67],
+        [60.75, 60.91],
+        [61.03, 61.15],
+        [61.19, 61.65]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "J'ai vingt-huit ans. Et je n'ai pas mon sac !",
+      "pt": "Tenho vinte e oito anos. E não estou com a minha mochila!",
+      "say": "[worried] J'ai vingt-huit ans. Et je n'ai pas mon sac !",
+      "times": [
+        [62.04, 62.2],
+        [62.28, 62.6],
+        [62.68, 63.24],
+        [63.28, 63.32],
+        [63.36, 63.4],
+        [63.45, 63.56],
+        [63.64, 63.72],
+        [63.8, 63.88],
+        [63.96, 64.54]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Agente",
+      "text": "Vous n'avez pas votre sac ?",
+      "pt": "O senhor não está com a sua mochila?",
+      "times": [
+        [64.85, 65.01],
+        [65.04, 65.33],
+        [65.37, 65.41],
+        [65.49, 65.81],
+        [65.85, 66.31]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Non. J'ai mon passeport, j'ai mon téléphone, et je n'ai pas mon sac !",
+      "pt": "Não. Estou com o passaporte, estou com o telefone e não estou com a mochila!",
+      "times": [
+        [66.7, 67.34],
+        [67.38, 67.5],
+        [67.58, 67.66],
+        [67.74, 68.38],
+        [68.41, 68.46],
+        [68.54, 68.62],
+        [68.7, 69.42],
+        [69.46, 69.5],
+        [69.58, 69.62],
+        [69.66, 69.82],
+        [69.9, 69.98],
+        [70.1, 70.22],
+        [70.26, 70.84]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Agente",
+      "text": "Un moment… Oh ! Vous avez un numéro ?",
+      "pt": "Um momento... Ah! O senhor tem um número?",
+      "times": [
+        [71.19, 71.27],
+        [71.47, 72.15],
+        [72.27, 72.84],
+        [72.9, 72.95],
+        [73.07, 73.19],
+        [73.23, 73.27],
+        [73.35, 73.87]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Oui, le numéro dix-sept.",
+      "pt": "Sim, o número dezessete.",
+      "times": [
+        [74.2, 74.72],
+        [74.76, 74.8],
+        [74.88, 75.2],
+        [75.28, 76]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Agente",
+      "text": "Le numéro seize ?",
+      "pt": "O número dezesseis?",
+      "times": [
+        [76.33, 76.41],
+        [76.49, 76.81],
+        [76.89, 77.39]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Non, dix-sept. Un et sept !",
+      "pt": "Não, dezessete. Um e sete!",
+      "times": [
+        [77.78, 78.42],
+        [78.46, 79.38],
+        [79.46, 79.62],
+        [79.86, 80.02],
+        [80.1, 80.62]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Agente",
+      "text": "Dix-sept ? Ah, monsieur Gagné…",
+      "pt": "Dezessete? Ah, senhor Gagné...",
+      "times": [
+        [81.03, 82.22],
+        [82.32, 82.67],
+        [82.79, 82.99],
+        [83.07, 83.73]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Oui ? Vous avez mon sac ?",
+      "pt": "Sim? A senhora está com a minha mochila?",
+      "say": "[curious] Oui ? Vous avez mon sac ?",
+      "times": [
+        [84.12, 84.81],
+        [84.87, 84.92],
+        [85, 85.08],
+        [85.16, 85.24],
+        [85.32, 85.78]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Agente",
+      "text": "Non. J'ai une carte, avec le numéro dix-sept.",
+      "pt": "Não. Tenho um cartão, com o número dezessete.",
+      "times": [
+        [86.21, 86.77],
+        [86.85, 86.93],
+        [87.01, 87.09],
+        [87.17, 87.65],
+        [87.77, 87.89],
+        [87.97, 88.01],
+        [88.05, 88.29],
+        [88.37, 89.07]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Une carte ? Et… c'est grave ?",
+      "pt": "Um cartão? E... é grave?",
+      "times": [
+        [89.42, 89.58],
+        [89.66, 90.51],
+        [90.65, 91.1],
+        [91.15, 91.26],
+        [91.46, 91.87]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Agente",
+      "text": "Vous avez gagné un café !",
+      "pt": "O senhor ganhou um café!",
+      "say": "[excited] Vous avez gagné un café !",
+      "times": [
+        [92.23, 92.39],
+        [92.51, 92.63],
+        [92.71, 93.03],
+        [93.11, 93.19],
+        [93.27, 93.93]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "J'ai gagné ? Moi, Gagné ?",
+      "pt": "Eu ganhei? Eu, Gagné?",
+      "say": "[laughs] J'ai gagné ? Moi, Gagné ?",
+      "times": [
+        [95, 95.2],
+        [95.28, 96.04],
+        [96.08, 96.56],
+        [96.6, 97.24]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Agente",
+      "text": "Oui ! Un café pour monsieur Gagné !",
+      "pt": "Sim! Um café para o senhor Gagné!",
+      "times": [
+        [97.61, 98.21],
+        [98.25, 98.33],
+        [98.49, 98.89],
+        [98.97, 99.13],
+        [99.21, 99.53],
+        [99.61, 100.15]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Lucas",
+      "text": "Merci, madame… Mais je voudrais aussi mon sac !",
+      "pt": "Obrigado, senhora... Mas eu também queria a minha mochila!",
+      "times": [
+        [100.66, 100.94],
+        [100.98, 101.86],
+        [101.98, 102.1],
+        [102.42, 102.5],
+        [102.54, 102.82],
+        [102.9, 103.06],
+        [103.14, 103.22],
+        [103.3, 103.86]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Qual é o sobrenome do Lucas?",
+      "options": [
+        "Martin",
+        "Gagné",
+        "Gagnon"
+      ],
+      "answer": "Gagné",
+      "why": "Ele soletra: G, A, G, N, É.",
+      "lineId": "l14"
+    },
+    {
+      "text": "Quantos anos ele tem?",
+      "options": [
+        "28",
+        "20",
+        "18"
+      ],
+      "answer": "28",
+      "why": "Vingt-huit ans são vinte e oito anos.",
+      "lineId": "l22"
+    },
+    {
+      "text": "No fim, o que Lucas ganha de verdade?",
+      "options": [
+        "Um café",
+        "Uma mochila nova",
+        "Uma viagem"
+      ],
+      "answer": "Um café",
+      "why": "A agente diz: vous avez gagné un café.",
+      "lineId": "l33"
+    }
+  ],
+  "choice": {
+    "prompt": "Há três mochilas no balcão. Ouça Lucas e escolha a etiqueta dele.",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-02-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Mon sac n'est pas rouge. Et ce n'est pas le numéro sept.",
+        "pt": "A minha mochila não é vermelha. E não é o número sete.",
+        "times": [
+          [0.3, 0.54],
+          [0.58, 0.78],
+          [0.83, 0.94],
+          [1.02, 1.1],
+          [1.22, 1.78],
+          [1.98, 2.06],
+          [2.1, 2.14],
+          [2.19, 2.3],
+          [2.34, 2.38],
+          [2.42, 2.46],
+          [2.54, 2.78],
+          [2.86, 3.26]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "C'est le dix-sept ! Un, zéro… non, pardon. Un et sept !",
+        "pt": "É o dezessete! Um, zero... não, desculpe. Um e sete!",
+        "times": [
+          [3.63, 3.91],
+          [3.95, 3.99],
+          [4.15, 5.23],
+          [5.27, 5.83],
+          [5.87, 6.63],
+          [6.71, 6.95],
+          [7.03, 7.43],
+          [7.67, 7.83],
+          [8.07, 8.23],
+          [8.31, 8.87]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "GAGNÉ, 16",
+        "pt": "GAGNÉ, 16",
+        "right": false,
+        "image": {
+          "src": "/images/lessons/aeroporto-agente.webp",
+          "alt": "A agente do balcão"
+        },
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Agente",
+            "text": "Non, monsieur. C'est le sac de Léa Gagné. Elle a seize ans.",
+            "pt": "Não, senhor. É a mochila da Léa Gagné. Ela tem dezesseis anos.",
+            "say": "[laughs] Non, monsieur. C'est le sac de Léa Gagné. Elle a seize ans.",
+            "times": [
+              [10.51, 10.75],
+              [10.87, 11.23],
+              [11.71, 11.79],
+              [11.87, 11.95],
+              [12.03, 12.27],
+              [12.31, 12.35],
+              [12.43, 12.67],
+              [12.71, 13.39],
+              [13.43, 13.51],
+              [13.55, 13.63],
+              [13.71, 13.87],
+              [13.95, 14.27]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "GAGNÉ, 17",
+        "pt": "GAGNÉ, 17",
+        "right": true,
+        "image": {
+          "src": "/images/lessons/etre-lucas.webp",
+          "alt": "Lucas aliviado, com a mão no peito"
+        },
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Oui ! C'est mon sac ! J'ai gagné !",
+            "pt": "Isso! É a minha mochila! Ganhei!",
+            "say": "[excited] Oui ! C'est mon sac ! J'ai gagné !",
+            "times": [
+              [15.35, 15.94],
+              [15.96, 16.07],
+              [16.19, 16.31],
+              [16.35, 16.91],
+              [16.95, 17.03],
+              [17.07, 17.89]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Agente",
+            "text": "Bravo, monsieur Gagné !",
+            "pt": "Parabéns, senhor Gagné!",
+            "times": [
+              [18.24, 18.88],
+              [19, 19.2],
+              [19.28, 20.08]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "GAGNÉ, 7",
+        "pt": "GAGNÉ, 7",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Oh ! Il y a une robe et un chapeau. Ce n'est pas mon sac !",
+            "pt": "Ué! Tem um vestido e um chapéu. Não é a minha mochila!",
+            "say": "[sighs] Oh ! Il y a une robe et un chapeau. Ce n'est pas mon sac !",
+            "times": [
+              [22.08, 22.56],
+              [22.76, 22.84],
+              [22.92, 22.95],
+              [22.97, 23],
+              [23.08, 23.16],
+              [23.24, 23.48],
+              [23.52, 23.56],
+              [23.6, 23.64],
+              [23.72, 24.2],
+              [24.68, 24.76],
+              [24.84, 25],
+              [25.08, 25.16],
+              [25.28, 25.4],
+              [25.48, 26.04]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

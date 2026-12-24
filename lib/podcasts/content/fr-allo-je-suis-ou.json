@@ -584,6 +584,7 @@
   "choice": {
     "prompt": "Lucas liga para você. Ouça e toque na placa certa.",
     "caller": "Lucas",
+    "onPhone": true,
     "audioSrc": "/audio/podcasts/fr-tema-01-final.mp3",
     "lines": [
       {

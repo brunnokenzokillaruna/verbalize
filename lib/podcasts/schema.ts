@@ -58,7 +58,10 @@ export const podcastSchema = z.object({
   choice: z.object({
     /** Said by Tuca. */
     prompt: z.string(),
+    /** Who the learner listens to first. */
     caller: z.string(),
+    /** A phone call, or someone right there. */
+    onPhone: z.boolean(),
     /** One file with the call and the three endings, played by stretches. */
     audioSrc: z.string().nullable(),
     lines: z.array(podcastLine).min(1),
