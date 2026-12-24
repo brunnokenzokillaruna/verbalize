@@ -1,0 +1,369 @@
+{
+  "lessonId": "fr-a1-v5-032",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Quem é quem na família da Camille?",
+  "goal": "Dizer 9 pessoas da família, do avô ao primo.",
+  "startLabel": "Ver a parede de retratos",
+  "newItems": [
+    {
+      "word": "le grand-père",
+      "pt": "o avô",
+      "kind": "word",
+      "image": "/images/lessons/familia-grand-pere.webp"
+    },
+    {
+      "word": "la grand-mère",
+      "pt": "a avó",
+      "kind": "word",
+      "image": "/images/lessons/familia-grand-mere.webp"
+    },
+    {
+      "word": "l'oncle",
+      "pt": "o tio",
+      "kind": "word",
+      "image": "/images/lessons/familia-oncle.webp"
+    },
+    {
+      "word": "la tante",
+      "pt": "a tia",
+      "kind": "word",
+      "image": "/images/lessons/familia-tante.webp"
+    },
+    {
+      "word": "le père",
+      "pt": "o pai",
+      "kind": "word",
+      "image": "/images/lessons/familia-pere.webp"
+    },
+    {
+      "word": "la mère",
+      "pt": "a mãe",
+      "kind": "word",
+      "image": "/images/lessons/familia-mere.webp"
+    },
+    {
+      "word": "le cousin",
+      "pt": "o primo",
+      "kind": "word",
+      "image": "/images/lessons/familia-cousin.webp"
+    },
+    {
+      "word": "le frère",
+      "pt": "o irmão",
+      "kind": "word",
+      "image": "/images/lessons/familia-frere.webp"
+    },
+    {
+      "word": "la sœur",
+      "pt": "a irmã",
+      "kind": "word",
+      "image": "/images/lessons/familia-soeur.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/arvore-familia.webp",
+    "alt": "Parede com dez retratos ligados por galhos, como uma árvore da família da Camille.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "le grand-père",
+        "pt": "o avô",
+        "sentence": "Mon grand-père a quatre-vingt-cinq ans.",
+        "sentencePt": "O meu avô tem oitenta e cinco anos.",
+        "note": "Ao pé da letra, “grande pai”. O d é mudo.",
+        "image": "/images/lessons/familia-grand-pere.webp",
+        "x": 40,
+        "y": 32,
+        "width": 17.5,
+        "height": 27.5,
+        "inBackground": true
+      },
+      {
+        "word": "la grand-mère",
+        "pt": "a avó",
+        "sentence": "Voici ma grand-mère.",
+        "sentencePt": "Esta é a minha avó.",
+        "note": "Surpresa: é grand-mère, sem o e de grande!",
+        "image": "/images/lessons/familia-grand-mere.webp",
+        "x": 60.2,
+        "y": 32,
+        "width": 17.5,
+        "height": 27.5,
+        "inBackground": true
+      },
+      {
+        "word": "l'oncle",
+        "pt": "o tio",
+        "sentence": "C'est mon oncle.",
+        "sentencePt": "É o meu tio.",
+        "note": "É masculino: un oncle. O on sai pelo nariz, como em bon.",
+        "image": "/images/lessons/familia-oncle.webp",
+        "x": 15,
+        "y": 63.8,
+        "width": 18,
+        "height": 28.3,
+        "inBackground": true
+      },
+      {
+        "word": "la tante",
+        "pt": "a tia",
+        "sentence": "Ma tante est très gentille.",
+        "sentencePt": "A minha tia é muito simpática.",
+        "note": "Parece “tanto”, mas é da família! O an sai pelo nariz.",
+        "image": "/images/lessons/familia-tante.webp",
+        "x": 36.9,
+        "y": 63.8,
+        "width": 18,
+        "height": 28.3,
+        "inBackground": true
+      },
+      {
+        "word": "le père",
+        "pt": "o pai",
+        "sentence": "Mon père s'appelle Marc.",
+        "sentencePt": "O meu pai se chama Marc.",
+        "note": "Père, mère e frère rimam: o è é aberto, como em “pé”.",
+        "image": "/images/lessons/familia-pere.webp",
+        "x": 63.5,
+        "y": 63.8,
+        "width": 18,
+        "height": 28.3,
+        "inBackground": true
+      },
+      {
+        "word": "la mère",
+        "pt": "a mãe",
+        "sentence": "Voilà ma mère !",
+        "sentencePt": "Ali está a minha mãe!",
+        "note": "Na conversa, muita gente diz maman, “mamãe”.",
+        "image": "/images/lessons/familia-mere.webp",
+        "x": 85.3,
+        "y": 63.8,
+        "width": 18,
+        "height": 28.3,
+        "inBackground": true
+      },
+      {
+        "word": "le cousin",
+        "pt": "o primo",
+        "sentence": "Mon cousin a douze ans.",
+        "sentencePt": "O meu primo tem doze anos.",
+        "note": "A prima é la cousine. O s soa como z nas duas.",
+        "image": "/images/lessons/familia-cousin.webp",
+        "x": 14.6,
+        "y": 95.8,
+        "width": 18,
+        "height": 27.8,
+        "inBackground": true
+      },
+      {
+        "word": "le frère",
+        "pt": "o irmão",
+        "sentence": "Mon frère est grand.",
+        "sentencePt": "O meu irmão é alto.",
+        "note": "Quando falamos de pessoas, grand é “alto”!",
+        "image": "/images/lessons/familia-frere.webp",
+        "x": 37.6,
+        "y": 95.8,
+        "width": 18,
+        "height": 27.8,
+        "inBackground": true
+      },
+      {
+        "word": "la sœur",
+        "pt": "a irmã",
+        "sentence": "Ma sœur est blonde.",
+        "sentencePt": "A minha irmã é loira.",
+        "note": "Lembra de deux sœurs? O r do fim soa.",
+        "image": "/images/lessons/familia-soeur.webp",
+        "x": 85.7,
+        "y": 95.8,
+        "width": 18,
+        "height": 27.8,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "no alto estão o grand-père, de chapéu, e a grand-mère",
+      "a tante e o père são filhos deles",
+      "o oncle é casado com a tante, e o cousin é filho dos dois",
+      "o père e a mère são os pais do frère, da Camille e da sœur",
+      "a Camille também está na parede"
+    ],
+    "notInScene": [
+      "le voisin",
+      "le chat",
+      "le serveur"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "A parede da família"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte o retrato e a palavra",
+      "words": [
+        "la grand-mère",
+        "l'oncle",
+        "la tante",
+        "le père",
+        "le cousin",
+        "la sœur"
+      ],
+      "articles": {
+        "title": "Agora sem o retrato: le, la ou l'?",
+        "options": [
+          "le",
+          "la",
+          "l'"
+        ],
+        "items": [
+          {
+            "id": "a1",
+            "noun": "mère",
+            "answer": "la"
+          },
+          {
+            "id": "a2",
+            "noun": "frère",
+            "answer": "le"
+          },
+          {
+            "id": "a3",
+            "noun": "oncle",
+            "answer": "l'"
+          },
+          {
+            "id": "a4",
+            "noun": "tante",
+            "answer": "la"
+          },
+          {
+            "id": "a5",
+            "noun": "grand-père",
+            "answer": "le"
+          }
+        ]
+      }
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque no retrato",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Ma sœur s'appelle Julie.",
+          "pt": "A minha irmã se chama Julie.",
+          "question": "De quem a Camille está falando?",
+          "answer": "la sœur"
+        },
+        {
+          "id": "e2",
+          "audio": "Voici mon oncle ! Il est très gentil.",
+          "pt": "Este é o meu tio! Ele é muito simpático.",
+          "question": "Quem ela apresenta?",
+          "answer": "l'oncle"
+        },
+        {
+          "id": "e3",
+          "audio": "Ma grand-mère a quatre-vingts ans.",
+          "pt": "A minha avó tem oitenta anos.",
+          "question": "Quem tem 80 anos?",
+          "answer": "la grand-mère"
+        },
+        {
+          "id": "e4",
+          "audio": "Ce n'est pas mon frère, c'est mon cousin !",
+          "pt": "Não é o meu irmão, é o meu primo!",
+          "question": "Afinal, quem é?",
+          "answer": "le cousin"
+        },
+        {
+          "id": "e5",
+          "audio": "C'est la mère de mon cousin : ma tante !",
+          "pt": "É a mãe do meu primo: a minha tia!",
+          "question": "Essa é de pensar! Quem é?",
+          "answer": "la tante"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Quem é quem?",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "La sœur de mon père, c'est ma ___.",
+          "pt": "A irmã do meu pai é a minha tia.",
+          "options": [
+            "tante",
+            "mère",
+            "sœur"
+          ],
+          "answer": "tante",
+          "hint": "Siga os galhos! Quem também é filha dos avós?"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Le père de mon père, c'est mon ___.",
+          "pt": "O pai do meu pai é o meu avô.",
+          "options": [
+            "oncle",
+            "grand-père",
+            "cousin"
+          ],
+          "answer": "grand-père",
+          "hint": "Suba um galho a partir do pai. Quem está lá no alto?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "J'ai",
+            "un frère",
+            "et",
+            "une sœur."
+          ],
+          "pt": "Eu tenho um irmão e uma irmã.",
+          "answer": "J'ai un frère et une sœur.",
+          "hint": "Comece pelo “eu tenho”. O irmão vem antes da irmã."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Apresente 3 pessoas da família da Camille.",
+          "model": [
+            "Voici le père, la mère et la sœur de Camille."
+          ],
+          "mustHave": [
+            "3 pessoas da família",
+            "voici ou c'est"
+          ],
+          "help": "Voici le père…"
+        }
+      ],
+      "done": "Você já se acha na árvore inteira! Pode ir ao almoço de domingo sem medo."
+    }
+  ]
+}
