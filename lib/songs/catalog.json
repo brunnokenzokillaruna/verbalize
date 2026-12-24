@@ -270,5 +270,77 @@
     "title": "Quand j'étais petit",
     "goal": "Você vai reconhecer o imparfait nas lembranças de infância e o contraste entre avant e maintenant.",
     "duration": 208.11
+  },
+  {
+    "id": "fr-il-faisait-nuit",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-145",
+    "title": "Il faisait nuit",
+    "goal": "Você vai reconhecer o contraste entre imparfait e passé composé numa história à noite.",
+    "duration": 166.58
+  },
+  {
+    "id": "fr-tous-les-cartons",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-157",
+    "title": "Tous les cartons",
+    "goal": "Você vai reconhecer tout, toute, tous, toutes e os verbos em -ir e -re num dia de mudança.",
+    "duration": 141.13
+  },
+  {
+    "id": "fr-je-lui-offre-une-chanson",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-169",
+    "title": "Je lui offre une chanson",
+    "goal": "Você vai reconhecer lui, leur, me, te num aniversário cheio de presentes.",
+    "duration": 154.9
+  },
+  {
+    "id": "fr-reposez-vous",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-175",
+    "title": "Reposez-vous",
+    "goal": "Você vai reconhecer conselhos de saúde com il faut e o imperativo, como repose-toi.",
+    "duration": 178.7
+  },
+  {
+    "id": "fr-j-y-vais-j-en-ai",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-181",
+    "title": "J'y vais, j'en ai",
+    "goal": "Você vai reconhecer os pronomes y e en resolvendo coisas no banco e no correio.",
+    "duration": 158.38
+  },
+  {
+    "id": "fr-tu-as-deja-vu-la-mer",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-187",
+    "title": "Tu as déjà vu la mer ?",
+    "goal": "Você vai reconhecer déjà, jamais, pas encore e toujours falando de experiências de vida.",
+    "duration": 159.39
+  },
+  {
+    "id": "fr-depuis-que-tu-es-loin",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-193",
+    "title": "Depuis que tu es loin",
+    "goal": "Você vai reconhecer depuis, pendant, il y a e dans numa carta para um amigo distante.",
+    "duration": 190.5
+  },
+  {
+    "id": "fr-lundi-je-changerai",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-199",
+    "title": "Lundi, je changerai",
+    "goal": "Você vai reconhecer o futuro simples nas promessas de uma segunda-feira no escritório.",
+    "duration": 162.11
+  },
+  {
+    "id": "fr-mot-de-passe-oublie",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-205",
+    "title": "Mot de passe oublié",
+    "goal": "Você vai reconhecer advérbios em -ment e a diferença entre savoir e connaître com um celular travado.",
+    "duration": 157.17
   }
 ]

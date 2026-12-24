@@ -1,0 +1,510 @@
+{
+  "id": "fr-je-lui-offre-une-chanson",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-169",
+  "title": "Je lui offre une chanson",
+  "titlePt": "Dou uma canção a ela",
+  "goal": "Você vai reconhecer lui, leur, me, te num aniversário cheio de presentes.",
+  "audioSrc": "/audio/songs/fr-tema-39.mp3",
+  "duration": 154.9,
+  "image": null,
+  "keywords": [
+    {
+      "word": "offrir",
+      "pt": "dar de presente"
+    },
+    {
+      "word": "un gâteau",
+      "pt": "um bolo"
+    },
+    {
+      "word": "le paquet",
+      "pt": "o pacote"
+    },
+    {
+      "word": "un bouquet",
+      "pt": "um buquê"
+    },
+    {
+      "word": "un service",
+      "pt": "um favor"
+    }
+  ],
+  "question": {
+    "text": "Qual é a ocasião?",
+    "options": ["Um casamento", "Um aniversário", "O Natal"],
+    "answer": "Um aniversário",
+    "why": "“C'est son anniversaire”: é o aniversário dela."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "C'est son anniversaire, qu'est-ce que je lui offre ?",
+      "pt": "É o aniversário dela, o que eu dou de presente?",
+      "times": [
+        [9.14, 9.64],
+        [9.92, 10.18],
+        [10.24, 11.5],
+        [13.06, 13.54],
+        [13.62, 13.76],
+        [14.32, 14.52],
+        [14.58, 14.8],
+        [14.9, 15.22]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "Des fleurs, un livre, un petit coffre ?",
+      "pt": "Flores, um livro, um cofrinho?",
+      "times": [
+        [16.88, 17.1],
+        [17.18, 17.88],
+        [18.28, 18.38],
+        [18.46, 18.74],
+        [18.8, 18.86],
+        [18.9, 19.1],
+        [19.26, 19.8]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Je téléphone à ses amis, je leur demande,",
+      "pt": "Ligo para os amigos dela, pergunto a eles,",
+      "times": [
+        [20.78, 20.86],
+        [21.48, 22.54],
+        [22.62, 22.74],
+        [22.82, 23.08],
+        [23.16, 23.82],
+        [24.9, 25.06],
+        [25.1, 25.36],
+        [25.42, 26.1]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "ils me répondent : « Elle est gourmande ! »",
+      "pt": "eles me respondem: “Ela é gulosa!”",
+      "times": [
+        [26.98, 27.12],
+        [27.18, 27.38],
+        [27.46, 28.1],
+        [29.02, 29.22],
+        [29.28, 29.42],
+        [29.48, 30.3]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Je lui donne un gâteau, je lui offre une chanson,",
+      "pt": "Eu dou um bolo a ela, dou uma canção a ela,",
+      "times": [
+        [33.08, 33.26],
+        [33.34, 33.5],
+        [33.64, 34.18],
+        [34.22, 34.3],
+        [34.36, 34.98],
+        [35.18, 35.32],
+        [35.36, 35.7],
+        [35.8, 36.22],
+        [36.26, 36.36],
+        [36.38, 37.14]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "je lui dis des mots doux, je lui ouvre la maison !",
+      "pt": "digo palavras doces a ela, abro a casa para ela!",
+      "times": [
+        [37.22, 37.38],
+        [37.44, 37.64],
+        [37.76, 38.22],
+        [38.28, 38.44],
+        [38.5, 38.74],
+        [38.82, 39.16],
+        [39.28, 39.42],
+        [39.48, 39.8],
+        [39.88, 40.46],
+        [40.56, 40.76],
+        [40.84, 41.28]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Je l'appelle, je lui parle, elle me répond,",
+      "pt": "Eu a chamo, falo com ela, ela me responde,",
+      "times": [
+        [42.36, 42.52],
+        [42.56, 43.28],
+        [43.36, 43.54],
+        [43.6, 43.76],
+        [43.94, 44.32],
+        [45.5, 45.66],
+        [45.7, 45.88],
+        [45.96, 46.42]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "je lui offre, je lui offre une chanson !",
+      "pt": "eu dou, eu dou uma canção a ela!",
+      "times": [
+        [46.5, 46.66],
+        [46.72, 46.98],
+        [47.08, 47.28],
+        [47.52, 47.68],
+        [47.74, 48.02],
+        [48.1, 48.56],
+        [48.62, 48.7],
+        [48.74, 49.58]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Elle ouvre le paquet, elle a tout compris,",
+      "pt": "Ela abre o pacote, ela entendeu tudo,",
+      "times": [
+        [50.14, 50.32],
+        [50.38, 50.76],
+        [50.82, 50.96],
+        [51.12, 51.72],
+        [52.22, 52.36],
+        [52.42, 52.56],
+        [52.66, 52.8],
+        [52.9, 53.54]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "j'ai ouvert les rideaux, ses amis ont souri.",
+      "pt": "eu abri as cortinas, os amigos dela sorriram.",
+      "times": [
+        [54.14, 54.38],
+        [54.46, 54.88],
+        [54.94, 55.14],
+        [55.24, 55.8],
+        [55.96, 56.26],
+        [56.32, 56.7],
+        [56.76, 56.9],
+        [57, 57.44]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Nous lui avons offert un grand bouquet,",
+      "pt": "Nós demos a ela um grande buquê,",
+      "times": [
+        [58.3, 58.76],
+        [58.82, 59],
+        [59.1, 59.52],
+        [59.6, 60.54],
+        [60.64, 60.8],
+        [60.86, 61.08],
+        [61.12, 61.82]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "elle nous a offert un vrai banquet.",
+      "pt": "ela nos deu um verdadeiro banquete.",
+      "times": [
+        [62.48, 62.86],
+        [62.92, 63.12],
+        [63.2, 63.38],
+        [63.48, 64.16],
+        [64.24, 64.52],
+        [64.6, 64.94],
+        [65.02, 65.94]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Je lui donne un gâteau, je lui offre une chanson,",
+      "pt": "Eu dou um bolo a ela, dou uma canção a ela,",
+      "times": [
+        [66, 66.18],
+        [66.24, 66.44],
+        [66.56, 67.06],
+        [67.12, 67.2],
+        [67.28, 67.94],
+        [68.08, 68.2],
+        [68.28, 68.56],
+        [68.66, 69.08],
+        [69.12, 69.22],
+        [69.26, 70.04]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "je lui dis des mots doux, je lui ouvre la maison !",
+      "pt": "digo palavras doces a ela, abro a casa para ela!",
+      "times": [
+        [70.1, 70.24],
+        [70.3, 70.52],
+        [70.64, 71.06],
+        [71.14, 71.28],
+        [71.34, 71.58],
+        [71.68, 72.06],
+        [72.16, 72.3],
+        [72.38, 72.64],
+        [72.74, 73.3],
+        [73.38, 73.62],
+        [73.7, 74.12]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Je l'appelle, je lui parle, elle me répond,",
+      "pt": "Eu a chamo, falo com ela, ela me responde,",
+      "times": [
+        [75.22, 75.36],
+        [75.4, 76],
+        [76.22, 76.4],
+        [76.46, 76.6],
+        [76.78, 77.18],
+        [78.36, 78.48],
+        [78.54, 78.76],
+        [78.8, 79.26]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "je lui offre, je lui offre une chanson !",
+      "pt": "eu dou, eu dou uma canção a ela!",
+      "times": [
+        [79.34, 79.52],
+        [79.58, 79.8],
+        [79.9, 80.28],
+        [80.36, 80.52],
+        [80.56, 80.82],
+        [80.92, 81.36],
+        [81.4, 81.5],
+        [81.54, 82.38]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Tu me rends un service ? Je te le rends demain.",
+      "pt": "Você me faz um favor? Eu te retribuo amanhã.",
+      "times": [
+        [82.9, 83.04],
+        [83.14, 83.38],
+        [83.46, 83.64],
+        [83.7, 83.84],
+        [83.94, 84.58],
+        [84.98, 85.1],
+        [85.18, 85.38],
+        [85.48, 85.62],
+        [85.72, 85.94],
+        [86, 86.62]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "Tu nous prêtes ta guitare ? Je vous donne un refrain.",
+      "pt": "Você nos empresta seu violão? Eu dou um refrão a vocês.",
+      "times": [
+        [86.74, 86.98],
+        [87.04, 87.16],
+        [87.22, 87.66],
+        [87.76, 88],
+        [88.06, 88.72],
+        [89.1, 89.22],
+        [89.32, 89.54],
+        [89.62, 89.84],
+        [89.92, 90.02],
+        [90.1, 90.76]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "On leur parle, on leur chante, on leur dit merci,",
+      "pt": "A gente fala com eles, canta para eles, diz obrigado a eles,",
+      "times": [
+        [91.7, 91.8],
+        [91.84, 92.1],
+        [92.18, 92.76],
+        [93.74, 93.84],
+        [93.9, 94.1],
+        [94.16, 94.88],
+        [95.5, 95.7],
+        [95.76, 95.94],
+        [95.98, 96.18],
+        [96.24, 96.7]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "le plus beau des cadeaux, c'est d'être ici.",
+      "pt": "o mais bonito dos presentes é estar aqui.",
+      "times": [
+        [97, 97.18],
+        [97.28, 97.46],
+        [97.52, 97.76],
+        [97.82, 98],
+        [98.06, 98.72],
+        [98.84, 98.98],
+        [99.04, 99.36],
+        [99.44, 99.84]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Je lui donne un gâteau, je lui offre une chanson,",
+      "pt": "Eu dou um bolo a ela, dou uma canção a ela,",
+      "times": [
+        [100.84, 101],
+        [101.08, 101.26],
+        [101.4, 101.9],
+        [101.96, 102.06],
+        [102.12, 102.74],
+        [102.92, 102.96],
+        [103.14, 103.4],
+        [103.52, 103.88],
+        [103.98, 104.08],
+        [104.1, 104.9]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "je lui dis des mots doux, je lui ouvre la maison !",
+      "pt": "digo palavras doces a ela, abro a casa para ela!",
+      "times": [
+        [104.96, 105.1],
+        [105.14, 105.34],
+        [105.48, 105.9],
+        [105.98, 106.14],
+        [106.2, 106.44],
+        [106.5, 106.92],
+        [107, 107.14],
+        [107.22, 107.48],
+        [107.6, 108.16],
+        [108.24, 108.46],
+        [108.54, 109.02]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Je l'appelle, je lui parle, elle me répond,",
+      "pt": "Eu a chamo, falo com ela, ela me responde,",
+      "times": [
+        [110.1, 110.22],
+        [110.28, 110.78],
+        [111.1, 111.26],
+        [111.32, 111.48],
+        [111.64, 112.04],
+        [113.22, 113.36],
+        [113.42, 113.58],
+        [113.66, 114.12]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "je lui offre, je lui offre une chanson !",
+      "pt": "eu dou, eu dou uma canção a ela!",
+      "times": [
+        [114.2, 114.38],
+        [114.44, 114.66],
+        [114.78, 115.1],
+        [115.22, 115.38],
+        [115.44, 115.68],
+        [115.78, 116.18],
+        [116.26, 116.38],
+        [116.42, 117.24]
+      ]
+    },
+    {
+      "id": "o1",
+      "section": "outro",
+      "text": "Je lui donne un gâteau, je lui offre,",
+      "pt": "Dou um bolo a ela, dou de presente,",
+      "times": [
+        [121.32, 121.52],
+        [121.6, 121.82],
+        [121.9, 124.9],
+        [125.54, 125.62],
+        [125.68, 126.62],
+        [129.52, 129.7],
+        [129.74, 130.04],
+        [130.12, 130.74]
+      ]
+    },
+    {
+      "id": "o2",
+      "section": "outro",
+      "text": "je lui offre une chanson !",
+      "pt": "dou uma canção a ela!",
+      "times": [
+        [133.64, 133.82],
+        [133.86, 134.12],
+        [134.22, 134.66],
+        [134.72, 134.82],
+        [134.86, 135.72]
+      ]
+    },
+    {
+      "id": "o3",
+      "section": "outro",
+      "text": "je lui offre une chanson !",
+      "pt": "dou uma canção a ela!",
+      "times": [
+        [139.78, 139.96],
+        [140, 140.26],
+        [140.34, 140.76],
+        [140.84, 140.96],
+        [141, 141.52]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v3",
+      "answer": "leur",
+      "options": ["leur", "lui", "les"],
+      "why": "Leur é a eles: je leur demande."
+    },
+    {
+      "lineId": "c1",
+      "answer": "gâteau",
+      "options": ["livre", "bouquet", "gâteau"],
+      "why": "Un gâteau é um bolo."
+    },
+    {
+      "lineId": "v6",
+      "answer": "rideaux",
+      "options": ["cadeaux", "rideaux", "paquets"],
+      "why": "Les rideaux são as cortinas."
+    },
+    {
+      "lineId": "b2",
+      "answer": "guitare",
+      "options": ["guitare", "voiture", "valise"],
+      "why": "Prêter ta guitare é emprestar seu violão."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

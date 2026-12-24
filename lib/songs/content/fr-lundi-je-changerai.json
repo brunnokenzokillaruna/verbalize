@@ -1,0 +1,396 @@
+{
+  "id": "fr-lundi-je-changerai",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-199",
+  "title": "Lundi, je changerai",
+  "titlePt": "Segunda, eu vou mudar",
+  "goal": "Você vai reconhecer o futuro simples nas promessas de uma segunda-feira no escritório.",
+  "audioSrc": "/audio/songs/fr-tema-44.mp3",
+  "duration": 162.11,
+  "image": null,
+  "keywords": [
+    {
+      "word": "le bureau",
+      "pt": "o escritório"
+    },
+    {
+      "word": "mes dossiers",
+      "pt": "meus documentos"
+    },
+    {
+      "word": "la réunion",
+      "pt": "a reunião"
+    },
+    {
+      "word": "le chef",
+      "pt": "o chefe"
+    },
+    {
+      "word": "une idée",
+      "pt": "uma ideia"
+    }
+  ],
+  "question": {
+    "text": "O que ela faz hoje, de verdade?",
+    "options": ["Organiza os papéis", "Responde às mensagens", "Olha para a parede"],
+    "answer": "Olha para a parede",
+    "why": "“Aujourd'hui, je regarde le mur”: hoje, eu olho para a parede."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Lundi matin, je commencerai tôt,",
+      "pt": "Segunda de manhã, vou começar cedo,",
+      "times": [
+        [16.94, 17.44],
+        [17.52, 18.2],
+        [18.8, 18.94],
+        [19.06, 19.76],
+        [19.88, 20.36]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "je rangerai tous les papiers du bureau.",
+      "pt": "vou arrumar todos os papéis do escritório.",
+      "times": [
+        [20.66, 20.82],
+        [20.94, 21.86],
+        [21.98, 22.14],
+        [22.22, 22.4],
+        [22.5, 23.08],
+        [23.32, 23.48],
+        [23.56, 24.32]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Je finirai mes dossiers avant midi,",
+      "pt": "Vou terminar meus documentos antes do meio-dia,",
+      "times": [
+        [25.12, 25.24],
+        [25.4, 26.12],
+        [26.16, 26.3],
+        [26.42, 27.2],
+        [27.32, 27.98],
+        [28.06, 28.62]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "je répondrai aux messages, c'est promis !",
+      "pt": "vou responder às mensagens, prometo!",
+      "times": [
+        [29.32, 29.52],
+        [29.6, 30.38],
+        [30.42, 30.56],
+        [30.64, 31.68],
+        [31.96, 32.16],
+        [32.2, 32.82]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Je serai, tu seras, on sera,",
+      "pt": "Eu serei, você será, a gente será,",
+      "times": [
+        [33.26, 33.4],
+        [33.52, 34.12],
+        [34.86, 35.1],
+        [35.34, 35.9],
+        [37.02, 37.36],
+        [37.46, 38]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "la réunion commencera sans moi !",
+      "pt": "a reunião vai começar sem mim!",
+      "times": [
+        [38.3, 38.46],
+        [38.52, 39.26],
+        [39.36, 40.38],
+        [40.62, 41.1],
+        [41.18, 41.42]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "J'irai, tu iras, on ira,",
+      "pt": "Eu irei, você irá, a gente irá,",
+      "times": [
+        [41.68, 42.52],
+        [43.28, 43.52],
+        [43.9, 44.3],
+        [45.44, 45.88],
+        [46, 46.42]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "un jour, un jour, on verra !",
+      "pt": "um dia, um dia, a gente vai ver!",
+      "times": [
+        [46.76, 46.9],
+        [46.96, 47.24],
+        [47.3, 47.44],
+        [47.5, 47.74],
+        [49.16, 49.68],
+        [50.12, 50.62]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Tu auras un café, j'aurai un plan,",
+      "pt": "Você terá um café, eu terei um plano,",
+      "times": [
+        [58.8, 58.94],
+        [59.12, 59.58],
+        [59.66, 59.8],
+        [59.86, 60.36],
+        [61.4, 61.94],
+        [62, 62.1],
+        [62.22, 62.66]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "nous ferons des tableaux, des graphiques géants.",
+      "pt": "nós faremos tabelas, gráficos gigantes.",
+      "times": [
+        [62.78, 62.94],
+        [63.04, 63.74],
+        [63.82, 64],
+        [64.08, 64.78],
+        [64.88, 65.04],
+        [65.08, 65.86],
+        [65.9, 66.56]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Attention, le chef va arriver,",
+      "pt": "Atenção, o chefe vai chegar,",
+      "times": [
+        [67.28, 68.22],
+        [68.3, 68.38],
+        [68.48, 69],
+        [69.36, 69.58],
+        [70.06, 70.88]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "cache le gâteau, il va entrer !",
+      "pt": "esconda o bolo, ele vai entrar!",
+      "times": [
+        [71.68, 72.22],
+        [72.26, 72.42],
+        [72.5, 73.2],
+        [74.14, 74.28],
+        [74.34, 74.5],
+        [74.66, 75.28]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Je serai, tu seras, on sera,",
+      "pt": "Eu serei, você será, a gente será,",
+      "times": [
+        [75.36, 75.5],
+        [75.62, 76.18],
+        [76.96, 77.22],
+        [77.42, 78],
+        [79.12, 79.46],
+        [79.58, 80.08]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "la réunion commencera sans moi !",
+      "pt": "a reunião vai começar sem mim!",
+      "times": [
+        [80.38, 80.5],
+        [80.68, 81.36],
+        [81.44, 82.48],
+        [82.74, 83.1],
+        [83.26, 83.52]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "J'irai, tu iras, on ira,",
+      "pt": "Eu irei, você irá, a gente irá,",
+      "times": [
+        [83.76, 84.58],
+        [85.38, 85.64],
+        [86, 86.4],
+        [87.56, 88],
+        [88.08, 88.52]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "un jour, un jour, on verra !",
+      "pt": "um dia, um dia, a gente vai ver!",
+      "times": [
+        [88.86, 89],
+        [89.06, 89.32],
+        [89.38, 89.52],
+        [89.58, 89.84],
+        [91.22, 91.66],
+        [92.2, 92.72]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Demain, je serai organisée,",
+      "pt": "Amanhã, eu serei organizada,",
+      "times": [
+        [100.64, 101.16],
+        [101.98, 102.08],
+        [102.22, 102.74],
+        [102.84, 104.52]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "demain, j'aurai une grande idée.",
+      "pt": "amanhã, eu terei uma grande ideia.",
+      "times": [
+        [104.86, 105.5],
+        [106.42, 106.94],
+        [107, 107.18],
+        [107.22, 107.78],
+        [107.98, 108.66]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Demain, je ferai tout, je t'assure,",
+      "pt": "Amanhã, eu farei tudo, garanto,",
+      "times": [
+        [109.1, 110.04],
+        [110.64, 110.76],
+        [110.9, 111.34],
+        [111.46, 111.9],
+        [111.98, 112.14],
+        [112.22, 113.22]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "mais aujourd'hui, je regarde le mur.",
+      "pt": "mas hoje, eu olho para a parede.",
+      "times": [
+        [113.56, 113.78],
+        [113.88, 115.28],
+        [115.38, 115.6],
+        [115.68, 116.44],
+        [116.48, 116.56],
+        [117, 117.42]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Je serai, tu seras, on sera,",
+      "pt": "Eu serei, você será, a gente será,",
+      "times": [
+        [117.48, 117.62],
+        [117.72, 118.26],
+        [119.08, 119.2],
+        [119.58, 120.08],
+        [121.24, 121.56],
+        [121.68, 122.2]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "la réunion commencera sans moi !",
+      "pt": "a reunião vai começar sem mim!",
+      "times": [
+        [122.5, 122.68],
+        [122.74, 123.46],
+        [123.56, 124.58],
+        [124.88, 125.26],
+        [125.38, 125.64]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "J'irai, tu iras, on ira,",
+      "pt": "Eu irei, você irá, a gente irá,",
+      "times": [
+        [125.88, 126.68],
+        [127.5, 127.74],
+        [128.16, 128.5],
+        [129.68, 130.14],
+        [130.26, 130.64]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "un jour, un jour, on verra !",
+      "pt": "um dia, um dia, a gente vai ver!",
+      "times": [
+        [130.96, 131.1],
+        [131.2, 131.42],
+        [131.48, 131.64],
+        [131.72, 132.2],
+        [133.34, 134.26],
+        [134.34, 134.84]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v3",
+      "answer": "midi",
+      "options": ["minuit", "lundi", "midi"],
+      "why": "Avant midi é antes do meio-dia."
+    },
+    {
+      "lineId": "c2",
+      "answer": "commencera",
+      "options": ["finira", "commencera", "changera"],
+      "why": "Commencera é o futuro: vai começar."
+    },
+    {
+      "lineId": "v7",
+      "answer": "arriver",
+      "options": ["arriver", "partir", "parler"],
+      "why": "Le chef va arriver: o chefe vai chegar."
+    },
+    {
+      "lineId": "v8",
+      "answer": "gâteau",
+      "options": ["café", "plan", "gâteau"],
+      "why": "Cache le gâteau: esconda o bolo."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

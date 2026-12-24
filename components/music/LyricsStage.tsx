@@ -21,7 +21,7 @@ function toStanzas(lines: SongLine[]): SongLine[][] {
   return stanzas;
 }
 
-const TURN_BUTTON = `border-border-strong bg-surface text-text-primary grid h-11 w-11 shrink-0 place-items-center rounded-full border disabled:opacity-35 ${FOCUS_RING}`;
+const TURN_BUTTON = `border-border-strong bg-surface text-text-primary short:h-10 grid h-11 w-11 shrink-0 place-items-center rounded-full border disabled:opacity-35 ${FOCUS_RING}`;
 
 /** Second time through: the lyrics light up word by word, with the translation on demand. */
 export function LyricsStage({ song, player, onDetail, onNext }: MusicStageProps) {
@@ -75,7 +75,10 @@ export function LyricsStage({ song, player, onDetail, onNext }: MusicStageProps)
         }
       />
 
-      <ol key={page} className="animate-rise short:gap-0 flex flex-1 flex-col justify-center gap-1">
+      <ol
+        key={page}
+        className={`animate-rise flex flex-1 flex-col justify-center ${showPt ? '' : 'short:gap-0 gap-1'}`}
+      >
         {stanzas[page].map((line) => {
           const lit = line === active;
           return (
@@ -84,15 +87,21 @@ export function LyricsStage({ song, player, onDetail, onNext }: MusicStageProps)
                 type="button"
                 onClick={() => player.play(Math.max(0, lineStart(line) - 0.12))}
                 aria-current={lit ? 'true' : undefined}
-                className={`hover:bg-surface short:py-0.5 w-full rounded-xl px-3 py-2 text-left transition-colors ${
+                className={`hover:bg-surface short:px-2 w-full rounded-xl px-3 ${showPt ? 'short:py-0 py-1' : 'short:py-0.5 py-2'} text-left transition-colors ${
                   lit ? 'bg-surface-raised' : ''
                 } ${FOCUS_RING}`}
               >
-                <span className="text-text-primary short:text-[17px] short:leading-tight block text-[21px] leading-snug font-semibold">
+                <span
+                  className={`text-text-primary block leading-snug font-semibold ${
+                    showPt
+                      ? 'short:text-[16px] short:leading-tight text-[18px]'
+                      : 'short:text-[17px] short:leading-tight text-[21px]'
+                  }`}
+                >
                   <LyricLine line={line} language={song.language} time={lit ? time : null} />
                 </span>
                 {showPt && (
-                  <span className="text-text-secondary short:text-[14px] short:leading-tight block text-[15px] leading-snug">
+                  <span className="text-text-secondary short:text-[13px] short:leading-tight block text-[15px] leading-snug">
                     {line.pt}
                   </span>
                 )}

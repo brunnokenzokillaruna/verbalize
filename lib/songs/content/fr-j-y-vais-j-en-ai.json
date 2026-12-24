@@ -1,0 +1,492 @@
+{
+  "id": "fr-j-y-vais-j-en-ai",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-181",
+  "title": "J'y vais, j'en ai",
+  "titlePt": "Vou lá, tenho disso",
+  "goal": "Você vai reconhecer os pronomes y e en resolvendo coisas no banco e no correio.",
+  "audioSrc": "/audio/songs/fr-tema-41.mp3",
+  "duration": 158.38,
+  "image": null,
+  "keywords": [
+    {
+      "word": "la banque",
+      "pt": "o banco"
+    },
+    {
+      "word": "des timbres",
+      "pt": "selos"
+    },
+    {
+      "word": "un colis",
+      "pt": "uma encomenda"
+    },
+    {
+      "word": "le virement",
+      "pt": "a transferência"
+    },
+    {
+      "word": "le guichet",
+      "pt": "o guichê"
+    }
+  ],
+  "question": {
+    "text": "Para quem é uma das encomendas?",
+    "options": ["Para o chefe", "Para a vizinha", "Para a mãe"],
+    "answer": "Para a mãe",
+    "why": "“Un pour ma mère”: uma para minha mãe."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Tu vas à la banque ? Oui, j'y vais.",
+      "pt": "Você vai ao banco? Sim, eu vou.",
+      "times": [
+        [17.28, 17.4],
+        [17.46, 17.62],
+        [17.68, 17.74],
+        [17.8, 17.9],
+        [18, 18.38],
+        [18.98, 19.2],
+        [19.72, 19.96],
+        [20.02, 20.28]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "Tu as des timbres ? Oui, j'en ai.",
+      "pt": "Você tem selos? Sim, tenho.",
+      "times": [
+        [21.66, 21.8],
+        [21.88, 22.06],
+        [22.1, 22.26],
+        [22.34, 22.9],
+        [23.34, 23.72],
+        [24.08, 24.4],
+        [24.46, 24.66]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Tu penses au colis ? Oui, j'y pense.",
+      "pt": "Você está pensando na encomenda? Sim, estou.",
+      "times": [
+        [25.6, 25.7],
+        [25.78, 26.04],
+        [26.08, 26.18],
+        [26.28, 26.84],
+        [27.7, 28.2],
+        [28.44, 28.64],
+        [28.76, 29.46]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "Et de la patience ? J'en ai de la chance !",
+      "pt": "E paciência? Tenho, sorte a minha!",
+      "times": [
+        [30.04, 30.1],
+        [30.14, 30.34],
+        [30.4, 30.52],
+        [30.66, 31.32],
+        [32.02, 32.32],
+        [32.38, 32.56],
+        [32.6, 32.72],
+        [32.86, 33],
+        [33.08, 33.64]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "J'y vais, j'y vais, j'y vais encore !",
+      "pt": "Eu vou, eu vou, eu vou de novo!",
+      "times": [
+        [34.98, 35.16],
+        [35.32, 35.74],
+        [36.8, 37.04],
+        [37.04, 37.06],
+        [37.06, 37.08],
+        [37.1, 37.36],
+        [37.44, 38.18]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "J'en ai, j'en ai, j'en ai encore !",
+      "pt": "Eu tenho, eu tenho, eu ainda tenho!",
+      "times": [
+        [39.36, 39.66],
+        [39.72, 39.92],
+        [39.92, 39.94],
+        [39.94, 39.96],
+        [41.16, 41.44],
+        [41.48, 41.7],
+        [41.78, 42.54]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Je n'ai plus d'argent, je n'ai que du temps,",
+      "pt": "Não tenho mais dinheiro, só tenho tempo,",
+      "times": [
+        [43.2, 43.22],
+        [43.22, 43.4],
+        [43.48, 43.72],
+        [43.76, 44.38],
+        [45.12, 45.24],
+        [45.26, 45.6],
+        [45.68, 45.9],
+        [45.98, 46.08],
+        [46.22, 46.72]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "j'y vais, j'y vais en dansant !",
+      "pt": "eu vou, eu vou dançando!",
+      "times": [
+        [48.38, 48.4],
+        [48.4, 48.42],
+        [48.94, 49.16],
+        [49.24, 49.74],
+        [49.84, 50.26],
+        [50.32, 51.1]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "J'ouvre un compte, je n'ai qu'une carte,",
+      "pt": "Abro uma conta, só tenho um cartão,",
+      "times": [
+        [53.02, 53.48],
+        [53.56, 53.74],
+        [53.86, 54.38],
+        [54.66, 54.8],
+        [54.92, 55.1],
+        [55.18, 55.64],
+        [56.02, 56.72]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "le virement arrive avant que je parte.",
+      "pt": "a transferência chega antes de eu ir embora.",
+      "times": [
+        [57.14, 57.28],
+        [57.38, 58.08],
+        [58.16, 58.68],
+        [58.82, 59.24],
+        [59.32, 59.46],
+        [59.56, 59.8],
+        [60, 60.66]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Des colis pour le Brésil ? J'en ai deux,",
+      "pt": "Encomendas para o Brasil? Tenho duas,",
+      "times": [
+        [60.96, 61.08],
+        [61.2, 61.74],
+        [62.06, 62.28],
+        [62.36, 62.48],
+        [62.58, 62.98],
+        [63.1, 63.38],
+        [63.44, 63.56],
+        [63.68, 64.12]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "un pour ma mère, un pour les cieux.",
+      "pt": "uma para minha mãe, uma para os céus.",
+      "times": [
+        [64.3, 64.42],
+        [64.52, 64.72],
+        [64.76, 64.88],
+        [64.92, 65.1],
+        [65.26, 65.36],
+        [65.44, 65.68],
+        [65.72, 65.94],
+        [66.08, 66.68]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "J'y vais, j'y vais, j'y vais encore !",
+      "pt": "Eu vou, eu vou, eu vou de novo!",
+      "times": [
+        [69.9, 70.16],
+        [70.24, 70.58],
+        [71, 71.24],
+        [71.3, 71.54],
+        [71.7, 71.94],
+        [72, 72.28],
+        [72.34, 73.06]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "J'en ai, j'en ai, j'en ai encore !",
+      "pt": "Eu tenho, eu tenho, eu ainda tenho!",
+      "times": [
+        [74.28, 74.58],
+        [74.64, 74.84],
+        [74.84, 74.86],
+        [74.86, 74.88],
+        [76.08, 76.36],
+        [76.4, 76.62],
+        [76.7, 77.44]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Je n'ai plus d'argent, je n'ai que du temps,",
+      "pt": "Não tenho mais dinheiro, só tenho tempo,",
+      "times": [
+        [77.84, 77.88],
+        [78.12, 78.3],
+        [78.38, 78.62],
+        [78.66, 79.34],
+        [80.02, 80.16],
+        [80.28, 80.5],
+        [80.58, 80.8],
+        [80.88, 81],
+        [81.12, 81.66]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "j'y vais, j'y vais en dansant !",
+      "pt": "eu vou, eu vou dançando!",
+      "times": [
+        [83.26, 83.28],
+        [83.28, 83.3],
+        [83.84, 84.08],
+        [84.16, 84.68],
+        [84.76, 85.14],
+        [85.26, 86]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Il n'y a plus de stylo, il n'y a plus de bon,",
+      "pt": "Não tem mais caneta, não tem mais formulário,",
+      "times": [
+        [87.06, 87.18],
+        [87.24, 87.32],
+        [87.32, 87.34],
+        [87.42, 87.54],
+        [87.58, 87.7],
+        [87.78, 88.42],
+        [89.34, 89.42],
+        [89.46, 89.52],
+        [89.52, 89.56],
+        [89.6, 89.72],
+        [89.78, 89.9],
+        [90, 90.92]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "il n'y a qu'un guichet pour cent chansons !",
+      "pt": "só tem um guichê para cem canções!",
+      "times": [
+        [91.42, 91.56],
+        [91.62, 91.7],
+        [91.72, 91.82],
+        [91.9, 92.26],
+        [92.34, 93.24],
+        [93.56, 93.72],
+        [93.8, 94.02],
+        [94.06, 94.9]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Tu y es ? J'y suis. Tu en veux ? J'en veux.",
+      "pt": "Você está aí? Estou. Você quer? Quero.",
+      "times": [
+        [95.58, 95.82],
+        [96.02, 96.38],
+        [96.46, 96.66],
+        [96.94, 97.08],
+        [97.2, 97.48],
+        [97.76, 97.98],
+        [98.22, 98.52],
+        [98.56, 98.84],
+        [99.12, 99.34],
+        [99.42, 99.66]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "On y reste un peu, on y est heureux !",
+      "pt": "A gente fica um pouco, a gente é feliz ali!",
+      "times": [
+        [99.84, 99.96],
+        [100.02, 100.12],
+        [100.22, 100.52],
+        [100.58, 100.68],
+        [100.76, 101],
+        [101.9, 102.08],
+        [102.2, 102.36],
+        [102.44, 102.68],
+        [102.72, 103.3]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "J'y vais, j'y vais, j'y vais encore !",
+      "pt": "Eu vou, eu vou, eu vou de novo!",
+      "times": [
+        [104.84, 105.08],
+        [105.16, 105.66],
+        [105.92, 106.16],
+        [106.24, 106.46],
+        [106.64, 106.86],
+        [106.92, 107.14],
+        [107.28, 108.08]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "J'en ai, j'en ai, j'en ai encore !",
+      "pt": "Eu tenho, eu tenho, eu ainda tenho!",
+      "times": [
+        [109.2, 109.5],
+        [109.56, 109.72],
+        [110.3, 110.58],
+        [110.64, 110.8],
+        [111, 111.28],
+        [111.34, 111.54],
+        [111.62, 112.36]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Je n'ai plus d'argent, je n'ai que du temps,",
+      "pt": "Não tenho mais dinheiro, só tenho tempo,",
+      "times": [
+        [112.92, 112.94],
+        [113.02, 113.22],
+        [113.3, 113.54],
+        [113.6, 114.22],
+        [114.92, 115.06],
+        [115.18, 115.4],
+        [115.52, 115.7],
+        [115.78, 115.9],
+        [116.04, 116.46]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "j'y vais, j'y vais en dansant !",
+      "pt": "eu vou, eu vou dançando!",
+      "times": [
+        [118.18, 118.2],
+        [118.2, 118.22],
+        [118.74, 119],
+        [119.06, 119.58],
+        [119.66, 120.08],
+        [120.14, 120.88]
+      ]
+    },
+    {
+      "id": "o1",
+      "section": "outro",
+      "text": "J'y vais, j'en ai, j'en ai, j'en ai !",
+      "pt": "Eu vou, eu tenho, eu tenho, eu tenho!",
+      "times": [
+        [122.28, 122.52],
+        [122.58, 122.82],
+        [124.46, 124.76],
+        [124.84, 125],
+        [126.64, 126.94],
+        [127, 127.16],
+        [128.84, 129.12],
+        [129.18, 129.38]
+      ]
+    },
+    {
+      "id": "o2",
+      "section": "outro",
+      "text": "Je n'ai plus d'argent, je n'ai que du temps,",
+      "pt": "Não tenho mais dinheiro, só tenho tempo,",
+      "times": [
+        [130.2, 130.34],
+        [130.48, 130.68],
+        [130.76, 130.98],
+        [131.02, 131.82],
+        [132.38, 132.52],
+        [132.64, 132.84],
+        [132.96, 133.16],
+        [133.24, 133.34],
+        [133.5, 134]
+      ]
+    },
+    {
+      "id": "o3",
+      "section": "outro",
+      "text": "j'y vais, j'y vais !",
+      "pt": "eu vou, eu vou!",
+      "times": [
+        [134.98, 135.2],
+        [135.28, 135.66],
+        [136.2, 136.46],
+        [136.52, 137.02]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "banque",
+      "options": ["gare", "plage", "banque"],
+      "why": "La banque é o banco."
+    },
+    {
+      "lineId": "c3",
+      "answer": "temps",
+      "options": ["pain", "temps", "vent"],
+      "why": "Je n'ai que du temps: eu só tenho tempo."
+    },
+    {
+      "lineId": "v5",
+      "answer": "carte",
+      "options": ["carte", "clé", "porte"],
+      "why": "Je n'ai qu'une carte: eu só tenho um cartão."
+    },
+    {
+      "lineId": "b4",
+      "answer": "heureux",
+      "options": ["mieux", "vieux", "heureux"],
+      "why": "On y est heureux: a gente é feliz ali."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

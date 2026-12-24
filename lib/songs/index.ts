@@ -32,6 +32,17 @@ import theme31 from './content/fr-as-tu-vu-mon-sac.json';
 import theme32 from './content/fr-la-valise-de-grand-mere.json';
 import theme33 from './content/fr-tu-ne-vas-pas-me-croire.json';
 import theme34 from './content/fr-quand-j-etais-petit.json';
+import theme35 from './content/fr-il-faisait-nuit.json';
+import theme36 from './content/fr-plus-belle-que-paris.json';
+import theme37 from './content/fr-tous-les-cartons.json';
+import theme38 from './content/fr-voie-numero-neuf.json';
+import theme39 from './content/fr-je-lui-offre-une-chanson.json';
+import theme40 from './content/fr-reposez-vous.json';
+import theme41 from './content/fr-j-y-vais-j-en-ai.json';
+import theme42 from './content/fr-tu-as-deja-vu-la-mer.json';
+import theme43 from './content/fr-depuis-que-tu-es-loin.json';
+import theme44 from './content/fr-lundi-je-changerai.json';
+import theme45 from './content/fr-mot-de-passe-oublie.json';
 import { songLessonSchema, type SongLesson } from './schema';
 
 /** Every song with its lyrics: for the server and scripts. The browser uses ./catalog. */
@@ -70,6 +81,17 @@ const SONGS: SongLesson[] = [
   theme32,
   theme33,
   theme34,
+  theme35,
+  theme36,
+  theme37,
+  theme38,
+  theme39,
+  theme40,
+  theme41,
+  theme42,
+  theme43,
+  theme44,
+  theme45,
 ].map((song) => songLessonSchema.parse(song));
 
 export function listSongs(): SongLesson[] {
