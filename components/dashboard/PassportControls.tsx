@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { Check, ChevronDown, Lock } from 'lucide-react';
 import { LanguageFlag } from '@/components/LanguageFlag';
 import { ALL_LEVELS } from '@/components/dashboard/constants';
@@ -41,20 +41,30 @@ function LevelSeal({ level, stat }: { level: ProficiencyLevel; stat?: LevelStat 
   );
 }
 
-type LevelPickerProps = {
-  viewLevel: ProficiencyLevel;
-  userLevel: ProficiencyLevel;
-  stats: ReadonlyMap<ProficiencyLevel, LevelStat>;
-  disabled: boolean;
+export type LevelMenuOption = {
+  level: ProficiencyLevel;
+  sub: ReactNode;
+  stat?: LevelStat;
+  trailing?: ReactNode;
+  disabled?: boolean;
+};
+
+type LevelMenuProps = {
+  level: ProficiencyLevel;
+  options: LevelMenuOption[];
+  /** Second line of the button. */
+  buttonSub?: ReactNode;
+  disabled?: boolean;
   onPick: (level: ProficiencyLevel) => void;
 };
 
-export function LevelPicker({ viewLevel, userLevel, stats, disabled, onPick }: LevelPickerProps) {
+/** The level as a wax seal that opens the list of levels. */
+export function LevelMenu({ level: viewLevel, options, buttonSub, disabled, onPick }: LevelMenuProps) {
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
-  const viewStat = stats.get(viewLevel);
+  const viewStat = options.find((o) => o.level === viewLevel)?.stat;
 
   useEffect(() => {
     if (!open) return;
@@ -76,9 +86,9 @@ export function LevelPicker({ viewLevel, userLevel, stats, disabled, onPick }: L
     if (e.key.startsWith('Arrow')) e.stopPropagation();
     if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
     e.preventDefault();
-    const options = [...(menuRef.current?.querySelectorAll<HTMLButtonElement>('button:not(:disabled)') ?? [])];
-    const at = options.indexOf(document.activeElement as HTMLButtonElement);
-    options[(at + (e.key === 'ArrowDown' ? 1 : -1) + options.length) % options.length]?.focus();
+    const items = [...(menuRef.current?.querySelectorAll<HTMLButtonElement>('button:not(:disabled)') ?? [])];
+    const at = items.indexOf(document.activeElement as HTMLButtonElement);
+    items[(at + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length]?.focus();
   }
 
   return (
@@ -96,63 +106,96 @@ export function LevelPicker({ viewLevel, userLevel, stats, disabled, onPick }: L
         <LevelSeal level={viewLevel} stat={viewStat} />
         <span className="pc-text">
           <span className="pc-main">{LEVEL_NAMES[viewLevel]}</span>
-          {viewStat && (
-            <span className="pc-sub">
-              {viewStat.done} de {viewStat.total} lições
-            </span>
-          )}
+          {buttonSub && <span className="pc-sub">{buttonSub}</span>}
         </span>
         <ChevronDown size={16} strokeWidth={2.8} aria-hidden="true" className="pc-chevron" />
       </button>
 
       {open && (
         <div ref={menuRef} role="menu" aria-label="Escolher nível" className="pc-menu" onKeyDown={onMenuKey}>
-          {ALL_LEVELS.map((level) => {
-            const stat = stats.get(level);
-            const complete = !!stat && stat.done === stat.total;
-            const status = !stat
-              ? 'Em breve'
-              : complete
-                ? 'Concluído'
-                : stat.done > 0
-                  ? `${stat.done} de ${stat.total} lições`
-                  : level === userLevel
-                    ? `${stat.total} lições`
-                    : 'Bloqueado';
-            return (
-              <button
-                key={level}
-                type="button"
-                role="menuitemradio"
-                aria-checked={level === viewLevel}
-                disabled={!stat}
-                className="pc-option"
-                onClick={() => {
-                  setOpen(false);
-                  buttonRef.current?.focus();
-                  onPick(level);
-                }}
-              >
-                <LevelSeal level={level} stat={stat} />
-                <span className="min-w-0 flex-1 text-left">
-                  <span className="pc-main">{LEVEL_NAMES[level]}</span>
-                  <span className="pc-sub">
-                    {status === 'Bloqueado' && <Lock size={11} strokeWidth={2.8} aria-hidden="true" />}
-                    {status}
-                  </span>
-                </span>
-                {level === userLevel ? (
-                  <span className="pc-here">Você está aqui</span>
-                ) : complete ? (
-                  <Check size={18} strokeWidth={3} aria-hidden="true" className="pc-done" />
-                ) : null}
-              </button>
-            );
-          })}
+          {options.map(({ level, sub, stat, trailing, disabled: closed }) => (
+            <button
+              key={level}
+              type="button"
+              role="menuitemradio"
+              aria-checked={level === viewLevel}
+              disabled={closed}
+              className="pc-option"
+              onClick={() => {
+                setOpen(false);
+                buttonRef.current?.focus();
+                onPick(level);
+              }}
+            >
+              <LevelSeal level={level} stat={stat} />
+              <span className="min-w-0 flex-1 text-left">
+                <span className="pc-main">{LEVEL_NAMES[level]}</span>
+                <span className="pc-sub">{sub}</span>
+              </span>
+              {trailing}
+            </button>
+          ))}
         </div>
       )}
     </div>
   );
+}
+
+type LevelPickerProps = {
+  viewLevel: ProficiencyLevel;
+  userLevel: ProficiencyLevel;
+  stats: ReadonlyMap<ProficiencyLevel, LevelStat>;
+  disabled: boolean;
+  onPick: (level: ProficiencyLevel) => void;
+};
+
+/** The passport's levels, with how much of each one is done. */
+export function LevelPicker({ viewLevel, userLevel, stats, disabled, onPick }: LevelPickerProps) {
+  const viewStat = stats.get(viewLevel);
+  const options = ALL_LEVELS.map((level): LevelMenuOption => {
+    const stat = stats.get(level);
+    const complete = !!stat && stat.done === stat.total;
+    const locked = !!stat && !complete && stat.done === 0 && level !== userLevel;
+    return {
+      level,
+      stat,
+      disabled: !stat,
+      sub: !stat ? (
+        'Em breve'
+      ) : complete ? (
+        'Concluído'
+      ) : stat.done > 0 ? (
+        `${stat.done} de ${stat.total} lições`
+      ) : locked ? (
+        <>
+          <Lock size={11} strokeWidth={2.8} aria-hidden="true" />
+          Bloqueado
+        </>
+      ) : (
+        `${stat.total} lições`
+      ),
+      trailing:
+        level === userLevel ? (
+          <LevelHere />
+        ) : complete ? (
+          <Check size={18} strokeWidth={3} aria-hidden="true" className="pc-done" />
+        ) : null,
+    };
+  });
+  return (
+    <LevelMenu
+      level={viewLevel}
+      options={options}
+      buttonSub={viewStat && `${viewStat.done} de ${viewStat.total} lições`}
+      disabled={disabled}
+      onPick={onPick}
+    />
+  );
+}
+
+/** Marks the learner's own level in the list. */
+export function LevelHere() {
+  return <span className="pc-here">Você está aqui</span>;
 }
 
 type LanguageButtonProps = {

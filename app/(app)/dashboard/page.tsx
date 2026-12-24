@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useMemo } from 'react';
 import { LanguageSwitcherSheet } from '@/components/dashboard/LanguageSwitcherSheet';
+import { PaintedDesk } from '@/components/ui/PaintedDesk';
 import { PassportSpread } from '@/components/dashboard/PassportSpread';
 import { LANG_LABEL } from '@/components/dashboard/constants';
 import { useAuthStore } from '@/store/authStore';
@@ -115,7 +116,7 @@ export default function DashboardPage() {
   }
 
   return (
-    <div className="painted-desk animate-fade-in">
+    <PaintedDesk>
       <div className="mx-auto flex w-full max-w-[1140px] flex-col gap-3">
         {curriculumSyncNotice && (
           <CurriculumSyncNoticeBanner notice={curriculumSyncNotice} onDismiss={handleDismissCurriculumNotice} />
@@ -158,20 +159,6 @@ export default function DashboardPage() {
         onConfirm={handleConfirmSkip}
       />
 
-      <style>{DESK_CSS}</style>
-    </div>
+    </PaintedDesk>
   );
 }
-
-/** The blue tabletop the passport lies on, painted like the mascot. */
-const DESK_CSS = `
-.painted-desk {
-  display: flex; align-items: center; min-height: 100dvh; overflow: clip; padding: 8px 8px calc(88px + env(safe-area-inset-bottom, 0px));
-  background: var(--color-jeans-500) url(/dashboard/mesa.webp) center / cover;
-}
-.dark .painted-desk {
-  background-image: linear-gradient(color-mix(in srgb, var(--color-tinta-950) 74%, transparent) 0 0), url(/dashboard/mesa.webp);
-}
-@media (min-width: 768px) { .painted-desk { padding: 24px; } }
-@media (max-width: 767px) { .painted-desk { align-items: flex-start; } }
-`;

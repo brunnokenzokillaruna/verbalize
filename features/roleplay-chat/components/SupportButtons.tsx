@@ -50,14 +50,14 @@ export function SupportButtons({
             disabled={disabled}
             onClick={() => handleClick(kind)}
             title={COACH_NOTES[kind].hintPt}
-            className="flex min-h-[40px] flex-1 items-center justify-center gap-1.5 rounded-xl px-2 py-2 text-[13px] font-semibold transition-colors disabled:opacity-40 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            className="flex min-h-[40px] flex-1 items-center justify-center gap-1.5 rounded-xl px-1 py-2 sm:px-2 text-[13px] font-semibold transition-colors disabled:opacity-40 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             style={{
               backgroundColor: active ? 'var(--color-primary-light)' : 'var(--color-surface)',
               border: '1.5px solid var(--color-border)',
               color: active ? 'var(--color-primary)' : 'var(--color-text-secondary)',
             }}
           >
-            <Icon size={14} aria-hidden />
+            <Icon size={14} aria-hidden className="hidden shrink-0 sm:block" />
             {active ? 'Pedido feito' : COACH_NOTES[kind].labelPt}
           </button>
         );

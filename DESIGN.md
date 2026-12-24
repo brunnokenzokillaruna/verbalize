@@ -151,6 +151,13 @@ A lesson is one page of the same passport (`LessonDesk`, also used by the music 
 - **Main button:** ochre (`LESSON_CTA_PAINT`), as on the dashboard. After an answer it takes the colour of the result.
 - **Opening:** the painting of the theme, Tuca, and the stamp the lesson earns. The same stamp gets its postmark on the final screen.
 
+### The conversation page (roleplay)
+
+- One spread of the passport (`.rp-*` in `features/roleplay-chat/roleplayCss.ts`) with the height of the window. The page never scrolls: the painting gives up space first, and in a live talk only the transcript scrolls.
+- Left page: the place of the chosen scene (`sceneArt.ts`), Tuca, the mission and the ochre button. Right page: every scene of the level at once, then the two practice settings. On phones the settings sit behind one button over the painting.
+- Each scene is a painted object (`public/roleplay/<id>.webp`) on a cream card, in the dark theme too. A new preset needs an object and a place.
+- `PaintedDesk` is the blue tabletop, `paintedThemeCss` gives the painted colour tokens to a page, and `LevelMenu` is the wax-seal level button.
+
 ### Waiting screens
 
 Outside lessons, a whole-page wait is `PassportLoader`: the closed passport with Tuca behind it, on the painted table (`desk`) or inside a page (`page`). The title says what is being prepared. Waits inside a button or a card keep the small spinner.
