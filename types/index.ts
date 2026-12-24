@@ -108,6 +108,8 @@ export interface UserVocabularyDocument {
 
   // SRS Data
   firstSeen: Timestamp;
+  /** Last time a finished lesson taught this item; "Recentes" lists by it. */
+  lastLesson?: Timestamp;
   lastReview: Timestamp;
   /** Local calendar day `YYYY-MM-DD` of the last review — used for "hoje" progress. */
   lastReviewDay?: string;

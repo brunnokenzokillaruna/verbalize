@@ -4,7 +4,7 @@ import { useMemo, useState, type ReactNode } from 'react';
 import { ArrowDownAZ, Clock3, LayoutGrid, List, Search, X } from 'lucide-react';
 import { VocabCard } from '@/components/vocabulary/VocabCard';
 import { VocabListRow } from '@/components/vocabulary/VocabListRow';
-import { normalizeForSearch, type SrsFilter } from '@/utils/vocabPageHelpers';
+import { lastLearnedMs, normalizeForSearch, type SrsFilter } from '@/utils/vocabPageHelpers';
 import { stripDefiniteArticle } from '@/lib/frenchArticle';
 import type { UserVocabularyDocument, SupportedLanguage } from '@/types';
 
@@ -36,10 +36,6 @@ type VocabularyLibrarySectionProps = {
   expressionCount: number;
   onKindChange: (kind: 'word' | 'expression') => void;
 };
-
-function getFirstSeenMs(item: UserVocabularyDocument): number {
-  return item.firstSeen?.toMillis?.() ?? 0;
-}
 
 function Segmented<T extends string>({
   label,
@@ -100,7 +96,7 @@ export function VocabularyLibrarySection({
   const isSearching = searchQuery.trim().length > 0;
   const isFiltered = isSearching || srsFilter !== 'all';
 
-  const byRecent = useMemo(() => [...items].sort((a, b) => getFirstSeenMs(b) - getFirstSeenMs(a)), [items]);
+  const byRecent = useMemo(() => [...items].sort((a, b) => lastLearnedMs(b) - lastLearnedMs(a)), [items]);
   const byLetter = useMemo(() => {
     const groups = new Map<string, UserVocabularyDocument[]>();
     // "le poste" is listed under P: the article is not part of the order.

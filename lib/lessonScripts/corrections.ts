@@ -17,6 +17,7 @@ const LOCKED_KEYS = new Set([
   'tag',
   'type',
   'kind',
+  'infinitive',
   'who',
   'line',
   'speaker',

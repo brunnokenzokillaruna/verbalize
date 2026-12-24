@@ -32,6 +32,12 @@
       "kind": "word"
     }
   ],
+  "verbs": [
+    {
+      "infinitive": "avoir",
+      "pt": "ter"
+    }
+  ],
   "cast": [
     {
       "id": "lucas",

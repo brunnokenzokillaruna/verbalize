@@ -8,6 +8,7 @@ import { generateGrammarBridge } from '@/app/actions/generateGrammarBridge';
 import { generatePracticeExercises } from '@/app/actions/generatePracticeExercises';
 import { getVerbConjugation } from '@/app/actions/getVerbConjugation';
 import { logLesson, updateLessonStats, upsertVocabularyItem, saveLessonMistake, deleteLessonMistake, updateUser, updateVocabSrsAfterReview } from '@/services/firestore';
+import { lessonSavedItems } from '@/lib/lessonScripts/savedItems';
 import { canonicalVocabKey } from '@/lib/vocabCanonical';
 import { lookupStoredTranslation, waitForVocabTranslations } from '@/lib/vocabTranslation';
 import { composeLessonPracticeSession } from '@/utils/assemblePracticeExercises';
@@ -376,7 +377,19 @@ export function useLessonFlow({
     const fresh = useLessonStore.getState();
     const visualReviews = collectLessonVisualReviews(fresh.exercises, fresh.mistakes);
 
-    await Promise.all([
+    const prepared = fresh.script ? lessonSavedItems(fresh.script.script) : null;
+    await Promise.all(prepared ? prepared.map((item) =>
+      upsertVocabularyItem(
+        user.uid,
+        item.word,
+        item.translation,
+        language,
+        item.imageUrl,
+        item.wordClass === 'verb' ? 'verb' : 'noun',
+        item.entryType,
+        item.wordClass,
+      ).catch(console.error),
+    ) : [
       ...(fresh.hook?.newVocabulary ?? []).map((word) => {
         const translation = lookupStoredTranslation(fresh.vocabTranslations, word) ?? word;
         const imageUrl = fresh.vocabImages[word]?.imageUrl;
@@ -418,6 +431,7 @@ export function useLessonFlow({
     const learnedNow = [
       ...store.hook.newVocabulary,
       ...(store.hook.newChunks?.map((chunk) => chunk.phrase) ?? []),
+      ...(prepared?.map((item) => item.word) ?? []),
     ].map(canonicalVocabKey);
     store.setKnownVocabulary([...new Set([...store.knownVocabulary, ...learnedNow])]);
 
