@@ -19,6 +19,7 @@ import {
   type ScriptHealth,
 } from './lib/lessonScripts/lifecycle';
 import { getCharacterVoice, recordedLinePath } from './lib/characterVoices';
+import { missingMedia } from './scripts/mediaFiles';
 import { listSpokenLines } from './lib/lessonScripts/spokenLines';
 import { renderLessonStatus, STATUS_FILES } from './scripts/lessons/statusReport';
 import { compareWords } from './components/lesson/scripted/useVoiceTake';
@@ -28,6 +29,7 @@ import { isVerbItem } from './lib/vocabWordClass';
 import { scriptToHook } from './lib/lessonScripts/toHook';
 
 const ids = listSeedLessonIds();
+const recordings = new Map<string, string>();
 assert.equal(ids.length, 34);
 for (const id of ids) {
   assert.ok(hasLessonScript(id), `${id} is listed in ids.ts`);
@@ -47,10 +49,7 @@ for (const id of ids) {
   for (const { speaker, text } of listSpokenLines(script)) {
     const voice = getCharacterVoice('fr', speaker);
     assert.ok(voice, `${id}: ${speaker} has a voice`);
-    assert.ok(
-      existsSync(`public${recordedLinePath(voice, text)}`),
-      `${id}: "${text}" (${speaker}) is recorded; run scripts/generate-lesson-audio.ts --write`,
-    );
+    recordings.set(recordedLinePath(voice, text), `${id}: "${text}" (${speaker})`);
   }
   for (const [path] of raw.matchAll(/\/images\/[\w-]+\/[\w-]+\.webp/g)) {
     assert.ok(existsSync(`public${path}`), `${path} exists`);
@@ -66,7 +65,9 @@ assert.equal(hook.dialogueTranslations!.length, cafe.dialogue.length);
 
 // ── What a finished lesson saves ─────────────────────────────────────────────
 const savedVerbs = (id: string) =>
-  lessonSavedItems(getSeedLessonScript(id)!).filter(isVerbItem).map((i) => i.word);
+  lessonSavedItems(getSeedLessonScript(id)!)
+    .filter(isVerbItem)
+    .map((i) => i.word);
 assert.deepEqual(savedVerbs('fr-a1-v5-002'), ['arriver']);
 assert.deepEqual(savedVerbs('fr-a1-v5-004'), ['être'], 'a verb also listed as a word is a verb');
 assert.equal(vocabDisplayWord("j'arrive\u00a0!"), "j'arrive");
@@ -129,8 +130,16 @@ guessOf(bundled).items[2].question = 'Pergunta nova?';
 
 const refreshed = guessOf(withBundledTucaLines(cafe, cafe, bundled));
 assert.equal(refreshed.items[0].hint, 'Dica nova.', 'a line nobody corrected is refreshed');
-assert.equal(refreshed.items[2].question, guessOf(cafe).items[2].question, 'exercises stay as stored');
-assert.equal(refreshed.items[2].hint, guessOf(cafe).items[2].hint, 'so does a line about another exercise');
+assert.equal(
+  refreshed.items[2].question,
+  guessOf(cafe).items[2].question,
+  'exercises stay as stored',
+);
+assert.equal(
+  refreshed.items[2].hint,
+  guessOf(cafe).items[2].hint,
+  'so does a line about another exercise',
+);
 
 const corrected = structuredClone(cafe);
 guessOf(corrected).items[0].hint = 'Dica corrigida.';
@@ -165,4 +174,8 @@ for (const { language, file } of STATUS_FILES)
     `${file} is out of date: run npx tsx scripts/lessons/status.ts`,
   );
 
-console.log('✅ lesson scripts');
+missingMedia(recordings.keys()).then((missing) => {
+  const lines = missing.map((path) => recordings.get(path));
+  assert.deepEqual(lines, [], 'not recorded: run scripts/generate-lesson-audio.ts --write');
+  console.log('✅ lesson scripts');
+});

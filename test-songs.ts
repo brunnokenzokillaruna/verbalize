@@ -11,6 +11,7 @@ import catalog from './lib/songs/catalog.json';
 import { getSongForTheme } from './lib/songs/catalog';
 import { bareWord, lineEnd, songWords } from './lib/songs/schema';
 import { summarizeSongs } from './lib/songs/summarize';
+import { missingMedia } from './scripts/mediaFiles';
 
 assert.deepEqual(songWords("Salut, salut, c'est moi !"), ['Salut,', 'salut,', "c'est", 'moi !']);
 assert.equal(bareWord('moi !'), 'moi');
@@ -21,6 +22,7 @@ assert.deepEqual(songWords('Je dis : « Merci ».'), ['Je', 'dis :', '« Merci �
 assert.deepEqual(catalog, summarizeSongs(listSongs()), 'run scripts/song-catalog.ts');
 
 const ids = new Set<string>();
+const recordings: string[] = [];
 for (const song of listSongs()) {
   assert.ok(!ids.has(song.id), `${song.id} is unique`);
   ids.add(song.id);
@@ -36,9 +38,12 @@ for (const song of listSongs()) {
   }
   assert.ok(lineEnd(song.lines.at(-1)!) <= song.duration, `${song.id} ends inside the audio`);
 
-  for (const src of [song.audioSrc, song.image?.src]) {
-    assert.ok(!src?.startsWith('/') || existsSync(`public${src}`), `${song.id}: no file ${src}`);
-  }
+  const image = song.image?.src;
+  assert.ok(
+    !image?.startsWith('/') || existsSync(`public${image}`),
+    `${song.id}: no file ${image}`,
+  );
+  if (song.audioSrc?.startsWith('/')) recordings.push(song.audioSrc);
 
   assert.ok(song.question.options.includes(song.question.answer));
   for (const gap of song.gaps) {
@@ -56,4 +61,7 @@ for (const song of listSongs()) {
   )!;
   assert.equal(getSongForTheme(theme.lessons)?.id, song.audioSrc ? song.id : undefined);
 }
-console.log(`test-songs: ${ids.size} song(s) ok`);
+missingMedia(recordings).then((missing) => {
+  assert.deepEqual(missing, [], 'recordings that are not in R2');
+  console.log(`test-songs: ${ids.size} song(s) ok`);
+});

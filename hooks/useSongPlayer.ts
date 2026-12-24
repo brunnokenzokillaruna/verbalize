@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { trackVoiceElement } from '@/hooks/useSoundEffects';
+import { mediaUrl } from '@/lib/media';
 
 /** Seconds of air around a verse, so its first and last sounds are not clipped. */
 const PAD = 0.12;
@@ -32,7 +33,7 @@ export function useSongPlayer(src: string | null): SongPlayer {
 
   useEffect(() => {
     if (!src) return;
-    const audio = new Audio(src);
+    const audio = new Audio(mediaUrl(src));
     audio.preload = 'auto';
     audioRef.current = audio;
     trackVoiceElement(audio);

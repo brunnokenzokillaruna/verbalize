@@ -1,14 +1,15 @@
 /**
  * Records every line of the prepared lessons, and the key words of the French songs and
  * podcasts, once, in public/audio/lessons.
- * Lines that already have a file are skipped, so running it again costs nothing.
+ * Lines that already have a file, here or in R2, are skipped, so running it again costs nothing.
+ * Then send the new files with scripts/upload-media.ts.
  *
  *   npx tsx scripts/generate-lesson-audio.ts            shows what is missing and its cost
  *   npx tsx scripts/generate-lesson-audio.ts --write    records it (needs ELEVENLABS_API_KEY and ffmpeg)
  */
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
-import { basename, dirname, join } from 'node:path';
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { basename, dirname } from 'node:path';
 import { getCharacterVoice, recordedLinePath, spokenText } from '../lib/characterVoices';
 import { ELEVENLABS_MODEL_ID, LEARNER_VOICE_SETTINGS } from '../lib/elevenLabsModel';
 import { getSeedLessonScript, listSeedLessonIds } from '../lib/lessonScripts';
@@ -16,6 +17,7 @@ import { listPodcasts } from '../lib/podcasts';
 import { listSongs } from '../lib/songs';
 import { SONG_READER } from '../lib/songs/catalog';
 import { listSpokenLines } from '../lib/lessonScripts/spokenLines';
+import { localFile, missingMedia } from './mediaFiles';
 
 const PARALLEL = 3;
 /** Mean volume of every file, so the waiter is as loud as the station agent. */
@@ -41,14 +43,20 @@ const SAY_AS: Record<string, string> = {
   'I, J, X': 'i, ji, ix.',
   'W, Y, Z': 'double vé, i grec, zède.',
 };
-const PUBLIC = join(__dirname, '..', 'public');
 
-const recordings = new Map<string, { file: string; voiceId: string; who: string; text: string }>();
+type Recording = { file: string; voiceId: string; who: string; text: string };
+/** By content path. */
+const recordings = new Map<string, Recording>();
 function addLine(id: string, speaker: string, text: string) {
   const voice = getCharacterVoice('fr', speaker);
   if (!voice) throw new Error(`${id}: no voice for ${speaker}`);
-  const file = join(PUBLIC, recordedLinePath(voice, text));
-  recordings.set(file, { file, voiceId: voice.id, who: speaker, text: spokenText(text) });
+  const path = recordedLinePath(voice, text);
+  recordings.set(path, {
+    file: localFile(path),
+    voiceId: voice.id,
+    who: speaker,
+    text: spokenText(text),
+  });
 }
 for (const id of listSeedLessonIds()) {
   const script = getSeedLessonScript(id);
@@ -61,16 +69,6 @@ for (const song of listSongs().filter((s) => s.language === 'fr')) {
 for (const podcast of listPodcasts().filter((p) => p.language === 'fr')) {
   for (const { word } of podcast.words) addLine(podcast.id, SONG_READER, word);
 }
-
-const missing = [...recordings.values()].filter((r) => !existsSync(r.file));
-const credits = missing.reduce((sum, r) => sum + r.text.length, 0);
-console.log(`${recordings.size} lines, ${missing.length} to record, about ${credits} credits`);
-
-const folder = join(PUBLIC, 'audio', 'lessons');
-const unused = existsSync(folder)
-  ? readdirSync(folder).filter((f) => !recordings.has(join(folder, f)))
-  : [];
-if (unused.length > 0) console.log(`${unused.length} files no lesson uses any more`);
 
 function ffmpeg(args: string[], input: Buffer) {
   const run = spawnSync('ffmpeg', ['-hide_banner', '-i', '-', ...args], { input });
@@ -86,7 +84,7 @@ function evenVolume(audio: Buffer): Buffer {
   return ffmpeg(['-af', filter, '-b:a', '64k', '-f', 'mp3', '-'], audio).stdout;
 }
 
-async function record({ file, voiceId, who, text }: (typeof missing)[number]) {
+async function record({ file, voiceId, who, text }: Recording) {
   const url = `https://api.elevenlabs.io/v1/text-to-speech/${voiceId}?output_format=mp3_44100_128`;
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(url, {
@@ -115,8 +113,10 @@ async function record({ file, voiceId, who, text }: (typeof missing)[number]) {
 }
 
 async function main() {
+  const missing = (await missingMedia(recordings.keys())).map((path) => recordings.get(path)!);
+  const credits = missing.reduce((sum, r) => sum + r.text.length, 0);
+  console.log(`${recordings.size} lines, ${missing.length} to record, about ${credits} credits`);
   if (!process.argv.includes('--write')) return;
-  for (const name of unused) rmSync(join(folder, name));
   const queue = [...missing];
   await Promise.all(
     Array.from({ length: PARALLEL }, async () => {
