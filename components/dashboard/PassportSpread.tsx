@@ -9,15 +9,14 @@ import { POSTAGE_STAMP_CSS, PostageStamp } from '@/components/dashboard/PostageS
 import { TucaScene, useTucaLines } from '@/components/dashboard/TucaScene';
 import { PASSPORT_COVERS } from '@/components/dashboard/passportCovers';
 import { PASSPORT_CSS } from '@/components/dashboard/passportCss';
-import { JUST_STAMPED_KEY, OPEN_STOPS_KEY, STAMP_STYLES } from '@/components/dashboard/lessonStampConfig';
+import { JUST_STAMPED_KEY, OPEN_STOPS_KEY, STAMP_STYLES, type StopKind } from '@/components/dashboard/lessonStampConfig';
 import {
-  STOP_STATUS_LABEL,
   StopList,
   StopStamp,
   buildPassportStops,
-  stopInk,
+  stopKindOf,
+  stopStatusLabel,
   themeHasStops,
-  type StopKind,
 } from '@/components/dashboard/PassportStops';
 import { getCheckpointPopoverCopy } from '@/lib/curriculum/checkpointPresentation';
 import { getTopicStage } from '@/lib/curriculum/lessonTopic';
@@ -105,7 +104,7 @@ export function PassportSpread({
     const stopsPage = pages.findIndex((p) => p.stops && p.themeIdx === themeIdx);
     return stopsPage === -1 ? frontierPageIdx : stopsPage;
   });
-  const [selectedStop, setSelectedStop] = useState<StopKind>('music');
+  const [selectedStop, setSelectedStop] = useState<StopKind>(() => justStampedStop(themes) ?? 'music');
   const [flipDir, setFlipDir] = useState<'next' | 'prev' | null>(null);
   /** HTML of both pages right before a page turn, painted on the turning leaf. */
   const [snap, setSnap] = useState<{ left: string; right: string } | null>(null);
@@ -115,7 +114,7 @@ export function PassportSpread({
   const lessonRef = useRef<HTMLElement>(null);
   /** The lesson is opening: the button answers at once, before the next page arrives. */
   const [opening, setOpening] = useState(false);
-  /** Lesson the learner just finished: its stamp slams onto the page once. */
+  /** Lesson or stop the learner just finished: its stamp slams onto the page once. */
   const [justStampedId, setJustStampedId] = useState<string | null>(null);
   /** The streak flame lights up on the first visit of the day. */
   const [igniteFlame, setIgniteFlame] = useState(false);
@@ -390,10 +389,12 @@ export function PassportSpread({
               <div key={onStops ? stop.kind : selected.id} className="pp-lesson-text" aria-live="polite">
                 {onStops ? (
                   <div className="flex items-start gap-4">
-                    <StopStamp stop={stop} size={64} />
+                    <span className="shrink-0 [--stamp-w:64px]">
+                      <StopStamp stop={stop} />
+                    </span>
                     <div className="min-w-0 flex-1">
-                      <p className="pp-kind" style={{ color: stopInk(stop) }}>
-                        {stop.label}, {STOP_STATUS_LABEL[stop.status].toLowerCase()}
+                      <p className="pp-kind">
+                        {stop.label}, {stopStatusLabel(stop).toLowerCase()}
                         {stop.time ? `, ${stop.time}` : ''}
                       </p>
                       <h2 className="pp-lesson-title" lang={stop.titleLang}>
@@ -507,7 +508,7 @@ export function PassportSpread({
             </header>
 
             {onStops ? (
-              <StopList stops={stops} selected={stop.kind} onSelect={setSelectedStop} />
+              <StopList stops={stops} selected={stop.kind} justStampedId={justStampedId} onSelect={setSelectedStop} />
             ) : (
               <ol className="pp-grid" aria-label="Lições do tema">
                 {theme.lessons.map((lesson, localIdx) => {
@@ -585,6 +586,15 @@ function takesToStopsOf(themes: PassportTheme[]): number {
     );
   } catch {
     return -1;
+  }
+}
+
+/** The stop the learner is coming back from with a new postmark. */
+function justStampedStop(themes: PassportTheme[]): StopKind | null {
+  try {
+    return stopKindOf(sessionStorage.getItem(JUST_STAMPED_KEY), themes);
+  } catch {
+    return null;
   }
 }
 

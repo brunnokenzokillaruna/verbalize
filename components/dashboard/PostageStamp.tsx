@@ -1,9 +1,9 @@
 import { Lock } from 'lucide-react';
 import type { LessonTag } from '@/types';
-import { stampRotation, type StampStatus } from '@/components/dashboard/lessonStampConfig';
+import { stampRotation, type StampStatus, type StopKind } from '@/components/dashboard/lessonStampConfig';
 
-/** Gouache ground of each lesson type: same hue as its ink elsewhere in the app. */
-export const STAMP_PAINT: Record<LessonTag, string> = {
+/** Gouache ground of each stamp. A lesson type keeps the hue of its ink elsewhere in the app. */
+export const STAMP_PAINT: Record<LessonTag | StopKind, string> = {
   VOC: 'var(--paint-blue)',
   DIAL: 'var(--paint-red)',
   GRAM: 'var(--paint-green)',
@@ -13,12 +13,17 @@ export const STAMP_PAINT: Record<LessonTag, string> = {
   VERB: 'var(--paint-teal)',
   MISS: 'var(--paint-magenta)',
   CULT: 'var(--paint-sienna)',
+  music: 'var(--paint-jade)',
+  podcast: 'var(--paint-rose)',
+  video: 'var(--paint-wine)',
 };
 
 type PostageStampProps = {
-  tag: LessonTag;
-  status: StampStatus;
-  lessonNumber: number;
+  tag: LessonTag | StopKind;
+  /** `soon`: not made yet, a pale print with no lock. */
+  status: StampStatus | 'soon';
+  /** Optional stops have no number. */
+  lessonNumber?: number;
   /** Keeps each stamp's tilt the same between visits. */
   seed: string;
   selected?: boolean;
@@ -27,21 +32,22 @@ type PostageStampProps = {
 };
 
 /**
- * A lesson as a painted postage stamp. Finished lessons carry a postmark, locked
+ * A lesson or optional stop as a painted postage stamp. Finished ones carry a postmark, locked
  * ones are a pale print waiting for ink. Its width comes from `--stamp-w`.
  */
 export function PostageStamp({ tag, status, lessonNumber, seed, selected, justStamped }: PostageStampProps) {
   const tilt = selected ? -2 : status === 'completed' ? stampRotation(seed) / 2 : 0;
+  const pale = status === 'locked' || status === 'soon';
   return (
-    <span className={`ps ps-${status} ${selected ? 'is-selected' : ''}`} style={{ transform: `rotate(${tilt}deg)` }}>
+    <span className={`ps ps-${pale ? 'locked' : status} ${selected ? 'is-selected' : ''}`} style={{ transform: `rotate(${tilt}deg)` }}>
       <span className="ps-paper">
-        <span className="ps-art" style={{ backgroundColor: status === 'locked' ? undefined : STAMP_PAINT[tag] }}>
+        <span className="ps-art" style={{ backgroundColor: pale ? undefined : STAMP_PAINT[tag] }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={`/dashboard/selos/${tag.toLowerCase()}.webp`} alt="" draggable={false} />
         </span>
       </span>
       {/* Outside the masked paper: inside it, some graphics cards drop or flicker the digits */}
-      <span className="ps-number">{lessonNumber}</span>
+      {lessonNumber !== undefined && <span className="ps-number">{lessonNumber}</span>}
       {status === 'locked' && (
         <span className="ps-lock">
           <Lock size={13} strokeWidth={2.6} aria-hidden="true" />

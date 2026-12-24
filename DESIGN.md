@@ -138,7 +138,7 @@ The dashboard follows the painted look of the mascot. It is an open passport on 
 
 - **Paints:** `oliva`, `jeans`, `ocre`, `tinta` and `creme` in `app/globals.css`. Olive is the French cover, navy denim the English one. Ochre belongs to the main action and to the chosen stamp.
 - **Scenes:** each theme opens with a painting from `public/dashboard/cenas`, chosen in `lib/passportScenes.ts`. Keep the left third of a new scene empty: that is where Tuca stands.
-- **Stamps:** a lesson is a postage stamp (`PostageStamp`), with one painted object and one ground colour per lesson type. The ground (`--paint-*`) keeps the hue of the type's ink (`--stamp-ink-*`). Finished lessons get a postmark.
+- **Stamps:** a lesson is a postage stamp (`PostageStamp`), with one painted object and one ground colour per lesson type. The ground (`--paint-*`) keeps the hue of the type's ink (`--stamp-ink-*`). Finished lessons get a postmark. The optional stops use the same stamp without a number: a record on jade (music), headphones on rose (podcast), a clapperboard on wine (video). One that is not made yet is a pale print without the lock.
 - **Passport cues:** guilloche rosette, punched number, data fields, machine-readable lines, sewn spine and page edges. They are decoration, so they are the first to go on short screens.
 - **One screen:** scene and stamps scale with the window height, so that the page fits a phone without scrolling.
 
@@ -149,7 +149,7 @@ A lesson is one page of the same passport (`LessonDesk`, also used by the music 
 - **Tokens:** `LessonDesk` swaps the shared tokens for paints, so lesson components keep using `bg-surface`, `text-primary` and so on. Lesson type colours (`--type-cover-*`, `--stamp-ink-*`) become the gouache of the stamps.
 - **Header:** a leather strip in the cover colour. Finished steps are gold, the current one is cream.
 - **Main button:** ochre (`LESSON_CTA_PAINT`), as on the dashboard. After an answer it takes the colour of the result.
-- **Opening:** the painting of the theme, Tuca, and the stamp the lesson earns. The same stamp gets its postmark on the final screen.
+- **Opening:** the painting of the theme, Tuca, and the stamp the lesson earns. The same stamp gets its postmark on the final screen. Songs and episodes open and end the same way.
 
 ### The conversation page (roleplay)
 

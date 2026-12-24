@@ -3,6 +3,9 @@ import type { LessonTag } from '@/types';
 /** `new`: added behind the learner's current lesson, open and not stamped yet. */
 export type StampStatus = 'completed' | 'current' | 'new' | 'locked';
 
+/** The optional stops after a theme's lessons. */
+export type StopKind = 'music' | 'podcast' | 'video';
+
 export type StampShape =
   | 'ticket'
   | 'oval'
@@ -76,7 +79,7 @@ export function stampRotation(seed: string): number {
   for (let i = 0; i < seed.length; i++) {
     h = (h * 31 + seed.charCodeAt(i)) | 0;
   }
-  return (h % 15) - 7;
+  return (((h % 15) + 15) % 15) - 7;
 }
 
 /** Small deterministic integer for SVG noise seeds. */
@@ -88,7 +91,7 @@ export function stampNoiseSeed(seed: string): number {
   return h;
 }
 
-/** sessionStorage key: the id of the lesson just finished, so its stamp lands on the dashboard. */
+/** sessionStorage key: the id of the lesson, song or episode just finished, so its stamp lands on the dashboard. */
 export const JUST_STAMPED_KEY = 'verbalize_just_stamped';
 
 /** sessionStorage key: a lesson of the theme whose optional stops the passport opens on. */
