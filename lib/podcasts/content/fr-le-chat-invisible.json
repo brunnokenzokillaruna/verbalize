@@ -1,0 +1,740 @@
+{
+  "id": "fr-le-chat-invisible",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-025",
+  "title": "Le chat invisible",
+  "titlePt": "O gato invisível",
+  "goal": "Siga as pistas pela casa e ajude a achar o gato da Camille.",
+  "image": {
+    "src": "/images/lessons/musica-tema-12.webp",
+    "alt": "Camille e Lucas na sala do apartamento, à noite"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-07.mp3",
+  "duration": 88.88,
+  "words": [
+    {
+      "word": "chercher",
+      "pt": "procurar"
+    },
+    {
+      "word": "un rideau",
+      "pt": "uma cortina"
+    },
+    {
+      "word": "la queue",
+      "pt": "o rabo"
+    },
+    {
+      "word": "un bruit",
+      "pt": "um barulho"
+    },
+    {
+      "word": "un oreiller",
+      "pt": "um travesseiro"
+    },
+    {
+      "word": "doucement",
+      "pt": "devagar"
+    }
+  ],
+  "question": {
+    "text": "O que Lucas descobre no armário?",
+    "options": ["Um monte de coisas que o gato pegou", "O gato dormindo", "Uma porta secreta"],
+    "answer": "Um monte de coisas que o gato pegou",
+    "why": "O gato não está lá, mas o esconderijo dele está cheio de objetos dos dois."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Lucas, il y a un problème. Croissant n'est pas là !",
+      "pt": "Lucas, temos um problema. O Croissant não está aqui!",
+      "say": "[worried] Lucas, il y a un problème. Croissant n'est pas là !",
+      "times": [
+        [5.53, 6.17],
+        [6.25, 6.33],
+        [6.36, 6.38],
+        [6.41, 6.45],
+        [6.49, 6.57],
+        [6.65, 7.37],
+        [7.45, 7.77],
+        [7.82, 7.93],
+        [7.97, 8.01],
+        [8.09, 8.63]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Il est dans la cuisine ?",
+      "pt": "Ele está na cozinha?",
+      "times": [
+        [8.9, 8.98],
+        [9.02, 9.06],
+        [9.1, 9.18],
+        [9.22, 9.3],
+        [9.43, 9.92]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Non. Il n'est pas dans la cuisine.",
+      "pt": "Não. Ele não está na cozinha.",
+      "times": [
+        [10.43, 10.99],
+        [11.03, 11.07],
+        [11.15, 11.39],
+        [11.47, 11.55],
+        [11.58, 11.63],
+        [11.71, 11.75],
+        [11.79, 12.59]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Il est dans la salle de bains ?",
+      "pt": "Está no banheiro?",
+      "times": [
+        [12.84, 12.92],
+        [12.96, 13],
+        [13.04, 13.12],
+        [13.16, 13.2],
+        [13.24, 13.4],
+        [13.44, 13.48],
+        [13.52, 13.82]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Non plus. Dans la salle de bains, il y a mon téléphone.",
+      "pt": "Também não. No banheiro está o meu telefone.",
+      "times": [
+        [14.37, 14.53],
+        [14.61, 15.09],
+        [15.13, 15.17],
+        [15.21, 15.25],
+        [15.33, 15.49],
+        [15.53, 15.57],
+        [15.65, 15.97],
+        [16.01, 16.05],
+        [16.13, 16.16],
+        [16.18, 16.21],
+        [16.29, 16.37],
+        [16.45, 17.19]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Dans la salle de bains ?",
+      "pt": "No banheiro?",
+      "times": [
+        [17.5, 17.66],
+        [17.7, 17.74],
+        [17.82, 17.98],
+        [18.02, 18.06],
+        [18.1, 18.42]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Oui. Il y a toujours un problème, ici.",
+      "pt": "É. Sempre tem um problema aqui.",
+      "say": "[sighs] Oui. Il y a toujours un problème, ici.",
+      "times": [
+        [19.47, 19.91],
+        [20.23, 20.31],
+        [20.34, 20.36],
+        [20.39, 20.63],
+        [20.71, 21.03],
+        [21.11, 21.19],
+        [21.27, 21.7],
+        [21.8, 22.29]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Il est sous la table ?",
+      "pt": "Está embaixo da mesa?",
+      "times": [
+        [22.56, 22.64],
+        [22.72, 22.8],
+        [22.83, 22.88],
+        [22.96, 23.04],
+        [23.2, 23.54]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Non. Sous la table, il y a des chaussures.",
+      "pt": "Não. Embaixo da mesa tem sapatos.",
+      "times": [
+        [24.09, 24.65],
+        [24.68, 24.73],
+        [24.81, 24.89],
+        [24.97, 25.45],
+        [25.49, 25.53],
+        [25.61, 25.64],
+        [25.66, 25.69],
+        [25.77, 25.85],
+        [25.89, 26.65]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Combien de chaussures ?",
+      "pt": "Quantos sapatos?",
+      "times": [
+        [26.92, 27.22],
+        [27.26, 27.3],
+        [27.34, 27.96]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Trois. C'est bizarre, trois !",
+      "pt": "Três. Que estranho, três!",
+      "times": [
+        [28.43, 29.15],
+        [29.19, 29.39],
+        [29.43, 30.19],
+        [30.31, 30.93]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Et sur le canapé ?",
+      "pt": "E em cima do sofá?",
+      "times": [
+        [31.32, 31.48],
+        [31.56, 31.64],
+        [31.68, 31.72],
+        [31.8, 32.28]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Sur le canapé, il y a des livres. Et toi.",
+      "pt": "Em cima do sofá tem livros. E você.",
+      "times": [
+        [32.77, 32.93],
+        [32.97, 33.01],
+        [33.09, 33.73],
+        [33.81, 33.89],
+        [33.92, 33.94],
+        [33.97, 34.05],
+        [34.13, 34.21],
+        [34.33, 34.93],
+        [35.01, 35.09],
+        [35.21, 35.53]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Ah, oui. Et derrière la porte ?",
+      "pt": "Ah, é. E atrás da porta?",
+      "say": "[laughs] Ah, oui. Et derrière la porte ?",
+      "times": [
+        [36.22, 36.34],
+        [36.38, 37.02],
+        [37.14, 37.26],
+        [37.34, 37.66],
+        [37.7, 37.74],
+        [37.82, 38.26]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Derrière la porte, il y a un parapluie.",
+      "pt": "Atrás da porta tem um guarda-chuva.",
+      "times": [
+        [38.79, 39.03],
+        [39.11, 39.19],
+        [39.27, 39.83],
+        [39.91, 39.99],
+        [40.02, 40.04],
+        [40.07, 40.11],
+        [40.15, 40.23],
+        [40.31, 41.03]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Et devant la porte ?",
+      "pt": "E na frente da porta?",
+      "times": [
+        [41.32, 41.6],
+        [41.68, 41.92],
+        [42, 42.08],
+        [42.24, 42.52]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Devant la porte, il y a monsieur Martin. Bonjour, monsieur Martin !",
+      "pt": "Na frente da porta está o senhor Martin. Bom dia, senhor Martin!",
+      "times": [
+        [43.05, 43.29],
+        [43.33, 43.37],
+        [43.45, 44.01],
+        [44.05, 44.09],
+        [44.17, 44.2],
+        [44.22, 44.25],
+        [44.37, 44.57],
+        [44.77, 45.37],
+        [45.53, 45.77],
+        [45.85, 46.01],
+        [46.21, 46.73]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Il a le chat ?",
+      "pt": "Ele está com o gato?",
+      "times": [
+        [47.02, 47.06],
+        [47.14, 47.18],
+        [47.22, 47.3],
+        [47.42, 47.76]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Non. Il a faim.",
+      "pt": "Não. Ele está com fome.",
+      "times": [
+        [48.27, 48.75],
+        [48.79, 48.83],
+        [48.91, 48.99],
+        [49.07, 49.59]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Chut ! Il y a un bruit dans l'armoire !",
+      "pt": "Psiu! Tem um barulho no armário!",
+      "say": "[whispers] Chut ! Il y a un bruit dans l'armoire !",
+      "times": [
+        [49.96, 50.63],
+        [50.65, 50.68],
+        [50.76, 50.8],
+        [50.84, 50.88],
+        [50.92, 51],
+        [51.08, 51.32],
+        [51.35, 51.4],
+        [51.44, 52.32]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Dans l'armoire ? Croissant ?",
+      "pt": "No armário? Croissant?",
+      "times": [
+        [52.61, 52.69],
+        [52.77, 53.7],
+        [53.76, 54.45]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Attention… J'ouvre la porte.",
+      "pt": "Cuidado... Vou abrir a porta.",
+      "times": [
+        [54.78, 55.9],
+        [55.98, 56.3],
+        [56.38, 56.46],
+        [56.62, 56.88]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Doucement, Lucas ! Il a peur des Canadiens.",
+      "pt": "Devagar, Lucas! Ele tem medo de canadenses.",
+      "say": "[whispers] Doucement, Lucas ! Il a peur des Canadiens.",
+      "times": [
+        [57.47, 57.87],
+        [57.91, 58.66],
+        [58.68, 58.71],
+        [58.79, 58.87],
+        [58.95, 59.11],
+        [59.19, 59.27],
+        [59.35, 60.07]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Un, deux, trois… Oh !",
+      "pt": "Um, dois, três... Oh!",
+      "say": "[gasps] Un, deux, trois… Oh !",
+      "times": [
+        [61.04, 61.84],
+        [61.88, 62.64],
+        [62.72, 63.52],
+        [63.68, 64]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "C'est lui ?",
+      "pt": "É ele?",
+      "times": [
+        [64.49, 64.65],
+        [64.69, 65.09]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Non. Il y a ma clé, mon chargeur… et mon fromage !",
+      "pt": "Não. Tem a minha chave, o meu carregador... e o meu queijo!",
+      "say": "[surprised] Non. Il y a ma clé, mon chargeur… et mon fromage !",
+      "times": [
+        [65.54, 66.18],
+        [66.22, 66.26],
+        [66.34, 66.37],
+        [66.39, 66.42],
+        [66.5, 66.58],
+        [66.66, 67.14],
+        [67.22, 67.3],
+        [67.38, 68.18],
+        [68.22, 68.26],
+        [68.34, 68.42],
+        [68.5, 69.12]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Et ma chaussure ! La numéro quatre !",
+      "pt": "E o meu sapato! O número quatro!",
+      "say": "[gasps] Et ma chaussure ! La numéro quatre !",
+      "times": [
+        [69.92, 69.95],
+        [70.03, 70.11],
+        [70.19, 71.02],
+        [71.04, 71.07],
+        [71.15, 71.39],
+        [71.55, 72.13]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Il y a un oreiller, une couverture… C'est une chambre !",
+      "pt": "Tem um travesseiro, uma coberta... É um quarto!",
+      "times": [
+        [72.44, 72.52],
+        [72.55, 72.57],
+        [72.6, 72.64],
+        [72.68, 72.76],
+        [72.84, 73.56],
+        [73.64, 73.72],
+        [73.8, 74.84],
+        [74.88, 75.08],
+        [75.16, 75.24],
+        [75.28, 75.79]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Et mes chapeaux ! C'est la maison de Croissant !",
+      "pt": "E os meus chapéus! É a casa do Croissant!",
+      "say": "[surprised] Et mes chapeaux ! C'est la maison de Croissant !",
+      "times": [
+        [76.2, 76.22],
+        [76.29, 76.45],
+        [76.49, 77.35],
+        [77.37, 77.41],
+        [77.49, 77.57],
+        [77.65, 77.97],
+        [78.01, 78.05],
+        [78.13, 78.72]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Ton chat a un appartement dans l'appartement !",
+      "pt": "O seu gato tem um apartamento dentro do apartamento!",
+      "say": "[laughs] Ton chat a un appartement dans l'appartement !",
+      "times": [
+        [79.78, 79.9],
+        [79.98, 80.22],
+        [80.3, 80.34],
+        [80.38, 80.54],
+        [80.62, 81.26],
+        [81.34, 81.5],
+        [81.58, 82.28]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Et il ne paye pas !",
+      "pt": "E ele não paga!",
+      "say": "[laughs] Et il ne paye pas !",
+      "times": [
+        [83.39, 83.43],
+        [83.51, 83.59],
+        [83.67, 83.75],
+        [83.91, 84.15],
+        [84.23, 84.65]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "Mais… il n'est pas là. Il est où, alors ?",
+      "pt": "Mas... ele não está aqui. Então, onde ele está?",
+      "times": [
+        [85.04, 85.52],
+        [85.56, 85.6],
+        [85.68, 85.84],
+        [85.88, 85.92],
+        [86, 86.72],
+        [86.76, 86.8],
+        [86.84, 86.88],
+        [86.96, 87.08],
+        [87.12, 87.68]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "O que tem embaixo da mesa?",
+      "options": ["Sapatos", "Livros", "O gato"],
+      "answer": "Sapatos",
+      "why": "Sous la table, il y a des chaussures.",
+      "lineId": "l11"
+    },
+    {
+      "text": "Quem está em cima do sofá?",
+      "options": ["Croissant", "Ninguém", "Lucas"],
+      "answer": "Lucas",
+      "why": "Camille responde: des livres. Et toi.",
+      "lineId": "l15"
+    },
+    {
+      "text": "O que do Lucas estava no armário?",
+      "options": ["A chave, o carregador e o queijo", "O guarda-chuva e o livro", "Os chapéus"],
+      "answer": "A chave, o carregador e o queijo",
+      "why": "Os chapéus são da Camille: mes chapeaux.",
+      "lineId": "l28"
+    }
+  ],
+  "choice": {
+    "prompt": "Falta achar o gato. Ouça as pistas e diga onde ele está.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-07-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Bon. Dans la chambre, il y a un lit. Sous le lit, il n'y a pas de chat.",
+        "pt": "Bom. No quarto, tem uma cama. Embaixo da cama, não tem gato.",
+        "times": [
+          [0.3, 1.02],
+          [1.1, 1.18],
+          [1.22, 1.26],
+          [1.42, 1.98],
+          [2.06, 2.14],
+          [2.17, 2.19],
+          [2.22, 2.3],
+          [2.34, 2.38],
+          [2.46, 3.1],
+          [3.14, 3.26],
+          [3.34, 3.42],
+          [3.54, 3.9],
+          [3.98, 4.06],
+          [4.09, 4.14],
+          [4.22, 4.3],
+          [4.34, 4.38],
+          [4.46, 4.54],
+          [4.62, 5.26]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Il y a une fenêtre. Devant la fenêtre, il y a un rideau.",
+        "pt": "Tem uma janela. Na frente da janela, tem uma cortina.",
+        "times": [
+          [5.51, 5.57],
+          [5.59, 5.67],
+          [5.7, 5.72],
+          [5.75, 5.91],
+          [5.99, 6.79],
+          [6.87, 7.03],
+          [7.07, 7.11],
+          [7.19, 7.91],
+          [7.99, 8.07],
+          [8.1, 8.12],
+          [8.15, 8.23],
+          [8.27, 8.31],
+          [8.39, 9.11]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Et le rideau… il a une queue !",
+        "pt": "E a cortina... tem um rabo!",
+        "times": [
+          [9.36, 9.44],
+          [9.52, 9.6],
+          [9.76, 10.64],
+          [10.72, 10.8],
+          [10.84, 10.88],
+          [11, 11.12],
+          [11.24, 11.6]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Dans la cuisine",
+        "pt": "Na cozinha",
+        "right": false,
+        "image": {
+          "src": "/images/lessons/musica-tema-11.webp",
+          "alt": "Lucas na porta da cozinha, perto da geladeira aberta"
+        },
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Dans la cuisine, il y a Lucas. Il a faim.",
+            "pt": "Na cozinha tem o Lucas. Ele está com fome.",
+            "say": "[laughs] Dans la cuisine, il y a Lucas. Il a faim.",
+            "times": [
+              [13.56, 13.72],
+              [13.76, 13.8],
+              [13.88, 14.52],
+              [14.56, 14.6],
+              [14.68, 14.71],
+              [14.73, 14.76],
+              [14.84, 15.4],
+              [15.56, 15.64],
+              [15.72, 15.8],
+              [15.96, 16.52]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Derrière le rideau",
+        "pt": "Atrás da cortina",
+        "right": true,
+        "image": {
+          "src": "/images/lessons/musica-tema-07.webp",
+          "alt": "O gato espia atrás da cortina enquanto Camille procura no chão"
+        },
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Croissant ! Tu es là !",
+            "pt": "Croissant! Você está aí!",
+            "say": "[excited] Croissant ! Tu es là !",
+            "times": [
+              [17.6, 18.53],
+              [18.59, 18.64],
+              [18.72, 18.8],
+              [18.92, 19.34]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Lucas",
+            "text": "Bonjour, monsieur le voleur ! Mon fromage, s'il vous plaît !",
+            "pt": "Bom dia, senhor ladrão! O meu queijo, por favor!",
+            "times": [
+              [19.89, 20.13],
+              [20.17, 20.33],
+              [20.41, 20.45],
+              [20.49, 21.26],
+              [21.32, 21.37],
+              [21.49, 21.85],
+              [21.9, 22.01],
+              [22.05, 22.09],
+              [22.17, 22.57]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Sous le lit",
+        "pt": "Embaixo da cama",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Sous le lit, il y a… une pizza ? Camille !",
+            "pt": "Embaixo da cama tem... uma pizza? Camille!",
+            "say": "[surprised] Sous le lit, il y a… une pizza ? Camille !",
+            "times": [
+              [23.81, 23.97],
+              [24.01, 24.05],
+              [24.13, 24.49],
+              [24.61, 24.69],
+              [24.77, 24.81],
+              [24.85, 25.17],
+              [25.33, 25.57],
+              [25.81, 26.61],
+              [26.69, 27.41]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

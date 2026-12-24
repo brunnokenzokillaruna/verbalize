@@ -197,7 +197,7 @@ export function ChoiceStage({ podcast, scenePlayer: player, onDetail, onNext }: 
 
       {(heard || player.failed) && (
         <div
-          className={`animate-rise grid gap-2.5 ${sideBySide ? 'grid-cols-3' : ''}`}
+          className={`animate-rise short:gap-1.5 grid gap-2.5 ${sideBySide ? 'grid-cols-3' : ''}`}
           role="group"
           aria-label="Finais"
         >
@@ -205,7 +205,7 @@ export function ChoiceStage({ podcast, scenePlayer: player, onDetail, onNext }: 
             <OptionButton
               key={option.text}
               lang={language}
-              className={sideBySide ? '!px-1' : 'text-[18px]'}
+              className={sideBySide ? '!px-1' : 'short:!min-h-12 short:!py-1.5 text-[18px]'}
               state={tried.includes(option.text) ? 'wrong' : 'idle'}
               disabled={tried.includes(option.text)}
               onClick={() => choose(option)}

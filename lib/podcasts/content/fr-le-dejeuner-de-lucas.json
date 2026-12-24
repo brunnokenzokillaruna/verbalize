@@ -1,0 +1,684 @@
+{
+  "id": "fr-le-dejeuner-de-lucas",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-043",
+  "title": "Le déjeuner de Lucas",
+  "titlePt": "O déjeuner do Lucas",
+  "goal": "Descubra por que o Lucas quer almoçar às oito da manhã.",
+  "image": {
+    "src": "/images/lessons/cafe-pedido.webp",
+    "alt": "O garçom anota o pedido de Camille e Lucas"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-10.mp3",
+  "duration": 88.7,
+  "words": [
+    {
+      "word": "le petit déjeuner",
+      "pt": "o café da manhã"
+    },
+    {
+      "word": "le déjeuner",
+      "pt": "o almoço (na França)"
+    },
+    {
+      "word": "midi",
+      "pt": "meio-dia"
+    },
+    {
+      "word": "le matin",
+      "pt": "de manhã"
+    }
+  ],
+  "question": {
+    "text": "Qual é o mal-entendido?",
+    "options": [
+      "Lucas quer almoçar cedo.",
+      "No Quebec, déjeuner é o café da manhã.",
+      "O café está fechado de manhã."
+    ],
+    "answer": "No Quebec, déjeuner é o café da manhã.",
+    "why": "Na França, déjeuner é o almoço. No Quebec, é a refeição da manhã."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Serveur",
+      "text": "Bonjour ! Vous désirez ?",
+      "pt": "Bom dia! O que vão querer?",
+      "times": [
+        [5.45, 6.33],
+        [6.57, 6.65],
+        [6.73, 7.37]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Un café et une tartine, s'il vous plaît.",
+      "pt": "Um café e uma fatia de pão com manteiga, por favor.",
+      "times": [
+        [7.72, 7.74],
+        [7.78, 8.18],
+        [8.22, 8.26],
+        [8.34, 8.42],
+        [8.5, 8.94],
+        [8.98, 9.06],
+        [9.14, 9.22],
+        [9.3, 9.86]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Serveur",
+      "text": "Avec du beurre ou de la confiture ?",
+      "pt": "Com manteiga ou geleia?",
+      "times": [
+        [10.25, 10.35],
+        [10.43, 10.51],
+        [10.59, 10.91],
+        [11.07, 11.15],
+        [11.19, 11.23],
+        [11.31, 11.39],
+        [11.51, 12.43]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Avec du beurre et de la confiture !",
+      "pt": "Com manteiga e geleia!",
+      "times": [
+        [12.76, 12.92],
+        [13, 13.08],
+        [13.16, 13.48],
+        [13.64, 13.72],
+        [13.8, 13.84],
+        [13.88, 13.96],
+        [14.08, 14.92]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Serveur",
+      "text": "Très bien. Et pour vous, monsieur ?",
+      "pt": "Muito bem. E para o senhor?",
+      "say": "[warmly] Très bien. Et pour vous, monsieur ?",
+      "times": [
+        [15.31, 15.41],
+        [15.49, 16.05],
+        [16.29, 16.45],
+        [16.53, 16.61],
+        [16.69, 16.85],
+        [16.93, 17.58]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Moi, je voudrais un déjeuner, s'il vous plaît.",
+      "pt": "Eu gostaria de um déjeuner, por favor.",
+      "say": "[confident] Moi, je voudrais un déjeuner, s'il vous plaît.",
+      "times": [
+        [17.97, 18.22],
+        [18.38, 18.46],
+        [18.51, 18.78],
+        [18.86, 18.94],
+        [19.02, 19.46],
+        [19.5, 19.58],
+        [19.66, 19.74],
+        [19.78, 20.22]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Serveur",
+      "text": "Un déjeuner ? À huit heures ?",
+      "pt": "Um almoço? Às oito horas?",
+      "say": "[surprised] Un déjeuner ? À huit heures ?",
+      "times": [
+        [20.67, 20.69],
+        [20.71, 21.72],
+        [21.78, 21.83],
+        [21.87, 22.07],
+        [22.15, 22.79]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Oui ! Je prends toujours un bon déjeuner.",
+      "pt": "Sim! Eu sempre tomo um bom déjeuner.",
+      "times": [
+        [23.14, 23.79],
+        [23.81, 23.84],
+        [23.92, 24.24],
+        [24.32, 24.64],
+        [24.72, 24.8],
+        [24.88, 24.96],
+        [25, 25.76]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Serveur",
+      "text": "Un moment… Je regarde la carte.",
+      "pt": "Um momento... Vou olhar o cardápio.",
+      "times": [
+        [26.03, 26.17],
+        [26.25, 27.29],
+        [27.33, 27.37],
+        [27.45, 27.77],
+        [27.85, 28.01],
+        [28.17, 28.73]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Camille, il est bizarre, le monsieur.",
+      "pt": "Camille, esse senhor é estranho.",
+      "say": "[whispers] Camille, il est bizarre, le monsieur.",
+      "times": [
+        [29.2, 29.78],
+        [29.86, 29.94],
+        [30.02, 30.1],
+        [30.14, 30.61],
+        [30.63, 30.66],
+        [30.74, 31.38]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Non, Lucas. C'est toi !",
+      "pt": "Não, Lucas. É você!",
+      "say": "[whispers] Non, Lucas. C'est toi !",
+      "times": [
+        [31.79, 31.95],
+        [32.07, 32.67],
+        [32.71, 32.91],
+        [33.07, 33.71]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Serveur",
+      "text": "Alors… du poulet et des légumes ?",
+      "pt": "Então... frango e legumes?",
+      "times": [
+        [34.1, 34.84],
+        [34.92, 35],
+        [35.16, 35.48],
+        [35.64, 35.72],
+        [35.76, 35.8],
+        [35.88, 36.52]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Du poulet ? Le matin ? Non, merci !",
+      "pt": "Frango? De manhã? Não, obrigado!",
+      "say": "[surprised] Du poulet ? Le matin ? Non, merci !",
+      "times": [
+        [36.99, 37.01],
+        [37.09, 37.85],
+        [37.89, 37.97],
+        [38.05, 38.93],
+        [39.01, 39.13],
+        [39.17, 39.97]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Serveur",
+      "text": "Vous prenez du poisson, alors ?",
+      "pt": "Vai querer peixe, então?",
+      "times": [
+        [40.36, 40.38],
+        [40.5, 40.66],
+        [40.7, 40.78],
+        [40.82, 41.18],
+        [41.26, 41.82]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Du poisson ? Avec du café ? Beurk !",
+      "pt": "Peixe? Com café? Eca!",
+      "say": "[laughs] Du poisson ? Avec du café ? Beurk !",
+      "times": [
+        [42.43, 42.47],
+        [42.63, 43.47],
+        [43.51, 43.75],
+        [43.83, 43.91],
+        [43.99, 44.83],
+        [44.87, 45.75]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Serveur",
+      "text": "Mais, monsieur, c'est le déjeuner !",
+      "pt": "Mas, senhor, é o almoço!",
+      "times": [
+        [46, 46.32],
+        [46.44, 47.04],
+        [47.12, 47.2],
+        [47.28, 47.36],
+        [47.44, 48.32]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Oui ! Du pain, du beurre, des œufs !",
+      "pt": "Sim! Pão, manteiga, ovos!",
+      "times": [
+        [48.65, 49.32],
+        [49.34, 49.37],
+        [49.53, 50.01],
+        [50.05, 50.09],
+        [50.17, 50.65],
+        [50.77, 50.89],
+        [50.93, 51.45]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Lucas, en France, le déjeuner, c'est à midi !",
+      "pt": "Lucas, na França, o déjeuner é ao meio-dia!",
+      "say": "[laughs] Lucas, en France, le déjeuner, c'est à midi !",
+      "times": [
+        [52.1, 52.9],
+        [52.94, 52.98],
+        [53.14, 53.62],
+        [53.66, 53.7],
+        [53.78, 54.34],
+        [54.39, 54.5],
+        [54.58, 54.66],
+        [54.74, 55.46]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Ah bon ? Au Québec, c'est le matin !",
+      "pt": "Ah, é? No Quebec, é de manhã!",
+      "say": "[confused] Ah bon ? Au Québec, c'est le matin !",
+      "times": [
+        [55.93, 55.95],
+        [55.93, 56.54],
+        [56.56, 56.59],
+        [56.67, 57.02],
+        [57.04, 57.15],
+        [57.18, 57.2],
+        [57.23, 57.99]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Ici, le matin, c'est le petit déjeuner.",
+      "pt": "Aqui, de manhã, é o “petit déjeuner”.",
+      "times": [
+        [58.3, 58.68],
+        [58.76, 58.84],
+        [58.92, 59.32],
+        [59.36, 59.48],
+        [59.52, 59.56],
+        [59.72, 59.96],
+        [60.04, 60.76]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Petit ? Mais moi, j'ai très faim !",
+      "pt": "“Petit”, pequeno? Mas eu estou com muita fome!",
+      "times": [
+        [61.17, 61.86],
+        [61.92, 61.97],
+        [62.01, 62.16],
+        [62.18, 62.37],
+        [62.45, 62.69],
+        [62.73, 63.33]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Serveur",
+      "text": "Et à midi, vous prenez quoi ?",
+      "pt": "E ao meio-dia, o que vocês comem?",
+      "times": [
+        [63.72, 63.74],
+        [63.72, 63.74],
+        [63.94, 64.38],
+        [64.46, 64.54],
+        [64.62, 64.86],
+        [64.98, 65.46]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "À midi, je prends mon dîner.",
+      "pt": "Ao meio-dia, eu como o meu dîner.",
+      "times": [
+        [65.89, 65.91],
+        [65.89, 66.39],
+        [66.47, 66.55],
+        [66.63, 66.79],
+        [66.87, 66.95],
+        [66.99, 67.59]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Serveur",
+      "text": "Le dîner à midi ! Et le soir ?",
+      "pt": "O jantar ao meio-dia! E à noite?",
+      "say": "[confused] Le dîner à midi ! Et le soir ?",
+      "times": [
+        [68.04, 68.06],
+        [68.16, 68.56],
+        [68.6, 68.64],
+        [68.72, 69.71],
+        [69.73, 69.76],
+        [69.84, 69.92],
+        [70, 70.72]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Le soir, c'est le souper.",
+      "pt": "À noite, é o souper.",
+      "times": [
+        [71.07, 71.09],
+        [71.13, 71.69],
+        [71.73, 71.85],
+        [71.89, 71.93],
+        [72.01, 72.65]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Serveur",
+      "text": "Le souper… Et le petit déjeuner, c'est quand ?",
+      "pt": "O “souper”... E o “petit déjeuner” é quando?",
+      "say": "[confused] Le souper… Et le petit déjeuner, c'est quand ?",
+      "times": [
+        [73.12, 73.14],
+        [73.3, 74.34],
+        [74.42, 74.46],
+        [74.5, 74.54],
+        [74.58, 74.82],
+        [74.9, 75.54],
+        [75.58, 75.7],
+        [75.74, 76.3]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "C'est pour les petits, non ?",
+      "pt": "É para os pequenos, não?",
+      "times": [
+        [76.67, 76.69],
+        [76.75, 76.83],
+        [76.91, 76.99],
+        [77.11, 77.39],
+        [77.51, 77.95]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Serveur",
+      "text": "Monsieur, je prends un café, moi aussi. Un grand !",
+      "pt": "Senhor, eu também vou tomar um café. Dos grandes!",
+      "say": "[sighs] Monsieur, je prends un café, moi aussi. Un grand !",
+      "times": [
+        [79.04, 79.96],
+        [80.04, 80.12],
+        [80.2, 80.32],
+        [80.36, 80.44],
+        [80.52, 80.84],
+        [80.88, 80.96],
+        [81, 81.56],
+        [81.8, 81.88],
+        [82.04, 82.64]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Et une tartine pour monsieur, s'il vous plaît !",
+      "pt": "E um pão com manteiga para o senhor, por favor!",
+      "say": "[laughs] Et une tartine pour monsieur, s'il vous plaît !",
+      "times": [
+        [83.89, 83.97],
+        [84.05, 84.13],
+        [84.21, 84.61],
+        [84.69, 84.77],
+        [84.89, 85.17],
+        [85.21, 85.33],
+        [85.41, 85.49],
+        [85.57, 86.09]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Une grande !",
+      "pt": "Um grande!",
+      "times": [
+        [86.46, 86.48],
+        [86.5, 87.34]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "O que o garçom oferece ao Lucas?",
+      "options": ["Uma sopa", "Frango e legumes", "Pão com geleia"],
+      "answer": "Frango e legumes",
+      "why": "Du poulet et des légumes, comida de almoço.",
+      "lineId": "l14"
+    },
+    {
+      "text": "No Quebec, o que é o dîner?",
+      "options": ["A refeição do meio-dia", "A refeição da noite", "O café da manhã"],
+      "answer": "A refeição do meio-dia",
+      "why": "À midi, je prends mon dîner.",
+      "lineId": "l25"
+    },
+    {
+      "text": "Como o garçom termina a conversa?",
+      "options": ["Indo embora", "Precisando de um café bem grande", "Bravo com Lucas"],
+      "answer": "Precisando de um café bem grande",
+      "why": "É uma piada: a conversa deixou a cabeça dele cansada.",
+      "lineId": "l30"
+    }
+  ],
+  "choice": {
+    "prompt": "O garçom volta e pede a sua ajuda. O que Lucas quer?",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-10-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Je n'aime pas le café. Le matin, je prends du pain.",
+        "pt": "Eu não gosto de café. De manhã, eu como pão.",
+        "times": [
+          [0.3, 0.46],
+          [0.5, 0.78],
+          [0.82, 0.86],
+          [0.94, 0.98],
+          [1.02, 1.66],
+          [1.9, 1.98],
+          [2.06, 2.62],
+          [2.7, 2.78],
+          [2.86, 3.02],
+          [3.1, 3.18],
+          [3.3, 3.7]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Avec de la confiture. Et je voudrais du lait chaud… avec du chocolat !",
+        "pt": "Com geleia. E eu queria leite quente... com chocolate!",
+        "times": [
+          [3.99, 4.23],
+          [4.27, 4.31],
+          [4.35, 4.39],
+          [4.47, 5.43],
+          [5.55, 5.67],
+          [5.75, 5.83],
+          [5.91, 6.23],
+          [6.31, 6.39],
+          [6.43, 6.71],
+          [6.79, 7.59],
+          [7.71, 7.83],
+          [7.87, 7.91],
+          [8.07, 8.77]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Serveur",
+        "text": "Alors, pour monsieur, c'est quoi ?",
+        "pt": "Então, para o senhor, o que vai ser?",
+        "times": [
+          [9.2, 9.84],
+          [9.92, 10],
+          [10.12, 10.64],
+          [10.69, 10.8],
+          [10.88, 11.28]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Un chocolat chaud et du pain",
+        "pt": "Um chocolate quente e pão",
+        "right": true,
+        "image": {
+          "src": "/images/lessons/cafe-troca.webp",
+          "alt": "O garçom traz um chocolate quente, e na mesa há pão"
+        },
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Serveur",
+            "text": "Et voilà ! Un petit déjeuner pour monsieur !",
+            "pt": "Pronto! Um café da manhã para o senhor!",
+            "say": "[excited] Et voilà ! Un petit déjeuner pour monsieur !",
+            "times": [
+              [12.36, 12.44],
+              [12.52, 13.2],
+              [13.24, 13.32],
+              [13.48, 13.72],
+              [13.8, 14.12],
+              [14.2, 14.36],
+              [14.48, 15.04]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Lucas",
+            "text": "Merci ! Vive le déjeuner !",
+            "pt": "Obrigado! Viva o déjeuner!",
+            "times": [
+              [15.49, 16.25],
+              [16.29, 16.53],
+              [16.57, 16.61],
+              [16.77, 17.57]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Un café et du pain",
+        "pt": "Um café e pão",
+        "right": false,
+        "image": {
+          "src": "/images/lessons/cafe-merci.webp",
+          "alt": "O garçom serve um café"
+        },
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Du café ? Non, merci… Camille, c'est pour toi.",
+            "pt": "Café? Não, obrigado... Camille, é para você.",
+            "say": "[surprised] Du café ? Non, merci… Camille, c'est pour toi.",
+            "times": [
+              [18.72, 18.74],
+              [18.81, 19.57],
+              [19.61, 19.89],
+              [19.93, 20.53],
+              [20.81, 21.37],
+              [21.42, 21.53],
+              [21.61, 21.69],
+              [21.77, 22.09]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Du poulet et des légumes",
+        "pt": "Frango e legumes",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Serveur",
+            "text": "Voilà le poulet ! Bon appétit… à huit heures !",
+            "pt": "Aqui está o frango! Bom apetite... às oito horas!",
+            "say": "[laughs] Voilà le poulet ! Bon appétit… à huit heures !",
+            "times": [
+              [24.05, 24.37],
+              [24.41, 24.45],
+              [24.53, 25.3],
+              [25.36, 25.41],
+              [25.49, 26.45],
+              [26.49, 26.53],
+              [26.61, 26.77],
+              [26.85, 27.41]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

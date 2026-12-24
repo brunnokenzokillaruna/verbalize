@@ -38,5 +38,45 @@
     "title": "Qui est Croissant ?",
     "goal": "Conheça os vizinhos da Camille e descubra quem é o Croissant.",
     "duration": 89.04
+  },
+  {
+    "id": "fr-j-ai-froid",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-007",
+    "title": "J'ai froid !",
+    "goal": "Descubra por que um canadense está congelando dentro de casa.",
+    "duration": 95.46
+  },
+  {
+    "id": "fr-le-chat-invisible",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-025",
+    "title": "Le chat invisible",
+    "goal": "Siga as pistas pela casa e ajude a achar o gato da Camille.",
+    "duration": 88.88
+  },
+  {
+    "id": "fr-la-star-de-la-famille",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-031",
+    "title": "La star de la famille",
+    "goal": "Conheça a família do Lucas e a avó mais barulhenta de Montreal.",
+    "duration": 81.88
+  },
+  {
+    "id": "fr-toujours-a-six-heures",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-037",
+    "title": "Toujours à six heures",
+    "goal": "Ouça a rotina perfeita da Camille e descubra se dá para acreditar.",
+    "duration": 75.97
+  },
+  {
+    "id": "fr-le-dejeuner-de-lucas",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-043",
+    "title": "Le déjeuner de Lucas",
+    "goal": "Descubra por que o Lucas quer almoçar às oito da manhã.",
+    "duration": 88.7
   }
 ]
