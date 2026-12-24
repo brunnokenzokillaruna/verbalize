@@ -16,9 +16,10 @@ import { LessonPhaseContent } from '@/components/lesson/LessonPhaseContent';
 import { LessonStepBoundary } from '@/components/lesson/LessonStepBoundary';
 import { LessonContinueButton } from '@/components/lesson/LessonContinueButton';
 import { LessonCompleteViews } from '@/components/lesson/LessonCompleteViews';
-import { PassportDesk } from '@/components/ui/PassportDesk';
+import { LessonDesk } from '@/components/lesson/LessonDesk';
 import { LessonTutorChat } from '@/components/lesson/LessonTutorChat';
-import { getPassportLessonNumber } from '@/lib/curriculum/passportThemes';
+import { getPassportLessonNumber, getThemeName } from '@/lib/curriculum/passportThemes';
+import { getPassportScene } from '@/lib/passportScenes';
 import { useLessonTutorStore } from '@/store/lessonTutorStore';
 import { buildLessonTutorContext, type TutorScreen } from '@/lib/lessonTutor/context';
 import { getLessonStages } from '@/components/lesson/LessonProgressHeader';
@@ -276,7 +277,11 @@ export default function LessonPage() {
   }
 
   if (hookError) {
-    return <LessonErrorScreen onRetry={handleRetry} onExit={exitLesson} />;
+    return (
+      <LessonDesk>
+        <LessonErrorScreen onRetry={handleRetry} onExit={exitLesson} />
+      </LessonDesk>
+    );
   }
 
   if (exitingRef.current) {
@@ -288,16 +293,21 @@ export default function LessonPage() {
   }
 
   if (phase === 'complete') {
-    return <LessonCompleteViews onExit={exitLesson} />;
+    return (
+      <LessonDesk language={store.lesson?.language}>
+        <LessonCompleteViews onExit={exitLesson} />
+      </LessonDesk>
+    );
   }
 
   if (phase === 'scripted' && store.script && store.lesson) {
     return (
-      <PassportDesk language={store.lesson.language}>
+      <LessonDesk language={store.lesson.language}>
         <ScriptedLesson
           loaded={store.script}
           title={store.lesson.uiTitle ?? store.lesson.theme}
           lessonNumber={getPassportLessonNumber(store.lesson)}
+          scene={getPassportScene(store.lesson.language, getThemeName(store.lesson.theme))}
           audio={{ isPlaying, isLoading: isLoadingAudio, failed: audioFailed, lineIndex: playingLineIdx, play: playDialogue, stop: stopAudio }}
           onExit={exitLesson}
           onAskTutor={openTutor}
@@ -310,14 +320,14 @@ export default function LessonPage() {
           lessonKey={store.lesson.id}
           getContext={getTutorContext}
         />
-      </PassportDesk>
+      </LessonDesk>
     );
   }
 
   const stageStatus = getStageStatus();
 
   return (
-    <PassportDesk language={store.lesson?.language}>
+    <LessonDesk language={store.lesson?.language}>
       <LessonProgressHeader
         currentStage={phaseToStage(phase)}
         tag={store.lesson?.tag}
@@ -419,6 +429,6 @@ export default function LessonPage() {
           onClose={closeTooltip}
         />
       )}
-    </PassportDesk>
+    </LessonDesk>
   );
 }

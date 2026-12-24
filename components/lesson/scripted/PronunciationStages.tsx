@@ -463,7 +463,7 @@ export function TwisterStage({ script, stage, onItem, onNext }: StageProps<Stage
           lang={script.language}
           className="font-display short:text-[28px] mt-2 text-[32px] leading-tight font-bold text-balance sm:text-[42px]"
         >
-          <Marked text={stage.text} markClass="text-amarelo-400" />
+          <Marked text={stage.text} markClass="text-ocre-400" />
         </p>
         <p className="mt-2 text-[16px] opacity-90">{stage.pt}</p>
       </section>

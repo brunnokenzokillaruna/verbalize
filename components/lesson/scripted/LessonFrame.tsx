@@ -56,8 +56,7 @@ export function LessonFrame({
           className={`short:pb-1.5 pb-2.5 empty:hidden [&>*:not(:last-child)]:hidden ${COLUMN}`}
         />
         <div
-          className="border-border border-t backdrop-blur-xl"
-          style={{ backgroundColor: 'color-mix(in srgb, var(--color-bg) 92%, transparent)' }}
+          className="border-border bg-bg border-t"
         >
           <div
             className={`flex items-center gap-2.5 pt-2.5 ${COLUMN}`}

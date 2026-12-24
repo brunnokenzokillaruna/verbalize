@@ -81,7 +81,7 @@ export function ListenStage({
           style={{
             height: `${Math.min(height, 100)}%`,
             backgroundColor:
-              i / BARS.length < heard ? 'var(--color-amarelo-400)' : 'rgb(255 255 255 / 0.32)',
+              i / BARS.length < heard ? 'var(--color-ocre-400)' : 'rgb(255 255 255 / 0.32)',
           }}
         />
       ))}

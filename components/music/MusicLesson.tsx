@@ -105,7 +105,6 @@ export function MusicLesson({ song, onExit, onFinish }: MusicLessonProps) {
         <LessonProgressHeader
           currentStage={key}
           stages={STAGES.map((s) => ({ key: s.key, label: s.label }))}
-          accent={MUSIC_INK}
           title={song.title}
           stageDetail={detail}
           onExit={onExit}

@@ -1,10 +1,11 @@
 'use client';
 
 import { X } from 'lucide-react';
-import { LessonStamp } from '@/components/dashboard/LessonStamp';
+import { POSTAGE_STAMP_CSS, PostageStamp } from '@/components/dashboard/PostageStamp';
 import { STAMP_STYLES } from '@/components/dashboard/lessonStampConfig';
 import { Tuca } from '@/components/mascot/Tuca';
 import type { LessonScript } from '@/lib/lessonScripts/schema';
+import type { PassportScene } from '@/lib/passportScenes';
 import { getLessonTypeTheme } from './theme';
 import { LessonFrame } from './LessonFrame';
 import { FOCUS_RING, NextBar } from './ui';
@@ -49,6 +50,7 @@ export function Opening({
   script,
   title,
   lessonNumber,
+  scene,
   onExit,
   onStart,
 }: {
@@ -56,46 +58,42 @@ export function Opening({
   title: string;
   /** Number on the stamp: position of the lesson in its passport page. */
   lessonNumber?: number;
+  scene: PassportScene;
   onExit: () => void;
   onStart: () => void;
 }) {
   const { cover } = getLessonTypeTheme(script.tag);
   return (
     <LessonFrame bleed>
-      <div className="flex min-h-full flex-col" style={{ backgroundColor: cover }}>
-        <header className="text-branco mx-auto flex w-full max-w-lg items-center gap-3 px-4 pt-3 sm:px-6 md:max-w-2xl lg:max-w-4xl">
-          <button
-            type="button"
-            onClick={onExit}
-            aria-label="Sair da lição"
-            className={`bg-surface text-text-primary grid h-11 w-11 shrink-0 place-items-center rounded-full ${FOCUS_RING}`}
-          >
-            <X size={20} strokeWidth={2.25} />
-          </button>
-          <div className="min-w-0">
-            <p className="text-[16px] leading-tight font-bold">{STAMP_STYLES[script.tag].label}</p>
-            <p className="truncate text-[15px] leading-tight opacity-90">{title}</p>
+      <style dangerouslySetInnerHTML={{ __html: POSTAGE_STAMP_CSS }} />
+      <div className="flex min-h-full flex-col">
+        <div className="lesson-scene short:min-h-40 min-h-52 flex-1">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={scene.src} alt="" draggable={false} style={{ objectPosition: `${scene.focus} 60%` }} />
+          <header className="absolute inset-x-0 top-0 z-10 mx-auto flex w-full max-w-lg items-center gap-2.5 px-4 pt-3 sm:px-6 md:max-w-2xl lg:max-w-4xl">
+            <button
+              type="button"
+              onClick={onExit}
+              aria-label="Sair da lição"
+              className={`bg-bg text-text-primary grid h-11 w-11 shrink-0 place-items-center rounded-full shadow-md ${FOCUS_RING}`}
+            >
+              <X size={20} strokeWidth={2.25} />
+            </button>
+            <div className="bg-bg text-text-primary min-w-0 rounded-2xl px-3.5 py-1.5 shadow-md">
+              <p className="text-[14px] leading-tight font-bold">{STAMP_STYLES[script.tag].label}</p>
+              <p className="text-text-secondary truncate text-[14px] leading-tight">{title}</p>
+            </div>
+          </header>
+          <div className="lesson-scene-tuca">
+            <Tuca expression="animado" motion="acenar" />
           </div>
-        </header>
-
-        <div className="short:min-h-28 relative mx-auto flex min-h-40 w-full max-w-lg flex-1 items-end justify-center overflow-hidden">
-          {/* The stamp this lesson earns, printed in white behind Tuca. */}
-          <span
-            className="absolute inset-0 grid place-items-center opacity-45 [filter:brightness(0)_invert(1)]"
-            aria-hidden
-          >
-            <LessonStamp
-              tag={script.tag}
-              status="completed"
-              size={300}
-              seed={script.lessonId}
-              lessonNumber={lessonNumber}
-            />
-          </span>
-          <Tuca expression="animado" motion="acenar" size={176} className="relative" />
+          {/* The stamp this lesson earns. */}
+          <div className="lesson-scene-stamp" aria-hidden="true">
+            <PostageStamp tag={script.tag} status="new" lessonNumber={lessonNumber ?? 1} seed={script.lessonId} />
+          </div>
         </div>
 
-        <div className="bg-bg short:pb-3 rounded-t-[28px] pb-5">
+        <div className="lesson-paper-over short:pb-3 pb-5">
           <div className="short:pt-4 mx-auto w-full max-w-lg px-5 pt-5 sm:px-6 md:max-w-2xl lg:max-w-4xl">
             <h1 className="font-display text-text-primary text-[26px] leading-tight font-bold sm:text-[28px]">
               {script.question}

@@ -2,7 +2,8 @@
 
 import { useEffect, useState, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
-import { Loader2, AlertCircle } from 'lucide-react';
+import { AlertCircle } from 'lucide-react';
+import { PassportLoader } from '@/components/ui/PassportLoader';
 
 import { useAuthStore } from '@/store/authStore';
 import { getMistakeById, deleteLessonMistake, getUserVocabulary } from '@/services/firestore';
@@ -170,27 +171,10 @@ function ReviewContent() {
 
   if (phase === 'loading') {
     return (
-      <div
-        className="flex min-h-dvh flex-col items-center justify-center gap-6 px-6"
-        style={{ backgroundColor: 'var(--color-bg)' }}
-      >
-        <div
-          className="pointer-events-none fixed inset-0"
-          style={{ background: MISTAKE_THEME.ambient }}
-          aria-hidden
-        />
-        <div className="relative flex flex-col items-center gap-4 text-center">
-          <Loader2 size={36} className="animate-spin text-error" />
-          <div>
-            <p className="font-display text-lg font-bold text-text-primary">
-              Preparando revisão…
-            </p>
-            <p className="text-sm text-text-muted mt-1 max-w-xs">
-              Gerando {MISTAKE_REVIEW_TOTAL} exercícios personalizados para este erro
-            </p>
-          </div>
-        </div>
-      </div>
+      <PassportLoader
+        title="Preparando sua revisão…"
+        detail={`Montando ${MISTAKE_REVIEW_TOTAL} exercícios para este erro.`}
+      />
     );
   }
 
@@ -310,14 +294,7 @@ function ReviewContent() {
 export default function ReviewPage() {
   return (
     <Suspense
-      fallback={
-        <div
-          className="flex min-h-dvh items-center justify-center"
-          style={{ backgroundColor: 'var(--color-bg)' }}
-        >
-          <Loader2 size={36} className="animate-spin text-error" />
-        </div>
-      }
+      fallback={<PassportLoader title="Preparando sua revisão…" />}
     >
       <ReviewContent />
     </Suspense>
