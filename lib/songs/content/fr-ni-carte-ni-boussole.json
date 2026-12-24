@@ -1,0 +1,442 @@
+{
+  "id": "fr-ni-carte-ni-boussole",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v6-067",
+  "title": "Ni carte ni boussole",
+  "titlePt": "Nem mapa nem bússola",
+  "goal": "Você vai reconhecer ni… ni, aucun e o passé composé com être e avoir numa viagem de carro.",
+  "audioSrc": "/audio/songs/fr-tema-62.mp3",
+  "duration": 173.55,
+  "image": {
+    "src": "/images/lessons/musica-tema-62.webp",
+    "alt": "Camille e Lucas viajam de carro aberto numa estrada à beira-mar"
+  },
+  "keywords": [
+    {
+      "word": "la boussole",
+      "pt": "a bússola"
+    },
+    {
+      "word": "le péage",
+      "pt": "o pedágio"
+    },
+    {
+      "word": "le plein d'essence",
+      "pt": "o tanque cheio"
+    },
+    {
+      "word": "le permis",
+      "pt": "a carteira de motorista"
+    },
+    {
+      "word": "aucun",
+      "pt": "nenhum"
+    }
+  ],
+  "question": {
+    "text": "O que eles levam na viagem?",
+    "options": ["Um mapa e uma bússola", "Um relógio e uma câmera", "O tanque cheio e o rádio"],
+    "answer": "O tanque cheio e o rádio",
+    "why": "“Le plein d'essence et la radio qui marchait.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "On a sorti la voiture du garage,",
+      "pt": "A gente tirou o carro da garagem,",
+      "times": [
+        [16.32, 16.52],
+        [16.58, 16.68],
+        [16.74, 17.5],
+        [17.58, 17.76],
+        [17.82, 18.6],
+        [18.66, 18.82],
+        [18.9, 19.98]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "on a passé le péage et les nuages.",
+      "pt": "a gente passou o pedágio e as nuvens.",
+      "times": [
+        [20.04, 20.22],
+        [20.28, 20.36],
+        [20.48, 20.98],
+        [21.02, 21.12],
+        [21.28, 22.1],
+        [22.16, 22.52],
+        [22.62, 22.82],
+        [22.86, 23.92]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Ni carte ni boussole, aucun regret,",
+      "pt": "Nem mapa nem bússola, nenhum arrependimento,",
+      "times": [
+        [24.72, 24.86],
+        [24.96, 25.28],
+        [25.52, 25.68],
+        [25.8, 26.76],
+        [27.4, 28.12],
+        [28.2, 28.68]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "le plein d'essence et la radio qui marchait.",
+      "pt": "o tanque cheio e o rádio que funcionava.",
+      "times": [
+        [28.94, 29.04],
+        [29.2, 29.42],
+        [29.48, 30.26],
+        [30.32, 30.48],
+        [30.56, 30.72],
+        [30.78, 31.24],
+        [31.32, 31.46],
+        [31.6, 32.54]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Ni carte ni boussole, ni montre ni saison,",
+      "pt": "Nem mapa nem bússola, nem relógio nem estação,",
+      "times": [
+        [33.7, 33.86],
+        [33.96, 34.26],
+        [34.5, 34.62],
+        [34.74, 35.48],
+        [35.84, 35.94],
+        [36.1, 36.4],
+        [36.62, 36.76],
+        [36.86, 37.64]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "aucun problème, on a une chanson !",
+      "pt": "nenhum problema, a gente tem uma canção!",
+      "times": [
+        [38.22, 38.66],
+        [38.7, 39.52],
+        [39.58, 39.72],
+        [39.84, 40.02],
+        [40.24, 40.46],
+        [40.54, 41.6]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "La route, j'y pense, j'y pense encore,",
+      "pt": "Na estrada, eu penso, eu ainda penso,",
+      "times": [
+        [42.18, 42.36],
+        [42.42, 42.86],
+        [44.26, 44.4],
+        [44.54, 44.84],
+        [44.84, 44.88],
+        [44.88, 44.94],
+        [44.94, 45.78]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "toi, je pense à toi, plus loin, plus fort !",
+      "pt": "em você, eu penso em você, mais longe, mais forte!",
+      "times": [
+        [45.88, 46.04],
+        [46.14, 46.24],
+        [46.42, 46.94],
+        [47.04, 47.28],
+        [47.42, 47.8],
+        [49.28, 49.48],
+        [49.52, 49.82],
+        [50.1, 50.46],
+        [50.6, 51.12]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "On est montés jusqu'au village perché,",
+      "pt": "A gente subiu até o vilarejo no alto,",
+      "times": [
+        [55.44, 55.62],
+        [55.68, 55.82],
+        [55.9, 56.6],
+        [56.7, 57.16],
+        [57.24, 57.94],
+        [58, 58.78]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "on a monté les sacs, on s'est couchés.",
+      "pt": "a gente subiu com as malas, a gente se deitou.",
+      "times": [
+        [59.14, 59.32],
+        [59.38, 59.52],
+        [59.62, 60.06],
+        [60.12, 60.28],
+        [60.38, 60.74],
+        [61.26, 61.54],
+        [61.68, 61.88],
+        [61.94, 62.68]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "On est passés devant la mer sans parler,",
+      "pt": "A gente passou em frente ao mar sem falar,",
+      "times": [
+        [63.88, 64.04],
+        [64.12, 64.28],
+        [64.36, 64.82],
+        [64.88, 65.36],
+        [65.42, 65.58],
+        [65.66, 65.98],
+        [66.08, 66.4],
+        [66.48, 67.18]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "aucune photo ne pourrait la montrer.",
+      "pt": "nenhuma foto poderia mostrá-lo.",
+      "times": [
+        [67.84, 68.26],
+        [68.32, 68.82],
+        [69.12, 69.22],
+        [69.38, 69.8],
+        [69.9, 70.08],
+        [70.18, 71.16]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Ni carte ni boussole, ni montre ni saison,",
+      "pt": "Nem mapa nem bússola, nem relógio nem estação,",
+      "times": [
+        [71.74, 71.9],
+        [72.02, 72.34],
+        [72.56, 72.74],
+        [72.8, 73.42],
+        [73.88, 74.04],
+        [74.12, 74.54],
+        [74.66, 74.82],
+        [74.9, 75.68]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "aucun problème, on a une chanson !",
+      "pt": "nenhum problema, a gente tem uma canção!",
+      "times": [
+        [76.28, 76.7],
+        [76.76, 77.56],
+        [77.62, 77.84],
+        [77.9, 78.06],
+        [78.18, 78.48],
+        [78.58, 79.64]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "La route, j'y pense, j'y pense encore,",
+      "pt": "Na estrada, eu penso, eu ainda penso,",
+      "times": [
+        [80.22, 80.36],
+        [80.48, 80.76],
+        [80.94, 81.34],
+        [81.52, 82.02],
+        [82.3, 82.44],
+        [82.58, 82.88],
+        [83, 83.86]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "toi, je pense à toi, plus loin, plus fort !",
+      "pt": "em você, eu penso em você, mais longe, mais forte!",
+      "times": [
+        [83.92, 84.1],
+        [84.18, 84.22],
+        [84.46, 84.98],
+        [85.06, 85.32],
+        [85.48, 85.84],
+        [87.32, 87.5],
+        [87.54, 88.02],
+        [88.14, 88.5],
+        [88.66, 89.04]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Le permis dans la poche, le vent sur le front,",
+      "pt": "A carteira de motorista no bolso, o vento na testa,",
+      "times": [
+        [100.8, 100.9],
+        [101.08, 101.74],
+        [101.9, 102.08],
+        [102.16, 102.26],
+        [102.4, 102.88],
+        [102.94, 103.1],
+        [103.22, 103.54],
+        [103.96, 104.2],
+        [104.26, 104.4],
+        [104.48, 104.94]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "tu parles de lui, moi, je parle du pont.",
+      "pt": "você fala dele, e eu falo da ponte.",
+      "times": [
+        [105.02, 105.14],
+        [105.3, 105.52],
+        [105.58, 105.7],
+        [105.8, 106.1],
+        [106.36, 106.52],
+        [106.62, 106.7],
+        [106.9, 107.36],
+        [107.44, 107.54],
+        [107.7, 107.96]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Cet été-là, j'en parle souvent,",
+      "pt": "Daquele verão, eu falo com frequência,",
+      "times": [
+        [109.26, 109.42],
+        [109.68, 111.26],
+        [111.34, 111.58],
+        [111.66, 111.84],
+        [111.92, 112.44]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "nous n'avions ni peur ni assez de temps.",
+      "pt": "nós não tínhamos nem medo nem tempo suficiente.",
+      "times": [
+        [113.5, 113.68],
+        [113.76, 114.22],
+        [114.3, 114.68],
+        [114.82, 115.06],
+        [115.14, 115.32],
+        [115.42, 115.84],
+        [115.9, 116.02],
+        [116.12, 116.62]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Ni carte ni boussole, ni montre ni saison,",
+      "pt": "Nem mapa nem bússola, nem relógio nem estação,",
+      "times": [
+        [120.38, 120.54],
+        [120.62, 120.92],
+        [121.16, 121.34],
+        [121.42, 122.14],
+        [122.48, 122.64],
+        [122.74, 123.06],
+        [123.28, 123.36],
+        [123.52, 124.18]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "aucun problème, on a une chanson !",
+      "pt": "nenhum problema, a gente tem uma canção!",
+      "times": [
+        [124.86, 125.32],
+        [125.38, 126.16],
+        [126.24, 126.44],
+        [126.52, 126.7],
+        [126.8, 127.12],
+        [127.2, 128.14]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "La route, j'y pense, j'y pense encore,",
+      "pt": "Na estrada, eu penso, eu ainda penso,",
+      "times": [
+        [128.82, 129.02],
+        [129.1, 129.46],
+        [129.56, 129.94],
+        [130.14, 130.64],
+        [130.9, 131.1],
+        [131.18, 131.48],
+        [131.56, 132.42]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "toi, je pense à toi, plus loin, plus fort !",
+      "pt": "em você, eu penso em você, mais longe, mais forte!",
+      "times": [
+        [132.5, 132.68],
+        [132.76, 132.88],
+        [133.04, 133.56],
+        [133.66, 134],
+        [134.08, 134.46],
+        [135.92, 136.08],
+        [136.16, 136.66],
+        [136.76, 137.14],
+        [137.26, 137.78]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "garage",
+      "options": ["village", "parking", "garage"],
+      "why": "Le garage é a garagem."
+    },
+    {
+      "lineId": "c2",
+      "answer": "chanson",
+      "options": ["maison", "chanson", "boussole"],
+      "why": "Une chanson é uma canção."
+    },
+    {
+      "lineId": "v5",
+      "answer": "village",
+      "options": ["village", "château", "garage"],
+      "why": "Le village é o vilarejo."
+    },
+    {
+      "lineId": "b1",
+      "answer": "front",
+      "options": ["dos", "bras", "front"],
+      "why": "Le front é a testa."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

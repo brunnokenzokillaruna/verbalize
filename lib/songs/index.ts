@@ -43,6 +43,34 @@ import theme42 from './content/fr-tu-as-deja-vu-la-mer.json';
 import theme43 from './content/fr-depuis-que-tu-es-loin.json';
 import theme44 from './content/fr-lundi-je-changerai.json';
 import theme45 from './content/fr-mot-de-passe-oublie.json';
+import theme46 from './content/fr-la-marmotte-qui-chante.json';
+import theme47 from './content/fr-joyeux-tout.json';
+import theme48 from './content/fr-je-vais-le-faire.json';
+import theme49 from './content/fr-je-serais-parfait.json';
+import theme50 from './content/fr-l-appartement-dont-je-reve.json';
+import theme51 from './content/fr-des-que-j-aurai-le-temps.json';
+import theme52 from './content/fr-si-j-etais-un-oiseau.json';
+import theme53 from './content/fr-il-parait-que.json';
+import theme54 from './content/fr-le-jardin-sur-le-toit.json';
+import theme55 from './content/fr-celui-qui-clique.json';
+import theme56 from './content/fr-je-veux-que-tu-viennes.json';
+import theme57 from './content/fr-en-regardant-l-ecran.json';
+import theme58 from './content/fr-j-avais-tout-prevu.json';
+import theme59 from './content/fr-rends-le-moi.json';
+import theme60 from './content/fr-avant-que-la-cloche-sonne.json';
+import theme61 from './content/fr-le-voisin-du-dessus.json';
+import theme62 from './content/fr-ni-carte-ni-boussole.json';
+import theme63 from './content/fr-chacun-son-souffle.json';
+import theme64 from './content/fr-un-an-deja.json';
+import theme65 from './content/fr-bien-que-tu-cries.json';
+import theme66 from './content/fr-la-decouverte.json';
+import theme67 from './content/fr-si-j-avais-su.json';
+import theme68 from './content/fr-quand-j-aurai-fini.json';
+import theme69 from './content/fr-il-a-dit-qu-il-viendrait.json';
+import theme70 from './content/fr-a-la-une.json';
+import theme71 from './content/fr-le-pont-sur-lequel-on-danse.json';
+import theme72 from './content/fr-bleu-fatigue.json';
+import theme73 from './content/fr-une-voix-de-plus.json';
 import { songLessonSchema, type SongLesson } from './schema';
 
 /** Every song with its lyrics: for the server and scripts. The browser uses ./catalog. */
@@ -92,6 +120,34 @@ const SONGS: SongLesson[] = [
   theme43,
   theme44,
   theme45,
+  theme46,
+  theme47,
+  theme48,
+  theme49,
+  theme50,
+  theme51,
+  theme52,
+  theme53,
+  theme54,
+  theme55,
+  theme56,
+  theme57,
+  theme58,
+  theme59,
+  theme60,
+  theme61,
+  theme62,
+  theme63,
+  theme64,
+  theme65,
+  theme66,
+  theme67,
+  theme68,
+  theme69,
+  theme70,
+  theme71,
+  theme72,
+  theme73,
 ].map((song) => songLessonSchema.parse(song));
 
 export function listSongs(): SongLesson[] {

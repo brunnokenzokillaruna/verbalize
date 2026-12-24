@@ -1,0 +1,500 @@
+{
+  "id": "fr-une-voix-de-plus",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-361",
+  "title": "Une voix de plus",
+  "titlePt": "Uma voz a mais",
+  "goal": "Você vai reconhecer cependant, toutefois, en revanche e d'une part… d'autre part.",
+  "audioSrc": "/audio/songs/fr-tema-73.mp3",
+  "duration": 205.11,
+  "image": {
+    "src": "/images/lessons/musica-tema-73.webp",
+    "alt": "Lucas deposita um voto na urna e a praça comemora"
+  },
+  "keywords": [
+    {
+      "word": "une voix",
+      "pt": "uma voz, um voto"
+    },
+    {
+      "word": "voter",
+      "pt": "votar"
+    },
+    {
+      "word": "la loi",
+      "pt": "a lei"
+    },
+    {
+      "word": "cependant",
+      "pt": "no entanto"
+    },
+    {
+      "word": "en revanche",
+      "pt": "em compensação"
+    }
+  ],
+  "question": {
+    "text": "O que ele propõe para a cidade?",
+    "options": ["Um banco, uma fonte e um jardim", "Um discurso longo", "Uma rua nova"],
+    "answer": "Um banco, uma fonte e um jardim",
+    "why": "“Je propose un banc, une fontaine, un jardin.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Si nos grands-mères n'avaient pas marché,",
+      "pt": "Se nossas avós não tivessem marchado,",
+      "times": [
+        [17.84, 18],
+        [18.06, 18.26],
+        [18.32, 19.16],
+        [19.3, 19.8],
+        [19.9, 20.14],
+        [20.24, 20.92]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "nous ne serions pas là pour voter.",
+      "pt": "nós não estaríamos aqui para votar.",
+      "times": [
+        [21.74, 21.88],
+        [21.92, 22.08],
+        [22.18, 22.82],
+        [22.92, 23.24],
+        [23.34, 23.58],
+        [23.74, 24.02],
+        [24.08, 24.6]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Si on avait planté cet arbre-là,",
+      "pt": "Se tivessem plantado aquela árvore,",
+      "times": [
+        [25.58, 25.76],
+        [25.82, 26.04],
+        [26.12, 26.62],
+        [26.7, 27.32],
+        [27.44, 27.72],
+        [27.76, 28.42]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "la place aurait de l'ombre pour toi et moi.",
+      "pt": "a praça teria sombra para você e para mim.",
+      "times": [
+        [28.96, 29.04],
+        [29.12, 29.44],
+        [29.48, 29.86],
+        [29.92, 30.04],
+        [30.1, 30.52],
+        [30.62, 30.98],
+        [31.08, 31.38],
+        [31.46, 31.64],
+        [31.78, 32.1]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Une voix de plus, une voix de plus,",
+      "pt": "Uma voz a mais, uma voz a mais,",
+      "times": [
+        [32.32, 32.46],
+        [32.48, 32.76],
+        [32.8, 32.9],
+        [33, 33.52],
+        [36.16, 36.28],
+        [36.32, 36.58],
+        [36.62, 36.72],
+        [36.82, 37.36]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "une petite voix au bout de la rue !",
+      "pt": "uma pequena voz no fim da rua!",
+      "times": [
+        [39.74, 39.94],
+        [39.98, 40.48],
+        [40.62, 41],
+        [42.42, 42.54],
+        [42.62, 42.84],
+        [42.9, 43.02],
+        [43.1, 43.3],
+        [43.36, 43.76]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "D'une part, j'écoute, d'autre part, je dis,",
+      "pt": "De um lado, eu escuto, do outro, eu falo,",
+      "times": [
+        [44, 44.42],
+        [44.52, 44.86],
+        [45.22, 45.76],
+        [45.9, 46.36],
+        [46.42, 46.82],
+        [46.92, 47.12],
+        [47.2, 47.64]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "une voix de plus change le pays !",
+      "pt": "uma voz a mais muda o país!",
+      "times": [
+        [47.7, 47.8],
+        [47.86, 48.1],
+        [48.16, 48.26],
+        [48.34, 48.76],
+        [50.2, 50.76],
+        [51.22, 51.5],
+        [51.7, 52.44]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Le vote est secret, cependant la rue parle,",
+      "pt": "O voto é secreto, no entanto a rua fala,",
+      "times": [
+        [55.8, 55.94],
+        [56.02, 56.48],
+        [56.52, 56.68],
+        [56.76, 57.3],
+        [57.48, 58.34],
+        [58.4, 58.54],
+        [58.72, 58.96],
+        [59.18, 59.6]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "la loi est écrite, toutefois elle s'emballe.",
+      "pt": "a lei está escrita, contudo ela se exalta.",
+      "times": [
+        [59.66, 59.78],
+        [59.8, 60.14],
+        [60.38, 60.64],
+        [60.68, 61.2],
+        [61.3, 61.96],
+        [62, 62.2],
+        [62.3, 63]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Certains se taisent, en revanche, ce soir,",
+      "pt": "Alguns se calam, em compensação, nesta noite,",
+      "times": [
+        [63.64, 64.28],
+        [64.38, 64.54],
+        [64.66, 65.28],
+        [65.64, 66],
+        [66.08, 66.98],
+        [67.32, 67.42],
+        [67.48, 67.74]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "ma ville a rallumé son miroir.",
+      "pt": "minha cidade reacendeu seu espelho.",
+      "times": [
+        [67.84, 67.98],
+        [68.02, 68.32],
+        [68.36, 68.46],
+        [68.5, 69.3],
+        [69.38, 69.7],
+        [69.78, 70.48]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Une voix de plus, une voix de plus,",
+      "pt": "Uma voz a mais, uma voz a mais,",
+      "times": [
+        [70.68, 70.8],
+        [70.84, 71.1],
+        [71.14, 71.24],
+        [71.34, 71.8],
+        [74.54, 74.68],
+        [74.72, 74.98],
+        [75.02, 75.12],
+        [75.2, 75.66]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "une petite voix au bout de la rue !",
+      "pt": "uma pequena voz no fim da rua!",
+      "times": [
+        [78.1, 78.32],
+        [78.38, 78.98],
+        [79.02, 79.4],
+        [80.8, 80.92],
+        [81, 81.24],
+        [81.3, 81.42],
+        [81.48, 81.62],
+        [81.78, 82.18]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "D'une part, j'écoute, d'autre part, je dis,",
+      "pt": "De um lado, eu escuto, do outro, eu falo,",
+      "times": [
+        [82.42, 82.78],
+        [82.92, 83.2],
+        [83.62, 84.14],
+        [84.32, 84.72],
+        [84.84, 85.22],
+        [85.3, 85.5],
+        [85.6, 86]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "une voix de plus change le pays !",
+      "pt": "uma voz a mais muda o país!",
+      "times": [
+        [86.08, 86.2],
+        [86.24, 86.5],
+        [86.56, 86.66],
+        [86.74, 87.16],
+        [88.6, 89.16],
+        [89.6, 89.92],
+        [90.1, 90.66]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Je propose un banc, une fontaine, un jardin,",
+      "pt": "Eu proponho um banco, uma fonte, um jardim,",
+      "times": [
+        [101.86, 102],
+        [102.1, 102.84],
+        [102.9, 103.06],
+        [103.12, 103.46],
+        [104.06, 104.42],
+        [104.5, 105.14],
+        [105.32, 105.42],
+        [105.52, 105.92]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "d'ailleurs, le voisin propose un coup de main.",
+      "pt": "aliás, o vizinho propõe uma ajuda.",
+      "times": [
+        [105.98, 106.6],
+        [106.68, 106.8],
+        [106.88, 107.48],
+        [107.64, 108.16],
+        [108.2, 108.28],
+        [108.34, 108.58],
+        [108.62, 108.74],
+        [108.82, 109.02]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Rien n'est parfait, néanmoins on avance,",
+      "pt": "Nada é perfeito, mas a gente avança,",
+      "times": [
+        [109.32, 109.7],
+        [109.78, 110.12],
+        [110.24, 111.14],
+        [111.22, 111.94],
+        [112.02, 112.18],
+        [112.26, 113.08]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "un discours court, et puis on danse.",
+      "pt": "um discurso curto, e depois a gente dança.",
+      "times": [
+        [113.46, 113.54],
+        [113.62, 114.26],
+        [114.38, 115.32],
+        [115.38, 115.5],
+        [115.58, 115.86],
+        [115.92, 116.2],
+        [116.28, 116.74]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Une voix de plus, une voix de plus,",
+      "pt": "Uma voz a mais, uma voz a mais,",
+      "times": [
+        [116.82, 116.92],
+        [116.94, 117.2],
+        [117.24, 117.32],
+        [117.44, 117.88],
+        [120.64, 120.76],
+        [120.8, 121.04],
+        [121.1, 121.2],
+        [121.3, 121.76]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "une petite voix au bout de la rue !",
+      "pt": "uma pequena voz no fim da rua!",
+      "times": [
+        [124.3, 124.42],
+        [124.46, 124.96],
+        [125.14, 125.48],
+        [126.9, 127],
+        [127.1, 127.3],
+        [127.36, 127.48],
+        [127.56, 127.78],
+        [127.84, 128.26]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "D'une part, j'écoute, d'autre part, je dis,",
+      "pt": "De um lado, eu escuto, do outro, eu falo,",
+      "times": [
+        [128.48, 128.9],
+        [128.98, 129.34],
+        [129.7, 130.22],
+        [130.36, 130.84],
+        [130.9, 131.3],
+        [131.42, 131.6],
+        [131.68, 131.94]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "une voix de plus change le pays !",
+      "pt": "uma voz a mais muda o país!",
+      "times": [
+        [132.18, 132.28],
+        [132.34, 132.58],
+        [132.64, 132.74],
+        [132.82, 133.4],
+        [134.7, 135.22],
+        [135.72, 136.02],
+        [136.18, 136.78]
+      ]
+    },
+    {
+      "id": "c13",
+      "section": "chorus",
+      "text": "Une voix de plus, une voix de plus,",
+      "pt": "Uma voz a mais, uma voz a mais,",
+      "times": [
+        [162.86, 163],
+        [163.06, 163.3],
+        [163.36, 163.44],
+        [163.52, 163.96],
+        [166.7, 166.84],
+        [166.9, 167.14],
+        [167.2, 167.28],
+        [167.38, 167.84]
+      ]
+    },
+    {
+      "id": "c14",
+      "section": "chorus",
+      "text": "une petite voix au bout de la rue !",
+      "pt": "uma pequena voz no fim da rua!",
+      "times": [
+        [170.26, 170.46],
+        [170.56, 171.16],
+        [171.24, 171.54],
+        [173, 173.1],
+        [173.16, 173.38],
+        [173.46, 173.58],
+        [173.64, 173.84],
+        [173.92, 174.34]
+      ]
+    },
+    {
+      "id": "c15",
+      "section": "chorus",
+      "text": "D'une part, j'écoute, d'autre part, je dis,",
+      "pt": "De um lado, eu escuto, do outro, eu falo,",
+      "times": [
+        [174.56, 174.96],
+        [175.02, 175.4],
+        [175.78, 176.34],
+        [176.46, 176.88],
+        [177, 177.36],
+        [177.46, 177.66],
+        [177.76, 178.16]
+      ]
+    },
+    {
+      "id": "c16",
+      "section": "chorus",
+      "text": "une voix de plus change le pays !",
+      "pt": "uma voz a mais muda o país!",
+      "times": [
+        [178.26, 178.4],
+        [178.44, 178.68],
+        [178.72, 178.8],
+        [178.88, 179.38],
+        [180.78, 181.32],
+        [181.78, 182.1],
+        [182.24, 182.82]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "voter",
+      "options": ["parler", "voter", "danser"],
+      "why": "Voter é votar."
+    },
+    {
+      "lineId": "v4",
+      "answer": "l'ombre",
+      "options": ["l'ombre", "l'eau", "l'air"],
+      "why": "De l'ombre: sombra."
+    },
+    {
+      "lineId": "c4",
+      "answer": "pays",
+      "options": ["monde", "village", "pays"],
+      "why": "Le pays é o país."
+    },
+    {
+      "lineId": "b1",
+      "answer": "jardin",
+      "options": ["parc", "jardin", "marché"],
+      "why": "Un jardin é um jardim."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

@@ -1,0 +1,435 @@
+{
+  "id": "fr-si-j-etais-un-oiseau",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-247",
+  "title": "Si j'étais un oiseau",
+  "titlePt": "Se eu fosse um pássaro",
+  "goal": "Você vai reconhecer situações imaginárias com si, imparfait e conditionnel.",
+  "audioSrc": "/audio/songs/fr-tema-52.mp3",
+  "duration": 145.13,
+  "image": {
+    "src": "/images/lessons/musica-tema-52.webp",
+    "alt": "Camille voa com asas coloridas sobre as dunas, entre pianos e a lua"
+  },
+  "keywords": [
+    {
+      "word": "la lune",
+      "pt": "a lua"
+    },
+    {
+      "word": "des ailes",
+      "pt": "asas"
+    },
+    {
+      "word": "un oiseau",
+      "pt": "um pássaro"
+    },
+    {
+      "word": "à ta place",
+      "pt": "no seu lugar"
+    },
+    {
+      "word": "un courant d'air",
+      "pt": "uma corrente de ar"
+    }
+  ],
+  "question": {
+    "text": "Para quem eles abririam um hotel?",
+    "options": ["Para os cachorros", "Para os pássaros", "Para os músicos"],
+    "answer": "Para os cachorros",
+    "why": "“On ouvrirait un hôtel pour les chiens.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Si j'étais riche, j'achèterais la lune,",
+      "pt": "Se eu fosse rica, eu compraria a lua,",
+      "times": [
+        [14.58, 14.72],
+        [14.78, 15.14],
+        [15.22, 15.8],
+        [16.44, 17.36],
+        [17.44, 17.54],
+        [17.6, 18.24]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "si j'avais des ailes, je survolerais les dunes.",
+      "pt": "se eu tivesse asas, sobrevoaria as dunas.",
+      "times": [
+        [19.28, 19.44],
+        [19.54, 19.86],
+        [19.9, 20.1],
+        [20.16, 20.5],
+        [21.1, 21.24],
+        [21.4, 22.26],
+        [22.32, 22.48],
+        [22.52, 23.2]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Si on gagnait au loto demain,",
+      "pt": "Se a gente ganhasse na loteria amanhã,",
+      "times": [
+        [24.48, 24.62],
+        [24.66, 24.78],
+        [24.82, 25.44],
+        [25.52, 25.66],
+        [25.74, 26.18],
+        [26.24, 26.82]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "on ouvrirait un hôtel pour les chiens.",
+      "pt": "a gente abriria um hotel para os cachorros.",
+      "times": [
+        [27, 27.12],
+        [27.16, 27.86],
+        [27.96, 28.06],
+        [28.08, 28.48],
+        [28.54, 28.68],
+        [28.72, 28.82],
+        [28.86, 29.32]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Si j'étais un oiseau, je chanterais plus haut,",
+      "pt": "Se eu fosse um pássaro, eu cantaria mais alto,",
+      "times": [
+        [30.66, 30.9],
+        [30.96, 31.62],
+        [31.7, 31.88],
+        [31.96, 32.46],
+        [33.44, 33.6],
+        [33.68, 34.56],
+        [34.62, 34.82],
+        [34.86, 35.18]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "si tu étais un arbre, je dormirais au chaud.",
+      "pt": "se você fosse uma árvore, eu dormiria no quentinho.",
+      "times": [
+        [35.56, 35.78],
+        [35.88, 36.16],
+        [36.34, 36.82],
+        [36.9, 37.1],
+        [37.2, 37.72],
+        [38.36, 38.5],
+        [38.66, 39.48],
+        [39.52, 39.64],
+        [39.7, 40.06]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Si le monde était une chanson,",
+      "pt": "Se o mundo fosse uma canção,",
+      "times": [
+        [40.5, 40.78],
+        [41.14, 41.32],
+        [41.42, 41.74],
+        [41.86, 42.66],
+        [42.68, 43.1],
+        [43.18, 43.84]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "on changerait de ton à chaque saison.",
+      "pt": "a gente mudaria de tom a cada estação.",
+      "times": [
+        [45.14, 45.3],
+        [45.38, 46.6],
+        [46.68, 46.78],
+        [47, 47.58],
+        [47.66, 47.76],
+        [47.82, 48.14],
+        [48.24, 48.84]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "À ta place, je dirais oui,",
+      "pt": "No seu lugar, eu diria sim,",
+      "times": [
+        [50.42, 50.6],
+        [50.7, 50.82],
+        [50.88, 51.88],
+        [52.54, 52.78],
+        [52.86, 53.2],
+        [53.26, 53.62]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "si j'étais toi, je partirais cette nuit.",
+      "pt": "se eu fosse você, partiria esta noite.",
+      "times": [
+        [55.28, 55.42],
+        [55.46, 55.8],
+        [55.88, 56.16],
+        [56.88, 56.98],
+        [57.2, 57.88],
+        [57.98, 58.24],
+        [58.42, 58.7]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "S'il pleuvait des pianos dans la rue,",
+      "pt": "Se chovessem pianos na rua,",
+      "times": [
+        [60.22, 60.5],
+        [60.56, 61.12],
+        [61.2, 61.38],
+        [61.46, 61.9],
+        [61.96, 62.32],
+        [62.4, 62.56],
+        [62.62, 62.96]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "on jouerait des airs jamais entendus.",
+      "pt": "a gente tocaria melodias nunca ouvidas.",
+      "times": [
+        [63.08, 63.22],
+        [63.3, 63.6],
+        [63.64, 63.78],
+        [63.82, 63.92],
+        [63.98, 64.28],
+        [64.32, 64.88]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Si j'étais un oiseau, je chanterais plus haut,",
+      "pt": "Se eu fosse um pássaro, eu cantaria mais alto,",
+      "times": [
+        [66.4, 66.64],
+        [66.7, 67.34],
+        [67.4, 67.56],
+        [67.68, 68.2],
+        [69.16, 69.34],
+        [69.42, 70.3],
+        [70.4, 70.56],
+        [70.62, 70.88]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "si tu étais un arbre, je dormirais au chaud.",
+      "pt": "se você fosse uma árvore, eu dormiria no quentinho.",
+      "times": [
+        [71.32, 71.5],
+        [71.62, 71.9],
+        [72.08, 72.56],
+        [72.62, 72.88],
+        [72.98, 73.54],
+        [74.1, 74.24],
+        [74.38, 75.2],
+        [75.26, 75.36],
+        [75.44, 75.8]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Si le monde était une chanson,",
+      "pt": "Se o mundo fosse uma canção,",
+      "times": [
+        [76.22, 76.5],
+        [76.84, 77.04],
+        [77.16, 77.46],
+        [77.6, 78.04],
+        [78.42, 78.86],
+        [78.94, 79.58]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "on changerait de ton à chaque saison.",
+      "pt": "a gente mudaria de tom a cada estação.",
+      "times": [
+        [80.88, 81.04],
+        [81.12, 82.38],
+        [82.44, 82.54],
+        [82.72, 83.34],
+        [83.4, 83.5],
+        [83.6, 83.9],
+        [83.98, 84.72]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Si je peux, je viendrai, c'est réel,",
+      "pt": "Se eu puder, eu virei, é real,",
+      "times": [
+        [94.68, 94.88],
+        [94.98, 95.12],
+        [95.3, 95.72],
+        [96.84, 97.06],
+        [97.14, 97.7],
+        [97.84, 98.3],
+        [98.3, 98.66]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "si je pouvais, je peindrais tout le ciel.",
+      "pt": "se eu pudesse, eu pintaria o céu inteiro.",
+      "times": [
+        [99.58, 99.7],
+        [99.78, 99.88],
+        [99.98, 100.52],
+        [101.16, 101.28],
+        [101.46, 102],
+        [102.1, 102.32],
+        [102.4, 102.52],
+        [102.66, 103.12]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Entre le vrai et l'imaginaire,",
+      "pt": "Entre o verdadeiro e o imaginário,",
+      "times": [
+        [104.3, 104.7],
+        [104.76, 104.88],
+        [104.96, 105.26],
+        [105.5, 105.6],
+        [105.64, 106.62]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "il y a une porte et un courant d'air.",
+      "pt": "há uma porta e uma corrente de ar.",
+      "times": [
+        [106.72, 106.9],
+        [107, 107.02],
+        [107.08, 107.16],
+        [107.22, 107.4],
+        [107.48, 107.94],
+        [107.98, 108.08],
+        [108.12, 108.2],
+        [108.26, 108.66],
+        [108.7, 109.08]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Si j'étais un oiseau, je chanterais plus haut,",
+      "pt": "Se eu fosse um pássaro, eu cantaria mais alto,",
+      "times": [
+        [111.32, 111.56],
+        [111.62, 112.26],
+        [112.3, 112.48],
+        [112.54, 113.08],
+        [114.1, 114.24],
+        [114.34, 115.24],
+        [115.3, 115.48],
+        [115.54, 115.78]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "si tu étais un arbre, je dormirais au chaud.",
+      "pt": "se você fosse uma árvore, eu dormiria no quentinho.",
+      "times": [
+        [116.26, 116.44],
+        [116.56, 116.84],
+        [116.98, 117.48],
+        [117.52, 117.76],
+        [117.86, 118.5],
+        [119, 119.16],
+        [119.3, 120.1],
+        [120.12, 120.22],
+        [120.34, 120.72]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Si le monde était une chanson,",
+      "pt": "Se o mundo fosse uma canção,",
+      "times": [
+        [121.12, 121.2],
+        [121.76, 121.96],
+        [122.06, 122.38],
+        [122.5, 122.96],
+        [123.42, 123.76],
+        [123.86, 124.62]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "on changerait de ton à chaque saison.",
+      "pt": "a gente mudaria de tom a cada estação.",
+      "times": [
+        [125.8, 125.96],
+        [126.02, 127.26],
+        [127.34, 127.46],
+        [127.64, 128.18],
+        [128.3, 128.4],
+        [128.5, 128.8],
+        [128.88, 129.48]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "lune",
+      "options": ["mer", "lune", "terre"],
+      "why": "La lune é a lua."
+    },
+    {
+      "lineId": "c1",
+      "answer": "chanterais",
+      "options": ["chanterais", "volerais", "parlerais"],
+      "why": "Je chanterais: eu cantaria."
+    },
+    {
+      "lineId": "c4",
+      "answer": "saison",
+      "options": ["chanson", "maison", "saison"],
+      "why": "À chaque saison: a cada estação."
+    },
+    {
+      "lineId": "v5",
+      "answer": "oui",
+      "options": ["non", "oui", "merci"],
+      "why": "Je dirais oui: eu diria sim."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

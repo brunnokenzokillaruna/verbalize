@@ -1,0 +1,427 @@
+{
+  "id": "fr-je-vais-le-faire",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-223",
+  "title": "Je vais le faire",
+  "titlePt": "Vou fazer isso",
+  "goal": "Você vai reconhecer a posição do pronome com dois verbos e contar um dia na cidade.",
+  "audioSrc": "/audio/songs/fr-tema-48.mp3",
+  "duration": 162.37,
+  "image": {
+    "src": "/images/lessons/musica-tema-48.webp",
+    "alt": "Lucas desce a escada da prefeitura com uma encomenda e um papel na mão"
+  },
+  "keywords": [
+    {
+      "word": "la mairie",
+      "pt": "a prefeitura"
+    },
+    {
+      "word": "le papier",
+      "pt": "o papel"
+    },
+    {
+      "word": "un colis",
+      "pt": "uma encomenda"
+    },
+    {
+      "word": "plus de",
+      "pt": "mais"
+    },
+    {
+      "word": "moins de",
+      "pt": "menos"
+    }
+  ],
+  "question": {
+    "text": "Quem guiava Lucas antes?",
+    "options": ["A professora", "Camille", "O vizinho"],
+    "answer": "Camille",
+    "why": "“Avant, je demandais tout à Camille.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Il faisait beau, je suis sorti,",
+      "pt": "O tempo estava bom, eu saí,",
+      "times": [
+        [17.84, 18.02],
+        [18.14, 18.52],
+        [18.58, 18.98],
+        [20.06, 20.2],
+        [20.26, 20.46],
+        [20.52, 21.14]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "j'avais une liste et peu d'énergie.",
+      "pt": "eu tinha uma lista e pouca energia.",
+      "times": [
+        [22.26, 22.74],
+        [22.8, 22.94],
+        [23.04, 23.98],
+        [24.02, 24.1],
+        [24.26, 24.62],
+        [24.66, 25.76]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "La banque était pleine, j'ai attendu,",
+      "pt": "O banco estava cheio, eu esperei,",
+      "times": [
+        [26.6, 26.7],
+        [26.74, 27.04],
+        [27.1, 27.34],
+        [27.42, 27.98],
+        [28.82, 29.1],
+        [29.18, 29.88]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "j'ai parlé français et on m'a répondu !",
+      "pt": "eu falei francês e me responderam!",
+      "times": [
+        [30.86, 31.1],
+        [31.16, 31.62],
+        [31.7, 32.78],
+        [32.9, 33.12],
+        [33.18, 33.34],
+        [33.4, 33.62],
+        [33.68, 34.44]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Je vais le faire, je peux le faire,",
+      "pt": "Eu vou fazer isso, eu posso fazer isso,",
+      "times": [
+        [35.56, 35.8],
+        [35.82, 36],
+        [36.06, 36.16],
+        [36.28, 36.94],
+        [37.76, 37.92],
+        [38.06, 38.3],
+        [38.34, 38.44],
+        [38.5, 38.98]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "je veux y aller, j'ai tout à faire !",
+      "pt": "eu quero ir lá, tenho tudo para fazer!",
+      "times": [
+        [39.98, 40.06],
+        [40.26, 40.44],
+        [40.5, 40.54],
+        [40.64, 41.26],
+        [42.18, 42.36],
+        [42.5, 42.76],
+        [42.84, 42.96],
+        [43.06, 43.46]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Plus de courage, moins de stress,",
+      "pt": "Mais coragem, menos estresse,",
+      "times": [
+        [44.16, 44.54],
+        [44.6, 44.8],
+        [44.88, 45.92],
+        [46.8, 47.04],
+        [47.1, 47.28],
+        [47.4, 48]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "autant de rires, et pas de maîtresse !",
+      "pt": "a mesma quantidade de risos, e sem professora!",
+      "times": [
+        [48.78, 49.26],
+        [49.32, 49.6],
+        [49.74, 50.22],
+        [50.98, 51.06],
+        [51.1, 51.3],
+        [51.36, 51.48],
+        [51.54, 52.42]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "J'ai trouvé la mairie, j'ai signé le papier,",
+      "pt": "Encontrei a prefeitura, assinei o papel,",
+      "times": [
+        [53.26, 53.5],
+        [53.56, 54.06],
+        [54.14, 54.3],
+        [54.4, 54.92],
+        [55.4, 55.58],
+        [55.68, 56.2],
+        [56.36, 56.54],
+        [56.62, 57.16]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "il y avait plus de monde dans l'escalier.",
+      "pt": "havia mais gente na escada.",
+      "times": [
+        [57.78, 57.84],
+        [58.02, 58.08],
+        [58.12, 58.48],
+        [58.56, 58.78],
+        [58.84, 58.92],
+        [59, 59.86],
+        [59.96, 60.14],
+        [60.18, 61.16]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Avant, je demandais tout à Camille,",
+      "pt": "Antes, eu perguntava tudo a Camille,",
+      "times": [
+        [62.24, 62.88],
+        [62.96, 63.2],
+        [63.26, 64.02],
+        [64.1, 64.4],
+        [64.48, 64.58],
+        [64.66, 65.86]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "maintenant, c'est moi qui guide la ville !",
+      "pt": "agora, sou eu que guio a cidade!",
+      "times": [
+        [66.58, 67.02],
+        [67.12, 67.3],
+        [67.38, 67.86],
+        [67.96, 68.42],
+        [68.54, 69.08],
+        [69.12, 69.28],
+        [69.34, 70.5]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Je vais le faire, je peux le faire,",
+      "pt": "Eu vou fazer isso, eu posso fazer isso,",
+      "times": [
+        [70.98, 71.2],
+        [71.28, 71.42],
+        [71.46, 71.6],
+        [71.7, 72.24],
+        [73.18, 73.34],
+        [73.46, 73.72],
+        [73.76, 73.86],
+        [73.92, 74.44]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "je veux y aller, j'ai tout à faire !",
+      "pt": "eu quero ir lá, tenho tudo para fazer!",
+      "times": [
+        [75.4, 75.64],
+        [75.68, 75.9],
+        [75.94, 75.98],
+        [76.04, 76.66],
+        [77.58, 77.84],
+        [77.92, 78.18],
+        [78.26, 78.38],
+        [78.46, 78.72]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Plus de courage, moins de stress,",
+      "pt": "Mais coragem, menos estresse,",
+      "times": [
+        [79.6, 79.96],
+        [80.02, 80.2],
+        [80.3, 81.08],
+        [82.24, 82.46],
+        [82.52, 82.7],
+        [82.82, 83.42]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "autant de rires, et pas de maîtresse !",
+      "pt": "a mesma quantidade de risos, e sem professora!",
+      "times": [
+        [84.2, 84.66],
+        [84.72, 85.04],
+        [85.14, 85.74],
+        [86.4, 86.48],
+        [86.52, 86.72],
+        [86.78, 86.88],
+        [86.94, 87.84]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Un colis ? Je vais l'envoyer.",
+      "pt": "Uma encomenda? Eu vou enviá-la.",
+      "times": [
+        [89.32, 89.46],
+        [89.54, 90.06],
+        [90.88, 91.04],
+        [91.06, 91.16],
+        [91.2, 92.16]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "Un problème ? Je vais le régler.",
+      "pt": "Um problema? Eu vou resolvê-lo.",
+      "times": [
+        [93.48, 93.62],
+        [93.68, 94.38],
+        [95.32, 95.46],
+        [95.5, 95.62],
+        [95.66, 95.84],
+        [95.92, 96.42]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Une chanson ? Je vais la chanter,",
+      "pt": "Uma canção? Eu vou cantá-la,",
+      "times": [
+        [97.78, 97.92],
+        [97.98, 98.9],
+        [99.74, 99.88],
+        [99.92, 100.02],
+        [100.08, 100.24],
+        [100.28, 101.02]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "et cette ville, je vais l'habiter !",
+      "pt": "e nesta cidade, eu vou morar!",
+      "times": [
+        [102.18, 102.32],
+        [102.42, 102.72],
+        [102.82, 103.36],
+        [105.28, 105.42],
+        [105.44, 105.56],
+        [105.6, 106.38]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Je vais le faire, je peux le faire,",
+      "pt": "Eu vou fazer isso, eu posso fazer isso,",
+      "times": [
+        [107.48, 107.72],
+        [107.76, 107.94],
+        [108, 108.1],
+        [108.22, 108.74],
+        [109.74, 110.06],
+        [110.06, 110.24],
+        [110.28, 111.48],
+        [111.56, 111.88]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "je veux y aller, j'ai tout à faire !",
+      "pt": "eu quero ir lá, tenho tudo para fazer!",
+      "times": [
+        [112.16, 112.18],
+        [112.24, 112.42],
+        [112.48, 112.5],
+        [112.56, 113.16],
+        [114.1, 114.12],
+        [114.12, 114.14],
+        [114.14, 114.16],
+        [114.16, 114.18]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Plus de courage, moins de stress,",
+      "pt": "Mais coragem, menos estresse,",
+      "times": [
+        [117.76, 118],
+        [118.08, 118.18],
+        [118.34, 118.78],
+        [118.78, 119],
+        [119.04, 119.2],
+        [119.36, 119.92]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "autant de rires, et pas de maîtresse !",
+      "pt": "a mesma quantidade de risos, e sem professora!",
+      "times": [
+        [120.7, 121.18],
+        [121.26, 121.34],
+        [121.66, 122.14],
+        [122.92, 123],
+        [123.04, 123.24],
+        [123.32, 123.4],
+        [123.46, 124.22]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v3",
+      "answer": "pleine",
+      "options": ["pleine", "fermée", "belle"],
+      "why": "Pleine é cheia."
+    },
+    {
+      "lineId": "c3",
+      "answer": "stress",
+      "options": ["bruit", "temps", "stress"],
+      "why": "Moins de stress: menos estresse."
+    },
+    {
+      "lineId": "v5",
+      "answer": "signé",
+      "options": ["perdu", "signé", "écrit"],
+      "why": "J'ai signé: eu assinei."
+    },
+    {
+      "lineId": "b2",
+      "answer": "régler",
+      "options": ["régler", "chercher", "garder"],
+      "why": "Régler un problème é resolver um problema."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

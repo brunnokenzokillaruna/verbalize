@@ -1,0 +1,476 @@
+{
+  "id": "fr-le-jardin-sur-le-toit",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-259",
+  "title": "Le jardin sur le toit",
+  "titlePt": "O jardim no telhado",
+  "goal": "Você vai reconhecer a voz passiva, grâce à e à cause de num jardim da cidade.",
+  "audioSrc": "/audio/songs/fr-tema-54.mp3",
+  "duration": 150.25,
+  "image": {
+    "src": "/images/lessons/musica-tema-54.webp",
+    "alt": "Camille, Lucas e três crianças plantam uma árvore num telhado"
+  },
+  "keywords": [
+    {
+      "word": "le toit",
+      "pt": "o telhado"
+    },
+    {
+      "word": "les déchets",
+      "pt": "o lixo"
+    },
+    {
+      "word": "trier",
+      "pt": "separar"
+    },
+    {
+      "word": "une graine",
+      "pt": "uma semente"
+    },
+    {
+      "word": "grâce à",
+      "pt": "graças a"
+    }
+  ],
+  "question": {
+    "text": "O que tomou o lugar dos carros na rua?",
+    "options": ["As árvores", "As bicicletas", "Os ônibus"],
+    "answer": "As bicicletas",
+    "why": "“La rue a été rendue aux vélos.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Les vieux cartons sont recyclés,",
+      "pt": "As caixas velhas são recicladas,",
+      "times": [
+        [14.72, 14.92],
+        [14.96, 15.12],
+        [15.2, 15.64],
+        [15.72, 15.96],
+        [16.02, 16.8]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "les déchets sont triés, les murs sont lavés.",
+      "pt": "o lixo é separado, as paredes são lavadas.",
+      "times": [
+        [19.2, 19.4],
+        [19.48, 19.88],
+        [19.96, 20.14],
+        [20.2, 20.68],
+        [23.2, 23.34],
+        [23.48, 23.78],
+        [23.86, 24.16],
+        [24.24, 24.94]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Un arbre a été planté ce matin,",
+      "pt": "Uma árvore foi plantada esta manhã,",
+      "times": [
+        [26.78, 26.98],
+        [27.04, 27.28],
+        [27.3, 27.44],
+        [27.52, 27.84],
+        [27.92, 28.36],
+        [28.44, 28.68],
+        [28.98, 29.68]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "par des enfants avec de la terre aux mains.",
+      "pt": "por crianças com terra nas mãos.",
+      "times": [
+        [29.98, 30.16],
+        [30.22, 30.46],
+        [30.52, 31.16],
+        [31.38, 31.68],
+        [31.74, 31.8],
+        [31.84, 31.94],
+        [31.98, 32.24],
+        [32.28, 32.4],
+        [32.48, 32.7]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Grâce à toi, grâce à moi,",
+      "pt": "Graças a você, graças a mim,",
+      "times": [
+        [33.94, 34.22],
+        [34.32, 34.38],
+        [34.44, 34.66],
+        [35.98, 36.22],
+        [36.32, 36.4],
+        [36.44, 36.64]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "un jardin pousse sur le toit !",
+      "pt": "um jardim cresce no telhado!",
+      "times": [
+        [38.02, 38.14],
+        [38.2, 38.64],
+        [39.2, 39.46],
+        [39.86, 40.16],
+        [40.24, 40.32],
+        [40.44, 40.7]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "On recycle, on répare, on sème,",
+      "pt": "A gente recicla, conserta, semeia,",
+      "times": [
+        [42.02, 42.16],
+        [42.24, 42.94],
+        [44.02, 44.16],
+        [44.22, 44.66],
+        [45.02, 45.32],
+        [45.46, 45.94]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "on change la ville qu'on aime !",
+      "pt": "a gente muda a cidade que ama!",
+      "times": [
+        [46, 46.16],
+        [46.4, 47.18],
+        [47.24, 47.42],
+        [47.48, 48.06],
+        [48.18, 48.44],
+        [48.52, 48.84]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "À cause du bruit, on n'entendait plus rien,",
+      "pt": "Por causa do barulho, não se ouvia mais nada,",
+      "times": [
+        [49.78, 49.9],
+        [49.96, 50.24],
+        [50.26, 50.38],
+        [50.48, 50.82],
+        [51.74, 51.8],
+        [51.84, 52.38],
+        [52.44, 52.64],
+        [52.64, 52.92]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "à cause des voitures, on voyait moins loin.",
+      "pt": "por causa dos carros, se via menos longe.",
+      "times": [
+        [53.78, 53.88],
+        [53.94, 54.16],
+        [54.24, 54.38],
+        [54.44, 54.98],
+        [55.72, 55.8],
+        [55.82, 56.16],
+        [56.24, 56.44],
+        [56.5, 56.66]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "La rue a été rendue aux vélos,",
+      "pt": "A rua foi devolvida às bicicletas,",
+      "times": [
+        [58.76, 58.94],
+        [59, 59.22],
+        [59.28, 59.44],
+        [59.56, 59.92],
+        [59.96, 60.42],
+        [60.5, 60.66],
+        [61, 61.66]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "et les oiseaux sont revenus bientôt.",
+      "pt": "e os pássaros logo voltaram.",
+      "times": [
+        [62, 62.18],
+        [62.22, 62.44],
+        [62.5, 63.1],
+        [63.2, 63.42],
+        [63.5, 63.94],
+        [63.98, 64.42]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Grâce à toi, grâce à moi,",
+      "pt": "Graças a você, graças a mim,",
+      "times": [
+        [65.92, 66.22],
+        [66.28, 66.38],
+        [66.44, 66.74],
+        [66.82, 68.22],
+        [68.32, 68.4],
+        [68.44, 68.62]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "un jardin pousse sur le toit !",
+      "pt": "um jardim cresce no telhado!",
+      "times": [
+        [70, 70.14],
+        [70.2, 70.62],
+        [71.1, 71.68],
+        [71.84, 72.16],
+        [72.24, 72.34],
+        [72.42, 72.66]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "On recycle, on répare, on sème,",
+      "pt": "A gente recicla, conserta, semeia,",
+      "times": [
+        [74.02, 74.16],
+        [74.24, 74.8],
+        [76.02, 76.16],
+        [76.2, 76.68],
+        [77, 77.3],
+        [77.44, 77.98]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "on change la ville qu'on aime !",
+      "pt": "a gente muda a cidade que ama!",
+      "times": [
+        [78.02, 78.18],
+        [78.42, 79.18],
+        [79.24, 79.42],
+        [79.46, 80.08],
+        [80.16, 80.44],
+        [80.52, 80.78]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Le ciel est réchauffé, la mer est fatiguée,",
+      "pt": "O céu está aquecido, o mar está cansado,",
+      "times": [
+        [91.22, 91.32],
+        [91.44, 91.72],
+        [91.76, 91.92],
+        [91.98, 92.8],
+        [95.22, 95.34],
+        [95.44, 95.7],
+        [95.78, 95.92],
+        [95.98, 96.82]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "mais une graine a été semée.",
+      "pt": "mas uma semente foi semeada.",
+      "times": [
+        [98.74, 98.98],
+        [99.04, 99.24],
+        [99.46, 99.74],
+        [99.78, 99.98],
+        [100.06, 100.36],
+        [100.44, 101.06]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Une petite graine, un petit geste,",
+      "pt": "Uma sementinha, um pequeno gesto,",
+      "times": [
+        [101.24, 102.9],
+        [102.98, 103.38],
+        [103.44, 103.74],
+        [103.8, 103.9],
+        [103.98, 104.4],
+        [104.46, 104.74]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "et tout le quartier fait le reste.",
+      "pt": "e o bairro todo faz o resto.",
+      "times": [
+        [104.78, 104.88],
+        [104.96, 105.08],
+        [105.12, 105.18],
+        [105.22, 105.76],
+        [105.96, 106.18],
+        [106.24, 106.4],
+        [106.5, 106.94]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Grâce à toi, grâce à moi,",
+      "pt": "Graças a você, graças a mim,",
+      "times": [
+        [107.92, 108.22],
+        [108.28, 108.38],
+        [108.44, 108.66],
+        [109.92, 110.22],
+        [110.3, 110.4],
+        [110.46, 110.68]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "un jardin pousse sur le toit !",
+      "pt": "um jardim cresce no telhado!",
+      "times": [
+        [112.02, 112.14],
+        [112.2, 112.64],
+        [113.26, 113.62],
+        [113.84, 114.18],
+        [114.24, 114.32],
+        [114.44, 114.64]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "On recycle, on répare, on sème,",
+      "pt": "A gente recicla, conserta, semeia,",
+      "times": [
+        [116.04, 116.16],
+        [116.24, 116.82],
+        [118.02, 118.16],
+        [118.24, 118.72],
+        [119.04, 119.28],
+        [119.44, 119.96]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "on change la ville qu'on aime !",
+      "pt": "a gente muda a cidade que ama!",
+      "times": [
+        [120.02, 120.26],
+        [120.4, 121.16],
+        [121.22, 121.42],
+        [121.48, 122.08],
+        [122.18, 122.44],
+        [122.5, 122.72]
+      ]
+    },
+    {
+      "id": "c13",
+      "section": "chorus",
+      "text": "Grâce à toi, grâce à moi,",
+      "pt": "Graças a você, graças a mim,",
+      "times": [
+        [131.94, 132.24],
+        [132.3, 132.38],
+        [132.44, 132.64],
+        [133.94, 134.24],
+        [134.32, 134.42],
+        [134.5, 134.7]
+      ]
+    },
+    {
+      "id": "c14",
+      "section": "chorus",
+      "text": "un jardin pousse sur le toit !",
+      "pt": "um jardim cresce no telhado!",
+      "times": [
+        [136.02, 136.14],
+        [136.2, 136.68],
+        [136.7, 137.82],
+        [137.84, 138.18],
+        [138.24, 138.34],
+        [138.44, 138.64]
+      ]
+    },
+    {
+      "id": "c15",
+      "section": "chorus",
+      "text": "On recycle, on répare, on sème,",
+      "pt": "A gente recicla, conserta, semeia,",
+      "times": [
+        [139.98, 140.16],
+        [140.24, 140.82],
+        [142.02, 142.18],
+        [142.24, 142.7],
+        [143.04, 143.28],
+        [143.44, 143.94]
+      ]
+    },
+    {
+      "id": "c16",
+      "section": "chorus",
+      "text": "on change la ville qu'on aime !",
+      "pt": "a gente muda a cidade que ama!",
+      "times": [
+        [144.02, 144.28],
+        [144.4, 145.16],
+        [145.22, 145.42],
+        [145.48, 145.84],
+        [146.18, 146.44],
+        [146.5, 146.78]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "recyclés",
+      "options": ["recyclés", "jetés", "vendus"],
+      "why": "Recyclés: reciclados."
+    },
+    {
+      "lineId": "v3",
+      "answer": "planté",
+      "options": ["coupé", "acheté", "planté"],
+      "why": "Planté: plantado. É a voz passiva."
+    },
+    {
+      "lineId": "c2",
+      "answer": "toit",
+      "options": ["balcon", "toit", "mur"],
+      "why": "Le toit é o telhado."
+    },
+    {
+      "lineId": "v5",
+      "answer": "bruit",
+      "options": ["bruit", "vent", "froid"],
+      "why": "Le bruit é o barulho."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}
