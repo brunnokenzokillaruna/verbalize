@@ -2,8 +2,10 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { ImageResponse } from 'next/og';
 import { BRAND_PALETTE as P } from '@/lib/brandPalette';
+import { OPEN_COURSES_TITLE } from '@/lib/pausedCourses';
+import { ogImage } from '@/lib/siteMetadata';
 
-export const alt = 'Verbalize — Aprenda francês e inglês com micro-histórias';
+export const alt = ogImage.alt;
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -39,7 +41,7 @@ export default async function OpenGraphImage() {
             <span style={{ fontSize: '80px', fontWeight: 800, letterSpacing: '-0.03em' }}>Verbalize</span>
           </div>
           <span style={{ marginTop: '6px', fontSize: '36px', fontWeight: 600 }}>
-            Francês e inglês a partir do seu português
+            {`${OPEN_COURSES_TITLE} a partir do seu português`}
           </span>
         </div>
       </div>

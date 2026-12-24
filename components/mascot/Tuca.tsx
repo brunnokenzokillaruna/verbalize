@@ -84,7 +84,12 @@ const ACCESSORIES: Record<TucaAccessory, readonly [number, number, number, numbe
   boina: [243, -30, 368, 231],
   capelo: [232, -39, 439, 273],
   bruxa: [254, -92, 391, 281],
+  /** Capacete de obra. O colete vem junto: ver VEST. */
+  obra: [325, -19, 309, 181],
 };
+
+/** Colete de obra: fica sobre o peito e por baixo da asa e do cachecol. */
+const VEST = [322, 545, 337, 286] as const;
 
 type Face = {
   beak: 'aberto' | 'fechado';
@@ -177,6 +182,10 @@ export function Tuca({
     );
   };
 
+  const vest = hat === 'obra' && (
+    <image href={`${DIR}/acessorio-colete.webp`} x={VEST[0]} y={VEST[1]} width={VEST[2]} height={VEST[3]} />
+  );
+
   return (
     <svg
       viewBox={`${frame.x} ${top} ${frame.width} ${frame.bottom - top}`}
@@ -211,9 +220,13 @@ export function Tuca({
               <g className="tuca-cauda">{part('cauda')}</g>
               <g className="tuca-asa-d">{part('asa-d')}</g>
               {part('corpo')}
+              {vest}
             </>
           ) : (
-            <g clipPath={`url(#${bustClip})`}>{part('corpo')}</g>
+            <g clipPath={`url(#${bustClip})`}>
+              {part('corpo')}
+              {vest}
+            </g>
           )}
 
           <g className="tuca-cabeca">
@@ -259,7 +272,8 @@ export function Tuca({
                 )}
               </g>
 
-              <g className="tuca-sobrancelha">
+              {/* O capacete cobre a sobrancelha */}
+              {hat !== 'obra' && <g className="tuca-sobrancelha">
                 <path
                   d="M414 166C436 136 484 124 528 137C488 139 446 150 414 166Z"
                   fill={CREAM}
@@ -268,7 +282,7 @@ export function Tuca({
                   strokeLinejoin="round"
                   transform={`translate(${face.brow[0]} ${face.brow[1]}) rotate(${face.brow[2]} 470 150)`}
                 />
-              </g>
+              </g>}
 
               {talking ? (
                 // Falando, um só bico gira do fechado ao aberto: o interior fica escondido atrás do de cima
