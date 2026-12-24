@@ -1,0 +1,440 @@
+{
+  "id": "fr-voie-numero-neuf",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-163",
+  "title": "Voie numéro neuf",
+  "titlePt": "Plataforma número nove",
+  "goal": "Você vai reconhecer os pronomes le, la, les numa plataforma de trem.",
+  "audioSrc": null,
+  "duration": 148.34,
+  "image": {
+    "src": "/images/lessons/musica-tema-38.webp",
+    "alt": "Camille e Lucas esperam o trem com uma mala azul e um sanduíche"
+  },
+  "keywords": [
+    {
+      "word": "la voie",
+      "pt": "a plataforma"
+    },
+    {
+      "word": "l'aller-retour",
+      "pt": "a ida e volta"
+    },
+    {
+      "word": "du retard",
+      "pt": "atraso"
+    },
+    {
+      "word": "la valise",
+      "pt": "a mala"
+    },
+    {
+      "word": "le quai",
+      "pt": "a plataforma, o cais"
+    }
+  ],
+  "question": {
+    "text": "O que acontece com o trem?",
+    "options": ["Foi cancelado", "Partiu mais cedo", "Está atrasado"],
+    "answer": "Está atrasado",
+    "why": "“Le train a du retard.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Le train de Nantes ? Je le prends.",
+      "pt": "O trem para Nantes? Eu pego.",
+      "times": [
+        [12.6, 12.74],
+        [12.82, 13.12],
+        [13.18, 13.36],
+        [13.46, 14.1],
+        [15.06, 15.2],
+        [15.24, 15.36],
+        [15.48, 15.9]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "La valise bleue ? Je la prends.",
+      "pt": "A mala azul? Eu a pego.",
+      "times": [
+        [17, 17.24],
+        [17.3, 17.82],
+        [17.86, 18.28],
+        [19.48, 19.64],
+        [19.68, 19.8],
+        [19.88, 20.32]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Les billets, je les ai mis là,",
+      "pt": "As passagens, eu as coloquei ali,",
+      "times": [
+        [21.7, 21.84],
+        [21.88, 22.46],
+        [22.56, 22.74],
+        [22.82, 23.1],
+        [23.14, 23.22],
+        [23.28, 23.48],
+        [23.54, 23.74]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "l'aller-retour est pour toi et moi.",
+      "pt": "a ida e volta é para você e para mim.",
+      "times": [
+        [23.78, 24.76],
+        [24.78, 24.88],
+        [24.92, 25],
+        [25.04, 25.24],
+        [25.28, 25.4],
+        [25.48, 25.82]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Voie numéro neuf, voie numéro neuf,",
+      "pt": "Plataforma número nove, plataforma número nove,",
+      "times": [
+        [26.68, 26.96],
+        [27.3, 28.6],
+        [28.78, 28.9],
+        [31.1, 31.62],
+        [31.72, 33.12],
+        [33.18, 33.32]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "le train a du retard, j'ai un sandwich à l'œuf !",
+      "pt": "o trem está atrasado, tenho um sanduíche de ovo!",
+      "times": [
+        [33.62, 33.78],
+        [33.86, 34.14],
+        [34.22, 34.38],
+        [34.44, 34.58],
+        [34.64, 35.42],
+        [35.52, 36.06],
+        [36.18, 36.52],
+        [36.64, 37.48],
+        [37.54, 37.6],
+        [37.64, 37.8]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Je l'attends, je l'attends, je le vois,",
+      "pt": "Eu o espero, eu o espero, eu o vejo,",
+      "times": [
+        [38.28, 38.44],
+        [38.48, 39.32],
+        [39.42, 39.52],
+        [39.58, 40.22],
+        [40.5, 40.64],
+        [40.7, 40.86],
+        [40.96, 41.3]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "le voilà, le voilà sur la voie !",
+      "pt": "lá está ele, lá está ele nos trilhos!",
+      "times": [
+        [41.66, 41.74],
+        [41.82, 42.26],
+        [42.76, 42.86],
+        [42.92, 43.76],
+        [43.88, 44.06],
+        [44.12, 44.36],
+        [44.42, 44.82]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "La place à la fenêtre, tu l'as prise,",
+      "pt": "O lugar na janela, você pegou,",
+      "times": [
+        [47.96, 48.08],
+        [48.12, 48.42],
+        [48.48, 48.52],
+        [48.56, 48.66],
+        [48.7, 49.16],
+        [49.36, 49.48],
+        [49.54, 49.7],
+        [49.76, 50.18]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "la petite clé, tu l'as mise dans la valise.",
+      "pt": "a chavinha, você a colocou na mala.",
+      "times": [
+        [50.46, 50.58],
+        [50.62, 50.96],
+        [51.02, 51.26],
+        [51.56, 51.72],
+        [51.76, 51.94],
+        [52.02, 52.36],
+        [52.42, 52.64],
+        [52.7, 52.92],
+        [52.98, 53.5]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Les photos du quai, je les ai gardées,",
+      "pt": "As fotos da plataforma, eu as guardei,",
+      "times": [
+        [53.54, 53.72],
+        [53.76, 54.16],
+        [54.22, 54.4],
+        [54.5, 54.8],
+        [54.9, 55.02],
+        [55.06, 55.18],
+        [55.22, 55.32],
+        [55.38, 55.94]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "les minutes perdues, je les ai chantées.",
+      "pt": "os minutos perdidos, eu os cantei.",
+      "times": [
+        [56, 56.12],
+        [56.18, 56.42],
+        [56.48, 56.94],
+        [57, 57.08],
+        [57.14, 57.26],
+        [57.28, 57.34],
+        [57.36, 57.92]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Voie numéro neuf, voie numéro neuf,",
+      "pt": "Plataforma número nove, plataforma número nove,",
+      "times": [
+        [59.86, 60.38],
+        [60.48, 61.9],
+        [61.96, 64.26],
+        [64.28, 64.8],
+        [64.9, 66.3],
+        [66.36, 66.56]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "le train a du retard, j'ai un sandwich à l'œuf !",
+      "pt": "o trem está atrasado, tenho um sanduíche de ovo!",
+      "times": [
+        [66.8, 66.96],
+        [67.04, 67.3],
+        [67.42, 67.56],
+        [67.64, 67.76],
+        [67.82, 68.62],
+        [68.68, 69.24],
+        [69.34, 69.7],
+        [69.84, 70.64],
+        [70.74, 70.78],
+        [70.84, 71]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Je l'attends, je l'attends, je le vois,",
+      "pt": "Eu o espero, eu o espero, eu o vejo,",
+      "times": [
+        [71.48, 71.62],
+        [71.66, 72.5],
+        [72.6, 72.72],
+        [72.76, 73.62],
+        [73.72, 73.84],
+        [73.92, 74.04],
+        [74.14, 74.72]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "le voilà, le voilà sur la voie !",
+      "pt": "lá está ele, lá está ele nos trilhos!",
+      "times": [
+        [74.82, 74.92],
+        [75, 75.54],
+        [75.94, 76.04],
+        [76.12, 76.9],
+        [77.04, 77.24],
+        [77.3, 77.54],
+        [77.6, 77.82]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Votre attention, s'il vous plaît,",
+      "pt": "Sua atenção, por favor,",
+      "times": [
+        [81.16, 81.46],
+        [81.56, 82.22],
+        [82.28, 82.52],
+        [82.6, 82.9],
+        [83, 83.34]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "le train entre en gare, éloignez-vous du quai.",
+      "pt": "o trem está entrando na estação, afastem-se da plataforma.",
+      "times": [
+        [83.42, 83.58],
+        [83.66, 83.94],
+        [84.04, 84.58],
+        [84.66, 85.02],
+        [85.08, 85.52],
+        [85.7, 86.94],
+        [87.02, 87.34],
+        [87.42, 87.76]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Je t'écoute, je te cherche, je te vois,",
+      "pt": "Eu te escuto, eu te procuro, eu te vejo,",
+      "times": [
+        [88.08, 88.2],
+        [88.28, 88.86],
+        [88.9, 89],
+        [89.04, 89.12],
+        [89.18, 89.38],
+        [89.46, 89.56],
+        [89.62, 89.7],
+        [89.76, 89.98]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "et le quai devient plus petit derrière moi.",
+      "pt": "e a plataforma fica menor atrás de mim.",
+      "times": [
+        [90.34, 90.44],
+        [90.5, 90.64],
+        [90.74, 91.08],
+        [91.18, 91.64],
+        [91.68, 91.9],
+        [91.98, 92.44],
+        [92.52, 92.92],
+        [93, 93.3]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Voie numéro neuf, voie numéro neuf,",
+      "pt": "Plataforma número nove, plataforma número nove,",
+      "times": [
+        [95.28, 95.76],
+        [95.88, 97.26],
+        [97.38, 97.56],
+        [99.68, 100.18],
+        [100.28, 101.7],
+        [101.8, 102.1]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "le train a du retard, j'ai un sandwich à l'œuf !",
+      "pt": "o trem está atrasado, tenho um sanduíche de ovo!",
+      "times": [
+        [102.16, 102.34],
+        [102.42, 102.7],
+        [102.82, 102.96],
+        [103.04, 103.14],
+        [103.2, 104],
+        [104.08, 104.64],
+        [104.78, 105.12],
+        [105.22, 106.02],
+        [106.12, 106.16],
+        [106.22, 106.46]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Je l'attends, je l'attends, je le vois,",
+      "pt": "Eu o espero, eu o espero, eu o vejo,",
+      "times": [
+        [106.88, 107.02],
+        [107.06, 107.88],
+        [108, 108.12],
+        [108.18, 109],
+        [109.1, 109.2],
+        [109.26, 109.42],
+        [109.52, 110.1]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "le voilà, le voilà sur la voie !",
+      "pt": "lá está ele, lá está ele nos trilhos!",
+      "times": [
+        [110.2, 110.32],
+        [110.4, 110.98],
+        [116.58, 116.68],
+        [116.72, 117.04],
+        [117.12, 117.22],
+        [117.28, 117.38],
+        [117.4, 117.8]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "prends",
+      "options": ["mets", "vois", "prends"],
+      "why": "Je la prends: eu a pego, a mala."
+    },
+    {
+      "lineId": "c2",
+      "answer": "sandwich",
+      "options": ["café", "sandwich", "gâteau"],
+      "why": "Un sandwich à l'œuf é um sanduíche de ovo."
+    },
+    {
+      "lineId": "v7",
+      "answer": "gardées",
+      "options": ["gardées", "données", "montrées"],
+      "why": "Gardées concorda com les photos."
+    },
+    {
+      "lineId": "b3",
+      "answer": "cherche",
+      "options": ["parle", "prends", "cherche"],
+      "why": "Je te cherche: eu te procuro."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

@@ -1,0 +1,408 @@
+{
+  "id": "fr-tu-as-deja-vu-la-mer",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-187",
+  "title": "Tu as déjà vu la mer ?",
+  "titlePt": "Você já viu o mar?",
+  "goal": "Você vai reconhecer déjà, jamais, pas encore e toujours falando de experiências de vida.",
+  "audioSrc": "/audio/songs/fr-tema-42.mp3",
+  "duration": 159.39,
+  "image": {
+    "src": "/images/lessons/musica-tema-42.webp",
+    "alt": "Camille aponta para o horizonte na proa de um barco"
+  },
+  "keywords": [
+    {
+      "word": "déjà",
+      "pt": "já"
+    },
+    {
+      "word": "jamais",
+      "pt": "nunca"
+    },
+    {
+      "word": "pas encore",
+      "pt": "ainda não"
+    },
+    {
+      "word": "quelqu'un",
+      "pt": "alguém"
+    },
+    {
+      "word": "personne",
+      "pt": "ninguém"
+    }
+  ],
+  "question": {
+    "text": "O que ela nunca fez?",
+    "options": ["Nadar num lago", "Atravessar um deserto", "Ver o mar"],
+    "answer": "Atravessar um deserto",
+    "why": "“Je n'ai jamais traversé un désert.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Tu as déjà vu la mer en hiver ?",
+      "pt": "Você já viu o mar no inverno?",
+      "times": [
+        [8.04, 8.2],
+        [8.28, 8.54],
+        [8.62, 9.62],
+        [9.66, 9.9],
+        [10.46, 10.58],
+        [10.7, 11.02],
+        [11.06, 11.26],
+        [11.28, 11.96]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "Tu as déjà dormi sous les étoiles ?",
+      "pt": "Você já dormiu debaixo das estrelas?",
+      "times": [
+        [12.06, 12.26],
+        [12.38, 12.52],
+        [12.58, 13.3],
+        [13.36, 14.12],
+        [14.66, 14.86],
+        [14.96, 15.46],
+        [15.54, 16.12]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Je n'ai jamais traversé un désert,",
+      "pt": "Eu nunca atravessei um deserto,",
+      "times": [
+        [16.5, 16.6],
+        [16.64, 16.96],
+        [17.02, 18],
+        [18.04, 19.38],
+        [19.44, 19.62],
+        [19.68, 20.32]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "je n'ai pas encore levé les voiles.",
+      "pt": "ainda não levantei as velas.",
+      "times": [
+        [20.72, 20.82],
+        [20.88, 21.1],
+        [21.26, 21.8],
+        [21.84, 22.76],
+        [23.08, 23.62],
+        [24, 24.02],
+        [24.08, 24.64]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Quelqu'un, quelque part, m'attend déjà,",
+      "pt": "Alguém, em algum lugar, já me espera,",
+      "times": [
+        [25.46, 26.14],
+        [26.52, 26.84],
+        [26.92, 27.22],
+        [27.28, 27.92],
+        [27.98, 28.66]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "quelque chose de grand commence là-bas.",
+      "pt": "alguma coisa grande começa lá.",
+      "times": [
+        [29.66, 29.98],
+        [30.04, 30.42],
+        [30.46, 30.6],
+        [30.66, 30.92],
+        [30.96, 31.48],
+        [31.8, 32.9]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Je n'ai jamais eu peur de rien,",
+      "pt": "Eu nunca tive medo de nada,",
+      "times": [
+        [33.6, 33.74],
+        [33.86, 34.12],
+        [34.38, 35.2],
+        [35.64, 35.86],
+        [35.96, 36.32],
+        [36.38, 36.5],
+        [36.56, 37.04]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "personne ne connaît mon chemin.",
+      "pt": "ninguém conhece meu caminho.",
+      "times": [
+        [38.08, 38.84],
+        [38.9, 39],
+        [39.16, 39.94],
+        [40.22, 40.6],
+        [40.68, 41.32]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "J'ai toujours aimé les bateaux,",
+      "pt": "Sempre gostei dos barcos,",
+      "times": [
+        [46.46, 46.9],
+        [47.04, 47.98],
+        [48.38, 48.84],
+        [48.88, 49.06],
+        [49.12, 49.8]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "j'ai déjà nagé dans un lac, là-haut.",
+      "pt": "já nadei num lago, lá no alto.",
+      "times": [
+        [49.9, 50.14],
+        [50.2, 50.58],
+        [50.66, 51.44],
+        [51.5, 51.78],
+        [51.82, 52.08],
+        [52.16, 52.52],
+        [53.1, 53.86]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Je n'ai vu personne sur le sentier,",
+      "pt": "Não vi ninguém na trilha,",
+      "times": [
+        [54.36, 54.5],
+        [54.54, 54.86],
+        [54.92, 55.28],
+        [55.44, 56.38],
+        [57, 57.24],
+        [57.28, 57.38],
+        [57.54, 58.26]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "je n'ai rien dit, j'ai écouté.",
+      "pt": "não disse nada, eu escutei.",
+      "times": [
+        [58.32, 58.42],
+        [58.58, 58.74],
+        [58.8, 59.06],
+        [59.12, 59.5],
+        [60.92, 61.18],
+        [61.64, 62.32]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Quelqu'un, quelque part, m'attend déjà,",
+      "pt": "Alguém, em algum lugar, já me espera,",
+      "times": [
+        [63.32, 63.98],
+        [64.4, 64.72],
+        [64.78, 65.12],
+        [65.18, 65.78],
+        [65.86, 66.48]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "quelque chose de grand commence là-bas.",
+      "pt": "alguma coisa grande começa lá.",
+      "times": [
+        [67.54, 67.88],
+        [67.92, 68.26],
+        [68.34, 68.46],
+        [68.56, 68.8],
+        [68.86, 69.32],
+        [69.66, 70.68]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Je n'ai jamais eu peur de rien,",
+      "pt": "Eu nunca tive medo de nada,",
+      "times": [
+        [71.46, 71.6],
+        [71.72, 72.02],
+        [72.26, 73.06],
+        [73.54, 73.72],
+        [73.84, 74.18],
+        [74.26, 74.38],
+        [74.56, 75.02]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "personne ne connaît mon chemin.",
+      "pt": "ninguém conhece meu caminho.",
+      "times": [
+        [75.98, 76.76],
+        [76.78, 76.88],
+        [77.04, 77.9],
+        [78.08, 78.48],
+        [78.54, 79.2]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Déjà, jamais, pas encore, toujours,",
+      "pt": "Já, nunca, ainda não, sempre,",
+      "times": [
+        [88.1, 88.82],
+        [90.14, 91.18],
+        [92, 92.28],
+        [92.32, 93.04],
+        [96.48, 98.24]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "quatre petits mots pour faire le tour.",
+      "pt": "quatro palavrinhas para dar a volta.",
+      "times": [
+        [98.34, 99],
+        [99.14, 99.72],
+        [99.94, 100.36],
+        [100.44, 100.62],
+        [100.7, 100.94],
+        [101, 101.1],
+        [101.2, 101.58]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Déjà, jamais, pas encore, demain,",
+      "pt": "Já, nunca, ainda não, amanhã,",
+      "times": [
+        [104.94, 105.68],
+        [107, 107.78],
+        [108.84, 109.1],
+        [109.14, 109.86],
+        [113.3, 114.34]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "donne-moi quelque chose : donne-moi la main.",
+      "pt": "me dê alguma coisa: me dê a mão.",
+      "times": [
+        [115.18, 115.84],
+        [115.96, 116.6],
+        [116.68, 118],
+        [118.32, 119.58],
+        [119.66, 119.78],
+        [119.92, 120.34]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Quelqu'un, quelque part, m'attend déjà,",
+      "pt": "Alguém, em algum lugar, já me espera,",
+      "times": [
+        [122.28, 122.94],
+        [123.28, 123.62],
+        [123.7, 124.02],
+        [124.08, 124.7],
+        [124.76, 125.4]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "quelque chose de grand commence là-bas.",
+      "pt": "alguma coisa grande começa lá.",
+      "times": [
+        [126.46, 126.78],
+        [126.84, 127.18],
+        [127.26, 127.36],
+        [127.44, 127.7],
+        [127.76, 128.24],
+        [128.56, 129.58]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Je n'ai jamais eu peur de rien,",
+      "pt": "Eu nunca tive medo de nada,",
+      "times": [
+        [130.38, 130.5],
+        [130.64, 131.1],
+        [131.18, 132.24],
+        [132.26, 132.42],
+        [132.48, 133.1],
+        [133.16, 133.28],
+        [133.44, 133.88]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "personne ne connaît mon chemin.",
+      "pt": "ninguém conhece meu caminho.",
+      "times": [
+        [134.9, 135.66],
+        [135.68, 135.78],
+        [135.94, 136.82],
+        [136.98, 137.38],
+        [137.44, 138.16]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "étoiles",
+      "options": ["étoiles", "arbres", "nuages"],
+      "why": "Les étoiles são as estrelas."
+    },
+    {
+      "lineId": "c3",
+      "answer": "peur",
+      "options": ["froid", "faim", "peur"],
+      "why": "Avoir peur de é ter medo de."
+    },
+    {
+      "lineId": "v6",
+      "answer": "lac",
+      "options": ["bois", "lac", "port"],
+      "why": "Un lac é um lago."
+    },
+    {
+      "lineId": "v7",
+      "answer": "personne",
+      "options": ["personne", "rien", "jamais"],
+      "why": "Personne é ninguém: não vi ninguém."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

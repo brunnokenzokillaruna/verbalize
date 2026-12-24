@@ -1,0 +1,412 @@
+{
+  "id": "fr-tous-les-cartons",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-157",
+  "title": "Tous les cartons",
+  "titlePt": "Todas as caixas",
+  "goal": "Você vai reconhecer tout, toute, tous, toutes e os verbos em -ir e -re num dia de mudança.",
+  "audioSrc": "/audio/songs/fr-tema-37.mp3",
+  "duration": 141.13,
+  "image": {
+    "src": "/images/lessons/musica-tema-37.webp",
+    "alt": "Os vizinhos ajudam Camille e Lucas a subir as caixas da mudança"
+  },
+  "keywords": [
+    {
+      "word": "les cartons",
+      "pt": "as caixas de papelão"
+    },
+    {
+      "word": "l'ascenseur",
+      "pt": "o elevador"
+    },
+    {
+      "word": "en panne",
+      "pt": "quebrado"
+    },
+    {
+      "word": "le quartier",
+      "pt": "o bairro"
+    },
+    {
+      "word": "les souvenirs",
+      "pt": "as lembranças"
+    }
+  ],
+  "question": {
+    "text": "Por que eles sobem de escada?",
+    "options": ["O elevador está quebrado", "O prédio não tem elevador", "As caixas são leves"],
+    "answer": "O elevador está quebrado",
+    "why": "“On attend l'ascenseur, il est en panne.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "J'ai fini les cartons, j'ai choisi la couleur,",
+      "pt": "Terminei as caixas, escolhi a cor,",
+      "times": [
+        [6.32, 6.48],
+        [6.56, 6.92],
+        [6.98, 7.34],
+        [7.44, 8.2],
+        [8.24, 8.38],
+        [8.44, 9.08],
+        [9.14, 9.26],
+        [9.34, 9.92]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "j'ai vendu le canapé, j'ai attendu une heure.",
+      "pt": "vendi o sofá, esperei uma hora.",
+      "times": [
+        [9.96, 10.14],
+        [10.2, 10.6],
+        [10.66, 10.76],
+        [10.84, 11.48],
+        [11.68, 11.9],
+        [12, 12.76],
+        [12.84, 13],
+        [13.04, 13.42]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "On finit, on choisit, on attend l'ascenseur,",
+      "pt": "A gente termina, a gente escolhe, a gente espera o elevador,",
+      "times": [
+        [13.46, 13.54],
+        [13.66, 14.22],
+        [14.3, 14.4],
+        [14.46, 15.04],
+        [15.2, 15.34],
+        [15.4, 15.92],
+        [15.98, 16.84]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "il est en panne, on monte avec le cœur !",
+      "pt": "ele está quebrado, a gente sobe com o coração!",
+      "times": [
+        [17.12, 17.26],
+        [17.32, 17.74],
+        [17.78, 18.04],
+        [18.16, 18.82],
+        [19.26, 19.36],
+        [19.44, 19.66],
+        [19.76, 20.22],
+        [20.28, 20.42],
+        [20.5, 20.9]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Tous les cartons, toutes les clés,",
+      "pt": "Todas as caixas, todas as chaves,",
+      "times": [
+        [22.22, 22.74],
+        [22.86, 23.18],
+        [23.28, 23.84],
+        [23.94, 24.58],
+        [24.96, 25.12],
+        [25.18, 25.54]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "toute la vie dans l'escalier !",
+      "pt": "a vida toda na escada!",
+      "times": [
+        [25.66, 26.26],
+        [26.32, 26.48],
+        [26.7, 26.9],
+        [26.96, 27.28],
+        [27.34, 28.6]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Tout le quartier vient nous aider,",
+      "pt": "O bairro todo vem nos ajudar,",
+      "times": [
+        [29.1, 29.46],
+        [29.7, 29.92],
+        [30.12, 30.7],
+        [30.78, 31.32],
+        [31.46, 31.84],
+        [31.9, 32.26]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "tous les jours vont recommencer !",
+      "pt": "todos os dias vão recomeçar!",
+      "times": [
+        [32.52, 33.04],
+        [33.12, 33.48],
+        [33.58, 33.94],
+        [34.02, 34.38],
+        [34.46, 36.06]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Nouveau quartier, nouveau voisin,",
+      "pt": "Bairro novo, vizinho novo,",
+      "times": [
+        [42.38, 42.7],
+        [42.78, 43.18],
+        [43.26, 43.72],
+        [43.72, 44.11]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "il descend avec un café, il est bien.",
+      "pt": "ele desce com um café, ele é legal.",
+      "times": [
+        [44.11, 44.24],
+        [44.24, 44.7],
+        [44.84, 45.14],
+        [45.2, 45.3],
+        [45.36, 45.76],
+        [45.92, 46.02],
+        [46.06, 46.16],
+        [46.22, 46.42]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Nous choisissons où mettre le lit,",
+      "pt": "Nós escolhemos onde colocar a cama,",
+      "times": [
+        [49.2, 49.34],
+        [49.4, 50.26],
+        [50.6, 50.64],
+        [50.72, 51.1],
+        [51.18, 51.32],
+        [51.38, 51.56]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "vous finissez la peinture et la nuit.",
+      "pt": "vocês terminam a pintura e a noite.",
+      "times": [
+        [52.64, 52.78],
+        [52.84, 53.64],
+        [53.74, 53.86],
+        [53.94, 54.4],
+        [54.44, 54.54],
+        [54.6, 54.72],
+        [54.78, 55.12]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Tous les cartons, toutes les clés,",
+      "pt": "Todas as caixas, todas as chaves,",
+      "times": [
+        [56.52, 57.06],
+        [57.16, 57.44],
+        [57.56, 58.12],
+        [58.24, 58.86],
+        [59.28, 59.4],
+        [59.48, 59.86]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "toute la vie dans l'escalier !",
+      "pt": "a vida toda na escada!",
+      "times": [
+        [59.96, 60.52],
+        [60.6, 60.74],
+        [61, 61.16],
+        [61.24, 61.56],
+        [61.62, 62.88]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Tout le quartier vient nous aider,",
+      "pt": "O bairro todo vem nos ajudar,",
+      "times": [
+        [63.38, 63.9],
+        [64.02, 64.26],
+        [64.42, 65],
+        [65.06, 65.48],
+        [65.74, 66.14],
+        [66.2, 66.56]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "tous les jours vont recommencer !",
+      "pt": "todos os dias vão recomeçar!",
+      "times": [
+        [66.82, 67.34],
+        [67.44, 67.78],
+        [67.88, 68.22],
+        [68.3, 68.66],
+        [68.74, 70.3]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Au revoir, petit salon,",
+      "pt": "Tchau, salinha,",
+      "times": [
+        [76.92, 77.04],
+        [77.1, 77.88],
+        [78.38, 78.74],
+        [78.82, 79.4]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "j'ai perdu un livre et trouvé une chanson.",
+      "pt": "perdi um livro e encontrei uma canção.",
+      "times": [
+        [80.22, 80.44],
+        [80.52, 81.1],
+        [81.26, 81.5],
+        [81.6, 82],
+        [82, 82.16],
+        [82.16, 82.64],
+        [82.72, 82.82],
+        [82.86, 83.46]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "On ne vend pas les souvenirs,",
+      "pt": "A gente não vende as lembranças,",
+      "times": [
+        [83.56, 83.64],
+        [83.72, 83.88],
+        [83.94, 84.1],
+        [84.18, 84.54],
+        [85.24, 85.36],
+        [85.44, 86.62]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "on les met dans les poches pour partir.",
+      "pt": "a gente coloca nos bolsos para partir.",
+      "times": [
+        [87.18, 87.3],
+        [87.36, 87.48],
+        [87.56, 87.94],
+        [88.04, 88.18],
+        [88.24, 88.38],
+        [88.44, 89.04],
+        [89.12, 89.44],
+        [89.52, 90.34]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Tous les cartons, toutes les clés,",
+      "pt": "Todas as caixas, todas as chaves,",
+      "times": [
+        [90.8, 91.28],
+        [91.46, 91.72],
+        [91.84, 92.4],
+        [92.52, 93.48],
+        [93.56, 93.7],
+        [93.76, 93.98]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "toute la vie dans l'escalier !",
+      "pt": "a vida toda na escada!",
+      "times": [
+        [94.24, 94.8],
+        [94.88, 95.06],
+        [95.28, 95.44],
+        [95.54, 95.84],
+        [95.92, 97.2]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Tout le quartier vient nous aider,",
+      "pt": "O bairro todo vem nos ajudar,",
+      "times": [
+        [97.66, 98.22],
+        [98.3, 98.58],
+        [98.7, 99.26],
+        [99.34, 99.94],
+        [100.02, 100.4],
+        [100.5, 100.84]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "tous les jours vont recommencer !",
+      "pt": "todos os dias vão recomeçar!",
+      "times": [
+        [101.1, 101.64],
+        [101.74, 102.06],
+        [102.16, 102.5],
+        [102.6, 102.94],
+        [103.04, 104.56]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "canapé",
+      "options": ["piano", "canapé", "tapis"],
+      "why": "Le canapé é o sofá."
+    },
+    {
+      "lineId": "c1",
+      "answer": "clés",
+      "options": ["clés", "portes", "chaises"],
+      "why": "Clés é feminino, por isso toutes les clés."
+    },
+    {
+      "lineId": "c2",
+      "answer": "l'escalier",
+      "options": ["l'ascenseur", "l'appartement", "l'escalier"],
+      "why": "L'escalier é a escada."
+    },
+    {
+      "lineId": "b3",
+      "answer": "souvenirs",
+      "options": ["cartons", "souvenirs", "livres"],
+      "why": "Les souvenirs são as lembranças."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

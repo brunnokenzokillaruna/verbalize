@@ -1,0 +1,414 @@
+{
+  "id": "fr-mot-de-passe-oublie",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-205",
+  "title": "Mot de passe oublié",
+  "titlePt": "Senha esquecida",
+  "goal": "Você vai reconhecer advérbios em -ment e a diferença entre savoir e connaître com um celular travado.",
+  "audioSrc": "/audio/songs/fr-tema-45.mp3",
+  "duration": 157.17,
+  "image": {
+    "src": "/images/lessons/musica-tema-45.webp",
+    "alt": "Lucas puxa os cabelos diante de um celular travado com um cadeado"
+  },
+  "keywords": [
+    {
+      "word": "le mot de passe",
+      "pt": "a senha"
+    },
+    {
+      "word": "l'écran",
+      "pt": "a tela"
+    },
+    {
+      "word": "une appli",
+      "pt": "um aplicativo"
+    },
+    {
+      "word": "télécharger",
+      "pt": "baixar"
+    },
+    {
+      "word": "malheureusement",
+      "pt": "infelizmente"
+    }
+  ],
+  "question": {
+    "text": "Qual é o problema dele?",
+    "options": ["Perdeu o celular", "Esqueceu a senha", "Está sem internet"],
+    "answer": "Esqueceu a senha",
+    "why": "“Mot de passe oublié”: senha esquecida."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Mon téléphone ne marche plus,",
+      "pt": "Meu telefone não funciona mais,",
+      "times": [
+        [10.18, 10.36],
+        [10.42, 11.28],
+        [11.34, 11.52],
+        [11.76, 12.2],
+        [12.4, 12.82]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "l'écran est noir, je suis perdu.",
+      "pt": "a tela está preta, estou perdido.",
+      "times": [
+        [13.74, 14.2],
+        [14.24, 14.34],
+        [14.42, 14.78],
+        [14.9, 15.12],
+        [15.26, 15.46],
+        [15.56, 16.28]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Normalement, il s'allume lentement,",
+      "pt": "Normalmente, ele liga devagar,",
+      "times": [
+        [17.32, 18.34],
+        [18.46, 18.56],
+        [18.62, 19.06],
+        [19.1, 19.96]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "maintenant, il s'éteint complètement !",
+      "pt": "agora, ele desliga completamente!",
+      "times": [
+        [20.86, 21.5],
+        [21.6, 21.88],
+        [21.96, 22.74],
+        [23.14, 24.62]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Mot de passe oublié, mot de passe oublié !",
+      "pt": "Senha esquecida, senha esquecida!",
+      "times": [
+        [25.1, 25.54],
+        [25.56, 25.74],
+        [25.96, 26.22],
+        [26.26, 26.92],
+        [28.64, 29.02],
+        [29.12, 29.3],
+        [29.52, 29.78],
+        [29.82, 30.58]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "Je le sais, je le sais, je l'ai changé !",
+      "pt": "Eu sei, eu sei, eu a troquei!",
+      "times": [
+        [31.5, 31.68],
+        [31.76, 31.86],
+        [31.96, 32.3],
+        [32.4, 32.58],
+        [32.64, 32.76],
+        [32.86, 33.2],
+        [33.3, 33.52],
+        [33.74, 34.04],
+        [34.14, 34.86]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Ne touche pas, ne clique pas,",
+      "pt": "Não toque, não clique,",
+      "times": [
+        [35.1, 35.2],
+        [35.3, 35.5],
+        [35.54, 35.86],
+        [35.98, 36.08],
+        [36.16, 36.4],
+        [36.44, 36.74]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "ne t'inquiète pas, on y arrivera !",
+      "pt": "não se preocupe, a gente vai conseguir!",
+      "times": [
+        [36.88, 37.08],
+        [37.3, 38.1],
+        [38.2, 38.44],
+        [38.68, 38.76],
+        [38.8, 38.86],
+        [38.92, 39.32]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Tu connais cette appli ? Je la connais bien.",
+      "pt": "Você conhece este aplicativo? Conheço bem.",
+      "times": [
+        [52.86, 52.94],
+        [53.1, 53.44],
+        [53.52, 54.02],
+        [54.06, 54.64],
+        [55.1, 55.44],
+        [55.54, 55.66],
+        [55.76, 56.12],
+        [56.18, 56.42]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "Tu sais l'installer ? Non, je n'y comprends rien.",
+      "pt": "Você sabe instalar? Não, não entendo nada disso.",
+      "times": [
+        [56.46, 56.56],
+        [56.62, 56.98],
+        [57.06, 58.16],
+        [58.26, 58.42],
+        [58.64, 58.98],
+        [59.08, 59.22],
+        [59.32, 59.74],
+        [59.78, 59.94]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Télécharge doucement, attends calmement,",
+      "pt": "Baixe devagar, espere com calma,",
+      "times": [
+        [60, 60.62],
+        [60.68, 61.82],
+        [62.02, 62.56],
+        [62.64, 63.42]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "ne l'éteins surtout pas maintenant !",
+      "pt": "principalmente não o desligue agora!",
+      "times": [
+        [63.56, 63.7],
+        [63.76, 64.28],
+        [64.42, 65.2],
+        [65.34, 65.68],
+        [65.78, 67.08]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Mot de passe oublié, mot de passe oublié !",
+      "pt": "Senha esquecida, senha esquecida!",
+      "times": [
+        [67.76, 68.1],
+        [68.2, 68.42],
+        [68.62, 68.88],
+        [68.92, 69.64],
+        [71.32, 71.68],
+        [71.78, 71.96],
+        [72.18, 72.42],
+        [72.48, 73.2]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "Je le sais, je le sais, je l'ai changé !",
+      "pt": "Eu sei, eu sei, eu a troquei!",
+      "times": [
+        [74.18, 74.22],
+        [74.42, 74.54],
+        [74.62, 74.96],
+        [75.08, 75.26],
+        [75.3, 75.44],
+        [75.52, 75.9],
+        [75.98, 76.02],
+        [76.42, 76.7],
+        [76.82, 77.52]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Ne touche pas, ne clique pas,",
+      "pt": "Não toque, não clique,",
+      "times": [
+        [77.76, 77.86],
+        [77.96, 78.16],
+        [78.22, 78.54],
+        [78.66, 78.78],
+        [78.84, 79.04],
+        [79.1, 79.42]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "ne t'inquiète pas, on y arrivera !",
+      "pt": "não se preocupe, a gente vai conseguir!",
+      "times": [
+        [79.56, 79.74],
+        [79.96, 80.8],
+        [80.88, 81.12],
+        [81.36, 81.44],
+        [81.48, 81.54],
+        [81.58, 81.66]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Heureusement, malheureusement,",
+      "pt": "Felizmente, infelizmente,",
+      "times": [
+        [96.24, 97.42],
+        [97.56, 98.96]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "rapidement, évidemment !",
+      "pt": "rapidamente, evidentemente!",
+      "times": [
+        [99.8, 101.04],
+        [101.2, 102.8]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Je connais la chanson, je sais la chanter,",
+      "pt": "Eu conheço a canção, eu sei cantá-la,",
+      "times": [
+        [103.1, 103.24],
+        [103.32, 103.72],
+        [103.8, 103.9],
+        [103.94, 104.58],
+        [104.9, 105.2],
+        [105.3, 105.5],
+        [105.54, 105.68],
+        [105.72, 106.36]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "mais mon mot de passe, je l'ai oublié !",
+      "pt": "mas a minha senha, eu esqueci!",
+      "times": [
+        [106.44, 106.6],
+        [106.68, 107.04],
+        [107.14, 107.48],
+        [107.56, 107.68],
+        [107.78, 108.22],
+        [108.42, 108.48],
+        [108.86, 109.2],
+        [109.4, 110.42]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Mot de passe oublié, mot de passe oublié !",
+      "pt": "Senha esquecida, senha esquecida!",
+      "times": [
+        [113.94, 114.32],
+        [114.46, 114.64],
+        [114.86, 115.12],
+        [115.16, 115.96],
+        [117.54, 117.88],
+        [118, 118.18],
+        [118.42, 118.66],
+        [118.7, 119.3]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "Je le sais, je le sais, je l'ai changé !",
+      "pt": "Eu sei, eu sei, eu a troquei!",
+      "times": [
+        [120.42, 120.46],
+        [120.64, 120.78],
+        [120.88, 121.2],
+        [121.32, 121.36],
+        [121.52, 121.72],
+        [121.76, 122.12],
+        [122.22, 122.26],
+        [122.66, 122.94],
+        [123.06, 123.74]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Ne touche pas, ne clique pas,",
+      "pt": "Não toque, não clique,",
+      "times": [
+        [124, 124.1],
+        [124.2, 124.4],
+        [124.46, 124.8],
+        [124.9, 125],
+        [125.06, 125.26],
+        [125.32, 125.64]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "ne t'inquiète pas, on y arrivera !",
+      "pt": "não se preocupe, a gente vai conseguir!",
+      "times": [
+        [125.78, 125.98],
+        [126.2, 127.02],
+        [127.1, 127.3],
+        [127.56, 127.7],
+        [127.72, 127.78],
+        [127.82, 128]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "noir",
+      "options": ["noir", "bleu", "blanc"],
+      "why": "L'écran est noir: a tela está preta."
+    },
+    {
+      "lineId": "v3",
+      "answer": "lentement",
+      "options": ["doucement", "rapidement", "lentement"],
+      "why": "Lentement é devagar."
+    },
+    {
+      "lineId": "v5",
+      "answer": "appli",
+      "options": ["photo", "appli", "vidéo"],
+      "why": "Une appli é um aplicativo. Com ele, usamos connaître."
+    },
+    {
+      "lineId": "b3",
+      "answer": "chanter",
+      "options": ["chanter", "changer", "chercher"],
+      "why": "Je sais la chanter: eu sei cantá-la. Savoir vai com uma ação."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}
