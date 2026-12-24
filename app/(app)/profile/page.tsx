@@ -1,11 +1,10 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { useRouter } from 'next/navigation';
 import { AlertCircle, Check, Loader2 } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
 import { updateUser } from '@/services/firestore';
-import { logOut } from '@/services/auth';
+import { useSignOut } from '@/hooks/useSignOut';
 import { ImageCacheManager } from '@/components/admin/ImageCacheManager';
 import { LanguageSwitcherSheet } from '@/components/dashboard/LanguageSwitcherSheet';
 import type { SupportedLanguage, UserDocument } from '@/types';
@@ -31,7 +30,7 @@ const AUTOSAVE_DELAY_MS = 700;
 const STANDARD_PROFESSIONS = PROFESSIONS.slice(0, -1);
 
 export default function ProfilePage() {
-  const router = useRouter();
+  const { signOut } = useSignOut();
   const { user, profile, setProfile, reset } = useAuthStore();
 
   const [activeTab, setActiveTab] = useState<ProfileTab>('overview');
@@ -159,11 +158,6 @@ export default function ProfilePage() {
     }
   }
 
-  async function handleLogout() {
-    await logOut();
-    reset();
-    router.replace('/');
-  }
 
   const language = profile.currentTargetLanguage as SupportedLanguage;
 
@@ -226,7 +220,7 @@ export default function ProfilePage() {
             <div className="flex flex-col gap-7">
               <ProfileAccountSection
                 email={profile.email}
-                onLogout={handleLogout}
+                onLogout={signOut}
                 onDelete={() => setShowDeleteSheet(true)}
               />
               {profile.email === ADMIN_EMAIL && (
