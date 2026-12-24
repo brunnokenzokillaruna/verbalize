@@ -68,7 +68,7 @@ export function VocabularyReviewPage({
   }
 
   return (
-    <section className="vb-review" aria-labelledby="review-heading">
+    <section className="vb-left" aria-labelledby="review-heading">
       <div className="vb-scene">
         <TucaScene scene={SCENES.biblioteca} {...tuca} />
       </div>

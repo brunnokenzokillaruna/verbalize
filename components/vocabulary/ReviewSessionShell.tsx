@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { X } from 'lucide-react';
-import { ReviewDesk } from './ReviewDesk';
+import { ReviewDesk } from '@/components/ui/ReviewDesk';
 import type { ReviewTheme } from './reviewThemes';
 
 interface ReviewSessionShellProps {

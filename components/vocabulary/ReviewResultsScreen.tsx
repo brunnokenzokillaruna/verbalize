@@ -4,7 +4,7 @@ import { useRef, useEffect } from 'react';
 import { Check, Loader2, X } from 'lucide-react';
 import { Tuca } from '@/components/mascot/Tuca';
 import { useReviewSoundFeedback } from '@/hooks/useReviewSoundFeedback';
-import { ReviewDesk } from './ReviewDesk';
+import { ReviewDesk } from '@/components/ui/ReviewDesk';
 import type { ReviewTheme } from './reviewThemes';
 import type { UserVocabularyDocument } from '@/types';
 import type { ReviewResult } from './reviewTypes';

@@ -17,7 +17,7 @@ type ReviewDeskProps = {
 };
 
 /**
- * Full screen of a vocabulary review: one page of the passport on the painted table.
+ * Full screen of a review or drill: one page of the passport on the painted table.
  * On phones the paper fills the screen.
  */
 export const ReviewDesk = forwardRef<HTMLDivElement, ReviewDeskProps>(function ReviewDesk(
@@ -76,6 +76,7 @@ ${paintedThemeCss('.rv-desk')}
 @media (hover: hover) and (pointer: fine) { .rv-close:hover { background: color-mix(in srgb, var(--color-creme-50) 16%, transparent); } }
 .rv-track { flex: 1; height: 10px; overflow: hidden; border-radius: 9999px; background: color-mix(in srgb, var(--color-tinta-950) 38%, transparent); }
 .rv-track span { display: block; height: 100%; border-radius: 9999px; background: var(--color-ocre-400); transform-origin: left; transition: transform 420ms cubic-bezier(0.23, 1, 0.32, 1); }
+.rv-track .is-urgent { background: color-mix(in srgb, var(--paint-red) 62%, var(--color-creme-50)); }
 .rv-count { min-width: 44px; padding-right: 6px; text-align: right; font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .rv-strap-title { flex: 1; text-align: center; font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 19px; font-weight: 700; }
 .rv-footer { flex-shrink: 0; border-top: 1.5px solid var(--color-border); }

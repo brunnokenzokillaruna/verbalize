@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { TucaScene } from '@/components/dashboard/TucaScene';
 import { useTucaTips, type TucaLine } from '@/components/dashboard/useTucaTips';
-import { VocabularyBook } from '@/components/vocabulary/VocabularyBook';
+import { PassportBook } from '@/components/ui/PassportBook';
 import { SCENES } from '@/lib/passportScenes';
 import { useAuthStore } from '@/store/authStore';
 
@@ -15,8 +15,8 @@ export function VocabularyEmptyState() {
   const language = useAuthStore((st) => st.profile?.currentTargetLanguage) ?? 'fr';
   const tuca = useTucaTips(TIPS);
   return (
-    <VocabularyBook language={language}>
-      <section className="vb-review">
+    <PassportBook title="Vocabulário" language={language}>
+      <section className="vb-left">
         <div className="vb-scene">
           <TucaScene scene={SCENES.biblioteca} {...tuca} />
         </div>
@@ -28,6 +28,6 @@ export function VocabularyEmptyState() {
           </Link>
         </div>
       </section>
-    </VocabularyBook>
+    </PassportBook>
   );
 }

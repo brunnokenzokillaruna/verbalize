@@ -15,6 +15,6 @@ export const TENSE_GROUPS: { key: string; label: string; tenses: string[] }[] = 
 ];
 
 export const LANG_META: Record<SupportedLanguage, { label: string; flag: string; placeholder: string }> = {
-  fr: { label: 'Francês', flag: '🇫🇷', placeholder: 'ex: être, avoir, aller…' },
-  en: { label: 'Inglês',  flag: '🇺🇸', placeholder: 'ex: to be, to have, to go…' },
+  fr: { label: 'Francês', flag: '🇫🇷', placeholder: 'Qualquer verbo: être, aller…' },
+  en: { label: 'Inglês',  flag: '🇺🇸', placeholder: 'Qualquer verbo: to be, to go…' },
 };
