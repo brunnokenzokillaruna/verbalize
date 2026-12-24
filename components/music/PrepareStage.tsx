@@ -6,11 +6,12 @@ import { Volume2 } from 'lucide-react';
 import { FOCUS_RING, NextBar, StageTitle } from '@/components/lesson/scripted/ui';
 import { getSceneVoice } from '@/components/lesson/scripted/voices';
 import { useAudio } from '@/hooks/useAudio';
+import { SONG_READER } from '@/lib/songs';
 import type { MusicStageProps } from './types';
 import { MUSIC_INK } from './theme';
 
 export function PrepareStage({ song, onNext }: MusicStageProps) {
-  const { speak, stop, isLoading } = useAudio(getSceneVoice(song.language, undefined));
+  const { speak, stop, isLoading } = useAudio(getSceneVoice(song.language, SONG_READER));
   const [current, setCurrent] = useState<string | null>(null);
   return (
     <div className={STAGE}>
