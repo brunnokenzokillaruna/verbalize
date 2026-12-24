@@ -1,0 +1,293 @@
+{
+  "lessonId": "fr-a1-v5-003",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "O que dizem as placas?",
+  "goal": "Reconhecer 5 placas do aeroporto e perguntar onde fica um lugar.",
+  "startLabel": "Entrar no aeroporto",
+  "newItems": [
+    {
+      "word": "les arrivées",
+      "pt": "o desembarque",
+      "kind": "word",
+      "image": "/images/lessons/obj-arrivees.webp"
+    },
+    {
+      "word": "les départs",
+      "pt": "o embarque",
+      "kind": "word",
+      "image": "/images/lessons/obj-departs.webp"
+    },
+    {
+      "word": "les bagages",
+      "pt": "as malas",
+      "kind": "word",
+      "image": "/images/lessons/obj-bagages.webp"
+    },
+    {
+      "word": "la sortie",
+      "pt": "a saída",
+      "kind": "word",
+      "image": "/images/lessons/obj-sortie.webp"
+    },
+    {
+      "word": "la porte",
+      "pt": "o portão",
+      "kind": "word",
+      "image": "/images/lessons/obj-porte.webp"
+    },
+    {
+      "word": "où est… ?",
+      "pt": "onde fica…?",
+      "kind": "expression"
+    },
+    {
+      "word": "s'il vous plaît",
+      "pt": "por favor",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/aeroporto-placas.webp",
+    "alt": "Saguão de aeroporto com placas de desembarque, embarque, bagagens, saída e portão.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "les arrivées",
+        "pt": "o desembarque",
+        "sentence": "Où sont les arrivées ?",
+        "sentencePt": "Onde fica o desembarque?",
+        "note": "Vem de arriver, chegar. É onde você espera quem está chegando.",
+        "image": "/images/lessons/obj-arrivees.webp",
+        "x": 24,
+        "y": 33,
+        "width": 37,
+        "height": 33,
+        "inBackground": true
+      },
+      {
+        "word": "les départs",
+        "pt": "o embarque",
+        "sentence": "Pardon, où sont les départs ?",
+        "sentencePt": "Com licença, onde fica o embarque?",
+        "note": "São as partidas. O ts no fim é mudo.",
+        "image": "/images/lessons/obj-departs.webp",
+        "x": 77.3,
+        "y": 33,
+        "width": 35.5,
+        "height": 33,
+        "inBackground": true
+      },
+      {
+        "word": "les bagages",
+        "pt": "as malas",
+        "sentence": "Où sont les bagages ?",
+        "sentencePt": "Onde estão as malas?",
+        "note": "É masculino em francês, e quase sempre vem no plural.",
+        "image": "/images/lessons/obj-bagages.webp",
+        "x": 21,
+        "y": 93,
+        "width": 42,
+        "height": 38.5,
+        "inBackground": true
+      },
+      {
+        "word": "la sortie",
+        "pt": "a saída",
+        "sentence": "Où est la sortie ?",
+        "sentencePt": "Onde fica a saída?",
+        "note": "Não tem nada a ver com sorte! Também está no metrô e nas lojas.",
+        "image": "/images/lessons/obj-sortie.webp",
+        "x": 55.8,
+        "y": 84.3,
+        "width": 22.5,
+        "height": 30,
+        "inBackground": true
+      },
+      {
+        "word": "la porte",
+        "pt": "o portão",
+        "sentence": "Où est la porte, s'il vous plaît ?",
+        "sentencePt": "Onde fica o portão, por favor?",
+        "note": "No aeroporto é o portão de embarque. Em casa, é a porta.",
+        "image": "/images/lessons/obj-porte.webp",
+        "x": 85.8,
+        "y": 84.3,
+        "width": 17,
+        "height": 30,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "há uma placa de arrivées",
+      "há uma placa de départs",
+      "les bagages estão na esteira",
+      "há uma sortie",
+      "há uma porte"
+    ],
+    "notInScene": [
+      "le taxi",
+      "le café",
+      "le métro"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Descubra as placas"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a imagem e a palavra",
+      "articles": {
+        "title": "Agora sem a imagem: le, la ou les?",
+        "options": [
+          "le",
+          "la",
+          "les"
+        ],
+        "items": [
+          {
+            "id": "a1",
+            "noun": "sortie",
+            "answer": "la"
+          },
+          {
+            "id": "a2",
+            "noun": "bagages",
+            "answer": "les"
+          },
+          {
+            "id": "a3",
+            "noun": "porte",
+            "answer": "la"
+          },
+          {
+            "id": "a4",
+            "noun": "départs",
+            "answer": "les"
+          },
+          {
+            "id": "a5",
+            "noun": "arrivées",
+            "answer": "les"
+          }
+        ]
+      }
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Fazer perguntas",
+      "title": "Ouça e toque no lugar",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Où est la sortie ?",
+          "pt": "Onde fica a saída?",
+          "question": "O que Camille está procurando?",
+          "answer": "la sortie"
+        },
+        {
+          "id": "e2",
+          "audio": "Voilà les bagages !",
+          "pt": "Aqui estão as malas!",
+          "question": "O que ela encontrou?",
+          "answer": "les bagages"
+        },
+        {
+          "id": "e3",
+          "audio": "Pardon, où sont les départs ?",
+          "pt": "Com licença, onde fica o embarque?",
+          "question": "Para onde ela quer ir?",
+          "answer": "les départs"
+        },
+        {
+          "id": "e4",
+          "audio": "Où est la porte, s'il vous plaît ?",
+          "pt": "Onde fica o portão, por favor?",
+          "question": "O que ela procura agora?",
+          "answer": "la porte"
+        },
+        {
+          "id": "e5",
+          "audio": "Lucas arrive ! Où sont les arrivées ?",
+          "pt": "Lucas está chegando! Onde fica o desembarque?",
+          "question": "Onde ela vai esperar o Lucas?",
+          "answer": "les arrivées"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Perguntar",
+      "cta": "Concluir a lição",
+      "title": "Encontre o caminho",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Où est ___ sortie ?",
+          "pt": "Onde fica a saída?",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "answer": "la",
+          "hint": "É uma só, e é feminina, como em português: a saída."
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Où ___ les bagages ?",
+          "pt": "Onde estão as malas?",
+          "options": [
+            "est",
+            "sont"
+          ],
+          "answer": "sont",
+          "hint": "São várias malas. Com les, a pergunta é où sont."
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Où est",
+            "la porte,",
+            "s'il vous plaît ?"
+          ],
+          "pt": "Onde fica o portão, por favor?",
+          "answer": "Où est la porte, s'il vous plaît ?",
+          "hint": "Comece com a pergunta, “onde fica”, e deixe o “por favor” para o fim."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Você quer sair do aeroporto. Cumprimente e pergunte onde fica a saída.",
+          "model": [
+            "Bonjour ! Où est la sortie, s'il vous plaît ?"
+          ],
+          "mustHave": [
+            "um cumprimento",
+            "a pergunta où est la sortie"
+          ],
+          "help": "Bonjour ! Où est…"
+        }
+      ],
+      "done": "Você já se vira num aeroporto francês: lê as placas e pergunta o caminho!"
+    }
+  ]
+}

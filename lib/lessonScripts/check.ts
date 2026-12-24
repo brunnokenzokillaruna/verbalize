@@ -69,7 +69,11 @@ export function findScriptProblems(script: LessonScript): string[] {
       case 'act':
         if (!cast.has(stage.speaker))
           problems.push(`atuar: personagem desconhecido ${stage.speaker}`);
-        stage.turns.forEach((turn) => claim(turn.id));
+        for (const turn of stage.turns) {
+          claim(turn.id);
+          if (turn.speaker && !cast.has(turn.speaker))
+            problems.push(`${turn.id}: personagem desconhecido ${turn.speaker}`);
+        }
         break;
       case 'explore':
         if (objects.size === 0) problems.push('explorar: a cena não tem objetos');

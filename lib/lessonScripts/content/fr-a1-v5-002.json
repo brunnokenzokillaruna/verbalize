@@ -1,0 +1,312 @@
+{
+  "lessonId": "fr-a1-v5-002",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Quem está chegando?",
+  "goal": "Dizer quem faz a ação: je, tu, il, elle, on, nous, vous, ils, elles.",
+  "startLabel": "Começar a investigar",
+  "newItems": [
+    {
+      "word": "on",
+      "pt": "a gente",
+      "kind": "word"
+    },
+    {
+      "word": "nous",
+      "pt": "nós",
+      "kind": "word"
+    },
+    {
+      "word": "vous",
+      "pt": "vocês, o senhor, a senhora",
+      "kind": "word"
+    },
+    {
+      "word": "j'arrive !",
+      "pt": "já estou chegando!",
+      "kind": "expression"
+    },
+    {
+      "word": "il arrive",
+      "pt": "ele está chegando",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Que palavra troca de lugar com o nome?",
+      "subtitle": "Todo mundo está chegando ao aeroporto. Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Lucas ?",
+          "mark": "Il",
+          "after": "arrive.",
+          "pt": "Lucas? Ele está chegando.",
+          "tone": "blue",
+          "base": "Lucas"
+        },
+        {
+          "before": "Camille ?",
+          "mark": "Elle",
+          "after": "arrive.",
+          "pt": "Camille? Ela está chegando.",
+          "tone": "pink",
+          "base": "Camille"
+        },
+        {
+          "before": "Lucas et Marc ?",
+          "mark": "Ils",
+          "after": "arrivent.",
+          "pt": "Lucas e Marc? Eles estão chegando.",
+          "tone": "yellow",
+          "base": "Lucas et Marc"
+        },
+        {
+          "before": "Camille et Julie ?",
+          "mark": "Elles",
+          "after": "arrivent.",
+          "pt": "Camille e Julie? Elas estão chegando.",
+          "tone": "grey",
+          "base": "Camille et Julie"
+        }
+      ],
+      "clue": "Conte as pessoas e veja quem é homem e quem é mulher. A palavra colorida muda com isso."
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Ninguém contou a regra ainda. Siga o padrão que você viu.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Marc ? ___ arrive.",
+          "pt": "Marc? Ele está chegando.",
+          "options": [
+            "Il",
+            "Elle",
+            "Ils"
+          ],
+          "answer": "Il",
+          "hint": "É um homem só. Olhe o que aconteceu com Lucas.",
+          "base": "Marc",
+          "right": "Isso! Um homem: il."
+        },
+        {
+          "id": "d2",
+          "sentence": "Julie ? ___ arrive.",
+          "pt": "Julie? Ela está chegando.",
+          "options": [
+            "Il",
+            "Elle",
+            "Elles"
+          ],
+          "answer": "Elle",
+          "hint": "É uma mulher só. Olhe o que aconteceu com Camille.",
+          "base": "Julie",
+          "right": "Isso! Uma mulher: elle."
+        },
+        {
+          "id": "d3",
+          "sentence": "Julie et Sophie ? ___ arrivent.",
+          "pt": "Julie e Sophie? Elas estão chegando.",
+          "options": [
+            "Elle",
+            "Ils",
+            "Elles"
+          ],
+          "answer": "Elles",
+          "hint": "São duas mulheres. Olhe o que aconteceu com Camille et Julie.",
+          "base": "Julie et Sophie",
+          "right": "Isso! Várias mulheres: elles. Antes de vogal, o s soa como z e gruda no verbo."
+        },
+        {
+          "id": "d4",
+          "sentence": "Camille et Lucas ? ___ arrivent.",
+          "pt": "Camille e Lucas? Eles estão chegando.",
+          "options": [
+            "Ils",
+            "Elles",
+            "Il"
+          ],
+          "answer": "Ils",
+          "hint": "Aqui tem uma mulher e um homem. Pense em como fazemos em português.",
+          "base": "Camille et Lucas",
+          "right": "Isso! Com pelo menos um homem no grupo, é ils, como o nosso “eles”."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Quem é quem em francês",
+      "subtitle": "São só nove palavrinhas. Toque em cada linha para ouvir com o verbo chegar.",
+      "rows": [
+        {
+          "from": "je",
+          "to": "eu",
+          "example": "J'arrive !",
+          "pt": "Já estou chegando!",
+          "tone": "blue"
+        },
+        {
+          "from": "tu",
+          "to": "você",
+          "example": "Tu arrives ?",
+          "pt": "Você está chegando?",
+          "tone": "blue"
+        },
+        {
+          "from": "il, elle",
+          "to": "ele, ela",
+          "example": "Elle arrive.",
+          "pt": "Ela está chegando.",
+          "tone": "pink"
+        },
+        {
+          "from": "on",
+          "to": "a gente",
+          "example": "On arrive !",
+          "pt": "A gente está chegando!",
+          "tone": "pink"
+        },
+        {
+          "from": "nous",
+          "to": "nós",
+          "example": "Nous arrivons.",
+          "pt": "Nós estamos chegando.",
+          "tone": "yellow"
+        },
+        {
+          "from": "vous",
+          "to": "vocês",
+          "example": "Vous arrivez ?",
+          "pt": "Vocês estão chegando?",
+          "tone": "yellow"
+        },
+        {
+          "from": "ils, elles",
+          "to": "eles, elas",
+          "example": "Ils arrivent.",
+          "pt": "Eles estão chegando.",
+          "tone": "grey"
+        }
+      ],
+      "note": "Tu é para amigos e família. Com quem você não conhece, use vous, mesmo para uma pessoa só: “o senhor”, “a senhora”.",
+      "tip": "Antes de vogal, je vira j': j'arrive. O final do verbo também muda, mas isso fica para as próximas lições."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Uma das frases segue o português. Fuja dela.",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “já estou chegando!”.",
+          "options": [
+            "Arrive !",
+            "J'arrive !"
+          ],
+          "answer": 1,
+          "right": "Escapou! Em francês, quem faz a ação aparece sempre. Não dá para esconder o “eu”.",
+          "hint": "Em português podemos dizer só “chego”. Em francês falta uma palavrinha antes."
+        },
+        {
+          "id": "a2",
+          "question": "Você fala com uma senhora que não conhece.",
+          "options": [
+            "Tu arrives ?",
+            "Vous arrivez ?"
+          ],
+          "answer": 1,
+          "right": "Isso! Com desconhecidos, use vous. Tu soaria íntimo demais.",
+          "hint": "É uma pessoa só, mas você precisa mostrar respeito."
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “a gente está chegando”.",
+          "options": [
+            "On arrive !",
+            "Elle arrive !"
+          ],
+          "answer": 0,
+          "right": "Isso! On é o nosso “a gente”, e aparece o tempo todo na conversa.",
+          "hint": "“A gente” parece feminino em português, mas aqui não é ela."
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Use o verbo que você ouviu na lição inteira.",
+      "words": [
+        "j'arrive",
+        "il arrive",
+        "elle arrive",
+        "on arrive",
+        "ils arrivent"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Camille te liga: “Onde você está?”. Diga que você já está chegando.",
+          "models": [
+            "J'arrive !"
+          ],
+          "mustHave": [
+            "j'arrive"
+          ],
+          "help": "J'…"
+        },
+        {
+          "id": "c2",
+          "task": "Agora ela pergunta do Lucas. Diga que ele está chegando.",
+          "models": [
+            "Il arrive !",
+            "Lucas arrive !"
+          ],
+          "mustHave": [
+            "il arrive, ou Lucas arrive"
+          ],
+          "help": "Il…"
+        },
+        {
+          "id": "c3",
+          "task": "Você e o Lucas estão juntos. Diga que a gente está chegando.",
+          "models": [
+            "On arrive !",
+            "Nous arrivons !"
+          ],
+          "mustHave": [
+            "on arrive, ou nous arrivons"
+          ],
+          "help": "On…"
+        }
+      ],
+      "done": "Perfeito! Agora você sabe dizer quem faz a ação em qualquer frase."
+    }
+  ]
+}

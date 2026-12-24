@@ -1,4 +1,9 @@
+import chegada from './content/fr-a1-v5-001.json';
+import pronomes from './content/fr-a1-v5-002.json';
+import placas from './content/fr-a1-v5-003.json';
+import etre from './content/fr-a1-v5-004.json';
 import sons from './content/fr-a1-v5-005.json';
+import apresentacao from './content/fr-a1-v5-006.json';
 import bilhete from './content/fr-a1-v5-018.json';
 import cafe from './content/fr-a1-v5-043.json';
 import partitivos from './content/fr-a1-v5-044.json';
@@ -12,7 +17,21 @@ import type { LessonScript } from './schema';
 
 /** Version 1 of each prepared lesson. The database takes over once it holds a newer version. */
 const SEEDS: Record<string, unknown> = Object.fromEntries(
-  [sons, bilhete, cafe, partitivos, pedidos, prendre, cozinha, escola].map((s) => [s.lessonId, s]),
+  [
+    chegada,
+    pronomes,
+    placas,
+    etre,
+    sons,
+    apresentacao,
+    bilhete,
+    cafe,
+    partitivos,
+    pedidos,
+    prendre,
+    cozinha,
+    escola,
+  ].map((s) => [s.lessonId, s]),
 );
 
 export function getSeedLessonScript(lessonId: string): LessonScript | null {
