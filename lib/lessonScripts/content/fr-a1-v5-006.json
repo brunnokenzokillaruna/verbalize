@@ -32,6 +32,12 @@
       "kind": "chunk"
     }
   ],
+  "verbs": [
+    {
+      "infinitive": "s'appeler",
+      "pt": "se chamar"
+    }
+  ],
   "cast": [
     {
       "id": "agente",

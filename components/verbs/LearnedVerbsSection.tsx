@@ -15,7 +15,7 @@ export type LearnedVerb = {
   word: string;
   translation?: string;
   imageUrl?: string;
-  firstSeen: number;
+  learnedAt: number;
 };
 
 type SortMode = 'recent' | 'alpha';
@@ -78,7 +78,7 @@ export function LearnedVerbsSection({
   const sorted = useMemo(
     () =>
       sort === 'recent'
-        ? [...verbs].sort((a, b) => b.firstSeen - a.firstSeen)
+        ? [...verbs].sort((a, b) => b.learnedAt - a.learnedAt)
         : [...verbs].sort((a, b) => a.word.localeCompare(b.word, language)),
     [verbs, sort, language],
   );

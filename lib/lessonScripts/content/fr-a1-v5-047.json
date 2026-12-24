@@ -27,6 +27,12 @@
       "kind": "collocation"
     }
   ],
+  "verbs": [
+    {
+      "infinitive": "prendre",
+      "pt": "pegar, tomar, tirar"
+    }
+  ],
   "cast": [
     {
       "id": "lucas",

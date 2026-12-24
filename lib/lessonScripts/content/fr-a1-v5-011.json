@@ -32,6 +32,12 @@
       "kind": "word"
     }
   ],
+  "verbs": [
+    {
+      "infinitive": "écrire",
+      "pt": "escrever"
+    }
+  ],
   "cast": [
     {
       "id": "camille",

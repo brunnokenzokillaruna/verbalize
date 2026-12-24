@@ -60,7 +60,8 @@ export async function loadLessonScript(lessonId: string): Promise<LoadedLessonSc
     const script = data ? parseLessonScript(data.script) : null;
     const value: LoadedLessonScript =
       data && script
-        ? { script, version: data.version, status: data.status, canReport: true }
+        ? // Copies stored before `verbs` existed do not have it; the bundled lesson does.
+          { script: { ...script, verbs: seed.verbs }, version: data.version, status: data.status, canReport: true }
         : fromSeed;
     cache.set(lessonId, { at: Date.now(), value });
     return value;

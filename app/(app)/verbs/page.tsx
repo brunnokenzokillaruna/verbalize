@@ -16,6 +16,7 @@ import { useVocabWordClasses } from '@/hooks/useVocabWordClasses';
 import { isVerbItem } from '@/lib/vocabWordClass';
 import { pickBatchTranslation } from '@/lib/vocabTranslation';
 import { isMissingImage, isMissingTranslation } from '@/utils/vocabHelpers';
+import { lastLearnedMs } from '@/utils/vocabPageHelpers';
 import { PassportLoader } from '@/components/ui/PassportLoader';
 import { PassportBook, type PassportBookPage } from '@/components/ui/PassportBook';
 import {
@@ -43,7 +44,7 @@ async function fillVerbCards(
 ) {
   const pending = verbs
     .filter((item) => isMissingTranslation(item) || isMissingImage(item))
-    .sort((a, b) => (b.firstSeen?.toMillis?.() ?? 0) - (a.firstSeen?.toMillis?.() ?? 0))
+    .sort((a, b) => lastLearnedMs(b) - lastLearnedMs(a))
     .slice(0, VERB_FILL_PER_VISIT);
 
   for (const item of pending) {
@@ -156,7 +157,7 @@ export default function VerbsPage() {
     word: item.word,
     translation: isMissingTranslation(item) ? undefined : item.translation.trim(),
     imageUrl: item.imageUrl,
-    firstSeen: item.firstSeen?.toMillis?.() ?? 0,
+    learnedAt: lastLearnedMs(item),
   })), [verbItems]);
 
   // Photo of the open verb: the learner's card when it has one, otherwise

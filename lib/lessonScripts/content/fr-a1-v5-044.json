@@ -27,6 +27,16 @@
       "kind": "chunk"
     }
   ],
+  "verbs": [
+    {
+      "infinitive": "manger",
+      "pt": "comer"
+    },
+    {
+      "infinitive": "adorer",
+      "pt": "adorar"
+    }
+  ],
   "cast": [
     {
       "id": "camille",

@@ -32,6 +32,12 @@
       "kind": "collocation"
     }
   ],
+  "verbs": [
+    {
+      "infinitive": "s'inscrire",
+      "pt": "se inscrever"
+    }
+  ],
   "cast": [
     {
       "id": "camille",

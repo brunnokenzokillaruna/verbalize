@@ -516,6 +516,8 @@ export const lessonScriptSchema = z.object({
       }),
     )
     .min(1),
+  /** Verbs the lesson introduces, in the infinitive: saved to the learner's Verbos page. */
+  verbs: z.array(z.object({ infinitive: text, pt: text })).optional(),
   cast: z.array(z.object({ id: text, name: text, image: text })),
   dialogue: z.array(z.object({ id: text, who: text, text, pt: text, sceneBreak: text.optional() })),
   /** The illustrated scene of a VOC lesson. Positions are percentages of the scene box. */

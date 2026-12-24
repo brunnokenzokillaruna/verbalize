@@ -27,6 +27,12 @@
       "kind": "expression"
     }
   ],
+  "verbs": [
+    {
+      "infinitive": "vouloir",
+      "pt": "querer"
+    }
+  ],
   "cast": [
     {
       "id": "serveur",

@@ -27,6 +27,12 @@
       "kind": "chunk"
     }
   ],
+  "verbs": [
+    {
+      "infinitive": "être",
+      "pt": "ser, estar"
+    }
+  ],
   "cast": [
     {
       "id": "lucas",

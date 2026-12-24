@@ -9,6 +9,7 @@ import { useAuthStore } from '@/store/authStore';
 import { useLessonStore } from '@/store/lessonStore';
 import { fetchUserProfile } from '@/services/firestore';
 import { getWeeklyProductionBreakdown } from '@/lib/productionStatsHelpers';
+import { lessonSavedItems } from '@/lib/lessonScripts/savedItems';
 import { getPassportLessonNumber } from '@/lib/curriculum/passportThemes';
 import { JUST_STAMPED_KEY } from '@/components/dashboard/lessonStampConfig';
 
@@ -94,7 +95,7 @@ export function LessonCompleteViews({ onExit }: LessonCompleteViewsProps) {
     <LessonCompleteScreen
       totalExercises={store.scriptScore?.total ?? store.exercises.length}
       correctExercises={store.scriptScore?.correct ?? store.correctCount}
-      newVocabulary={store.script?.script.newItems.map((i) => i.word) ?? store.hook?.newVocabulary ?? []}
+      newVocabulary={(store.script && lessonSavedItems(store.script.script).map((i) => i.word)) ?? store.hook?.newVocabulary ?? []}
       weeklyProduction={weeklyProduction}
       lessonTag={store.lesson?.tag}
       lessonId={store.lesson?.id}
