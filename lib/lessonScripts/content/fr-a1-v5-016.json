@@ -1,0 +1,255 @@
+{
+  "lessonId": "fr-a1-v5-016",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Metrô, ônibus, táxi ou RER?",
+  "goal": "Reconhecer 4 transportes e o bilhete, e dizer como você vai.",
+  "startLabel": "Olhar o painel",
+  "newItems": [
+    {
+      "word": "le métro",
+      "pt": "o metrô",
+      "kind": "word",
+      "image": "/images/lessons/obj-metro.webp"
+    },
+    {
+      "word": "le RER",
+      "pt": "o RER, trem de Paris e arredores",
+      "kind": "word",
+      "image": "/images/lessons/obj-rer.webp"
+    },
+    {
+      "word": "le bus",
+      "pt": "o ônibus",
+      "kind": "word",
+      "image": "/images/lessons/obj-bus.webp"
+    },
+    {
+      "word": "le taxi",
+      "pt": "o táxi",
+      "kind": "word",
+      "image": "/images/lessons/obj-taxi.webp"
+    },
+    {
+      "word": "le billet",
+      "pt": "o bilhete",
+      "kind": "word",
+      "image": "/images/lessons/obj-billet.webp"
+    },
+    {
+      "word": "en bus",
+      "pt": "de ônibus",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/transportes.webp",
+    "alt": "Painel ilustrado de uma praça de Paris, com metrô, RER, ônibus, táxi e um bilhete.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "le RER",
+        "pt": "o RER",
+        "sentence": "Le RER va à Paris.",
+        "sentencePt": "O RER vai para Paris.",
+        "note": "Diga as três letras: R, E, R. É o trem que liga Paris aos arredores.",
+        "image": "/images/lessons/obj-rer.webp",
+        "x": 20.5,
+        "y": 42,
+        "width": 27,
+        "height": 27,
+        "inBackground": true
+      },
+      {
+        "word": "le métro",
+        "pt": "o metrô",
+        "sentence": "Où est le métro ?",
+        "sentencePt": "Onde fica o metrô?",
+        "note": "Muitas entradas têm a palavra Métro ou um M bem grande.",
+        "image": "/images/lessons/obj-metro.webp",
+        "x": 69.5,
+        "y": 68.5,
+        "width": 20.0,
+        "height": 27.0,
+        "inBackground": true
+      },
+      {
+        "word": "le bus",
+        "pt": "o ônibus",
+        "sentence": "Je vais au centre en bus.",
+        "sentencePt": "Eu vou ao centro de ônibus.",
+        "note": "O s do fim soa. E o u é o som de tu, com bico.",
+        "image": "/images/lessons/obj-bus.webp",
+        "x": 21.8,
+        "y": 84,
+        "width": 35.5,
+        "height": 30,
+        "inBackground": true
+      },
+      {
+        "word": "le taxi",
+        "pt": "o táxi",
+        "sentence": "On va à l'hôtel en taxi ?",
+        "sentencePt": "A gente vai para o hotel de táxi?",
+        "note": "Quase igual ao português, mas a força fica no fim: “taxí”.",
+        "image": "/images/lessons/obj-taxi.webp",
+        "x": 56.1,
+        "y": 92,
+        "width": 24.7,
+        "height": 20,
+        "inBackground": true
+      },
+      {
+        "word": "le billet",
+        "pt": "o bilhete",
+        "sentence": "J'ai mon billet !",
+        "sentencePt": "Estou com o meu bilhete!",
+        "note": "O t do fim é mudo, e ill soa como o i de “praia”.",
+        "image": "/images/lessons/obj-billet.webp",
+        "x": 87.0,
+        "y": 89.5,
+        "width": 19.0,
+        "height": 31.0,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "há uma entrada de métro",
+      "há um RER sobre a ponte",
+      "há um bus",
+      "há um taxi",
+      "há um billet em primeiro plano"
+    ],
+    "notInScene": [
+      "le sac",
+      "le passeport",
+      "la porte"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "O painel dos transportes"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a imagem e a palavra"
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque no painel",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Voilà le bus !",
+          "pt": "Ali está o ônibus!",
+          "question": "O que Camille viu?",
+          "answer": "le bus"
+        },
+        {
+          "id": "e2",
+          "audio": "Pardon, où est le métro, s'il vous plaît ?",
+          "pt": "Com licença, onde fica o metrô, por favor?",
+          "question": "O que ela está procurando?",
+          "answer": "le métro"
+        },
+        {
+          "id": "e3",
+          "audio": "Un moment ! Je n'ai pas mon billet.",
+          "pt": "Um momento! Estou sem o meu bilhete.",
+          "question": "O que está faltando?",
+          "answer": "le billet"
+        },
+        {
+          "id": "e4",
+          "audio": "Je suis en retard ! Je vais à la gare en taxi.",
+          "pt": "Estou atrasada! Vou para a estação de táxi.",
+          "question": "Como ela vai para a estação?",
+          "answer": "le taxi"
+        },
+        {
+          "id": "e5",
+          "audio": "Lucas et moi, on va à Paris en RER.",
+          "pt": "Lucas e eu, a gente vai para Paris de RER.",
+          "question": "Como os dois vão para Paris?",
+          "answer": "le RER"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Escolher",
+      "cta": "Concluir a lição",
+      "title": "Como você vai?",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Je vais à l'hôtel ___ métro.",
+          "pt": "Eu vou para o hotel de metrô.",
+          "options": [
+            "de",
+            "en",
+            "à"
+          ],
+          "answer": "en",
+          "hint": "Não siga o português. Lembre do que Camille disse: en taxi, en RER."
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Nous allons ___ centre en bus.",
+          "pt": "Nós vamos ao centro de ônibus.",
+          "options": [
+            "à la",
+            "au",
+            "aux"
+          ],
+          "answer": "au",
+          "hint": "O lugar é le centre. O que acontece com à e le?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Le RER",
+            "va",
+            "à la gare",
+            "du Nord."
+          ],
+          "pt": "O RER vai para a Gare du Nord.",
+          "answer": "Le RER va à la gare du Nord.",
+          "hint": "Comece com quem vai: o RER. Depois vem o verbo."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Camille pergunta como você vai para Paris. Diga que você vai para lá de RER.",
+          "model": [
+            "Je vais à Paris en RER."
+          ],
+          "mustHave": [
+            "je vais à Paris",
+            "en RER"
+          ],
+          "help": "Je vais…"
+        }
+      ],
+      "done": "Você já conhece os transportes de Paris e sabe dizer como vai!"
+    }
+  ]
+}

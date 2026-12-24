@@ -23,7 +23,7 @@ import { compareWords } from './components/lesson/scripted/useVoiceTake';
 import { scriptToHook } from './lib/lessonScripts/toHook';
 
 const ids = listSeedLessonIds();
-assert.equal(ids.length, 18);
+assert.equal(ids.length, 23);
 for (const id of ids) {
   assert.ok(hasLessonScript(id), `${id} is listed in ids.ts`);
   const script = getSeedLessonScript(id)!;

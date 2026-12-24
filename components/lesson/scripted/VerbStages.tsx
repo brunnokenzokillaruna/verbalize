@@ -551,7 +551,7 @@ export function UseStage({ script, stage, onItem, onDetail, onNext }: StageProps
               Isso! <strong lang={script.language}>{finished.at(-1)}</strong>
             </>
           ) : (
-            'A manhã inteira, frase por frase. Agora conte a sua!'
+            'A história inteira, frase por frase. Agora conte a sua!'
           )}
         </TucaSays>
       )}
