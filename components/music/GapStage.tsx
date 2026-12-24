@@ -12,6 +12,7 @@ import {
 } from '@/components/lesson/scripted/ui';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import { bareWord, lineEnd, lineStart } from '@/lib/songs/schema';
+import { praise } from '@/lib/tucaFalas';
 import { LyricLine } from './LyricLine';
 import type { MusicStageProps } from './types';
 
@@ -100,10 +101,12 @@ export function GapStage({ song, player, onDetail, onNext }: MusicStageProps) {
       </div>
 
       {solved ? (
-        <TucaSays expression="animado">{gap.why}</TucaSays>
+        <TucaSays expression="animado">
+          {praise(index)} {gap.why}
+        </TucaSays>
       ) : (
         wrong.length > 0 && (
-          <TucaSays expression="quase">Ainda não. Ouça o verso de novo e tente outra.</TucaSays>
+          <TucaSays expression="quase">Por pouco! Ouça o verso de novo e tente outra.</TucaSays>
         )
       )}
 

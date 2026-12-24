@@ -10,9 +10,9 @@ import type { MusicStageProps } from './types';
 import { MUSIC_COVER } from './theme';
 
 const ROUNDS = [
-  { title: 'Cante junto', sub: 'Acompanhe o refrão com a letra inteira.' },
-  { title: 'Agora com menos ajuda', sub: 'Algumas palavras sumiram. Continue cantando.' },
-  { title: 'De ouvido', sub: 'Só a primeira palavra de cada verso ficou.' },
+  { title: 'Cante junto', sub: 'Solte a voz! A letra inteira está aqui para ajudar.' },
+  { title: 'Agora com menos ajuda', sub: 'Algumas palavras sumiram, mas você já sabe quais são!' },
+  { title: 'De ouvido', sub: 'Só ficou a primeira palavra de cada verso. O resto é com você!' },
 ] as const;
 
 /** The chorus three times, with fewer words each time. Nothing is recorded or graded. */

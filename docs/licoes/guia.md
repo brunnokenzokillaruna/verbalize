@@ -47,9 +47,20 @@ Os campos estão em `lib/lessonScripts/schema.ts` e as regras de coerência em `
 - Tradução fiel ao sentido, não palavra por palavra.
 
 **Falas do Tuca**
+
+O Tuca é um tucano viajante e parceiro de viagem do aluno: caloroso, brincalhão e sincero. Ele torce, comemora e acolhe, mas nunca dá sermão. Leia a fala em voz alta: se um amigo não diria assim, reescreva.
+
+- **Emoção com motivo.** Elogie o que a pessoa acabou de fazer ("Você pediu, corrigiu e pagou, tudo em francês!"), não um "Parabéns!" solto.
+- **Erro é parte da viagem.** Acolha em poucas palavras ("Quase!", "Essa engana!") e já dê a pista. Nunca culpe, nunca diga só "Errado".
+- **Varie a abertura.** "Isso!" no máximo uma vez por etapa. Alterne: "Boa!", "Na mosca!", "Que ouvido!", "Escapou!", ou vá direto à explicação com alegria.
+- **Motivação na hora certa:** no começo de uma etapa difícil, depois de um erro e no fim. Não em toda fala, senão perde a força.
+- **Humor leve**, ligado à cena ou à palavra. Uma brincadeira por etapa basta, e ela nunca atrapalha a explicação.
+- **Curto:** até três linhas num celular pequeno, uns 95 caracteres. Uma ideia por fala.
+- **Do Brasil, falado, mas escrito certo:** "a gente", "olha só", "né?" cabem; instruções ficam em "ouça", "toque", "respire". Sem gíria que envelhece, sem travessão e sem palavra que suponha se o aluno é homem ou mulher.
 - A dica (`hint`) ajuda a pensar e aponta para algo que o aluno **já viu**. Não cite regra que ainda não foi ensinada nem entregue a resposta.
-- O acerto (`right`) explica o porquê em uma frase.
-- Só afirme fatos culturais ou de pronúncia que você conferiu.
+- O acerto (`right`) comemora e explica o porquê em uma frase.
+- Só afirme fatos culturais ou de pronúncia que você conferiu. A graça nunca vale um fato errado.
+- As falas fora das lições (início, vocabulário, verbos, conversa, perfil, resultados) ficam em `lib/tucaFalas.ts`. `praise(n)` dá um elogio curto diferente a cada item.
 
 **Título, objetivo e botão** (`question`, `goal`, `startLabel`)
 - `question` é uma pergunta que dá vontade de responder. `startLabel` é uma ação da história ("Desembarcar em Paris").
@@ -98,5 +109,5 @@ As chaves `GEMINI_API_KEY` e `ELEVENLABS_API_KEY` vêm do ambiente. Nunca peça 
 ## Depois de publicada
 
 - A IA verifica a lição conforme os alunos a fazem, corrige erros e para quando ela fica estável (`lib/lessonScripts/lifecycle.ts`).
-- O arquivo JSON é a versão 1. Depois que a lição é gravada no banco (`lesson_scripts/{id}`), **vale a versão do banco**: mudar o JSON não muda a lição de quem já usa.
+- O arquivo JSON é a versão 1. Depois que a lição é gravada no banco (`lesson_scripts/{id}`), **vale a versão do banco**. Só as falas do Tuca se atualizam sozinhas quando o JSON muda, e só as que nenhuma correção tocou (`lib/lessonScripts/tucaLines.ts`). O resto do JSON não muda a lição de quem já usa.
 - Um id de lição nunca muda nem é reaproveitado, porque o progresso dos alunos aponta para ele.

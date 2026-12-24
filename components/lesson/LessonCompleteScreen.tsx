@@ -8,6 +8,7 @@ import { LESSON_CTA_PAINT, LESSON_PRIMARY_BUTTON } from '@/components/lesson/Les
 import { POSTAGE_STAMP_CSS, PostageStamp } from '@/components/dashboard/PostageStamp';
 import { Confetti } from '@/components/ui/Confetti';
 import { useCountUp } from '@/hooks/useCountUp';
+import { lessonResultLine } from '@/lib/tucaFalas';
 import type { LessonTag } from '@/types';
 
 interface LessonCompleteScreenProps {
@@ -81,11 +82,9 @@ export function LessonCompleteScreen({
         />
       </div>
 
-      {pct >= 80 && (
-        <p className="text-text-secondary animate-slide-up text-center text-[15px]">
-          Você foi bem, então esta lição não precisa de revisão.
-        </p>
-      )}
+      <p className="text-text-primary animate-slide-up max-w-sm text-center text-[16px] font-semibold text-balance">
+        {lessonResultLine(pct)}
+      </p>
 
       {weeklyProduction && <ProductionWeekStat breakdown={weeklyProduction} />}
 

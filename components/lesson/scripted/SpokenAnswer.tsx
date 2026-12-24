@@ -18,6 +18,8 @@ export interface AcceptedAnswer {
   said: string;
   /** A better way to say it, when there is one. */
   polished?: string;
+  /** The learner looked at the answer instead of finding it. */
+  helped?: boolean;
 }
 
 interface SpokenAnswerProps {
@@ -136,7 +138,7 @@ export function SpokenAnswer({
       const result = await evaluate(said);
       if (result.error) setFailure(result.feedback);
     } catch {
-      setFailure('Não consegui conferir a resposta. Verifique a internet e tente de novo.');
+      setFailure('Ih, não consegui conferir a resposta. Veja a internet e tente de novo.');
     } finally {
       setSending(false);
     }
@@ -252,12 +254,12 @@ export function SpokenAnswer({
       )}
       {showHelp && !showModel && (
         <TucaSays>
-          Comece com <strong lang={language}>{help}</strong>
+          Eu começo e você termina: <strong lang={language}>{help}</strong>
         </TucaSays>
       )}
       {showModel && (
         <TucaSays expression="feliz" tone="info">
-          Você pode dizer: <strong lang={language}>{models[0]}</strong>
+          Sem problema! Dá para dizer assim: <strong lang={language}>{models[0]}</strong>
         </TucaSays>
       )}
     </div>

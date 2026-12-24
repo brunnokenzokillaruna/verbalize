@@ -315,7 +315,7 @@ export function CreateStage({
         <>
           <SaidLine answer={answer} language={script.language} />
           <TucaSays expression={isLast ? 'animado' : 'feliz'}>
-            {isLast ? stage.done : 'Boa! Mais uma.'}
+            {isLast ? stage.done : 'Boa! Essa frase é toda sua. Vamos a mais uma?'}
           </TucaSays>
         </>
       ) : (

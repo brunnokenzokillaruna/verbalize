@@ -10,7 +10,8 @@ import { LevelHere, LevelMenu, PASSPORT_CONTROLS_CSS } from '@/components/dashbo
 import { PASSPORT_COVERS } from '@/components/dashboard/passportCovers';
 import { PASSPORT_CSS } from '@/components/dashboard/passportCss';
 import { TucaScene } from '@/components/dashboard/TucaScene';
-import { useTucaTips, type TucaLine } from '@/components/dashboard/useTucaTips';
+import { useTucaTips } from '@/components/dashboard/useTucaTips';
+import { ROLEPLAY_CUSTOM_LINE, ROLEPLAY_LINES } from '@/lib/tucaFalas';
 import { PaintedDesk } from '@/components/ui/PaintedDesk';
 import { useLiveRoleplaySession } from '@/hooks/useLiveRoleplaySession';
 import { ChatTranscript } from '@/features/roleplay-chat/components/ChatTranscript';
@@ -51,18 +52,6 @@ function defaultPresetFor(
 ): RoleplayScenario | null {
   return sortScenariosForLearner(getLearnerScenarios(level, language), learnerTheme)[0] ?? null;
 }
-
-/** Tuca's tips before a conversation. */
-const TIPS: TucaLine[] = [
-  { text: 'Escolha a cena e fale do seu jeito. Pode errar à vontade!', expression: 'animado' },
-  { text: 'Travou? Dá para pedir ajuda no meio da conversa.', expression: 'piscadinha' },
-  { text: 'Fale alto e sem pressa. O personagem espera você terminar.', expression: 'feliz' },
-];
-
-const CUSTOM_LINE: TucaLine = {
-  text: 'Conte onde vocês estão e o que você quer resolver. Eu cuido dos papéis.',
-  expression: 'animado',
-};
 
 export function RoleplayChatPage() {
   const profile = useAuthStore((s) => s.profile);
@@ -254,7 +243,7 @@ export function RoleplayChatPage() {
   }
 
   const customizing = showSetup && setupMode === 'custom';
-  const tuca = useTucaTips(TIPS, customizing ? CUSTOM_LINE : undefined);
+  const tuca = useTucaTips(ROLEPLAY_LINES, customizing ? ROLEPLAY_CUSTOM_LINE : undefined);
   const presets = useMemo(
     () => sortScenariosForLearner(getLearnerScenarios(level, language), learnerTheme),
     [level, language, learnerTheme],

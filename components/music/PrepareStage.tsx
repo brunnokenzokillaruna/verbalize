@@ -15,7 +15,7 @@ export function PrepareStage({ song, onNext }: MusicStageProps) {
   const [current, setCurrent] = useState<string | null>(null);
   return (
     <div className={STAGE}>
-      <StageTitle sub="Toque em cada uma para ouvir.">Palavras que vão aparecer</StageTitle>
+      <StageTitle sub="Toque em cada uma para ouvir. Daqui a pouco você acha todas na música!">Palavras que vão aparecer</StageTitle>
       <ul className="grid grid-cols-2 gap-2.5">
         {song.keywords.map(({ word, pt }) => (
           <li key={word}>

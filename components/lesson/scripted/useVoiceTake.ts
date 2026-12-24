@@ -104,7 +104,7 @@ export function useVoiceTake(
     setWords(null);
     const blob = await stop();
     if (!blob) {
-      setError('Não ouvi nada. Tente de novo.');
+      setError('Não ouvi nada. Chegue mais perto do microfone e tente de novo.');
       setPhase('idle');
       return;
     }

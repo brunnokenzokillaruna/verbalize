@@ -80,8 +80,8 @@ export function MusicLesson({ song, onExit, onFinish }: MusicLessonProps) {
             Selo de música no passaporte
           </h1>
           <p className="text-text-secondary text-[17px]">
-            Você ouviu, entendeu e cantou <span lang={song.language}>“{song.title}”</span>. Volte
-            quando quiser para ouvir de novo.
+            Que show! Você ouviu, entendeu e cantou <span lang={song.language}>“{song.title}”</span>. Quer
+            bis? É só voltar.
           </p>
           {saveFailed && (
             <p role="alert" className="text-error text-[16px]">

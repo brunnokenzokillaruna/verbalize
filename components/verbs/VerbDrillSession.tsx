@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { ChevronRight, X } from 'lucide-react';
 import { Tuca } from '@/components/mascot/Tuca';
+import { drillResultLine } from '@/lib/tucaFalas';
 import { ReviewDesk } from '@/components/ui/ReviewDesk';
 import { ConjugationSpeedExercise } from '@/components/lesson/ConjugationSpeedExercise';
 import { generateLocalDrill, SPRINT_TENSE_KEYS } from '@/utils/verbDrillGenerator';
@@ -321,9 +322,7 @@ export function VerbDrillSession({
                 <CountUp value={score} duration={1000} delay={300} /> pontos
               </p>
               <p className="rv-text">
-                {totalAttempted === 0
-                  ? 'Nenhuma resposta desta vez. Tente de novo!'
-                  : `Você acertou ${correctCount} de ${totalAttempted}.`}
+                {drillResultLine(correctCount, totalAttempted)}
               </p>
             </div>
           </div>

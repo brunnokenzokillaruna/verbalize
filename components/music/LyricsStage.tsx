@@ -52,7 +52,7 @@ export function LyricsStage({ song, player, onDetail, onNext }: MusicStageProps)
 
   return (
     <div className={STAGE}>
-      <StageTitle sub="Toque em um verso para ouvir a partir dele." optional>
+      <StageTitle sub="Gostou de um verso? Toque nele para ouvir a partir dali." optional>
         Agora com a letra
       </StageTitle>
       <SongPlayerCard

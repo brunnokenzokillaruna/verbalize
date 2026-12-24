@@ -92,7 +92,7 @@ export function ListenStage({
   };
   const failed = audio.failed && (
     <TucaSays expression="quase">
-      O áudio não carregou. Toque no botão para tentar de novo, ou siga e leia o diálogo.
+      Ih, o áudio não carregou. Toque no botão para tentar de novo, ou siga e leia o diálogo.
     </TucaSays>
   );
 
@@ -159,15 +159,16 @@ export function ListenStage({
         })}
       </div>
       <TucaSays expression="feliz" tone="info">
-        Marque tudo o que apareceu na cena. Pode ouvir de novo quantas vezes quiser.
+        O que você pescou? Marque tudo o que ouviu. Pode repetir a cena à vontade!
       </TucaSays>
       {failed}
 
       {checked && (
         <TucaSays expression={allRight ? 'feliz' : 'quase'}>
           {allRight
-            ? 'Ouvido afiado! Você pegou todas.'
+            ? 'Que ouvido! Você pegou todas.'
             : [
+                'Quase!',
                 missing.length > 0 && `Faltou: ${missing.join(', ')}.`,
                 extra.length > 0 && `Não apareceu: ${extra.join(', ')}.`,
               ]

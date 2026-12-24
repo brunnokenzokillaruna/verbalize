@@ -5,6 +5,7 @@ import { Check } from 'lucide-react';
 import { useAudio } from '@/hooks/useAudio';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import type { LessonScript, StageOf } from '@/lib/lessonScripts/schema';
+import { praise } from '@/lib/tucaFalas';
 import { GapQuestion } from './GapQuestion';
 import { SceneLayout, SceneView } from './SceneView';
 import { SpokenAnswer, type AcceptedAnswer } from './SpokenAnswer';
@@ -120,7 +121,7 @@ export function DescribeStage({
         )}
         {solved && (
           <TucaSays expression={isLast ? 'animado' : 'feliz'}>
-            {isLast ? stage.done : step.kind === 'speak' ? 'Muito bem!' : step.pt}
+            {isLast ? stage.done : step.kind === 'speak' ? 'Falou bonito!' : `${praise(index)} “${step.pt}”`}
           </TucaSays>
         )}
       </SceneLayout>

@@ -2,6 +2,7 @@
 
 import { ArrowRight, Flame, Loader2 } from 'lucide-react';
 import { Tuca } from '@/components/mascot/Tuca';
+import { praise } from '@/lib/tucaFalas';
 import { LessonBottomBar, LESSON_CTA_PAINT, LESSON_PRIMARY_BUTTON } from './LessonBottomBar';
 
 export type CheckButtonState = 'idle' | 'disabled' | 'correct' | 'incorrect';
@@ -75,10 +76,10 @@ export function CheckButton({
             />
             <div className="min-w-0 flex-1">
               <p className="text-[17px] font-bold leading-tight" style={{ color: `var(--color-${tone})` }}>
-                {isCorrect ? 'Correto!' : 'Resposta incorreta'}
+                {isCorrect ? praise(streak) : 'Não foi dessa vez'}
               </p>
               {!isCorrect && (
-                <p className="mt-0.5 text-[13px] text-text-secondary">Veja a correção logo acima.</p>
+                <p className="mt-0.5 text-[13px] text-text-secondary">Veja a correção logo acima. A próxima é sua!</p>
               )}
             </div>
             {showCombo && (

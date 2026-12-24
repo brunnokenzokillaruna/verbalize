@@ -2,7 +2,8 @@
 
 import { Loader2, Timer } from 'lucide-react';
 import { TucaScene } from '@/components/dashboard/TucaScene';
-import { useTucaTips, type TucaLine } from '@/components/dashboard/useTucaTips';
+import { useTucaTips } from '@/components/dashboard/useTucaTips';
+import { VERB_EMPTY_LINES, VERB_LINES } from '@/lib/tucaFalas';
 import { SCENES } from '@/lib/passportScenes';
 
 type VerbSprintPageProps = {
@@ -13,19 +14,10 @@ type VerbSprintPageProps = {
   onStart: () => void;
 };
 
-const TIPS: TucaLine[] = [
-  { text: 'Verbo é igual bota: quanto mais usa, mais confortável fica.', expression: 'piscadinha' },
-  { text: 'Um minuto só. Topa bater o seu recorde?', expression: 'animado' },
-  { text: 'Toque em um verbo para ver e ouvir todas as formas.', expression: 'feliz' },
-];
-const EMPTY_TIPS: TucaLine[] = [
-  { text: 'Já pode pesquisar qualquer verbo. Eu conjugo para você!', expression: 'animado' },
-];
-
 /** Left page: a 60-second sprint with the learner's verbs. */
 export function VerbSprintPage({ verbCount, bestScore, loading, error, onStart }: VerbSprintPageProps) {
   const empty = verbCount === 0;
-  const tuca = useTucaTips(empty ? EMPTY_TIPS : TIPS);
+  const tuca = useTucaTips(empty ? VERB_EMPTY_LINES : VERB_LINES);
 
   return (
     <section className="vb-left" aria-labelledby="sprint-heading">

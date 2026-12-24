@@ -3,7 +3,8 @@
 import { useState } from 'react';
 import { ChevronRight, Layers, Loader2, Shuffle } from 'lucide-react';
 import { TucaScene } from '@/components/dashboard/TucaScene';
-import { useTucaTips, type TucaLine } from '@/components/dashboard/useTucaTips';
+import { useTucaTips } from '@/components/dashboard/useTucaTips';
+import { VOCABULARY_DONE_LINES, VOCABULARY_DUE_LINES } from '@/lib/tucaFalas';
 import { SRS_BAR_COLOR } from '@/components/vocabulary/SrsBar';
 import { SCENES } from '@/lib/passportScenes';
 import { isPassiveOnlyVocabulary } from '@/lib/vocabKnowledgeMode';
@@ -27,16 +28,6 @@ const OTHER_MODES: { mode: ReviewMode; title: string; description: string; objec
   { mode: 'visual', title: 'Com imagens', description: 'Ligue a palavra à imagem', object: 'imagens' },
 ];
 
-const DUE_TIPS: TucaLine[] = [
-  { text: 'Três minutinhos agora e essas palavras ficam com você.', expression: 'animado' },
-  { text: 'Esqueceu alguma? Ela só volta mais cedo. Sem bronca!', expression: 'piscadinha' },
-  { text: 'Fale cada palavra em voz alta antes de virar o cartão.', expression: 'feliz' },
-];
-const DONE_TIPS: TucaLine[] = [
-  { text: 'Tudo guardado na gaveta certa. Que orgulho!', expression: 'animado' },
-  { text: 'Amanhã eu separo as próximas para você.', expression: 'piscadinha' },
-];
-
 /** Left page: what to review today, one main way to start and two others. */
 export function VocabularyReviewPage({
   dueCount,
@@ -49,7 +40,7 @@ export function VocabularyReviewPage({
   onOpenMistakes,
 }: VocabularyReviewPageProps) {
   const [startingMode, setStartingMode] = useState<ReviewMode | null>(null);
-  const tuca = useTucaTips(dueCount > 0 ? DUE_TIPS : DONE_TIPS);
+  const tuca = useTucaTips(dueCount > 0 ? VOCABULARY_DUE_LINES : VOCABULARY_DONE_LINES);
 
   const sessionCount = sessionPreview.length;
   const remaining = Math.max(0, dueCount - sessionCount);

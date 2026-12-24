@@ -10,6 +10,7 @@ import { ReviewActionFooter } from './ReviewActionFooter';
 import { VocabReviewExerciseFrame } from './VocabReviewExerciseFrame';
 import { REVIEW_THEMES } from './reviewThemes';
 import type { VocabReviewItem } from '@/app/actions/generateVocabReview';
+import { praise } from '@/lib/tucaFalas';
 import type { UserVocabularyDocument, SupportedLanguage } from '@/types';
 import type { ReviewResult } from './reviewTypes';
 
@@ -93,11 +94,11 @@ export function ContextReviewSession({
       lastCorrect={lastCorrect}
       isExerciseReady={isExerciseReady}
       isLast={currentIdx + 1 >= total}
-      feedbackCorrect="Ótimo! Você usou a palavra no contexto certo."
+      feedbackCorrect={`${praise(currentIdx)} A palavra caiu direitinho na frase.`}
       feedbackWrong={
         sessionWord?.translation
-          ? `A resposta era ligada a "${sessionWord.word}" (${sessionWord.translation}).`
-          : 'Revise a frase e tente na próxima.'
+          ? `Quase! A palavra era “${sessionWord.word}” (${sessionWord.translation}). Na próxima você pega.`
+          : 'Quase! Olhe a frase com calma. Na próxima você pega.'
       }
       onSubmit={() => setSubmitTrigger((t) => t + 1)}
       onContinue={onContinue}

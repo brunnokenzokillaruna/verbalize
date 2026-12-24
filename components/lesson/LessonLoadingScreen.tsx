@@ -30,7 +30,7 @@ export function LessonLoadingScreen() {
             Preparando sua lição…
           </h1>
           <p className="mt-2 text-[15px] leading-relaxed text-text-secondary">
-            Leva só alguns segundos.
+            Já, já a gente embarca. Leva só alguns segundos.
           </p>
         </div>
 
