@@ -3,16 +3,13 @@
 import { useEffect, useRef, useState } from 'react';
 import type { TucaExpression, TucaMotion } from '@/components/mascot/Tuca';
 
-type Line = { text: string; expression: TucaExpression };
+export type TucaLine = { text: string; expression: TucaExpression };
 
-/** Tuca's tips before a conversation. He only changes the line when touched. */
-const TIPS: Line[] = [
-  { text: 'Escolha a cena e fale do seu jeito. Pode errar à vontade!', expression: 'animado' },
-  { text: 'Travou? Dá para pedir ajuda no meio da conversa.', expression: 'piscadinha' },
-  { text: 'Fale alto e sem pressa. O personagem espera você terminar.', expression: 'feliz' },
-];
-
-export function useSceneTuca(fixedLine?: Line) {
+/**
+ * Tuca's lines on a page where people work: he only says the next one when touched.
+ * `tips` must have at least one line. `fixedLine` replaces them while it is set.
+ */
+export function useTucaTips(tips: readonly TucaLine[], fixedLine?: TucaLine) {
   const [index, setIndex] = useState(0);
   const [jumping, setJumping] = useState(false);
   const timer = useRef(0);
@@ -25,5 +22,5 @@ export function useSceneTuca(fixedLine?: Line) {
     timer.current = window.setTimeout(() => setJumping(false), 900);
   };
   const motion: TucaMotion = jumping ? 'comemorar' : 'parado';
-  return { line: fixedLine ?? TIPS[index % TIPS.length]!, motion, poke };
+  return { line: fixedLine ?? tips[index % tips.length]!, motion, poke };
 }

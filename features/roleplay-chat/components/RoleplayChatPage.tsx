@@ -10,6 +10,7 @@ import { LevelHere, LevelMenu, PASSPORT_CONTROLS_CSS } from '@/components/dashbo
 import { PASSPORT_COVERS } from '@/components/dashboard/passportCovers';
 import { PASSPORT_CSS } from '@/components/dashboard/passportCss';
 import { TucaScene } from '@/components/dashboard/TucaScene';
+import { useTucaTips, type TucaLine } from '@/components/dashboard/useTucaTips';
 import { PaintedDesk } from '@/components/ui/PaintedDesk';
 import { useLiveRoleplaySession } from '@/hooks/useLiveRoleplaySession';
 import { ChatTranscript } from '@/features/roleplay-chat/components/ChatTranscript';
@@ -20,7 +21,6 @@ import { SceneMission } from '@/features/roleplay-chat/components/SceneMission';
 import { ScenePicker } from '@/features/roleplay-chat/components/ScenePicker';
 import { SessionControls } from '@/features/roleplay-chat/components/SessionControls';
 import { SupportButtons } from '@/features/roleplay-chat/components/SupportButtons';
-import { useSceneTuca } from '@/features/roleplay-chat/components/useSceneTuca';
 import { buildThemeScenario } from '@/features/roleplay-chat/curriculumContext';
 import { getLearnerCurriculumContext } from '@/features/roleplay-chat/learnerCurriculum';
 import { ROLEPLAY_CSS } from '@/features/roleplay-chat/roleplayCss';
@@ -52,10 +52,17 @@ function defaultPresetFor(
   return sortScenariosForLearner(getLearnerScenarios(level, language), learnerTheme)[0] ?? null;
 }
 
-const CUSTOM_LINE = {
+/** Tuca's tips before a conversation. */
+const TIPS: TucaLine[] = [
+  { text: 'Escolha a cena e fale do seu jeito. Pode errar à vontade!', expression: 'animado' },
+  { text: 'Travou? Dá para pedir ajuda no meio da conversa.', expression: 'piscadinha' },
+  { text: 'Fale alto e sem pressa. O personagem espera você terminar.', expression: 'feliz' },
+];
+
+const CUSTOM_LINE: TucaLine = {
   text: 'Conte onde vocês estão e o que você quer resolver. Eu cuido dos papéis.',
   expression: 'animado',
-} as const;
+};
 
 export function RoleplayChatPage() {
   const profile = useAuthStore((s) => s.profile);
@@ -247,7 +254,7 @@ export function RoleplayChatPage() {
   }
 
   const customizing = showSetup && setupMode === 'custom';
-  const tuca = useSceneTuca(customizing ? CUSTOM_LINE : undefined);
+  const tuca = useTucaTips(TIPS, customizing ? CUSTOM_LINE : undefined);
   const presets = useMemo(
     () => sortScenariosForLearner(getLearnerScenarios(level, language), learnerTheme),
     [level, language, learnerTheme],

@@ -1,93 +1,57 @@
 'use client';
 
 import Image from 'next/image';
-import { Book, Sparkles } from 'lucide-react';
 import { AudioPlayerButton } from '@/components/lesson/AudioPlayerButton';
-import { ExerciseTypeShell } from '@/components/lesson/ExerciseTypeShell';
 import { EXERCISE_TYPE_LABELS } from '@/components/vocabulary/reviewThemes';
-import type { ReviewTheme } from '@/components/vocabulary/reviewThemes';
 import type { SupportedLanguage } from '@/types';
 
 interface VocabReviewExerciseFrameProps {
-  theme: ReviewTheme;
   exerciseType: 'context-choice' | 'reverse-translation' | 'word-bank-translation';
   word: string;
   translation?: string;
   wordImage?: string;
   language: SupportedLanguage;
+  answered: boolean;
   children: React.ReactNode;
 }
 
 export function VocabReviewExerciseFrame({
-  theme,
   exerciseType,
   word,
   translation,
   wordImage,
   language,
+  answered,
   children,
 }: VocabReviewExerciseFrameProps) {
   const typeMeta = EXERCISE_TYPE_LABELS[exerciseType];
 
+  // Here the word itself is the answer, so only its meaning shows until then.
+  const hidden = exerciseType === 'context-choice' && !answered && !!translation;
+
   return (
-    <div className="flex flex-col gap-5">
-      {/* Scene header */}
-      <div
-        className="rounded-2xl overflow-hidden border-2"
-        style={{ borderColor: theme.accent, backgroundColor: 'var(--color-surface)' }}
-      >
-        <div
-          className="px-4 py-2 flex items-center justify-between"
-          style={{ backgroundColor: theme.accentLight }}
-        >
-          <span className="inline-flex items-center gap-1.5 text-[10px] font-extrabold uppercase tracking-widest text-text-muted">
-            <Sparkles size={11} style={{ color: theme.accent }} />
-            Palavra em foco
-          </span>
-          <span
-            className="text-[10px] font-bold px-2 py-0.5 rounded-full"
-            style={{ backgroundColor: theme.accent, color: 'var(--color-light)' }}
-          >
-            {typeMeta.label}
-          </span>
-        </div>
-
-        <div className="flex items-center gap-3 p-4">
-          {wordImage ? (
-            <div className="relative h-14 w-14 shrink-0 rounded-xl overflow-hidden border border-border">
-              <Image src={wordImage} alt={word} fill className="object-cover" sizes="56px" />
-            </div>
+    <div className="flex flex-col gap-4">
+      <div className="bg-surface border-border flex items-center gap-3 rounded-2xl border p-3">
+        <div className="bg-creme-200 relative grid h-16 w-16 shrink-0 place-items-center overflow-hidden rounded-xl">
+          {wordImage && !hidden ? (
+            <Image src={wordImage} alt="" fill className="object-cover" sizes="64px" />
           ) : (
-            <div
-              className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-border"
-              style={{ backgroundColor: theme.accentBg, color: theme.accent }}
-            >
-              <Book size={22} />
-            </div>
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src="/vocabulary/etiqueta.webp" alt="" className="h-[84%] w-[84%] object-contain" />
           )}
-          <div className="flex-1 min-w-0">
-            <p className="font-display text-lg sm:text-xl font-bold truncate" style={{ color: theme.accent }}>
-              {word}
-            </p>
-            {translation && (
-              <p className="text-sm text-text-secondary truncate mt-0.5">{translation}</p>
-            )}
-          </div>
-          <AudioPlayerButton text={word} language={language} size="sm" />
         </div>
+        <div className="min-w-0 flex-1">
+          <p className="font-display text-text-primary truncate text-[20px] font-bold">{hidden ? translation : word}</p>
+          {(hidden || translation) && (
+            <p className="text-text-secondary truncate text-[15px]">{hidden ? 'Qual é a palavra?' : translation}</p>
+          )}
+        </div>
+        {!hidden && <AudioPlayerButton text={word} language={language} size="md" />}
       </div>
 
-      {/* Exercise prompt */}
-      <div
-        className="rounded-xl px-4 py-3 border border-border"
-        style={{ backgroundColor: 'var(--color-bg)' }}
-      >
-        <p className="text-sm font-semibold text-text-primary">{typeMeta.hint}</p>
-      </div>
+      <h2 className="rv-title mt-1">{typeMeta.hint}</h2>
 
-      <ExerciseTypeShell type={exerciseType} hideInstruction>
-        {children}
-      </ExerciseTypeShell>
+      {children}
     </div>
   );
 }

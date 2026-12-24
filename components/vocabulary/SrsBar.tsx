@@ -21,7 +21,7 @@ export function formatNextReview(ts: { toDate?: () => Date } | Date | null | und
         : new Date();
   const now = new Date();
   const diffDays = Math.ceil((date.getTime() - now.getTime()) / (1000 * 60 * 60 * 24));
-  if (diffDays <= 0) return 'Para revisar hoje';
+  if (diffDays <= 0) return 'Revisar hoje';
   if (diffDays === 1) return 'Amanhã';
   return `Em ${diffDays} dias`;
 }

@@ -39,7 +39,7 @@ export function VocabListRow({ item, language, urgent = false, onEnrich, enrichi
           <NativePhraseBadge phrase={item.word} language={language} />
         </div>
         <p
-          className={`mt-0.5 truncate text-[13px] ${missingTranslation ? 'italic text-text-muted' : 'text-text-secondary'}`}
+          className={`mt-0.5 truncate text-[14px] ${missingTranslation ? 'italic text-text-muted' : 'text-text-secondary'}`}
         >
           {missingTranslation ? 'sem tradução ainda' : item.translation}
         </p>
@@ -56,13 +56,14 @@ export function VocabListRow({ item, language, urgent = false, onEnrich, enrichi
       )}
 
       <div className="flex w-[5.75rem] shrink-0 flex-col items-end gap-1 sm:w-32">
-        <span className="text-[12px] font-bold" style={{ color: barColor }}>
+        <span className="text-text-primary flex items-center gap-1.5 text-[13px] font-bold">
+          <span className="h-2 w-2 rounded-full sm:hidden" style={{ backgroundColor: barColor }} aria-hidden="true" />
           {SRS_LABELS[level]}
         </span>
         <div className="hidden w-full sm:block">
           <SrsBar level={level} />
         </div>
-        <span className={`text-[12px] ${urgent ? 'font-semibold text-error' : 'text-text-muted'}`}>
+        <span className={`text-[13px] ${urgent ? 'font-semibold text-error' : 'text-text-secondary'}`}>
           {reviewText || 'Sem revisão marcada'}
         </span>
       </div>

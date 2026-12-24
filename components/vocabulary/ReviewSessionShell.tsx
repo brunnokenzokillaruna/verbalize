@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { X } from 'lucide-react';
-import { useLockDocumentScroll } from '@/hooks/useLockDocumentScroll';
+import { ReviewDesk } from './ReviewDesk';
 import type { ReviewTheme } from './reviewThemes';
 
 interface ReviewSessionShellProps {
@@ -24,10 +24,7 @@ export function ReviewSessionShell({
 }: ReviewSessionShellProps) {
   const [showExitConfirm, setShowExitConfirm] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
-  const progress = total > 0 ? (current / total) * 100 : 0;
-  const ThemeIcon = theme.icon;
-
-  useLockDocumentScroll();
+  const progress = total > 0 ? current / total : 0;
 
   function handleCloseRequest() {
     setShowExitConfirm(true);
@@ -92,131 +89,56 @@ export function ReviewSessionShell({
   }, [current, total, showExitConfirm, footer]);
 
   return (
-    <div
+    <ReviewDesk
       ref={containerRef}
-      className="vz-tactile fixed inset-0 z-50 flex h-dvh max-h-dvh flex-col overflow-hidden animate-fade-in"
-      style={{ backgroundColor: 'var(--color-bg)' }}
-    >
-      <div
-        className="pointer-events-none fixed inset-0"
-        style={{ background: theme.ambient }}
-        aria-hidden
-      />
-
-      <div
-        className="sticky top-0 z-10 shrink-0 px-5 pt-[max(1.25rem,env(safe-area-inset-top))] pb-3"
-        style={{ backgroundColor: 'var(--color-bg)' }}
-      >
-        <div className="mx-auto max-w-lg">
-          <div className="flex items-center gap-3 mb-3">
-            <button
-              type="button"
-              onClick={handleCloseRequest}
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-              style={{ backgroundColor: 'var(--color-surface-raised)' }}
-              aria-label="Sair da revisão"
-            >
-              <X size={18} style={{ color: 'var(--color-text-muted)' }} />
-            </button>
-
-            <div
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl"
-              style={{ backgroundColor: theme.accentLight, color: theme.accent }}
-            >
-              <ThemeIcon size={18} />
-            </div>
-
-            <div className="flex-1 min-w-0">
-              <p className="text-sm font-bold truncate" style={{ color: 'var(--color-text-primary)' }}>
-                {theme.label}
-              </p>
-              <p className="text-[10px] font-medium truncate" style={{ color: 'var(--color-text-muted)' }}>
-                {theme.tagline}
-              </p>
-            </div>
-
-            <span
-              className="text-xs font-bold tabular-nums shrink-0 rounded-lg px-2 py-1"
-              style={{ backgroundColor: theme.accentLight, color: theme.accent }}
-            >
-              {current}/{total}
-            </span>
-          </div>
-
+      label={`Revisão: ${theme.label}`}
+      footer={footer}
+      strap={
+        <div className="rv-strap-row">
+          <button type="button" onClick={handleCloseRequest} className="rv-close" aria-label="Sair da revisão">
+            <X size={22} strokeWidth={2.4} />
+          </button>
           <div
-            className="h-2 rounded-full overflow-hidden"
-            style={{ backgroundColor: 'var(--color-border)' }}
+            className="rv-track"
+            role="progressbar"
+            aria-label="Palavras desta rodada"
+            aria-valuemin={0}
+            aria-valuemax={total}
+            aria-valuenow={current}
           >
-            <div
-              className="h-full rounded-full transition-all duration-500 ease-out"
-              style={{ width: `${progress}%`, backgroundColor: theme.accent }}
-            />
+            <span style={{ transform: `scaleX(${progress})` }} />
           </div>
-
-          <div className="flex justify-center gap-1 mt-2.5">
-            {Array.from({ length: Math.min(total, 12) }, (_, i) => (
-              <div
-                key={i}
-                className="rounded-full transition-all duration-300"
-                style={{
-                  width: i === current - 1 ? 14 : 5,
-                  height: 5,
-                  backgroundColor: i < current ? theme.accent : 'var(--color-border)',
-                }}
-              />
-            ))}
-            {total > 12 && (
-              <span className="text-[9px] font-bold text-text-muted ml-1">+{total - 12}</span>
-            )}
-          </div>
+          <span className="rv-count">
+            {current} de {total}
+          </span>
         </div>
-      </div>
-
-      <div className="relative flex min-h-0 flex-1 flex-col overflow-hidden">
-        {children}
-      </div>
-
-      {footer && (
-        <div
-          className="sticky bottom-0 z-10 shrink-0 border-t border-border"
-          style={{ backgroundColor: 'var(--color-bg)' }}
-        >
-          {footer}
-        </div>
-      )}
+      }
+    >
+      {children}
 
       {showExitConfirm && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-scrim/50 backdrop-blur-sm animate-fade-in">
+        <div className="bg-scrim/50 animate-fade-in fixed inset-0 z-[100] flex items-center justify-center p-4">
           <div
-            className="w-full max-w-sm rounded-3xl p-6 text-center animate-scale-in border-2 border-border"
-            style={{ backgroundColor: 'var(--color-surface)' }}
+            role="alertdialog"
+            aria-modal="true"
+            aria-labelledby="exit-review-title"
+            className="bg-bg animate-scale-in w-full max-w-sm rounded-[24px] p-6 text-center"
           >
-            <h3 className="font-display text-xl font-bold mb-2 text-text-primary">
+            <h3 id="exit-review-title" className="rv-title">
               Sair da revisão?
             </h3>
-            <p className="text-sm font-medium mb-6 leading-relaxed text-text-secondary">
-              Seu progresso nesta sessão não será salvo.
-            </p>
-            <div className="flex gap-3">
-              <button
-                type="button"
-                onClick={() => setShowExitConfirm(false)}
-                className="flex-1 py-3 rounded-xl font-bold text-sm border border-border transition-all active:scale-95 cursor-pointer bg-surface-raised text-text-primary"
-              >
-                Voltar
-              </button>
-              <button
-                type="button"
-                onClick={confirmExit}
-                className="flex-1 py-3 rounded-xl font-bold text-sm text-on-accent transition-all active:scale-95 cursor-pointer"
-                style={{ backgroundColor: 'var(--color-error)' }}
-              >
+            <p className="rv-text">O que você respondeu nesta rodada não será salvo.</p>
+            <div className="mt-6 flex gap-3">
+              <button type="button" onClick={confirmExit} className="rv-cta is-forgot">
                 Sair
+              </button>
+              <button type="button" onClick={() => setShowExitConfirm(false)} className="rv-cta">
+                Continuar
               </button>
             </div>
           </div>
         </div>
       )}
-    </div>
+    </ReviewDesk>
   );
 }
