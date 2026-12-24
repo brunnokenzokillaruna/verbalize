@@ -1,0 +1,564 @@
+{
+  "lessonId": "fr-a1-v5-009",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Em que armário está a mochila?",
+  "goal": "Contar de 0 a 20 e pedir um armário pelo número.",
+  "startLabel": "Abrir a sala dos armários",
+  "newItems": [
+    {
+      "word": "zéro",
+      "pt": "zero",
+      "kind": "word",
+      "image": "/images/lessons/casier-0.webp"
+    },
+    {
+      "word": "un",
+      "pt": "um",
+      "kind": "word",
+      "image": "/images/lessons/casier-1.webp"
+    },
+    {
+      "word": "deux",
+      "pt": "dois",
+      "kind": "word",
+      "image": "/images/lessons/casier-2.webp"
+    },
+    {
+      "word": "trois",
+      "pt": "três",
+      "kind": "word",
+      "image": "/images/lessons/casier-3.webp"
+    },
+    {
+      "word": "quatre",
+      "pt": "quatro",
+      "kind": "word",
+      "image": "/images/lessons/casier-4.webp"
+    },
+    {
+      "word": "cinq",
+      "pt": "cinco",
+      "kind": "word",
+      "image": "/images/lessons/casier-5.webp"
+    },
+    {
+      "word": "six",
+      "pt": "seis",
+      "kind": "word",
+      "image": "/images/lessons/casier-6.webp"
+    },
+    {
+      "word": "sept",
+      "pt": "sete",
+      "kind": "word",
+      "image": "/images/lessons/casier-7.webp"
+    },
+    {
+      "word": "huit",
+      "pt": "oito",
+      "kind": "word",
+      "image": "/images/lessons/casier-8.webp"
+    },
+    {
+      "word": "neuf",
+      "pt": "nove",
+      "kind": "word",
+      "image": "/images/lessons/casier-9.webp"
+    },
+    {
+      "word": "dix",
+      "pt": "dez",
+      "kind": "word",
+      "image": "/images/lessons/casier-10.webp"
+    },
+    {
+      "word": "onze",
+      "pt": "onze",
+      "kind": "word",
+      "image": "/images/lessons/casier-11.webp"
+    },
+    {
+      "word": "douze",
+      "pt": "doze",
+      "kind": "word",
+      "image": "/images/lessons/casier-12.webp"
+    },
+    {
+      "word": "treize",
+      "pt": "treze",
+      "kind": "word",
+      "image": "/images/lessons/casier-13.webp"
+    },
+    {
+      "word": "quatorze",
+      "pt": "quatorze",
+      "kind": "word",
+      "image": "/images/lessons/casier-14.webp"
+    },
+    {
+      "word": "quinze",
+      "pt": "quinze",
+      "kind": "word",
+      "image": "/images/lessons/casier-15.webp"
+    },
+    {
+      "word": "seize",
+      "pt": "dezesseis",
+      "kind": "word",
+      "image": "/images/lessons/casier-16.webp"
+    },
+    {
+      "word": "dix-sept",
+      "pt": "dezessete",
+      "kind": "word",
+      "image": "/images/lessons/casier-17.webp"
+    },
+    {
+      "word": "dix-huit",
+      "pt": "dezoito",
+      "kind": "word",
+      "image": "/images/lessons/casier-18.webp"
+    },
+    {
+      "word": "dix-neuf",
+      "pt": "dezenove",
+      "kind": "word",
+      "image": "/images/lessons/casier-19.webp"
+    },
+    {
+      "word": "vingt",
+      "pt": "vinte",
+      "kind": "word",
+      "image": "/images/lessons/casier-20.webp"
+    },
+    {
+      "word": "le casier",
+      "pt": "o armário com chave",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/casiers-parede.webp",
+    "alt": "Sala de achados do aeroporto, com 21 armários numerados de 0 a 20.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "zéro",
+        "pt": "zero",
+        "sentence": "Zéro problème !",
+        "sentencePt": "Nenhum problema!",
+        "note": "Quase igual ao português, mas a força fica no fim: “zerô”.",
+        "image": "/images/lessons/casier-0.webp",
+        "x": 12.2,
+        "y": 30,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "un",
+        "pt": "um",
+        "sentence": "J'ai un problème.",
+        "sentencePt": "Eu tenho um problema.",
+        "note": "Sai pelo nariz, sem pronunciar o n.",
+        "image": "/images/lessons/casier-1.webp",
+        "x": 24.8,
+        "y": 30,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "deux",
+        "pt": "dois",
+        "sentence": "J'ai deux idées !",
+        "sentencePt": "Eu tenho duas ideias!",
+        "note": "Sozinho, o x é mudo. Antes de vogal, ele soa como z.",
+        "image": "/images/lessons/casier-2.webp",
+        "x": 37.4,
+        "y": 30,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "trois",
+        "pt": "três",
+        "sentence": "Voilà trois passeports.",
+        "sentencePt": "Aqui estão três passaportes.",
+        "note": "Soa “truá”. Aqui o s é mudo.",
+        "image": "/images/lessons/casier-3.webp",
+        "x": 50.0,
+        "y": 30,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "quatre",
+        "pt": "quatro",
+        "sentence": "Où est la porte quatre ?",
+        "sentencePt": "Onde fica o portão quatro?",
+        "note": "O qu soa como k: “katr”.",
+        "image": "/images/lessons/casier-4.webp",
+        "x": 62.6,
+        "y": 30,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "cinq",
+        "pt": "cinco",
+        "sentence": "Elle a cinq ans.",
+        "sentencePt": "Ela tem cinco anos.",
+        "note": "O q do fim soa como k.",
+        "image": "/images/lessons/casier-5.webp",
+        "x": 75.2,
+        "y": 30,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "six",
+        "pt": "seis",
+        "sentence": "Il a six ans.",
+        "sentencePt": "Ele tem seis anos.",
+        "note": "Sozinho soa “sis”. Antes de ans, o x soa como z.",
+        "image": "/images/lessons/casier-6.webp",
+        "x": 87.8,
+        "y": 30,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "sept",
+        "pt": "sete",
+        "sentence": "Où est la porte sept ?",
+        "sentencePt": "Onde fica o portão sete?",
+        "note": "O p é mudo: “sét”.",
+        "image": "/images/lessons/casier-7.webp",
+        "x": 12.2,
+        "y": 57,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "huit",
+        "pt": "oito",
+        "sentence": "Elle a huit ans.",
+        "sentencePt": "Ela tem oito anos.",
+        "note": "O h é mudo e o t do fim aparece.",
+        "image": "/images/lessons/casier-8.webp",
+        "x": 24.8,
+        "y": 57,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "neuf",
+        "pt": "nove",
+        "sentence": "Il a neuf ans.",
+        "sentencePt": "Ele tem nove anos.",
+        "note": "Curiosidade: antes de ans, o f soa como v.",
+        "image": "/images/lessons/casier-9.webp",
+        "x": 37.4,
+        "y": 57,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "dix",
+        "pt": "dez",
+        "sentence": "Il a dix ans.",
+        "sentencePt": "Ele tem dez anos.",
+        "note": "Funciona como six: sozinho, “dis”. Antes de ans, som de z.",
+        "image": "/images/lessons/casier-10.webp",
+        "x": 50.0,
+        "y": 57,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "onze",
+        "pt": "onze",
+        "sentence": "Voilà le casier onze.",
+        "sentencePt": "Aqui está o armário onze.",
+        "note": "De 11 a 16, todos terminam com som de z.",
+        "image": "/images/lessons/casier-11.webp",
+        "x": 62.6,
+        "y": 57,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "douze",
+        "pt": "doze",
+        "sentence": "Où est le casier douze ?",
+        "sentencePt": "Onde fica o armário doze?",
+        "note": "Vem de deux. O ou é o nosso “u”.",
+        "image": "/images/lessons/casier-12.webp",
+        "x": 75.2,
+        "y": 57,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "treize",
+        "pt": "treze",
+        "sentence": "Ils ont treize ans.",
+        "sentencePt": "Eles têm treze anos.",
+        "note": "Vem de trois. O ei soa como “é”.",
+        "image": "/images/lessons/casier-13.webp",
+        "x": 87.8,
+        "y": 57,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "quatorze",
+        "pt": "quatorze",
+        "sentence": "Où est la porte quatorze ?",
+        "sentencePt": "Onde fica o portão quatorze?",
+        "note": "Vem de quatre. O qu soa como k.",
+        "image": "/images/lessons/casier-14.webp",
+        "x": 12.2,
+        "y": 84,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "quinze",
+        "pt": "quinze",
+        "sentence": "Voilà le casier quinze.",
+        "sentencePt": "Aqui está o armário quinze.",
+        "note": "Escreve igual, mas o qu soa como k e o in sai pelo nariz.",
+        "image": "/images/lessons/casier-15.webp",
+        "x": 24.8,
+        "y": 84,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "seize",
+        "pt": "dezesseis",
+        "sentence": "Elles ont seize ans.",
+        "sentencePt": "Elas têm dezesseis anos.",
+        "note": "Vem de six. É o último com som de z no fim.",
+        "image": "/images/lessons/casier-16.webp",
+        "x": 37.4,
+        "y": 84,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "dix-sept",
+        "pt": "dezessete",
+        "sentence": "Où est le casier dix-sept ?",
+        "sentencePt": "Onde fica o armário dezessete?",
+        "note": "É uma soma: dix + sept. Do 17 ao 19 é assim.",
+        "image": "/images/lessons/casier-17.webp",
+        "x": 50.0,
+        "y": 84,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "dix-huit",
+        "pt": "dezoito",
+        "sentence": "Lucas et Marc ont dix-huit sacs !",
+        "sentencePt": "Lucas e Marc têm dezoito mochilas!",
+        "note": "Dix + huit. Aqui o x soa como z.",
+        "image": "/images/lessons/casier-18.webp",
+        "x": 62.6,
+        "y": 84,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "dix-neuf",
+        "pt": "dezenove",
+        "sentence": "Voilà la porte dix-neuf.",
+        "sentencePt": "Aqui está o portão dezenove.",
+        "note": "Dix + neuf. O x também soa como z.",
+        "image": "/images/lessons/casier-19.webp",
+        "x": 75.2,
+        "y": 84,
+        "width": 11.6,
+        "height": 22.8
+      },
+      {
+        "word": "vingt",
+        "pt": "vinte",
+        "sentence": "Julie a vingt ans.",
+        "sentencePt": "Julie tem vinte anos.",
+        "note": "Rima com o fim de brésilien. Sozinho, g e t são mudos.",
+        "image": "/images/lessons/casier-20.webp",
+        "x": 87.8,
+        "y": 84,
+        "width": 11.6,
+        "height": 22.8
+      }
+    ],
+    "facts": [
+      "há 21 armários (casiers) na parede",
+      "os armários têm os números de 0 a 20",
+      "todos os armários estão fechados"
+    ],
+    "notInScene": [
+      "le sac",
+      "le passeport",
+      "la valise"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Os achados do aeroporto"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Os mais difíceis: de 11 a 16",
+      "words": [
+        "onze",
+        "douze",
+        "treize",
+        "quatorze",
+        "quinze",
+        "seize"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque no número",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Le casier trois ? Voilà !",
+          "pt": "O armário três? Aqui está!",
+          "question": "Que armário Camille achou?",
+          "answer": "trois"
+        },
+        {
+          "id": "e2",
+          "audio": "Le casier treize, s'il vous plaît.",
+          "pt": "O armário treze, por favor.",
+          "question": "Que armário ela pede agora?",
+          "answer": "treize"
+        },
+        {
+          "id": "e3",
+          "audio": "Où est la porte six ?",
+          "pt": "Onde fica o portão seis?",
+          "question": "Que portão ela procura?",
+          "answer": "six"
+        },
+        {
+          "id": "e4",
+          "audio": "Julie et Marc ont seize ans.",
+          "pt": "Julie e Marc têm dezesseis anos.",
+          "question": "Quantos anos eles têm?",
+          "answer": "seize"
+        },
+        {
+          "id": "e5",
+          "audio": "Voilà quinze passeports !",
+          "pt": "Aqui estão quinze passaportes!",
+          "question": "Quantos passaportes são?",
+          "answer": "quinze"
+        },
+        {
+          "id": "e6",
+          "audio": "Pardon, où est le casier dix-neuf ?",
+          "pt": "Com licença, onde fica o armário dezenove?",
+          "question": "E agora, que armário ela procura?",
+          "answer": "dix-neuf"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Contar",
+      "cta": "Concluir a lição",
+      "title": "Conte com a Camille",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Trois, quatre, ___, six.",
+          "pt": "Três, quatro, cinco, seis.",
+          "options": [
+            "cinq",
+            "sept",
+            "quinze"
+          ],
+          "answer": "cinq",
+          "hint": "Conte nos dedos: o que vem depois de quatre?"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Dix, onze, ___, treize.",
+          "pt": "Dez, onze, doze, treze.",
+          "options": [
+            "deux",
+            "douze",
+            "seize"
+          ],
+          "answer": "douze",
+          "hint": "Vem depois de onze e também termina com som de z."
+        },
+        {
+          "kind": "complete",
+          "id": "d3",
+          "sentence": "Dix-sept, dix-huit, ___, vingt.",
+          "pt": "Dezessete, dezoito, dezenove, vinte.",
+          "options": [
+            "neuf",
+            "dix-neuf",
+            "seize"
+          ],
+          "answer": "dix-neuf",
+          "hint": "É uma soma, como os dois números antes dele."
+        },
+        {
+          "kind": "order",
+          "id": "d4",
+          "words": [
+            "Où est",
+            "le casier",
+            "quatorze ?"
+          ],
+          "pt": "Onde fica o armário quatorze?",
+          "answer": "Où est le casier quatorze ?",
+          "hint": "Comece com “onde fica”. O número vem depois da palavra armário."
+        },
+        {
+          "kind": "speak",
+          "id": "d5",
+          "task": "Cumprimente a agente e peça o armário 12, por favor.",
+          "model": [
+            "Bonjour, madame ! Le casier douze, s'il vous plaît."
+          ],
+          "mustHave": [
+            "um cumprimento",
+            "douze",
+            "s'il vous plaît"
+          ],
+          "help": "Bonjour ! Le casier…"
+        }
+      ],
+      "done": "De zéro a vingt! E a mochila? Continua na próxima lição."
+    }
+  ]
+}

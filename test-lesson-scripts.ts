@@ -22,7 +22,7 @@ import { renderLessonStatus, STATUS_FILES } from './scripts/lessons/statusReport
 import { scriptToHook } from './lib/lessonScripts/toHook';
 
 const ids = listSeedLessonIds();
-assert.equal(ids.length, 13);
+assert.equal(ids.length, 18);
 for (const id of ids) {
   assert.ok(hasLessonScript(id), `${id} is listed in ids.ts`);
   const script = getSeedLessonScript(id)!;
@@ -43,7 +43,7 @@ for (const id of ids) {
     assert.ok(existsSync(`public${path}`), `${path} exists`);
   }
 }
-assert.ok(!hasLessonScript('fr-a1-v5-007'));
+assert.ok(!hasLessonScript('fr-a1-v5-012'));
 assert.ok(!hasLessonScript(undefined));
 
 const cafe = getSeedLessonScript('fr-a1-v5-043')!;

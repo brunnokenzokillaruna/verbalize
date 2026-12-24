@@ -21,11 +21,22 @@ const plainWords = (s: string) =>
     .split(/\s+/)
     .filter(Boolean);
 
+/** "Lucas" is what the transcriber writes when it hears "L, U, C, A, S": back to letters. */
+function splitSpelled(heard: string[], target: string[]): string[] {
+  const spelled = new Set(
+    target
+      .join(' ')
+      .match(/(?<!\S)\S(?: \S(?!\S))+/g)
+      ?.map((run) => run.replace(/ /g, '')),
+  );
+  return heard.flatMap((w) => (spelled.has(w) && !target.includes(w) ? [...w] : [w]));
+}
+
 /** Which words of the sentence appear, in order, in what was heard. */
 export function compareWords(target: string, heard: string): HeardWord[] {
   const words = target.split(/\s+/).filter((w) => plainWords(w).length > 0);
   const a = words.map((w) => plainWords(w).join(' '));
-  const b = plainWords(heard).join(' ').split(' ');
+  const b = splitSpelled(plainWords(heard), a);
   // Longest common subsequence, so one extra word does not spoil the rest.
   const best = Array.from({ length: a.length + 1 }, () => new Array<number>(b.length + 1).fill(0));
   for (let i = a.length - 1; i >= 0; i--) {

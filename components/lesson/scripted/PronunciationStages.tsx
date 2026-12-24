@@ -186,8 +186,10 @@ function SpellingsView({
   const { speak } = useAudio(getSceneVoice(script.language, script.cast[0]?.name));
   return (
     <div className={STAGE}>
-      <StageTitle sub="Cada combinação tem o seu som. Toque nas palavras para ouvir.">
-        Como ler cada combinação
+      <StageTitle
+        sub={stage.spellingsSub ?? 'Cada combinação tem o seu som. Toque nas palavras para ouvir.'}
+      >
+        {stage.spellingsTitle ?? 'Como ler cada combinação'}
       </StageTitle>
       <ul className="border-border bg-surface divide-y divide-[var(--color-border)] rounded-2xl border">
         {stage.spellings.map((s) => (

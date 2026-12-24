@@ -87,11 +87,16 @@ const memoryStage = z.object({
   label: text,
   cta: text,
   title: text,
-  articles: z.object({
-    title: text,
-    options: z.array(text).min(2),
-    items: z.array(z.object({ id: text, noun: text, answer: text })).min(1),
-  }),
+  /** The words on the cards, when the scene has too many for one game. */
+  words: z.array(text).min(3).optional(),
+  /** Left out when the words take no article, like numbers. */
+  articles: z
+    .object({
+      title: text,
+      options: z.array(text).min(2),
+      items: z.array(z.object({ id: text, noun: text, answer: text })).min(1),
+    })
+    .optional(),
 });
 
 const listenTapStage = z.object({
@@ -345,6 +350,9 @@ const mouthStage = z.object({
     .length(2),
   trickTitle: text,
   trick: z.array(text).min(2),
+  /** Only when the list is not about combinations of letters. */
+  spellingsTitle: text.optional(),
+  spellingsSub: text.optional(),
   spellings: z.array(z.object({ letters: text, sound: text, words: z.array(text).min(1) })),
 });
 
