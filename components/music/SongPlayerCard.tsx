@@ -13,11 +13,14 @@ import { MUSIC_COVER } from './theme';
 export function SongPlayerCard({
   song,
   player,
+  noun = 'música',
   compact = false,
   action,
 }: {
-  song: SongLesson;
+  song: Pick<SongLesson, 'title' | 'language' | 'duration' | 'image'>;
   player: SongPlayer;
+  /** What is playing, for the labels. */
+  noun?: 'música' | 'conversa';
   /** Only the controls, without the scene. */
   compact?: boolean;
   /** Takes the place of the "from the start" button. */
@@ -31,7 +34,7 @@ export function SongPlayerCard({
         compact || !song.image ? 'shrink-0' : 'min-h-0 flex-1'
       }`}
       style={{ backgroundColor: MUSIC_COVER }}
-      aria-label={`Música: ${song.title}`}
+      aria-label={`${noun === 'música' ? 'Música' : 'Conversa'}: ${song.title}`}
     >
       {song.image && !compact && (
         <div className="relative min-h-24 w-full flex-1">
@@ -50,7 +53,7 @@ export function SongPlayerCard({
           type="button"
           onClick={() => (isPlaying ? player.pause() : player.play(progress >= 1 ? 0 : undefined))}
           disabled={isLoading}
-          aria-label={isPlaying ? 'Pausar a música' : 'Tocar a música'}
+          aria-label={`${isPlaying ? 'Pausar' : 'Tocar'} a ${noun}`}
           className={`bg-branco grid ${compact ? 'h-12 w-12' : 'h-16 w-16'} shrink-0 place-items-center rounded-full active:scale-95 ${FOCUS_RING}`}
           style={{ color: MUSIC_COVER }}
         >
@@ -90,7 +93,7 @@ export function SongPlayerCard({
       </div>
       {failed && (
         <p role="alert" className="px-5 pb-4 text-[15px]">
-          A música não carregou. Confira a internet e toque para tentar de novo.
+          A {noun} não carregou. Confira a internet e toque para tentar de novo.
         </p>
       )}
     </section>

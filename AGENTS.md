@@ -8,3 +8,4 @@ App de francês e inglês para brasileiros (Next.js, Firebase, Gemini, ElevenLab
 - Visual: `DESIGN.md`. Produto: `PRODUCT.md`. Currículo: `docs/curriculo-v6-frances.md`.
 - Converse com o dono do projeto em português do Brasil, em frases curtas. O merge só acontece quando ele pedir.
 - O repositório é público: nunca grave chaves, e-mails ou dados de alunos.
+- **Inglês em pausa:** o curso está fechado para reforma em `lib/pausedCourses.ts`. Tire `en` dessa lista para reabrir.

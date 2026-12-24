@@ -139,7 +139,7 @@ export function LanguageSwitcherSheet({
 
                   <span className="lsw-emblem" aria-hidden="true">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={`https://flagcdn.com/w80/${p.countryCode}.png`} alt="" />
+                    <img src={`/flags/${p.countryCode}.svg`} alt="" />
                   </span>
 
                   <span className="lsw-lang">{p.name}</span>

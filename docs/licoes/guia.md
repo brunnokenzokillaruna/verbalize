@@ -106,6 +106,16 @@ O Tuca é um tucano viajante e parceiro de viagem do aluno: caloroso, brincalhã
 
 As chaves `GEMINI_API_KEY` e `ELEVENLABS_API_KEY` vêm do ambiente. Nunca peça uma chave na conversa.
 
+## Podcast do tema
+
+Parada opcional no fim de cada tema, ao lado da música: "Allô, Paris ?", com Camille e Lucas. Cada episódio é uma conversa de cerca de 1:30 em cinco etapas: palavras, ouvir sem texto, ouvir com o texto, três perguntas e a escolha do final.
+
+1. Escreva `lib/podcasts/content/<id>.json` e registre o episódio em `lib/podcasts/index.ts`. As duas primeiras falas são a abertura fixa. Emoções, como `[laughs]`, ficam só em `say`, nunca em `text`.
+2. Reaproveite ilustrações das lições do tema. Sem imagem própria, um final usa a do episódio.
+3. **Só com o texto fechado**, veja o custo e grave com `scripts/podcast-audio.ts`. As gravações originais são pagas: guarde a pasta delas fora do repositório.
+4. Grave as palavras com `scripts/generate-lesson-audio.ts --write` e rode `scripts/podcast-catalog.ts` e `test-podcasts.ts`.
+5. Percorra o episódio nos dois tamanhos de celular, com a tradução e o texto da ligação abertos.
+
 ## Depois de publicada
 
 - A IA verifica a lição conforme os alunos a fazem, corrige erros e para quando ela fica estável (`lib/lessonScripts/lifecycle.ts`).

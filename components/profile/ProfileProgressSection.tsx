@@ -6,6 +6,7 @@ import { PASSPORT_COVERS } from '@/components/dashboard/passportCovers';
 import { LanguageFlag } from '@/components/LanguageFlag';
 import { MistakeListSheet } from '@/components/mistakes/MistakeListSheet';
 import { getPassportProgress } from '@/lib/curriculum/passportThemes';
+import { isCoursePaused } from '@/lib/pausedCourses';
 import { getCumulativeProductionBreakdown, getWeeklyProductionBreakdown } from '@/lib/productionStatsHelpers';
 import type { LessonMistakeDocument, SupportedLanguage, UserDocument } from '@/types';
 
@@ -47,7 +48,7 @@ function Mistakes({ mistakes, language }: { mistakes: LessonMistakeDocument[] | 
 
   const list = mistakes?.filter((m) => m.language === view) ?? [];
   const other = LANGUAGES.find((l) => l.lang !== view)!;
-  const otherCount = mistakes?.filter((m) => m.language === other.lang).length ?? 0;
+  const otherCount = isCoursePaused(other.lang) ? 0 : (mistakes?.filter((m) => m.language === other.lang).length ?? 0);
   const next = list[0];
   const review = (mistake: LessonMistakeDocument) => {
     if (mistake.id) router.push(`/review?id=${mistake.id}`);
@@ -128,9 +129,12 @@ function Passports({ profile, onOpenLanguageSheet }: { profile: UserDocument; on
                   {progress.started && `, nível ${progress.level}`}
                 </span>
                 {current && <span className="pf-tag">Em uso</span>}
+                {isCoursePaused(lang) && <span className="pf-tag is-paused">Em obras</span>}
               </span>
               <span className="pf-row-sub">
-                {progress.started || current
+                {isCoursePaused(lang) && !progress.started
+                  ? 'Volta com um curso novo'
+                  : progress.started || current
                   ? `${progress.lessonsDone} de ${progress.lessonsTotal} lições`
                   : 'Ainda não começou'}
               </span>
@@ -138,7 +142,7 @@ function Passports({ profile, onOpenLanguageSheet }: { profile: UserDocument; on
                 <span style={{ transform: `scaleX(${progress.lessonsDone > 0 ? Math.max(done, 0.02) : 0})` }} />
               </span>
             </span>
-            {!current && (
+            {!current && !isCoursePaused(lang) && (
               <button type="button" onClick={onOpenLanguageSheet} className="pf-btn is-quiet" aria-label={`Trocar para ${name}`}>
                 Trocar
               </button>
