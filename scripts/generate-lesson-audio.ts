@@ -18,7 +18,25 @@ const PARALLEL = 3;
 /** Mean volume of every file, so the waiter is as loud as the station agent. */
 const TARGET_DB = -20;
 /** Words the voice misreads when they stand alone, spelled the way they sound. */
-const SAY_AS: Record<string, string> = { pull: 'pul', eau: 'ô' };
+const SAY_AS: Record<string, string> = {
+  pull: 'pul',
+  eau: 'ô',
+  sept: 'cette',
+  // Names of the letters.
+  G: 'gé',
+  J: 'ji',
+  U: 'u',
+  I: 'i',
+  E: 'eux',
+  O: 'oh',
+  K: 'ka',
+  Q: 'cu',
+  'B, C, D, G, P, T, V': 'bé, cé, dé, gé, pé, té, vé.',
+  'F, L, M, N, R, S': 'effe, elle, emme, enne, erre, esse.',
+  'A, H, K': 'a, ache, ka.',
+  'I, J, X': 'i, ji, ix.',
+  'W, Y, Z': 'double vé, i grec, zède.',
+};
 const PUBLIC = join(__dirname, '..', 'public');
 
 const recordings = new Map<string, { file: string; voiceId: string; who: string; text: string }>();

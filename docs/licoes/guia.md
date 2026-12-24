@@ -30,6 +30,7 @@ O que está pronto e o que falta: [francês](controle-frances.md) e [inglês](co
 | `REVIEW` Revisão | nenhuma | O app monta com os erros de cada aluno. **Não escreva roteiro.** | |
 
 Use o arquivo modelo do mesmo tipo como ponto de partida e copie a quantidade de itens por etapa.
+Vocabulário com muitas palavras ou sem artigo (números, `fr-a1-v5-009`): em `memory`, escolha as cartas em `words` e deixe `articles` de fora.
 Os campos estão em `lib/lessonScripts/schema.ts` e as regras de coerência em `lib/lessonScripts/check.ts`.
 
 ## Como escrever

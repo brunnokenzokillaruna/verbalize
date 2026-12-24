@@ -32,10 +32,11 @@ function shuffled<T>(items: T[]): T[] {
 
 export function MemoryStage(props: StageProps<StageOf<'memory'>>) {
   const [round, setRound] = useState<'cards' | 'articles'>('cards');
-  return round === 'cards' ? (
-    <CardsRound {...props} onNext={() => setRound('articles')} />
+  const { articles } = props.stage;
+  return round === 'articles' && articles ? (
+    <ArticlesRound {...props} articles={articles} />
   ) : (
-    <ArticlesRound {...props} />
+    <CardsRound {...props} onNext={articles ? () => setRound('articles') : props.onNext} />
   );
 }
 
@@ -45,10 +46,12 @@ function CardsRound({ script, stage, onDetail, onNext }: StageProps<StageOf<'mem
   const { speak } = useAudio(getSceneVoice(script.language, script.cast[0]?.name));
   const [cards] = useState<Card[]>(() =>
     shuffled(
-      (script.scene?.objects ?? []).flatMap((o) => [
-        { key: `${o.word}-image`, word: o.word, image: o.image, pt: o.pt },
-        { key: `${o.word}-word`, word: o.word, image: null, pt: o.pt },
-      ]),
+      (script.scene?.objects ?? [])
+        .filter((o) => !stage.words || stage.words.includes(o.word))
+        .flatMap((o) => [
+          { key: `${o.word}-image`, word: o.word, image: o.image, pt: o.pt },
+          { key: `${o.word}-word`, word: o.word, image: null, pt: o.pt },
+        ]),
     ),
   );
   const [open, setOpen] = useState<Card[]>([]);
@@ -134,11 +137,13 @@ function CardsRound({ script, stage, onDetail, onNext }: StageProps<StageOf<'mem
       </div>
       <TucaSays expression={matched.length === total ? 'animado' : 'pensativo'}>
         {matched.length === total
-          ? 'Todos os pares! Agora vem a parte dos artigos.'
+          ? stage.articles
+            ? 'Todos os pares! Agora vem a parte dos artigos.'
+            : 'Todos os pares! Agora só de ouvido.'
           : 'Vire duas cartas: uma imagem e a palavra dela.'}
       </TucaSays>
       <NextBar
-        label="Continuar"
+        label={stage.articles ? 'Continuar' : stage.cta}
         disabledLabel={matched.length < total ? `Ache os ${total} pares` : null}
         onClick={onNext}
       />
@@ -146,11 +151,20 @@ function CardsRound({ script, stage, onDetail, onNext }: StageProps<StageOf<'mem
   );
 }
 
-function ArticlesRound({ script, stage, onItem, onDetail, onNext }: StageProps<StageOf<'memory'>>) {
+function ArticlesRound({
+  script,
+  stage,
+  articles,
+  onItem,
+  onDetail,
+  onNext,
+}: StageProps<StageOf<'memory'>> & {
+  articles: NonNullable<StageOf<'memory'>['articles']>;
+}) {
   const { play } = useSoundEffects();
   const { speak } = useAudio(getSceneVoice(script.language, script.cast[0]?.name));
   const { miss, done } = useFirstTry(onItem);
-  const { items, options, title } = stage.articles;
+  const { items, options, title } = articles;
   const [index, setIndex] = useState(0);
   const [wrong, setWrong] = useState<string[]>([]);
   const [solved, setSolved] = useState(false);

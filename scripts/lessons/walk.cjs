@@ -161,18 +161,19 @@ async function main() {
       const cards = main.locator('.flex-wrap button');
       const wordOf = [];
       await shot('memory');
-      for (let i = 0; i < objects.length * 2; i++) {
+      const played = objects.filter((o) => !stage.words || stage.words.includes(o.word));
+      for (let i = 0; i < played.length * 2; i++) {
         await cards.nth(i).click();
         const label = (await cards.nth(i).getAttribute('aria-label')).replace('Imagem: ', '');
         wordOf.push(objects.find((o) => o.pt === label || o.word === label).word);
         await page.waitForTimeout(40);
       }
       await page.waitForTimeout(1300);
-      for (const { word } of objects)
+      for (const { word } of played)
         for (const [i, found] of wordOf.entries()) if (found === word) await cards.nth(i).click();
       await shot('pares');
       await next();
-      for (const item of stage.articles.items) {
+      for (const item of stage.articles?.items ?? []) {
         await press(item.answer);
         await shot('artigo');
         await next();

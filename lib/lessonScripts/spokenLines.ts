@@ -43,7 +43,7 @@ function stageLines(
     case 'memory':
       return by(main, [
         ...objects.map((o) => o.word),
-        ...stage.articles.items.map((i) => joinArticle(i.answer, i.noun)),
+        ...(stage.articles?.items ?? []).map((i) => joinArticle(i.answer, i.noun)),
       ]);
     case 'listen-tap':
       return by(

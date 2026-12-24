@@ -1,0 +1,244 @@
+{
+  "lessonId": "fr-a1-v5-011",
+  "language": "fr",
+  "tag": "PRON",
+  "question": "Você sabe soletrar em francês?",
+  "goal": "Dizer as letras em francês e soletrar um nome.",
+  "startLabel": "Soletrar para a agente",
+  "newItems": [
+    {
+      "word": "comment ça s'écrit ?",
+      "pt": "como se escreve?",
+      "kind": "expression"
+    },
+    {
+      "word": "ça s'écrit…",
+      "pt": "se escreve…",
+      "kind": "chunk"
+    },
+    {
+      "word": "accent aigu",
+      "pt": "acento agudo",
+      "kind": "collocation"
+    },
+    {
+      "word": "un bébé",
+      "pt": "um bebê",
+      "kind": "word"
+    },
+    {
+      "word": "occupé, occupée",
+      "pt": "ocupado, ocupada",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "contrast",
+      "label": "Diferença",
+      "cta": "Ver a boca",
+      "title": "Que letra você ouviu?",
+      "subtitle": "A agente precisa do nome do Lucas, letra por letra. Ouça quantas vezes quiser.",
+      "items": [
+        {
+          "id": "o1",
+          "options": [
+            {
+              "word": "G",
+              "pt": "de Gabriel"
+            },
+            {
+              "word": "J",
+              "pt": "de Julie"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o2",
+          "options": [
+            {
+              "word": "U",
+              "pt": "de Ursula"
+            },
+            {
+              "word": "I",
+              "pt": "de Isabela"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o3",
+          "options": [
+            {
+              "word": "E",
+              "pt": "de Eva"
+            },
+            {
+              "word": "O",
+              "pt": "de Olívia"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o4",
+          "options": [
+            {
+              "word": "K",
+              "pt": "de Karina"
+            },
+            {
+              "word": "Q",
+              "pt": "de Quebec"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o5",
+          "options": [
+            {
+              "word": "U",
+              "pt": "de Ursula"
+            },
+            {
+              "word": "I",
+              "pt": "de Isabela"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o6",
+          "options": [
+            {
+              "word": "G",
+              "pt": "de Gabriel"
+            },
+            {
+              "word": "J",
+              "pt": "de Julie"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "hint": "G termina em “ê” e J termina em “i”. O U e o Q têm o som de tu. O E faz bico."
+    },
+    {
+      "type": "mouth",
+      "label": "Boca",
+      "cta": "Gravar a minha voz",
+      "title": "A letra E faz bico",
+      "subtitle": "Em E e O os lábios fazem bico. Só a língua muda de lugar.",
+      "sounds": [
+        {
+          "word": "E",
+          "pt": "letra e",
+          "tongue": "front",
+          "caption": "Língua na frente"
+        },
+        {
+          "word": "O",
+          "pt": "letra o",
+          "tongue": "back",
+          "caption": "Língua atrás"
+        }
+      ],
+      "trickTitle": "Truque para dizer a letra E",
+      "trick": [
+        "Diga “êêê” e segure",
+        "Sem mexer a língua, faça bico",
+        "Saiu a letra E em francês"
+      ],
+      "spellingsTitle": "O alfabeto em família",
+      "spellingsSub": "Toque em cada grupo para ouvir.",
+      "spellings": [
+        {
+          "letters": "bê",
+          "sound": "terminam em “ê”",
+          "words": [
+            "B, C, D, G, P, T, V"
+          ]
+        },
+        {
+          "letters": "éf",
+          "sound": "começam com “é”",
+          "words": [
+            "F, L, M, N, R, S"
+          ]
+        },
+        {
+          "letters": "a",
+          "sound": "têm a vogal “a”",
+          "words": [
+            "A, H, K"
+          ]
+        },
+        {
+          "letters": "i",
+          "sound": "têm a vogal “i”",
+          "words": [
+            "I, J, X"
+          ]
+        },
+        {
+          "letters": "!",
+          "sound": "têm nome especial",
+          "words": [
+            "W, Y, Z"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "label": "Gravar",
+      "cta": "Ir para o trava-língua",
+      "title": "Grave e compare",
+      "subtitle": "Ouça a voz nativa, grave a sua e escute as duas.",
+      "items": [
+        {
+          "id": "g1",
+          "text": "Comment ça s'{é}crit ?",
+          "pt": "Como se escreve?",
+          "tip": "É a pergunta da agente. O t do fim é mudo."
+        },
+        {
+          "id": "g2",
+          "text": "Ça s'écrit L, {U}, C, A, S.",
+          "pt": "Se escreve L, U, C, A, S.",
+          "tip": "A letra marcada tem o som de tu: bico, com a língua na frente."
+        },
+        {
+          "id": "g3",
+          "text": "Gagné : {G}, A, {G}, N, E accent aigu.",
+          "pt": "Gagné: G, A, G, N, E com acento agudo.",
+          "tip": "As letras marcadas rimam com o B. Accent aigu é o acento agudo."
+        }
+      ]
+    },
+    {
+      "type": "twister",
+      "label": "Trava-língua",
+      "cta": "Concluir a lição",
+      "title": "As letras viram frase",
+      "subtitle": "A mochila estava no armário 12!",
+      "id": "tl",
+      "text": "{Bébé} est {occupé} et a une {idée} !",
+      "pt": "O bebê está ocupado e tem uma ideia!",
+      "tip": "Agora diga BB, OQP e ID em francês: as palavras marcadas aparecem."
+    }
+  ]
+}
