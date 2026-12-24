@@ -62,6 +62,7 @@ export function LessonCompleteScreen({
           size={168}
           expression={pct >= 80 ? 'animado' : 'feliz'}
           motion={pct >= 60 ? 'comemorar' : 'acenar'}
+          accessory={lessonTag === 'MISS' ? 'capelo' : 'auto'}
         />
         {isPerfect && (
           <span className="absolute top-0 -right-3 text-2xl animate-bounce" aria-hidden>⭐</span>
