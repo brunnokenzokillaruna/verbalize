@@ -1,0 +1,810 @@
+{
+  "id": "fr-chambre-dix-neuf",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-019",
+  "title": "Chambre dix-neuf",
+  "titlePt": "Quarto dezenove",
+  "goal": "Descubra por que tem um senhor dormindo no quarto do Lucas.",
+  "image": {
+    "src": "/images/lessons/hotel-recepcao.webp",
+    "alt": "Lucas recebe a chave na recepção do hotel, com Camille ao lado"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-04.mp3",
+  "duration": 96.03,
+  "words": [
+    {
+      "word": "un monsieur",
+      "pt": "um senhor"
+    },
+    {
+      "word": "dans",
+      "pt": "dentro de, em"
+    },
+    {
+      "word": "le lit",
+      "pt": "a cama"
+    },
+    {
+      "word": "à l'envers",
+      "pt": "de cabeça para baixo"
+    }
+  ],
+  "question": {
+    "text": "Por que havia um homem no quarto?",
+    "options": [
+      "Porque o hotel vendeu o quarto duas vezes.",
+      "Porque era um amigo da Camille.",
+      "Porque Lucas entrou no quarto errado."
+    ],
+    "answer": "Porque Lucas entrou no quarto errado.",
+    "why": "Ele leu a chave de cabeça para baixo: 61 virou 19."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Allô, Camille ? Je suis à l'hôtel.",
+      "pt": "Alô, Camille? Estou no hotel.",
+      "times": [
+        [5.45, 5.93],
+        [6.01, 6.78],
+        [6.84, 6.89],
+        [6.93, 7.05],
+        [7.13, 7.16],
+        [7.18, 7.87]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Enfin ! C'est un grand hôtel ?",
+      "pt": "Finalmente! É um hotel grande?",
+      "times": [
+        [8.18, 9.25],
+        [9.27, 9.38],
+        [9.46, 9.54],
+        [9.62, 9.7],
+        [9.78, 10.36]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Non, c'est un petit hôtel. Il y a un chat à la réception !",
+      "pt": "Não, é um hotel pequeno. Tem um gato na recepção!",
+      "times": [
+        [10.75, 11.23],
+        [11.27, 11.39],
+        [11.47, 11.63],
+        [11.71, 11.95],
+        [12.15, 12.75],
+        [12.79, 12.83],
+        [12.91, 12.94],
+        [12.96, 12.99],
+        [13.03, 13.07],
+        [13.15, 13.31],
+        [13.35, 13.39],
+        [13.43, 13.47],
+        [13.55, 14.17]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Super ! Tu as la clé ?",
+      "pt": "Que bom! Você está com a chave?",
+      "times": [
+        [14.68, 15.61],
+        [15.67, 15.72],
+        [15.76, 15.8],
+        [15.84, 15.88],
+        [15.96, 16.37]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Oui ! Une nouvelle chambre : la dix-neuf.",
+      "pt": "Sim! Um quarto novo: o dezenove.",
+      "say": "[excited] Oui ! Une nouvelle chambre : la dix-neuf.",
+      "times": [
+        [16.69, 17.3],
+        [17.36, 17.41],
+        [17.49, 17.73],
+        [17.81, 18.4],
+        [18.42, 18.45],
+        [18.61, 19.37]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Il y a un ascenseur ?",
+      "pt": "Tem elevador?",
+      "times": [
+        [19.74, 19.82],
+        [19.86, 19.9],
+        [19.94, 19.98],
+        [20.02, 20.06],
+        [20.14, 20.84]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Non. Il y a des escaliers. Beaucoup d'escaliers !",
+      "pt": "Não. Tem escadas. Muitas escadas!",
+      "times": [
+        [21.27, 21.83],
+        [21.87, 21.91],
+        [21.99, 22.02],
+        [22.04, 22.07],
+        [22.15, 22.23],
+        [22.39, 23.11],
+        [23.19, 23.67],
+        [23.71, 24.45]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Et la chambre, ça va ?",
+      "pt": "E o quarto, é bom?",
+      "times": [
+        [24.76, 24.8],
+        [24.88, 24.96],
+        [25.04, 25.52],
+        [25.6, 25.68],
+        [25.76, 26.1]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Oui. Il y a une table, il y a une lampe…",
+      "pt": "Sim. Tem uma mesa, tem um abajur...",
+      "times": [
+        [26.45, 26.97],
+        [27.01, 27.05],
+        [27.13, 27.16],
+        [27.18, 27.21],
+        [27.29, 27.37],
+        [27.61, 28.09],
+        [28.13, 28.17],
+        [28.25, 28.28],
+        [28.3, 28.33],
+        [28.41, 28.49],
+        [28.65, 29.19]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Il y a une fenêtre ?",
+      "pt": "Tem janela?",
+      "times": [
+        [29.46, 29.54],
+        [29.62, 29.65],
+        [29.67, 29.7],
+        [29.78, 29.86],
+        [29.94, 30.48]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Oui, une grande fenêtre. Et il y a des valises.",
+      "pt": "Sim, uma janela grande. E tem malas.",
+      "times": [
+        [30.83, 31.23],
+        [31.35, 31.47],
+        [31.55, 31.87],
+        [31.95, 32.67],
+        [32.79, 32.91],
+        [32.99, 33.07],
+        [33.15, 33.18],
+        [33.2, 33.23],
+        [33.31, 33.39],
+        [33.47, 34.07]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Des valises ? Ce sont les valises de qui ?",
+      "pt": "Malas? São as malas de quem?",
+      "times": [
+        [34.44, 34.6],
+        [34.68, 35.69],
+        [35.75, 35.8],
+        [35.84, 35.96],
+        [36, 36.04],
+        [36.12, 36.36],
+        [36.4, 36.44],
+        [36.52, 36.96]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Je ne sais pas. Ce n'est pas mon sac.",
+      "pt": "Não sei. Não é a minha mochila.",
+      "times": [
+        [37.41, 37.49],
+        [37.57, 37.61],
+        [37.65, 37.81],
+        [37.89, 38.29],
+        [38.33, 38.37],
+        [38.45, 38.53],
+        [38.57, 38.61],
+        [38.69, 38.85],
+        [38.89, 39.39]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Il y a un lit ?",
+      "pt": "Tem uma cama?",
+      "times": [
+        [39.74, 39.82],
+        [39.86, 39.9],
+        [39.94, 39.98],
+        [40.02, 40.06],
+        [40.14, 40.54]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Oui, il y a un lit. Et il y a… un monsieur.",
+      "pt": "Sim, tem uma cama. E tem... um senhor.",
+      "say": "[hesitates] Oui, il y a un lit. Et il y a… un monsieur.",
+      "times": [
+        [41.11, 41.59],
+        [41.67, 41.75],
+        [41.78, 41.8],
+        [41.83, 41.91],
+        [41.95, 41.99],
+        [42.07, 42.71],
+        [42.79, 42.87],
+        [42.95, 43.03],
+        [43.11, 43.15],
+        [43.19, 43.99],
+        [44.03, 44.07],
+        [44.15, 44.81]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Un monsieur ? Où ?",
+      "pt": "Um senhor? Onde?",
+      "say": "[surprised] Un monsieur ? Où ?",
+      "times": [
+        [45.19, 45.21],
+        [45.28, 46.19],
+        [46.21, 46.65]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Dans le lit !",
+      "pt": "Na cama!",
+      "say": "[whispers] Dans le lit !",
+      "times": [
+        [47.18, 47.21],
+        [47.25, 47.29],
+        [47.37, 47.87]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Dans ton lit ?",
+      "pt": "Na sua cama?",
+      "times": [
+        [48.34, 48.5],
+        [48.66, 48.9],
+        [48.98, 49.48]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Oui ! Il est là, avec un pyjama bleu.",
+      "pt": "Sim! Está aqui, de pijama azul.",
+      "times": [
+        [49.83, 50.48],
+        [50.54, 50.59],
+        [50.63, 50.67],
+        [50.75, 51.15],
+        [51.27, 51.39],
+        [51.47, 51.55],
+        [51.63, 51.95],
+        [52.03, 52.31]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Lucas ! Et toi, tu es où ?",
+      "pt": "Lucas! E você, onde está?",
+      "say": "[gasps] Lucas ! Et toi, tu es où ?",
+      "times": [
+        [53.4, 54.17],
+        [54.23, 54.28],
+        [54.4, 54.68],
+        [54.72, 54.76],
+        [54.84, 54.92],
+        [54.96, 55.24]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Derrière la lampe.",
+      "pt": "Atrás da luminária.",
+      "times": [
+        [55.65, 55.97],
+        [56.05, 56.13],
+        [56.25, 56.77]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Allô, monsieur !",
+      "pt": "Alô, senhor!",
+      "say": "[shouts] Allô, monsieur !",
+      "times": [
+        [57.1, 57.42],
+        [57.54, 58.22]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Chut ! Il a sommeil.",
+      "pt": "Psiu! Ele está com sono.",
+      "say": "[whispers] Chut ! Il a sommeil.",
+      "times": [
+        [58.63, 59.22],
+        [59.24, 59.27],
+        [59.35, 59.43],
+        [59.51, 60.27]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Lucas, tu as une clé, oui ou non ?",
+      "pt": "Lucas, você tem uma chave, sim ou não?",
+      "times": [
+        [60.64, 61.2],
+        [61.28, 61.36],
+        [61.4, 61.44],
+        [61.52, 61.6],
+        [61.72, 62],
+        [62.08, 62.32],
+        [62.4, 62.44],
+        [62.48, 62.86]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Oui, voilà la clé. Un et neuf.",
+      "pt": "Sim, aqui está a chave. Um e nove.",
+      "times": [
+        [63.21, 63.69],
+        [63.77, 63.97],
+        [64.01, 64.09],
+        [64.21, 64.73],
+        [64.81, 64.89],
+        [65.21, 65.29],
+        [65.37, 65.85]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Et sur la porte, il y a un numéro ?",
+      "pt": "E na porta, tem um número?",
+      "times": [
+        [66.26, 66.34],
+        [66.42, 66.5],
+        [66.58, 66.66],
+        [66.74, 67.14],
+        [67.18, 67.22],
+        [67.3, 67.34],
+        [67.38, 67.42],
+        [67.46, 67.5],
+        [67.54, 68.1]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Oui, un et neuf aussi. Dix-neuf !",
+      "pt": "Sim, um e nove também. Dezenove!",
+      "times": [
+        [68.43, 68.99],
+        [69.07, 69.15],
+        [69.31, 69.39],
+        [69.43, 69.63],
+        [69.75, 70.35],
+        [70.39, 71.08]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "La porte est bonne, la clé est bonne…",
+      "pt": "A porta está certa, a chave está certa...",
+      "say": "[confused] La porte est bonne, la clé est bonne…",
+      "times": [
+        [71.56, 71.64],
+        [71.8, 72.04],
+        [72.12, 72.28],
+        [72.4, 73],
+        [73.08, 73.16],
+        [73.32, 73.56],
+        [73.68, 73.8],
+        [73.92, 74.52]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "Et le monsieur n'est pas bon !",
+      "pt": "E o senhor não está certo!",
+      "times": [
+        [74.85, 74.93],
+        [75.01, 75.09],
+        [75.17, 75.57],
+        [75.65, 75.89],
+        [75.97, 76.13],
+        [76.25, 76.63]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Camille",
+      "text": "Et le nom de l'hôtel, sur la clé ?",
+      "pt": "E o nome do hotel, na chave?",
+      "times": [
+        [76.94, 77.02],
+        [77.06, 77.1],
+        [77.18, 77.26],
+        [77.34, 77.38],
+        [77.42, 77.98],
+        [78.06, 78.14],
+        [78.18, 78.22],
+        [78.3, 78.68]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Lucas",
+      "text": "Ah, le nom est à l'envers. C'est bizarre.",
+      "pt": "Ah, o nome está de cabeça para baixo. Que estranho.",
+      "times": [
+        [79.11, 79.67],
+        [79.75, 79.83],
+        [79.91, 79.99],
+        [80.07, 80.15],
+        [80.19, 80.23],
+        [80.31, 81.19],
+        [81.23, 81.35],
+        [81.43, 82.11]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Camille",
+      "text": "Lucas ! La clé est à l'envers !",
+      "pt": "Lucas! A chave está de cabeça para baixo!",
+      "say": "[laughs] Lucas ! La clé est à l'envers !",
+      "times": [
+        [82.88, 83.65],
+        [83.71, 83.76],
+        [83.84, 84],
+        [84.08, 84.16],
+        [84.24, 84.28],
+        [84.32, 85.1]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Lucas",
+      "text": "Oh ! Ce n'est pas dix-neuf. C'est soixante et un !",
+      "pt": "Ah! Não é dezenove. É sessenta e um!",
+      "say": "[gasps] Oh ! Ce n'est pas dix-neuf. C'est soixante et un !",
+      "times": [
+        [86.05, 86.6],
+        [86.62, 86.65],
+        [86.69, 86.81],
+        [86.85, 86.89],
+        [86.97, 87.85],
+        [87.89, 88.01],
+        [88.09, 88.49],
+        [88.53, 88.57],
+        [88.65, 88.99]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Camille",
+      "text": "Bonne nuit, monsieur dix-neuf !",
+      "pt": "Boa noite, senhor dezenove!",
+      "say": "[laughs] Bonne nuit, monsieur dix-neuf !",
+      "times": [
+        [90.3, 90.5],
+        [90.54, 90.74],
+        [90.82, 90.98],
+        [91.06, 91.71]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Lucas",
+      "text": "Pardon, monsieur. Je vais à la chambre soixante et un.",
+      "pt": "Desculpe, senhor. Vou para o quarto sessenta e um.",
+      "say": "[whispers] Pardon, monsieur. Je vais à la chambre soixante et un.",
+      "times": [
+        [92.18, 92.47],
+        [92.51, 93.15],
+        [93.19, 93.23],
+        [93.31, 93.39],
+        [93.42, 93.44],
+        [93.47, 93.55],
+        [93.63, 93.87],
+        [93.95, 94.35],
+        [94.39, 94.43],
+        [94.51, 94.83]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "O que NÃO aparece na descrição do quarto?",
+      "options": [
+        "Uma mesa",
+        "Um abajur",
+        "Uma televisão"
+      ],
+      "answer": "Uma televisão",
+      "why": "Ele cita une table, une lampe e un lit.",
+      "lineId": "l11"
+    },
+    {
+      "text": "O que o homem estava fazendo?",
+      "options": [
+        "Procurando a chave",
+        "Dormindo",
+        "Trabalhando"
+      ],
+      "answer": "Dormindo",
+      "why": "Lucas diz: il a sommeil, ele está com sono.",
+      "lineId": "l25"
+    },
+    {
+      "text": "Qual é o quarto certo?",
+      "options": [
+        "69",
+        "61",
+        "19"
+      ],
+      "answer": "61",
+      "why": "Soixante et un é sessenta e um.",
+      "lineId": "l35"
+    }
+  ],
+  "choice": {
+    "prompt": "Agora são três portas no corredor. Ouça e escolha a porta do Lucas.",
+    "caller": "Lucas",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-04-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Rebonjour ! Il y a trois portes : A, B et C.",
+        "pt": "Oi de novo! Tem três portas: A, B e C.",
+        "times": [
+          [0.3, 1.47],
+          [1.53, 1.58],
+          [1.61, 1.63],
+          [1.66, 1.74],
+          [1.82, 1.98],
+          [2.06, 2.86],
+          [2.94, 3.22],
+          [3.42, 3.82],
+          [3.86, 3.9],
+          [4.06, 4.3]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Porte A, il n'y a pas de lit. Il y a des valises.",
+        "pt": "Porta A, não tem cama. Tem malas.",
+        "times": [
+          [4.73, 5.19],
+          [5.27, 5.59],
+          [6.03, 6.07],
+          [6.15, 6.2],
+          [6.23, 6.31],
+          [6.35, 6.39],
+          [6.47, 6.55],
+          [6.67, 7.11],
+          [7.19, 7.27],
+          [7.3, 7.32],
+          [7.35, 7.39],
+          [7.43, 7.51],
+          [7.59, 8.45]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Porte B, il y a le monsieur.",
+        "pt": "Porta B, tem o senhor.",
+        "times": [
+          [8.72, 9.04],
+          [9.12, 9.68],
+          [9.76, 9.84],
+          [9.87, 9.89],
+          [9.92, 10],
+          [10.04, 10.08],
+          [10.16, 10.98]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Lucas",
+        "text": "Porte C, il y a un lit et une lampe, et il n'y a pas de monsieur !",
+        "pt": "Porta C, tem uma cama e um abajur, e não tem senhor nenhum!",
+        "times": [
+          [11.29, 11.61],
+          [11.69, 12.25],
+          [12.33, 12.41],
+          [12.44, 12.46],
+          [12.49, 12.65],
+          [12.73, 12.81],
+          [12.89, 13.13],
+          [13.17, 13.21],
+          [13.29, 13.37],
+          [13.45, 14.01],
+          [14.05, 14.09],
+          [14.13, 14.17],
+          [14.25, 14.33],
+          [14.41, 14.49],
+          [14.57, 14.65],
+          [14.69, 14.73],
+          [14.85, 15.37]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "La porte B",
+        "pt": "A porta B",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Pardon, monsieur ! Pardon ! Au revoir, monsieur !",
+            "pt": "Desculpe, senhor! Desculpe! Até logo, senhor!",
+            "say": "[hesitates] Pardon, monsieur ! Pardon ! Au revoir, monsieur !",
+            "times": [
+              [16.61, 16.93],
+              [17.01, 17.65],
+              [17.73, 18.37],
+              [18.45, 18.53],
+              [18.57, 18.81],
+              [18.85, 19.57]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "La porte A",
+        "pt": "A porta A",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Des valises, des valises… Mais où est le lit ?",
+            "pt": "Malas, malas... Mas cadê a cama?",
+            "say": "[surprised] Des valises, des valises… Mais où est le lit ?",
+            "times": [
+              [20.73, 20.89],
+              [21.01, 21.69],
+              [21.77, 21.85],
+              [21.97, 22.97],
+              [23.09, 23.21],
+              [23.29, 23.37],
+              [23.41, 23.45],
+              [23.53, 23.61],
+              [23.73, 24.09]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "La porte C",
+        "pt": "A porta C",
+        "right": true,
+        "image": {
+          "src": "/images/lessons/musica-tema-04.webp",
+          "alt": "Lucas com a chave do quarto, ao lado de Camille"
+        },
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Un lit ! Et il n'y a pas de monsieur ! Bonsoir, Paris !",
+            "pt": "Uma cama! E sem senhor nenhum! Boa noite, Paris!",
+            "say": "[excited] Un lit ! Et il n'y a pas de monsieur ! Bonsoir, Paris !",
+            "times": [
+              [25.17, 25.25],
+              [25.33, 26],
+              [26.02, 26.05],
+              [26.09, 26.13],
+              [26.17, 26.26],
+              [26.32, 26.37],
+              [26.41, 26.45],
+              [26.49, 26.53],
+              [26.65, 27.44],
+              [27.54, 27.97],
+              [28.05, 28.75]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Camille",
+            "text": "Bonsoir, chambre soixante et un !",
+            "pt": "Boa noite, quarto sessenta e um!",
+            "times": [
+              [29.1, 29.66],
+              [29.74, 30.06],
+              [30.1, 30.46],
+              [30.54, 30.58],
+              [30.62, 31.02]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

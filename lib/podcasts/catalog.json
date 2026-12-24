@@ -22,5 +22,21 @@
     "title": "Bienvenue à l'aéroport",
     "goal": "Descubra por que o trem do Lucas está cheio de malas.",
     "duration": 95.69
+  },
+  {
+    "id": "fr-chambre-dix-neuf",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-019",
+    "title": "Chambre dix-neuf",
+    "goal": "Descubra por que tem um senhor dormindo no quarto do Lucas.",
+    "duration": 96.03
+  },
+  {
+    "id": "fr-qui-est-croissant",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-001",
+    "title": "Qui est Croissant ?",
+    "goal": "Conheça os vizinhos da Camille e descubra quem é o Croissant.",
+    "duration": 89.04
   }
 ]

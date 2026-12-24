@@ -1,0 +1,715 @@
+{
+  "id": "fr-qui-est-croissant",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v6-001",
+  "title": "Qui est Croissant ?",
+  "titlePt": "Quem é o Croissant?",
+  "goal": "Conheça os vizinhos da Camille e descubra quem é o Croissant.",
+  "image": {
+    "src": "/images/lessons/musica-tema-05.webp",
+    "alt": "Camille e Lucas numa festa com os vizinhos"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-05.mp3",
+  "duration": 89.04,
+  "words": [
+    {
+      "word": "un voisin, une voisine",
+      "pt": "um vizinho, uma vizinha"
+    },
+    {
+      "word": "un chat",
+      "pt": "um gato"
+    },
+    {
+      "word": "gentil",
+      "pt": "simpático"
+    },
+    {
+      "word": "tout le monde",
+      "pt": "todo mundo"
+    },
+    {
+      "word": "une fête",
+      "pt": "uma festa"
+    }
+  ],
+  "question": {
+    "text": "Quem é Croissant?",
+    "options": [
+      "O vizinho de cima",
+      "O padeiro da rua",
+      "O gato da Camille"
+    ],
+    "answer": "O gato da Camille",
+    "why": "Camille diz: c'est mon chat."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Lucas, voici mes voisins !",
+      "pt": "Lucas, estes são os meus vizinhos!",
+      "times": [
+        [5.45, 5.93],
+        [6.17, 6.41],
+        [6.49, 6.65],
+        [6.69, 7.35]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Bonsoir, tout le monde !",
+      "pt": "Boa noite, todo mundo!",
+      "say": "[excited] Bonsoir, tout le monde !",
+      "times": [
+        [7.82, 8.14],
+        [8.18, 8.26],
+        [8.3, 8.34],
+        [8.46, 9.02]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Tout le monde, voici Lucas. C'est un ami de Montréal.",
+      "pt": "Pessoal, este é o Lucas. É um amigo de Montreal.",
+      "say": "[laughs] Tout le monde, voici Lucas. C'est un ami de Montréal.",
+      "times": [
+        [10.38, 10.43],
+        [10.47, 10.51],
+        [10.59, 10.99],
+        [11.07, 11.39],
+        [11.51, 12.03],
+        [12.08, 12.19],
+        [12.23, 12.27],
+        [12.35, 12.51],
+        [12.55, 12.59],
+        [12.67, 13.31]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Oui, c'est moi ! Je suis le voisin du monsieur qui a sommeil !",
+      "pt": "Sim, sou eu! Sou o vizinho do senhor que está com sono!",
+      "times": [
+        [13.64, 13.96],
+        [14, 14.12],
+        [14.2, 14.79],
+        [14.81, 14.84],
+        [14.92, 15],
+        [15.04, 15.08],
+        [15.16, 15.48],
+        [15.56, 15.64],
+        [15.76, 15.96],
+        [16, 16.04],
+        [16.12, 16.2],
+        [16.28, 16.94]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Voici monsieur Martin. Il est gentil.",
+      "pt": "Este é o senhor Martin. Ele é simpático.",
+      "times": [
+        [17.25, 17.57],
+        [17.69, 17.89],
+        [18.13, 18.61],
+        [18.69, 18.77],
+        [18.81, 18.85],
+        [18.93, 19.55]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Il a quel âge ?",
+      "pt": "Quantos anos ele tem?",
+      "times": [
+        [19.9, 19.98],
+        [20.02, 20.06],
+        [20.18, 20.3],
+        [20.38, 20.82]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Soixante-seize ans.",
+      "pt": "Setenta e seis anos.",
+      "say": "[whispers] Soixante-seize ans.",
+      "times": [
+        [21.19, 21.83],
+        [21.91, 22.35]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Enchanté, monsieur ! Et là, qui est-ce ?",
+      "pt": "Prazer, senhor! E ali, quem é?",
+      "times": [
+        [22.64, 23.12],
+        [23.2, 23.97],
+        [24.03, 24.08],
+        [24.16, 24.48],
+        [24.56, 24.64],
+        [24.72, 25.25]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "C'est Nadia. C'est une amie.",
+      "pt": "É a Nadia. É uma amiga.",
+      "say": "[excited] C'est Nadia. C'est une amie.",
+      "times": [
+        [25.61, 25.69],
+        [25.77, 26.49],
+        [26.54, 26.65],
+        [26.73, 26.81],
+        [26.89, 27.27]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Et eux, ce sont des voisins ?",
+      "pt": "E eles, são vizinhos?",
+      "times": [
+        [27.62, 27.86],
+        [27.9, 28.18],
+        [28.26, 28.34],
+        [28.42, 28.5],
+        [28.54, 28.58],
+        [28.66, 29.22]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Oui, ce sont Hugo et Inès.",
+      "pt": "Sim, são o Hugo e a Inès.",
+      "times": [
+        [29.55, 29.95],
+        [29.99, 30.03],
+        [30.19, 30.27],
+        [30.43, 30.83],
+        [30.99, 31.07],
+        [31.15, 31.89]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Et là, ce sont des photos ?",
+      "pt": "E ali, são fotos?",
+      "times": [
+        [32.2, 32.28],
+        [32.36, 32.76],
+        [32.84, 32.92],
+        [32.96, 33.08],
+        [33.12, 33.16],
+        [33.24, 33.72]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Oui, ce sont les photos de la fête.",
+      "pt": "Sim, são as fotos da festa.",
+      "times": [
+        [34.05, 34.45],
+        [34.53, 34.61],
+        [34.65, 34.73],
+        [34.77, 34.85],
+        [34.93, 35.17],
+        [35.2, 35.22],
+        [35.25, 35.33],
+        [35.41, 36.03]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "C'est qui, là, sous la table ?",
+      "pt": "Quem é ali, embaixo da mesa?",
+      "times": [
+        [36.3, 36.54],
+        [36.62, 36.78],
+        [36.86, 37.02],
+        [37.06, 37.18],
+        [37.22, 37.26],
+        [37.34, 37.84]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Ah… C'est une bonne question !",
+      "pt": "Ah... Boa pergunta!",
+      "say": "[mischievously] Ah… C'est une bonne question !",
+      "times": [
+        [38.23, 39.03],
+        [39.11, 39.27],
+        [39.39, 39.51],
+        [39.55, 39.75],
+        [40.03, 40.57]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Il y a une autre personne ?",
+      "pt": "Tem mais alguém?",
+      "times": [
+        [40.96, 41.04],
+        [41.07, 41.09],
+        [41.12, 41.16],
+        [41.2, 41.28],
+        [41.36, 41.52],
+        [41.6, 42.24]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Oui ! Il y a Croissant.",
+      "pt": "Sim! Tem o Croissant.",
+      "times": [
+        [42.57, 43.18],
+        [43.24, 43.29],
+        [43.32, 43.34],
+        [43.37, 43.45],
+        [43.53, 44.17]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Croissant ? C'est un nom ?",
+      "pt": "Croissant? Isso é um nome?",
+      "times": [
+        [44.5, 45.49],
+        [45.51, 45.7],
+        [45.74, 45.78],
+        [45.86, 46.28]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Oui, c'est un nom. Il est là, dans la cuisine.",
+      "pt": "Sim, é um nome. Ele está ali, na cozinha.",
+      "times": [
+        [46.59, 46.99],
+        [47.04, 47.15],
+        [47.23, 47.31],
+        [47.39, 47.87],
+        [47.95, 48.03],
+        [48.07, 48.11],
+        [48.19, 48.43],
+        [48.46, 48.51],
+        [48.59, 48.67],
+        [48.71, 49.39]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Un croissant ? Merci, j'ai faim !",
+      "pt": "Um croissant? Obrigado, estou com fome!",
+      "say": "[excited] Un croissant ? Merci, j'ai faim !",
+      "times": [
+        [49.72, 49.8],
+        [49.88, 50.87],
+        [50.97, 51.32],
+        [51.4, 51.64],
+        [51.68, 52.14]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Non, non ! Croissant n'est pas un croissant.",
+      "pt": "Não, não! Croissant não é um croissant.",
+      "say": "[laughs] Non, non ! Croissant n'est pas un croissant.",
+      "times": [
+        [53.13, 53.33],
+        [53.41, 54.1],
+        [54.16, 54.53],
+        [54.57, 54.77],
+        [54.85, 55.01],
+        [55.09, 55.17],
+        [55.25, 55.91]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "C'est un pain au chocolat ?",
+      "pt": "É um pão de chocolate?",
+      "times": [
+        [56.3, 56.46],
+        [56.5, 56.54],
+        [56.62, 56.7],
+        [56.74, 56.78],
+        [56.86, 57.44]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Non, Lucas ! Écoute : « qui est-ce ? », pas « qu'est-ce que c'est ? ».",
+      "pt": "Não, Lucas! Escute: “quem é?”, não “o que é?”.",
+      "times": [
+        [57.83, 58.11],
+        [58.15, 59],
+        [59.06, 59.96],
+        [60.01, 60.15],
+        [60.23, 60.93],
+        [60.95, 61.11],
+        [61.35, 61.67],
+        [61.71, 61.75],
+        [61.91, 62.32]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Ah bon ? Qu'est-ce que c'est ?",
+      "pt": "Ah, é? O que é?",
+      "say": "[confused] Ah bon ? Qu'est-ce que c'est ?",
+      "times": [
+        [62.71, 62.73],
+        [62.84, 63.4],
+        [63.44, 63.6],
+        [63.68, 63.76],
+        [63.84, 64.26]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "« Qui est-ce ? » Lucas ! C'est mon chat !",
+      "pt": "“Quem é?”, Lucas! É o meu gato!",
+      "say": "[laughs] « Qui est-ce ? » Lucas ! C'est mon chat !",
+      "times": [
+        [65.48, 65.69],
+        [65.77, 66.55],
+        [66.57, 67.33],
+        [67.37, 67.45],
+        [67.53, 67.61],
+        [67.69, 68.23]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Oh, pardon. Enchanté, Croissant.",
+      "pt": "Ah, desculpe. Prazer, Croissant.",
+      "times": [
+        [68.58, 68.98],
+        [69.02, 69.66],
+        [69.86, 70.38],
+        [70.42, 71]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Attention ! Il a faim, lui aussi.",
+      "pt": "Cuidado! Ele também está com fome.",
+      "times": [
+        [71.31, 72.14],
+        [72.16, 72.19],
+        [72.27, 72.35],
+        [72.43, 72.62],
+        [72.64, 72.75],
+        [72.87, 73.33]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Il est petit. Bonjour, petit croissant !",
+      "pt": "Ele é pequeno. Oi, croissantzinho!",
+      "times": [
+        [73.64, 73.72],
+        [73.8, 73.88],
+        [74, 74.68],
+        [74.76, 75.12],
+        [75.16, 75.32],
+        [75.4, 76.01]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Lucas, non ! Pas la main !",
+      "pt": "Lucas, não! A mão não!",
+      "say": "[worried] Lucas, non ! Pas la main !",
+      "times": [
+        [76.37, 76.93],
+        [77.01, 77.6],
+        [77.62, 77.65],
+        [77.73, 77.81],
+        [77.89, 78.37]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Aïe ! Il n'est pas gentil, ton croissant !",
+      "pt": "Ai! Ele não é simpático, o seu croissant!",
+      "say": "[shouts] Aïe ! Il n'est pas gentil, ton croissant !",
+      "times": [
+        [78.83, 79.45],
+        [79.47, 79.5],
+        [79.54, 79.74],
+        [79.78, 79.82],
+        [79.9, 80.26],
+        [80.3, 80.38],
+        [80.46, 81.12]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Il est très gentil. Mais il aime les Canadiens !",
+      "pt": "Ele é muito bonzinho. Mas gosta de canadenses!",
+      "say": "[laughs] Il est très gentil. Mais il aime les Canadiens !",
+      "times": [
+        [82.31, 82.39],
+        [82.51, 82.63],
+        [82.71, 82.95],
+        [83.03, 83.75],
+        [83.83, 83.91],
+        [83.99, 84.07],
+        [84.11, 84.23],
+        [84.27, 84.31],
+        [84.39, 85.07]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "Au petit déjeuner, oui.",
+      "pt": "No café da manhã, sim.",
+      "say": "[sighs] Au petit déjeuner, oui.",
+      "times": [
+        [86.24, 86.32],
+        [86.4, 86.6],
+        [86.64, 87.28],
+        [87.36, 87.84]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quem é Nadia?",
+      "options": [
+        "A dona do prédio",
+        "Uma amiga da Camille",
+        "A mãe da Camille"
+      ],
+      "answer": "Uma amiga da Camille",
+      "why": "C'est une amie.",
+      "lineId": "l11"
+    },
+    {
+      "text": "Por que Lucas agradece quando ouve “Croissant”?",
+      "options": [
+        "Porque já conhece o vizinho.",
+        "Porque acha que vai ganhar comida.",
+        "Porque adora gatos."
+      ],
+      "answer": "Porque acha que vai ganhar comida.",
+      "why": "Ele está com fome e pensa no pão.",
+      "lineId": "l22"
+    },
+    {
+      "text": "Por que Camille corrige “qu'est-ce que c'est”?",
+      "options": [
+        "Porque Lucas errou o nome.",
+        "Porque para ela o gato é alguém, não uma coisa.",
+        "Porque Lucas falou baixo."
+      ],
+      "answer": "Porque para ela o gato é alguém, não uma coisa.",
+      "why": "Para pessoas, a pergunta é qui est-ce. Camille trata o gato como gente.",
+      "lineId": "l27"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas quer salvar o telefone da Camille. Ouça e escolha o número.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-05-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Mon numéro, c'est le zéro six…",
+        "pt": "O meu número é zero seis...",
+        "times": [
+          [0.3, 0.46],
+          [0.54, 1.1],
+          [1.15, 1.26],
+          [1.34, 1.42],
+          [1.5, 1.74],
+          [1.9, 2.58]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Trente-neuf, quatre-vingt-dix-huit…",
+        "pt": "Trinta e nove, noventa e oito...",
+        "times": [
+          [3.11, 3.99],
+          [4.03, 5.27]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Soixante-quinze… et quatre-vingt-onze !",
+        "pt": "Setenta e cinco... e noventa e um!",
+        "times": [
+          [5.6, 6.8],
+          [6.92, 7.04],
+          [7.08, 8.08]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "06 39 98 75 81",
+        "pt": "06 39 98 75 81",
+        "right": false,
+        "image": {
+          "src": "/images/lessons/musica-tema-07.webp",
+          "alt": "Um gato espia atrás do sofá da Camille"
+        },
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Allô, Camille ? Euh… Croissant ? C'est toi ?",
+            "pt": "Alô, Camille? É... Croissant? É você?",
+            "say": "[surprised] Allô, Camille ? Euh… Croissant ? C'est toi ?",
+            "times": [
+              [9.16, 9.56],
+              [9.72, 10.55],
+              [10.57, 11.08],
+              [11.24, 12.08],
+              [12.12, 12.28],
+              [12.4, 12.76]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "06 39 98 75 91",
+        "pt": "06 39 98 75 91",
+        "right": true,
+        "image": {
+          "src": "/images/lessons/etre-paris.webp",
+          "alt": "Camille em Paris, de braços abertos"
+        },
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Allô ? Lucas ? Bravo, c'est mon numéro !",
+            "pt": "Alô? Lucas? Parabéns, é o meu número!",
+            "say": "[excited] Allô ? Lucas ? Bravo, c'est mon numéro !",
+            "times": [
+              [13.84, 14.48],
+              [14.56, 15.25],
+              [15.31, 15.84],
+              [15.88, 16],
+              [16.08, 16.16],
+              [16.24, 16.86]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Lucas",
+            "text": "Bienvenue dans mon téléphone !",
+            "pt": "Bem-vinda ao meu telefone!",
+            "times": [
+              [17.29, 17.77],
+              [17.8, 17.85],
+              [17.93, 18.09],
+              [18.17, 19.05]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "06 39 98 65 91",
+        "pt": "06 39 98 65 91",
+        "right": false,
+        "image": {
+          "src": "/images/lessons/cafe-merci.webp",
+          "alt": "O garçom serve um café"
+        },
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Serveur",
+            "text": "Allô ? Ici le café de la gare.",
+            "pt": "Alô? Aqui é o café da estação.",
+            "say": "[surprised] Allô ? Ici le café de la gare.",
+            "times": [
+              [20.26, 20.9],
+              [20.96, 21.09],
+              [21.17, 21.25],
+              [21.33, 21.49],
+              [21.53, 21.57],
+              [21.61, 21.65],
+              [21.69, 22.31]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Lucas",
+            "text": "Oh, pardon, monsieur !",
+            "pt": "Ah, desculpe, senhor!",
+            "times": [
+              [22.62, 23.02],
+              [23.1, 23.38],
+              [23.42, 23.98]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
