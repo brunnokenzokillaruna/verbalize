@@ -60,7 +60,7 @@ function StaticFallback() {
           border: '1px solid var(--color-border)',
         }}
       >
-        <Logo size={60} alt="" />
+        <Logo size={72} alt="" />
       </div>
       <p
         className="font-display text-2xl font-bold"
