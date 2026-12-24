@@ -37,7 +37,7 @@ export function SidebarNav() {
 
       <Link href="/dashboard" className="vz-nav-brand mx-4 mt-6 flex items-center gap-3 rounded-2xl p-2">
         <span className="vz-brand-emblem grid h-12 w-12 shrink-0 place-items-center rounded-full">
-          <Logo size={31} alt="" className="select-none" />
+          <Logo variant="paper" size={38} alt="" className="select-none" />
         </span>
         <span className="font-display text-[25px] leading-none font-bold tracking-tight">Verbalize</span>
       </Link>

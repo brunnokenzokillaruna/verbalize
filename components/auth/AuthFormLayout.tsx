@@ -10,7 +10,7 @@ export function AuthFormHeader({ title, description }: AuthFormHeaderProps) {
   return (
     <>
       <div className="mb-4 sm:mb-6 flex flex-col items-center text-center">
-        <Logo size={48} alt="" className="mb-2 h-10 w-10 sm:h-12 sm:w-12" />
+        <Logo size={72} alt="" className="mb-2 h-14 w-14 sm:h-18 sm:w-18" />
         <p
           className="font-display text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight"
           style={{ color: 'var(--color-primary)' }}

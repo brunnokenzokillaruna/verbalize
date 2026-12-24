@@ -1,12 +1,16 @@
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import { ImageResponse } from 'next/og';
 import { BRAND_PALETTE as P, paletteAlpha } from '@/lib/brandPalette';
-import { LOGO_PATHS, LOGO_VIEWBOX } from '@/components/ui/logoMark';
 
 export const alt = 'Verbalize — Aprenda francês e inglês com micro-histórias';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
-export default function OpenGraphImage() {
+export default async function OpenGraphImage() {
+  // PNG, because Satori does not read WebP
+  const logo = await readFile(join(process.cwd(), 'public/brand/logo-claro-256.png'), 'base64');
+
   return new ImageResponse(
     (
       <div
@@ -32,9 +36,9 @@ export default function OpenGraphImage() {
         >
           <div
             style={{
-              width: '88px',
-              height: '88px',
-              borderRadius: '20px',
+              width: '128px',
+              height: '128px',
+              borderRadius: '30px',
               background: P.papel50,
               border: `2px solid ${paletteAlpha(P.amarelo400, 0.6)}`,
               display: 'flex',
@@ -42,11 +46,7 @@ export default function OpenGraphImage() {
               justifyContent: 'center',
             }}
           >
-            <svg viewBox={LOGO_VIEWBOX} width="64" height="64">
-              <path fill={P.amarelo500} d={LOGO_PATHS.amarelo} />
-              <path fill={P.verde500} d={LOGO_PATHS.verde} />
-              <path fill={P.azul500} d={LOGO_PATHS.azul} />
-            </svg>
+            <img src={`data:image/png;base64,${logo}`} alt="" width={104} height={104} />
           </div>
           <span style={{ fontSize: '72px', fontWeight: 800, letterSpacing: '-0.03em' }}>
             Verbalize

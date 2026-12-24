@@ -2,7 +2,8 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { ArrowRight, Sparkles, Menu, X } from 'lucide-react';
+import { ArrowRight, Menu, X } from 'lucide-react';
+import { Logo } from '@/components/ui/Logo';
 import { useAuthModal } from '@/components/auth/AuthModalProvider';
 
 function DesktopAuthButtons({
@@ -71,11 +72,7 @@ export function LandingAuthNav() {
           href="/"
           className="flex min-w-0 items-center gap-2 font-display text-lg sm:text-xl md:text-2xl font-bold tracking-tight text-[var(--color-text-primary)]"
         >
-          <Sparkles
-            size={20}
-            className="shrink-0 text-[var(--color-primary)]"
-            aria-hidden="true"
-          />
+          <Logo size={36} alt="" className="shrink-0" />
           <span className="truncate">VERBALIZE</span>
         </Link>
 

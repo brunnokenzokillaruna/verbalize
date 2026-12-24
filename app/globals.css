@@ -153,9 +153,6 @@
   --color-cover: var(--color-cover);
   --color-cover-deep: var(--color-cover-deep);
   --color-on-cover: var(--color-on-cover);
-  --color-logo-amarelo: var(--color-logo-amarelo);
-  --color-logo-verde: var(--color-logo-verde);
-  --color-logo-azul: var(--color-logo-azul);
 }
 
 /* ─── Light Mode Tokens ──────────────────────────────────────────────────────── */
@@ -249,11 +246,6 @@
   --color-cover:          var(--color-verde-700);
   --color-cover-deep:     var(--color-verde-800);
   --color-on-cover:       var(--color-amarelo-100);
-
-  /* Logo: as três asas, nas cores da bandeira */
-  --color-logo-amarelo:   var(--color-amarelo-500);
-  --color-logo-verde:     var(--color-verde-500);
-  --color-logo-azul:      var(--color-azul-500);
 }
 
 /* ─── Dark Mode Tokens ───────────────────────────────────────────────────────── */
@@ -322,11 +314,6 @@
   --color-cover:          var(--color-verde-700);
   --color-cover-deep:     var(--color-verde-900);
   --color-on-cover:       var(--color-amarelo-100);
-
-  /* Logo: tons mais claros para ler bem no fundo escuro */
-  --color-logo-amarelo:   var(--color-amarelo-400);
-  --color-logo-verde:     var(--color-verde-400);
-  --color-logo-azul:      var(--color-azul-300);
 }
 
 /* ─── Base Styles ────────────────────────────────────────────────────────────── */
@@ -408,6 +395,10 @@ body {
   color: var(--color-bridge);
   font-style: italic;
 }
+
+/* Logo: one painting per theme (components/ui/Logo.tsx) */
+.logo-escuro, .dark .logo-claro { display: none; }
+.dark .logo-escuro { display: block; }
 
 /* ─── Animations ─────────────────────────────────────────────────────────────── */
 

@@ -62,7 +62,9 @@ export function PassportLoader({ title, detail, surface = 'desk' }: PassportLoad
             <span className="pl-leaf pl-leaf-2" />
             <span className="pl-cover">
               <span className="pl-name">Verbalize</span>
-              <Logo variant="mono" alt="" className="pl-emblem" />
+              <span className="pl-emblem">
+                <Logo variant="mono" size="100%" alt="" />
+              </span>
               <span className="pl-kind">Passaporte</span>
               <svg className="pl-chip" viewBox="0 0 28 18" fill="none" stroke="currentColor" strokeWidth="1.8">
                 <rect x="1" y="1" width="26" height="16" rx="2.5" />
@@ -114,7 +116,7 @@ const LOADER_CSS = `
   box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--pl-foil) 45%, transparent), inset 11px 0 12px -8px color-mix(in srgb, var(--color-shadow) 55%, transparent);
 }
 .pl-name { font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: calc(var(--w) * 0.135); font-weight: 700; line-height: 1; }
-.pl-emblem { width: 46%; height: auto; }
+.pl-emblem { width: 60%; }
 .pl-kind { font-size: calc(var(--w) * 0.08); font-weight: 700; line-height: 1; }
 .pl-chip { width: 15%; }
 

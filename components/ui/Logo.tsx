@@ -1,36 +1,57 @@
-import { LOGO_PATHS, LOGO_VIEWBOX } from '@/components/ui/logoMark';
-
+/* eslint-disable @next/next/no-img-element */
 type LogoProps = {
-  size?: number;
+  /** Pixels, or any CSS width for `mono`. */
+  size?: number | string;
   className?: string;
   /**
-   * `color` (default): flag colours from the logo tokens, brighter in dark mode.
+   * `color` (default): the painted toucan; its body turns denim blue in dark mode.
+   * `paper`: always the navy body, for light surfaces that stay light in dark mode.
    * `mono`: one colour, `currentColor`, for stamps, watermarks and single-ink use.
    */
-  variant?: 'color' | 'mono';
+  variant?: 'color' | 'paper' | 'mono';
   /** Accessible name. Pass an empty string when the logo sits next to the word "Verbalize". */
   alt?: string;
 };
 
-export function Logo({ size = 32, className, variant = 'color', alt = 'Verbalize' }: LogoProps) {
-  const mono = variant === 'mono';
-  const fill = (token: keyof typeof LOGO_PATHS) =>
-    mono ? 'currentColor' : `var(--color-logo-${token})`;
+const MONO_MASK = 'url(/brand/logo-uma-cor.webp) center / contain no-repeat';
 
-  return (
-    <svg
-      viewBox={LOGO_VIEWBOX}
+/** The Verbalize mark: Tuca in flight, the raised wings drawing the V. Files in public/brand/. */
+export function Logo({ size = 32, className = '', variant = 'color', alt = 'Verbalize' }: LogoProps) {
+  if (variant === 'mono') {
+    return (
+      <span
+        className={className}
+        role={alt ? 'img' : undefined}
+        aria-label={alt || undefined}
+        aria-hidden={alt ? undefined : true}
+        style={{
+          display: 'block',
+          width: size,
+          aspectRatio: '1',
+          background: 'currentColor',
+          mask: MONO_MASK,
+          WebkitMask: MONO_MASK,
+        }}
+      />
+    );
+  }
+
+  const image = (file: string, theme: string) => (
+    <img
+      src={`/brand/${file}.webp`}
+      alt={alt}
       width={size}
       height={size}
-      className={className}
-      role={alt ? 'img' : undefined}
-      aria-label={alt || undefined}
-      aria-hidden={alt ? undefined : true}
-      focusable="false"
-    >
-      <path fill={fill('amarelo')} d={LOGO_PATHS.amarelo} />
-      <path fill={fill('verde')} d={LOGO_PATHS.verde} />
-      <path fill={fill('azul')} d={LOGO_PATHS.azul} />
-    </svg>
+      draggable={false}
+      className={`${className} ${theme}`.trim()}
+    />
+  );
+
+  if (variant === 'paper') return image('logo-claro', '');
+  return (
+    <>
+      {image('logo-claro', 'logo-claro')}
+      {image('logo-escuro', 'logo-escuro')}
+    </>
   );
 }
