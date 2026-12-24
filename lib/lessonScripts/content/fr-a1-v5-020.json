@@ -1,0 +1,282 @@
+{
+  "lessonId": "fr-a1-v5-020",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "O que tem no quarto do Lucas?",
+  "goal": "Falar de uma coisa pela primeira vez, com un, une e des.",
+  "startLabel": "Abrir a porta do 15",
+  "newItems": [
+    {
+      "word": "un lit",
+      "pt": "uma cama",
+      "kind": "word"
+    },
+    {
+      "word": "une fenêtre",
+      "pt": "uma janela",
+      "kind": "word"
+    },
+    {
+      "word": "une douche",
+      "pt": "um chuveiro",
+      "kind": "word"
+    },
+    {
+      "word": "des serviettes",
+      "pt": "toalhas",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "O que vem antes de cada coisa?",
+      "subtitle": "Espiar quarto de hotel é a melhor parte! Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Voilà",
+          "mark": "un",
+          "after": "lit.",
+          "pt": "Aqui está uma cama.",
+          "tone": "blue",
+          "base": "le lit"
+        },
+        {
+          "before": "Voilà",
+          "mark": "une",
+          "after": "fenêtre.",
+          "pt": "Aqui está uma janela.",
+          "tone": "pink",
+          "base": "la fenêtre"
+        },
+        {
+          "before": "Voilà",
+          "mark": "une",
+          "after": "douche !",
+          "pt": "Aqui está um chuveiro!",
+          "tone": "pink",
+          "base": "la douche"
+        },
+        {
+          "before": "Lucas a",
+          "mark": "des",
+          "after": "serviettes.",
+          "pt": "Lucas tem toalhas.",
+          "tone": "yellow",
+          "base": "les serviettes"
+        }
+      ],
+      "clue": "Olho na etiqueta: ela traz le, la ou les. O que mudou na palavra colorida?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Lucas a ___ passeport.",
+          "pt": "Lucas tem um passaporte.",
+          "options": [
+            "un",
+            "une",
+            "des"
+          ],
+          "answer": "un",
+          "hint": "Quase! É le passeport. Olhe o que aconteceu com le lit.",
+          "base": "le passeport",
+          "right": "Boa! Le passeport, un passeport: os dois são masculinos."
+        },
+        {
+          "id": "d2",
+          "sentence": "J'ai ___ clé.",
+          "pt": "Eu tenho uma chave.",
+          "options": [
+            "un",
+            "une",
+            "des"
+          ],
+          "answer": "une",
+          "hint": "Olha só: é la clé. O que aconteceu com la fenêtre?",
+          "base": "la clé",
+          "right": "Abriu a porta! La clé, une clé."
+        },
+        {
+          "id": "d3",
+          "sentence": "Camille a ___ idées !",
+          "pt": "Camille tem ideias!",
+          "options": [
+            "un",
+            "une",
+            "des"
+          ],
+          "answer": "des",
+          "hint": "A Camille não para: são várias ideias! Lembre de les serviettes.",
+          "base": "les idées",
+          "right": "Isso! Mais de uma: des. E antes de vogal, o s soa como z."
+        },
+        {
+          "id": "d4",
+          "sentence": "Voilà ___ billets.",
+          "pt": "Aqui estão uns bilhetes.",
+          "options": [
+            "un",
+            "une",
+            "des"
+          ],
+          "answer": "des",
+          "hint": "Essa engana! É masculino, sim. Mas é um bilhete só?",
+          "base": "les billets",
+          "right": "Você descobriu a regra por conta própria! No plural é sempre des."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Um, uma e mais de um",
+      "subtitle": "Só três palavrinhas, e você já descobriu todas! Toque em cada linha para ouvir.",
+      "rows": [
+        {
+          "from": "le",
+          "to": "un",
+          "example": "un lit",
+          "pt": "uma cama",
+          "tone": "blue"
+        },
+        {
+          "from": "la",
+          "to": "une",
+          "example": "une clé",
+          "pt": "uma chave",
+          "tone": "pink"
+        },
+        {
+          "from": "les",
+          "to": "des",
+          "example": "des serviettes",
+          "pt": "toalhas, umas toalhas",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Cuidado com os gêmeos: em le quai des trains, des é “dos”. Aqui ele é “uns” ou “umas”.",
+      "tip": "Un sai pelo nariz, sem o som do n. Em une, o n soa, e o u é o de tu. Faça bico, sem vergonha!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O português armou uma cilada em cada item. Fuja dela!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “aqui está uma cama”.",
+          "options": [
+            "Voilà une lit.",
+            "Voilà un lit."
+          ],
+          "answer": 1,
+          "right": "Escapou! Cama é feminino em português, mas em francês é un lit.",
+          "hint": "Muita gente cai nessa! Volte à etiqueta da cama: era le ou la?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “eu tenho malas”.",
+          "options": [
+            "J'ai des bagages.",
+            "J'ai bagages."
+          ],
+          "answer": 0,
+          "right": "Boa! A gente diz só “malas”. Em francês, o des precisa aparecer.",
+          "hint": "Em português, “malas” vem sem nada antes. Você viu alguma palavra sozinha em francês?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “eu tenho umas toalhas”.",
+          "options": [
+            "J'ai unes serviettes.",
+            "J'ai des serviettes."
+          ],
+          "answer": 1,
+          "right": "Na mosca! Un e une não ganham s. No plural, os dois viram des.",
+          "hint": "Faz sentido, mas não é assim! Qual foi a palavra colorida das toalhas?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Agora o quarto é seu! Conte para a Camille o que você tem. Pode se gabar!",
+      "words": [
+        "clé",
+        "lit",
+        "fenêtre",
+        "douche",
+        "serviettes"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Camille pergunta se você já pode entrar. Diga que você tem uma chave.",
+          "models": [
+            "J'ai une clé.",
+            "Oui, j'ai une clé."
+          ],
+          "mustHave": [
+            "j'ai",
+            "une clé"
+          ],
+          "help": "J'ai…"
+        },
+        {
+          "id": "c2",
+          "task": "Agora mostre o quarto: “aqui está uma cama e uma janela”.",
+          "models": [
+            "Voilà un lit et une fenêtre.",
+            "J'ai un lit et une fenêtre."
+          ],
+          "mustHave": [
+            "un lit",
+            "une fenêtre"
+          ],
+          "help": "Voilà un…"
+        },
+        {
+          "id": "c3",
+          "task": "E para o banho? Diga que você tem um chuveiro e toalhas.",
+          "models": [
+            "J'ai une douche et des serviettes."
+          ],
+          "mustHave": [
+            "une douche",
+            "des serviettes"
+          ],
+          "help": "J'ai une…"
+        }
+      ],
+      "done": "Você apresentou o quarto inteiro! Só que o chuveiro está estranho… Já volto!"
+    }
+  ]
+}

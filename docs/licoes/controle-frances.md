@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**23 prontas, 455 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**28 prontas, 450 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 19, J'ai une réservation (`fr-a1-v5-019`), Tema 4: Check-in no hotel.
+**Próxima a criar:** lição 25, Voici Camille (`fr-a1-v6-001`), Tema 5: Conhecendo os vizinhos.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 22 | 132 | 14 |
+| A1 | 27 | 127 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -52,11 +52,11 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 19 | ⬜ Falta | DIAL | J'ai une réservation | `fr-a1-v5-019` |
-| 20 | ⬜ Falta | GRAM | Un, une, des | `fr-a1-v5-020` |
-| 21 | ⬜ Falta | VOC | Números de 21 a 69 | `fr-a1-v5-021` |
-| 22 | ⬜ Falta | GRAM | Il y a | `fr-a1-v5-022` |
-| 23 | ⬜ Falta | GRAM | Le, la, les | `fr-a1-v5-023` |
+| 19 | ✅ Pronta | DIAL | J'ai une réservation | `fr-a1-v5-019` |
+| 20 | ✅ Pronta | GRAM | Un, une, des | `fr-a1-v5-020` |
+| 21 | ✅ Pronta | VOC | Números de 21 a 69 | `fr-a1-v5-021` |
+| 22 | ✅ Pronta | GRAM | Il y a | `fr-a1-v5-022` |
+| 23 | ✅ Pronta | GRAM | Le, la, les | `fr-a1-v5-023` |
 | 24 | 🔁 Automática | REVIEW | Revisão dos temas 3 e 4 | `fr-a1-v5-024` |
 
 ## Tema 5: Conhecendo os vizinhos (A1)
