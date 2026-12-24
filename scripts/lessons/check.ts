@@ -10,9 +10,8 @@
  * Findings are opinions: read each one before changing the lesson. The model cannot
  * judge an accent or how pleasant a voice is.
  */
-import { readFileSync } from 'node:fs';
-import { join } from 'node:path';
 import { getCharacterVoice, recordedLinePath, spokenText } from '../../lib/characterVoices';
+import { readMedia } from '../mediaFiles';
 import { getSeedLessonScript } from '../../lib/lessonScripts';
 import { listSpokenLines } from '../../lib/lessonScripts/spokenLines';
 import { verifyLessonScript } from '../../lib/lessonScripts/verify';
@@ -106,7 +105,7 @@ async function audio(scripts: LessonScript[]) {
   await Promise.all(
     Array.from({ length: PARALLEL }, async () => {
       for (let line = queue.shift(); line; line = queue.shift()) {
-        const file = readFileSync(join(__dirname, '..', '..', 'public', line.path));
+        const file = await readMedia(line.path);
         const { heard, ok, problem } = await askGemini<{
           heard: string;
           ok: boolean;

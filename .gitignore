@@ -1,3 +1,6 @@
+# Recordings live in Cloudflare R2 (scripts/upload-media.ts)
+/public/audio/
+
 # Dependencies
 node_modules
 /.pnp

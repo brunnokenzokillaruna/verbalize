@@ -4,6 +4,7 @@
  */
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
+import { missingMedia } from './scripts/mediaFiles';
 import { getCharacterVoice } from './lib/characterVoices';
 import { getLessonById, getLessonsForLanguage } from './lib/curriculum';
 import { buildPassportThemes } from './lib/curriculum/passportThemes';
@@ -18,6 +19,7 @@ import { songWords } from './lib/songs/schema';
 assert.deepEqual(catalog, summarizePodcasts(listPodcasts()), 'run scripts/podcast-catalog.ts');
 
 const ids = new Set<string>();
+const recordings: string[] = [];
 for (const podcast of listPodcasts()) {
   const { id, language, lines, choice } = podcast;
   assert.ok(!ids.has(id), `${id} is unique`);
@@ -46,12 +48,8 @@ for (const podcast of listPodcasts()) {
   assert.equal(!!podcast.audioSrc, !!choice.audioSrc, `${id}: both files or none`);
   assert.deepEqual(toPages(lines).flat(), lines, `${id}: pages keep every line`);
 
-  const files = [
-    podcast.audioSrc,
-    choice.audioSrc,
-    podcast.image.src,
-    ...choice.endings.map((e) => e.image?.src),
-  ];
+  for (const src of [podcast.audioSrc, choice.audioSrc]) if (src) recordings.push(src);
+  const files = [podcast.image.src, ...choice.endings.map((e) => e.image?.src)];
   for (const src of files) assert.ok(!src || existsSync(`public${src}`), `${id}: no file ${src}`);
 
   for (const q of [podcast.question, ...podcast.checks]) {
@@ -70,4 +68,7 @@ for (const podcast of listPodcasts()) {
   )!;
   assert.equal(getPodcastForTheme(theme.lessons)?.id, podcast.audioSrc ? id : undefined);
 }
-console.log(`test-podcasts: ${ids.size} episode(s) ok`);
+missingMedia(recordings).then((missing) => {
+  assert.deepEqual(missing, [], 'recordings that are not in R2');
+  console.log(`test-podcasts: ${ids.size} episode(s) ok`);
+});
