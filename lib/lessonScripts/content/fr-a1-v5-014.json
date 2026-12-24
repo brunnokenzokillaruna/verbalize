@@ -1,0 +1,339 @@
+{
+  "lessonId": "fr-a1-v5-014",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Para onde todo mundo está indo?",
+  "goal": "Dizer para onde você vai, com aller.",
+  "startLabel": "Caminhar até a estação",
+  "newItems": [
+    {
+      "word": "aller",
+      "pt": "ir",
+      "kind": "word"
+    },
+    {
+      "word": "je vais à…",
+      "pt": "eu vou para…",
+      "kind": "chunk"
+    },
+    {
+      "word": "vous allez où ?",
+      "pt": "para onde vocês vão?",
+      "kind": "expression"
+    },
+    {
+      "word": "on va à…",
+      "pt": "a gente vai para…",
+      "kind": "chunk"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "aller",
+      "pt": "ir"
+    }
+  ],
+  "cast": [
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Um verbo, quatro cenas",
+      "subtitle": "Lucas e Camille estão a caminho. Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/aller-gare.webp",
+          "sentence": "Nous allons à la gare.",
+          "pt": "Nós vamos para a estação."
+        },
+        {
+          "image": "/images/lessons/gare-guichet.webp",
+          "sentence": "Vous allez où ?",
+          "pt": "Para onde vocês vão?"
+        },
+        {
+          "image": "/images/lessons/musica-tema-03.webp",
+          "sentence": "On va à Paris !",
+          "pt": "A gente vai para Paris!"
+        },
+        {
+          "image": "/images/lessons/prendre-metro.webp",
+          "sentence": "Je vais à la gare du Nord.",
+          "pt": "Eu vou para a Gare du Nord."
+        }
+      ],
+      "tip": "Aller é “ir”. Você já usa este verbo desde a primeira lição: ça va ?"
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte as seis formas",
+      "subtitle": "Quatro formas começam com v. As outras duas parecem com aller.",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "v",
+          "ending": "ais",
+          "options": [
+            "ais",
+            "as",
+            "a"
+          ],
+          "audio": "je vais",
+          "hint": "Lembre da cena no trem: Je vais à la gare du Nord."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "v",
+          "ending": "as",
+          "options": [
+            "a",
+            "as",
+            "ais"
+          ],
+          "audio": "tu vas",
+          "hint": "Pense em avoir: tu as. Aqui é igual, com v na frente."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "v",
+          "ending": "a",
+          "options": [
+            "a",
+            "as",
+            "ont"
+          ],
+          "audio": "il va",
+          "hint": "Você já conhece esta forma: ça va ?"
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "all",
+          "ending": "ons",
+          "options": [
+            "ez",
+            "ont",
+            "ons"
+          ],
+          "audio": "nous allons",
+          "hint": "Lembre da primeira cena: Nous allons à la gare."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "all",
+          "ending": "ez",
+          "options": [
+            "es",
+            "ez",
+            "ons"
+          ],
+          "audio": "vous allez",
+          "hint": "Termina como em vous avez."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "v",
+          "ending": "ont",
+          "options": [
+            "ont",
+            "ons",
+            "a"
+          ],
+          "audio": "ils vont",
+          "hint": "Pense em avoir: ils ont. Aqui é igual, com v na frente."
+        }
+      ],
+      "tip": "Um truque: tu as, il a, ils ont. Ponha um v na frente e você tem tu vas, il va, ils vont."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "aller",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": [
+            "vais",
+            "vas",
+            "va"
+          ],
+          "answer": "vais"
+        },
+        {
+          "id": "s2",
+          "subject": "vous",
+          "options": [
+            "allons",
+            "allez",
+            "vont"
+          ],
+          "answer": "allez"
+        },
+        {
+          "id": "s3",
+          "subject": "Lucas",
+          "options": [
+            "vas",
+            "va",
+            "vais"
+          ],
+          "answer": "va"
+        },
+        {
+          "id": "s4",
+          "subject": "nous",
+          "options": [
+            "allons",
+            "allez",
+            "vont"
+          ],
+          "answer": "allons"
+        },
+        {
+          "id": "s5",
+          "subject": "tu",
+          "options": [
+            "va",
+            "vais",
+            "vas"
+          ],
+          "answer": "vas"
+        },
+        {
+          "id": "s6",
+          "subject": "elles",
+          "options": [
+            "ont",
+            "vont",
+            "va"
+          ],
+          "answer": "vont"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "va",
+            "allons",
+            "vont"
+          ],
+          "answer": "va"
+        },
+        {
+          "id": "s8",
+          "subject": "Camille et Lucas",
+          "options": [
+            "va",
+            "allez",
+            "vont"
+          ],
+          "answer": "vont"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "A caminho de Paris",
+      "subtitle": "Acompanhe Lucas e Camille. Complete com a forma certa.",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Lucas, tu ___ où ?",
+          "pt": "Lucas, para onde você vai?",
+          "options": [
+            "vais",
+            "vas",
+            "va"
+          ],
+          "answer": "vas",
+          "hint": "Quem recebe a pergunta é tu.",
+          "time": "13 h 30",
+          "image": "/images/lessons/avoir-ideia.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Nous ___ à la gare !",
+          "pt": "Nós vamos para a estação!",
+          "options": [
+            "allons",
+            "allez",
+            "vont"
+          ],
+          "answer": "allons",
+          "hint": "Lucas fala dele e da Camille: nous.",
+          "time": "13 h 40",
+          "image": "/images/lessons/aller-gare.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Vous ___ à Paris ?",
+          "pt": "Vocês vão para Paris?",
+          "options": [
+            "avez",
+            "allons",
+            "allez"
+          ],
+          "answer": "allez",
+          "hint": "A agente fala com os dois: vous. E eles “vão”, não “têm”.",
+          "time": "13 h 50",
+          "image": "/images/lessons/gare-guichet.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Ils ___ à la gare du Nord.",
+          "pt": "Eles vão para a Gare du Nord.",
+          "options": [
+            "ont",
+            "vont",
+            "sont"
+          ],
+          "answer": "vont",
+          "hint": "Eles “vão”. Não são nem “têm”: falta uma letra na frente de ont.",
+          "time": "14 h 20",
+          "image": "/images/lessons/musica-tema-03.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "Agora a viagem é sua! Diga que você vai para Paris e que a Camille vai para a estação.",
+        "models": [
+          "Je vais à Paris et Camille va à la gare.",
+          "Je vais à Paris. Elle va à la gare."
+        ],
+        "mustHave": [
+          "je vais à Paris",
+          "Camille va (ou elle va) à la gare"
+        ],
+        "help": "Je vais…"
+      },
+      "done": "Boa viagem! Com aller você já diz para onde cada pessoa vai."
+    }
+  ]
+}

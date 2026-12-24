@@ -1,0 +1,295 @@
+{
+  "lessonId": "fr-a1-v5-017",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Saída do metrô ou saída da estação?",
+  "goal": "Ligar duas coisas com du, de la, de l' e des.",
+  "startLabel": "Seguir as placas",
+  "newItems": [
+    {
+      "word": "la sortie du métro",
+      "pt": "a saída do metrô",
+      "kind": "chunk"
+    },
+    {
+      "word": "le quai des trains",
+      "pt": "a plataforma dos trens",
+      "kind": "chunk"
+    },
+    {
+      "word": "le nom de l'hôtel",
+      "pt": "o nome do hotel",
+      "kind": "chunk"
+    },
+    {
+      "word": "la gare du Nord",
+      "pt": "a Estação do Norte, em Paris",
+      "kind": "chunk"
+    },
+    {
+      "word": "le numéro",
+      "pt": "o número",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "O que liga uma palavra à outra?",
+      "subtitle": "Lucas e Camille procuram o caminho. Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Voilà la sortie",
+          "mark": "du",
+          "after": "métro.",
+          "pt": "Ali está a saída do metrô.",
+          "tone": "blue",
+          "base": "le métro"
+        },
+        {
+          "before": "Où est la sortie",
+          "mark": "de la",
+          "after": "gare ?",
+          "pt": "Onde fica a saída da estação?",
+          "tone": "pink",
+          "base": "la gare"
+        },
+        {
+          "before": "Voilà le bus",
+          "mark": "de l'",
+          "after": "aéroport.",
+          "pt": "Ali está o ônibus do aeroporto.",
+          "tone": "grey",
+          "base": "l'aéroport"
+        },
+        {
+          "before": "Où est le quai",
+          "mark": "des",
+          "after": "trains ?",
+          "pt": "Onde fica a plataforma dos trens?",
+          "tone": "yellow",
+          "base": "les trains"
+        }
+      ],
+      "clue": "Você já viu au, à la, à l' e aux. Agora o jogo é parecido."
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Ninguém contou a regra ainda. Siga o padrão que você viu.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Le numéro ___ casier ?",
+          "pt": "O número do armário?",
+          "options": [
+            "du",
+            "de la",
+            "des"
+          ],
+          "answer": "du",
+          "hint": "A palavra é le casier. Olhe o que aconteceu com le métro.",
+          "base": "le casier",
+          "right": "Isso! Le casier vira du casier."
+        },
+        {
+          "id": "d2",
+          "sentence": "Le numéro ___ porte ?",
+          "pt": "O número do portão?",
+          "options": [
+            "du",
+            "de la",
+            "de l'"
+          ],
+          "answer": "de la",
+          "hint": "A palavra é la porte. Olhe o que aconteceu com la gare.",
+          "base": "la porte",
+          "right": "Isso! Com la nada muda: de la porte."
+        },
+        {
+          "id": "d3",
+          "sentence": "Où est la porte ___ toilettes ?",
+          "pt": "Onde fica a porta do banheiro?",
+          "options": [
+            "du",
+            "de la",
+            "des"
+          ],
+          "answer": "des",
+          "hint": "A palavra é les toilettes, no plural. Olhe o que aconteceu com les trains.",
+          "base": "les toilettes",
+          "right": "Isso! Les toilettes vira des toilettes."
+        },
+        {
+          "id": "d4",
+          "sentence": "J'ai le nom ___ hôtel.",
+          "pt": "Eu tenho o nome do hotel.",
+          "options": [
+            "du",
+            "de la",
+            "de l'"
+          ],
+          "answer": "de l'",
+          "hint": "A palavra é l'hôtel. Olhe o que aconteceu com l'aéroport.",
+          "base": "l'hôtel",
+          "right": "Você descobriu a regra inteira! L'hôtel vira de l'hôtel."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "De também se junta",
+      "subtitle": "Como “do” e “dos” em português. Toque em cada linha para ouvir.",
+      "rows": [
+        {
+          "from": "le",
+          "to": "du",
+          "example": "du métro",
+          "pt": "do metrô",
+          "tone": "blue"
+        },
+        {
+          "from": "la",
+          "to": "de la",
+          "example": "de la gare",
+          "pt": "da estação",
+          "tone": "pink"
+        },
+        {
+          "from": "l'",
+          "to": "de l'",
+          "example": "de l'hôtel",
+          "pt": "do hotel",
+          "tone": "grey"
+        },
+        {
+          "from": "les",
+          "to": "des",
+          "example": "des trains",
+          "pt": "dos trens",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Só le e les se juntam com de, do mesmo jeito que com à: au e aux, du e des.",
+      "tip": "La gare du Nord é a “Estação do Norte”: de lá saem trens para o norte da França."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Uma das frases está errada. Fuja dela.",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “a saída do metrô”.",
+          "options": [
+            "la sortie du métro",
+            "la sortie de le métro"
+          ],
+          "answer": 0,
+          "right": "Escapou! De e le viram sempre du, como “de” e “o” viram “do”.",
+          "hint": "Em português você não diz “de o metrô”. Aqui também se juntam."
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “o nome do hotel”.",
+          "options": [
+            "le nom du hôtel",
+            "le nom de l'hôtel"
+          ],
+          "answer": 1,
+          "right": "Isso! Hôtel começa com som de vogal: de l'hôtel, como em à l'hôtel.",
+          "hint": "Você já viu este lugar com à: à l'hôtel. E com de?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “o passaporte do Lucas”.",
+          "options": [
+            "le passeport du Lucas",
+            "le passeport de Lucas"
+          ],
+          "answer": 1,
+          "right": "Isso! Em francês, nome de pessoa não leva le nem la. Então é só de.",
+          "hint": "Em português dizemos “o Lucas”. Em francês, você já viu le Lucas?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Junte duas palavras da lista em cada frase.",
+      "words": [
+        "la sortie",
+        "le métro",
+        "le quai",
+        "les trains",
+        "le nom",
+        "l'hôtel"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Você quer sair do metrô. Pergunte onde fica a saída do metrô.",
+          "models": [
+            "Où est la sortie du métro, s'il vous plaît ?",
+            "Où est la sortie du métro ?"
+          ],
+          "mustHave": [
+            "où est",
+            "la sortie du métro"
+          ],
+          "help": "Où est la sortie…"
+        },
+        {
+          "id": "c2",
+          "task": "Agora pergunte onde fica a plataforma dos trens.",
+          "models": [
+            "Où est le quai des trains, s'il vous plaît ?",
+            "Où est le quai des trains ?"
+          ],
+          "mustHave": [
+            "où est",
+            "le quai des trains"
+          ],
+          "help": "Où est le quai…"
+        },
+        {
+          "id": "c3",
+          "task": "Camille quer saber o que você tem na mão. Diga que você tem o nome do hotel.",
+          "models": [
+            "J'ai le nom de l'hôtel."
+          ],
+          "mustHave": [
+            "j'ai",
+            "le nom de l'hôtel"
+          ],
+          "help": "J'ai…"
+        }
+      ],
+      "done": "Você já lê as placas e acha a saída certa. Só falta comprar o bilhete!"
+    }
+  ]
+}

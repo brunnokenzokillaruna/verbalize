@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**18 prontas, 460 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**23 prontas, 455 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 13, Como chego ao centro? (`fr-a1-v5-013`), Tema 3: Do aeroporto ao centro.
+**Próxima a criar:** lição 19, J'ai une réservation (`fr-a1-v5-019`), Tema 4: Check-in no hotel.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 17 | 137 | 14 |
+| A1 | 22 | 132 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -41,11 +41,11 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 13 | ⬜ Falta | DIAL | Como chego ao centro? | `fr-a1-v5-013` |
-| 14 | ⬜ Falta | VERB | Je vais à Paris | `fr-a1-v5-014` |
-| 15 | ⬜ Falta | GRAM | Au, à la, aux | `fr-a1-v5-015` |
-| 16 | ⬜ Falta | VOC | Os transportes | `fr-a1-v5-016` |
-| 17 | ⬜ Falta | GRAM | Du, de la, des | `fr-a1-v5-017` |
+| 13 | ✅ Pronta | DIAL | Como chego ao centro? | `fr-a1-v5-013` |
+| 14 | ✅ Pronta | VERB | Je vais à Paris | `fr-a1-v5-014` |
+| 15 | ✅ Pronta | GRAM | Au, à la, aux | `fr-a1-v5-015` |
+| 16 | ✅ Pronta | VOC | Os transportes | `fr-a1-v5-016` |
+| 17 | ✅ Pronta | GRAM | Du, de la, des | `fr-a1-v5-017` |
 | 18 | ✅ Pronta | MISS | Comprar o bilhete do RER | `fr-a1-v5-018` |
 
 ## Tema 4: Check-in no hotel (A1)

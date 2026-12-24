@@ -1,0 +1,291 @@
+{
+  "lessonId": "fr-a1-v5-015",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Por que au centre, mas à la gare?",
+  "goal": "Dizer a que lugar você vai com au, à la, à l' e aux.",
+  "startLabel": "Escolher o destino",
+  "newItems": [
+    {
+      "word": "au centre",
+      "pt": "ao centro",
+      "kind": "chunk"
+    },
+    {
+      "word": "au café",
+      "pt": "ao café",
+      "kind": "chunk"
+    },
+    {
+      "word": "à l'hôtel",
+      "pt": "ao hotel",
+      "kind": "chunk"
+    },
+    {
+      "word": "aux toilettes",
+      "pt": "ao banheiro",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "O que muda antes do lugar?",
+      "subtitle": "No aeroporto, cada um vai para um lado. Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Nous allons",
+          "mark": "au",
+          "after": "centre.",
+          "pt": "Nós vamos ao centro.",
+          "tone": "blue",
+          "base": "le centre"
+        },
+        {
+          "before": "Camille va",
+          "mark": "à la",
+          "after": "gare.",
+          "pt": "Camille vai à estação.",
+          "tone": "pink",
+          "base": "la gare"
+        },
+        {
+          "before": "Lucas va",
+          "mark": "à l'",
+          "after": "hôtel.",
+          "pt": "Lucas vai ao hotel.",
+          "tone": "grey",
+          "base": "l'hôtel"
+        },
+        {
+          "before": "Julie va",
+          "mark": "aux",
+          "after": "arrivées.",
+          "pt": "Julie vai ao desembarque.",
+          "tone": "yellow",
+          "base": "les arrivées"
+        }
+      ],
+      "clue": "A etiqueta mostra o lugar sozinho. Compare com a palavra colorida."
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Ninguém contou a regra ainda. Siga o padrão que você viu.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Nous allons ___ café.",
+          "pt": "Nós vamos ao café.",
+          "options": [
+            "au",
+            "à la",
+            "aux"
+          ],
+          "answer": "au",
+          "hint": "O lugar é le café. Olhe o que aconteceu com le centre.",
+          "base": "le café",
+          "right": "Isso! Le café vira au café."
+        },
+        {
+          "id": "d2",
+          "sentence": "Je vais ___ sortie.",
+          "pt": "Eu vou até a saída.",
+          "options": [
+            "au",
+            "à la",
+            "à l'"
+          ],
+          "answer": "à la",
+          "hint": "O lugar é la sortie. Olhe o que aconteceu com la gare.",
+          "base": "la sortie",
+          "right": "Isso! Com la nada muda: à la sortie."
+        },
+        {
+          "id": "d3",
+          "sentence": "Vous allez ___ départs ?",
+          "pt": "Vocês vão ao embarque?",
+          "options": [
+            "au",
+            "aux",
+            "à la"
+          ],
+          "answer": "aux",
+          "hint": "Les départs vem no plural. Olhe o que aconteceu com les arrivées.",
+          "base": "les départs",
+          "right": "Isso! Les départs vira aux départs."
+        },
+        {
+          "id": "d4",
+          "sentence": "Marc va ___ aéroport.",
+          "pt": "Marc vai ao aeroporto.",
+          "options": [
+            "au",
+            "à la",
+            "à l'"
+          ],
+          "answer": "à l'",
+          "hint": "Aéroport começa com vogal: l'aéroport. Olhe o que aconteceu com l'hôtel.",
+          "base": "l'aéroport",
+          "right": "Você descobriu a regra inteira! L'aéroport vira à l'aéroport."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Dois se juntam, dois não",
+      "subtitle": "Só le e les se juntam com à. Toque em cada linha para ouvir.",
+      "rows": [
+        {
+          "from": "le",
+          "to": "au",
+          "example": "au centre",
+          "pt": "ao centro",
+          "tone": "blue"
+        },
+        {
+          "from": "la",
+          "to": "à la",
+          "example": "à la gare",
+          "pt": "à estação",
+          "tone": "pink"
+        },
+        {
+          "from": "l'",
+          "to": "à l'",
+          "example": "à l'hôtel",
+          "pt": "ao hotel",
+          "tone": "grey"
+        },
+        {
+          "from": "les",
+          "to": "aux",
+          "example": "aux toilettes",
+          "pt": "ao banheiro",
+          "tone": "yellow"
+        }
+      ],
+      "note": "À l' aparece antes de vogal ou de h mudo: à l'aéroport, à l'hôtel.",
+      "tip": "Au e aux soam “ô”. Mas em aux arrivées, antes de vogal, o x soa como z."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Uma das frases está errada. Fuja dela.",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “eu vou ao centro”.",
+          "options": [
+            "Je vais à le centre.",
+            "Je vais au centre."
+          ],
+          "answer": 1,
+          "right": "Escapou! Em português, “a” e “o” viram “ao”. Em francês, à e le viram au.",
+          "hint": "Em português você não diz “a o centro”. Aqui também se juntam."
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “eu vou ao hotel”.",
+          "options": [
+            "Je vais à l'hôtel.",
+            "Je vais au hôtel."
+          ],
+          "answer": 0,
+          "right": "Isso! O h é mudo, então hôtel começa com som de vogal: à l'hôtel.",
+          "hint": "O h de hôtel não tem som. Com que som a palavra começa?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “eu vou para Paris”.",
+          "options": [
+            "Je vais au Paris.",
+            "Je vais à Paris."
+          ],
+          "answer": 1,
+          "right": "Isso! Paris não leva le nem la: é só à, como em à Montréal.",
+          "hint": "Paris é uma cidade. Você já viu le antes de Paris?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Diga para onde cada um vai. Troque le, la, l' e les pela forma certa.",
+      "words": [
+        "le centre",
+        "le café",
+        "la gare",
+        "l'hôtel",
+        "les toilettes"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Camille quer saber para onde você vai. Diga que você vai ao centro.",
+          "models": [
+            "Je vais au centre.",
+            "Je vais au centre de Paris."
+          ],
+          "mustHave": [
+            "je vais",
+            "au centre"
+          ],
+          "help": "Je vais…"
+        },
+        {
+          "id": "c2",
+          "task": "E o Lucas? Diga que ele vai ao hotel.",
+          "models": [
+            "Lucas va à l'hôtel.",
+            "Il va à l'hôtel."
+          ],
+          "mustHave": [
+            "il va, ou Lucas va",
+            "à l'hôtel"
+          ],
+          "help": "Lucas va…"
+        },
+        {
+          "id": "c3",
+          "task": "Você e a Camille precisam ir ao banheiro. Avise o Lucas que vocês vão lá.",
+          "models": [
+            "On va aux toilettes.",
+            "Nous allons aux toilettes.",
+            "Camille et moi, on va aux toilettes."
+          ],
+          "mustHave": [
+            "on va, ou nous allons",
+            "aux toilettes"
+          ],
+          "help": "On va…"
+        }
+      ],
+      "done": "Perfeito! Centro, estação, hotel ou banheiro: você já sabe dizer aonde vai."
+    }
+  ]
+}

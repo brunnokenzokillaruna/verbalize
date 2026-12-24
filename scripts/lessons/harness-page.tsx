@@ -5,10 +5,13 @@
  * Copied to app/zz-harness/page.tsx while testing; that folder is ignored by git.
  */
 import { useEffect, useMemo, useState } from 'react';
+import { LessonDesk } from '@/components/lesson/LessonDesk';
 import { ScriptedLesson } from '@/components/lesson/scripted/ScriptedLesson';
-import { PassportDesk } from '@/components/ui/PassportDesk';
+import { getLessonById } from '@/lib/curriculum';
+import { getThemeName } from '@/lib/curriculum/passportThemes';
 import { getSeedLessonScript } from '@/lib/lessonScripts';
 import type { LessonScript, ScriptItemSignal } from '@/lib/lessonScripts/schema';
+import { getPassportScene } from '@/lib/passportScenes';
 import { useLessonStore } from '@/store/lessonStore';
 
 declare global {
@@ -52,11 +55,13 @@ export default function HarnessPage() {
   }, [script]);
 
   if (!loaded) return null;
+  const theme = getLessonById(loaded.script.lessonId)?.theme ?? '';
   return (
-    <PassportDesk language={loaded.script.language}>
+    <LessonDesk language={loaded.script.language}>
       <ScriptedLesson
         loaded={loaded}
         title={loaded.script.lessonId}
+        scene={getPassportScene(loaded.script.language, getThemeName(theme))}
         audio={SILENT}
         onExit={nothing}
         onAskTutor={nothing}
@@ -65,6 +70,6 @@ export default function HarnessPage() {
       <output id="signals" hidden>
         {signals.length > 0 && JSON.stringify(signals)}
       </output>
-    </PassportDesk>
+    </LessonDesk>
   );
 }

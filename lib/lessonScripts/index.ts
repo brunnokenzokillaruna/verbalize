@@ -9,6 +9,11 @@ import avoir from './content/fr-a1-v5-008.json';
 import numeros from './content/fr-a1-v5-009.json';
 import negacao from './content/fr-a1-v5-010.json';
 import alfabeto from './content/fr-a1-v5-011.json';
+import caminho from './content/fr-a1-v5-013.json';
+import aller from './content/fr-a1-v5-014.json';
+import contracoesA from './content/fr-a1-v5-015.json';
+import transportes from './content/fr-a1-v5-016.json';
+import contracoesDe from './content/fr-a1-v5-017.json';
 import bilhete from './content/fr-a1-v5-018.json';
 import cafe from './content/fr-a1-v5-043.json';
 import partitivos from './content/fr-a1-v5-044.json';
@@ -34,6 +39,11 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     numeros,
     negacao,
     alfabeto,
+    caminho,
+    aller,
+    contracoesA,
+    transportes,
+    contracoesDe,
     bilhete,
     cafe,
     partitivos,

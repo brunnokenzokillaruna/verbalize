@@ -1,0 +1,361 @@
+{
+  "lessonId": "fr-a1-v5-013",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Quem sabe o caminho para Paris?",
+  "goal": "Perguntar como ir a um lugar, onde ele fica e entender o caminho.",
+  "startLabel": "Sair do aeroporto",
+  "newItems": [
+    {
+      "word": "comment aller à… ?",
+      "pt": "como ir para…?",
+      "kind": "expression"
+    },
+    {
+      "word": "la gare",
+      "pt": "a estação de trem",
+      "kind": "word"
+    },
+    {
+      "word": "le train",
+      "pt": "o trem",
+      "kind": "word"
+    },
+    {
+      "word": "tout droit",
+      "pt": "em frente, reto",
+      "kind": "chunk"
+    },
+    {
+      "word": "à droite",
+      "pt": "à direita",
+      "kind": "chunk"
+    },
+    {
+      "word": "c'est facile",
+      "pt": "é fácil",
+      "kind": "chunk"
+    },
+    {
+      "word": "pardon ?",
+      "pt": "como? (para pedir que repitam)",
+      "kind": "expression"
+    },
+    {
+      "word": "bon voyage !",
+      "pt": "boa viagem!",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "agente",
+      "name": "Agente",
+      "image": "/images/lessons/rosto-agente.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "lucas",
+      "text": "Camille, comment aller à Paris ?",
+      "pt": "Camille, como ir para Paris?"
+    },
+    {
+      "id": "l2",
+      "who": "camille",
+      "text": "C'est facile ! En RER.",
+      "pt": "É fácil! De RER."
+    },
+    {
+      "id": "l3",
+      "who": "lucas",
+      "text": "Le RER ? C'est un bus ?",
+      "pt": "O RER? É um ônibus?"
+    },
+    {
+      "id": "l4",
+      "who": "camille",
+      "text": "Non, c'est un train !",
+      "pt": "Não, é um trem!"
+    },
+    {
+      "id": "l5",
+      "who": "lucas",
+      "text": "D'accord ! Et où est la gare ?",
+      "pt": "Certo! E onde fica a estação?"
+    },
+    {
+      "id": "l6",
+      "who": "camille",
+      "text": "Euh… Un moment !",
+      "pt": "Hum… Um momento!"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Bonjour, madame ! Où est la gare, s'il vous plaît ?",
+      "pt": "Bom dia, senhora! Onde fica a estação, por favor?",
+      "sceneBreak": "No balcão de informações"
+    },
+    {
+      "id": "l8",
+      "who": "agente",
+      "text": "C'est tout droit, puis à droite.",
+      "pt": "É em frente, depois à direita."
+    },
+    {
+      "id": "l9",
+      "who": "lucas",
+      "text": "Pardon ?",
+      "pt": "Como?"
+    },
+    {
+      "id": "l10",
+      "who": "agente",
+      "text": "Tout droit, monsieur, puis à droite.",
+      "pt": "Em frente, senhor, depois à direita."
+    },
+    {
+      "id": "l11",
+      "who": "lucas",
+      "text": "Merci, madame ! Et comment aller à la gare du Nord ?",
+      "pt": "Obrigado, senhora! E como ir para a Gare du Nord?"
+    },
+    {
+      "id": "l12",
+      "who": "agente",
+      "text": "Le RER B est direct, monsieur.",
+      "pt": "O RER B é direto, senhor."
+    },
+    {
+      "id": "l13",
+      "who": "agente",
+      "text": "Au revoir et bon voyage !",
+      "pt": "Até logo e boa viagem!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "A mochila apareceu! Agora Lucas e Camille querem ir para Paris.",
+      "image": "/images/lessons/avoir-ideia.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "gare",
+        "métro",
+        "train",
+        "bus",
+        "café",
+        "droite"
+      ],
+      "answers": [
+        "gare",
+        "train",
+        "bus",
+        "droite"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/balcao-caminho.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Como eles vão para Paris?",
+          "options": [
+            "De ônibus",
+            "De trem",
+            "De táxi"
+          ],
+          "answer": 1,
+          "right": "Isso! O RER é um trem que vai do aeroporto até o centro de Paris.",
+          "hint": "Ouça a primeira cena. Lucas dá um palpite errado, e Camille corrige."
+        },
+        {
+          "id": "q2",
+          "question": "No balcão, o que Camille pergunta?",
+          "options": [
+            "Onde fica a estação",
+            "A que horas sai o trem",
+            "O nome da agente"
+          ],
+          "answer": 0,
+          "right": "Isso! La gare é a estação de trem. Ela é de Paris, mas também se perde!",
+          "hint": "Ouça o que vem logo depois de où est."
+        },
+        {
+          "id": "q3",
+          "question": "Qual é o caminho?",
+          "options": [
+            "Em frente e depois à esquerda",
+            "À direita e depois em frente",
+            "Em frente e depois à direita"
+          ],
+          "answer": 2,
+          "right": "Isso! Tout droit é em frente. À droite é à direita.",
+          "hint": "A agente diz o caminho duas vezes. Que palavra parece “direita”?"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "comment aller à Paris",
+          "pt": "“Como ir para Paris?”. Troque a cidade e a pergunta continua valendo."
+        },
+        {
+          "line": "l2",
+          "phrase": "en RER",
+          "pt": "“De RER”. É o trem que liga Paris aos arredores e ao aeroporto. Diga as três letras."
+        },
+        {
+          "line": "l4",
+          "phrase": "c'est un train",
+          "pt": "“É um trem”. C'est quer dizer “é” ou “isso é”."
+        },
+        {
+          "line": "l5",
+          "phrase": "la gare",
+          "pt": "“A estação de trem”."
+        },
+        {
+          "line": "l8",
+          "phrase": "tout droit",
+          "pt": "“Em frente”. O t do fim de droit é mudo."
+        },
+        {
+          "line": "l8",
+          "phrase": "à droite",
+          "pt": "“À direita”. Aqui o t de droite soa."
+        },
+        {
+          "line": "l9",
+          "phrase": "Pardon ?",
+          "pt": "Em tom de pergunta, é “como?”. Serve para pedir que a pessoa repita."
+        },
+        {
+          "line": "l13",
+          "phrase": "Bon voyage",
+          "pt": "“Boa viagem”."
+        }
+      ],
+      "tip": "Em tout droit, o t do fim é mudo. Em à droite, ele soa. É isso que separa os dois caminhos!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Quem quer ir para Paris agora é você. Pergunte em voz alta.",
+      "speaker": "agente",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "camille",
+          "cue": "Voilà la sortie !",
+          "cuePt": "Ali está a saída!",
+          "task": "Pergunte à Camille como ir para Paris.",
+          "model": "Camille, comment aller à Paris ?",
+          "alsoOk": [
+            "Comment aller à Paris ?",
+            "Comment aller à Paris, s'il te plaît ?"
+          ],
+          "mustHave": [
+            "comment aller à Paris"
+          ],
+          "help": "Comment…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "En RER ! C'est un train.",
+          "cuePt": "De RER! É um trem.",
+          "task": "Agora pergunte onde fica a estação.",
+          "model": "Et où est la gare ?",
+          "alsoOk": [
+            "Où est la gare ?",
+            "Où est la gare, s'il te plaît ?"
+          ],
+          "mustHave": [
+            "où est la gare"
+          ],
+          "help": "Où est…"
+        },
+        {
+          "id": "t3",
+          "speaker": "agente",
+          "cue": "La gare ? C'est tout droit, puis à droite.",
+          "cuePt": "A estação? É em frente, depois à direita.",
+          "task": "Foi rápido demais! Peça para a agente repetir.",
+          "model": "Pardon ?",
+          "alsoOk": [
+            "Pardon, madame ?",
+            "Pardon ? S'il vous plaît !"
+          ],
+          "mustHave": [
+            "pardon"
+          ],
+          "help": "Par…"
+        },
+        {
+          "id": "t4",
+          "speaker": "agente",
+          "cue": "Tout droit, puis à droite.",
+          "cuePt": "Em frente, depois à direita.",
+          "task": "Repita o caminho para conferir e agradeça.",
+          "model": "Tout droit, puis à droite. Merci, madame !",
+          "alsoOk": [
+            "Tout droit et à droite. Merci !"
+          ],
+          "mustHave": [
+            "tout droit",
+            "à droite",
+            "merci"
+          ],
+          "help": "Tout…"
+        },
+        {
+          "id": "t5",
+          "speaker": "agente",
+          "cue": "Voilà ! Et bienvenue à Paris !",
+          "cuePt": "Isso! E boas-vindas a Paris!",
+          "task": "O seu hotel fica perto da Gare du Nord. Pergunte como ir para a Gare du Nord.",
+          "model": "Et comment aller à la gare du Nord, s'il vous plaît ?",
+          "alsoOk": [
+            "Comment aller à la gare du Nord ?",
+            "Pardon, comment aller à la gare du Nord ?"
+          ],
+          "mustHave": [
+            "comment aller",
+            "à la gare du Nord"
+          ],
+          "help": "Comment aller à la…"
+        }
+      ],
+      "done": "Agora você pergunta o caminho, entende a resposta e pede para repetir!"
+    }
+  ]
+}
