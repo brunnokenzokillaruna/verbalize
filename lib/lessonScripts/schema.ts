@@ -61,6 +61,8 @@ const actStage = z.object({
     .array(
       z.object({
         id: text,
+        /** Who says the cue, when it is not the speaker of the stage. */
+        speaker: text.optional(),
         cue: text,
         cuePt: text,
         task: text,

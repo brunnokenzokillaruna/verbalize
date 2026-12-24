@@ -30,13 +30,12 @@ export function Praise({ answer, language }: { answer: AcceptedAnswer; language:
 
 export function ActStage({ script, stage, onItem, onDetail, onNext }: StageProps<StageOf<'act'>>) {
   const { cover, ink } = getLessonTypeTheme(script.tag);
-  const npc = script.cast.find((c) => c.id === stage.speaker);
-  const { speak, stop, isLoading } = useAudio(getSceneVoice(script.language, npc?.name));
-  const { miss, done } = useFirstTry(onItem);
   const [answers, setAnswers] = useState<AcceptedAnswer[]>([]);
-
   const index = answers.length;
   const turn = stage.turns[index];
+  const npc = script.cast.find((c) => c.id === (turn?.speaker ?? stage.speaker));
+  const { speak, stop, isLoading } = useAudio(getSceneVoice(script.language, npc?.name));
+  const { miss, done } = useFirstTry(onItem);
   const total = stage.turns.length;
 
   useEffect(
@@ -44,7 +43,7 @@ export function ActStage({ script, stage, onItem, onDetail, onNext }: StageProps
     [index, onDetail, total],
   );
 
-  // The waiter speaks as soon as it is his turn; the learner answers right below.
+  // The other person speaks as soon as it is their turn; the learner answers right below.
   useEffect(() => {
     if (!turn) return;
     void speak(turn.cue, script.language);
@@ -53,10 +52,11 @@ export function ActStage({ script, stage, onItem, onDetail, onNext }: StageProps
 
   const context = useMemo(
     () =>
-      stage.turns
-        .slice(0, index)
-        .flatMap((t, i) => [`${npc?.name}: ${t.cue}`, `Aluno: ${answers[i].said}`]),
-    [stage.turns, index, npc?.name, answers],
+      stage.turns.slice(0, index).flatMap((t, i) => {
+        const speaker = script.cast.find((c) => c.id === (t.speaker ?? stage.speaker));
+        return [`${speaker?.name}: ${t.cue}`, `Aluno: ${answers[i].said}`];
+      }),
+    [stage.turns, stage.speaker, script.cast, index, answers],
   );
   const models = useMemo(() => (turn ? [turn.model, ...turn.alsoOk] : []), [turn]);
 

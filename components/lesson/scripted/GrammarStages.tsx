@@ -41,7 +41,7 @@ export function ObserveStage({ script, stage, onNext }: StageProps<StageOf<'obse
   return (
     <div className={STAGE}>
       <StageTitle sub={stage.subtitle}>{stage.title}</StageTitle>
-      <ul className="grid gap-2.5 lg:grid-cols-2 lg:gap-3">
+      <ul className="short:gap-1.5 grid gap-2.5 lg:grid-cols-2 lg:gap-3">
         {stage.sentences.map((s, i) => (
           <li key={s.base}>
             <button
@@ -50,12 +50,12 @@ export function ObserveStage({ script, stage, onNext }: StageProps<StageOf<'obse
                 setHeard((now) => (now.includes(i) ? now : [...now, i]));
                 void speak(`${s.before} ${joined(s.mark, s.after)}`, script.language);
               }}
-              className={`border-border bg-surface hover:border-primary flex w-full items-center gap-3 rounded-2xl border px-3.5 py-1.5 text-left transition-colors sm:py-3 ${FOCUS_RING}`}
+              className={`border-border bg-surface hover:border-primary short:py-0.5 flex w-full items-center gap-3 rounded-2xl border px-3.5 py-1.5 text-left transition-colors sm:py-3 ${FOCUS_RING}`}
             >
               <span className="min-w-0 flex-1">
                 <span
                   lang={script.language}
-                  className="text-text-primary block text-[18px] leading-relaxed font-semibold sm:text-[20px]"
+                  className="text-text-primary short:text-[16px] block text-[18px] leading-relaxed font-semibold sm:text-[20px]"
                 >
                   {s.before}{' '}
                   <span className="rounded-lg px-1.5 py-0.5 font-bold" style={tint(s.tone)}>
@@ -64,12 +64,15 @@ export function ObserveStage({ script, stage, onNext }: StageProps<StageOf<'obse
                   {s.mark.endsWith("'") ? '' : ' '}
                   {s.after}
                 </span>
-                <span className="text-text-secondary flex min-h-7 items-center justify-between gap-2 text-[15px]">
+                <span className="text-text-secondary short:min-h-6 short:text-[14px] flex min-h-7 items-center justify-between gap-2 text-[15px]">
                   {s.pt}
                   {heard.includes(i) && (
                     <span
                       lang={script.language}
-                      className="text-text-primary animate-pop shrink-0 rounded-lg px-2 py-0.5 font-bold"
+                      className={`text-text-primary animate-pop shrink-0 rounded-lg px-2 py-0.5 font-bold ${
+                        // Already readable in the sentence: a short screen needs the line.
+                        s.before.includes(s.base) ? 'short:hidden' : ''
+                      }`}
                       style={tint(s.tone)}
                     >
                       {s.base}
@@ -120,7 +123,7 @@ export function DiscoverStage({
     <div className={STAGE}>
       <StageTitle sub={stage.subtitle}>{stage.title}</StageTitle>
       <section
-        className="text-branco flex flex-col gap-2 rounded-3xl px-5 py-4"
+        className="text-branco short:gap-1 short:py-2.5 flex flex-col gap-2 rounded-3xl px-5 py-4"
         style={{ backgroundColor: getLessonTypeTheme(script.tag).cover }}
       >
         {/* The learner's own discoveries pile up here, before the rule is stated. */}
@@ -178,31 +181,48 @@ export function RuleStage({ script, stage, onNext }: StageProps<StageOf<'rule'>>
   const lines = [stage.subtitle, stage.note, stage.tip];
   const [line, setLine] = useState(0);
   const isLast = line === lines.length - 1;
+  // A long table (the nine pronouns) gets lower rows, to fit without scrolling.
+  const long = stage.rows.length > 4;
   return (
     <div className={STAGE}>
       <StageTitle>{stage.title}</StageTitle>
-      <ul className="flex flex-col gap-2.5">
+      <ul className={`flex flex-col ${long ? 'short:gap-1 gap-1.5' : 'gap-2.5'}`}>
         {stage.rows.map((row) => (
           <li key={row.from}>
             <button
               type="button"
               onClick={() => void speak(row.example, script.language)}
-              aria-label={`${row.from} vira ${row.to}: ouvir ${row.example}`}
-              className={`text-text-primary grid min-h-14 w-full grid-cols-[2.25rem_1.25rem_4.5rem_minmax(0,1fr)_1.25rem] items-center gap-2 rounded-2xl px-4 py-2.5 text-left ${FOCUS_RING}`}
+              aria-label={`${row.from}, ${row.to}: ouvir ${row.example}`}
+              className={`text-text-primary grid w-full items-center gap-2 text-left ${
+                long
+                  ? 'short:min-h-9 short:py-0.5 min-h-10 grid-cols-[4.25rem_4.5rem_minmax(0,1fr)_1.25rem] rounded-xl px-3 py-1'
+                  : 'min-h-14 grid-cols-[2.25rem_1.25rem_4.5rem_minmax(0,1fr)_1.25rem] rounded-2xl px-4 py-2.5'
+              } ${FOCUS_RING}`}
               style={tint(row.tone)}
             >
-              <span lang={script.language} className="text-[19px] font-semibold">
-                {row.from}
-              </span>
-              <ArrowRight size={18} aria-hidden />
-              <strong lang={script.language} className="text-[21px]">
-                {row.to}
-              </strong>
+              {long ? (
+                <>
+                  <strong lang={script.language} className="text-[17px]">
+                    {row.from}
+                  </strong>
+                  <span className="text-[15px]">{row.to}</span>
+                </>
+              ) : (
+                <>
+                  <span lang={script.language} className="text-[19px] font-semibold">
+                    {row.from}
+                  </span>
+                  <ArrowRight size={18} aria-hidden />
+                  <strong lang={script.language} className="text-[21px]">
+                    {row.to}
+                  </strong>
+                </>
+              )}
               <span className="min-w-0">
                 <span lang={script.language} className="block text-[16px] font-semibold">
                   {row.example}
                 </span>
-                <span className="block text-[14px]">{row.pt}</span>
+                {!long && <span className="block text-[14px]">{row.pt}</span>}
               </span>
               <Volume2 size={18} aria-hidden />
             </button>

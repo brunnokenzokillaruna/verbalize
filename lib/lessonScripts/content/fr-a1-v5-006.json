@@ -1,0 +1,219 @@
+{
+  "lessonId": "fr-a1-v5-006",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "Você consegue se apresentar em francês?",
+  "goal": "Dizer o seu nome e a sua nacionalidade ao chegar.",
+  "startLabel": "Receber a missão",
+  "newItems": [
+    {
+      "word": "je m'appelle…",
+      "pt": "meu nome é…",
+      "kind": "expression"
+    },
+    {
+      "word": "je suis brésilien",
+      "pt": "eu sou brasileiro",
+      "kind": "chunk"
+    },
+    {
+      "word": "je suis brésilienne",
+      "pt": "eu sou brasileira",
+      "kind": "chunk"
+    },
+    {
+      "word": "enchanté, enchantée",
+      "pt": "prazer em conhecer",
+      "kind": "expression"
+    },
+    {
+      "word": "votre nom",
+      "pt": "o seu nome",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "agente",
+      "name": "Agente",
+      "image": "/images/lessons/rosto-agente.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "O seu voo acabou de chegar",
+      "subtitle": "No desembarque, uma agente recebe os passageiros. Ela só fala francês, e a próxima pessoa é você.",
+      "image": "/images/lessons/aeroporto-agente.webp",
+      "board": [
+        {
+          "time": "10 h 20",
+          "place": "Montréal",
+          "info": "Arrivé",
+          "gone": true
+        },
+        {
+          "time": "10 h 50",
+          "place": "São Paulo",
+          "info": "Arrivé",
+          "gone": false
+        }
+      ],
+      "objectives": [
+        {
+          "id": "cumprimento",
+          "label": "Cumprimentar"
+        },
+        {
+          "id": "nome",
+          "label": "Dizer o seu nome"
+        },
+        {
+          "id": "nacionalidade",
+          "label": "Contar a sua nacionalidade"
+        },
+        {
+          "id": "despedida",
+          "label": "Agradecer e se despedir"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "je m'appelle…",
+          "pt": "meu nome é…"
+        },
+        {
+          "word": "je suis brésilien",
+          "pt": "eu sou brasileiro"
+        },
+        {
+          "word": "je suis brésilienne",
+          "pt": "eu sou brasileira"
+        },
+        {
+          "word": "enchanté",
+          "pt": "prazer em conhecer"
+        },
+        {
+          "word": "votre nom",
+          "pt": "o seu nome"
+        },
+        {
+          "word": "non",
+          "pt": "não"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "No desembarque",
+      "speaker": "agente",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "cumprimento",
+          "cue": "Bonjour ! Bienvenue à Paris !",
+          "cuePt": "Bom dia! Boas-vindas a Paris!",
+          "prompt": {
+            "task": "Cumprimente a agente e agradeça.",
+            "models": [
+              "Bonjour, madame ! Merci !",
+              "Bonjour ! Merci !"
+            ],
+            "mustHave": [
+              "bonjour",
+              "merci"
+            ],
+            "help": "Bonjour…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "nome",
+          "cue": "Votre nom, s'il vous plaît ?",
+          "cuePt": "O seu nome, por favor?",
+          "prompt": {
+            "task": "Diga o seu nome.",
+            "models": [
+              "Je m'appelle Ana.",
+              "Je suis Bruno."
+            ],
+            "mustHave": [
+              "je m'appelle ou je suis, com um nome"
+            ],
+            "help": "Je m'appelle…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "nome",
+          "cue": "Enchantée ! Je m'appelle Sophie.",
+          "cuePt": "Prazer! Meu nome é Sophie.",
+          "prompt": {
+            "task": "Ela disse o nome dela. Responda que é um prazer.",
+            "models": [
+              "Enchanté !",
+              "Enchantée !",
+              "Enchanté, madame !"
+            ],
+            "mustHave": [
+              "enchanté ou enchantée"
+            ],
+            "help": "Enchant…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "nacionalidade",
+          "cue": "Vous êtes de Montréal ?",
+          "cuePt": "Você é de Montreal?",
+          "prompt": {
+            "task": "Diga que não e conte a sua nacionalidade.",
+            "models": [
+              "Non, je suis brésilien.",
+              "Non, je suis brésilienne."
+            ],
+            "mustHave": [
+              "non",
+              "je suis com uma nacionalidade"
+            ],
+            "help": "Non, je suis…"
+          }
+        },
+        {
+          "id": "t5",
+          "objective": "despedida",
+          "cue": "Ah, le Brésil ! Voilà la sortie. Au revoir !",
+          "cuePt": "Ah, o Brasil! Ali está a saída. Até logo!",
+          "prompt": {
+            "task": "Agradeça e se despeça.",
+            "models": [
+              "Merci, madame ! Au revoir !",
+              "Merci, au revoir !"
+            ],
+            "mustHave": [
+              "merci",
+              "au revoir"
+            ],
+            "help": "Merci…"
+          }
+        }
+      ],
+      "done": "Você se apresentou do começo ao fim, em francês!"
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "A saída é logo ali. Você cumprimentou, disse o seu nome, de onde é e se despediu.",
+      "tip": "Mulheres escrevem enchantée e brésilienne. O som só muda em brésilienne."
+    }
+  ]
+}

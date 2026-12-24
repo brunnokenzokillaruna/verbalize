@@ -33,7 +33,7 @@ export function Bubble({
         />
       )}
       <div
-        className={`max-w-[86%] min-w-0 flex-1 rounded-2xl px-3.5 py-2.5 transition-colors sm:max-w-md ${
+        className={`short:py-1.5 max-w-[86%] min-w-0 flex-1 rounded-2xl px-3.5 py-2.5 transition-colors sm:max-w-md ${
           side === 'right' ? 'rounded-tr-sm' : 'rounded-tl-sm'
         } ${dashed ? 'border-2 border-dashed bg-transparent' : side === 'right' ? 'bg-verb-bg border' : 'bg-surface border'}`}
         style={{

@@ -1,0 +1,350 @@
+{
+  "lessonId": "fr-a1-v5-001",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Você consegue entender a cena antes de ler?",
+  "goal": "Cumprimentar e se despedir, com amigos e com quem você não conhece.",
+  "startLabel": "Desembarcar em Paris",
+  "newItems": [
+    {
+      "word": "bonjour",
+      "pt": "bom dia, olá",
+      "kind": "expression"
+    },
+    {
+      "word": "salut",
+      "pt": "oi, tchau (entre amigos)",
+      "kind": "expression"
+    },
+    {
+      "word": "bonsoir",
+      "pt": "boa noite, ao chegar",
+      "kind": "expression"
+    },
+    {
+      "word": "au revoir",
+      "pt": "até logo, tchau",
+      "kind": "expression"
+    },
+    {
+      "word": "à bientôt",
+      "pt": "até breve",
+      "kind": "expression"
+    },
+    {
+      "word": "ça va ?",
+      "pt": "tudo bem?",
+      "kind": "expression"
+    },
+    {
+      "word": "merci",
+      "pt": "obrigado, obrigada",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "agente",
+      "name": "Agente",
+      "image": "/images/lessons/rosto-agente.webp"
+    },
+    {
+      "id": "serveur",
+      "name": "Serveur",
+      "image": "/images/lessons/rosto-serveur.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "agente",
+      "text": "Bonjour, monsieur !",
+      "pt": "Bom dia, senhor!"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Bonjour, madame !",
+      "pt": "Bom dia, senhora!"
+    },
+    {
+      "id": "l3",
+      "who": "agente",
+      "text": "Bienvenue à Paris !",
+      "pt": "Bem-vindo a Paris!"
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Merci, madame. Au revoir !",
+      "pt": "Obrigado, senhora. Até logo!"
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Salut, Lucas !",
+      "pt": "Oi, Lucas!",
+      "sceneBreak": "No desembarque"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "Salut, Camille ! Ça va ?",
+      "pt": "Oi, Camille! Tudo bem?"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Ça va, merci ! Et toi ?",
+      "pt": "Tudo bem, obrigada! E você?"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Ça va !",
+      "pt": "Tudo bem!"
+    },
+    {
+      "id": "l9",
+      "who": "serveur",
+      "text": "Bonsoir, madame. Bonsoir, monsieur.",
+      "pt": "Boa noite, senhora. Boa noite, senhor.",
+      "sceneBreak": "À noite, no café"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Bonsoir, monsieur !",
+      "pt": "Boa noite, senhor!"
+    },
+    {
+      "id": "l11",
+      "who": "lucas",
+      "text": "Merci, monsieur. Au revoir !",
+      "pt": "Obrigado, senhor. Até logo!",
+      "sceneBreak": "Na hora de ir embora"
+    },
+    {
+      "id": "l12",
+      "who": "camille",
+      "text": "Salut, Lucas ! À bientôt !",
+      "pt": "Tchau, Lucas! Até breve!"
+    },
+    {
+      "id": "l13",
+      "who": "lucas",
+      "text": "À bientôt, Camille !",
+      "pt": "Até breve, Camille!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "É o primeiro dia do Lucas em Paris. O texto só aparece na etapa 3.",
+      "image": "/images/lessons/aeroporto-chegada.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "bonjour",
+        "pardon",
+        "salut",
+        "bonne nuit",
+        "bonsoir",
+        "merci"
+      ],
+      "answers": [
+        "bonjour",
+        "salut",
+        "bonsoir",
+        "merci"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/cafe-noite.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Com quem Lucas usa salut?",
+          "options": [
+            "Com a agente do aeroporto",
+            "Com Camille",
+            "Com o garçom"
+          ],
+          "answer": 1,
+          "right": "Isso! Salut é para amigos. Com quem você não conhece, use bonjour.",
+          "hint": "Ouça a segunda cena. Quem é amiga dele?"
+        },
+        {
+          "id": "q2",
+          "question": "No café, por que o garçom não diz bonjour?",
+          "options": [
+            "Porque já é noite.",
+            "Porque ele está com pressa.",
+            "Porque ele não gostou do Lucas."
+          ],
+          "answer": 0,
+          "right": "Isso! À noite, bonjour vira bonsoir.",
+          "hint": "Olhe a cena: como está o céu lá fora?"
+        },
+        {
+          "id": "q3",
+          "question": "No fim, Camille diz à bientôt. O que é?",
+          "options": [
+            "Boa viagem",
+            "Até breve",
+            "Obrigada"
+          ],
+          "answer": 1,
+          "right": "Isso! Eles vão se ver de novo logo.",
+          "hint": "Os dois estão indo embora, mas são amigos."
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "monsieur",
+          "pt": "“Senhor”. Para uma mulher, é madame. Deixa qualquer cumprimento mais educado."
+        },
+        {
+          "line": "l6",
+          "phrase": "Ça va ?",
+          "pt": "“Tudo bem?”. A resposta pode ser igual, sem o tom de pergunta: Ça va."
+        },
+        {
+          "line": "l7",
+          "phrase": "Et toi ?",
+          "pt": "“E você?”, para amigos."
+        },
+        {
+          "line": "l9",
+          "phrase": "Bonsoir",
+          "pt": "“Boa noite” ao chegar. Na hora de dormir, é bonne nuit."
+        },
+        {
+          "line": "l12",
+          "phrase": "Salut",
+          "pt": "Serve para chegar e para ir embora: é “oi” e “tchau”."
+        },
+        {
+          "line": "l13",
+          "phrase": "À bientôt",
+          "pt": "“Até breve”. Use com quem você vai ver de novo logo."
+        }
+      ],
+      "tip": "Entrou numa loja, num café ou no elevador? Diga bonjour. Na França, é o começo de qualquer conversa."
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Quem desembarcou em Paris foi você. Responda em voz alta.",
+      "speaker": "agente",
+      "turns": [
+        {
+          "id": "t1",
+          "cue": "Bonjour ! Bienvenue à Paris !",
+          "cuePt": "Bom dia! Boas-vindas a Paris!",
+          "task": "Cumprimente a agente e agradeça.",
+          "model": "Bonjour, madame ! Merci !",
+          "alsoOk": [
+            "Bonjour ! Merci !"
+          ],
+          "mustHave": [
+            "bonjour",
+            "merci"
+          ],
+          "help": "Bonjour…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "Salut ! Ça va ?",
+          "cuePt": "Oi! Tudo bem?",
+          "task": "Camille é sua amiga. Cumprimente e diga que está tudo bem.",
+          "model": "Salut, Camille ! Ça va !",
+          "alsoOk": [
+            "Salut ! Ça va, merci !",
+            "Bonjour, Camille ! Ça va, et toi ?"
+          ],
+          "mustHave": [
+            "um cumprimento",
+            "ça va"
+          ],
+          "help": "Salut…"
+        },
+        {
+          "id": "t3",
+          "speaker": "serveur",
+          "cue": "Bonsoir !",
+          "cuePt": "Boa noite!",
+          "task": "É noite, no café. Cumprimente o garçom com educação.",
+          "model": "Bonsoir, monsieur !",
+          "alsoOk": [
+            "Bonsoir !"
+          ],
+          "mustHave": [
+            "bonsoir"
+          ],
+          "help": "Bonsoir…"
+        },
+        {
+          "id": "t4",
+          "speaker": "serveur",
+          "cue": "Merci, au revoir !",
+          "cuePt": "Obrigado, até logo!",
+          "task": "Você está saindo do café. Despeça-se do garçom.",
+          "model": "Au revoir, monsieur !",
+          "alsoOk": [
+            "Au revoir !",
+            "Merci, au revoir !"
+          ],
+          "mustHave": [
+            "au revoir"
+          ],
+          "help": "Au revoir…"
+        },
+        {
+          "id": "t5",
+          "speaker": "camille",
+          "cue": "Salut ! À bientôt !",
+          "cuePt": "Tchau! Até breve!",
+          "task": "Despeça-se da Camille. Vocês vão se ver em breve.",
+          "model": "À bientôt, Camille !",
+          "alsoOk": [
+            "Salut, à bientôt !",
+            "À bientôt !"
+          ],
+          "mustHave": [
+            "à bientôt"
+          ],
+          "help": "À…"
+        }
+      ],
+      "done": "Primeiro dia em Paris e você já sabe chegar e ir embora com educação!"
+    }
+  ]
+}
