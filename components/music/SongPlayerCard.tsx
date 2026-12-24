@@ -41,7 +41,7 @@ export function SongPlayerCard({
             fill
             priority
             sizes="(min-width: 1024px) 848px, 100vw"
-            className="object-cover object-[50%_45%]"
+            className="object-cover object-[50%_33%]"
           />
           <p className="bg-scrim/60 absolute right-2 bottom-2 rounded-md px-2 py-0.5 text-[12px]">
             Foto: {song.photo.credit} · Pexels
