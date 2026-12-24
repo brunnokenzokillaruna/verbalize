@@ -3,6 +3,7 @@
 import { useEffect } from 'react';
 import Link from 'next/link';
 import { BookOpen, Check, ChevronRight, Circle, Flame, Loader2, X } from 'lucide-react';
+import { LESSON_CTA_PAINT, LESSON_PRIMARY_BUTTON } from '@/components/lesson/LessonBottomBar';
 import type { RoleplayDebriefResult } from '@/features/roleplay-chat/types';
 
 export function RoleplayDebrief({
@@ -60,7 +61,7 @@ export function RoleplayDebrief({
         role="dialog"
         aria-modal="true"
         aria-labelledby="roleplay-summary-title"
-        className="relative max-h-[88dvh] w-full max-w-md overflow-y-auto rounded-t-[2rem] px-4 pb-5 pt-5 shadow-2xl sm:rounded-[2rem] sm:px-5 animate-scale-in"
+        className="relative max-h-[88dvh] w-full max-w-md overflow-y-auto rounded-t-[24px] px-4 pb-5 pt-5 shadow-2xl sm:rounded-[24px] sm:px-5 animate-scale-in"
         style={{
           backgroundColor: 'var(--color-bg)',
           border: '1.5px solid var(--color-border)',
@@ -81,7 +82,7 @@ export function RoleplayDebrief({
 
         <div className="pr-12">
           <p className="text-[13px] font-semibold text-text-muted">
-            Sessão concluída
+            Conversa concluída
           </p>
           <h2
             id="roleplay-summary-title"
@@ -163,7 +164,7 @@ export function RoleplayDebrief({
               {debrief.reviewLesson ? (
                 <Link
                   href={`/lesson?id=${encodeURIComponent(debrief.reviewLesson.id)}`}
-                  className="mt-2.5 flex items-center gap-2 rounded-xl px-3 py-2 text-xs font-bold"
+                  className="mt-2.5 flex items-center gap-2 rounded-xl px-3 py-2 text-[14px] font-bold"
                   style={{
                     backgroundColor: 'var(--color-primary-light)',
                     color: 'var(--color-primary)',
@@ -192,7 +193,7 @@ export function RoleplayDebrief({
                   {debrief.phraseToPractice}
                 </p>
                 {debrief.phraseToPracticePt ? (
-                  <p className="mt-1 text-xs text-text-secondary">
+                  <p className="mt-1 text-[14px] text-text-secondary">
                     {debrief.phraseToPracticePt}
                   </p>
                 ) : null}
@@ -205,8 +206,7 @@ export function RoleplayDebrief({
           <button
             type="button"
             onClick={onAgain}
-            className="flex-1 rounded-2xl py-3 text-sm font-bold text-on-accent cursor-pointer"
-            style={{ backgroundColor: 'var(--color-primary)' }}
+            className={`flex-1 ${LESSON_PRIMARY_BUTTON} ${LESSON_CTA_PAINT}`}
           >
             Repetir cena
           </button>
@@ -220,7 +220,7 @@ export function RoleplayDebrief({
               color: 'var(--color-text-secondary)',
             }}
           >
-            Cenários
+            Outra cena
           </button>
         </div>
 
@@ -228,7 +228,7 @@ export function RoleplayDebrief({
           <button
             type="button"
             onClick={onAgainHarder}
-            className="mt-2 flex w-full items-center justify-center gap-2 rounded-2xl py-2.5 text-xs font-bold cursor-pointer"
+            className="mt-2 flex w-full items-center justify-center gap-2 rounded-2xl py-2.5 text-[14px] font-bold cursor-pointer"
             style={{
               backgroundColor: 'transparent',
               border: '1.5px dashed var(--color-border)',

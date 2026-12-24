@@ -8,7 +8,7 @@ export type PassportScene = {
 
 const scene = (name: string, focus: string): PassportScene => ({ src: `/dashboard/cenas/${name}.webp`, focus });
 
-const SCENES = {
+export const SCENES = {
   aeroporto: scene('aeroporto', '38%'),
   paris: scene('paris', '58%'),
   novaYork: scene('nova-york', '46%'),
@@ -17,13 +17,19 @@ const SCENES = {
   estacao: scene('estacao', '66%'),
   natureza: scene('natureza', '60%'),
   trabalho: scene('trabalho', '74%'),
+  feira: scene('feira', '72%'),
+  farmacia: scene('farmacia', '66%'),
+  hotel: scene('hotel', '72%'),
+  palco: scene('palco', '70%'),
 };
 
 /** Words in a theme's name that place it somewhere. The first match wins. */
 const BY_SUBJECT: ReadonlyArray<readonly [RegExp, PassportScene]> = [
-  [/café|restaurante|feira|supermercado|consumo|festa/i, SCENES.cafe],
+  [/feira|supermercado|consumo/i, SCENES.feira],
+  [/hotel/i, SCENES.hotel],
+  [/café|restaurante|festa/i, SCENES.cafe],
   [/estação de trem|viage|aeroporto ao centro|experiências/i, SCENES.estacao],
-  [/casa|família|rotina|hotel|aluguel|moradia|infância|telefone|sentimentos|presentes/i, SCENES.casa],
+  [/casa|família|rotina|aluguel|moradia|infância|telefone|sentimentos|presentes/i, SCENES.casa],
   [/clima|natureza|ambiente|tempo livre|bem-estar|corpo|calendário/i, SCENES.natureza],
   [
     /trabalho|escritório|emprego|educação|documentos|profissiona|economia|ciência|tecnologia|literatura|filosofia|retórica|imprensa|negociação|psicologia/i,

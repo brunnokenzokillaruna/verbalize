@@ -131,10 +131,16 @@ export function buildRoleplayCurriculumContext(
   };
 }
 
-/** "Frases de cortesia: excuse me, sorry" → "Usar frases de cortesia". */
+/** Starts with a Portuguese infinitive, and not with a French verb taught in the lesson. */
+const PORTUGUESE_VERB = /^(?!lugar\b|aller\b|jouer\b|venir\b|offrir\b|\p{L}*oir\b)\p{L}+[aei]r\s/iu;
+
+/** "Frases de cortesia: excuse me, sorry" → "Usar frases de cortesia". Verbs stay as they are: "Identificar pessoas". */
 function goalFromFocus(focus: string): string {
   const head = (focus.split(':')[0] ?? focus).replace(/\s*\([^)]*\)/g, '').trim();
   if (!head) return '';
+  if (PORTUGUESE_VERB.test(head)) {
+    return boundOneLine(head[0]!.toUpperCase() + head.slice(1), 120, '');
+  }
   const lowered = /^[A-ZÀ-Ý](?:[a-zà-ÿ]|\s)/.test(head) ? head[0]!.toLowerCase() + head.slice(1) : head;
   return boundOneLine(`Usar ${lowered}`, 120, '');
 }
