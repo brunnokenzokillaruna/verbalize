@@ -1,0 +1,402 @@
+{
+  "id": "fr-bleu-fatigue",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-355",
+  "title": "Bleu fatigué",
+  "titlePt": "Azul cansado",
+  "goal": "Você vai reconhecer ayant fini, en s'approchant e a descrição de um quadro.",
+  "audioSrc": "/audio/songs/fr-tema-72.mp3",
+  "duration": 229.79,
+  "image": null,
+  "keywords": [
+    {
+      "word": "la toile",
+      "pt": "a tela"
+    },
+    {
+      "word": "le peintre",
+      "pt": "o pintor"
+    },
+    {
+      "word": "au premier plan",
+      "pt": "em primeiro plano"
+    },
+    {
+      "word": "au fond",
+      "pt": "ao fundo"
+    },
+    {
+      "word": "un tableau",
+      "pt": "um quadro"
+    }
+  ],
+  "question": {
+    "text": "O que o guarda diz no fim?",
+    "options": ["Que o quadro é falso", "Que vão fechar", "Que está chovendo"],
+    "answer": "Que vão fechar",
+    "why": "“Le gardien s'approche : « On va fermer ».”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Ayant fini sa toile, le peintre est sorti,",
+      "pt": "Tendo terminado sua tela, o pintor saiu,",
+      "times": [
+        [9.96, 10.64],
+        [10.78, 11.48],
+        [11.6, 11.86],
+        [11.98, 12.94],
+        [13.36, 13.56],
+        [13.76, 14.26],
+        [14.28, 14.46],
+        [14.6, 15.34]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "ayant perdu son ombre, il a dormi.",
+      "pt": "tendo perdido sua sombra, ele dormiu.",
+      "times": [
+        [19.88, 20.64],
+        [20.72, 21.38],
+        [21.48, 21.86],
+        [22.72, 22.88],
+        [23.22, 23.68],
+        [23.74, 23.98],
+        [24.04, 24.8]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Au premier plan, une femme attend,",
+      "pt": "Em primeiro plano, uma mulher espera,",
+      "times": [
+        [28.96, 29.08],
+        [29.14, 29.54],
+        [29.6, 30],
+        [31.4, 31.54],
+        [31.66, 31.86],
+        [31.9, 32.66]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "au fond, un bateau, un ciel hésitant.",
+      "pt": "ao fundo, um barco, um céu hesitante.",
+      "times": [
+        [33.86, 34.16],
+        [34.68, 34.94],
+        [38.8, 39.14],
+        [39.22, 39.9],
+        [41.24, 41.4],
+        [41.5, 41.78],
+        [41.82, 42.66]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Bleu fatigué, bleu fatigant,",
+      "pt": "Azul cansado, azul cansativo,",
+      "times": [
+        [48.22, 48.54],
+        [48.7, 49.82],
+        [50.74, 51.08],
+        [51.24, 52.4]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "bleu qui s'éloigne en s'approchant.",
+      "pt": "azul que se afasta ao se aproximar.",
+      "times": [
+        [53.26, 53.6],
+        [53.7, 53.94],
+        [54.06, 55.42],
+        [55.48, 55.62],
+        [55.74, 57.42]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Une couleur parlant de la mer,",
+      "pt": "Uma cor falando do mar,",
+      "times": [
+        [57.96, 58.2],
+        [58.26, 59],
+        [59.08, 59.92],
+        [61.2, 61.48],
+        [61.58, 61.84],
+        [61.98, 62.4]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "une couleur parlante, à cœur ouvert.",
+      "pt": "uma cor falante, de coração aberto.",
+      "times": [
+        [62.98, 63.18],
+        [63.24, 63.9],
+        [64.08, 67.08],
+        [68.2, 68.5],
+        [68.64, 69.26],
+        [69.3, 72.3]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "L'œuvre évoque un départ, un retour,",
+      "pt": "A obra evoca uma partida, um retorno,",
+      "times": [
+        [74.36, 74.8],
+        [74.9, 75.64],
+        [75.76, 75.98],
+        [76.06, 77.22],
+        [77.36, 77.66],
+        [77.7, 78.78]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "la lumière entrant par la cour.",
+      "pt": "a luz entrando pelo pátio.",
+      "times": [
+        [78.92, 79.2],
+        [79.28, 80.12],
+        [80.18, 80.82],
+        [80.92, 81.28],
+        [81.36, 81.48],
+        [81.56, 82.16]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Étant partie sans se retourner,",
+      "pt": "Tendo partido sem olhar para trás,",
+      "times": [
+        [84.16, 84.93],
+        [84.93, 85.85],
+        [85.85, 86.46],
+        [86.62, 86.84],
+        [86.94, 88.22]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "la sculpture, seule, semble respirer.",
+      "pt": "a escultura, sozinha, parece respirar.",
+      "times": [
+        [88.32, 88.46],
+        [88.58, 89.6],
+        [90.3, 91.36],
+        [91.54, 92.42],
+        [92.7, 95.7]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Bleu fatigué, bleu fatigant,",
+      "pt": "Azul cansado, azul cansativo,",
+      "times": [
+        [97.6, 97.94],
+        [98.1, 99.14],
+        [100.06, 100.4],
+        [100.56, 101.7]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "bleu qui s'éloigne en s'approchant.",
+      "pt": "azul que se afasta ao se aproximar.",
+      "times": [
+        [102.48, 102.88],
+        [102.98, 103.22],
+        [103.34, 104.58],
+        [104.72, 104.86],
+        [104.98, 106.6]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Une couleur parlant de la mer,",
+      "pt": "Uma cor falando do mar,",
+      "times": [
+        [107.1, 107.42],
+        [107.48, 108.14],
+        [108.3, 109.08],
+        [110.38, 110.42],
+        [110.78, 111.02],
+        [111.12, 111.44]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "une couleur parlante, à cœur ouvert.",
+      "pt": "uma cor falante, de coração aberto.",
+      "times": [
+        [111.98, 112.32],
+        [112.4, 113.02],
+        [113.2, 116.2],
+        [117.26, 117.56],
+        [117.68, 118.28],
+        [118.34, 121.34]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "On dirait la pluie, on dirait le temps,",
+      "pt": "Parece a chuva, parece o tempo,",
+      "times": [
+        [123.46, 123.7],
+        [123.8, 124.2],
+        [124.28, 124.42],
+        [124.52, 124.88],
+        [125.88, 126.2],
+        [126.28, 126.68],
+        [126.74, 126.86],
+        [127.02, 128.14]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "ce tableau me regarde depuis longtemps.",
+      "pt": "este quadro me olha há muito tempo.",
+      "times": [
+        [128.28, 128.52],
+        [128.7, 129.18],
+        [129.26, 129.4],
+        [129.46, 130.7],
+        [130.72, 131.52],
+        [131.6, 132.6]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Le gardien s'approche : « On va fermer »,",
+      "pt": "O guarda se aproxima: “Vamos fechar”,",
+      "times": [
+        [133.22, 133.4],
+        [133.48, 134.04],
+        [134.14, 134.88],
+        [135.76, 136.18],
+        [136.28, 136.4],
+        [136.58, 137.24]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "et je sors avec du bleu dans les pieds.",
+      "pt": "e eu saio com azul nos pés.",
+      "times": [
+        [138.08, 138.44],
+        [138.52, 138.7],
+        [138.82, 139.14],
+        [139.24, 140.1],
+        [140.18, 140.36],
+        [140.46, 140.88],
+        [141, 141.34],
+        [141.4, 141.66],
+        [141.76, 144.76]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Bleu fatigué, bleu fatigant,",
+      "pt": "Azul cansado, azul cansativo,",
+      "times": [
+        [146.48, 146.8],
+        [146.98, 148.04],
+        [148.94, 149.28],
+        [149.44, 150.54]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "bleu qui s'éloigne en s'approchant.",
+      "pt": "azul que se afasta ao se aproximar.",
+      "times": [
+        [151.38, 151.76],
+        [151.84, 152.1],
+        [152.22, 153.54],
+        [153.6, 153.78],
+        [153.86, 155.6]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Une couleur parlant de la mer,",
+      "pt": "Uma cor falando do mar,",
+      "times": [
+        [156.02, 156.28],
+        [156.34, 157.04],
+        [157.14, 157.96],
+        [159.2, 159.48],
+        [159.58, 159.84],
+        [160, 160.36]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "une couleur parlante, à cœur ouvert.",
+      "pt": "uma cor falante, de coração aberto.",
+      "times": [
+        [160.82, 161.14],
+        [161.2, 161.92],
+        [162.02, 164.8],
+        [166.06, 166.36],
+        [166.48, 166.96],
+        [167, 167.16]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "sorti",
+      "options": ["sorti", "parti", "tombé"],
+      "why": "Il est sorti: ele saiu."
+    },
+    {
+      "lineId": "v3",
+      "answer": "attend",
+      "options": ["dort", "chante", "attend"],
+      "why": "Une femme attend: uma mulher espera."
+    },
+    {
+      "lineId": "c3",
+      "answer": "mer",
+      "options": ["nuit", "mer", "pluie"],
+      "why": "La mer é o mar."
+    },
+    {
+      "lineId": "b4",
+      "answer": "pieds",
+      "options": ["pieds", "yeux", "mains"],
+      "why": "Les pieds são os pés."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

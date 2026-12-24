@@ -1,0 +1,417 @@
+{
+  "id": "fr-en-regardant-l-ecran",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-277",
+  "title": "En regardant l'écran",
+  "titlePt": "Olhando para a tela",
+  "goal": "Você vai reconhecer o gérondif e tant, tellement e si numa noite de cinema.",
+  "audioSrc": null,
+  "duration": 158.38,
+  "image": null,
+  "keywords": [
+    {
+      "word": "la queue",
+      "pt": "a fila"
+    },
+    {
+      "word": "l'écran",
+      "pt": "a tela"
+    },
+    {
+      "word": "le personnage",
+      "pt": "o personagem"
+    },
+    {
+      "word": "le scénario",
+      "pt": "o roteiro"
+    },
+    {
+      "word": "tu me manques",
+      "pt": "sinto sua falta"
+    }
+  ],
+  "question": {
+    "text": "Onde eles se conheceram?",
+    "options": ["Na saída do metrô", "Na fila do cinema", "Numa ponte"],
+    "answer": "Na fila do cinema",
+    "why": "“On s'est rencontrés en faisant la queue.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "On s'est rencontrés en faisant la queue,",
+      "pt": "A gente se conheceu na fila,",
+      "times": [
+        [11.12, 11.28],
+        [11.38, 11.54],
+        [11.58, 12.44],
+        [12.76, 12.84],
+        [12.9, 13.2],
+        [13.26, 13.38],
+        [13.54, 13.84]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "en partageant du pop-corn pour deux.",
+      "pt": "dividindo pipoca para dois.",
+      "times": [
+        [16.46, 16.64],
+        [16.74, 17.86],
+        [18.04, 18.14],
+        [18.22, 18.96],
+        [19.2, 19.44],
+        [19.48, 19.84]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Le film m'a plu, la fin m'a surpris,",
+      "pt": "O filme me agradou, o fim me surpreendeu,",
+      "times": [
+        [21.76, 21.86],
+        [22.06, 22.34],
+        [22.42, 22.58],
+        [22.72, 23],
+        [23.22, 23.32],
+        [23.4, 23.64],
+        [23.72, 23.84],
+        [23.9, 24.52]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "en sortant, tu m'as juste souri.",
+      "pt": "na saída, você apenas sorriu para mim.",
+      "times": [
+        [25.94, 26.38],
+        [26.52, 27.52],
+        [28.2, 28.36],
+        [28.42, 28.68],
+        [28.76, 29.16],
+        [29.22, 29.7]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "En regardant l'écran, je te regardais,",
+      "pt": "Olhando para a tela, eu te olhava,",
+      "times": [
+        [31.1, 31.2],
+        [31.24, 31.86],
+        [31.9, 32.46],
+        [33.88, 34],
+        [34.08, 34.34],
+        [34.4, 35.18]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "en écoutant la musique, je t'écoutais.",
+      "pt": "escutando a música, eu te escutava.",
+      "times": [
+        [36.42, 36.54],
+        [36.64, 37.18],
+        [37.24, 37.38],
+        [37.44, 37.86],
+        [39.2, 39.32],
+        [39.4, 40.54]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "C'était si beau, tellement beau,",
+      "pt": "Era tão bonito, tão, tão bonito,",
+      "times": [
+        [41.86, 42.4],
+        [42.54, 42.82],
+        [42.9, 43.18],
+        [44.74, 45.34],
+        [45.4, 45.8]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "j'ai tant pleuré dans mon manteau.",
+      "pt": "eu chorei tanto no meu casaco.",
+      "times": [
+        [45.86, 46.1],
+        [46.22, 46.48],
+        [46.54, 47.18],
+        [47.24, 47.5],
+        [47.58, 47.84],
+        [47.94, 48.52]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Le personnage attend sur un pont,",
+      "pt": "O personagem espera numa ponte,",
+      "times": [
+        [53.76, 53.9],
+        [54.1, 55.24],
+        [55.32, 55.66],
+        [55.76, 55.94],
+        [56, 56.14],
+        [56.24, 56.52]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "le scénario n'a pas de raison.",
+      "pt": "o roteiro não tem razão.",
+      "times": [
+        [59.12, 59.26],
+        [59.36, 60.44],
+        [60.52, 60.7],
+        [60.76, 61.02],
+        [61.06, 61.18],
+        [61.24, 61.86]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Tu me manques depuis le dernier épisode,",
+      "pt": "Sinto sua falta desde o último episódio,",
+      "times": [
+        [63.74, 63.84],
+        [63.9, 64.02],
+        [64.12, 64.5],
+        [64.56, 65.16],
+        [65.24, 65.34],
+        [65.42, 65.8],
+        [65.9, 66.84]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "ça me plaisait, tes histoires à la mode.",
+      "pt": "eu gostava das suas histórias da moda.",
+      "times": [
+        [67.2, 67.4],
+        [67.52, 67.72],
+        [67.84, 68.72],
+        [69.56, 70.26],
+        [70.3, 71.58],
+        [71.7, 71.74],
+        [71.82, 71.94],
+        [72.1, 72.4]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "En regardant l'écran, je te regardais,",
+      "pt": "Olhando para a tela, eu te olhava,",
+      "times": [
+        [73.76, 73.86],
+        [73.92, 74.52],
+        [74.58, 75.16],
+        [76.54, 76.68],
+        [76.76, 77.02],
+        [77.06, 77.86]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "en écoutant la musique, je t'écoutais.",
+      "pt": "escutando a música, eu te escutava.",
+      "times": [
+        [79.12, 79.2],
+        [79.3, 79.84],
+        [79.9, 80.06],
+        [80.12, 80.68],
+        [81.86, 82],
+        [82.06, 83.2]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "C'était si beau, tellement beau,",
+      "pt": "Era tão bonito, tão, tão bonito,",
+      "times": [
+        [84.52, 85.06],
+        [85.22, 85.48],
+        [85.58, 85.86],
+        [87.42, 88],
+        [88.06, 88.46]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "j'ai tant pleuré dans mon manteau.",
+      "pt": "eu chorei tanto no meu casaco.",
+      "times": [
+        [88.52, 88.76],
+        [88.9, 89.16],
+        [89.22, 89.84],
+        [89.92, 90.16],
+        [90.24, 90.5],
+        [90.58, 91.2]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Tu me manques, est-ce que je te manque ?",
+      "pt": "Sinto sua falta, você sente a minha?",
+      "times": [
+        [96.2, 96.32],
+        [96.92, 96.98],
+        [97.58, 98.26],
+        [98.3, 98.52],
+        [98.56, 98.78],
+        [98.86, 98.94],
+        [99.56, 100.04],
+        [100.24, 100.72]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "Il y a tant de places sur le banc de l'écran.",
+      "pt": "Há tantos lugares no banco da tela.",
+      "times": [
+        [101.14, 101.22],
+        [101.28, 101.3],
+        [101.3, 101.38],
+        [101.54, 102.36],
+        [102.44, 102.58],
+        [102.7, 103.54],
+        [103.58, 103.82],
+        [103.88, 104.04],
+        [104.24, 104.84],
+        [104.94, 105.06],
+        [105.12, 105.86]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "En fermant les yeux, je revois la scène,",
+      "pt": "Fechando os olhos, eu revejo a cena,",
+      "times": [
+        [107.12, 107.34],
+        [107.42, 107.88],
+        [107.92, 108.16],
+        [108.2, 108.48],
+        [108.76, 108.8],
+        [108.8, 109.26],
+        [109.28, 109.4],
+        [109.58, 109.88]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "en chantant tout bas, je la ramène.",
+      "pt": "cantando baixinho, eu a trago de volta.",
+      "times": [
+        [112.48, 112.6],
+        [112.72, 113.32],
+        [113.4, 113.54],
+        [113.58, 113.84],
+        [113.92, 114.06],
+        [114.14, 114.36],
+        [114.44, 115.06]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "En regardant l'écran, je te regardais,",
+      "pt": "Olhando para a tela, eu te olhava,",
+      "times": [
+        [116.42, 116.52],
+        [116.58, 117.2],
+        [117.26, 117.86],
+        [119.2, 119.34],
+        [119.42, 119.66],
+        [119.74, 120.52]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "en écoutant la musique, je t'écoutais.",
+      "pt": "escutando a música, eu te escutava.",
+      "times": [
+        [121.78, 121.88],
+        [121.96, 122.5],
+        [122.56, 122.72],
+        [122.78, 123.3],
+        [124.54, 124.68],
+        [124.74, 125.86]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "C'était si beau, tellement beau,",
+      "pt": "Era tão bonito, tão, tão bonito,",
+      "times": [
+        [127.2, 127.78],
+        [127.88, 128.14],
+        [128.24, 128.52],
+        [130.08, 130.68],
+        [130.76, 131.12]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "j'ai tant pleuré dans mon manteau.",
+      "pt": "eu chorei tanto no meu casaco.",
+      "times": [
+        [131.18, 131.42],
+        [131.56, 131.82],
+        [131.88, 132.52],
+        [132.6, 132.82],
+        [132.9, 133.16],
+        [133.26, 133.86]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "queue",
+      "options": ["queue", "fête", "valise"],
+      "why": "Faire la queue é ficar na fila."
+    },
+    {
+      "lineId": "v3",
+      "answer": "surpris",
+      "options": ["déçu", "ému", "surpris"],
+      "why": "M'a surpris: me surpreendeu."
+    },
+    {
+      "lineId": "c2",
+      "answer": "musique",
+      "options": ["radio", "musique", "chanson"],
+      "why": "La musique é a música."
+    },
+    {
+      "lineId": "v5",
+      "answer": "pont",
+      "options": ["pont", "banc", "quai"],
+      "why": "Un pont é uma ponte."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

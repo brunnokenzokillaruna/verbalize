@@ -280,12 +280,28 @@
     "duration": 166.58
   },
   {
+    "id": "fr-plus-belle-que-paris",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-151",
+    "title": "Plus belle que Paris",
+    "goal": "Você vai reconhecer comparações com plus, moins, aussi, meilleur e mieux.",
+    "duration": 149.18
+  },
+  {
     "id": "fr-tous-les-cartons",
     "language": "fr",
     "themeLessonId": "fr-a2-v5-157",
     "title": "Tous les cartons",
     "goal": "Você vai reconhecer tout, toute, tous, toutes e os verbos em -ir e -re num dia de mudança.",
     "duration": 141.13
+  },
+  {
+    "id": "fr-voie-numero-neuf",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-163",
+    "title": "Voie numéro neuf",
+    "goal": "Você vai reconhecer os pronomes le, la, les numa plataforma de trem.",
+    "duration": 172.95
   },
   {
     "id": "fr-je-lui-offre-une-chanson",
@@ -342,5 +358,213 @@
     "title": "Mot de passe oublié",
     "goal": "Você vai reconhecer advérbios em -ment e a diferença entre savoir e connaître com um celular travado.",
     "duration": 157.17
+  },
+  {
+    "id": "fr-la-marmotte-qui-chante",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-211",
+    "title": "La marmotte qui chante",
+    "goal": "Você vai reconhecer qui, que e o futuro irregular num passeio na montanha.",
+    "duration": 145.26
+  },
+  {
+    "id": "fr-joyeux-tout",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-217",
+    "title": "Joyeux tout !",
+    "goal": "Você vai reconhecer convites, felicitações e verbos com à e de numa festa.",
+    "duration": 146.07
+  },
+  {
+    "id": "fr-je-vais-le-faire",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-223",
+    "title": "Je vais le faire",
+    "goal": "Você vai reconhecer a posição do pronome com dois verbos e contar um dia na cidade.",
+    "duration": 162.37
+  },
+  {
+    "id": "fr-je-serais-parfait",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-229",
+    "title": "Je serais parfait",
+    "goal": "Você vai reconhecer desejos e conselhos no conditionnel numa entrevista de emprego.",
+    "duration": 156.16
+  },
+  {
+    "id": "fr-l-appartement-dont-je-reve",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-235",
+    "title": "L'appartement dont je rêve",
+    "goal": "Você vai reconhecer qui, que, où e dont na descrição de um apartamento.",
+    "duration": 235.38
+  },
+  {
+    "id": "fr-des-que-j-aurai-le-temps",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-241",
+    "title": "Dès que j'aurai le temps",
+    "goal": "Você vai reconhecer planos com si, dès que e quand mais futuro.",
+    "duration": 168.54
+  },
+  {
+    "id": "fr-si-j-etais-un-oiseau",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-247",
+    "title": "Si j'étais un oiseau",
+    "goal": "Você vai reconhecer situações imaginárias com si, imparfait e conditionnel.",
+    "duration": 145.13
+  },
+  {
+    "id": "fr-il-parait-que",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-253",
+    "title": "Il paraît que",
+    "goal": "Você vai reconhecer recados e fofocas com dire que, demander si e il paraît que.",
+    "duration": 152.34
+  },
+  {
+    "id": "fr-le-jardin-sur-le-toit",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-259",
+    "title": "Le jardin sur le toit",
+    "goal": "Você vai reconhecer a voz passiva, grâce à e à cause de num jardim da cidade.",
+    "duration": 150.25
+  },
+  {
+    "id": "fr-celui-qui-clique",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-265",
+    "title": "Celui qui clique",
+    "goal": "Você vai reconhecer celui, celle, ceux e as opiniões nas redes sociais.",
+    "duration": 174.68
+  },
+  {
+    "id": "fr-je-veux-que-tu-viennes",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-271",
+    "title": "Je veux que tu viennes",
+    "goal": "Você vai reconhecer sentimentos e pedidos com o subjonctif.",
+    "duration": 191.13
+  },
+  {
+    "id": "fr-j-avais-tout-prevu",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-283",
+    "title": "J'avais tout prévu",
+    "goal": "Você vai reconhecer o plus-que-parfait, même si e au lieu de numa viagem que deu errado.",
+    "duration": 146.75
+  },
+  {
+    "id": "fr-rends-le-moi",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-289",
+    "title": "Rends-le-moi",
+    "goal": "Você vai reconhecer a ordem de dois pronomes juntos numa reclamação na loja.",
+    "duration": 146.83
+  },
+  {
+    "id": "fr-avant-que-la-cloche-sonne",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-295",
+    "title": "Avant que la cloche sonne",
+    "goal": "Você vai reconhecer avant que, pour que e as opiniões com je pense e je ne crois pas.",
+    "duration": 155.21
+  },
+  {
+    "id": "fr-le-voisin-du-dessus",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v6-061",
+    "title": "Le voisin du dessus",
+    "goal": "Você vai reconhecer je le lui ai dit, je lui en ai parlé e os pedidos com je veux que.",
+    "duration": 145.73
+  },
+  {
+    "id": "fr-ni-carte-ni-boussole",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v6-067",
+    "title": "Ni carte ni boussole",
+    "goal": "Você vai reconhecer ni… ni, aucun e o passé composé com être e avoir numa viagem de carro.",
+    "duration": 173.55
+  },
+  {
+    "id": "fr-chacun-son-souffle",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-301",
+    "title": "Chacun son souffle",
+    "goal": "Você vai reconhecer le mien, le tien, la nôtre e chacun numa música para relaxar.",
+    "duration": 187.55
+  },
+  {
+    "id": "fr-bien-que-tu-cries",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-313",
+    "title": "Bien que tu cries",
+    "goal": "Você vai reconhecer bien que, je doute que e outras formas de discordar com respeito.",
+    "duration": 155.55
+  },
+  {
+    "id": "fr-la-decouverte",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-319",
+    "title": "La découverte",
+    "goal": "Você vai reconhecer a voz passiva no futuro e os substantivos que nascem de verbos.",
+    "duration": 176.56
+  },
+  {
+    "id": "fr-si-j-avais-su",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-325",
+    "title": "Si j'avais su",
+    "goal": "Você vai reconhecer arrependimentos com si j'avais su e o conditionnel passé.",
+    "duration": 203.93
+  },
+  {
+    "id": "fr-quand-j-aurai-fini",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-331",
+    "title": "Quand j'aurai fini",
+    "goal": "Você vai reconhecer quand j'aurai fini e après avoir para falar do que vem depois do trabalho.",
+    "duration": 190.43
+  },
+  {
+    "id": "fr-il-a-dit-qu-il-viendrait",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-337",
+    "title": "Il a dit qu'il viendrait",
+    "goal": "Você vai reconhecer il a dit que e os tempos do discurso indireto numa negociação.",
+    "duration": 154.14
+  },
+  {
+    "id": "fr-a-la-une",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-343",
+    "title": "À la une",
+    "goal": "Você vai reconhecer manchetes de jornal e expressões como selon e d'après.",
+    "duration": 156.91
+  },
+  {
+    "id": "fr-le-pont-sur-lequel-on-danse",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-349",
+    "title": "Le pont sur lequel on danse",
+    "goal": "Você vai reconhecer sur lequel, auquel e pour laquelle numa viagem pelo mundo francófono.",
+    "duration": 146.02
+  },
+  {
+    "id": "fr-bleu-fatigue",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-355",
+    "title": "Bleu fatigué",
+    "goal": "Você vai reconhecer ayant fini, en s'approchant e a descrição de um quadro.",
+    "duration": 229.79
+  },
+  {
+    "id": "fr-une-voix-de-plus",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-361",
+    "title": "Une voix de plus",
+    "goal": "Você vai reconhecer cependant, toutefois, en revanche e d'une part… d'autre part.",
+    "duration": 205.11
   }
 ]

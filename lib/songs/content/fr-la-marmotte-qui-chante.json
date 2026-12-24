@@ -1,0 +1,431 @@
+{
+  "id": "fr-la-marmotte-qui-chante",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-211",
+  "title": "La marmotte qui chante",
+  "titlePt": "A marmota que canta",
+  "goal": "Você vai reconhecer qui, que e o futuro irregular num passeio na montanha.",
+  "audioSrc": "/audio/songs/fr-tema-46.mp3",
+  "duration": 145.26,
+  "image": null,
+  "keywords": [
+    {
+      "word": "le sentier",
+      "pt": "a trilha"
+    },
+    {
+      "word": "l'abeille",
+      "pt": "a abelha"
+    },
+    {
+      "word": "le renard",
+      "pt": "a raposa"
+    },
+    {
+      "word": "la branche",
+      "pt": "o galho"
+    },
+    {
+      "word": "la forêt",
+      "pt": "a floresta"
+    }
+  ],
+  "question": {
+    "text": "Quem vai guiar o passeio?",
+    "options": ["A marmota que canta", "A raposa esperta", "O pássaro no galho"],
+    "answer": "A marmota que canta",
+    "why": "“La marmotte qui chante va nous guider !”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "C'est un sentier qui monte vers le ciel,",
+      "pt": "É uma trilha que sobe para o céu,",
+      "times": [
+        [9.9, 10.14],
+        [10.18, 10.3],
+        [10.42, 11.38],
+        [11.48, 11.64],
+        [11.84, 12.4],
+        [12.46, 12.7],
+        [12.76, 12.86],
+        [13, 13.52]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "c'est une abeille qui cherche son miel.",
+      "pt": "é uma abelha que procura seu mel.",
+      "times": [
+        [14.9, 15.16],
+        [15.22, 15.4],
+        [15.48, 16.38],
+        [16.5, 16.66],
+        [16.76, 17.54],
+        [17.72, 17.96],
+        [18.04, 18.66]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "La montagne que je vois est toute blanche,",
+      "pt": "A montanha que eu vejo é toda branca,",
+      "times": [
+        [19.94, 20.14],
+        [20.22, 21.16],
+        [21.24, 21.4],
+        [21.5, 21.64],
+        [21.7, 22.28],
+        [22.38, 22.58],
+        [22.64, 22.98],
+        [23.04, 23.56]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "l'oiseau que j'entends dort sur la branche.",
+      "pt": "o pássaro que eu ouço dorme no galho.",
+      "times": [
+        [24.86, 25.46],
+        [25.54, 25.84],
+        [26.16, 26.78],
+        [26.84, 27.32],
+        [27.42, 27.7],
+        [27.76, 27.88],
+        [27.96, 28.54]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "C'est la marmotte qui chante là-haut,",
+      "pt": "É a marmota que canta lá em cima,",
+      "times": [
+        [29.9, 30.1],
+        [30.14, 30.2],
+        [30.26, 31.02],
+        [31.06, 31.14],
+        [31.18, 31.46],
+        [31.52, 32]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "c'est la chanson que je préfère, bravo !",
+      "pt": "é a canção que eu prefiro, bravo!",
+      "times": [
+        [32.12, 32.38],
+        [32.44, 32.64],
+        [32.7, 33.22],
+        [33.26, 33.34],
+        [33.38, 33.5],
+        [33.54, 33.9],
+        [33.98, 34.46]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Tu viendras, tu verras, on pourra marcher,",
+      "pt": "Você virá, você verá, a gente poderá caminhar,",
+      "times": [
+        [34.92, 35.14],
+        [35.22, 35.84],
+        [36.18, 36.42],
+        [36.5, 37.08],
+        [37.18, 37.26],
+        [37.34, 37.66],
+        [37.74, 38.3]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "la marmotte qui chante va nous guider !",
+      "pt": "a marmota que canta vai nos guiar!",
+      "times": [
+        [38.4, 38.52],
+        [38.58, 39.12],
+        [39.18, 39.26],
+        [39.28, 39.6],
+        [39.66, 39.76],
+        [39.94, 40.2],
+        [40.24, 40.68]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "C'est un lac, il est froid, il est bleu,",
+      "pt": "É um lago, ele é frio, ele é azul,",
+      "times": [
+        [49.9, 50.16],
+        [50.24, 50.44],
+        [50.56, 50.92],
+        [51.26, 51.4],
+        [51.44, 51.58],
+        [51.66, 52.08],
+        [52.52, 52.66],
+        [52.7, 52.84],
+        [52.9, 53.22]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "c'est un renard, il est malin, il est heureux.",
+      "pt": "é uma raposa, ela é esperta, ela é feliz.",
+      "times": [
+        [53.68, 53.92],
+        [53.98, 54.12],
+        [54.2, 54.6],
+        [55.02, 55.18],
+        [55.22, 55.36],
+        [55.44, 56.02],
+        [56.88, 57.32],
+        [57.38, 57.76],
+        [57.8, 58.34]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Nous devrons partir avant la nuit,",
+      "pt": "Nós teremos que ir embora antes da noite,",
+      "times": [
+        [59.94, 60.2],
+        [60.28, 61.1],
+        [61.22, 62.08],
+        [62.4, 62.74],
+        [62.8, 62.92],
+        [62.98, 63.56]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "nous pourrons revenir, l'été est à lui.",
+      "pt": "nós poderemos voltar, o verão é dela.",
+      "times": [
+        [64.96, 65.14],
+        [65.26, 66.14],
+        [66.24, 67.06],
+        [67.16, 67.6],
+        [67.64, 67.78],
+        [67.84, 67.92],
+        [67.96, 68.26]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "C'est la marmotte qui chante là-haut,",
+      "pt": "É a marmota que canta lá em cima,",
+      "times": [
+        [69.9, 70.1],
+        [70.14, 70.22],
+        [70.28, 71],
+        [71.06, 71.14],
+        [71.16, 71.46],
+        [71.52, 71.98]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "c'est la chanson que je préfère, bravo !",
+      "pt": "é a canção que eu prefiro, bravo!",
+      "times": [
+        [72.12, 72.4],
+        [72.46, 72.64],
+        [72.7, 73.22],
+        [73.26, 73.32],
+        [73.36, 73.5],
+        [73.54, 73.92],
+        [73.98, 74.46]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Tu viendras, tu verras, on pourra marcher,",
+      "pt": "Você virá, você verá, a gente poderá caminhar,",
+      "times": [
+        [74.92, 75.16],
+        [75.22, 76.06],
+        [76.18, 76.44],
+        [76.5, 77.14],
+        [77.18, 77.26],
+        [77.34, 77.68],
+        [77.76, 78.32]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "la marmotte qui chante va nous guider !",
+      "pt": "a marmota que canta vai nos guiar!",
+      "times": [
+        [78.4, 78.52],
+        [78.58, 79.14],
+        [79.18, 79.28],
+        [79.3, 79.6],
+        [79.66, 79.9],
+        [79.94, 80.2],
+        [80.24, 80.56]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "L'arbre qui tombe, la forêt qui pousse,",
+      "pt": "A árvore que cai, a floresta que cresce,",
+      "times": [
+        [90.54, 91.4],
+        [91.5, 91.62],
+        [91.74, 92.3],
+        [92.48, 92.64],
+        [92.76, 93.64],
+        [93.74, 93.9],
+        [94.36, 95.2]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "l'eau que je bois, la pierre et la mousse.",
+      "pt": "a água que eu bebo, a pedra e o musgo.",
+      "times": [
+        [95.54, 96.14],
+        [96.22, 96.38],
+        [96.46, 96.58],
+        [96.66, 97.08],
+        [97.76, 97.92],
+        [98.02, 98.6],
+        [98.66, 98.94],
+        [99.04, 99.2],
+        [99.34, 101.84]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Je viendrai, je vais, je pourrai",
+      "pt": "Eu virei, eu vou, eu poderei",
+      "times": [
+        [103.36, 103.6],
+        [103.66, 104.24],
+        [104.6, 104.78],
+        [104.84, 105.16],
+        [105.84, 106],
+        [106.08, 106.38]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "dire aux enfants que je l'ai rencontrée !",
+      "pt": "dizer às crianças que eu a encontrei!",
+      "times": [
+        [106.8, 107.16],
+        [107.18, 107.3],
+        [107.34, 107.7],
+        [107.74, 107.88],
+        [107.94, 108.04],
+        [108.08, 108.3],
+        [108.4, 109.3]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "C'est la marmotte qui chante là-haut,",
+      "pt": "É a marmota que canta lá em cima,",
+      "times": [
+        [113.68, 113.84],
+        [113.88, 113.96],
+        [114.02, 114.76],
+        [114.8, 114.88],
+        [114.92, 115.22],
+        [115.26, 115.74]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "c'est la chanson que je préfère, bravo !",
+      "pt": "é a canção que eu prefiro, bravo!",
+      "times": [
+        [115.88, 116.14],
+        [116.22, 116.38],
+        [116.46, 116.96],
+        [117, 117.08],
+        [117.12, 117.24],
+        [117.28, 117.66],
+        [117.76, 118.2]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Tu viendras, tu verras, on pourra marcher,",
+      "pt": "Você virá, você verá, a gente poderá caminhar,",
+      "times": [
+        [118.66, 118.88],
+        [118.96, 119.56],
+        [119.94, 120.18],
+        [120.24, 120.84],
+        [120.94, 121.04],
+        [121.1, 121.4],
+        [121.52, 122.06]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "la marmotte qui chante va nous guider !",
+      "pt": "a marmota que canta vai nos guiar!",
+      "times": [
+        [122.16, 122.26],
+        [122.32, 122.9],
+        [122.94, 123.02],
+        [123.04, 123.34],
+        [123.38, 123.64],
+        [123.72, 123.96],
+        [124.02, 124.3]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "miel",
+      "options": ["ciel", "miel", "lac"],
+      "why": "Le miel é o mel."
+    },
+    {
+      "lineId": "v3",
+      "answer": "blanche",
+      "options": ["blanche", "haute", "verte"],
+      "why": "Blanche é o feminino de blanc."
+    },
+    {
+      "lineId": "c3",
+      "answer": "pourra",
+      "options": ["devra", "voudra", "pourra"],
+      "why": "On pourra: a gente vai poder. É o futuro de pouvoir."
+    },
+    {
+      "lineId": "v7",
+      "answer": "nuit",
+      "options": ["pluie", "nuit", "neige"],
+      "why": "Avant la nuit: antes da noite."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

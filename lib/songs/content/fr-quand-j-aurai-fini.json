@@ -1,0 +1,403 @@
+{
+  "id": "fr-quand-j-aurai-fini",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-331",
+  "title": "Quand j'aurai fini",
+  "titlePt": "Quando eu tiver terminado",
+  "goal": "Você vai reconhecer quand j'aurai fini e après avoir para falar do que vem depois do trabalho.",
+  "audioSrc": "/audio/songs/fr-tema-68.mp3",
+  "duration": 190.43,
+  "image": null,
+  "keywords": [
+    {
+      "word": "le télétravail",
+      "pt": "o trabalho remoto"
+    },
+    {
+      "word": "l'embauche",
+      "pt": "a contratação"
+    },
+    {
+      "word": "le chômage",
+      "pt": "o desemprego"
+    },
+    {
+      "word": "un métier",
+      "pt": "uma profissão"
+    },
+    {
+      "word": "classer",
+      "pt": "organizar"
+    }
+  ],
+  "question": {
+    "text": "O que ele vai fazer depois do trabalho?",
+    "options": ["Dormir", "Cozinhar", "Dançar"],
+    "answer": "Dançar",
+    "why": "“Je sortirai danser pendant des heures.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Quand j'aurai fini, quand j'aurai rangé,",
+      "pt": "Quando eu tiver terminado, quando eu tiver arrumado,",
+      "times": [
+        [30.18, 30.64],
+        [30.68, 31.1],
+        [31.18, 31.6],
+        [32.64, 32.84],
+        [32.88, 33.2],
+        [33.26, 33.8]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "dès que j'aurai fermé l'ordinateur,",
+      "pt": "assim que eu tiver fechado o computador,",
+      "times": [
+        [34.62, 34.76],
+        [34.84, 35.04],
+        [35.08, 35.7],
+        [35.8, 36.52],
+        [36.58, 37.76]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "après avoir tout classé, tout signé,",
+      "pt": "depois de ter organizado tudo, assinado tudo,",
+      "times": [
+        [38.06, 38.52],
+        [38.6, 38.98],
+        [39.02, 39.18],
+        [39.22, 39.88],
+        [40.96, 41.3],
+        [41.44, 42.12]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "je sortirai danser pendant des heures.",
+      "pt": "eu vou sair para dançar por horas.",
+      "times": [
+        [42.42, 42.56],
+        [42.64, 43.36],
+        [43.44, 44.12],
+        [44.4, 44.84],
+        [44.9, 45.14],
+        [45.18, 45.42]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Quand j'aurai fini, je serai là,",
+      "pt": "Quando eu tiver terminado, eu estarei aqui,",
+      "times": [
+        [45.86, 46.3],
+        [46.34, 46.78],
+        [46.86, 47.4],
+        [48.04, 48.14],
+        [48.24, 48.72],
+        [48.8, 49.18]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "dès que tu seras parti, tu me manqueras !",
+      "pt": "assim que você tiver ido embora, vou sentir sua falta!",
+      "times": [
+        [49.78, 49.92],
+        [50, 50.18],
+        [50.24, 50.36],
+        [50.4, 50.62],
+        [50.68, 51.2],
+        [51.72, 51.86],
+        [51.96, 52.1],
+        [52.22, 53.1]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Demain, j'aurai changé de vie,",
+      "pt": "Amanhã, eu terei mudado de vida,",
+      "times": [
+        [53.46, 54.32],
+        [54.4, 54.8],
+        [54.88, 55.82],
+        [55.92, 56.32],
+        [56.36, 57.02]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "quand j'aurai fini, quand j'aurai fini !",
+      "pt": "quando eu tiver terminado, quando eu tiver terminado!",
+      "times": [
+        [57.12, 57.54],
+        [57.58, 58.02],
+        [58.12, 58.82],
+        [61.04, 61.48],
+        [61.52, 61.96],
+        [62.04, 62.56]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Le télétravail en pyjama,",
+      "pt": "O trabalho remoto de pijama,",
+      "times": [
+        [69.84, 69.96],
+        [70.08, 71.36],
+        [71.62, 71.76],
+        [71.82, 72.72]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "l'embauche promise n'arrive pas.",
+      "pt": "a contratação prometida não chega.",
+      "times": [
+        [73.74, 74.36],
+        [74.46, 75.48],
+        [75.68, 76.16],
+        [76.22, 76.64]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Après être passé par le chômage,",
+      "pt": "Depois de ter passado pelo desemprego,",
+      "times": [
+        [77.22, 77.66],
+        [77.8, 78.1],
+        [78.18, 78.78],
+        [79.42, 79.62],
+        [79.64, 79.76],
+        [79.82, 81.08]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "j'aurai appris à lire les nuages.",
+      "pt": "eu terei aprendido a ler as nuvens.",
+      "times": [
+        [81.56, 82.06],
+        [82.16, 82.78],
+        [82.88, 83],
+        [83.08, 83.52],
+        [83.56, 83.7],
+        [83.8, 84.42]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Quand j'aurai fini, je serai là,",
+      "pt": "Quando eu tiver terminado, eu estarei aqui,",
+      "times": [
+        [85.04, 85.44],
+        [85.48, 85.94],
+        [86, 86.46],
+        [87.18, 87.34],
+        [87.44, 87.88],
+        [87.98, 88.18]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "dès que tu seras parti, tu me manqueras !",
+      "pt": "assim que você tiver ido embora, vou sentir sua falta!",
+      "times": [
+        [88.92, 89.1],
+        [89.16, 89.32],
+        [89.4, 89.52],
+        [89.58, 89.78],
+        [89.82, 90.36],
+        [90.88, 91.02],
+        [91.14, 91.26],
+        [91.38, 92.2]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Demain, j'aurai changé de vie,",
+      "pt": "Amanhã, eu terei mudado de vida,",
+      "times": [
+        [92.6, 93.5],
+        [93.56, 93.98],
+        [94.04, 94.98],
+        [95.06, 95.46],
+        [95.56, 96]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "quand j'aurai fini, quand j'aurai fini !",
+      "pt": "quando eu tiver terminado, quando eu tiver terminado!",
+      "times": [
+        [96.26, 96.5],
+        [96.76, 97.18],
+        [97.26, 97.96],
+        [100.18, 100.64],
+        [100.66, 101.1],
+        [101.2, 101.88]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Dans dix ans, qu'aurons-nous construit ?",
+      "pt": "Daqui a dez anos, o que teremos construído?",
+      "times": [
+        [113.9, 114.1],
+        [114.16, 114.42],
+        [114.48, 114.82],
+        [115.1, 115.82],
+        [115.88, 116.68]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "Un métier, un jardin, un abri ?",
+      "pt": "Uma profissão, um jardim, um abrigo?",
+      "times": [
+        [116.92, 117.04],
+        [117.1, 117.54],
+        [117.88, 118],
+        [118.06, 118.68],
+        [118.88, 119.04],
+        [119.14, 119.5]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Après avoir couru, après avoir dormi,",
+      "pt": "Depois de ter corrido, depois de ter dormido,",
+      "times": [
+        [119.84, 120.22],
+        [120.34, 120.8],
+        [120.88, 121.44],
+        [121.78, 122.22],
+        [122.3, 122.78],
+        [122.84, 123.42]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "on aura surtout ri, on aura surtout ri.",
+      "pt": "a gente terá sobretudo rido, a gente terá sobretudo rido.",
+      "times": [
+        [123.74, 123.92],
+        [123.98, 124.32],
+        [124.38, 125.14],
+        [125.2, 125.62],
+        [130.82, 130.84],
+        [130.88, 130.96],
+        [130.98, 131.2],
+        [131.32, 131.38]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Quand j'aurai fini, je serai là,",
+      "pt": "Quando eu tiver terminado, eu estarei aqui,",
+      "times": [
+        [139.86, 140.26],
+        [140.32, 140.74],
+        [140.82, 141.22],
+        [141.98, 142.12],
+        [142.2, 142.72],
+        [142.78, 143.08]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "dès que tu seras parti, tu me manqueras !",
+      "pt": "assim que você tiver ido embora, vou sentir sua falta!",
+      "times": [
+        [143.76, 143.92],
+        [143.98, 144.14],
+        [144.22, 144.34],
+        [144.38, 144.64],
+        [144.66, 145.18],
+        [145.7, 145.84],
+        [145.94, 146.08],
+        [146.22, 147.08]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Demain, j'aurai changé de vie,",
+      "pt": "Amanhã, eu terei mudado de vida,",
+      "times": [
+        [147.42, 148.26],
+        [148.36, 148.78],
+        [148.82, 149.8],
+        [149.88, 150.1],
+        [150.34, 150.82]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "quand j'aurai fini, quand j'aurai fini !",
+      "pt": "quando eu tiver terminado, quando eu tiver terminado!",
+      "times": [
+        [151.08, 151.5],
+        [151.56, 151.98],
+        [152.08, 152.9],
+        [155, 155.44],
+        [155.48, 155.56],
+        [155.56, 155.58]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "l'ordinateur",
+      "options": ["l'appartement", "l'agenda", "l'ordinateur"],
+      "why": "L'ordinateur é o computador."
+    },
+    {
+      "lineId": "c3",
+      "answer": "vie",
+      "options": ["travail", "vie", "ville"],
+      "why": "Changer de vie é mudar de vida."
+    },
+    {
+      "lineId": "v7",
+      "answer": "chômage",
+      "options": ["chômage", "village", "voyage"],
+      "why": "Le chômage é o desemprego."
+    },
+    {
+      "lineId": "b2",
+      "answer": "abri",
+      "options": ["ami", "enfant", "abri"],
+      "why": "Un abri é um abrigo."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

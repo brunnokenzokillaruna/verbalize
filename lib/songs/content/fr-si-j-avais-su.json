@@ -1,0 +1,427 @@
+{
+  "id": "fr-si-j-avais-su",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-325",
+  "title": "Si j'avais su",
+  "titlePt": "Se eu soubesse",
+  "goal": "Você vai reconhecer arrependimentos com si j'avais su e o conditionnel passé.",
+  "audioSrc": "/audio/songs/fr-tema-67.mp3",
+  "duration": 203.93,
+  "image": null,
+  "keywords": [
+    {
+      "word": "si j'avais su",
+      "pt": "se eu soubesse"
+    },
+    {
+      "word": "j'aurais dû",
+      "pt": "eu deveria ter"
+    },
+    {
+      "word": "j'aurais pu",
+      "pt": "eu poderia ter"
+    },
+    {
+      "word": "tant pis",
+      "pt": "paciência"
+    },
+    {
+      "word": "si seulement",
+      "pt": "quem dera"
+    }
+  ],
+  "question": {
+    "text": "O que ela pensa no fim?",
+    "options": ["Que escolheria a mesma vida", "Que mudaria tudo", "Que nunca vai aprender"],
+    "answer": "Que escolheria a mesma vida",
+    "why": "“J'aurais choisi exactement la même vie.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "J'aurais dû prendre le premier train,",
+      "pt": "Eu deveria ter pegado o primeiro trem,",
+      "times": [
+        [10.02, 10.62],
+        [10.74, 11.08],
+        [11.46, 11.72],
+        [11.72, 11.76],
+        [11.84, 12.7],
+        [12.82, 13.32]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "j'aurais pu te tenir la main.",
+      "pt": "eu poderia ter segurado sua mão.",
+      "times": [
+        [14.24, 14.82],
+        [14.98, 15.3],
+        [15.68, 15.96],
+        [16.04, 16.72],
+        [16.78, 16.92],
+        [17.04, 17.4]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "J'aurais aimé te dire pourquoi,",
+      "pt": "Eu gostaria de ter te dito por quê,",
+      "times": [
+        [18.46, 19.16],
+        [19.28, 19.8],
+        [19.88, 20.16],
+        [20.26, 20.78],
+        [20.98, 21.64]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "tant pis, je l'écris ici-bas.",
+      "pt": "paciência, eu escrevo isso aqui.",
+      "times": [
+        [22, 22.26],
+        [22.38, 22.8],
+        [23.74, 23.98],
+        [24.08, 24.78],
+        [25.4, 26.18]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Si j'avais su, je serais restée,",
+      "pt": "Se eu soubesse, eu teria ficado,",
+      "times": [
+        [29.7, 29.88],
+        [30.04, 30.64],
+        [30.78, 31.12],
+        [33.94, 34.18],
+        [34.24, 34.64],
+        [34.72, 35.34]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "si tu m'avais dit, je t'aurais aidé.",
+      "pt": "se você tivesse me dito, eu teria te ajudado.",
+      "times": [
+        [38, 38.1],
+        [38.16, 38.38],
+        [38.52, 39.14],
+        [39.24, 39.58],
+        [42, 42.18],
+        [42.32, 43.32],
+        [43.38, 44.1]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Si seulement, si seulement,",
+      "pt": "Quem dera, quem dera,",
+      "times": [
+        [46.54, 46.76],
+        [46.88, 47.98],
+        [50.74, 50.92],
+        [51.04, 52.56]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "on pouvait plier le temps !",
+      "pt": "a gente pudesse dobrar o tempo!",
+      "times": [
+        [54.28, 54.48],
+        [54.56, 55.2],
+        [55.9, 58.14],
+        [59.08, 59.54],
+        [59.74, 60.24]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Si je dors, je te vois encore,",
+      "pt": "Se eu durmo, eu ainda te vejo,",
+      "times": [
+        [63.22, 63.58],
+        [64.06, 64.22],
+        [64.32, 65.12],
+        [65.2, 65.26],
+        [65.34, 65.62],
+        [65.68, 66.02],
+        [66.1, 66.72]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "si je dormais, je rêverais plus fort.",
+      "pt": "se eu dormisse, eu sonharia mais forte.",
+      "times": [
+        [67.5, 67.74],
+        [67.84, 68],
+        [68.14, 68.8],
+        [69.4, 69.5],
+        [69.58, 70.18],
+        [70.26, 70.48],
+        [70.62, 71.04]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Si j'avais dormi, je n'aurais pas su",
+      "pt": "Se eu tivesse dormido, eu não teria sabido",
+      "times": [
+        [71.68, 71.92],
+        [71.96, 72.54],
+        [72.72, 73.32],
+        [73.42, 73.66],
+        [73.74, 74.4],
+        [74.48, 74.72],
+        [74.84, 75.08]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "que la nuit rend ce qu'on a perdu.",
+      "pt": "que a noite devolve o que a gente perdeu.",
+      "times": [
+        [75.84, 76.16],
+        [76.24, 76.5],
+        [76.58, 76.8],
+        [76.94, 77.5],
+        [77.6, 77.78],
+        [77.94, 78.3],
+        [78.38, 78.6],
+        [78.68, 79.36]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Si j'avais su, je serais restée,",
+      "pt": "Se eu soubesse, eu teria ficado,",
+      "times": [
+        [80.02, 80.32],
+        [80.36, 80.96],
+        [81.08, 81.36],
+        [84.2, 84.44],
+        [84.48, 85.1],
+        [85.12, 85.58]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "si tu m'avais dit, je t'aurais aidé.",
+      "pt": "se você tivesse me dito, eu teria te ajudado.",
+      "times": [
+        [88.06, 88.26],
+        [88.38, 88.6],
+        [88.74, 89.36],
+        [89.48, 89.74],
+        [92.22, 92.42],
+        [92.52, 93.54],
+        [93.58, 93.94]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Si seulement, si seulement,",
+      "pt": "Quem dera, quem dera,",
+      "times": [
+        [96.7, 96.9],
+        [97.08, 100.08],
+        [100.88, 101.06],
+        [101.2, 104.2]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "on pouvait plier le temps !",
+      "pt": "a gente pudesse dobrar o tempo!",
+      "times": [
+        [104.42, 104.6],
+        [104.68, 105.42],
+        [106.02, 109],
+        [109.16, 109.66],
+        [109.82, 110.48]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Mais sans cette erreur, sans ce détour,",
+      "pt": "Mas sem esse erro, sem esse desvio,",
+      "times": [
+        [112.92, 113.16],
+        [113.26, 113.54],
+        [113.62, 113.98],
+        [114, 114.8],
+        [115.38, 115.64],
+        [115.74, 115.94],
+        [116.1, 116.8]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "je n'aurais pas appris l'amour.",
+      "pt": "eu não teria aprendido o amor.",
+      "times": [
+        [117.46, 117.74],
+        [117.8, 118.36],
+        [118.54, 119.56],
+        [119.62, 120.32],
+        [120.38, 121.22]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Si j'avais su, j'aurais choisi",
+      "pt": "Se eu soubesse, eu teria escolhido",
+      "times": [
+        [121.66, 121.94],
+        [122, 122.58],
+        [122.72, 123.18],
+        [123.74, 124.32],
+        [124.42, 125.3]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "exactement la même vie.",
+      "pt": "exatamente a mesma vida.",
+      "times": [
+        [125.88, 127.5],
+        [127.94, 128.22],
+        [128.32, 128.68],
+        [128.98, 129.5]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Si j'avais su, je serais restée,",
+      "pt": "Se eu soubesse, eu teria ficado,",
+      "times": [
+        [131.72, 131.78],
+        [132.44, 133],
+        [133.12, 133.28],
+        [134.16, 134.34],
+        [134.46, 134.78],
+        [134.86, 139.62]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "si tu m'avais dit, je t'aurais aidé.",
+      "pt": "se você tivesse me dito, eu teria te ajudado.",
+      "times": [
+        [139.98, 140.18],
+        [140.36, 140.6],
+        [140.72, 141.3],
+        [141.42, 141.62],
+        [142.08, 142.14],
+        [142.38, 143.34],
+        [143.4, 143.8]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Si seulement, si seulement,",
+      "pt": "Quem dera, quem dera,",
+      "times": [
+        [146.5, 146.72],
+        [146.86, 147.9],
+        [148.26, 148.4],
+        [148.98, 150.56]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "on pouvait plier le temps !",
+      "pt": "a gente pudesse dobrar o tempo!",
+      "times": [
+        [154.2, 154.4],
+        [154.78, 155.18],
+        [155.84, 158.8],
+        [158.94, 159.42],
+        [159.58, 160.22]
+      ]
+    },
+    {
+      "id": "o1",
+      "section": "outro",
+      "text": "Si j'avais su, je serais restée,",
+      "pt": "Se eu soubesse, eu teria ficado,",
+      "times": [
+        [179.54, 179.82],
+        [179.88, 180.46],
+        [180.62, 180.88],
+        [183.68, 183.9],
+        [183.98, 184.38],
+        [184.46, 185.08]
+      ]
+    },
+    {
+      "id": "o2",
+      "section": "outro",
+      "text": "si tu m'avais dit, je t'aurais aidé.",
+      "pt": "se você tivesse me dito, eu teria te ajudado.",
+      "times": [
+        [187.52, 187.72],
+        [187.82, 188.04],
+        [188.2, 188.78],
+        [188.92, 189.2],
+        [191.68, 191.92],
+        [192.04, 193.22],
+        [193.26, 193.62]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "train",
+      "options": ["bus", "train", "jour"],
+      "why": "Le premier train: o primeiro trem."
+    },
+    {
+      "lineId": "v2",
+      "answer": "main",
+      "options": ["main", "voix", "porte"],
+      "why": "Te tenir la main: segurar sua mão."
+    },
+    {
+      "lineId": "c4",
+      "answer": "temps",
+      "options": ["vent", "train", "temps"],
+      "why": "Plier le temps: dobrar o tempo."
+    },
+    {
+      "lineId": "v8",
+      "answer": "perdu",
+      "options": ["vendu", "perdu", "oublié"],
+      "why": "Perdu: perdido."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

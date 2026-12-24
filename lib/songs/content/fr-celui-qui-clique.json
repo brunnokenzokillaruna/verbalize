@@ -1,0 +1,424 @@
+{
+  "id": "fr-celui-qui-clique",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-265",
+  "title": "Celui qui clique",
+  "titlePt": "Aquele que clica",
+  "goal": "Você vai reconhecer celui, celle, ceux e as opiniões nas redes sociais.",
+  "audioSrc": "/audio/songs/fr-tema-55.mp3",
+  "duration": 174.68,
+  "image": null,
+  "keywords": [
+    {
+      "word": "les abonnés",
+      "pt": "os seguidores"
+    },
+    {
+      "word": "partager",
+      "pt": "compartilhar"
+    },
+    {
+      "word": "râler",
+      "pt": "reclamar"
+    },
+    {
+      "word": "à mon avis",
+      "pt": "na minha opinião"
+    },
+    {
+      "word": "le fil d'actualité",
+      "pt": "o feed"
+    }
+  ],
+  "question": {
+    "text": "O que ele publicou?",
+    "options": ["Uma foto do gato", "Uma foto da mãe", "Um vídeo da banda"],
+    "answer": "Uma foto do gato",
+    "why": "“J'ai publié une photo de mon chat.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "J'ai publié une photo de mon chat,",
+      "pt": "Publiquei uma foto do meu gato,",
+      "times": [
+        [10.12, 10.3],
+        [10.38, 10.8],
+        [10.84, 10.98],
+        [11.04, 11.84],
+        [11.96, 12.12],
+        [12.3, 12.52],
+        [12.58, 12.98]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "celle où il dort dans un plat.",
+      "pt": "aquela em que ele dorme num prato.",
+      "times": [
+        [13.96, 14.2],
+        [14.28, 14.42],
+        [14.48, 14.62],
+        [14.66, 15.06],
+        [15.14, 15.56],
+        [15.62, 15.9],
+        [15.98, 16.22]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "En deux heures, mille abonnés,",
+      "pt": "Em duas horas, mil seguidores,",
+      "times": [
+        [17.4, 17.76],
+        [17.84, 18.26],
+        [18.3, 18.56],
+        [19.16, 19.42],
+        [19.46, 20.28]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "et ceux qui râlent, et ceux qui veulent l'acheter !",
+      "pt": "e os que reclamam, e os que querem comprá-lo!",
+      "times": [
+        [20.74, 20.94],
+        [20.94, 21.26],
+        [21.46, 21.78],
+        [21.9, 22.16],
+        [22.18, 22.26],
+        [22.3, 22.5],
+        [22.56, 22.68],
+        [22.8, 23.08],
+        [23.12, 23.82]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Celui qui clique, celle qui partage,",
+      "pt": "Aquele que clica, aquela que compartilha,",
+      "times": [
+        [24.8, 25.18],
+        [25.26, 25.38],
+        [25.46, 25.48],
+        [26.6, 26.8],
+        [26.86, 27.02],
+        [27.06, 27.8]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "ceux qui commentent sans lire la page !",
+      "pt": "aqueles que comentam sem ler a página!",
+      "times": [
+        [28.42, 28.56],
+        [28.64, 28.78],
+        [28.9, 29.3],
+        [30.22, 30.4],
+        [30.48, 30.66],
+        [30.7, 30.8],
+        [30.92, 31.38]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Celui-ci m'adore, celui-là me déteste,",
+      "pt": "Este aqui me adora, aquele ali me detesta,",
+      "times": [
+        [31.6, 32.16],
+        [32.24, 33.02],
+        [33.14, 33.8],
+        [33.84, 34],
+        [34.06, 34.88]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "à mon avis, le chat fera le reste !",
+      "pt": "na minha opinião, o gato fará o resto!",
+      "times": [
+        [35.24, 35.32],
+        [35.4, 35.86],
+        [35.96, 36.54],
+        [37, 37.12],
+        [37.16, 37.38],
+        [37.42, 37.66],
+        [37.7, 37.86],
+        [37.92, 38.48]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Je trouve que c'est trop, selon moi, c'est fou,",
+      "pt": "Eu acho que é demais, para mim, é loucura,",
+      "times": [
+        [53.22, 53.32],
+        [53.42, 53.66],
+        [53.7, 53.78],
+        [53.9, 54.26],
+        [54.34, 54.58],
+        [55.04, 55.62],
+        [55.74, 55.92],
+        [56.82, 56.96],
+        [57.06, 57.44]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "mon fil d'actualité parle de nous.",
+      "pt": "meu feed fala de nós.",
+      "times": [
+        [57.54, 57.82],
+        [57.96, 58.32],
+        [58.4, 59.44],
+        [59.58, 59.96],
+        [60.02, 60.1],
+        [60.2, 60.58]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Quelle photo ? Celle-ci ou celle-là ?",
+      "pt": "Qual foto? Esta aqui ou aquela ali?",
+      "times": [
+        [60.68, 61.06],
+        [61.16, 61.72],
+        [62.02, 62.82],
+        [63, 63.24],
+        [63.36, 64.24]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "Celle que ma mère a mise sans moi !",
+      "pt": "Aquela que minha mãe postou sem mim!",
+      "times": [
+        [64.48, 64.66],
+        [64.74, 64.88],
+        [64.96, 65.1],
+        [65.18, 65.64],
+        [65.68, 65.78],
+        [65.86, 66.32],
+        [66.54, 66.72],
+        [66.8, 67.22]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Celui qui clique, celle qui partage,",
+      "pt": "Aquele que clica, aquela que compartilha,",
+      "times": [
+        [68.1, 68.48],
+        [68.56, 68.68],
+        [68.78, 69.24],
+        [69.9, 70.1],
+        [70.14, 70.28],
+        [70.36, 71.08]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "ceux qui commentent sans lire la page !",
+      "pt": "aqueles que comentam sem ler a página!",
+      "times": [
+        [71.72, 71.88],
+        [71.94, 72.08],
+        [72.18, 72.72],
+        [73.52, 73.74],
+        [73.78, 73.94],
+        [74, 74.12],
+        [74.22, 74.7]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Celui-ci m'adore, celui-là me déteste,",
+      "pt": "Este aqui me adora, aquele ali me detesta,",
+      "times": [
+        [74.88, 75.46],
+        [75.54, 76.32],
+        [76.44, 77.1],
+        [77.14, 77.32],
+        [77.36, 78.2]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "à mon avis, le chat fera le reste !",
+      "pt": "na minha opinião, o gato fará o resto!",
+      "times": [
+        [78.54, 78.62],
+        [78.7, 78.92],
+        [79.22, 79.86],
+        [80.3, 80.4],
+        [80.48, 80.68],
+        [80.74, 80.96],
+        [81, 81.14],
+        [81.22, 81.76]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Éteins l'écran, regarde celui qui est là,",
+      "pt": "Desligue a tela, olhe aquele que está aí,",
+      "times": [
+        [96.84, 97.2],
+        [97.24, 97.66],
+        [100.16, 100.6],
+        [100.64, 100.98],
+        [101.08, 101.26],
+        [101.56, 101.7],
+        [101.76, 102.2]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "celle qui te parle, ceux qui rient tout bas.",
+      "pt": "aquela que fala com você, aqueles que riem baixinho.",
+      "times": [
+        [103.96, 104.2],
+        [104.24, 104.36],
+        [104.42, 104.56],
+        [104.68, 105.22],
+        [105.36, 105.68],
+        [105.78, 106.18],
+        [106.28, 106.72],
+        [106.74, 107.2],
+        [107.2, 107.54]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Les plus beaux messages, à mon avis,",
+      "pt": "As mais belas mensagens, na minha opinião,",
+      "times": [
+        [107.62, 107.76],
+        [107.82, 107.98],
+        [108.04, 108.22],
+        [108.28, 109.22],
+        [109.3, 109.56],
+        [109.64, 109.86],
+        [109.92, 110.28]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "sont ceux que l'on dit entre amis.",
+      "pt": "são aquelas que se dizem entre amigos.",
+      "times": [
+        [110.98, 111.12],
+        [111.2, 111.38],
+        [111.46, 111.6],
+        [111.64, 111.84],
+        [111.92, 112.16],
+        [113.06, 113.52],
+        [113.58, 114.12]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Celui qui clique, celle qui partage,",
+      "pt": "Aquele que clica, aquela que compartilha,",
+      "times": [
+        [115.02, 115.42],
+        [115.48, 115.62],
+        [115.7, 116.16],
+        [116.82, 117.02],
+        [117.08, 117.22],
+        [117.28, 118]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "ceux qui commentent sans lire la page !",
+      "pt": "aqueles que comentam sem ler a página!",
+      "times": [
+        [118.64, 118.84],
+        [118.9, 119],
+        [119.1, 119.94],
+        [120.44, 120.66],
+        [120.72, 120.88],
+        [120.92, 121.02],
+        [121.14, 121.64]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Celui-ci m'adore, celui-là te déteste,",
+      "pt": "Este aqui me adora, aquele ali te detesta,",
+      "times": [
+        [121.8, 122.4],
+        [122.48, 123.26],
+        [123.36, 124],
+        [124.06, 124.2],
+        [124.3, 125.1]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "à mon avis, le chat fera le reste !",
+      "pt": "na minha opinião, o gato fará o resto!",
+      "times": [
+        [125.46, 125.54],
+        [125.62, 126.04],
+        [126.14, 126.82],
+        [127.22, 127.34],
+        [127.4, 127.62],
+        [127.72, 127.86],
+        [127.92, 128.06],
+        [128.14, 128.68]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "chat",
+      "options": ["chien", "chat", "plat"],
+      "why": "Mon chat é meu gato."
+    },
+    {
+      "lineId": "c1",
+      "answer": "partage",
+      "options": ["partage", "regarde", "commente"],
+      "why": "Partager é compartilhar."
+    },
+    {
+      "lineId": "c2",
+      "answer": "lire",
+      "options": ["voir", "ouvrir", "lire"],
+      "why": "Sans lire: sem ler."
+    },
+    {
+      "lineId": "b3",
+      "answer": "avis",
+      "options": ["tour", "avis", "ami"],
+      "why": "À mon avis: na minha opinião."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

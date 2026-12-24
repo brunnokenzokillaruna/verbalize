@@ -1,0 +1,431 @@
+{
+  "id": "fr-il-a-dit-qu-il-viendrait",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-337",
+  "title": "Il a dit qu'il viendrait",
+  "titlePt": "Ele disse que viria",
+  "goal": "Você vai reconhecer il a dit que e os tempos do discurso indireto numa negociação.",
+  "audioSrc": "/audio/songs/fr-tema-69.mp3",
+  "duration": 154.14,
+  "image": null,
+  "keywords": [
+    {
+      "word": "le contrat",
+      "pt": "o contrato"
+    },
+    {
+      "word": "le devis",
+      "pt": "o orçamento"
+    },
+    {
+      "word": "la remise",
+      "pt": "o desconto"
+    },
+    {
+      "word": "l'échéance",
+      "pt": "o prazo"
+    },
+    {
+      "word": "sous réserve de",
+      "pt": "sujeito a"
+    }
+  ],
+  "question": {
+    "text": "O que aconteceu ao meio-dia?",
+    "options": ["Eles assinaram o contrato", "Ele não apareceu", "Eles almoçaram juntos"],
+    "answer": "Ele não apareceu",
+    "why": "“Il est quatre heures et il n'est pas venu.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Il a dit qu'il viendrait à midi,",
+      "pt": "Ele disse que viria ao meio-dia,",
+      "times": [
+        [11.88, 12],
+        [12.04, 12.14],
+        [12.18, 12.36],
+        [12.44, 12.62],
+        [12.66, 13.14],
+        [13.24, 13.32],
+        [13.38, 13.96]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "il a dit que le contrat était écrit.",
+      "pt": "ele disse que o contrato estava escrito.",
+      "times": [
+        [14.76, 14.84],
+        [14.9, 14.98],
+        [15.02, 15.14],
+        [15.18, 15.3],
+        [15.34, 15.46],
+        [15.52, 15.98],
+        [16.08, 16.46],
+        [16.54, 16.98]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Il a dit qu'il avait tout relu,",
+      "pt": "Ele disse que tinha relido tudo,",
+      "times": [
+        [17.22, 17.32],
+        [17.38, 17.46],
+        [17.52, 17.68],
+        [17.82, 18],
+        [18.08, 18.44],
+        [18.52, 18.72],
+        [18.74, 19.3]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "il est quatre heures et il n'est pas venu.",
+      "pt": "são quatro horas e ele não veio.",
+      "times": [
+        [19.9, 19.98],
+        [20.04, 20.14],
+        [20.2, 20.58],
+        [20.6, 20.98],
+        [21.08, 21.18],
+        [21.26, 21.42],
+        [21.5, 21.7],
+        [21.8, 21.98],
+        [22.02, 22.48]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Il m'a demandé d'attendre un peu,",
+      "pt": "Ele me pediu para esperar um pouco,",
+      "times": [
+        [23.56, 23.64],
+        [23.68, 23.8],
+        [23.86, 24.5],
+        [24.68, 25.1],
+        [25.16, 25.3],
+        [25.36, 25.66]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "je lui ai demandé d'être sérieux !",
+      "pt": "eu pedi a ele para ser sério!",
+      "times": [
+        [26, 26.14],
+        [26.18, 26.34],
+        [26.38, 26.46],
+        [26.52, 27.14],
+        [27.22, 27.64],
+        [27.74, 28.34]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "On pourrait envisager, sous réserve de,",
+      "pt": "A gente poderia pensar, sujeito a,",
+      "times": [
+        [29.56, 29.78],
+        [29.84, 30.38],
+        [30.42, 31.68],
+        [32.18, 32.46],
+        [32.56, 33.18],
+        [33.24, 33.42]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "un petit pas, un pas chacun, un pas pour deux !",
+      "pt": "um passinho, um passo cada um, um passo para dois!",
+      "times": [
+        [33.58, 33.7],
+        [33.76, 34.04],
+        [34.1, 34.34],
+        [35.3, 35.48],
+        [35.56, 35.76],
+        [35.84, 36.56],
+        [37.94, 38.14],
+        [38.22, 38.48],
+        [38.58, 38.84],
+        [38.9, 39.2]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Le devis était long, la remise était courte,",
+      "pt": "O orçamento era longo, o desconto era curto,",
+      "times": [
+        [43.4, 43.52],
+        [43.58, 43.9],
+        [43.98, 44.3],
+        [44.4, 44.7],
+        [45.9, 46.02],
+        [46.08, 46.54],
+        [46.66, 47.02],
+        [47.1, 47.68]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "l'échéance attendait au bord de la route.",
+      "pt": "o prazo esperava na beira da estrada.",
+      "times": [
+        [48.9, 50.24],
+        [50.34, 51.04],
+        [51.46, 51.54],
+        [51.6, 51.86],
+        [51.92, 52.04],
+        [52.12, 52.32],
+        [52.4, 52.78]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "J'ai répondu que je réfléchirais,",
+      "pt": "Eu respondi que ia pensar,",
+      "times": [
+        [54.38, 54.52],
+        [54.58, 55.16],
+        [55.22, 55.36],
+        [55.42, 55.56],
+        [55.62, 56.56]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "il a juré qu'il me rappellerait.",
+      "pt": "ele jurou que me ligaria de volta.",
+      "times": [
+        [57.14, 57.22],
+        [57.28, 57.38],
+        [57.42, 57.78],
+        [57.88, 58.06],
+        [58.1, 58.24],
+        [58.3, 59.3]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Il m'a demandé d'attendre un peu,",
+      "pt": "Ele me pediu para esperar um pouco,",
+      "times": [
+        [59.66, 59.72],
+        [59.76, 59.88],
+        [59.94, 60.54],
+        [60.76, 61.16],
+        [61.24, 61.4],
+        [61.46, 61.76]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "je lui ai demandé d'être sérieux !",
+      "pt": "eu pedi a ele para ser sério!",
+      "times": [
+        [62.1, 62.22],
+        [62.26, 62.42],
+        [62.46, 62.54],
+        [62.6, 63.22],
+        [63.28, 63.72],
+        [63.8, 64.42]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "On pourrait envisager, sous réserve de,",
+      "pt": "A gente poderia pensar, sujeito a,",
+      "times": [
+        [65.66, 65.86],
+        [65.92, 66.44],
+        [66.48, 67.76],
+        [68.26, 68.54],
+        [68.62, 69.26],
+        [69.32, 69.54]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "un petit pas, un pas chacun, un pas pour deux !",
+      "pt": "um passinho, um passo cada um, um passo para dois!",
+      "times": [
+        [69.66, 69.76],
+        [69.84, 70.08],
+        [70.16, 70.42],
+        [71.36, 71.52],
+        [71.64, 71.84],
+        [71.92, 72.66],
+        [74, 74.2],
+        [74.32, 74.52],
+        [74.64, 74.9],
+        [74.94, 75.26]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Il voulait dix, je disais trois,",
+      "pt": "Ele queria dez, eu dizia três,",
+      "times": [
+        [91.08, 91.22],
+        [91.3, 91.64],
+        [91.7, 92.08],
+        [92.34, 92.49],
+        [92.49, 92.94],
+        [93, 93.3]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "il a dit sept, j'ai dit : « Pourquoi ? »",
+      "pt": "ele disse sete, eu disse: “Por quê?”",
+      "times": [
+        [93.76, 93.9],
+        [93.96, 94.08],
+        [94.12, 94.26],
+        [94.36, 94.64],
+        [94.98, 95.2],
+        [95.24, 95.44],
+        [95.52, 96.12]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "On a signé sur un coin de nappe,",
+      "pt": "A gente assinou num canto da toalha,",
+      "times": [
+        [96.44, 96.6],
+        [96.66, 96.76],
+        [96.84, 97.44],
+        [97.54, 97.74],
+        [97.8, 97.92],
+        [98, 98.18],
+        [98.24, 98.36],
+        [98.42, 98.76]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "il a dit qu'il viendrait à la prochaine étape.",
+      "pt": "ele disse que viria na próxima etapa.",
+      "times": [
+        [99.12, 99.26],
+        [99.3, 99.44],
+        [99.48, 99.64],
+        [99.7, 99.9],
+        [99.94, 100.44],
+        [100.52, 100.62],
+        [100.68, 100.8],
+        [100.9, 101.44],
+        [101.52, 103.06]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Il m'a demandé d'attendre un peu,",
+      "pt": "Ele me pediu para esperar um pouco,",
+      "times": [
+        [103.72, 103.8],
+        [103.84, 103.96],
+        [104.02, 104.66],
+        [104.84, 105.26],
+        [105.34, 105.44],
+        [105.52, 105.86]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "je lui ai demandé d'être sérieux !",
+      "pt": "eu pedi a ele para ser sério!",
+      "times": [
+        [106.18, 106.3],
+        [106.36, 106.5],
+        [106.54, 106.62],
+        [106.68, 107.32],
+        [107.36, 107.8],
+        [107.88, 108.5]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "On pourrait envisager, sous réserve de,",
+      "pt": "A gente poderia pensar, sujeito a,",
+      "times": [
+        [109.76, 109.88],
+        [110.04, 110.54],
+        [110.58, 111.84],
+        [112.36, 112.64],
+        [112.72, 113.36],
+        [113.42, 113.6]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "un petit pas, un pas chacun, un pas pour deux !",
+      "pt": "um passinho, um passo cada um, um passo para dois!",
+      "times": [
+        [113.76, 113.86],
+        [113.92, 114.18],
+        [114.26, 114.52],
+        [115.44, 115.62],
+        [115.72, 115.94],
+        [116.02, 116.64],
+        [118.12, 118.3],
+        [118.4, 118.62],
+        [118.74, 119],
+        [119.08, 119.4]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "midi",
+      "options": ["midi", "minuit", "demain"],
+      "why": "À midi: ao meio-dia."
+    },
+    {
+      "lineId": "c2",
+      "answer": "sérieux",
+      "options": ["curieux", "heureux", "sérieux"],
+      "why": "Sérieux é sério."
+    },
+    {
+      "lineId": "v5",
+      "answer": "courte",
+      "options": ["belle", "courte", "petite"],
+      "why": "Courte é curta, o contrário de longue."
+    },
+    {
+      "lineId": "b3",
+      "answer": "nappe",
+      "options": ["nappe", "table", "carte"],
+      "why": "La nappe é a toalha de mesa."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

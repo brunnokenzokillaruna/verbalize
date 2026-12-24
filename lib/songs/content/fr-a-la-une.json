@@ -1,0 +1,421 @@
+{
+  "id": "fr-a-la-une",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-343",
+  "title": "À la une",
+  "titlePt": "Na capa",
+  "goal": "Você vai reconhecer manchetes de jornal e expressões como selon e d'après.",
+  "audioSrc": "/audio/songs/fr-tema-70.mp3",
+  "duration": 156.91,
+  "image": null,
+  "keywords": [
+    {
+      "word": "à la une",
+      "pt": "na capa"
+    },
+    {
+      "word": "la rédaction",
+      "pt": "a redação"
+    },
+    {
+      "word": "un fait divers",
+      "pt": "uma notícia policial"
+    },
+    {
+      "word": "selon",
+      "pt": "segundo"
+    },
+    {
+      "word": "vérifier",
+      "pt": "verificar"
+    }
+  ],
+  "question": {
+    "text": "O que o prefeito fez?",
+    "options": ["Cortou o cabelo", "Fechou o jornal", "Perdeu o guarda-chuva"],
+    "answer": "Cortou o cabelo",
+    "why": "“Le maire s'est fait couper les cheveux.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Disparition d'un parapluie,",
+      "pt": "Desaparecimento de um guarda-chuva,",
+      "times": [
+        [10.8, 11.7],
+        [11.74, 11.92],
+        [11.98, 12.78]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "fermeture du pont cette nuit.",
+      "pt": "fechamento da ponte esta noite.",
+      "times": [
+        [14.56, 15.24],
+        [15.3, 15.44],
+        [15.5, 15.68],
+        [15.76, 16.02],
+        [16.18, 16.44]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Arrivée du printemps sur les quais,",
+      "pt": "Chegada da primavera às margens do rio,",
+      "times": [
+        [18.46, 19.28],
+        [19.32, 19.42],
+        [19.5, 19.96],
+        [20.02, 20.22],
+        [20.26, 20.44],
+        [20.48, 20.8]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "retour du soleil, dit-on : super !",
+      "pt": "volta do sol, dizem: que ótimo!",
+      "times": [
+        [21.7, 22.14],
+        [22.18, 22.3],
+        [22.4, 23.06],
+        [24.52, 24.96],
+        [25.26, 25.8]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "À la une, à la une, tout le monde a couru !",
+      "pt": "Na capa, na capa, todo mundo correu!",
+      "times": [
+        [26.06, 26.36],
+        [26.46, 26.62],
+        [26.72, 26.94],
+        [27.94, 28.28],
+        [28.36, 28.5],
+        [28.62, 28.92],
+        [29.26, 29.42],
+        [29.46, 29.48],
+        [29.54, 29.76],
+        [29.8, 29.9],
+        [29.96, 30.54]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "Selon les sources, personne n'a rien vu !",
+      "pt": "Segundo as fontes, ninguém viu nada!",
+      "times": [
+        [31.62, 32.06],
+        [32.1, 32.26],
+        [32.34, 33],
+        [33.06, 33.48],
+        [33.54, 33.7],
+        [33.74, 33.98],
+        [34.04, 34.4]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "D'après la rumeur, il semblerait",
+      "pt": "De acordo com o boato, parece",
+      "times": [
+        [35.18, 35.62],
+        [35.72, 35.86],
+        [35.94, 36.44],
+        [37.34, 37.5],
+        [37.56, 38.38]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "que la vérité se soit fait oublier !",
+      "pt": "que a verdade se fez esquecer!",
+      "times": [
+        [38.54, 38.92],
+        [39.02, 39.18],
+        [39.24, 39.92],
+        [40.18, 40.3],
+        [40.38, 40.58],
+        [40.66, 40.86],
+        [40.94, 41.66]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Le maire s'est fait couper les cheveux,",
+      "pt": "O prefeito mandou cortar o cabelo,",
+      "times": [
+        [48.72, 48.84],
+        [48.94, 49.14],
+        [49.2, 49.36],
+        [49.44, 49.62],
+        [49.66, 50.1],
+        [50.14, 50.24],
+        [50.32, 50.8]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "trois éditoriaux, un débat houleux.",
+      "pt": "três editoriais, um debate agitado.",
+      "times": [
+        [52.46, 52.76],
+        [52.9, 54.14],
+        [55.4, 55.52],
+        [55.62, 56.04],
+        [56.1, 56.46]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Un fait divers en bas de page,",
+      "pt": "Uma notícia policial no pé da página,",
+      "times": [
+        [57.06, 57.18],
+        [57.26, 57.44],
+        [57.52, 57.98],
+        [58.02, 58.16],
+        [58.2, 58.38],
+        [58.44, 58.54],
+        [58.66, 59.36]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "et la rédaction fait vérifier l'image.",
+      "pt": "e a redação manda verificar a imagem.",
+      "times": [
+        [60.14, 60.28],
+        [60.36, 60.74],
+        [60.84, 61.46],
+        [61.52, 61.68],
+        [61.78, 62.44],
+        [62.48, 63.44]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "À la une, à la une, tout le monde a couru !",
+      "pt": "Na capa, na capa, todo mundo correu!",
+      "times": [
+        [63.5, 63.52],
+        [64.16, 64.26],
+        [64.7, 64.86],
+        [65.88, 66.22],
+        [66.3, 66.44],
+        [66.56, 66.84],
+        [67.2, 67.32],
+        [67.34, 67.4],
+        [67.46, 67.68],
+        [67.74, 67.84],
+        [67.94, 68.48]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "Selon les sources, personne n'a rien vu !",
+      "pt": "Segundo as fontes, ninguém viu nada!",
+      "times": [
+        [69.56, 70],
+        [70.06, 70.18],
+        [70.28, 70.9],
+        [71, 71.42],
+        [71.48, 71.62],
+        [71.68, 71.9],
+        [71.98, 72.26]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "D'après la rumeur, il semblerait",
+      "pt": "De acordo com o boato, parece",
+      "times": [
+        [73.12, 73.56],
+        [73.66, 73.8],
+        [73.88, 74.42],
+        [75.28, 75.42],
+        [75.52, 76.32]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "que la vérité se soit fait oublier !",
+      "pt": "que a verdade se fez esquecer!",
+      "times": [
+        [76.44, 76.86],
+        [76.94, 77.12],
+        [77.18, 77.86],
+        [78.1, 78.22],
+        [78.3, 78.52],
+        [78.6, 78.82],
+        [78.9, 79.56]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Qui parle ? Qui paie ? Qui a vérifié ?",
+      "pt": "Quem fala? Quem paga? Quem verificou?",
+      "times": [
+        [81.9, 82.02],
+        [82.14, 82.4],
+        [82.4, 82.54],
+        [82.62, 83.69],
+        [83.69, 84.5],
+        [84.5, 84.76],
+        [84.76, 86.64]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "Lis bien la source avant de partager.",
+      "pt": "Leia bem a fonte antes de compartilhar.",
+      "times": [
+        [87.14, 87.52],
+        [87.58, 87.9],
+        [87.98, 88.22],
+        [88.28, 88.76],
+        [88.9, 89.44],
+        [89.52, 89.6],
+        [89.74, 90.52]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Le journal d'hier emballe le poisson,",
+      "pt": "O jornal de ontem embrulha o peixe,",
+      "times": [
+        [90.92, 91.02],
+        [91.14, 91.6],
+        [91.68, 92.32],
+        [92.42, 92.96],
+        [93.06, 93.2],
+        [93.3, 94.06]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "et moi, j'en ai fait une chanson.",
+      "pt": "e eu fiz dele uma canção.",
+      "times": [
+        [94.74, 94.86],
+        [94.92, 95.18],
+        [95.62, 95.88],
+        [95.94, 96.06],
+        [96.16, 96.44],
+        [96.94, 97.22],
+        [97.28, 97.92]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "À la une, à la une, tout le monde a couru !",
+      "pt": "Na capa, na capa, todo mundo correu!",
+      "times": [
+        [109.52, 109.82],
+        [109.9, 110.1],
+        [110.2, 110.5],
+        [111.42, 111.72],
+        [111.8, 112.02],
+        [112.14, 112.36],
+        [112.74, 112.84],
+        [112.88, 112.92],
+        [112.98, 113.22],
+        [113.26, 113.36],
+        [113.46, 114.12]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "Selon les sources, personne n'a rien vu !",
+      "pt": "Segundo as fontes, ninguém viu nada!",
+      "times": [
+        [115.1, 115.54],
+        [115.6, 115.72],
+        [115.8, 116.44],
+        [116.52, 116.94],
+        [117.02, 117.16],
+        [117.2, 117.44],
+        [117.48, 117.76]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "D'après la rumeur, il semblerait",
+      "pt": "De acordo com o boato, parece",
+      "times": [
+        [118.64, 119.1],
+        [119.18, 119.34],
+        [119.4, 119.86],
+        [120.84, 120.94],
+        [121.02, 121.84]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "que la vérité se soit fait oublier !",
+      "pt": "que a verdade se fez esquecer!",
+      "times": [
+        [121.98, 122.36],
+        [122.48, 122.64],
+        [122.7, 123.38],
+        [123.64, 123.78],
+        [123.84, 124.06],
+        [124.12, 124.36],
+        [124.42, 125.12]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "parapluie",
+      "options": ["chapeau", "parapluie", "manteau"],
+      "why": "Un parapluie é um guarda-chuva."
+    },
+    {
+      "lineId": "v2",
+      "answer": "nuit",
+      "options": ["nuit", "semaine", "année"],
+      "why": "Cette nuit: esta noite."
+    },
+    {
+      "lineId": "c2",
+      "answer": "vu",
+      "options": ["dit", "su", "vu"],
+      "why": "Personne n'a rien vu: ninguém viu nada."
+    },
+    {
+      "lineId": "b3",
+      "answer": "poisson",
+      "options": ["pain", "poisson", "cadeau"],
+      "why": "Le poisson é o peixe."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

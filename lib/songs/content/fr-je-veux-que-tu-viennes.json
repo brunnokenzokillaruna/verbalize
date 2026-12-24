@@ -1,0 +1,458 @@
+{
+  "id": "fr-je-veux-que-tu-viennes",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-271",
+  "title": "Je veux que tu viennes",
+  "titlePt": "Quero que você venha",
+  "goal": "Você vai reconhecer sentimentos e pedidos com o subjonctif.",
+  "audioSrc": "/audio/songs/fr-tema-56.mp3",
+  "duration": 191.13,
+  "image": null,
+  "keywords": [
+    {
+      "word": "il faut que",
+      "pt": "é preciso que"
+    },
+    {
+      "word": "avoir peur",
+      "pt": "ter medo"
+    },
+    {
+      "word": "je regrette",
+      "pt": "eu lamento"
+    },
+    {
+      "word": "le manteau",
+      "pt": "o casaco"
+    },
+    {
+      "word": "frapper à la porte",
+      "pt": "bater na porta"
+    }
+  ],
+  "question": {
+    "text": "O que ela quer?",
+    "options": ["Que a pessoa escreva", "Que a pessoa vá embora", "Que a pessoa venha"],
+    "answer": "Que a pessoa venha",
+    "why": "“Je veux que tu viennes, que tu sois là.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Il faut que je te parle, il faut que tu saches,",
+      "pt": "Preciso falar com você, você precisa saber,",
+      "times": [
+        [18.88, 19.06],
+        [19.14, 19.54],
+        [19.64, 19.76],
+        [19.82, 19.94],
+        [20.04, 20.18],
+        [20.28, 20.9],
+        [23.2, 23.4],
+        [23.5, 23.68],
+        [23.72, 23.84],
+        [23.9, 24.06],
+        [24.22, 25.02]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "j'ai peur que le silence nous attache.",
+      "pt": "tenho medo de que o silêncio nos prenda.",
+      "times": [
+        [26.72, 26.86],
+        [26.98, 27.36],
+        [27.4, 27.5],
+        [27.56, 27.7],
+        [27.8, 29.3],
+        [29.4, 29.6],
+        [29.66, 31.3]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Je regrette que tu sois si loin,",
+      "pt": "Lamento que você esteja tão longe,",
+      "times": [
+        [31.38, 31.56],
+        [31.62, 32.26],
+        [32.32, 32.42],
+        [32.48, 32.64],
+        [32.72, 33.04],
+        [33.16, 33.3],
+        [33.36, 33.68]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "je suis contente que tu ailles bien.",
+      "pt": "fico contente que você esteja bem.",
+      "times": [
+        [34.42, 34.52],
+        [34.6, 34.94],
+        [35, 35.5],
+        [35.54, 35.68],
+        [35.76, 35.9],
+        [36.78, 37.5],
+        [37.6, 38.14]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Je veux que tu viennes, que tu sois là,",
+      "pt": "Eu quero que você venha, que você esteja aqui,",
+      "times": [
+        [39.92, 39.98],
+        [40.44, 40.8],
+        [40.9, 41.08],
+        [41.18, 41.32],
+        [41.8, 42.42],
+        [44.06, 44.16],
+        [44.26, 44.64],
+        [44.76, 45.16],
+        [45.56, 45.8]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "que tu aies le temps de rester avec moi.",
+      "pt": "que você tenha tempo de ficar comigo.",
+      "times": [
+        [47.88, 48],
+        [48.1, 48.34],
+        [48.52, 48.82],
+        [48.88, 49],
+        [49.12, 50.48],
+        [50.56, 50.68],
+        [51.04, 52],
+        [52.08, 53.22],
+        [53.44, 53.88]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Il faut qu'on se parle, il faut qu'on se voie,",
+      "pt": "É preciso que a gente se fale, que a gente se veja,",
+      "times": [
+        [55.58, 55.72],
+        [55.82, 56.1],
+        [56.14, 56.4],
+        [56.5, 56.68],
+        [56.78, 58.26],
+        [59.44, 59.58],
+        [59.66, 59.94],
+        [60, 60.26],
+        [60.38, 60.6],
+        [60.92, 61.4]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "je veux que tu viennes, encore une fois.",
+      "pt": "eu quero que você venha, mais uma vez.",
+      "times": [
+        [63.06, 63.24],
+        [63.32, 63.72],
+        [63.78, 63.88],
+        [63.96, 64.16],
+        [64.22, 64.68],
+        [66.98, 67.92],
+        [68.02, 68.28],
+        [68.4, 68.78]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "J'aimerais qu'on fasse un long chemin,",
+      "pt": "Eu gostaria que a gente fizesse um longo caminho,",
+      "times": [
+        [71.14, 71.86],
+        [71.9, 72.1],
+        [72.22, 72.68],
+        [72.78, 73.06],
+        [73.16, 73.5],
+        [73.56, 74.1]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "que tu prennes ton manteau et ma main.",
+      "pt": "que você pegasse seu casaco e minha mão.",
+      "times": [
+        [74.56, 74.68],
+        [74.74, 74.92],
+        [74.98, 75.44],
+        [75.54, 75.72],
+        [75.78, 76.3],
+        [77.04, 77.18],
+        [77.24, 77.62],
+        [77.74, 78.14]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Je suis triste que l'on se taise,",
+      "pt": "Fico triste que a gente se cale,",
+      "times": [
+        [78.88, 79],
+        [79.12, 79.52],
+        [79.6, 80.72],
+        [80.8, 81.02],
+        [81.04, 81.2],
+        [81.28, 81.44],
+        [81.52, 82.08]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "heureuse que tu gardes ma chaise.",
+      "pt": "feliz que você guarde minha cadeira.",
+      "times": [
+        [83, 83.66],
+        [83.7, 84.06],
+        [84.18, 84.6],
+        [84.68, 85.06],
+        [85.16, 85.5],
+        [85.58, 86.18]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Je veux que tu viennes, que tu sois là,",
+      "pt": "Eu quero que você venha, que você esteja aqui,",
+      "times": [
+        [89.92, 89.98],
+        [90.4, 90.7],
+        [90.78, 90.96],
+        [91.04, 91.28],
+        [91.36, 92.14],
+        [93.98, 94.1],
+        [94.2, 94.38],
+        [94.7, 95.16],
+        [95.26, 95.54]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "que tu aies le temps de rester avec moi.",
+      "pt": "que você tenha tempo de ficar comigo.",
+      "times": [
+        [97.84, 97.94],
+        [98.04, 98.32],
+        [98.4, 98.74],
+        [98.82, 98.92],
+        [99.04, 100.42],
+        [100.5, 100.9],
+        [101, 101.9],
+        [102.3, 103.12],
+        [103.36, 103.8]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Il faut qu'on se parle, il faut qu'on se voie,",
+      "pt": "É preciso que a gente se fale, que a gente se veja,",
+      "times": [
+        [105.56, 105.66],
+        [105.76, 106.02],
+        [106.08, 106.32],
+        [106.42, 106.6],
+        [106.72, 108.2],
+        [109.34, 109.46],
+        [109.56, 109.82],
+        [109.9, 110.14],
+        [110.26, 110.5],
+        [110.82, 111.26]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "je veux que tu viennes, encore une fois.",
+      "pt": "eu quero que você venha, mais uma vez.",
+      "times": [
+        [112.94, 113.12],
+        [113.18, 113.58],
+        [113.66, 113.78],
+        [113.86, 114.06],
+        [114.12, 114.6],
+        [116.88, 117.72],
+        [117.92, 118.14],
+        [118.24, 118.62]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Que je parle, que tu partes,",
+      "pt": "Que eu fale, que você parta,",
+      "times": [
+        [122.06, 122.14],
+        [122.52, 122.74],
+        [122.82, 123.2],
+        [123.28, 123.42],
+        [123.5, 123.92],
+        [124.02, 124.46]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "qu'on aille au bout de la carte.",
+      "pt": "que a gente vá até o fim do mapa.",
+      "times": [
+        [124.5, 124.7],
+        [124.82, 125.04],
+        [125.06, 125.16],
+        [125.22, 125.38],
+        [125.42, 125.62],
+        [125.7, 125.84],
+        [125.92, 127.46]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Que tu sois fier, que j'aie raison ou tort,",
+      "pt": "Que você esteja orgulhoso, que eu tenha razão ou não,",
+      "times": [
+        [129.54, 129.62],
+        [129.72, 130.08],
+        [130.16, 130.4],
+        [130.48, 130.9],
+        [131, 131.1],
+        [131.16, 131.36],
+        [131.44, 132],
+        [132.04, 132.26],
+        [132.4, 132.84]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "je veux juste que tu frappes à la porte.",
+      "pt": "eu só quero que você bata na porta.",
+      "times": [
+        [132.92, 133.06],
+        [133.12, 133.52],
+        [133.62, 134.08],
+        [134.12, 134.24],
+        [134.32, 134.48],
+        [134.56, 135.08],
+        [135.28, 135.3],
+        [135.38, 135.46],
+        [135.62, 137.42]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Je veux que tu viennes, que tu sois là,",
+      "pt": "Eu quero que você venha, que você esteja aqui,",
+      "times": [
+        [137.88, 137.94],
+        [138.4, 138.72],
+        [138.82, 138.98],
+        [139.1, 139.3],
+        [139.4, 140.4],
+        [141.92, 142.04],
+        [142.14, 142.48],
+        [142.64, 143.12],
+        [143.24, 143.52]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "que tu aies le temps de rester avec moi.",
+      "pt": "que você tenha tempo de ficar comigo.",
+      "times": [
+        [145.8, 145.9],
+        [146.02, 146.26],
+        [146.34, 146.7],
+        [146.74, 146.84],
+        [147, 148.42],
+        [148.5, 148.86],
+        [148.94, 149.94],
+        [150.28, 150.78],
+        [150.88, 151.34]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Il faut qu'on se parle, il faut qu'on se voie,",
+      "pt": "É preciso que a gente se fale, que a gente se veja,",
+      "times": [
+        [153.72, 153.74],
+        [153.78, 154.06],
+        [154.1, 154.34],
+        [154.46, 154.64],
+        [154.74, 157.3],
+        [157.36, 157.5],
+        [157.6, 157.86],
+        [157.92, 158.14],
+        [158.3, 158.52],
+        [158.82, 159.48]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "je veux que tu viennes, encore une fois.",
+      "pt": "eu quero que você venha, mais uma vez.",
+      "times": [
+        [160.9, 161.12],
+        [161.18, 161.64],
+        [161.7, 161.8],
+        [161.9, 162.08],
+        [162.14, 165.14],
+        [168.68, 169.66],
+        [169.74, 169.98],
+        [170.16, 170.54]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "saches",
+      "options": ["partes", "viennes", "saches"],
+      "why": "Que tu saches: que você saiba. É o subjonctif de savoir."
+    },
+    {
+      "lineId": "v3",
+      "answer": "loin",
+      "options": ["seul", "loin", "triste"],
+      "why": "Si loin: tão longe."
+    },
+    {
+      "lineId": "c2",
+      "answer": "rester",
+      "options": ["rester", "parler", "dormir"],
+      "why": "Rester avec moi: ficar comigo."
+    },
+    {
+      "lineId": "v6",
+      "answer": "manteau",
+      "options": ["chapeau", "bateau", "manteau"],
+      "why": "Le manteau é o casaco."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}
