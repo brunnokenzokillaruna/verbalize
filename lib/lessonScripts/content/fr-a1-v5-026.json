@@ -1,0 +1,378 @@
+{
+  "lessonId": "fr-a1-v5-026",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "O que tem dentro desta casa?",
+  "goal": "Reconhecer 4 cômodos e 6 móveis da casa.",
+  "startLabel": "Abrir a casa ao meio",
+  "newItems": [
+    {
+      "word": "l'armoire",
+      "pt": "o guarda-roupa",
+      "kind": "word",
+      "image": "/images/lessons/obj-armoire.webp"
+    },
+    {
+      "word": "la salle de bains",
+      "pt": "o banheiro",
+      "kind": "word",
+      "image": "/images/lessons/casa-salle-de-bains.webp"
+    },
+    {
+      "word": "le salon",
+      "pt": "a sala",
+      "kind": "word",
+      "image": "/images/lessons/casa-salon.webp"
+    },
+    {
+      "word": "le canapé",
+      "pt": "o sofá",
+      "kind": "word",
+      "image": "/images/lessons/obj-canape.webp"
+    },
+    {
+      "word": "la cuisine",
+      "pt": "a cozinha",
+      "kind": "word",
+      "image": "/images/lessons/casa-cuisine.webp"
+    },
+    {
+      "word": "le frigo",
+      "pt": "a geladeira",
+      "kind": "word",
+      "image": "/images/lessons/obj-frigo.webp"
+    },
+    {
+      "word": "la table",
+      "pt": "a mesa",
+      "kind": "word",
+      "image": "/images/lessons/obj-table.webp"
+    },
+    {
+      "word": "la chaise",
+      "pt": "a cadeira",
+      "kind": "word",
+      "image": "/images/lessons/obj-chaise.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/apartamento.webp",
+    "alt": "Prédio de Paris aberto ao meio: quarto e banheiro em cima, sala e cozinha embaixo.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "la chambre",
+        "pt": "o quarto",
+        "sentence": "La chambre est grande.",
+        "sentencePt": "O quarto é grande.",
+        "note": "É só o quarto de dormir. Lembra da chave do hotel?",
+        "image": "/images/lessons/casa-chambre.webp",
+        "x": 23.7,
+        "y": 37,
+        "width": 32,
+        "height": 22,
+        "inBackground": true
+      },
+      {
+        "word": "le lit",
+        "pt": "a cama",
+        "sentence": "Le lit est dans la chambre.",
+        "sentencePt": "A cama está no quarto.",
+        "note": "Cama é feminino, mas le lit é masculino. O t é mudo.",
+        "image": "/images/lessons/obj-lit.webp",
+        "x": 18,
+        "y": 54.5,
+        "width": 26,
+        "height": 15,
+        "inBackground": true
+      },
+      {
+        "word": "l'armoire",
+        "pt": "o guarda-roupa",
+        "sentence": "L'armoire est grande.",
+        "sentencePt": "O guarda-roupa é grande.",
+        "note": "É feminino: une armoire. Diante de vogal, la vira l'.",
+        "image": "/images/lessons/obj-armoire.webp",
+        "x": 45,
+        "y": 54.5,
+        "width": 9.5,
+        "height": 30,
+        "inBackground": true
+      },
+      {
+        "word": "la salle de bains",
+        "pt": "o banheiro",
+        "sentence": "Où est la salle de bains ?",
+        "sentencePt": "Onde fica o banheiro?",
+        "note": "É onde fica a douche. Na casa dos outros, pergunte por les toilettes.",
+        "image": "/images/lessons/casa-salle-de-bains.webp",
+        "x": 73,
+        "y": 53,
+        "width": 20,
+        "height": 38,
+        "inBackground": true
+      },
+      {
+        "word": "le salon",
+        "pt": "a sala",
+        "sentence": "Le salon est bleu.",
+        "sentencePt": "A sala é azul.",
+        "note": "Masculino em francês! Bleu é azul, como estas paredes.",
+        "image": "/images/lessons/casa-salon.webp",
+        "x": 27.3,
+        "y": 81,
+        "width": 39,
+        "height": 20,
+        "inBackground": true
+      },
+      {
+        "word": "le canapé",
+        "pt": "o sofá",
+        "sentence": "Lucas est sur le canapé.",
+        "sentencePt": "O Lucas está no sofá.",
+        "note": "Não é para comer! Mas o canapé da festa tem o mesmo nome.",
+        "image": "/images/lessons/obj-canape.webp",
+        "x": 22.6,
+        "y": 98,
+        "width": 25,
+        "height": 15,
+        "inBackground": true
+      },
+      {
+        "word": "la cuisine",
+        "pt": "a cozinha",
+        "sentence": "Il y a un frigo dans la cuisine.",
+        "sentencePt": "Tem uma geladeira na cozinha.",
+        "note": "O ui de cuisine é o mesmo de huit.",
+        "image": "/images/lessons/casa-cuisine.webp",
+        "x": 78,
+        "y": 82,
+        "width": 31,
+        "height": 21,
+        "inBackground": true
+      },
+      {
+        "word": "le frigo",
+        "pt": "a geladeira",
+        "sentence": "Le frigo est vide !",
+        "sentencePt": "A geladeira está vazia!",
+        "note": "Curtinho de réfrigérateur. Quase ninguém diz o nome inteiro!",
+        "image": "/images/lessons/obj-frigo.webp",
+        "x": 56,
+        "y": 98.5,
+        "width": 9.5,
+        "height": 28,
+        "inBackground": true
+      },
+      {
+        "word": "la table",
+        "pt": "a mesa",
+        "sentence": "Le téléphone est sur la table.",
+        "sentencePt": "O telefone está em cima da mesa.",
+        "note": "Fácil de lembrar: é a prima da nossa “tábua”.",
+        "image": "/images/lessons/obj-table.webp",
+        "x": 74,
+        "y": 98.5,
+        "width": 18.5,
+        "height": 15,
+        "inBackground": true
+      },
+      {
+        "word": "la chaise",
+        "pt": "a cadeira",
+        "sentence": "Il y a une chaise dans la cuisine.",
+        "sentencePt": "Tem uma cadeira na cozinha.",
+        "note": "Soa “chéz”: o ai tem som de é.",
+        "image": "/images/lessons/obj-chaise.webp",
+        "x": 89.2,
+        "y": 98.5,
+        "width": 9,
+        "height": 16,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "há quatro cômodos: chambre, salle de bains, salon e cuisine",
+      "o lit e a armoire estão na chambre",
+      "o canapé está no salon, que tem paredes azuis",
+      "o frigo, a table e a chaise estão na cuisine",
+      "há uma douche na salle de bains",
+      "há um téléphone em cima da table"
+    ],
+    "notInScene": [
+      "le chat",
+      "le parapluie",
+      "le sac",
+      "la piscine"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "A casa aberta ao meio"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a imagem e a palavra",
+      "words": [
+        "le salon",
+        "la salle de bains",
+        "le canapé",
+        "l'armoire",
+        "la table",
+        "la chaise"
+      ],
+      "articles": {
+        "title": "Agora sem a imagem: le, la ou l'?",
+        "options": [
+          "le",
+          "la",
+          "l'"
+        ],
+        "items": [
+          {
+            "id": "a1",
+            "noun": "cuisine",
+            "answer": "la"
+          },
+          {
+            "id": "a2",
+            "noun": "salon",
+            "answer": "le"
+          },
+          {
+            "id": "a3",
+            "noun": "armoire",
+            "answer": "l'"
+          },
+          {
+            "id": "a4",
+            "noun": "canapé",
+            "answer": "le"
+          },
+          {
+            "id": "a5",
+            "noun": "chaise",
+            "answer": "la"
+          }
+        ]
+      }
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque na casa",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Et voilà ! Ici, il y a un canapé.",
+          "pt": "E pronto! Aqui tem um sofá.",
+          "question": "O que a Camille está mostrando?",
+          "answer": "le canapé"
+        },
+        {
+          "id": "e2",
+          "audio": "Pardon, où est la salle de bains ?",
+          "pt": "Com licença, onde fica o banheiro?",
+          "question": "Que cômodo a visita procura?",
+          "answer": "la salle de bains"
+        },
+        {
+          "id": "e3",
+          "audio": "Je vais dans la cuisine. J'ai soif !",
+          "pt": "Vou para a cozinha. Estou com sede!",
+          "question": "Para onde a Camille vai?",
+          "answer": "la cuisine"
+        },
+        {
+          "id": "e4",
+          "audio": "Où est mon manteau ? Ah, dans l'armoire !",
+          "pt": "Onde está o meu casaco? Ah, no guarda-roupa!",
+          "question": "Onde está o casaco?",
+          "answer": "l'armoire"
+        },
+        {
+          "id": "e5",
+          "audio": "Il y a une table, mais où est la chaise ?",
+          "pt": "Tem uma mesa, mas onde está a cadeira?",
+          "question": "O que ela ainda procura?",
+          "answer": "la chaise"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Cada coisa no seu lugar",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Le lit est dans ___.",
+          "pt": "A cama está no quarto.",
+          "options": [
+            "la cuisine",
+            "la chambre",
+            "le salon"
+          ],
+          "answer": "la chambre",
+          "hint": "É o cômodo onde a gente dorme. O Lucas tinha um no hotel!"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Dans le salon, il y a un ___.",
+          "pt": "Na sala tem um sofá.",
+          "options": [
+            "canapé",
+            "frigo",
+            "lit"
+          ],
+          "answer": "canapé",
+          "hint": "Puxe pela memória: que móvel fica na sala azul?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Il y a",
+            "une table",
+            "dans",
+            "la cuisine."
+          ],
+          "pt": "Tem uma mesa na cozinha.",
+          "answer": "Il y a une table dans la cuisine.",
+          "hint": "Comece pelo “tem”. O lugar fica no fim, como em português."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Mostre a casa para a Camille: diga 3 coisas que tem nela.",
+          "model": [
+            "Il y a un salon, une cuisine et une chambre."
+          ],
+          "mustHave": [
+            "il y a",
+            "3 cômodos ou móveis da casa"
+          ],
+          "help": "Il y a un salon…"
+        }
+      ],
+      "done": "Quatro cômodos, seis móveis e nenhum tropeço! A casa já está com a sua cara."
+    }
+  ]
+}

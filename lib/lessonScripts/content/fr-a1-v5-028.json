@@ -1,0 +1,270 @@
+{
+  "lessonId": "fr-a1-v5-028",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Uma cadeira, duas… cadeiras?",
+  "goal": "Falar de várias coisas da casa, não de uma só.",
+  "startLabel": "Contar os móveis",
+  "newItems": [
+    {
+      "word": "deux chambres",
+      "pt": "dois quartos",
+      "kind": "chunk"
+    },
+    {
+      "word": "un tableau, des tableaux",
+      "pt": "um quadro, quadros",
+      "kind": "word"
+    },
+    {
+      "word": "un journal, des journaux",
+      "pt": "um jornal, jornais",
+      "kind": "word"
+    },
+    {
+      "word": "un gâteau, des gâteaux",
+      "pt": "um bolo, bolos",
+      "kind": "word"
+    },
+    {
+      "word": "un animal, des animaux",
+      "pt": "um animal, animais",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "O que muda no fim?",
+      "subtitle": "Hora de contar o que veio na mudança! Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Il y a quatre",
+          "mark": "chaises",
+          "after": "ici.",
+          "pt": "Tem quatro cadeiras aqui.",
+          "tone": "blue",
+          "base": "une chaise"
+        },
+        {
+          "before": "Il y a trois",
+          "mark": "tableaux",
+          "after": "ici.",
+          "pt": "Tem três quadros aqui.",
+          "tone": "yellow",
+          "base": "un tableau"
+        },
+        {
+          "before": "Et il y a des",
+          "mark": "journaux",
+          "after": "là !",
+          "pt": "E tem jornais ali!",
+          "tone": "pink",
+          "base": "un journal"
+        }
+      ],
+      "clue": "A etiqueta mostra a palavra sozinha, uma só. Que letras mudaram no fim?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Il y a deux ___.",
+          "pt": "Tem duas mesas.",
+          "options": [
+            "table",
+            "tables",
+            "tablex"
+          ],
+          "answer": "tables",
+          "hint": "Faça como em quatre chaises.",
+          "base": "une table",
+          "right": "Boa! Igual ao português: mais um s. Mas ele é mudo!"
+        },
+        {
+          "id": "d2",
+          "sentence": "Voilà des ___ !",
+          "pt": "Aqui estão uns bolos!",
+          "options": [
+            "gâteaus",
+            "gâteau",
+            "gâteaux"
+          ],
+          "answer": "gâteaux",
+          "hint": "Termina em -eau, como tableau. O que ele ganhou?",
+          "base": "un gâteau",
+          "right": "Que delícia! Quem termina em -eau ganha um x mudo."
+        },
+        {
+          "id": "d3",
+          "sentence": "Camille aime les ___.",
+          "pt": "A Camille adora animais.",
+          "options": [
+            "animaux",
+            "animals",
+            "animales"
+          ],
+          "answer": "animaux",
+          "hint": "Termina em -al, como journal. Olhe o que aconteceu com ele!",
+          "base": "un animal",
+          "right": "Você descobriu tudo! De -al para -aux, com som de “ô”."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "De um para vários",
+      "subtitle": "No som, só o fim -al muda. Toque em cada linha para ouvir.",
+      "rows": [
+        {
+          "from": "geral",
+          "to": "+ s",
+          "example": "les chaises",
+          "pt": "as cadeiras",
+          "tone": "blue"
+        },
+        {
+          "from": "eau",
+          "to": "+ x",
+          "example": "les tableaux",
+          "pt": "os quadros",
+          "tone": "yellow"
+        },
+        {
+          "from": "al",
+          "to": "aux",
+          "example": "les journaux",
+          "pt": "os jornais",
+          "tone": "pink"
+        },
+        {
+          "from": "s, x",
+          "to": "igual",
+          "example": "les bus",
+          "pt": "os ônibus",
+          "tone": "grey"
+        }
+      ],
+      "note": "O s e o x são mudos: quem avisa que são vários é les, des ou o número.",
+      "tip": "Une chaise, des chaises: soam iguais! Por isso, ouça a palavrinha de antes."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Em português a gente ouve o s. Em francês, só vê!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer escrever “os jornais”.",
+          "options": [
+            "les journals",
+            "les journaux"
+          ],
+          "answer": 1,
+          "right": "Escapou! Journal troca o fim: journaux.",
+          "hint": "O final -al não gosta de s. Lembre do que a Camille achou na mudança!"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer escrever “dois ônibus”.",
+          "options": [
+            "deux bus",
+            "deux buses"
+          ],
+          "answer": 0,
+          "right": "Na mosca! Bus já tem s, então fica quieto.",
+          "hint": "Em português, ônibus também não muda. E em francês?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer escrever “as camas”.",
+          "options": [
+            "le lits",
+            "les lits"
+          ],
+          "answer": 1,
+          "right": "Boa! O s de lits não soa: quem avisa é o les.",
+          "hint": "O fim está certo nas duas! Confira a palavrinha que vem antes."
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Lucas anota tudo o que tem na casa. Conte para ele!",
+      "words": [
+        "une chambre",
+        "une chaise",
+        "un tableau",
+        "un journal"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que tem dois quartos.",
+          "models": [
+            "Il y a deux chambres.",
+            "Dans l'appartement, il y a deux chambres."
+          ],
+          "mustHave": [
+            "deux chambres"
+          ],
+          "help": "Il y a…"
+        },
+        {
+          "id": "c2",
+          "task": "Na sala, tem três quadros. Conte para o Lucas.",
+          "models": [
+            "Il y a trois tableaux.",
+            "Dans le salon, il y a trois tableaux.",
+            "Il y a trois tableaux dans le salon."
+          ],
+          "mustHave": [
+            "trois tableaux"
+          ],
+          "help": "Dans le salon…"
+        },
+        {
+          "id": "c3",
+          "task": "E os jornais? Diga que eles estão em cima da mesa.",
+          "models": [
+            "Les journaux sont sur la table.",
+            "Ils sont sur la table."
+          ],
+          "mustHave": [
+            "sont sur la table"
+          ],
+          "help": "Les journaux…"
+        }
+      ],
+      "done": "Quadros, jornais e cadeiras: tudo contado! O Lucas até pediu para descansar."
+    }
+  ]
+}

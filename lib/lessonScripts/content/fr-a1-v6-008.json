@@ -1,0 +1,350 @@
+{
+  "lessonId": "fr-a1-v6-008",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "O que você está sentindo?",
+  "goal": "Dizer que alguém está com fome, sede, frio, calor ou sono.",
+  "startLabel": "Ver como está a noite",
+  "newItems": [
+    {
+      "word": "avoir faim",
+      "pt": "estar com fome",
+      "kind": "expression",
+      "image": "/images/lessons/avoir-faim.webp"
+    },
+    {
+      "word": "avoir soif",
+      "pt": "estar com sede",
+      "kind": "expression",
+      "image": "/images/lessons/avoir-soif.webp"
+    },
+    {
+      "word": "avoir froid",
+      "pt": "estar com frio",
+      "kind": "expression",
+      "image": "/images/lessons/avoir-froid.webp"
+    },
+    {
+      "word": "avoir chaud",
+      "pt": "estar com calor",
+      "kind": "expression",
+      "image": "/images/lessons/avoir-chaud.webp"
+    },
+    {
+      "word": "avoir sommeil",
+      "pt": "estar com sono",
+      "kind": "expression",
+      "image": "/images/lessons/avoir-sommeil.webp"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "avoir",
+      "pt": "ter"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Um verbo, quatro cenas",
+      "subtitle": "A pizza ainda não chegou, e a noite está agitada! Toque em cada cena.",
+      "scenes": [
+        {
+          "image": "/images/lessons/avoir-faim.webp",
+          "sentence": "Camille a faim.",
+          "pt": "Camille está com fome."
+        },
+        {
+          "image": "/images/lessons/avoir-soif.webp",
+          "sentence": "Lucas a soif.",
+          "pt": "Lucas está com sede."
+        },
+        {
+          "image": "/images/lessons/avoir-chaud.webp",
+          "sentence": "Elle a chaud !",
+          "pt": "Ela está com calor!"
+        },
+        {
+          "image": "/images/lessons/avoir-sommeil.webp",
+          "sentence": "Il a sommeil.",
+          "pt": "Ele está com sono."
+        }
+      ],
+      "tip": "Em português a gente “está com” sono. Em francês a gente tem: é sempre avoir!"
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "As seis formas, com emoção",
+      "subtitle": "Você já conhece avoir. Agora cada forma vem com uma sensação!",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "j'",
+          "stem": "a",
+          "ending": "i",
+          "options": [
+            "i",
+            "s",
+            "–"
+          ],
+          "audio": "j'ai froid",
+          "hint": "Lembre do Lucas na casa gelada: j'ai froid !"
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "a",
+          "ending": "s",
+          "options": [
+            "s",
+            "t",
+            "–"
+          ],
+          "audio": "tu as faim",
+          "hint": "Lembre da Camille perguntando: Tu as froid ?"
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "a",
+          "ending": "–",
+          "options": [
+            "s",
+            "t",
+            "–"
+          ],
+          "audio": "elle a chaud",
+          "hint": "É a forma mais curtinha! Volte às cenas: Camille a faim."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "av",
+          "ending": "ons",
+          "options": [
+            "ons",
+            "ez",
+            "ont"
+          ],
+          "audio": "nous avons soif",
+          "hint": "Quase toda forma de nous termina igual: nous arrivons."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "av",
+          "ending": "ez",
+          "options": [
+            "ez",
+            "es",
+            "ons"
+          ],
+          "audio": "vous avez sommeil",
+          "hint": "Pense em vous arrivez. O fim é o mesmo."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "o",
+          "ending": "nt",
+          "options": [
+            "nt",
+            "ns",
+            "–"
+          ],
+          "audio": "ils ont faim",
+          "hint": "Rima com ils sont e ils vont."
+        }
+      ],
+      "tip": "Para “muito”, ponha très no meio: j'ai très faim, il a très froid."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "avoir",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "tu",
+          "options": [
+            "es",
+            "as",
+            "a"
+          ],
+          "answer": "as"
+        },
+        {
+          "id": "s2",
+          "subject": "Camille",
+          "options": [
+            "a",
+            "est",
+            "ai"
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "s3",
+          "subject": "j'",
+          "options": [
+            "as",
+            "suis",
+            "ai"
+          ],
+          "answer": "ai"
+        },
+        {
+          "id": "s4",
+          "subject": "vous",
+          "options": [
+            "êtes",
+            "avez",
+            "avons"
+          ],
+          "answer": "avez"
+        },
+        {
+          "id": "s5",
+          "subject": "Lucas et moi, on",
+          "options": [
+            "a",
+            "avons",
+            "ont"
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "s6",
+          "subject": "nous",
+          "options": [
+            "sommes",
+            "avez",
+            "avons"
+          ],
+          "answer": "avons"
+        },
+        {
+          "id": "s7",
+          "subject": "ils",
+          "options": [
+            "sont",
+            "ont",
+            "a"
+          ],
+          "answer": "ont"
+        },
+        {
+          "id": "s8",
+          "subject": "Camille et Lucas",
+          "options": [
+            "ont",
+            "a",
+            "sont"
+          ],
+          "answer": "ont"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Uma noite na casa do Lucas",
+      "subtitle": "Cuidado com “estar”! O português vai tentar enganar você.",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Oh là là, j'___ froid !",
+          "pt": "Nossa, estou com frio!",
+          "options": [
+            "suis",
+            "ai",
+            "as"
+          ],
+          "answer": "ai",
+          "hint": "Frio não é o que você é, é o que você tem! E olhe o j' ali na frente.",
+          "time": "20 h 00",
+          "image": "/images/lessons/avoir-froid.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Camille, tu ___ faim ?",
+          "pt": "Camille, você está com fome?",
+          "options": [
+            "es",
+            "a",
+            "as"
+          ],
+          "answer": "as",
+          "hint": "Lucas fala com a Camille: a forma de tu, mas do verbo avoir.",
+          "time": "20 h 15",
+          "image": "/images/lessons/avoir-faim.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Lucas ___ très soif.",
+          "pt": "Lucas está com muita sede.",
+          "options": [
+            "a",
+            "est",
+            "as"
+          ],
+          "answer": "a",
+          "hint": "Volte às cenas do começo: o que veio depois do nome do Lucas?",
+          "time": "20 h 30",
+          "image": "/images/lessons/avoir-soif.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Camille et Lucas, vous ___ sommeil ?",
+          "pt": "Camille e Lucas, vocês estão com sono?",
+          "options": [
+            "êtes",
+            "avez",
+            "avons"
+          ],
+          "answer": "avez",
+          "hint": "Sono também é coisa que se “tem”. Qual é a forma de avoir com vous?",
+          "time": "23 h 00",
+          "image": "/images/lessons/avoir-sommeil.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você? É tarde: diga que está com sono e que não está com fome.",
+        "models": [
+          "J'ai sommeil et je n'ai pas faim.",
+          "J'ai sommeil. Je n'ai pas faim.",
+          "J'ai sommeil, mais je n'ai pas faim."
+        ],
+        "mustHave": [
+          "j'ai sommeil",
+          "je n'ai pas faim"
+        ],
+        "help": "J'ai sommeil et…"
+      },
+      "done": "Fome, sede, frio, calor e sono: agora ninguém fica sem saber como você está!"
+    }
+  ]
+}

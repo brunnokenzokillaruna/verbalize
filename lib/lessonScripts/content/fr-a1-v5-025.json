@@ -1,0 +1,365 @@
+{
+  "lessonId": "fr-a1-v5-025",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como visitar um apartamento em francês?",
+  "goal": "Entender e descrever um apartamento: o que tem e como é.",
+  "startLabel": "Subir para ver",
+  "newItems": [
+    {
+      "word": "un appartement",
+      "pt": "um apartamento",
+      "kind": "word",
+      "image": "/images/lessons/apartamento.webp"
+    },
+    {
+      "word": "le salon",
+      "pt": "a sala",
+      "kind": "word",
+      "image": "/images/lessons/casa-salon.webp"
+    },
+    {
+      "word": "la cuisine",
+      "pt": "a cozinha",
+      "kind": "word",
+      "image": "/images/lessons/casa-cuisine.webp"
+    },
+    {
+      "word": "la salle de bains",
+      "pt": "o banheiro",
+      "kind": "word",
+      "image": "/images/lessons/casa-salle-de-bains.webp"
+    },
+    {
+      "word": "c'est très beau",
+      "pt": "é muito bonito",
+      "kind": "chunk"
+    },
+    {
+      "word": "ça te plaît ?",
+      "pt": "você gostou?",
+      "kind": "expression"
+    },
+    {
+      "word": "un chat",
+      "pt": "um gato",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "camille",
+      "text": "Bienvenue ! Voici ton appartement !",
+      "pt": "Boas-vindas! Este é o seu apartamento!"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Oh là là, il est grand !",
+      "pt": "Nossa, ele é grande!"
+    },
+    {
+      "id": "l3",
+      "who": "camille",
+      "text": "Oui ! Il y a un salon, une cuisine et une chambre.",
+      "pt": "Sim! Tem uma sala, uma cozinha e um quarto."
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Et la salle de bains ?",
+      "pt": "E o banheiro?"
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "C'est là, à gauche.",
+      "pt": "É ali, à esquerda."
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "Il y a un ascenseur ?",
+      "pt": "Tem elevador?"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Non, il n'y a pas d'ascenseur… Et voici la chambre !",
+      "pt": "Não, não tem elevador… E este é o quarto!"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Oh, le lit est petit, mais la fenêtre est grande !",
+      "pt": "Ah, a cama é pequena, mas a janela é grande!",
+      "sceneBreak": "No quarto"
+    },
+    {
+      "id": "l9",
+      "who": "camille",
+      "text": "Et là, c'est la tour Eiffel !",
+      "pt": "E ali, é a torre Eiffel!"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Oh ! C'est très beau !",
+      "pt": "Ah! É muito bonito!"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Alors, ça te plaît ?",
+      "pt": "Então, você gostou?"
+    },
+    {
+      "id": "l12",
+      "who": "lucas",
+      "text": "Oui ! Et il y a aussi un chat !",
+      "pt": "Sim! E tem também um gato!"
+    },
+    {
+      "id": "l13",
+      "who": "camille",
+      "text": "Un chat ? Oh ! C'est Croissant, mon chat !",
+      "pt": "Um gato? Ah! É o Croissant, o meu gato!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Camille achou um apartamento para você! Lucas veio junto e já responde tudo.",
+      "image": "/images/lessons/musica-tema-09.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "cuisine",
+        "piscine",
+        "salon",
+        "fenêtre",
+        "métro",
+        "chambre"
+      ],
+      "answers": [
+        "cuisine",
+        "salon",
+        "fenêtre",
+        "chambre"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/musica-tema-09.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "O que falta neste prédio?",
+          "options": [
+            "A cozinha",
+            "O elevador",
+            "As janelas"
+          ],
+          "answer": 1,
+          "right": "Que ouvido! Pas d'ascenseur: prepare as pernas!",
+          "hint": "Lucas faz uma pergunta com il y a. A Camille responde non… e muda de assunto!"
+        },
+        {
+          "id": "q2",
+          "question": "Como é a cama?",
+          "options": [
+            "Pequena",
+            "Grande",
+            "Velha"
+          ],
+          "answer": 0,
+          "right": "Na mosca! O lit é petit, mas a vista compensa.",
+          "hint": "Ouça a cena do quarto: o Lucas usa uma palavra para a cama e outra para a janela."
+        },
+        {
+          "id": "q3",
+          "question": "Qual é a surpresa no fim?",
+          "options": [
+            "Tem um vizinho na cama",
+            "A chave sumiu",
+            "O gato da Camille está lá"
+          ],
+          "answer": 2,
+          "right": "Miau! Croissant veio conhecer a casa antes de você!",
+          "hint": "Olhe bem para a cama no desenho. E ouça de quem é a surpresa!"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "ton appartement",
+          "pt": "“O seu apartamento”. É o ton de ton numéro."
+        },
+        {
+          "line": "l2",
+          "phrase": "il est grand",
+          "pt": "“Ele é grande”. O d é mudo."
+        },
+        {
+          "line": "l3",
+          "phrase": "un salon",
+          "pt": "“Uma sala”. Em francês, é masculino!"
+        },
+        {
+          "line": "l3",
+          "phrase": "une cuisine",
+          "pt": "“Uma cozinha”. O ui é o mesmo de huit."
+        },
+        {
+          "line": "l4",
+          "phrase": "la salle de bains",
+          "pt": "“O banheiro”. Ao pé da letra, “a sala de banhos”."
+        },
+        {
+          "line": "l7",
+          "phrase": "il n'y a pas d'ascenseur",
+          "pt": "“Não tem elevador”. Antes de vogal, de vira d'."
+        },
+        {
+          "line": "l8",
+          "phrase": "la fenêtre est grande",
+          "pt": "“A janela é grande”. Com o e, o d acorda!"
+        },
+        {
+          "line": "l10",
+          "phrase": "C'est très beau",
+          "pt": "“É muito bonito”. Eau soa “ô”."
+        },
+        {
+          "line": "l11",
+          "phrase": "ça te plaît",
+          "pt": "“Você gostou?”. Decore inteirinha, como uma palavra só."
+        }
+      ],
+      "tip": "Sala é masculino em francês: le salon. Já la salle, com dois l, entra em salle de bains!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "A porta abriu, e o apartamento é seu! Responda à Camille em voz alta.",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "camille",
+          "cue": "Bienvenue ! Voici ton appartement !",
+          "cuePt": "Boas-vindas! Este é o seu apartamento!",
+          "task": "Agradeça e diga que ele é grande.",
+          "model": "Merci ! Il est grand !",
+          "alsoOk": [
+            "Merci, Camille ! Il est très grand !",
+            "Merci ! L'appartement est grand !",
+            "Merci ! C'est grand !"
+          ],
+          "mustHave": [
+            "merci",
+            "grand"
+          ],
+          "help": "Merci ! Il est…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "Oui ! Et voici le salon.",
+          "cuePt": "Sim! E esta é a sala.",
+          "task": "Pergunte onde fica a cozinha.",
+          "model": "Où est la cuisine ?",
+          "alsoOk": [
+            "Où est la cuisine, s'il te plaît ?",
+            "Et la cuisine, où est-elle ?",
+            "Et où est la cuisine ?"
+          ],
+          "mustHave": [
+            "où est la cuisine"
+          ],
+          "help": "Où est…"
+        },
+        {
+          "id": "t3",
+          "speaker": "camille",
+          "cue": "La cuisine est à gauche.",
+          "cuePt": "A cozinha é à esquerda.",
+          "task": "Pergunte se tem elevador.",
+          "model": "Il y a un ascenseur ?",
+          "alsoOk": [
+            "Est-ce qu'il y a un ascenseur ?",
+            "Et il y a un ascenseur ?",
+            "Y a-t-il un ascenseur ?"
+          ],
+          "mustHave": [
+            "il y a",
+            "un ascenseur"
+          ],
+          "help": "Il y a…"
+        },
+        {
+          "id": "t4",
+          "speaker": "camille",
+          "cue": "Non, il n'y a pas d'ascenseur… Et voici la chambre !",
+          "cuePt": "Não, não tem elevador… E este é o quarto!",
+          "task": "Disfarce! Diga que a cama é pequena.",
+          "model": "Le lit est petit !",
+          "alsoOk": [
+            "Oh, le lit est petit.",
+            "Le lit est très petit !"
+          ],
+          "mustHave": [
+            "le lit est petit"
+          ],
+          "help": "Le lit…"
+        },
+        {
+          "id": "t5",
+          "speaker": "camille",
+          "cue": "Oui… Mais alors, ça te plaît ?",
+          "cuePt": "É… Mas então, você gostou?",
+          "task": "Diga que sim, e que é muito bonito.",
+          "model": "Oui, c'est très beau !",
+          "alsoOk": [
+            "Oui ! C'est très beau.",
+            "Oui, merci ! C'est très beau !",
+            "Oui, ça me plaît ! C'est très beau !"
+          ],
+          "mustHave": [
+            "oui",
+            "très beau"
+          ],
+          "help": "Oui, c'est…"
+        }
+      ],
+      "done": "Visita feita, tudo em francês! Pode pegar a chave: a casa é sua!"
+    }
+  ]
+}

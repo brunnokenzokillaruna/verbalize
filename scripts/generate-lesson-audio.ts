@@ -28,6 +28,7 @@ const SAY_AS: Record<string, string> = {
   eau: 'ô',
   sept: 'cette',
   vin: 'vingt',
+  chaude: 'chôde',
   // Names of the letters.
   G: 'gé',
   J: 'ji',
