@@ -19,6 +19,7 @@ import {
 import { getCharacterVoice, recordedLinePath } from './lib/characterVoices';
 import { listSpokenLines } from './lib/lessonScripts/spokenLines';
 import { renderLessonStatus, STATUS_FILES } from './scripts/lessons/statusReport';
+import { compareWords } from './components/lesson/scripted/useVoiceTake';
 import { scriptToHook } from './lib/lessonScripts/toHook';
 
 const ids = listSeedLessonIds();
@@ -104,6 +105,14 @@ assert.deepEqual(healthAfterCheck(health, 'corrected'), { status: 'testing', cle
 health = healthAfterCheck(health, 'clean');
 assert.equal(health.status, 'stable');
 assert.equal(healthAfterReport().status, 'testing');
+
+// ── Voice takes ──────────────────────────────────────────────────────────────
+const understood = (target: string, heard: string) =>
+  compareWords(target, heard).every((w) => w.understood);
+const spelled = "Ça s'écrit L, U, C, A, S.";
+assert.ok(understood(spelled, 'Ça s’écrit Lucas.'), 'letters may be transcribed as the name');
+assert.ok(understood(spelled, "Ça s'écrit L-U-C-A-S."));
+assert.ok(!understood(spelled, "Ça s'écrit Luc."));
 
 // ── Tracking list ────────────────────────────────────────────────────────────
 for (const { language, file } of STATUS_FILES)

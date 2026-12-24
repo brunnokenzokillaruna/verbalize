@@ -16,7 +16,7 @@ const plainWords = (s: string) =>
     .normalize('NFD')
     .replace(/\p{M}/gu, '')
     .toLowerCase()
-    .replace(/[’']/g, ' ')
+    .replace(/[’']/g, '')
     .replace(/[^\p{L}\p{N} ]+/gu, ' ')
     .split(/\s+/)
     .filter(Boolean);
