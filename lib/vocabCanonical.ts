@@ -7,6 +7,13 @@ export function canonicalVocabKey(word: string): string {
   return normalizeWord(cleanWordToken(word));
 }
 
+/** The word as shown and saved: no sentence punctuation, but "j'arrive" and "canadien, canadienne" stay whole. */
+export function vocabDisplayWord(word: string): string {
+  return word
+    .replace(/[.!?;:»«"()[\]{}]/g, '')
+    .replace(/^[\s,']+|[\s,']+$/g, '');
+}
+
 export function wordsMatchCanonically(a: string, b: string): boolean {
   return canonicalVocabKey(a) === canonicalVocabKey(b);
 }

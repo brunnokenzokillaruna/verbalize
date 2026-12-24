@@ -27,6 +27,16 @@
       "kind": "expression"
     }
   ],
+  "verbs": [
+    {
+      "infinitive": "vouloir",
+      "pt": "querer"
+    },
+    {
+      "infinitive": "désirer",
+      "pt": "desejar"
+    }
+  ],
   "cast": [
     {
       "id": "camille",

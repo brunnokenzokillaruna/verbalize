@@ -20,6 +20,9 @@ import { getCharacterVoice, recordedLinePath } from './lib/characterVoices';
 import { listSpokenLines } from './lib/lessonScripts/spokenLines';
 import { renderLessonStatus, STATUS_FILES } from './scripts/lessons/statusReport';
 import { compareWords } from './components/lesson/scripted/useVoiceTake';
+import { lessonSavedItems } from './lib/lessonScripts/savedItems';
+import { canonicalVocabKey, vocabDisplayWord } from './lib/vocabCanonical';
+import { isVerbItem } from './lib/vocabWordClass';
 import { scriptToHook } from './lib/lessonScripts/toHook';
 
 const ids = listSeedLessonIds();
@@ -30,6 +33,13 @@ for (const id of ids) {
   assert.ok(script, `${id} is valid`);
   const lesson = getLessonById(id)!;
   assert.equal(lesson.tag, script.tag, `${id} keeps the tag of the curriculum`);
+  if (script.tag === 'VERB') assert.ok(script.verbs?.length, `${id} lists the verbs it teaches`);
+  const saved = lessonSavedItems(script);
+  assert.equal(
+    new Set(saved.map((i) => canonicalVocabKey(i.word))).size,
+    saved.length,
+    `${id} saves each item once`,
+  );
   const raw = JSON.stringify(script);
   assert.ok(!/euro|€/i.test(raw), `${id} has no euros`);
   for (const { speaker, text } of listSpokenLines(script)) {
@@ -51,6 +61,16 @@ const cafe = getSeedLessonScript('fr-a1-v5-043')!;
 const hook = scriptToHook(cafe, 'x');
 assert.equal(hook.dialogue.split('\n').length, cafe.dialogue.length);
 assert.equal(hook.dialogueTranslations!.length, cafe.dialogue.length);
+
+// ── What a finished lesson saves ─────────────────────────────────────────────
+const savedVerbs = (id: string) =>
+  lessonSavedItems(getSeedLessonScript(id)!).filter(isVerbItem).map((i) => i.word);
+assert.deepEqual(savedVerbs('fr-a1-v5-002'), ['arriver']);
+assert.deepEqual(savedVerbs('fr-a1-v5-004'), ['être'], 'a verb also listed as a word is a verb');
+assert.equal(vocabDisplayWord("j'arrive\u00a0!"), "j'arrive");
+assert.equal(vocabDisplayWord('canadien, canadienne'), 'canadien, canadienne');
+assert.equal(vocabDisplayWord("'pain',"), 'pain');
+assert.equal(canonicalVocabKey("j'arrive"), canonicalVocabKey('jarrive'), 'older items are found');
 
 // ── Corrections ──────────────────────────────────────────────────────────────
 const texts = listEditableTexts(cafe);

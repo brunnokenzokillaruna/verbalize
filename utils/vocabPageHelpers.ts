@@ -30,6 +30,11 @@ export function timestampToMillis(ts: unknown): number | undefined {
   return undefined;
 }
 
+/** When the item was last learned: first seen, or taught again by a later lesson. */
+export function lastLearnedMs(item: Pick<UserVocabularyDocument, 'firstSeen' | 'lastLesson'>): number {
+  return Math.max(timestampToMillis(item.firstSeen) ?? 0, timestampToMillis(item.lastLesson) ?? 0);
+}
+
 export function getReviewDate(
   item: UserVocabularyDocument,
   field: 'nextReview' | 'lastReview' = 'nextReview',

@@ -50,6 +50,7 @@ import { getWeekStartISO, computeSpontaneousSessionRate } from '@/lib/production
 import {
   buildVocabDocId,
   canonicalVocabKey,
+  vocabDisplayWord,
   dedupeVocabularyItems,
   mergeVocabularyGroup,
   sortVocabularyByFirstSeen,
@@ -507,6 +508,27 @@ export async function addVocabularyItem(
 // ─── Vocabulary (upsert with SRS) ─────────────────────────────────────────────
 
 /**
+ * What a lesson refreshes on a word the learner already had: when it was last
+ * taught, the page it belongs to, and the apostrophes and commas that older
+ * versions dropped ("jarrive" → "j'arrive").
+ */
+function lessonRepairs(
+  existing: UserVocabularyDocument,
+  displayWord: string,
+  wordClass: VocabWordClass | undefined,
+) {
+  const lostPunctuation =
+    existing.word !== displayWord && existing.word === cleanWordToken(displayWord);
+  return {
+    lastLesson: Timestamp.fromDate(new Date()),
+    ...(lostPunctuation && { word: displayWord }),
+    ...(wordClass === 'verb'
+      ? { wordClass, wordType: 'verb' as const }
+      : wordClass && !existing.wordClass && { wordClass }),
+  };
+}
+
+/**
  * Creates a new vocabulary item if the word doesn't exist yet for this user+language.
  * If it already exists, updates the SRS level and nextReview date.
  * `correct` defaults to true (first encounter = learned).
@@ -519,14 +541,15 @@ export async function upsertVocabularyItem(
   imageUrl?: string,
   wordType?: 'verb' | 'noun',
   entryType?: UserVocabularyDocument['entryType'],
+  wordClass?: VocabWordClass,
 ): Promise<void> {
   if (SEPARATE_PASSIVE_SRS) {
-    await recordPassiveEncounter(uid, word, translation, language, imageUrl, wordType, entryType);
+    await recordPassiveEncounter(uid, word, translation, language, imageUrl, wordType, entryType, wordClass);
     return;
   }
 
   const db = await getDb();
-  const displayWord = cleanWordToken(word);
+  const displayWord = vocabDisplayWord(word);
   const wordKey = canonicalVocabKey(displayWord);
   const docRef = doc(db, 'user_vocabulary', buildVocabDocId(uid, language, displayWord));
 
@@ -554,6 +577,7 @@ export async function upsertVocabularyItem(
         ...(translation && translation !== displayWord && { translation }),
         ...(wordType && !existing.wordType && { wordType }),
         ...(entryType && !existing.entryType && { entryType }),
+        ...lessonRepairs(existing, displayWord, wordClass),
       }));
       return;
     }
@@ -569,9 +593,11 @@ export async function upsertVocabularyItem(
       ...(imageUrl && { imageUrl }),
       ...(wordType && { wordType }),
       ...(entryType && { entryType }),
+      ...(wordClass && { wordClass }),
       srsLevel: newLevel,
       mistakeCount: 0,
       firstSeen: Timestamp.fromDate(now),
+      lastLesson: Timestamp.fromDate(now),
       lastReview: Timestamp.fromDate(now),
       lastReviewDay: formatLocalDay(now),
       nextReview: Timestamp.fromDate(nextReview),
@@ -592,9 +618,10 @@ export async function recordPassiveEncounter(
   imageUrl?: string,
   wordType?: 'verb' | 'noun',
   entryType?: UserVocabularyDocument['entryType'],
+  wordClass?: VocabWordClass,
 ): Promise<void> {
   const db = await getDb();
-  const displayWord = cleanWordToken(word);
+  const displayWord = vocabDisplayWord(word);
   const wordKey = canonicalVocabKey(displayWord);
   const docRef = doc(db, 'user_vocabulary', buildVocabDocId(uid, language, displayWord));
 
@@ -610,12 +637,14 @@ export async function recordPassiveEncounter(
         ...(imageUrl && { imageUrl }),
         ...(wordType && { wordType }),
         ...(entryType && { entryType }),
+        ...(wordClass && { wordClass }),
         knowledgeMode: 'passive',
         encounterCount: 1,
         productionCount: 0,
         srsLevel: 0,
         mistakeCount: 0,
         firstSeen: serverTimestamp(),
+        lastLesson: serverTimestamp(),
         lastReview: serverTimestamp(),
         nextReview: Timestamp.fromDate(new Date()),
       }));
@@ -629,6 +658,7 @@ export async function recordPassiveEncounter(
       ...(imageUrl && { imageUrl }),
       ...(translation && translation !== displayWord && { translation }),
       ...(entryType && !existing.entryType && { entryType }),
+      ...lessonRepairs(existing, displayWord, wordClass),
     }));
   });
 
@@ -1006,7 +1036,7 @@ export async function updateVocabTranslation(
     wordKey: canonicalVocabKey(word),
     uid,
     language,
-    word: cleanWordToken(word),
+    word: vocabDisplayWord(word),
   });
 
   if (snap.exists()) {
@@ -1093,7 +1123,7 @@ export async function updateVocabImage(
     wordKey: canonicalVocabKey(word),
     uid,
     language,
-    word: cleanWordToken(word),
+    word: vocabDisplayWord(word),
   });
 
   if (snap.exists()) {
@@ -1125,7 +1155,7 @@ export async function updateVocabSrsAfterReview(
   extras?: VocabReviewExtras,
 ): Promise<void> {
   const persistReview = async () => {
-    const displayWord = cleanWordToken(word);
+    const displayWord = vocabDisplayWord(word);
     const wordKey = canonicalVocabKey(displayWord);
     const docRef = await resolveVocabularyDocRef(uid, language, displayWord);
     const snap = await getDoc(docRef);
