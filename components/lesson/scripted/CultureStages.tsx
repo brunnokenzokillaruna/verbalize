@@ -5,6 +5,7 @@ import { Loader2, Square, Volume2 } from 'lucide-react';
 import { useAudio } from '@/hooks/useAudio';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import type { StageOf } from '@/lib/lessonScripts/schema';
+import { praise } from '@/lib/tucaFalas';
 import { FreePrompt, SaidLine, type FreeAnswer } from './FreePrompt';
 import { STAGE } from './LessonFrame';
 import { Picture } from './Picture';
@@ -129,9 +130,9 @@ export function StoryStage({ script, stage, onDetail, onNext }: StageProps<Stage
             <strong lang={script.language}>{note.phrase}</strong>: {note.pt}
           </>
         ) : translated ? (
-          'Volte ao francês para ver as explicações.'
+          'Volte ao francês e eu explico as palavras sublinhadas.'
         ) : (
-          'Toque nas palavras sublinhadas para ver a explicação.'
+          'Viu uma palavra sublinhada? Toque nela, que eu explico!'
         )}
       </TucaSays>
       <NextBar
@@ -158,7 +159,7 @@ export function TrueFalseStage({
   const { play } = useSoundEffects();
   const { speak } = useAudio(getSceneVoice(script.language, script.cast[0]?.name));
   const [picked, setPicked] = useState<boolean | null>(null);
-  const { item, isLast, solved, setSolved, next } = useSteps(
+  const { item, index, isLast, solved, setSolved, next } = useSteps(
     stage.items,
     'Frase',
     onDetail,
@@ -213,7 +214,10 @@ export function TrueFalseStage({
       </div>
       {solved && (
         <TucaSays expression={picked === item.isTrue ? 'feliz' : 'quase'}>
-          <strong>{item.isTrue ? 'É verdade.' : 'É falso.'}</strong> {item.explain}
+          <strong>
+            {picked === item.isTrue ? praise(index) : 'Por essa você não esperava!'}{' '}
+            {item.isTrue ? 'É verdade.' : 'É falso.'}
+          </strong> {item.explain}
         </TucaSays>
       )}
       <NextBar
@@ -239,7 +243,7 @@ export function CompareStage({ script, stage, onDetail, onNext }: StageProps<Sta
   ];
   return (
     <div className={STAGE}>
-      <StageTitle optional sub="Compare os dois lados e toque na frase para ouvir em francês.">
+      <StageTitle optional sub="O que muda e o que é igual? Toque na frase para ouvir em francês.">
         {stage.title}
       </StageTitle>
       <h2 className="text-[20px] leading-tight font-bold" style={{ color: ink }}>
@@ -329,7 +333,7 @@ export function OpinionStage({ script, stage, onItem, onNext }: StageProps<Stage
       {picked && !answer && (
         <>
           <TucaSays expression="feliz" tone="info">
-            {stage.task} Estas ideias podem ajudar.
+            {stage.task} Estas ideias ajudam!
           </TucaSays>
           <ul className="grid grid-cols-2 gap-2" aria-label="Ideias para usar">
             {stage.reasons.map((r) => (

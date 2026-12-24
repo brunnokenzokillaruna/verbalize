@@ -9,8 +9,9 @@ type ReviewActionFooterProps = {
   lastCorrect: boolean | null;
   isExerciseReady: boolean;
   isLast: boolean;
-  feedbackCorrect?: string;
-  feedbackWrong?: string;
+  /** What Tuca says about the answer. */
+  feedbackCorrect: string;
+  feedbackWrong: string;
   onSubmit: () => void;
   onContinue: () => void;
 };
@@ -20,8 +21,8 @@ export function ReviewActionFooter({
   lastCorrect,
   isExerciseReady,
   isLast,
-  feedbackCorrect = 'Correto!',
-  feedbackWrong = 'Quase! Veja a resposta acima.',
+  feedbackCorrect,
+  feedbackWrong,
   onSubmit,
   onContinue,
 }: ReviewActionFooterProps) {

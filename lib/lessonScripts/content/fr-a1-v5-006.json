@@ -53,7 +53,7 @@
       "label": "Briefing",
       "cta": "Aceitar a missão",
       "title": "O seu voo acabou de chegar",
-      "subtitle": "No desembarque, uma agente recebe os passageiros. Ela só fala francês, e a próxima pessoa é você.",
+      "subtitle": "Hora da verdade! No desembarque, uma agente recebe os passageiros. Ela só fala francês, e a próxima pessoa é você.",
       "image": "/images/lessons/aeroporto-agente.webp",
       "board": [
         {
@@ -211,7 +211,7 @@
           }
         }
       ],
-      "done": "Você se apresentou do começo ao fim, em francês!"
+      "done": "Você se apresentou do começo ao fim, em francês! Estou de asas abertas aqui."
     },
     {
       "type": "outcome",

@@ -5,6 +5,7 @@ import { Check, Loader2, X } from 'lucide-react';
 import { Tuca } from '@/components/mascot/Tuca';
 import { useReviewSoundFeedback } from '@/hooks/useReviewSoundFeedback';
 import { ReviewDesk } from '@/components/ui/ReviewDesk';
+import { reviewResultLine } from '@/lib/tucaFalas';
 import type { ReviewTheme } from './reviewThemes';
 import type { UserVocabularyDocument } from '@/types';
 import type { ReviewResult } from './reviewTypes';
@@ -56,8 +57,6 @@ export function ReviewResultsScreen({
     playSessionComplete(pct);
   }, [pct, playSessionComplete]);
 
-  const missedCount = results.length - correctCount;
-
   return (
     <ReviewDesk
       ref={containerRef}
@@ -98,11 +97,7 @@ export function ReviewResultsScreen({
             <CountUp value={correctCount} delay={250} /> de {results.length} na memória
           </p>
           <p className="rv-text">
-            {missedCount === 0
-              ? 'Todas elas demoram mais para voltar.'
-              : missedCount === 1
-                ? 'A que faltou volta mais cedo para você treinar.'
-                : `As outras ${missedCount} voltam mais cedo para você treinar.`}
+            {reviewResultLine(correctCount, results.length)}
           </p>
         </div>
       </div>

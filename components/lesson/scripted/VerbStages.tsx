@@ -8,6 +8,7 @@ import { useAudio } from '@/hooks/useAudio';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import { NO_ENDING } from '@/lib/lessonScripts/marks';
 import type { StageOf } from '@/lib/lessonScripts/schema';
+import { praise } from '@/lib/tucaFalas';
 import { FreePrompt, SaidLine, type FreeAnswer } from './FreePrompt';
 import { GapQuestion } from './GapQuestion';
 import { STAGE } from './LessonFrame';
@@ -548,10 +549,10 @@ export function UseStage({ script, stage, onItem, onDetail, onNext }: StageProps
         <TucaSays key={finished.length} expression="feliz">
           {step ? (
             <>
-              Isso! <strong lang={script.language}>{finished.at(-1)}</strong>
+              {praise(finished.length)} <strong lang={script.language}>{finished.at(-1)}</strong>
             </>
           ) : (
-            'A história inteira, frase por frase. Agora conte a sua!'
+            'Você completou a história inteira! Agora quero ouvir a sua.'
           )}
         </TucaSays>
       )}

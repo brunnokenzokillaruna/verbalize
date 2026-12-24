@@ -78,11 +78,11 @@ export class LessonStepBoundary extends Component<LessonStepBoundaryProps, Lesso
       >
         <Tuca expression="quase" motion="errar" size={120} />
         <div>
-          <h2 className="font-display text-xl font-bold text-text-primary">Esta etapa não abriu</h2>
+          <h2 className="font-display text-xl font-bold text-text-primary">Ih, esta etapa não abriu</h2>
           <p className="mx-auto mt-2 max-w-xs text-sm leading-relaxed text-text-muted">
             {retries === 0
-              ? 'Algo deu errado ao mostrar esta parte da lição. Tente de novo: seu progresso continua aqui.'
-              : 'Ainda não deu certo. Você pode recomeçar a lição do início.'}
+              ? 'Tropecei na hora de mostrar esta parte. Tente de novo: seu progresso continua aqui.'
+              : 'Ainda não deu, desculpe! Vamos recomeçar a lição do início?'}
           </p>
         </div>
         <div className="flex w-full max-w-xs flex-col gap-3">

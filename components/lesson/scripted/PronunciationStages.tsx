@@ -6,6 +6,7 @@ import { useAudio } from '@/hooks/useAudio';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import { splitMarks, withoutMarks } from '@/lib/lessonScripts/marks';
 import type { StageOf } from '@/lib/lessonScripts/schema';
+import { praise } from '@/lib/tucaFalas';
 import { useLessonStore } from '@/store/lessonStore';
 import { MicRow } from './MicRow';
 import { MouthDrawing } from './MouthDrawing';
@@ -39,7 +40,12 @@ export function ContrastStage({
   const { speak, isLoading } = useAudio(getSceneVoice(script.language, script.cast[0]?.name));
   const [picked, setPicked] = useState<number | null>(null);
   const [heard, setHeard] = useState(false);
-  const { item, isLast, solved, setSolved, next } = useSteps(stage.items, 'Som', onDetail, onNext);
+  const { item, index, isLast, solved, setSolved, next } = useSteps(
+    stage.items,
+    'Som',
+    onDetail,
+    onNext,
+  );
   const target = item.options[item.answer];
   const right = picked === item.answer;
 
@@ -93,7 +99,7 @@ export function ContrastStage({
       {solved && (
         <TucaSays expression={right ? 'feliz' : 'quase'}>
           <strong>
-            {right ? 'Isso!' : 'Era'} <span lang={script.language}>{target.word}</span>.
+            {right ? praise(index) : 'Quase! Era'} <span lang={script.language}>{target.word}</span>.
           </strong>{' '}
           {right ? 'Toque nas duas palavras para comparar.' : stage.hint}
         </TucaSays>
@@ -381,8 +387,8 @@ function VoiceTake({
           <HeardWords words={take.words} language={script.language} />
           <TucaSays expression={missed.length === 0 ? 'animado' : 'quase'}>
             {missed.length === 0
-              ? 'Entendi todas as palavras! Agora compare as duas vozes e preste atenção no som.'
-              : 'Ouça as duas vozes, compare e grave de novo. Se preferir, pode seguir.'}
+              ? 'Entendi todas as palavras! Agora compare as duas vozes e repare no som.'
+              : 'Está no caminho! Compare as duas vozes e grave de novo. Se preferir, pode seguir.'}
           </TucaSays>
         </>
       )}

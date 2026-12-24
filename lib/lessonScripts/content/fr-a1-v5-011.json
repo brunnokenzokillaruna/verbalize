@@ -53,7 +53,7 @@
       "label": "Diferença",
       "cta": "Ver a boca",
       "title": "Que letra você ouviu?",
-      "subtitle": "A agente precisa do nome do Lucas, letra por letra. Ouça quantas vezes quiser.",
+      "subtitle": "A agente quer o nome do Lucas, letra por letra. Ouça quantas vezes quiser.",
       "items": [
         {
           "id": "o1",
@@ -140,14 +140,14 @@
           "answer": 0
         }
       ],
-      "hint": "G termina em “ê” e J termina em “i”. O U e o Q têm o som de tu. O E faz bico."
+      "hint": "Essas enganam! G termina em “ê” e J termina em “i”. O U e o Q têm o som de tu. O E faz bico."
     },
     {
       "type": "mouth",
       "label": "Boca",
       "cta": "Gravar a minha voz",
       "title": "A letra E faz bico",
-      "subtitle": "Em E e O os lábios fazem bico. Só a língua muda de lugar.",
+      "subtitle": "Prepare o bico de novo! Em E e O os lábios ficam iguais. Só a língua muda de lugar.",
       "sounds": [
         {
           "word": "E",
@@ -225,7 +225,7 @@
           "id": "g2",
           "text": "Ça s'écrit L, {U}, C, A, S.",
           "pt": "Se escreve L, U, C, A, S.",
-          "tip": "A letra marcada tem o som de tu: bico, com a língua na frente."
+          "tip": "Lembra do bico de tu? A letra marcada tem o mesmo som, com a língua na frente."
         },
         {
           "id": "g3",
@@ -244,7 +244,7 @@
       "id": "tl",
       "text": "{Bébé} est {occupé} et a une {idée} !",
       "pt": "O bebê está ocupado e tem uma ideia!",
-      "tip": "Agora diga BB, OQP e ID em francês: as palavras marcadas aparecem."
+      "tip": "Diga BB, OQP e ID em francês: olha as palavras marcadas aí!"
     }
   ]
 }

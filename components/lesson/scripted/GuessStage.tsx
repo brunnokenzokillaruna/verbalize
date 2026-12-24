@@ -51,7 +51,7 @@ export function GuessStage({
 
   return (
     <div className={STAGE}>
-      <StageTitle sub="Use o tom de voz e as palavras que você pescou.">{stage.title}</StageTitle>
+      <StageTitle sub="Não precisa ter certeza! Use o tom de voz e as palavras que você pescou.">{stage.title}</StageTitle>
       <PictureLayout
         picture={
           <Picture src={stage.image}>

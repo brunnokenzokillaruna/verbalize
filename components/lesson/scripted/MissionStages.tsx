@@ -221,7 +221,9 @@ export function MissionStage({
           <Bubble name="Sua vez" side="right" dashed accent={ink}>
             <p className="text-text-primary text-[17px] leading-snug">{turn.prompt.task}</p>
           </Bubble>
-          {index > 0 && <Praise answer={answers[index - 1]} language={script.language} />}
+          {index > 0 && (
+            <Praise answer={answers[index - 1]} language={script.language} turn={index} />
+          )}
           <FreePrompt
             id={turn.id}
             prompt={turn.prompt}
@@ -270,7 +272,7 @@ export function OutcomeStage({
   if (improving) {
     return (
       <div className={STAGE}>
-        <StageTitle sub="Estava certo! Estas versões só soam mais francesas.">
+        <StageTitle sub="Já estava tudo certo! É só um toque para soar ainda mais francês.">
           Dá para soar mais natural
         </StageTitle>
         <ul className="flex flex-col gap-2.5">

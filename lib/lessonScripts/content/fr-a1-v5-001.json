@@ -154,7 +154,7 @@
       "label": "Ouvir",
       "cta": "Já entendi a cena",
       "title": "Feche os olhos e ouça",
-      "subtitle": "É o primeiro dia do Lucas em Paris. O texto só aparece na etapa 3.",
+      "subtitle": "Primeiro dia do Lucas em Paris! Só ouça e sinta o clima. O texto aparece na etapa 3.",
       "image": "/images/lessons/aeroporto-chegada.webp",
       "prompt": "Quais destas palavras apareceram?",
       "options": [
@@ -189,7 +189,7 @@
           ],
           "answer": 1,
           "right": "Isso! Salut é para amigos. Com quem você não conhece, use bonjour.",
-          "hint": "Ouça a segunda cena. Quem é amiga dele?"
+          "hint": "Quase! Ouça a segunda cena: quem é amiga dele?"
         },
         {
           "id": "q2",
@@ -200,8 +200,8 @@
             "Porque ele não gostou do Lucas."
           ],
           "answer": 0,
-          "right": "Isso! À noite, bonjour vira bonsoir.",
-          "hint": "Olhe a cena: como está o céu lá fora?"
+          "right": "Que olho bom! À noite, bonjour vira bonsoir.",
+          "hint": "A resposta está na janela: como está o céu lá fora?"
         },
         {
           "id": "q3",
@@ -212,8 +212,8 @@
             "Obrigada"
           ],
           "answer": 1,
-          "right": "Isso! Eles vão se ver de novo logo.",
-          "hint": "Os dois estão indo embora, mas são amigos."
+          "right": "Na mosca! Eles vão se ver de novo logo.",
+          "hint": "Os dois estão indo embora, mas são amigos. O que você diria?"
         }
       ]
     },
@@ -254,14 +254,14 @@
           "pt": "“Até breve”. Use com quem você vai ver de novo logo."
         }
       ],
-      "tip": "Entrou numa loja, num café ou no elevador? Diga bonjour. Na França, é o começo de qualquer conversa."
+      "tip": "Entrou numa loja, num café ou no elevador? Solte um bonjour! Na França, toda conversa começa por ele."
     },
     {
       "type": "act",
       "label": "Atuar",
       "cta": "Concluir a lição",
       "title": "Agora é com você",
-      "setup": "Quem desembarcou em Paris foi você. Responda em voz alta.",
+      "setup": "Respire fundo: agora quem desembarcou em Paris foi você! Responda em voz alta.",
       "speaker": "agente",
       "turns": [
         {
@@ -344,7 +344,7 @@
           "help": "À…"
         }
       ],
-      "done": "Primeiro dia em Paris e você já sabe chegar e ir embora com educação!"
+      "done": "Olha só! No primeiro dia em Paris, você já sabe chegar e ir embora com educação!"
     }
   ]
 }

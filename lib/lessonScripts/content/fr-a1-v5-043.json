@@ -143,7 +143,7 @@
       "label": "Ouvir",
       "cta": "Já entendi a cena",
       "title": "Feche os olhos e ouça",
-      "subtitle": "O texto só aparece na etapa 3. Preste atenção em quem fala e no que cada um quer.",
+      "subtitle": "Puxe uma cadeira! Repare em quem fala e no que cada um quer. O texto só aparece na etapa 3.",
       "image": "/images/lessons/cafe-pedido.webp",
       "prompt": "Quais destas palavras apareceram?",
       "options": [
@@ -189,8 +189,8 @@
             "16,50 $"
           ],
           "answer": 1,
-          "right": "Quinze dollars cinquante: 15,50 $.",
-          "hint": "Preste atenção: quatorze é 14, quinze é 15 e seize é 16."
+          "right": "Conta certinha! Quinze dollars cinquante: 15,50 $.",
+          "hint": "Números enganam mesmo! Quatorze é 14, quinze é 15 e seize é 16."
         },
         {
           "id": "q3",
@@ -201,7 +201,7 @@
             "Pelo celular"
           ],
           "answer": 1,
-          "right": "Par carte é no cartão.",
+          "right": "Que ouvido! Par carte é no cartão.",
           "hint": "Ouça a última pergunta da Camille."
         }
       ]
@@ -238,14 +238,14 @@
           "pt": "“No cartão”. Em francês é par, e não dans la carte."
         }
       ],
-      "tip": "Comece sempre pelo bonjour. Fazer o pedido sem cumprimentar pode soar grosseiro."
+      "tip": "Comece sempre pelo bonjour! Fazer o pedido sem cumprimentar pode soar grosseiro."
     },
     {
       "type": "act",
       "label": "Atuar",
       "cta": "Concluir a lição",
       "title": "Agora é com você",
-      "setup": "O garçom vem até a sua mesa. Responda em voz alta.",
+      "setup": "Lá vem o garçom! Respire, sorria e responda em voz alta.",
       "speaker": "serveur",
       "turns": [
         {
@@ -325,7 +325,7 @@
           "help": "Merci…"
         }
       ],
-      "done": "Pronto! Você pediu, corrigiu o pedido e pagou, tudo em francês."
+      "done": "Que chique! Você pediu, corrigiu o pedido e pagou, tudo em francês."
     }
   ]
 }

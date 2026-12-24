@@ -11,6 +11,8 @@ import { getSeedLessonScript, listSeedLessonIds } from './lib/lessonScripts';
 import { hasLessonScript } from './lib/lessonScripts/ids';
 import { findScriptProblems } from './lib/lessonScripts/check';
 import { applyCorrections, listEditableTexts } from './lib/lessonScripts/corrections';
+import type { LessonScript } from './lib/lessonScripts/schema';
+import { withBundledTucaLines } from './lib/lessonScripts/tucaLines';
 import {
   healthAfterCheck,
   healthAfterReport,
@@ -115,6 +117,27 @@ assert.equal(
 const broken = structuredClone(cafe);
 (broken.stages[1] as { items: Array<{ answer: number }> }).items[0].answer = 9;
 assert.ok(findScriptProblems(broken).length > 0);
+
+// ── Tuca's lines in lessons that are already stored ─────────────────────────
+type GuessItems = { items: Array<{ hint: string; right: string; question: string }> };
+const guessOf = (s: LessonScript) => s.stages[1] as unknown as GuessItems;
+const bundled = structuredClone(cafe);
+guessOf(bundled).items[0].hint = 'Dica nova.';
+guessOf(bundled).items[1].right = 'Acerto novo.';
+guessOf(bundled).items[2].hint = 'Outra dica nova.';
+guessOf(bundled).items[2].question = 'Pergunta nova?';
+
+const refreshed = guessOf(withBundledTucaLines(cafe, cafe, bundled));
+assert.equal(refreshed.items[0].hint, 'Dica nova.', 'a line nobody corrected is refreshed');
+assert.equal(refreshed.items[2].question, guessOf(cafe).items[2].question, 'exercises stay as stored');
+assert.equal(refreshed.items[2].hint, guessOf(cafe).items[2].hint, 'so does a line about another exercise');
+
+const corrected = structuredClone(cafe);
+guessOf(corrected).items[0].hint = 'Dica corrigida.';
+const kept = guessOf(withBundledTucaLines(corrected, cafe, bundled));
+assert.equal(kept.items[0].hint, 'Dica corrigida.', 'a corrected line stays');
+assert.equal(kept.items[1].right, 'Acerto novo.', 'the others are refreshed');
+assert.equal(guessOf(corrected).items[1].right, guessOf(cafe).items[1].right, 'original untouched');
 
 // ── Lifecycle ────────────────────────────────────────────────────────────────
 let health: ScriptHealth = { status: 'testing', cleanChecks: 0 };

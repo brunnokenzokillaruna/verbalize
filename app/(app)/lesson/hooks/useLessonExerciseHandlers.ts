@@ -251,7 +251,7 @@ export function useLessonExerciseHandlers(
       ) {
         setWrongAttempts((n) => n + 1);
         setExerciseRetryKey((k) => k + 1);
-        setRetryNotice('Quase! Tente de novo — você ainda tem mais uma tentativa.');
+        setRetryNotice('Quase! Respire e tente de novo: você tem mais uma chance.');
         playSound('incorrect', { soft: true });
         return;
       }
@@ -278,7 +278,7 @@ export function useLessonExerciseHandlers(
       ) {
         setWrongAttempts((n) => n + 1);
         setExerciseRetryKey((k) => k + 1);
-        setRetryNotice('Quase! Tente de novo — você ainda tem mais uma tentativa.');
+        setRetryNotice('Quase! Respire e tente de novo: você tem mais uma chance.');
         playSound('incorrect', { soft: true });
         return;
       }

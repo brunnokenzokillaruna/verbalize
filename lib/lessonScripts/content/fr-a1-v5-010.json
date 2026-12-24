@@ -47,7 +47,7 @@
       "label": "Observar",
       "cta": "Achei uma pista",
       "title": "O que mudou em volta do verbo?",
-      "subtitle": "A agente confundiu tudo, e Camille explica. Toque nas frases para ouvir.",
+      "subtitle": "A agente confundiu tudo! Camille explica com paciência. Toque nas frases para ouvir.",
       "sentences": [
         {
           "before": "Je",
@@ -89,7 +89,7 @@
       "label": "Descobrir",
       "cta": "Conferir a regra",
       "title": "Teste a sua teoria",
-      "subtitle": "Ninguém contou a regra ainda. Siga o padrão que você viu.",
+      "subtitle": "Banque o detetive: siga o padrão que você viu!",
       "items": [
         {
           "id": "d1",
@@ -117,7 +117,7 @@
           "answer": "ne suis pas",
           "hint": "São dois pedacinhos, um de cada lado do verbo.",
           "base": "Je suis en retard.",
-          "right": "Isso! Os dois pedaços juntos: ne antes, pas depois."
+          "right": "Boa! Os dois pedaços juntos: ne antes, pas depois."
         },
         {
           "id": "d3",
@@ -131,7 +131,7 @@
           "answer": "n'as pas",
           "hint": "Olhe a frase il a: o que aconteceu com o ne antes do a?",
           "base": "Tu as dix ans.",
-          "right": "Isso! Antes de vogal, ne vira n'."
+          "right": "Que olho! Antes de vogal, ne vira n'."
         },
         {
           "id": "d4",
@@ -145,7 +145,7 @@
           "answer": "ne sommes pas",
           "hint": "Sommes começa com s, como suis. Olhe a primeira frase.",
           "base": "Nous sommes là.",
-          "right": "Isso! Antes de consoante, o ne fica inteiro."
+          "right": "Fechou! Antes de consoante, o ne fica inteiro."
         }
       ]
     },
@@ -154,7 +154,7 @@
       "label": "Regra",
       "cta": "Ver a armadilha",
       "title": "Um abraço no verbo",
-      "subtitle": "Ne vem antes do verbo, pas vem depois. Toque em cada linha para ouvir.",
+      "subtitle": "É um sanduíche: ne antes do verbo, pas depois. Toque em cada linha para ouvir.",
       "rows": [
         {
           "from": "je suis",
@@ -200,7 +200,7 @@
       "label": "Armadilha",
       "cta": "Criar a minha frase",
       "title": "As armadilhas do brasileiro",
-      "subtitle": "Uma das frases segue o português. Fuja dela.",
+      "subtitle": "Cuidado! Uma das frases segue o português. Fuja dela.",
       "items": [
         {
           "id": "a1",
@@ -211,7 +211,7 @@
           ],
           "answer": 1,
           "right": "Escapou! Non é só para responder. Dentro da frase, é ne… pas.",
-          "hint": "Non serve para responder a uma pergunta. E no meio da frase?"
+          "hint": "Quase caiu! Non serve para responder a uma pergunta. E no meio da frase?"
         },
         {
           "id": "a2",
@@ -221,8 +221,8 @@
             "Elle n'est en retard."
           ],
           "answer": 0,
-          "right": "Isso! Em português basta um “não”. Em francês são dois pedaços.",
-          "hint": "Procure os dois pedaços do “não”."
+          "right": "Boa! Em português basta um “não”. Em francês são dois pedaços.",
+          "hint": "Cadê o outro pedaço? O “não” em francês vem em dois."
         },
         {
           "id": "a3",
@@ -232,8 +232,8 @@
             "Je n'ai pas mon passeport."
           ],
           "answer": 1,
-          "right": "Isso! O verbo fica sempre no meio dos dois pedaços.",
-          "hint": "Onde fica o verbo: na ponta ou no meio?"
+          "right": "Perfeito! O verbo fica sempre no meio dos dois pedaços.",
+          "hint": "Pense no sanduíche: o verbo fica na ponta ou no meio?"
         }
       ]
     },
@@ -242,7 +242,7 @@
       "label": "Criar",
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
-      "subtitle": "A agente ainda está confusa. Responda sempre com uma frase inteira.",
+      "subtitle": "A agente ainda está confusa. Tenha paciência com ela e responda sempre com uma frase inteira!",
       "words": [
         "je ne suis pas",
         "je n'ai pas",
@@ -292,7 +292,7 @@
           "help": "Lucas n'…"
         }
       ],
-      "done": "Confusão desfeita! Agora você sabe negar o que é e o que tem."
+      "done": "Confusão desfeita, graças a você! Agora você sabe negar o que é e o que tem."
     }
   ]
 }

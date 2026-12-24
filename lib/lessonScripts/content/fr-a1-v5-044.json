@@ -52,7 +52,7 @@
       "label": "Observar",
       "cta": "Achei uma pista",
       "title": "O que muda antes da comida?",
-      "subtitle": "Toque nas frases para ouvir. Em português, nada aparece antes de “pão”, “geleia” ou “água”.",
+      "subtitle": "Toque nas frases para ouvir. Em português, nada aparece antes de “pão”, “geleia” ou “água”. E aqui?",
       "sentences": [
         {
           "before": "Je mange",
@@ -94,7 +94,7 @@
       "label": "Descobrir",
       "cta": "Conferir a regra",
       "title": "Teste a sua teoria",
-      "subtitle": "Ninguém contou a regra ainda. Siga o padrão que você viu.",
+      "subtitle": "Ninguém contou a regra ainda. Confie no seu olho e siga o padrão que você viu!",
       "items": [
         {
           "id": "d1",
@@ -122,7 +122,7 @@
           ],
           "answer": "de la",
           "hint": "A palavra é la salade. Olhe o que aconteceu com la confiture.",
-          "right": "Isso! La salade vira de la salade."
+          "right": "Boa! La salade vira de la salade."
         },
         {
           "id": "d3",
@@ -136,7 +136,7 @@
           ],
           "answer": "des",
           "hint": "São vários: les œufs. Olhe o que aconteceu com les céréales.",
-          "right": "Isso! Les œufs vira des œufs."
+          "right": "Que beleza! Les œufs vira des œufs."
         },
         {
           "id": "d4",
@@ -150,7 +150,7 @@
           ],
           "answer": "de l'",
           "hint": "Ananas começa com vogal: l'ananas. Olhe o que aconteceu com l'eau.",
-          "right": "Você descobriu a regra inteira! L'ananas vira de l'ananas."
+          "right": "Caso resolvido! Você descobriu a regra inteira: l'ananas vira de l'ananas."
         }
       ]
     },
@@ -191,14 +191,14 @@
         }
       ],
       "note": "De l' aparece antes de vogal ou de h mudo, no masculino e no feminino.",
-      "tip": "Du pain é pão, um pouco de pão. Un pain é um pão inteiro."
+      "tip": "Du pain é pão, um pouco de pão. Un pain é um pão inteiro, para quem está com fome!"
     },
     {
       "type": "trap",
       "label": "Armadilha",
       "cta": "Criar a minha frase",
       "title": "As armadilhas do brasileiro",
-      "subtitle": "Uma das frases é a tradução ao pé da letra. Fuja dela.",
+      "subtitle": "Cuidado! Uma das frases é a tradução ao pé da letra. Fuja dela.",
       "items": [
         {
           "id": "a1",
@@ -209,7 +209,7 @@
           ],
           "answer": 1,
           "right": "Escapou! Em francês, a comida quase nunca vem sozinha.",
-          "hint": "Em português dizemos só “como pão”. Em francês falta uma palavrinha antes."
+          "hint": "A gente diz só “como pão”, e pronto. Em francês falta uma palavrinha antes."
         },
         {
           "id": "a2",
@@ -219,8 +219,8 @@
             "du pain avec de le beurre"
           ],
           "answer": 0,
-          "right": "Isso! De + le não existe em francês: vira sempre du.",
-          "hint": "Lembre da regra: le beurre vira…"
+          "right": "Boa! De + le não existe em francês: vira sempre du.",
+          "hint": "Lembre da regra que você descobriu: le beurre vira…"
         },
         {
           "id": "a3",
@@ -230,8 +230,8 @@
             "J'adore la confiture."
           ],
           "answer": 1,
-          "right": "Isso! Com aimer e adorer você fala do gosto em geral, e usa le, la, l' ou les.",
-          "hint": "Aqui não é um pouco de geleia. É geleia em geral, sempre."
+          "right": "Que fino! Com aimer e adorer você fala do gosto em geral, e usa le, la, l' ou les.",
+          "hint": "Aqui não é um pouco de geleia. É geleia em geral, sempre!"
         }
       ]
     },
@@ -240,7 +240,7 @@
       "label": "Criar",
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
-      "subtitle": "Troque le, la, l' e les pela forma certa.",
+      "subtitle": "Agora a mesa é sua! Troque le, la, l' e les pela forma certa.",
       "words": [
         "le pain",
         "le beurre",
@@ -279,7 +279,7 @@
           "help": "Je voudrais…"
         }
       ],
-      "done": "Perfeito! Você já sabe dizer o que come e o que bebe sem contar pedaço por pedaço."
+      "done": "Que delícia! Você já sabe dizer o que come e o que bebe sem contar pedaço por pedaço."
     }
   ]
 }

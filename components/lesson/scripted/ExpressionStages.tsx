@@ -6,6 +6,7 @@ import { Volume2 } from 'lucide-react';
 import { useAudio } from '@/hooks/useAudio';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import type { StageOf } from '@/lib/lessonScripts/schema';
+import { praise } from '@/lib/tucaFalas';
 import { ChoiceQuestion } from './ChoiceQuestion';
 import { FreePrompt, type FreeAnswer } from './FreePrompt';
 import { STAGE } from './LessonFrame';
@@ -158,7 +159,7 @@ export function RegisterStage({
   const { speak, isLoading } = useAudio(getSceneVoice(script.language, 'Camille'));
   const [picked, setPicked] = useState<boolean | null>(null);
   const [scaling, setScaling] = useState(false);
-  const { item, isLast, solved, setSolved, next } = useSteps(
+  const { item, index, isLast, solved, setSolved, next } = useSteps(
     stage.items,
     'Situação',
     onDetail,
@@ -211,7 +212,7 @@ export function RegisterStage({
           </ul>
         </section>
         <TucaSays expression="feliz" tone="info">
-          Na dúvida, escolha sempre a forma mais educada.
+          Na dúvida, vá pela forma mais educada. Gentileza nunca atrapalha!
         </TucaSays>
         <NextBar label={stage.cta} onClick={onNext} />
       </div>
@@ -259,7 +260,7 @@ export function RegisterStage({
       </div>
       {solved && (
         <TucaSays expression={right ? 'feliz' : 'quase'}>
-          <strong>{right ? 'Isso!' : item.fits ? 'Pode usar, sim.' : 'Melhor não.'}</strong>{' '}
+          <strong>{right ? praise(index) : item.fits ? 'Pode usar, sim.' : 'Melhor não.'}</strong>{' '}
           {item.explain}
         </TucaSays>
       )}
@@ -371,7 +372,7 @@ export function ChatStage({
           <TucaSays expression="animado">
             {polished && (
               <span className="mb-1 block">
-                Fica ainda melhor assim: <strong lang={script.language}>{polished}</strong>
+                Boa! Fica ainda melhor assim: <strong lang={script.language}>{polished}</strong>
               </span>
             )}
             {stage.done}

@@ -360,7 +360,7 @@
         "pt": "dezessete",
         "sentence": "Où est le casier dix-sept ?",
         "sentencePt": "Onde fica o armário dezessete?",
-        "note": "É uma soma: dix + sept. Do 17 ao 19 é assim.",
+        "note": "Daqui em diante é só somar: dix + sept. Do 17 ao 19 é assim.",
         "image": "/images/lessons/casier-17.webp",
         "x": 50.0,
         "y": 84,
@@ -396,7 +396,7 @@
         "pt": "vinte",
         "sentence": "Julie a vingt ans.",
         "sentencePt": "Julie tem vinte anos.",
-        "note": "Rima com o fim de brésilien. Sozinho, g e t são mudos.",
+        "note": "Chegou ao 20! Rima com o fim de brésilien. Sozinho, g e t são mudos.",
         "image": "/images/lessons/casier-20.webp",
         "x": 87.8,
         "y": 84,
@@ -503,7 +503,7 @@
             "quinze"
           ],
           "answer": "cinq",
-          "hint": "Conte nos dedos: o que vem depois de quatre?"
+          "hint": "Conte nos dedos, eu espero: o que vem depois de quatre?"
         },
         {
           "kind": "complete",
@@ -558,7 +558,7 @@
           "help": "Bonjour ! Le casier…"
         }
       ],
-      "done": "Você já conta de 0 a 20! E a mochila? Continua na próxima lição."
+      "done": "De 0 a 20, sem tropeçar! E a mochila? Calma, ela continua na próxima lição."
     }
   ]
 }

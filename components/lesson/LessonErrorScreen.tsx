@@ -15,10 +15,10 @@ export function LessonErrorScreen({ onRetry, onExit }: LessonErrorScreenProps) {
       <Tuca expression="quase" motion="errar" size={150} className="animate-scale-in" />
       <div className="animate-slide-up delay-75">
         <h2 className="font-display text-2xl font-bold" style={{ color: 'var(--color-text-primary)' }}>
-          A lição não carregou
+          Ih, a lição não carregou
         </h2>
         <p className="mt-2 text-[16px] leading-relaxed max-w-xs mx-auto" style={{ color: 'var(--color-text-secondary)' }}>
-          Confira sua internet e tente de novo.
+          Pode ser a internet. Dê uma olhada nela e a gente tenta de novo!
         </p>
       </div>
       <div className="flex flex-col items-center gap-3 w-full max-w-xs animate-slide-up delay-150">

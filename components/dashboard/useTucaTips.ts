@@ -1,9 +1,8 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import type { TucaExpression, TucaMotion } from '@/components/mascot/Tuca';
-
-export type TucaLine = { text: string; expression: TucaExpression };
+import type { TucaMotion } from '@/components/mascot/Tuca';
+import type { TucaLine } from '@/lib/tucaFalas';
 
 /**
  * Tuca's lines on a page where people work: he only says the next one when touched.

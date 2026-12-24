@@ -147,7 +147,7 @@
       "label": "Ouvir",
       "cta": "Já entendi a cena",
       "title": "Feche os olhos e ouça",
-      "subtitle": "Ainda é a manhã da chegada. Antes de sair do aeroporto, Lucas passa pela imigração.",
+      "subtitle": "Ainda é a manhã da chegada. Falta a imigração, e o Lucas está meio enrolado. Ouça!",
       "image": "/images/lessons/imigracao.webp",
       "prompt": "Quais destas palavras apareceram?",
       "options": [
@@ -193,8 +193,8 @@
             "A mochila"
           ],
           "answer": 2,
-          "right": "Isso! Sac serve para bolsa e para mochila.",
-          "hint": "Olhe a cena: o que está faltando no ombro dele?"
+          "right": "Coitado do Lucas! Sac serve para bolsa e para mochila.",
+          "hint": "Olhe bem a cena: o que está faltando no ombro dele?"
         },
         {
           "id": "q3",
@@ -205,8 +205,8 @@
             "francesa"
           ],
           "answer": 0,
-          "right": "Isso! Para uma mulher, brésilien vira brésilienne.",
-          "hint": "É uma palavra que você usou para se apresentar no desembarque."
+          "right": "Boa memória! Para uma mulher, brésilien vira brésilienne.",
+          "hint": "Você já cruzou com essa palavra: foi quando se apresentou no desembarque."
         }
       ]
     },
@@ -254,7 +254,7 @@
       "label": "Atuar",
       "cta": "Concluir a lição",
       "title": "Agora é com você",
-      "setup": "Quem está na fila da imigração agora é você. Responda em voz alta.",
+      "setup": "Chegou a sua vez na fila da imigração. Cabeça erguida e responda em voz alta!",
       "speaker": "agente",
       "turns": [
         {

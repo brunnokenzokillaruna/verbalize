@@ -3,6 +3,7 @@ import { getAdminDb } from '@/lib/firebaseAdmin';
 import { getSeedLessonScript } from './index';
 import { parseLessonScript } from './check';
 import { CHECK_LOCK_MS, healthAfterCheck, healthAfterReport } from './lifecycle';
+import { withBundledTucaLines } from './tucaLines';
 import { mergeSignals, verifyLessonScript, type ScriptEvidence } from './verify';
 import type {
   LessonScript,
@@ -20,6 +21,8 @@ import type {
  */
 interface ScriptDocument {
   script: LessonScript;
+  /** The bundled lesson that `script` came from. Not there before the first correction made since this field exists. */
+  seed?: LessonScript;
   version: number;
   status: LessonScriptStatus;
   cleanChecks: number;
@@ -37,6 +40,20 @@ const emptyEvidence = (): ScriptEvidence => ({ items: {}, refusedAnswers: [], re
 
 function refOf(lessonId: string): DocumentReference | null {
   return getAdminDb()?.collection(COLLECTION).doc(lessonId) ?? null;
+}
+
+/** The stored lesson, with the lines Tuca says in the bundled one now. */
+async function refreshTucaLines(
+  ref: DocumentReference,
+  data: ScriptDocument,
+  bundled: LessonScript,
+): Promise<LessonScript> {
+  const base =
+    data.seed ??
+    (data.version === 1
+      ? data.script
+      : ((await ref.collection('versions').doc('1').get()).data()?.script as LessonScript | undefined));
+  return base ? withBundledTucaLines(data.script, base, bundled) : data.script;
 }
 
 export async function loadLessonScript(lessonId: string): Promise<LoadedLessonScript | null> {
@@ -57,7 +74,7 @@ export async function loadLessonScript(lessonId: string): Promise<LoadedLessonSc
 
   try {
     const data = (await ref.get()).data() as ScriptDocument | undefined;
-    const script = data ? parseLessonScript(data.script) : null;
+    const script = data ? parseLessonScript(await refreshTucaLines(ref, data, seed)) : null;
     const value: LoadedLessonScript =
       data && script
         ? // Copies stored before `verbs` existed do not have it; the bundled lesson does.
@@ -132,7 +149,8 @@ export async function saveLessonEvidence(
 /** Checks a lesson that is still being tested. Safe to call often: one check runs at a time. */
 export async function checkLessonIfNeeded(lessonId: string): Promise<void> {
   const ref = refOf(lessonId);
-  if (!ref) return;
+  const seed = getSeedLessonScript(lessonId);
+  if (!ref || !seed) return;
 
   const started = Date.now();
   const current = await ref.firestore.runTransaction(async (tx) => {
@@ -145,7 +163,8 @@ export async function checkLessonIfNeeded(lessonId: string): Promise<void> {
   if (!current) return;
 
   try {
-    const result = await verifyLessonScript(current.script, current.evidence);
+    const script = await refreshTucaLines(ref, current, seed);
+    const result = await verifyLessonScript(script, current.evidence);
     await ref.firestore.runTransaction(async (tx) => {
       const data = (await tx.get(ref)).data() as ScriptDocument;
       if (data.checkingSince !== started || data.version !== current.version) return;
@@ -163,6 +182,7 @@ export async function checkLessonIfNeeded(lessonId: string): Promise<void> {
         ...base,
         ...healthAfterCheck(data, 'corrected'),
         script: result.script,
+        seed,
         version,
         evidence: { ...emptyEvidence(), reports: newReport ? data.evidence.reports.slice(-1) : [] },
       });

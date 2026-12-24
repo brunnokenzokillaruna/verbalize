@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Check } from 'lucide-react';
 import { useAudio } from '@/hooks/useAudio';
 import type { StageOf } from '@/lib/lessonScripts/schema';
+import { HELPED_LINE, keepTalking, praise } from '@/lib/tucaFalas';
 import { Bubble } from './Bubble';
 import { SpokenAnswer, type AcceptedAnswer } from './SpokenAnswer';
 import { STAGE } from './LessonFrame';
@@ -14,15 +15,31 @@ import { NextBar, SoundButton, StageTitle, TucaSays } from './ui';
 import { getSceneVoice } from './voices';
 
 /** What Tuca says about the line before, while the conversation goes on. */
-export function Praise({ answer, language }: { answer: AcceptedAnswer; language: string }) {
+export function Praise({
+  answer,
+  language,
+  turn,
+}: {
+  answer: AcceptedAnswer;
+  language: string;
+  /** How many lines were already said: the words change from one to the next. */
+  turn: number;
+}) {
+  if (answer.helped) {
+    return (
+      <TucaSays expression="piscadinha" tone="info">
+        {HELPED_LINE}
+      </TucaSays>
+    );
+  }
   return (
     <TucaSays expression="feliz">
       {answer.polished ? (
         <>
-          Boa! Fica ainda melhor assim: <strong lang={language}>{answer.polished}</strong>
+          {praise(turn)} Fica ainda melhor assim: <strong lang={language}>{answer.polished}</strong>
         </>
       ) : (
-        'Boa! Agora responda à próxima fala.'
+        keepTalking(turn)
       )}
     </TucaSays>
   );
@@ -72,7 +89,7 @@ export function ActStage({ script, stage, onItem, onDetail, onNext }: StageProps
 
   function giveUp() {
     miss(turn.id);
-    accept({ said: turn.model });
+    accept({ said: turn.model, helped: true });
   }
 
   return (
@@ -106,7 +123,9 @@ export function ActStage({ script, stage, onItem, onDetail, onNext }: StageProps
           <Bubble name="Sua vez" side="right" dashed accent={ink}>
             <p className="text-text-primary text-[17px] leading-snug">{turn.task}</p>
           </Bubble>
-          {answers.length > 0 && <Praise answer={answers[index - 1]} language={script.language} />}
+          {answers.length > 0 && (
+            <Praise answer={answers[index - 1]} language={script.language} turn={index} />
+          )}
           <SpokenAnswer
             language={script.language}
             task={turn.task}

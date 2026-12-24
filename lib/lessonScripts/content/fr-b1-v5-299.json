@@ -127,7 +127,7 @@
       "label": "V ou F",
       "cta": "Comparar com o Brasil",
       "title": "Verdadeiro ou falso?",
-      "subtitle": "Pense na história da Camille.",
+      "subtitle": "Lembra da história da Camille? Ela vai ajudar.",
       "items": [
         {
           "id": "v1",
@@ -204,7 +204,7 @@
       "cta": "Concluir a lição",
       "title": "E você, o que acha?",
       "id": "op",
-      "subtitle": "Um grande exame no fim da escola é uma boa ideia? Não tem resposta certa.",
+      "subtitle": "Um grande exame no fim da escola é uma boa ideia? Não tem resposta certa: quero ouvir a sua!",
       "choices": [
         {
           "label": "Je suis pour.",
@@ -242,7 +242,7 @@
         "uma opinião, a favor ou contra",
         "um motivo, com parce que, car ou outra ligação"
       ],
-      "done": "Boa! Você explicou a sua opinião em francês, como numa conversa de verdade."
+      "done": "Que papo bom! Você defendeu a sua opinião em francês, como numa conversa de verdade."
     }
   ]
 }

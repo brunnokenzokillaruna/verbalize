@@ -45,8 +45,8 @@ export function MusicLesson({ song, onExit, onFinish }: MusicLessonProps) {
       doneTitle="Selo de música no passaporte"
       doneText={
         <>
-          Você ouviu, entendeu e cantou <span lang={song.language}>“{song.title}”</span>. Volte
-          quando quiser para ouvir de novo.
+          Que show! Você ouviu, entendeu e cantou <span lang={song.language}>“{song.title}”</span>. Quer
+          bis? É só voltar.
         </>
       }
       onStageChange={player.reset}

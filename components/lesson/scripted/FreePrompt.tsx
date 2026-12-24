@@ -5,7 +5,6 @@ import type { SupportedLanguage } from '@/types';
 import { SpokenAnswer, type AcceptedAnswer } from './SpokenAnswer';
 
 export interface FreeAnswer extends AcceptedAnswer {
-  /** The learner looked at the answer instead of finding it. */
   helped: boolean;
 }
 

@@ -214,13 +214,13 @@ export function LessonTutorChat({ open, onClose, language, lessonKey, getContext
             <div className="flex flex-col gap-4">
               <Tuca expression="piscadinha" motion="acenar" size={96} className="mx-auto" />
               <div className="rounded-2xl rounded-tl-md bg-surface px-4 py-3 text-[15px] leading-relaxed text-text-secondary shadow-sm">
-                Oi! Ficou com alguma dúvida? Pode perguntar do seu jeito, por exemplo:{' '}
+                Oi! Travou em alguma coisa? Pergunte do seu jeito, sem vergonha nenhuma. Por exemplo:{' '}
                 <span className="font-semibold text-text-primary">
                   {language === 'fr'
                     ? '“qual a diferença entre j’aurais e j’avais?”'
                     : '“qual a diferença entre would e will?”'}
                 </span>
-                . Eu explico de um jeito simples até ficar claro.
+                . Explico quantas vezes precisar, até fazer sentido para você.
               </div>
               <div className="flex flex-wrap gap-2">
                 {STARTERS.map((s) => (
@@ -254,14 +254,14 @@ export function LessonTutorChat({ open, onClose, language, lessonKey, getContext
                 <li className="flex justify-start">
                   <div className="flex items-center gap-2 rounded-2xl rounded-tl-md bg-surface py-1.5 pl-1.5 pr-4 text-[14px] text-text-muted shadow-sm">
                     <Tuca variant="cabeca" size={36} expression="pensativo" motion="pensar" />
-                    Pensando…
+                    Deixa eu pensar…
                   </div>
                 </li>
               )}
               {failed && !isSending && (
                 <li className="flex flex-col items-start gap-2">
                   <p className="rounded-xl bg-error-bg px-3.5 py-2.5 text-[14px] font-semibold text-error">
-                    Não consegui responder agora.
+                    Ih, me enrolei e não consegui responder agora.
                   </p>
                   <button
                     type="button"

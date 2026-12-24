@@ -31,7 +31,7 @@ export function ListenStage({ song, player, onNext }: MusicStageProps) {
     <div className={STAGE}>
       <StageTitle
         sub={
-          heard ? undefined : 'Não precisa entender tudo. Preste atenção em quem canta e no lugar.'
+          heard ? undefined : 'Feche os olhos e curta! Só repare em quem canta e em que lugar.'
         }
       >
         {heard ? question.text : 'Primeiro, só ouça'}
@@ -62,7 +62,7 @@ export function ListenStage({ song, player, onNext }: MusicStageProps) {
           </div>
           {picked && (
             <TucaSays expression={right ? 'animado' : 'quase'}>
-              {right ? 'Isso! ' : 'Quase. '}
+              {right ? 'Que ouvido! ' : 'Quase! '}
               {question.why}
             </TucaSays>
           )}

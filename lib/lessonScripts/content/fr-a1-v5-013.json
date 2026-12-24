@@ -152,7 +152,7 @@
       "label": "Ouvir",
       "cta": "Já entendi a cena",
       "title": "Feche os olhos e ouça",
-      "subtitle": "A mochila apareceu! Agora Lucas e Camille querem ir para Paris.",
+      "subtitle": "Ufa, a mochila apareceu! Agora Lucas e Camille querem ir para Paris.",
       "image": "/images/lessons/avoir-ideia.webp",
       "prompt": "Quais destas palavras apareceram?",
       "options": [
@@ -198,7 +198,7 @@
             "O nome da agente"
           ],
           "answer": 0,
-          "right": "Isso! La gare é a estação de trem. Ela é de Paris, mas também se perde!",
+          "right": "Boa! La gare é a estação de trem. Camille é de Paris, mas também se perde!",
           "hint": "Ouça o que vem logo depois de où est."
         },
         {
@@ -210,7 +210,7 @@
             "Em frente e depois à direita"
           ],
           "answer": 2,
-          "right": "Isso! Tout droit é em frente. À droite é à direita.",
+          "right": "Que ouvido! Tout droit é em frente. À droite é à direita.",
           "hint": "A agente diz o caminho duas vezes. Que palavra parece “direita”?"
         }
       ]
@@ -262,14 +262,14 @@
           "pt": "“Boa viagem”."
         }
       ],
-      "tip": "Em tout droit, o t do fim é mudo. Em à droite, ele soa. É isso que separa os dois caminhos!"
+      "tip": "Em tout droit, o t do fim é mudo. Em à droite, ele soa. Um sonzinho só, e você muda de caminho!"
     },
     {
       "type": "act",
       "label": "Atuar",
       "cta": "Concluir a lição",
       "title": "Agora é com você",
-      "setup": "Quem quer ir para Paris agora é você. Pergunte em voz alta.",
+      "setup": "Quem quer ir para Paris agora é você. Não entendeu? Pode pedir para repetir!",
       "speaker": "agente",
       "turns": [
         {
@@ -355,7 +355,7 @@
           "help": "Comment aller à la…"
         }
       ],
-      "done": "Agora você pergunta o caminho, entende a resposta e pede para repetir!"
+      "done": "Você pergunta o caminho, entende a resposta e pede para repetir. Paris que se prepare!"
     }
   ]
 }

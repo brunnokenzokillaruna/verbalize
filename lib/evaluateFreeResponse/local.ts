@@ -33,7 +33,7 @@ export function evaluateFreeResponseLocal(
   if (!transcript || transcript.length < 2) {
     return {
       isCorrect: false,
-      feedback: 'Não ouvimos sua fala. Tente falar mais perto do microfone.',
+      feedback: 'Não consegui te ouvir. Chegue mais perto do microfone e tente de novo.',
       evaluator: 'local',
     };
   }
@@ -45,7 +45,7 @@ export function evaluateFreeResponseLocal(
         isCorrect: true,
         feedback:
           score >= 0.75
-            ? 'Perfeito! Comunicou a ideia muito bem.'
+            ? 'Perfeito! Deu para entender tudo.'
             : 'Boa! A ideia ficou clara.',
         evaluator: 'local',
       };
@@ -53,7 +53,7 @@ export function evaluateFreeResponseLocal(
     if (score >= 0.4) {
       return {
         isCorrect: true,
-        feedback: 'Quase lá — a ideia passou, mas dá para polir a frase.',
+        feedback: 'A ideia passou! Agora é só dar um polimento na frase.',
         // Do NOT use expectedLine here — it is a canned example, not a polish
         // of the learner's words (e.g. hill vs museum).
         evaluator: 'local',
@@ -78,7 +78,7 @@ export function evaluateFreeResponseLocal(
   if (keywordRatio >= 0.35 || themeRatio >= 0.5) {
     return {
       isCorrect: true,
-      feedback: 'Boa! Você se comunicou de forma clara.',
+      feedback: 'Boa! Você se fez entender direitinho.',
       evaluator: 'local',
     };
   }
@@ -86,7 +86,7 @@ export function evaluateFreeResponseLocal(
   if (wordCount >= 3 && keywordRatio >= 0.2) {
     return {
       isCorrect: true,
-      feedback: 'A ideia passou — com um pouco mais de detalhe ficaria ainda melhor.',
+      feedback: 'A ideia passou! Com mais um detalhe fica ainda melhor.',
       evaluator: 'local',
     };
   }
@@ -94,7 +94,7 @@ export function evaluateFreeResponseLocal(
   if (params.openEnded && wordCount >= 4) {
     return {
       isCorrect: true,
-      feedback: 'Boa reação — a mensagem ficou clara nesta situação.',
+      feedback: 'Boa reação! Foi natural e deu para entender.',
       evaluator: 'local',
     };
   }
@@ -102,7 +102,7 @@ export function evaluateFreeResponseLocal(
   return {
     isCorrect: false,
     feedback:
-      'A resposta não parece comunicar a intenção. Ouça de novo e tente outra formulação.',
+      'Ainda não peguei a ideia. Ouça de novo com calma e tente dizer de outro jeito.',
     correctedSentence: params.expectedLine,
     evaluator: 'local',
   };

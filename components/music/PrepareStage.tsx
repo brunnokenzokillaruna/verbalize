@@ -8,7 +8,7 @@ import type { MusicStageProps } from './types';
 export function PrepareStage({ song, onNext }: MusicStageProps) {
   return (
     <div className={STAGE}>
-      <StageTitle sub="Toque em cada uma para ouvir.">Palavras que vão aparecer</StageTitle>
+      <StageTitle sub="Toque em cada uma para ouvir. Daqui a pouco você acha todas na música!">Palavras que vão aparecer</StageTitle>
       <WordGrid words={song.keywords} language={song.language} />
       <NextBar label="Ouvir a música" onClick={onNext} />
     </div>

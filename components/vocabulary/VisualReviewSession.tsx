@@ -9,6 +9,7 @@ import { ReviewResultsScreen } from './ReviewResultsScreen';
 import { ReviewActionFooter } from './ReviewActionFooter';
 import { buildImageMatchFromReviewWords, MIN_VISUAL_REVIEW_ITEMS } from '@/utils/imageMatchBuilder';
 import { REVIEW_THEMES } from './reviewThemes';
+import { praise } from '@/lib/tucaFalas';
 import type { UserVocabularyDocument, SupportedLanguage } from '@/types';
 import type { ReviewResult } from './reviewTypes';
 
@@ -121,8 +122,8 @@ export function VisualReviewSession({
       lastCorrect={lastCorrect}
       isExerciseReady={isExerciseReady}
       isLast={currentIdx + 1 >= total}
-      feedbackCorrect="Isso mesmo! Palavra e imagem juntas."
-      feedbackWrong="Quase! Olhe bem a imagem certa antes de seguir."
+      feedbackCorrect={`${praise(currentIdx)} Palavra e imagem, juntinhas na memória.`}
+      feedbackWrong="Quase! Olhe bem a imagem certa, sem pressa, e siga."
       onSubmit={() => setSubmitTrigger((t) => t + 1)}
       onContinue={onContinue}
     />

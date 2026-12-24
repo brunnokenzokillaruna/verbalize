@@ -53,7 +53,7 @@
       "label": "Em ação",
       "cta": "Montar as formas",
       "title": "Um verbo, quatro cenas",
-      "subtitle": "Prendre é pegar, tomar e tirar. Toque em cada cena para ouvir.",
+      "subtitle": "Prendre é pegar, tomar e tirar: um verbo, mil utilidades! Toque em cada cena para ouvir.",
       "scenes": [
         {
           "image": "/images/lessons/prendre-metro.webp",
@@ -76,14 +76,14 @@
           "pt": "Eu tomo banho."
         }
       ],
-      "tip": "Com comida e bebida, prendre é “tomar” ou “comer”. É muito usado para fazer pedidos."
+      "tip": "Com comida e bebida, prendre é “tomar” ou “comer”. No café, é ele que faz o pedido!"
     },
     {
       "type": "build",
       "label": "Montar",
       "cta": "Ir para o sprint",
       "title": "Monte as seis formas",
-      "subtitle": "A primeira parte muda no plural. Fique de olho.",
+      "subtitle": "Fique de olho: a primeira parte muda no plural.",
       "rows": [
         {
           "id": "b1",
@@ -96,7 +96,7 @@
             "–"
           ],
           "audio": "je prends",
-          "hint": "Je e tu terminam igual neste verbo."
+          "hint": "Je e tu são gêmeos neste verbo: terminam igual."
         },
         {
           "id": "b2",
@@ -261,7 +261,7 @@
       "label": "Usar",
       "cta": "Concluir a lição",
       "title": "O sábado do Lucas",
-      "subtitle": "Lucas conta a manhã dele. Complete com a forma certa.",
+      "subtitle": "Lucas conta a manhã dele. Dê uma força com a forma certa!",
       "steps": [
         {
           "id": "u1",
@@ -333,7 +333,7 @@
         ],
         "help": "Le matin, je prends…"
       },
-      "done": "Treino completo! Prendre já serve para o café, o banho, o metrô e as fotos."
+      "done": "Você aguentou o ritmo! Prendre já serve para o café, o banho, o metrô e as fotos."
     }
   ]
 }

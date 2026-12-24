@@ -63,7 +63,7 @@
         "pt": "a panela",
         "sentence": "Il y a de l'eau dans la casserole.",
         "sentencePt": "Tem água na panela.",
-        "note": "É a panela de cabo longo, do dia a dia.",
+        "note": "É a panela de cabo longo, a companheira do dia a dia.",
         "image": "/images/lessons/obj-casserole.webp",
         "x": 34.5,
         "y": 81.8,
@@ -75,7 +75,7 @@
         "pt": "a frigideira",
         "sentence": "La poêle est sur la table.",
         "sentencePt": "A frigideira está na mesa.",
-        "note": "Soa parecido com “puál”. O ê tem som de “a”.",
+        "note": "Soa parecido com “puál”. Quem diria, com um ê desses!",
         "image": "/images/lessons/obj-poele.webp",
         "x": 60.5,
         "y": 81.8,
@@ -257,7 +257,7 @@
             "sous"
           ],
           "answer": "dans",
-          "hint": "Olhe a cena: sur é em cima, dans é dentro e sous é embaixo."
+          "hint": "Olhe a cena com calma: sur é em cima, dans é dentro e sous é embaixo."
         },
         {
           "kind": "order",
@@ -270,7 +270,7 @@
           ],
           "pt": "Tem água na panela.",
           "answer": "Il y a de l'eau dans la casserole.",
-          "hint": "Quase. Comece com “Il y a”, que quer dizer “tem”."
+          "hint": "Quase! Comece com “Il y a”, que quer dizer “tem”."
         },
         {
           "kind": "speak",
@@ -288,7 +288,7 @@
           "help": "Il y a…"
         }
       ],
-      "done": "Você descreveu uma cozinha inteira em francês!"
+      "done": "Você descreveu uma cozinha inteira em francês! Já dá até vontade de cozinhar."
     }
   ]
 }

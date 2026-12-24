@@ -65,7 +65,7 @@
         "pt": "o desembarque",
         "sentence": "Où sont les arrivées ?",
         "sentencePt": "Onde fica o desembarque?",
-        "note": "Vem de arriver, chegar. É onde você espera quem está chegando.",
+        "note": "Vem de arriver, chegar. É aqui que rolam os abraços: onde você espera quem está chegando.",
         "image": "/images/lessons/obj-arrivees.webp",
         "x": 24,
         "y": 33,
@@ -78,7 +78,7 @@
         "pt": "o embarque",
         "sentence": "Pardon, où sont les départs ?",
         "sentencePt": "Com licença, onde fica o embarque?",
-        "note": "São as partidas. O ts no fim é mudo.",
+        "note": "São as partidas. O ts no fim é mudo: saiu de fininho!",
         "image": "/images/lessons/obj-departs.webp",
         "x": 77.3,
         "y": 33,
@@ -91,7 +91,7 @@
         "pt": "as malas",
         "sentence": "Où sont les bagages ?",
         "sentencePt": "Onde estão as malas?",
-        "note": "É masculino em francês, e quase sempre vem no plural.",
+        "note": "É masculino em francês, e quase sempre vem no plural. Ninguém viaja leve!",
         "image": "/images/lessons/obj-bagages.webp",
         "x": 21,
         "y": 93,
@@ -104,7 +104,7 @@
         "pt": "a saída",
         "sentence": "Où est la sortie ?",
         "sentencePt": "Onde fica a saída?",
-        "note": "Não tem nada a ver com sorte! Também está no metrô e nas lojas.",
+        "note": "Parece sorte, mas é saída! Você também vai ver no metrô e nas lojas.",
         "image": "/images/lessons/obj-sortie.webp",
         "x": 55.8,
         "y": 84.3,
@@ -117,7 +117,7 @@
         "pt": "o portão",
         "sentence": "Où est la porte, s'il vous plaît ?",
         "sentencePt": "Onde fica o portão, por favor?",
-        "note": "No aeroporto é o portão de embarque. Em casa, é a porta.",
+        "note": "No aeroporto é o portão de embarque. Em casa, é a porta mesmo.",
         "image": "/images/lessons/obj-porte.webp",
         "x": 85.8,
         "y": 84.3,
@@ -259,7 +259,7 @@
             "sont"
           ],
           "answer": "sont",
-          "hint": "São várias malas. Com les, a pergunta é où sont."
+          "hint": "Quase! São várias malas. Com les, a pergunta é où sont."
         },
         {
           "kind": "order",
@@ -271,7 +271,7 @@
           ],
           "pt": "Onde fica o portão, por favor?",
           "answer": "Où est la porte, s'il vous plaît ?",
-          "hint": "Comece com a pergunta, “onde fica”, e deixe o “por favor” para o fim."
+          "hint": "Por partes: comece com a pergunta, “onde fica”, e deixe o “por favor” para o fim."
         },
         {
           "kind": "speak",
@@ -287,7 +287,7 @@
           "help": "Bonjour ! Où est…"
         }
       ],
-      "done": "Você já se vira num aeroporto francês: lê as placas e pergunta o caminho!"
+      "done": "Você já se vira num aeroporto francês: lê as placas e pergunta o caminho! Ninguém te segura."
     }
   ]
 }

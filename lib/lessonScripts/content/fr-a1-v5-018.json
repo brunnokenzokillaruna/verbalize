@@ -42,7 +42,7 @@
       "label": "Briefing",
       "cta": "Aceitar a missão",
       "title": "O próximo trem sai daqui a pouco",
-      "subtitle": "Você acabou de chegar ao aeroporto. O seu hotel fica perto da Gare du Nord, em Paris.",
+      "subtitle": "É agora! Você acabou de chegar ao aeroporto, e o seu hotel fica perto da Gare du Nord, em Paris.",
       "image": "/images/lessons/gare-guichet.webp",
       "board": [
         {
@@ -175,15 +175,15 @@
           }
         }
       ],
-      "done": "O trem está chegando. Corra para a plataforma!"
+      "done": "Você conseguiu, e o trem está chegando. Corra para a plataforma!"
     },
     {
       "type": "outcome",
       "label": "Resultado",
       "cta": "Concluir a lição",
       "title": "Missão cumprida",
-      "subtitle": "Você embarca às 14h25, na plataforma 12, e desce na Gare du Nord.",
-      "tip": "Guarde o bilhete até o fim da viagem: você pode precisar dele para sair da estação."
+      "subtitle": "Você embarca às 14h25, na plataforma 12, e desce na Gare du Nord. Paris está esperando!",
+      "tip": "Vai por mim: guarde o bilhete até o fim da viagem. Você pode precisar dele para sair da estação."
     }
   ]
 }

@@ -3,20 +3,15 @@
 import { useRouter } from 'next/navigation';
 import { Play } from 'lucide-react';
 import { TucaScene } from '@/components/dashboard/TucaScene';
-import { useTucaTips, type TucaLine } from '@/components/dashboard/useTucaTips';
+import { useTucaTips } from '@/components/dashboard/useTucaTips';
 import { getLessonsForLanguage } from '@/lib/curriculum';
 import { getPassportProgress } from '@/lib/curriculum/passportThemes';
 import { SCENES } from '@/lib/passportScenes';
 import { getEffectiveStreak } from '@/lib/stats';
+import { profileLines } from '@/lib/tucaFalas';
 import type { UserDocument } from '@/types';
 
 const LANGUAGE_NAMES = { fr: 'Francês', en: 'Inglês' } as const;
-
-const TIPS: TucaLine[] = [
-  { text: 'Olha só o tanto que você já andou!', expression: 'animado' },
-  { text: 'Me conta do que você gosta? Eu coloco nas lições.', expression: 'feliz' },
-  { text: 'Foto de passaporte nunca fica boa. A sua ficou!', expression: 'piscadinha' },
-];
 
 function toDate(value: unknown): Date | null {
   if (!value) return null;
@@ -30,12 +25,12 @@ function toDate(value: unknown): Date | null {
 /** Left page: whose passport this is, three numbers and the next lesson. */
 export function ProfileHolderPage({ profile }: { profile: UserDocument }) {
   const router = useRouter();
-  const tuca = useTucaTips(TIPS);
 
   const language = profile.currentTargetLanguage;
   const progress = getPassportProgress(language, profile.lessonProgress, profile.catchUpLessons);
   const streak = getEffectiveStreak(profile);
   const lessons = profile.totalLessonsCompleted ?? 0;
+  const tuca = useTucaTips(profileLines(lessons));
   const name = profile.name?.trim() || 'Viajante';
   const initials = name
     .split(/\s+/)

@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { useAudio } from '@/hooks/useAudio';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import type { StageOf } from '@/lib/lessonScripts/schema';
+import { praise } from '@/lib/tucaFalas';
 import { SceneLayout, SceneView } from './SceneView';
 import { STAGE } from './LessonFrame';
 import { getLessonTypeTheme } from './theme';
@@ -102,11 +103,13 @@ export function ListenTapStage({
             <strong lang={script.language} className="block">
               {item.audio}
             </strong>
-            {solved ? item.pt : 'Leia a frase e procure o objeto na cena.'}
+            {solved
+              ? `${praise(index)} ${item.pt}`
+              : 'Sem problema! Leia a frase e procure o objeto na cena.'}
           </TucaSays>
         ) : misses > 0 ? (
           <TucaSays expression="quase">
-            Ainda não. Ouça de novo e procure a palavra que você já conhece.
+            Ainda não, mas você chega lá. Ouça de novo e pesque uma palavra conhecida.
           </TucaSays>
         ) : (
           <button

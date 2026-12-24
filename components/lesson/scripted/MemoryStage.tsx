@@ -6,6 +6,7 @@ import { Ticket } from 'lucide-react';
 import { useAudio } from '@/hooks/useAudio';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import type { StageOf } from '@/lib/lessonScripts/schema';
+import { praise } from '@/lib/tucaFalas';
 import { STAGE } from './LessonFrame';
 import { getLessonTypeTheme } from './theme';
 import type { StageProps } from './types';
@@ -138,9 +139,11 @@ function CardsRound({ script, stage, onDetail, onNext }: StageProps<StageOf<'mem
       <TucaSays expression={matched.length === total ? 'animado' : 'pensativo'}>
         {matched.length === total
           ? stage.articles
-            ? 'Todos os pares! Agora vem a parte dos artigos.'
-            : 'Todos os pares! Agora só de ouvido.'
-          : 'Vire duas cartas: uma imagem e a palavra dela.'}
+            ? 'Que memória! Achou todos os pares. Agora vêm os artigos.'
+            : 'Que memória! Achou todos os pares. Agora, só de ouvido.'
+          : matched.length === total - 1
+            ? 'Só falta um par!'
+            : 'Vire duas cartas: uma imagem e a palavra dela.'}
       </TucaSays>
       <NextBar
         label={stage.articles ? 'Continuar' : stage.cta}
@@ -228,9 +231,9 @@ function ArticlesRound({
         <TucaSays expression={solved ? 'feliz' : 'quase'}>
           {solved
             ? item.answer.endsWith("'")
-              ? "Antes de vogal ou de h mudo, le e la viram l'."
-              : `Isso: ${joined}.`
-            : 'Ainda não. Lembre do rótulo que estava na cena.'}
+              ? `${praise(index)} Antes de vogal ou de h mudo, le e la viram l'.`
+              : `${praise(index)} É ${joined}.`
+            : 'Quase! Feche os olhos e lembre do rótulo que estava na cena.'}
         </TucaSays>
       )}
       <NextBar

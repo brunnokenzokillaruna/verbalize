@@ -2,18 +2,15 @@
 
 import Link from 'next/link';
 import { TucaScene } from '@/components/dashboard/TucaScene';
-import { useTucaTips, type TucaLine } from '@/components/dashboard/useTucaTips';
+import { useTucaTips } from '@/components/dashboard/useTucaTips';
 import { PassportBook } from '@/components/ui/PassportBook';
 import { SCENES } from '@/lib/passportScenes';
+import { VOCABULARY_EMPTY_LINES } from '@/lib/tucaFalas';
 import { useAuthStore } from '@/store/authStore';
-
-const TIPS: TucaLine[] = [
-  { text: 'As gavetas ainda estão vazias. Vamos encher a primeira?', expression: 'animado' },
-];
 
 export function VocabularyEmptyState() {
   const language = useAuthStore((st) => st.profile?.currentTargetLanguage) ?? 'fr';
-  const tuca = useTucaTips(TIPS);
+  const tuca = useTucaTips(VOCABULARY_EMPTY_LINES);
   return (
     <PassportBook title="Vocabulário" language={language}>
       <section className="vb-left">

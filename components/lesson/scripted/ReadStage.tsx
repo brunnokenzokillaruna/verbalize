@@ -158,7 +158,7 @@ export function ReadStage({ script, stage, audio, onDetail, onNext }: StageProps
       {isLast && <TucaSays expression="feliz">{stage.tip}</TucaSays>}
       {audio.failed && (
         <TucaSays expression="quase">
-          O áudio não carregou. Toque em “Ouvir” para tentar de novo.
+          Ih, o áudio não carregou. Toque em “Ouvir” para tentar de novo.
         </TucaSays>
       )}
       {note && (
