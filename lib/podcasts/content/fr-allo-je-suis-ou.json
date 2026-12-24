@@ -1,0 +1,739 @@
+{
+  "id": "fr-allo-je-suis-ou",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-001",
+  "title": "Allô, je suis où ?",
+  "titlePt": "Alô, onde eu estou?",
+  "goal": "Descubra por telefone onde o Lucas foi parar no aeroporto.",
+  "image": {
+    "src": "/images/lessons/aeroporto-placas.webp",
+    "alt": "Saguão do aeroporto com placas de chegadas, partidas e bagagens"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-01.mp3",
+  "duration": 92.01,
+  "words": [
+    {
+      "word": "super",
+      "pt": "que bom"
+    },
+    {
+      "word": "avec",
+      "pt": "com"
+    },
+    {
+      "word": "pour",
+      "pt": "para"
+    },
+    {
+      "word": "l'avion",
+      "pt": "o avião"
+    },
+    {
+      "word": "perdu",
+      "pt": "perdido"
+    },
+    {
+      "word": "une valise",
+      "pt": "uma mala"
+    },
+    {
+      "word": "mais",
+      "pt": "mas"
+    },
+    {
+      "word": "les fleurs",
+      "pt": "as flores"
+    },
+    {
+      "word": "une agente",
+      "pt": "uma agente"
+    }
+  ],
+  "question": {
+    "text": "O que aconteceu com Lucas?",
+    "options": [
+      "Ele perdeu o voo para Paris.",
+      "Ele esqueceu a mala no Canadá.",
+      "Ele foi parar no embarque e quase voltou para casa."
+    ],
+    "answer": "Ele foi parar no embarque e quase voltou para casa.",
+    "why": "Ele seguiu a placa errada: estava em les départs, no portão do voo para Montreal."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Allô ? Lucas ?",
+      "pt": "Alô? Lucas?",
+      "say": "[curious] Allô ? Lucas ?",
+      "times": [
+        [5.53, 6.33],
+        [6.41, 6.95]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Salut, Camille ! Je suis à Paris !",
+      "pt": "Oi, Camille! Estou em Paris!",
+      "say": "[excited] Salut, Camille ! Je suis à Paris !",
+      "times": [
+        [7.38, 7.66],
+        [7.7, 8.45],
+        [8.47, 8.5],
+        [8.53, 8.58],
+        [8.66, 8.74],
+        [8.94, 9.44]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "À Paris ? Toi ?",
+      "pt": "Em Paris? Você?",
+      "say": "[surprised] À Paris ? Toi ?",
+      "times": [
+        [9.85, 9.87],
+        [9.95, 10.8],
+        [10.86, 11.35]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Oui, oui ! Moi, Lucas, à Paris !",
+      "pt": "Sim, sim! Eu, Lucas, em Paris!",
+      "times": [
+        [11.68, 11.84],
+        [11.88, 12.39],
+        [12.41, 12.84],
+        [12.92, 13.48],
+        [13.56, 13.64],
+        [13.8, 14.18]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Super ! Bienvenue ! Ça va ?",
+      "pt": "Que bom! Bem-vindo! Tudo bem?",
+      "times": [
+        [14.61, 15.57],
+        [15.65, 16.41],
+        [16.45, 16.53],
+        [16.61, 16.99]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Oui, ça va ! Et toi ? Tu es où ?",
+      "pt": "Sim, tudo bem! E você? Onde você está?",
+      "times": [
+        [17.3, 17.66],
+        [17.74, 17.82],
+        [17.9, 18.41],
+        [18.43, 18.46],
+        [18.54, 19.05],
+        [19.07, 19.1],
+        [19.18, 19.26],
+        [19.3, 19.62]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Je suis aux arrivées. Et toi ?",
+      "pt": "Estou no desembarque. E você?",
+      "times": [
+        [19.99, 20.07],
+        [20.11, 20.23],
+        [20.31, 20.39],
+        [20.51, 21.08],
+        [21.14, 21.19],
+        [21.27, 21.63]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Moi, je suis… euh… je suis ici !",
+      "pt": "Eu estou... é... estou aqui!",
+      "say": "[hesitates] Moi, je suis… euh… je suis ici !",
+      "times": [
+        [22.08, 22.4],
+        [22.48, 22.56],
+        [22.64, 23.04],
+        [23.08, 23.76],
+        [23.8, 23.84],
+        [23.88, 24],
+        [24.16, 24.66]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Ici ? Où, ici ?",
+      "pt": "Aqui? Aqui onde?",
+      "times": [
+        [25.09, 25.88],
+        [25.9, 26.05],
+        [26.09, 26.61]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "À Paris !",
+      "pt": "Em Paris!",
+      "times": [
+        [26.98, 27.06],
+        [27.14, 27.74]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Oui, à Paris. Mais où ?",
+      "pt": "Sim, em Paris. Mas onde?",
+      "say": "[laughs] Oui, à Paris. Mais où ?",
+      "times": [
+        [28.47, 28.75],
+        [28.83, 28.91],
+        [29.11, 29.63],
+        [29.75, 29.87],
+        [29.95, 30.37]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Je suis avec les bagages. Et voilà la porte !",
+      "pt": "Estou com as malas. E aqui está o portão!",
+      "times": [
+        [30.72, 30.76],
+        [30.79, 30.84],
+        [30.96, 31.08],
+        [31.12, 31.16],
+        [31.24, 31.96],
+        [32.04, 32.12],
+        [32.2, 32.4],
+        [32.44, 32.52],
+        [32.6, 33.14]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "La porte ? Quelle porte ?",
+      "pt": "O portão? Que portão?",
+      "times": [
+        [33.49, 33.57],
+        [33.73, 34.56],
+        [34.58, 34.77],
+        [34.85, 35.45]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Euh… une grande porte ! Et il est là, l'avion !",
+      "pt": "É... um portão grande! E o avião está ali!",
+      "times": [
+        [35.82, 36.62],
+        [36.7, 36.78],
+        [36.86, 37.1],
+        [37.18, 37.93],
+        [37.95, 37.98],
+        [38.02, 38.06],
+        [38.14, 38.22],
+        [38.3, 38.54],
+        [38.59, 39.18]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "L'avion ? Lucas, tu es à la sortie ?",
+      "pt": "O avião? Lucas, você está na saída?",
+      "say": "[worried] L'avion ? Lucas, tu es à la sortie ?",
+      "times": [
+        [39.59, 40.59],
+        [40.63, 41.27],
+        [41.31, 41.35],
+        [41.43, 41.47],
+        [41.51, 41.54],
+        [41.56, 41.59],
+        [41.75, 42.35]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Oui ! Enfin… je suis avec une agente.",
+      "pt": "Sim! Quer dizer... estou com uma agente.",
+      "times": [
+        [42.72, 43.33],
+        [43.39, 44.08],
+        [44.12, 44.16],
+        [44.19, 44.24],
+        [44.36, 44.48],
+        [44.52, 44.56],
+        [44.64, 45.28]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Super. Et elle est gentille ?",
+      "pt": "Que bom. E ela é simpática?",
+      "times": [
+        [45.69, 46.57],
+        [46.61, 46.65],
+        [46.69, 46.73],
+        [46.81, 46.85],
+        [46.89, 47.53]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Un moment. Bonjour, madame !",
+      "pt": "Um momento. Bom dia, senhora!",
+      "times": [
+        [47.86, 47.94],
+        [48.1, 48.74],
+        [48.86, 49.02],
+        [49.06, 49.64]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Agente",
+      "text": "Bonjour, monsieur ! Vous êtes à la porte pour Montréal.",
+      "pt": "Bom dia, senhor! O senhor está no portão para Montreal.",
+      "times": [
+        [50.03, 50.31],
+        [50.35, 51.12],
+        [51.18, 51.23],
+        [51.31, 51.39],
+        [51.42, 51.44],
+        [51.47, 51.55],
+        [51.63, 51.87],
+        [51.95, 52.03],
+        [52.11, 52.79]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Pour Montréal ? Oh non !",
+      "pt": "Para Montreal? Ah, não!",
+      "say": "[gasps] Pour Montréal ? Oh non !",
+      "times": [
+        [53.68, 53.72],
+        [53.8, 54.76],
+        [54.84, 54.92],
+        [55.08, 55.7]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Agente",
+      "text": "Vous êtes canadien, monsieur ?",
+      "pt": "O senhor é canadense?",
+      "times": [
+        [56.05, 56.13],
+        [56.21, 56.37],
+        [56.45, 56.85],
+        [56.93, 57.33]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Oui, je suis canadien. Mais je suis en vacances à Paris !",
+      "pt": "Sim, sou canadense. Mas estou de férias em Paris!",
+      "times": [
+        [57.66, 58.06],
+        [58.1, 58.14],
+        [58.17, 58.22],
+        [58.3, 59.18],
+        [59.22, 59.26],
+        [59.34, 59.38],
+        [59.42, 59.5],
+        [59.54, 59.58],
+        [59.7, 59.98],
+        [60.06, 60.17],
+        [60.27, 60.6]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Agente",
+      "text": "L'avion est ici. Au revoir, monsieur !",
+      "pt": "O avião está aqui. Até logo, senhor!",
+      "times": [
+        [60.95, 61.27],
+        [61.35, 61.43],
+        [61.59, 62.15],
+        [62.19, 62.23],
+        [62.27, 62.51],
+        [62.55, 62.98]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Non, non, non ! Bonjour, pas au revoir !",
+      "pt": "Não, não, não! Bom dia, não até logo!",
+      "say": "[shouts] Non, non, non ! Bonjour, pas au revoir !",
+      "times": [
+        [63.36, 63.68],
+        [63.76, 63.92],
+        [64.08, 64.75],
+        [64.93, 65.28],
+        [65.36, 65.44],
+        [65.48, 65.52],
+        [65.6, 66.34]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Agente",
+      "text": "D'accord ! Bonjour, monsieur !",
+      "pt": "Está bem! Bom dia, senhor!",
+      "say": "[laughs] D'accord ! Bonjour, monsieur !",
+      "times": [
+        [67.25, 68.21],
+        [68.25, 68.61],
+        [68.65, 69.22]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Camille… je suis à la porte pour Montréal.",
+      "pt": "Camille... estou no portão para Montreal.",
+      "say": "[whispers] Camille… je suis à la porte pour Montréal.",
+      "times": [
+        [69.62, 70.42],
+        [70.46, 70.5],
+        [70.53, 70.58],
+        [70.66, 70.71],
+        [70.77, 70.82],
+        [70.9, 71.14],
+        [71.22, 71.3],
+        [71.38, 72.2]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Avec les bagages ?",
+      "pt": "Com as malas?",
+      "times": [
+        [72.51, 72.75],
+        [72.83, 72.91],
+        [73.03, 73.57]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Oui. Et avec l'avion.",
+      "pt": "Sim. E com o avião.",
+      "times": [
+        [73.92, 74.44],
+        [74.48, 74.52],
+        [74.6, 74.76],
+        [74.84, 75.44]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Lucas ! Tu es aux départs !",
+      "pt": "Lucas! Você está no embarque!",
+      "say": "[laughs] Lucas ! Tu es aux départs !",
+      "times": [
+        [76.37, 77.14],
+        [77.2, 77.25],
+        [77.29, 77.33],
+        [77.41, 77.49],
+        [77.61, 78.31]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Les départs ?",
+      "pt": "Embarque?",
+      "times": [
+        [78.7, 78.78],
+        [78.9, 79.52]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Oui ! Et moi, je suis aux arrivées, avec les fleurs !",
+      "pt": "Sim! E eu estou no desembarque, com as flores!",
+      "times": [
+        [79.91, 80.52],
+        [80.58, 80.63],
+        [80.71, 81.03],
+        [81.07, 81.11],
+        [81.19, 81.27],
+        [81.35, 81.43],
+        [81.51, 82.07],
+        [82.15, 82.39],
+        [82.47, 82.55],
+        [82.59, 83.05]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "Bonjour, Paris… Au revoir, Paris…",
+      "pt": "Olá, Paris... Tchau, Paris...",
+      "say": "[sighs] Bonjour, Paris… Au revoir, Paris…",
+      "times": [
+        [84.56, 84.88],
+        [85.08, 85.76],
+        [85.84, 85.92],
+        [86, 86.48],
+        [86.64, 86.98]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Camille",
+      "text": "Non, Lucas ! Pas au revoir ! À bientôt !",
+      "pt": "Não, Lucas! Tchau não! Até breve!",
+      "say": "[laughs] Non, Lucas ! Pas au revoir ! À bientôt !",
+      "times": [
+        [87.97, 88.13],
+        [88.17, 89],
+        [89.02, 89.05],
+        [89.13, 89.21],
+        [89.29, 90.04],
+        [90.06, 90.09],
+        [90.17, 90.81]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Onde Camille está esperando?",
+      "options": [
+        "No embarque",
+        "Perto das malas",
+        "No desembarque"
+      ],
+      "answer": "No desembarque",
+      "why": "Ela diz: je suis aux arrivées.",
+      "lineId": "l9"
+    },
+    {
+      "text": "Para onde vai o avião daquele portão?",
+      "options": [
+        "Para Paris",
+        "Para o Brasil",
+        "Para Montreal"
+      ],
+      "answer": "Para Montreal",
+      "why": "A agente diz: la porte pour Montréal.",
+      "lineId": "l21"
+    },
+    {
+      "text": "Por que Lucas diz “pas au revoir”?",
+      "options": [
+        "Porque já é noite.",
+        "Porque ele acabou de chegar e não quer ir embora.",
+        "Porque ele não gostou da agente."
+      ],
+      "answer": "Porque ele acabou de chegar e não quer ir embora.",
+      "why": "Au revoir é para quem vai embora, e ele quer ficar em Paris.",
+      "lineId": "l26"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas liga para você. Ouça e toque na placa certa.",
+    "caller": "Lucas",
+    "audioSrc": "/audio/podcasts/fr-tema-01-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Salut ! C'est Lucas. Je suis perdu !",
+        "pt": "Oi! É o Lucas. Estou perdido!",
+        "times": [
+          [0.3, 0.94],
+          [0.97, 1.02],
+          [1.1, 1.5],
+          [1.9, 1.98],
+          [2.03, 2.14],
+          [2.26, 2.82]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Voilà mes bagages. Merci, au revoir, les départs !",
+        "pt": "Aqui estão as minhas malas. Obrigado, tchau, embarque!",
+        "times": [
+          [3.31, 3.55],
+          [3.59, 3.67],
+          [3.75, 4.39],
+          [4.51, 4.95],
+          [4.99, 5.03],
+          [5.07, 5.59],
+          [5.63, 5.67],
+          [5.75, 6.65]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Camille est aux arrivées. Et moi ? Où est Camille ?",
+        "pt": "Camille está no desembarque. E eu? Cadê a Camille?",
+        "times": [
+          [6.96, 7.2],
+          [7.28, 7.36],
+          [7.44, 7.52],
+          [7.64, 8.32],
+          [8.4, 8.48],
+          [8.52, 9.15],
+          [9.17, 9.25],
+          [9.31, 9.36],
+          [9.44, 10]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Bagages",
+        "pt": "Bagagens",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Euh… une valise, deux valises, trois valises… Où est Camille ?",
+            "pt": "É... uma mala, duas malas, três malas... Cadê a Camille?",
+            "say": "[hesitates] Euh… une valise, deux valises, trois valises… Où est Camille ?",
+            "times": [
+              [11.16, 11.96],
+              [12.08, 12.2],
+              [12.32, 13.16],
+              [13.2, 13.32],
+              [13.4, 14.28],
+              [14.36, 14.52],
+              [14.6, 15.8],
+              [15.84, 15.92],
+              [15.96, 16.04],
+              [16.16, 16.84]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Arrivées",
+        "pt": "Desembarque",
+        "right": true,
+        "image": {
+          "src": "/images/lessons/aeroporto-chegada.webp",
+          "alt": "Camille recebe Lucas no desembarque"
+        },
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Lucas ! Enfin ! Bonjour, Paris !",
+            "pt": "Lucas! Finalmente! Bom dia, Paris!",
+            "say": "[excited] Lucas ! Enfin ! Bonjour, Paris !",
+            "times": [
+              [17.92, 18.75],
+              [18.85, 19.73],
+              [19.87, 20.08],
+              [20.28, 20.7]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Lucas",
+            "text": "Bonjour, Camille ! Merci, merci !",
+            "pt": "Bom dia, Camille! Obrigado, obrigado!",
+            "times": [
+              [21.13, 21.49],
+              [21.53, 22.36],
+              [22.46, 22.97],
+              [23.09, 23.85]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Départs",
+        "pt": "Embarque",
+        "right": false,
+        "image": {
+          "src": "/images/lessons/aeroporto-agente.webp",
+          "alt": "A agente no balcão do embarque"
+        },
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Agente",
+            "text": "Rebonjour, monsieur ! Montréal ?",
+            "pt": "Oi de novo, senhor! Montreal?",
+            "say": "[surprised] Rebonjour, monsieur ! Montréal ?",
+            "times": [
+              [25.09, 25.77],
+              [25.81, 26.73],
+              [26.77, 27.57]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Lucas",
+            "text": "Oh non ! Pas encore !",
+            "pt": "Ah, não! De novo, não!",
+            "say": "[groans] Oh non ! Pas encore !",
+            "times": [
+              [28.74, 28.86],
+              [29.1, 29.79],
+              [29.85, 29.9],
+              [29.98, 31.02]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

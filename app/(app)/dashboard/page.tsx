@@ -111,6 +111,7 @@ export default function DashboardPage() {
           frontierIndex={frontierIndex}
           catchUp={catchUp}
           songsDone={profile.songsDone}
+          podcastsDone={profile.podcastsDone}
           currentStreak={currentStreak}
           totalLessonsCompleted={profile.totalLessonsCompleted}
           onOpenSkipModal={() => setShowSkipModal(true)}
