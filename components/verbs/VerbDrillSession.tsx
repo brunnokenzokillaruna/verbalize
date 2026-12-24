@@ -1,16 +1,21 @@
-import React, { useState, useEffect, useCallback, useRef } from 'react';
-import { Loader2, X, Zap, Trophy, Sparkles, BookOpen } from 'lucide-react';
+'use client';
+
+import { useState, useEffect, useCallback, useRef } from 'react';
+import { ChevronRight, X } from 'lucide-react';
+import { Tuca } from '@/components/mascot/Tuca';
+import { ReviewDesk } from '@/components/ui/ReviewDesk';
 import { ConjugationSpeedExercise } from '@/components/lesson/ConjugationSpeedExercise';
-import { DrillTimerRing } from '@/components/verbs/DrillTimerRing';
 import { generateLocalDrill, SPRINT_TENSE_KEYS } from '@/utils/verbDrillGenerator';
 import { saveBestSprintScore, readBestSprintScore } from '@/utils/verbChallengeStorage';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import { Confetti } from '@/components/ui/Confetti';
 import { CountUp } from '@/components/ui/CountUp';
+import { TENSE_LABELS } from '@/utils/conjugationHelper';
 import type { VerbDocument, ConjugationSpeedData, SupportedLanguage } from '@/types';
 
 const DRILL_DURATION = 60;
 const COUNTDOWN_SECONDS = 3;
+const noop = () => {};
 
 type MissedEntry = {
   verb: string;
@@ -44,6 +49,7 @@ export function VerbDrillSession({
   const [isNewRecord, setIsNewRecord] = useState(false);
 
   const [currentDrill, setCurrentDrill] = useState<ConjugationSpeedData | null>(null);
+  const [drillNo, setDrillNo] = useState(0);
   const [answered, setAnswered] = useState(false);
   const [combo, setCombo] = useState(0);
   const [showExitConfirm, setShowExitConfirm] = useState(false);
@@ -68,6 +74,7 @@ export function VerbDrillSession({
     const randomVerb = verbs[Math.floor(Math.random() * verbs.length)];
     const drill = generateLocalDrill(randomVerb, { allowedTenses: SPRINT_TENSE_KEYS });
     setCurrentDrill(drill);
+    setDrillNo((n) => n + 1);
     setAnswered(false);
   }, [verbs]);
 
@@ -233,244 +240,201 @@ export function VerbDrillSession({
 
     container.addEventListener('keydown', handleFocusTrap);
     return () => container.removeEventListener('keydown', handleFocusTrap);
-  }, [gameState, showExitConfirm, currentDrill, answered, timeLeft, countdown]);
+  }, [gameState, showExitConfirm]);
 
   // ── Countdown ────────────────────────────────────────────────────────────────
   if (gameState === 'countdown') {
     return (
-      <div
+      <ReviewDesk
         ref={containerRef}
-        className="fixed inset-0 z-50 flex flex-col animate-fade-in"
-        style={{ backgroundColor: 'var(--color-bg)' }}
-      >
-        <div className="flex justify-end p-5">
-          <button
-            type="button"
-            onClick={onClose}
-            className="flex h-9 w-9 items-center justify-center rounded-full transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verb active:scale-95"
-            style={{ backgroundColor: 'var(--color-surface-raised)', border: '1.5px solid var(--color-border)' }}
-            aria-label="Fechar sprint"
-          >
-            <X size={18} className="text-text-muted" />
-          </button>
-        </div>
-        <div className="flex-1 flex flex-col items-center justify-center p-6 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-text-muted mb-4">
-            Sprint de Conjugação
-          </p>
-          <div
-            className="font-display text-8xl font-black tabular-nums animate-scale-in"
-            style={{ color: 'var(--color-verb)' }}
-          >
-            {countdown || 'Go!'}
+        label="Um minuto de conjugação"
+        strap={
+          <div className="rv-strap-row">
+            <button type="button" onClick={onClose} className="rv-close" aria-label="Fechar o treino">
+              <X size={22} strokeWidth={2.4} />
+            </button>
+            <p className="rv-strap-title">Um minuto de conjugação</p>
+            <span className="w-11" />
           </div>
-          <p className="mt-4 text-sm text-text-secondary max-w-xs">
-            Escolha a forma correta o mais rápido que puder. Combos valem pontos extras.
+        }
+      >
+        <div className="flex flex-1 flex-col items-center justify-center px-6 pb-8 text-center">
+          <div className="bg-creme-100 grid aspect-square w-[min(48%,26dvh)] place-items-center rounded-[28px] shadow-[0_0_0_2px_var(--color-creme-300),0_5px_0_2px_var(--color-creme-300)]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/verbs/cronometro.webp" alt="" className="w-[80%]" draggable={false} />
+          </div>
+          <p
+            key={countdown}
+            className="font-display text-text-primary animate-scale-in mt-5 text-[84px] leading-none font-bold tabular-nums"
+            aria-live="assertive"
+          >
+            {countdown || 'Já!'}
           </p>
+          <p className="rv-text mt-4 max-w-xs">Escolha a forma certa o mais rápido que puder. Acertos seguidos valem mais.</p>
         </div>
-      </div>
+      </ReviewDesk>
     );
   }
 
   // ── Done ─────────────────────────────────────────────────────────────────────
   if (gameState === 'done') {
-    const accuracy = totalAttempted > 0 ? Math.round((correctCount / totalAttempted) * 100) : 0;
-    const headline =
-      accuracy >= 80 ? 'Excelente sprint!' : accuracy >= 50 ? 'Bom treino!' : 'Continue praticando!';
+    const accuracy = totalAttempted > 0 ? correctCount / totalAttempted : 0;
 
     return (
-      <div
+      <ReviewDesk
         ref={containerRef}
-        className="vz-tactile fixed inset-0 z-50 flex flex-col overflow-y-auto animate-fade-in"
-        style={{ backgroundColor: 'var(--color-bg)' }}
+        label="Resultado do treino"
+        strap={
+          <div className="rv-strap-row">
+            <button type="button" onClick={onClose} className="rv-close" aria-label="Fechar">
+              <X size={22} strokeWidth={2.4} />
+            </button>
+            <p className="rv-strap-title">Tempo esgotado</p>
+            <span className="w-11" />
+          </div>
+        }
+        footer={
+          <div className="flex gap-3 px-5 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
+            <button type="button" onClick={onClose} className="rv-cta is-quiet">
+              Sair
+            </button>
+            <button type="button" onClick={resetRound} className="rv-cta">
+              Treinar de novo
+            </button>
+          </div>
+        }
       >
         {isNewRecord && <Confetti count={48} delay={500} />}
-        <div className="flex flex-col items-center p-6 text-center max-w-md mx-auto w-full py-10">
-          <div
-            className="animate-pop w-20 h-20 rounded-full flex items-center justify-center mb-5"
-            style={{
-              backgroundColor: isNewRecord ? 'var(--color-warning-bg)' : 'var(--color-verb-bg)',
-              border: `2px solid ${isNewRecord ? 'var(--color-warning)' : 'var(--color-verb)'}`,
-              color: isNewRecord ? 'var(--color-warning)' : 'var(--color-verb)',
-            }}
-          >
-            <Trophy size={36} />
-          </div>
-
-          <h2 className="font-display text-xl font-black text-text-primary">{headline}</h2>
-          {isNewRecord && (
-            <p className="mt-1 text-xs font-bold uppercase tracking-widest text-warning flex items-center gap-1 justify-center">
-              <Sparkles size={12} />
-              Novo recorde!
-            </p>
-          )}
-
-          <p className="font-display text-5xl font-black mt-3 text-text-primary">
-            <CountUp value={score} duration={1000} delay={300} />
-            <span className="text-lg font-bold text-text-muted ml-1">pts</span>
-          </p>
-          {bestScore > 0 && (
-            <p className="text-xs text-text-muted mt-1">Recorde: {bestScore} pts</p>
-          )}
-
-          <div className="grid grid-cols-2 gap-3 w-full mt-6 mb-6">
-            <div className="rounded-2xl p-4 text-center bg-surface border border-border">
-              <p className="text-[10px] font-black uppercase tracking-wider mb-1 text-text-muted">Acertos</p>
-              <p className="text-2xl font-black text-success">
-                {correctCount}
-                <span className="text-xs font-semibold text-text-muted"> / {totalAttempted}</span>
+        <div className="min-h-0 flex-1 overflow-y-auto px-5 pb-5 sm:px-8">
+          <div className="flex items-center gap-4 pt-5 pb-4">
+            <Tuca
+              size={124}
+              expression={accuracy >= 0.5 ? 'animado' : 'piscadinha'}
+              motion={accuracy >= 0.5 ? 'comemorar' : 'parado'}
+              className="shrink-0"
+            />
+            <div className="min-w-0">
+              {bestScore > 0 && (
+                <p className="rv-label">{isNewRecord ? 'Novo recorde!' : `Seu recorde: ${bestScore} pontos`}</p>
+              )}
+              <p className="rv-title">
+                <CountUp value={score} duration={1000} delay={300} /> pontos
               </p>
-            </div>
-            <div className="rounded-2xl p-4 text-center bg-surface border border-border">
-              <p className="text-[10px] font-black uppercase tracking-wider mb-1 text-text-muted">Precisão</p>
-              <p className="text-2xl font-black text-verb">{accuracy}%</p>
+              <p className="rv-text">
+                {totalAttempted === 0
+                  ? 'Nenhuma resposta desta vez. Tente de novo!'
+                  : `Você acertou ${correctCount} de ${totalAttempted}.`}
+              </p>
             </div>
           </div>
 
           {missedVerbs.length > 0 && (
-            <div className="w-full mb-6 text-left rounded-2xl border border-border bg-surface p-4">
-              <p className="text-xs font-bold uppercase tracking-widest text-text-muted mb-3 flex items-center gap-1.5">
-                <BookOpen size={12} />
-                Revisar depois
-              </p>
-              <ul className="flex flex-col gap-2">
+            <>
+              <h2 className="text-text-primary text-[17px] font-bold">Para rever com calma</h2>
+              <ul className="mt-1">
                 {missedVerbs.slice(0, 5).map((m) => (
-                  <li key={`${m.verb}-${m.correctForm}`}>
+                  <li key={`${m.verb}-${m.correctForm}`} className="border-border border-b last:border-b-0">
                     <button
                       type="button"
                       onClick={() => {
                         onReviewVerb?.(m.verb);
                         onClose();
                       }}
-                      className="w-full flex items-center justify-between gap-2 rounded-xl px-3 py-2.5 text-left transition-all active:scale-[0.99] cursor-pointer border border-border bg-surface-raised hover:border-verb/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verb"
+                      className="focus-visible:ring-primary flex min-h-14 w-full cursor-pointer items-center gap-3 rounded-lg py-2 text-left focus-visible:ring-2 focus-visible:outline-none"
                     >
-                      <span className="text-sm font-bold text-text-primary">{m.verb}</span>
-                      <span className="text-xs text-text-muted shrink-0">
-                        {m.pronoun} → <span className="font-semibold text-verb">{m.correctForm}</span>
+                      <span className="min-w-0 flex-1">
+                        <span className="text-text-primary block text-[16px] font-bold">{m.correctForm}</span>
+                        <span className="text-text-secondary block text-[14px]">
+                          {m.verb}, {TENSE_LABELS[m.tense] ?? m.tense}
+                        </span>
                       </span>
+                      <ChevronRight size={18} className="text-text-secondary shrink-0" aria-hidden="true" />
                     </button>
                   </li>
                 ))}
               </ul>
-            </div>
+            </>
           )}
-
-          <div className="flex flex-col gap-3 w-full">
-            <button
-              type="button"
-              onClick={resetRound}
-              className="w-full py-4 rounded-2xl text-on-accent font-extrabold text-base transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verb"
-              style={{ backgroundColor: 'var(--color-verb)', boxShadow: '0 4px 0 color-mix(in srgb, var(--color-verb) 72%, var(--color-shadow))' }}
-            >
-              Sprint de novo
-            </button>
-            <button
-              type="button"
-              onClick={onClose}
-              className="w-full py-4 rounded-2xl font-extrabold text-base transition-all active:scale-[0.98] border border-border bg-surface-raised text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verb"
-            >
-              Voltar para Verbos
-            </button>
-          </div>
         </div>
-      </div>
+      </ReviewDesk>
     );
   }
 
   // ── Playing ──────────────────────────────────────────────────────────────────
+  const urgent = timeLeft <= 10;
   return (
-    <div
+    <ReviewDesk
       ref={containerRef}
-      className="fixed inset-0 z-50 flex flex-col overflow-y-auto animate-fade-in"
-      style={{ backgroundColor: 'var(--color-bg)' }}
-    >
-      <div
-        className="flex items-center justify-between p-4 border-b bg-surface border-border"
-      >
-        <button
-          type="button"
-          onClick={handleCloseRequest}
-          className="flex h-9 w-9 items-center justify-center rounded-full transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verb active:scale-95"
-          style={{ backgroundColor: 'var(--color-surface-raised)', border: '1.5px solid var(--color-border)' }}
-          aria-label="Sair do sprint"
-        >
-          <X size={18} className="text-text-muted" />
-        </button>
-
-        <p className="text-[10px] font-black uppercase tracking-widest text-text-muted hidden sm:block">
-          Sprint de Conjugação
-        </p>
-
-        <div className="flex items-center gap-3">
-          <DrillTimerRing timeLeft={timeLeft} totalSeconds={DRILL_DURATION} />
-          <div className="text-right min-w-[3rem]">
-            <p className="text-[10px] font-bold uppercase tracking-wider text-text-muted">Pontos</p>
-            <p key={score} className="text-xl font-black leading-none tabular-nums text-text-primary animate-pop">{score}</p>
+      label="Um minuto de conjugação"
+      strap={
+        <div className="rv-strap-row">
+          <button type="button" onClick={handleCloseRequest} className="rv-close" aria-label="Sair do treino">
+            <X size={22} strokeWidth={2.4} />
+          </button>
+          <div className="rv-track" role="timer" aria-label={`${timeLeft} segundos restantes`}>
+            <span
+              className={urgent ? 'is-urgent' : ''}
+              style={{ transform: `scaleX(${timeLeft / DRILL_DURATION})`, transition: 'transform 1s linear' }}
+            />
           </div>
+          <span className="rv-count">{timeLeft} s</span>
         </div>
-      </div>
-
-      <div className="flex-1 flex flex-col p-5 max-w-lg mx-auto w-full">
-        <div className="flex justify-center mb-4 h-7">
+      }
+    >
+      <div className="mx-auto flex min-h-0 w-full max-w-xl flex-1 flex-col overflow-y-auto px-5 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
+        <div className="flex h-10 shrink-0 items-center justify-between">
+          <p className="text-text-primary text-[17px] font-bold tabular-nums" aria-live="polite">
+            {score} pontos
+          </p>
           {combo >= 2 && (
-            <div
+            <p
               key={combo}
-              className="px-3 py-1 rounded-full text-xs font-black uppercase tracking-widest animate-combo-in flex items-center gap-1"
-              style={{ backgroundColor: 'var(--color-warning-bg)', color: 'var(--color-warning)' }}
+              className="bg-ocre-400 text-tinta-900 animate-combo-in rounded-full px-3.5 py-1 text-[15px] font-bold"
             >
-              <Zap size={12} fill="currentColor" />
-              {combo}x combo
-            </div>
+              {combo} seguidas!
+            </p>
           )}
         </div>
 
-        {currentDrill ? (
-          <ConjugationSpeedExercise
-            data={currentDrill}
-            language={language}
-            variant="drill"
-            onAnswer={handleAnswer}
-            answered={answered}
-            setIsExerciseReady={() => {}}
-            submitTrigger={0}
-          />
-        ) : (
-          <div className="flex-1 flex items-center justify-center">
-            <Loader2 className="animate-spin text-verb" size={32} />
+        {currentDrill && (
+          <div className="mt-[7dvh] pb-4">
+            <ConjugationSpeedExercise
+              key={drillNo}
+              data={currentDrill}
+              language={language}
+              variant="drill"
+              onAnswer={handleAnswer}
+              answered={answered}
+              setIsExerciseReady={noop}
+              submitTrigger={0}
+            />
           </div>
         )}
       </div>
 
-      {answered && <div className="absolute inset-0 z-10" aria-hidden />}
-
       {showExitConfirm && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-scrim/50 backdrop-blur-sm animate-fade-in">
-          <div className="w-full max-w-sm rounded-3xl p-6 text-center animate-scale-in bg-surface border-2 border-border">
-            <h3 className="font-display text-xl font-black mb-2 text-text-primary">
-              Sair do sprint?
+        <div className="bg-scrim/50 animate-fade-in fixed inset-0 z-[100] flex items-center justify-center p-4">
+          <div
+            role="alertdialog"
+            aria-modal="true"
+            aria-labelledby="exit-sprint-title"
+            className="bg-bg animate-scale-in w-full max-w-sm rounded-[24px] p-6 text-center"
+          >
+            <h3 id="exit-sprint-title" className="rv-title">
+              Sair do treino?
             </h3>
-            <p className="text-sm font-semibold mb-6 leading-relaxed text-text-secondary">
-              Sua pontuação desta rodada será perdida.
-            </p>
-            <div className="flex gap-3">
-              <button
-                type="button"
-                onClick={() => setShowExitConfirm(false)}
-                className="flex-1 py-3 rounded-xl font-extrabold text-sm border-2 border-border bg-surface-raised text-text-primary active:scale-95"
-              >
-                Continuar
-              </button>
-              <button
-                type="button"
-                onClick={onClose}
-                className="flex-1 py-3 rounded-xl font-extrabold text-sm text-on-accent bg-error active:scale-95"
-              >
+            <p className="rv-text">Os pontos desta rodada serão perdidos.</p>
+            <div className="mt-6 flex gap-3">
+              <button type="button" onClick={onClose} className="rv-cta is-forgot">
                 Sair
+              </button>
+              <button type="button" onClick={() => setShowExitConfirm(false)} className="rv-cta">
+                Continuar
               </button>
             </div>
           </div>
         </div>
       )}
-    </div>
+    </ReviewDesk>
   );
 }

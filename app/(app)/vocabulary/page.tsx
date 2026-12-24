@@ -6,7 +6,7 @@ import { useAuthStore } from '@/store/authStore';
 import { getUserVocabulary, getUserMistakes } from '@/services/firestore';
 import type { UserVocabularyDocument, SupportedLanguage } from '@/types';
 
-import { VocabularyBook, type VocabularyPageKey } from '@/components/vocabulary/VocabularyBook';
+import { PassportBook, type PassportBookPage } from '@/components/ui/PassportBook';
 import { VocabularyReviewPage } from '@/components/vocabulary/VocabularyReviewPage';
 import { VocabularyLibrarySection } from '@/components/vocabulary/VocabularyLibrarySection';
 import { VocabularyLoadingState } from '@/components/vocabulary/VocabularyLoadingState';
@@ -35,7 +35,7 @@ export default function VocabularyPage() {
   const [loading, setLoading] = useState(true);
   const [layoutMode, setLayoutMode] = useState<'grid' | 'list'>('grid');
   const [libraryTab, setLibraryTab] = useState<'word' | 'expression'>('word');
-  const [page, setPage] = useState<VocabularyPageKey>('review');
+  const [page, setPage] = useState<PassportBookPage>('left');
   const [searchQuery, setSearchQuery] = useState('');
   const [srsFilter, setSrsFilter] = useState<SrsFilter>('all');
   const [mistakeCount, setMistakeCount] = useState(0);
@@ -145,11 +145,11 @@ export default function VocabularyPage() {
 
   return (
     <>
-      <VocabularyBook language={language} page={page}>
+      <PassportBook title="Vocabulário" language={language} page={page}>
         <nav className="vb-tabs" aria-label="Páginas do vocabulário">
           {([
-            { key: 'review', label: 'Revisar', count: rawDueToday.length },
-            { key: 'words', label: 'Minhas palavras', count: wordItems.length + expressionItems.length },
+            { key: 'left', label: 'Revisar', count: rawDueToday.length },
+            { key: 'right', label: 'Minhas palavras', count: wordItems.length + expressionItems.length },
           ] as const).map((tab) => (
             <button
               key={tab.key}
@@ -197,7 +197,7 @@ export default function VocabularyPage() {
             setSrsFilter('all');
           }}
         />
-      </VocabularyBook>
+      </PassportBook>
 
       {contextLoading && (
         <ContextReviewLoading

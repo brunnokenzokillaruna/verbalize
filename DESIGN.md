@@ -160,10 +160,17 @@ A lesson is one page of the same passport (`LessonDesk`, also used by the music 
 
 ### The vocabulary page
 
-- One spread of the passport (`.vb-*` in `components/vocabulary/vocabularyCss.ts`) with the height of the window. Left page: the library painting, Tuca and today's review. Right page: the words, and only their list scrolls. Phones show one page at a time, behind two tabs.
+- One spread of the passport (`.vb-*` in `components/ui/passportBookCss.ts`) with the height of the window. Left page: the library painting, Tuca and today's review. Right page: the words, and only their list scrolls. Phones show one page at a time, behind two tabs.
 - A word is a card with its photo. Words with no photo show the painted luggage tag (`public/vocabulary/etiqueta.webp`), which always sits on cream.
 - Reviews open in `ReviewDesk`: one page on the painted table, with the leather strip on top (close, progress, count) and one ochre button at the bottom. Answers never sit on top of the card.
 - In "Em frases", the word is hidden until the learner answers when the word itself is the answer.
+
+### The verbs page
+
+- Same spread as the vocabulary (`PassportBook`). Left page: the workshop painting, Tuca and the one-minute drill. Right page: one field that filters the learner's verbs and conjugates any other, then the verbs.
+- An open verb (`.is-verb`) keeps the spread: photo, meaning and tenses on the left; forms and examples on the right, with the next tense pinned at the bottom. Phones stack them, and only the forms scroll.
+- Photos of verbs come from Pexels. Only fixed pieces are painted: the boot on a card without a photo, the workshop on an open verb without one.
+- The drill runs in `ReviewDesk`, with the time as the bar on the strap. Options never move when the answer appears.
 
 ### Waiting screens
 

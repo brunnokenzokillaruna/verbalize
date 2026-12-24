@@ -154,7 +154,7 @@ export function VocabularyLibrarySection({
   const hiddenCount = flatList.length - visible.length;
 
   return (
-    <section aria-labelledby="words-heading" className="vb-words">
+    <section aria-labelledby="words-heading" className="vb-right">
       <div className="vb-words-head">
         <h2 id="words-heading" className="vb-title vb-words-title">
           {isExpressions ? 'Suas expressões' : 'Suas palavras'}
