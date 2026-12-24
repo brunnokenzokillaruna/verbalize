@@ -15,7 +15,7 @@ type LessonBottomBarProps = {
 export function LessonBottomBar({ children, top, className = '', style }: LessonBottomBarProps) {
   return (
     <div
-      className={`border-border fixed inset-x-0 bottom-0 z-30 border-t backdrop-blur-xl ${className}`}
+      className={`lesson-bar border-border fixed inset-x-0 bottom-0 z-30 border-t backdrop-blur-xl ${className}`}
       style={{ backgroundColor: 'color-mix(in srgb, var(--color-bg) 92%, transparent)', ...style }}
     >
       {top}
@@ -29,6 +29,10 @@ export function LessonBottomBar({ children, top, className = '', style }: Lesson
   );
 }
 
+/** Paint of the main button when it can be pressed: the ochre of the dashboard. */
+export const LESSON_CTA_PAINT =
+  'cursor-pointer bg-ocre-400 text-tinta-900 shadow-[0_4px_0_var(--color-ocre-700)] hover:bg-[color-mix(in_srgb,var(--color-ocre-400),var(--color-light)_18%)] active:translate-y-[4px] active:shadow-none';
+
 /** Primary 3D button used in the bottom bar. */
 export const LESSON_PRIMARY_BUTTON =
-  'flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-base font-bold transition-all duration-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-offset-2 focus-visible:ring-primary sm:mx-auto sm:max-w-md';
+  'flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-[17px] font-bold transition-[translate,transform,box-shadow,background-color] duration-150 ease-out focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-offset-2 focus-visible:ring-primary sm:mx-auto sm:max-w-md';

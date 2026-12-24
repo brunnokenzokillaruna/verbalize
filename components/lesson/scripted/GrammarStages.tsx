@@ -21,7 +21,7 @@ type Tone = StageOf<'observe'>['sentences'][number]['tone'];
 const HUE: Record<Tone, string> = {
   blue: 'var(--stamp-ink-blue)',
   pink: 'var(--stamp-ink-magenta)',
-  yellow: 'var(--color-amarelo-400)',
+  yellow: 'var(--color-ocre-400)',
   grey: 'var(--stamp-ink-slate)',
 };
 

@@ -1,7 +1,7 @@
 import { ArrowRight, Loader2 } from 'lucide-react';
 import { TAGS_WITH_GRAMMAR_PHASE } from '@/app/(app)/lesson/constants';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
-import { LessonBottomBar, LESSON_PRIMARY_BUTTON } from './LessonBottomBar';
+import { LessonBottomBar, LESSON_CTA_PAINT, LESSON_PRIMARY_BUTTON } from './LessonBottomBar';
 import type { LessonPhase } from '@/store/lessonStore';
 import type { LessonTag } from '@/types';
 
@@ -72,16 +72,8 @@ export function LessonContinueButton({
           LESSON_PRIMARY_BUTTON,
           disabled
             ? 'cursor-not-allowed border border-border bg-surface-raised text-text-muted'
-            : 'cursor-pointer bg-primary text-on-accent border-b-4 active:translate-y-[2px] active:border-b-2 hover:bg-primary-dark',
+            : LESSON_CTA_PAINT,
         ].join(' ')}
-        style={
-          disabled
-            ? undefined
-            : {
-                borderBottomColor: 'color-mix(in srgb, var(--color-shadow) 35%, var(--color-primary-dark))',
-                boxShadow: '0 6px 16px color-mix(in srgb, var(--color-primary) 22%, transparent)',
-              }
-        }
       >
         {isLoading ? (
           <>

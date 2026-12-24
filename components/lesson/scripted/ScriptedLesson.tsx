@@ -4,6 +4,7 @@ import { useCallback, useRef, useState } from 'react';
 import { LessonProgressHeader } from '@/components/lesson/LessonProgressHeader';
 import { LessonStepBoundary } from '@/components/lesson/LessonStepBoundary';
 import type { LoadedLessonScript, ScriptItemSignal, ScriptStage } from '@/lib/lessonScripts/schema';
+import type { PassportScene } from '@/lib/passportScenes';
 import { useLessonStore } from '@/store/lessonStore';
 import { ActStage } from './ActStage';
 import { CompareStage, OpinionStage, StoryStage, TrueFalseStage } from './CultureStages';
@@ -22,7 +23,6 @@ import { Opening } from './Opening';
 import { ContrastStage, MouthStage, RecordStage, TwisterStage } from './PronunciationStages';
 import { ReadStage } from './ReadStage';
 import { ReportError } from './ReportError';
-import { getLessonTypeTheme } from './theme';
 import type { DialogueAudio, StageProps } from './types';
 import { ActionStage, BuildStage, SprintStage, UseStage } from './VerbStages';
 
@@ -30,6 +30,8 @@ interface ScriptedLessonProps {
   loaded: LoadedLessonScript;
   title: string;
   lessonNumber?: number;
+  /** Painting of the lesson's theme, behind the opening screen. */
+  scene: PassportScene;
   audio: DialogueAudio;
   onExit: () => void;
   onAskTutor: () => void;
@@ -112,6 +114,7 @@ export function ScriptedLesson({
   loaded,
   title,
   lessonNumber,
+  scene,
   audio,
   onExit,
   onAskTutor,
@@ -123,7 +126,6 @@ export function ScriptedLesson({
   const [detail, setDetail] = useState<string | undefined>();
   const [answers, setAnswers] = useState<Record<string, FreeAnswer>>({});
   const signals = useRef(new Map<string, ScriptItemSignal>());
-  const { ink } = getLessonTypeTheme(script.tag);
   const stage = script.stages[stageIndex];
 
   const onItem = useCallback((signal: ScriptItemSignal) => {
@@ -152,6 +154,7 @@ export function ScriptedLesson({
         script={script}
         title={title}
         lessonNumber={lessonNumber}
+        scene={scene}
         onExit={onExit}
         onStart={goNext}
       />
@@ -164,7 +167,6 @@ export function ScriptedLesson({
         <LessonProgressHeader
           currentStage={stage.type}
           stages={script.stages.map((s) => ({ key: s.type, label: s.label }))}
-          accent={ink}
           title={title}
           stageDetail={detail}
           onExit={onExit}

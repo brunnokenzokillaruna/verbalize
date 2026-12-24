@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { Check } from 'lucide-react';
-import { PassportDesk } from '@/components/ui/PassportDesk';
+import { LessonDesk } from '@/components/lesson/LessonDesk';
 import { Tuca } from '@/components/mascot/Tuca';
 
 /** What is being put together, shown one after another while the lesson loads. */
@@ -19,7 +19,7 @@ export function LessonLoadingScreen() {
   }, [step]);
 
   return (
-    <PassportDesk>
+    <LessonDesk>
       <div className="flex min-h-dvh flex-col items-center justify-center gap-6 px-6" role="status" aria-live="polite">
         <div className="animate-scale-in">
           <Tuca size={150} expression="pensativo" motion="pensar" />
@@ -36,7 +36,7 @@ export function LessonLoadingScreen() {
 
         {/* Indeterminate bar: a light sweeps across while the content is generated */}
         <span className="relative block h-1.5 w-48 overflow-hidden rounded-full bg-surface-raised" aria-hidden="true">
-          <span className="vz-loading-sweep absolute inset-y-0 left-0 w-2/5 rounded-full bg-primary" />
+          <span className="vz-loading-sweep absolute inset-y-0 left-0 w-2/5 rounded-full bg-highlight" />
         </span>
 
         <ol className="flex w-full max-w-[260px] flex-col gap-2.5" aria-label="Etapas da preparação">
@@ -68,6 +68,6 @@ export function LessonLoadingScreen() {
           })}
         </ol>
       </div>
-    </PassportDesk>
+    </LessonDesk>
   );
 }

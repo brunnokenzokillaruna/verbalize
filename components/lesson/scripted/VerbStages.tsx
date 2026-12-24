@@ -348,7 +348,7 @@ export function SprintStage({
             {timed && (
               <div className="bg-branco/25 h-2.5 overflow-hidden rounded-full" aria-hidden>
                 <div
-                  className="bg-amarelo-400 h-full rounded-full transition-[width] duration-200 ease-linear"
+                  className="bg-ocre-400 h-full rounded-full transition-[width] duration-200 ease-linear"
                   style={{ width: `${(left / stage.seconds) * 100}%` }}
                 />
               </div>
