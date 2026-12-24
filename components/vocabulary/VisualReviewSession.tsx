@@ -1,9 +1,9 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Frame, Eye } from 'lucide-react';
 import { ImageMatchExercise } from '@/components/lesson/ImageMatchExercise';
 import { AudioPlayerButton } from '@/components/lesson/AudioPlayerButton';
+import { ReviewReady } from './ReviewReady';
 import { ReviewSessionShell } from './ReviewSessionShell';
 import { ReviewResultsScreen } from './ReviewResultsScreen';
 import { ReviewActionFooter } from './ReviewActionFooter';
@@ -97,36 +97,18 @@ export function VisualReviewSession({
     const canStart = playableCount >= MIN_VISUAL_REVIEW_ITEMS;
     return (
       <ReviewSessionShell theme={THEME} current={0} total={playableCount || 1} onCloseRequest={onClose}>
-        <div className="flex-1 flex flex-col items-center justify-center px-6 py-8 mx-auto max-w-lg w-full text-center gap-8">
-          <div
-            className="flex h-16 w-16 items-center justify-center rounded-2xl"
-            style={{ backgroundColor: THEME.accentBg, color: THEME.accent }}
-          >
-            <Frame size={30} />
-          </div>
-          <div>
-            <h2 className="font-display text-2xl font-bold text-text-primary">
-              Galeria visual
-            </h2>
-            <p className="text-sm mt-2 text-text-secondary leading-relaxed">
-              Associe cada palavra à imagem certa. {playableCount} palavras prontas nesta sessão.
-            </p>
-          </div>
-          <button
-            type="button"
-            onClick={onStart}
-            disabled={!canStart}
-            className="w-full rounded-2xl px-6 py-4 text-base font-bold text-on-accent transition-all active:scale-[0.98] disabled:opacity-50 cursor-pointer disabled:cursor-not-allowed"
-            style={{
-              backgroundColor: THEME.accent,
-              boxShadow: canStart ? `0 3px 0 ${THEME.accentDark}` : 'none',
-            }}
-          >
-            {canStart
-              ? 'Abrir galeria'
-              : `Precisa de pelo menos ${MIN_VISUAL_REVIEW_ITEMS} palavras com imagens distintas`}
-          </button>
-        </div>
+        <ReviewReady
+          object="imagens"
+          title="Qual imagem é a certa?"
+          text={
+            canStart
+              ? `Ligue cada palavra à sua imagem. São ${playableCount} nesta rodada.`
+              : `Esta revisão precisa de pelo menos ${MIN_VISUAL_REVIEW_ITEMS} palavras com imagem. Complete algumas na sua lista.`
+          }
+          action="Começar"
+          disabled={!canStart}
+          onStart={onStart}
+        />
       </ReviewSessionShell>
     );
   }
@@ -135,13 +117,12 @@ export function VisualReviewSession({
 
   const footer = (
     <ReviewActionFooter
-      theme={THEME}
       answered={answered}
       lastCorrect={lastCorrect}
       isExerciseReady={isExerciseReady}
       isLast={currentIdx + 1 >= total}
-      feedbackCorrect="Associação correta! A imagem fixou na memória."
-      feedbackWrong="Observe a imagem certa: reforça o vínculo visual."
+      feedbackCorrect="Isso mesmo! Palavra e imagem juntas."
+      feedbackWrong="Quase! Olhe bem a imagem certa antes de seguir."
       onSubmit={() => setSubmitTrigger((t) => t + 1)}
       onContinue={onContinue}
     />
@@ -155,7 +136,7 @@ export function VisualReviewSession({
         total={total}
         onCloseRequest={onClose}
       >
-        <p className="text-center text-sm p-6 text-text-muted">
+        <p className="text-center text-[15px] p-6 text-text-secondary">
           Preparando próxima palavra…
         </p>
       </ReviewSessionShell>
@@ -170,32 +151,13 @@ export function VisualReviewSession({
       onCloseRequest={onClose}
       footer={footer}
     >
-      <div className="flex min-h-0 flex-1 flex-col overflow-y-auto scrollbar-hide px-5 py-3 mx-auto max-w-lg w-full gap-4 sm:gap-5 animate-slide-up pb-[max(0.75rem,env(safe-area-inset-bottom))]">
-        {/* Curator challenge header */}
-        <div
-          className="rounded-2xl border-2 overflow-hidden"
-          style={{ borderColor: THEME.accent, backgroundColor: 'var(--color-surface)' }}
-        >
-          <div
-            className="px-4 py-2 flex items-center gap-2"
-            style={{ backgroundColor: THEME.accentBg }}
-          >
-            <Eye size={14} style={{ color: THEME.accent }} />
-            <span className="text-[10px] font-extrabold uppercase tracking-widest text-text-muted">
-              Desafio do curador
-            </span>
+      <div className="flex min-h-0 flex-1 flex-col overflow-y-auto scrollbar-hide px-5 py-3 mx-auto max-w-xl w-full [&>*:first-child]:mt-auto [&>*:last-child]:mb-auto gap-4 sm:gap-5 animate-slide-up pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+        <div className="flex items-center justify-between gap-3 pt-2">
+          <div className="min-w-0">
+            <p className="rv-label">Qual imagem mostra</p>
+            <h2 className="rv-title break-words">{exercise.data.targetWord}</h2>
           </div>
-          <div className="p-5 text-center">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-text-muted mb-2">
-              Qual imagem representa
-            </p>
-            <p className="font-display text-[clamp(1.5rem,6vw,1.875rem)] font-bold text-text-primary break-words">
-              {exercise.data.targetWord}
-            </p>
-            <div className="flex justify-center mt-3">
-              <AudioPlayerButton text={exercise.data.targetWord} language={language} size="md" />
-            </div>
-          </div>
+          <AudioPlayerButton text={exercise.data.targetWord} language={language} size="lg" />
         </div>
 
         <ImageMatchExercise

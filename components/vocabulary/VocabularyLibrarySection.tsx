@@ -1,8 +1,7 @@
 'use client';
 
 import { useMemo, useState, type ReactNode } from 'react';
-import { LayoutGrid, List, Search, X } from 'lucide-react';
-import { SectionHeading } from '@/components/ui/SectionHeading';
+import { ArrowDownAZ, Clock3, LayoutGrid, List, Search, X } from 'lucide-react';
 import { VocabCard } from '@/components/vocabulary/VocabCard';
 import { VocabListRow } from '@/components/vocabulary/VocabListRow';
 import { normalizeForSearch, type SrsFilter } from '@/utils/vocabPageHelpers';
@@ -10,7 +9,7 @@ import { stripDefiniteArticle } from '@/lib/frenchArticle';
 import type { UserVocabularyDocument, SupportedLanguage } from '@/types';
 
 /** Words shown before "Mostrar mais" in the recent view. */
-const PREVIEW_COUNT = 12;
+const PREVIEW_COUNT = 24;
 
 type SortMode = 'recent' | 'alpha';
 type LayoutMode = 'grid' | 'list';
@@ -32,9 +31,10 @@ type VocabularyLibrarySectionProps = {
   onLayoutChange: (mode: LayoutMode) => void;
   onEnrich: (word: string) => void;
   /** 'expression' = the Expressões tab: list only, no photos. */
-  kind?: 'word' | 'expression';
-  /** Palavras / Expressões switch, shown above the heading. */
-  tabs?: ReactNode;
+  kind: 'word' | 'expression';
+  wordCount: number;
+  expressionCount: number;
+  onKindChange: (kind: 'word' | 'expression') => void;
 };
 
 function getFirstSeenMs(item: UserVocabularyDocument): number {
@@ -49,34 +49,27 @@ function Segmented<T extends string>({
 }: {
   label: string;
   value: T;
-  options: { key: T; label: string; icon?: ReactNode }[];
+  options: { key: T; label: string; icon?: ReactNode; count?: number }[];
   onChange: (value: T) => void;
 }) {
   return (
-    <div className="flex rounded-lg border border-border bg-surface-raised p-0.5" role="group" aria-label={label}>
-      {options.map((option) => {
-        const active = value === option.key;
-        return (
-          <button
-            key={option.key}
-            type="button"
-            aria-pressed={active}
-            aria-label={option.icon ? option.label : undefined}
-            title={option.icon ? option.label : undefined}
-            onClick={() => onChange(option.key)}
-            className={`flex min-h-[32px] items-center justify-center rounded-md px-2.5 text-[13px] font-semibold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
-              active ? 'bg-surface text-text-primary shadow-sm' : 'text-text-muted hover:text-text-primary'
-            }`}
-          >
-            {option.icon ?? option.label}
-          </button>
-        );
-      })}
+    <div className="vb-seg" role="group" aria-label={label}>
+      {options.map(({ key, label: text, icon, count }) => (
+        <button
+          key={key}
+          type="button"
+          aria-pressed={value === key}
+          aria-label={icon ? text : undefined}
+          title={icon ? text : undefined}
+          onClick={() => onChange(key)}
+        >
+          {icon ?? text}
+          {count !== undefined && <span className="vb-seg-count">{count}</span>}
+        </button>
+      ))}
     </div>
   );
 }
-
-export { Segmented as VocabSegmented };
 
 export function VocabularyLibrarySection({
   items,
@@ -93,8 +86,10 @@ export function VocabularyLibrarySection({
   onSrsFilterChange,
   onLayoutChange,
   onEnrich,
-  kind = 'word',
-  tabs,
+  kind,
+  wordCount,
+  expressionCount,
+  onKindChange,
 }: VocabularyLibrarySectionProps) {
   const isExpressions = kind === 'expression';
   // Phrases have no photo, so they always show as a list.
@@ -129,13 +124,12 @@ export function VocabularyLibrarySection({
   function renderItems(list: UserVocabularyDocument[]) {
     if (effectiveLayout === 'grid') {
       return (
-        <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4">
-          {list.map((item, idx) => (
+        <div className="vb-cards">
+          {list.map((item) => (
             <VocabCard
               key={item.id}
               item={item}
               language={language}
-              animDelay={Math.min(idx, 12) * 30}
               onEnrich={onEnrich}
               enriching={enrichingWords.has(item.word)}
             />
@@ -144,7 +138,7 @@ export function VocabularyLibrarySection({
       );
     }
     return (
-      <ul className="flex flex-col gap-2">
+      <ul className="vb-rows">
         {list.map((item) => (
           <li key={item.id}>
             <VocabListRow item={item} language={language} onEnrich={onEnrich} enriching={enrichingWords.has(item.word)} />
@@ -154,105 +148,80 @@ export function VocabularyLibrarySection({
     );
   }
 
-  const viewControls = (
-    <div className="flex items-center gap-1.5">
-      <Segmented
-        label="Ordenar"
-        value={sort}
-        onChange={setSort}
-        options={[
-          { key: 'recent', label: 'Recentes' },
-          { key: 'alpha', label: 'A–Z' },
-        ]}
-      />
-      {!isExpressions && <Segmented
-        label="Mostrar como"
-        value={layoutMode}
-        onChange={onLayoutChange}
-        options={[
-          { key: 'grid', label: 'Cartões com imagem', icon: <LayoutGrid size={15} aria-hidden /> },
-          { key: 'list', label: 'Lista', icon: <List size={15} aria-hidden /> },
-        ]}
-      />}
-    </div>
-  );
-
   // Searching or filtering: one flat list, alphabetical when sorted so.
   const flatList = sort === 'alpha' ? byLetter.flatMap(([, list]) => list) : byRecent;
   const visible = showAll || isFiltered ? flatList : flatList.slice(0, PREVIEW_COUNT);
   const hiddenCount = flatList.length - visible.length;
 
   return (
-    <section aria-labelledby="words-heading" className="flex flex-col gap-4">
-      {tabs}
-      <SectionHeading
-        id="words-heading"
-        title={isExpressions ? 'Suas expressões' : 'Suas palavras'}
-        description={isExpressions
-          ? `${totalCount} ${totalCount === 1 ? 'expressão vista' : 'expressões vistas'} nas lições.`
-          : `${totalCount} ${totalCount === 1 ? 'palavra vista' : 'palavras vistas'} nas lições. Os verbos ficam na página Verbos.`}
-        aside={
-          <div className="hidden sm:block">{viewControls}</div>
-        }
-      />
-
-      {/* Search */}
-      <div className="relative">
-        <Search size={18} className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-text-muted" aria-hidden />
-        <input
-          type="search"
-          value={searchQuery}
-          onChange={(e) => onSearchChange(e.target.value)}
-          placeholder={isExpressions ? 'Buscar expressão ou tradução' : 'Buscar palavra ou tradução'}
-          aria-label={isExpressions ? 'Buscar nas suas expressões' : 'Buscar nas suas palavras'}
-          autoComplete="off"
-          autoCapitalize="none"
-          spellCheck={false}
-          className="h-12 w-full rounded-xl border border-border-strong bg-surface pl-11 pr-10 text-base text-text-primary placeholder:text-text-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:border-transparent [&::-webkit-search-cancel-button]:hidden"
+    <section aria-labelledby="words-heading" className="vb-words">
+      <div className="vb-words-head">
+        <h2 id="words-heading" className="vb-title vb-words-title">
+          {isExpressions ? 'Suas expressões' : 'Suas palavras'}
+        </h2>
+        <Segmented
+          label="Tipo de item"
+          value={kind}
+          onChange={onKindChange}
+          options={[
+            { key: 'word', label: 'Palavras', count: wordCount },
+            { key: 'expression', label: 'Expressões', count: expressionCount },
+          ]}
         />
-        {searchQuery && (
-          <button
-            type="button"
-            onClick={() => onSearchChange('')}
-            aria-label="Limpar busca"
-            className="absolute right-1.5 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-lg text-text-muted hover:text-text-primary cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-          >
-            <X size={16} />
-          </button>
+      </div>
+
+      <div className="vb-tools">
+        <div className="vb-search">
+          <Search size={18} aria-hidden="true" />
+          <input
+            type="search"
+            value={searchQuery}
+            onChange={(e) => onSearchChange(e.target.value)}
+            placeholder={isExpressions ? 'Buscar expressão' : 'Buscar palavra'}
+            aria-label={isExpressions ? 'Buscar nas suas expressões' : 'Buscar nas suas palavras'}
+            autoComplete="off"
+            autoCapitalize="none"
+            spellCheck={false}
+          />
+          {searchQuery && (
+            <button type="button" onClick={() => onSearchChange('')} aria-label="Limpar busca">
+              <X size={17} />
+            </button>
+          )}
+        </div>
+        <Segmented
+          label="Ordenar"
+          value={sort}
+          onChange={setSort}
+          options={[
+            { key: 'recent', label: 'Recentes', icon: <Clock3 size={17} aria-hidden="true" /> },
+            { key: 'alpha', label: 'De A a Z', icon: <ArrowDownAZ size={18} aria-hidden="true" /> },
+          ]}
+        />
+        {!isExpressions && (
+          <Segmented
+            label="Mostrar como"
+            value={layoutMode}
+            onChange={onLayoutChange}
+            options={[
+              { key: 'grid', label: 'Cartões com imagem', icon: <LayoutGrid size={17} aria-hidden="true" /> },
+              { key: 'list', label: 'Lista', icon: <List size={18} aria-hidden="true" /> },
+            ]}
+          />
         )}
       </div>
 
-      {/* Stage filter */}
-      <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filtrar por estágio">
-        {filters.map(({ key, label, count }) => {
-          const active = srsFilter === key;
-          return (
-            <button
-              key={key}
-              type="button"
-              aria-pressed={active}
-              onClick={() => onSrsFilterChange(key)}
-              className={`flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[13px] font-semibold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
-                active ? 'border-transparent' : 'border-border bg-surface text-text-secondary hover:border-border-strong hover:text-text-primary'
-              }`}
-              style={
-                active
-                  ? {
-                      color: 'var(--color-on-cover)',
-                      background: 'linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)',
-                    }
-                  : undefined
-              }
-            >
-              {label}
-              <span className={`tabular-nums ${active ? 'opacity-80' : 'text-text-muted'}`}>{count}</span>
-            </button>
-          );
-        })}
+      <div className="vb-filters" role="group" aria-label="Filtrar por estágio">
+        {filters.map(({ key, label, count }) => (
+          <button key={key} type="button" aria-pressed={srsFilter === key} onClick={() => onSrsFilterChange(key)}>
+            {label}
+            <span>{count}</span>
+          </button>
+        ))}
       </div>
 
-      <div className="sm:hidden">{viewControls}</div>
-
+      {/* Only this part scrolls */}
+      <div key={`${kind}-${sort}-${srsFilter}`} className="vb-list" tabIndex={-1}>
       {items.length === 0 ? (
         <div className="flex flex-col items-center gap-2 rounded-xl border border-dashed border-border-strong px-6 py-8 text-center">
           <p className="font-display text-[17px] font-bold text-text-primary">{isExpressions ? 'Nenhuma expressão encontrada' : 'Nenhuma palavra encontrada'}</p>
@@ -265,7 +234,7 @@ export function VocabularyLibrarySection({
               onSearchChange('');
               onSrsFilterChange('all');
             }}
-            className="mt-1 rounded-lg px-3 py-2 text-sm font-bold text-primary hover:bg-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary dark:text-text-primary"
+            className="mt-1 rounded-lg px-3 py-2 text-sm font-bold text-text-primary hover:bg-surface-raised cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
           >
             {isExpressions ? 'Ver todas as expressões' : 'Ver todas as palavras'}
           </button>
@@ -307,13 +276,14 @@ export function VocabularyLibrarySection({
             <button
               type="button"
               onClick={() => setShowAll(true)}
-              className="self-center rounded-xl px-4 py-2.5 text-sm font-bold text-primary hover:bg-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary dark:text-text-primary"
+              className="self-center rounded-xl px-4 py-2.5 text-sm font-bold text-text-primary hover:bg-surface-raised cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               Mostrar mais {hiddenCount}
             </button>
           )}
         </>
       )}
+      </div>
     </section>
   );
 }

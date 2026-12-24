@@ -29,7 +29,7 @@ export function VocabEnrichButton({
         type="button"
         onClick={onClick}
         disabled={loading}
-        className="flex items-center gap-1 rounded-lg px-2.5 py-1 text-[10px] font-bold transition-all active:scale-95 disabled:opacity-60 shrink-0"
+        className="flex items-center gap-1 rounded-lg min-h-8 px-2.5 py-1 text-[13px] font-bold transition-all active:scale-95 disabled:opacity-60 shrink-0"
         style={{
           backgroundColor: 'var(--color-primary-light)',
           color: 'var(--color-primary)',
@@ -37,7 +37,7 @@ export function VocabEnrichButton({
           cursor: loading ? 'wait' : 'pointer',
         }}
       >
-        {loading ? <Loader2 size={11} className="animate-spin" /> : <Sparkles size={11} />}
+        {loading ? <Loader2 size={13} className="animate-spin" /> : <Sparkles size={13} />}
         {label}
       </button>
     );

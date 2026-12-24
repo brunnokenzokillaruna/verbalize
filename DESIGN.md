@@ -158,6 +158,13 @@ A lesson is one page of the same passport (`LessonDesk`, also used by the music 
 - Each scene is a painted object (`public/roleplay/<id>.webp`) on a cream card, in the dark theme too. A new preset needs an object and a place.
 - `PaintedDesk` is the blue tabletop, `paintedThemeCss` gives the painted colour tokens to a page, and `LevelMenu` is the wax-seal level button.
 
+### The vocabulary page
+
+- One spread of the passport (`.vb-*` in `components/vocabulary/vocabularyCss.ts`) with the height of the window. Left page: the library painting, Tuca and today's review. Right page: the words, and only their list scrolls. Phones show one page at a time, behind two tabs.
+- A word is a card with its photo. Words with no photo show the painted luggage tag (`public/vocabulary/etiqueta.webp`), which always sits on cream.
+- Reviews open in `ReviewDesk`: one page on the painted table, with the leather strip on top (close, progress, count) and one ochre button at the bottom. Answers never sit on top of the card.
+- In "Em frases", the word is hidden until the learner answers when the word itself is the answer.
+
 ### Waiting screens
 
 Outside lessons, a whole-page wait is `PassportLoader`: the closed passport with Tuca behind it, on the painted table (`desk`) or inside a page (`page`). The title says what is being prepared. Waits inside a button or a card keep the small spinner.

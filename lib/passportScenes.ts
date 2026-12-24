@@ -21,6 +21,7 @@ export const SCENES = {
   farmacia: scene('farmacia', '66%'),
   hotel: scene('hotel', '72%'),
   palco: scene('palco', '70%'),
+  biblioteca: scene('biblioteca', '52%'),
 };
 
 /** Words in a theme's name that place it somewhere. The first match wins. */

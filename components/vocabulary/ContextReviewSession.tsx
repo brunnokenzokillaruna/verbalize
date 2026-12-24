@@ -89,7 +89,6 @@ export function ContextReviewSession({
 
   const footer = (
     <ReviewActionFooter
-      theme={THEME}
       answered={answered}
       lastCorrect={lastCorrect}
       isExerciseReady={isExerciseReady}
@@ -113,13 +112,13 @@ export function ContextReviewSession({
       onCloseRequest={onClose}
       footer={footer}
     >
-      <div className="flex min-h-0 flex-1 flex-col overflow-y-auto scrollbar-hide px-5 pt-3 mx-auto max-w-lg w-full animate-slide-up pb-[max(1rem,env(safe-area-inset-bottom))]">
+      <div className="flex min-h-0 flex-1 flex-col overflow-y-auto scrollbar-hide px-5 pt-5 mx-auto max-w-xl w-full animate-slide-up pb-[max(1rem,env(safe-area-inset-bottom))]">
         <VocabReviewExerciseFrame
-          theme={THEME}
           exerciseType={exerciseType}
           word={currentItem.word}
           translation={sessionWord?.translation}
           wordImage={wordImage}
+          answered={answered}
           language={language}
         >
           {exercise.type === 'context-choice' && (
