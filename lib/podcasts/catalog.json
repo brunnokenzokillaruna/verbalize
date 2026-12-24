@@ -6,5 +6,21 @@
     "title": "Allô, je suis où ?",
     "goal": "Descubra por telefone onde o Lucas foi parar no aeroporto.",
     "duration": 92.01
+  },
+  {
+    "id": "fr-monsieur-gagne",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-007",
+    "title": "Monsieur Gagné",
+    "goal": "Ouça a maior confusão de sobrenome que um balcão de aeroporto já viu.",
+    "duration": 105.06
+  },
+  {
+    "id": "fr-bienvenue-a-l-aeroport",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-013",
+    "title": "Bienvenue à l'aéroport",
+    "goal": "Descubra por que o trem do Lucas está cheio de malas.",
+    "duration": 95.69
   }
 ]

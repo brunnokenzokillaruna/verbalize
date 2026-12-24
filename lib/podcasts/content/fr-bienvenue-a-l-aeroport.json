@@ -1,0 +1,752 @@
+{
+  "id": "fr-bienvenue-a-l-aeroport",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-013",
+  "title": "Bienvenue à l'aéroport",
+  "titlePt": "Bem-vindo ao aeroporto",
+  "goal": "Descubra por que o trem do Lucas está cheio de malas.",
+  "image": {
+    "src": "/images/lessons/gare-guichet.webp",
+    "alt": "A agente vende um bilhete na estação"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-03.mp3",
+  "duration": 95.69,
+  "words": [
+    {
+      "word": "le train",
+      "pt": "o trem"
+    },
+    {
+      "word": "pour",
+      "pt": "para"
+    },
+    {
+      "word": "le centre",
+      "pt": "o centro"
+    },
+    {
+      "word": "ça y est",
+      "pt": "pronto, consegui"
+    },
+    {
+      "word": "tout le monde",
+      "pt": "todo mundo"
+    },
+    {
+      "word": "une valise",
+      "pt": "uma mala"
+    }
+  ],
+  "question": {
+    "text": "Aonde o trem do Lucas chegou?",
+    "options": [
+      "À Gare du Nord",
+      "Ao hotel",
+      "Ao aeroporto, de novo"
+    ],
+    "answer": "Ao aeroporto, de novo",
+    "why": "Ele pegou o trem no sentido errado e só mudou de terminal."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Bonjour, madame. Je vais au centre de Paris.",
+      "pt": "Bom dia, senhora. Vou ao centro de Paris.",
+      "times": [
+        [5.45, 5.82],
+        [5.88, 6.25],
+        [6.57, 6.65],
+        [6.73, 6.81],
+        [6.85, 6.89],
+        [7.05, 7.29],
+        [7.37, 7.45],
+        [7.53, 8.05]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Agente",
+      "text": "Au centre ? Vous avez le bus, le taxi et le RER.",
+      "pt": "Ao centro? O senhor tem o ônibus, o táxi e o RER.",
+      "times": [
+        [8.34, 8.42],
+        [8.5, 9.22],
+        [9.38, 9.54],
+        [9.66, 9.78],
+        [9.82, 9.86],
+        [9.94, 10.5],
+        [10.54, 10.58],
+        [10.66, 11.14],
+        [11.38, 11.46],
+        [11.54, 11.62],
+        [11.7, 12.48]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Le taxi, c'est pour moi ?",
+      "pt": "O táxi é para mim?",
+      "times": [
+        [12.75, 12.91],
+        [12.99, 13.55],
+        [13.6, 13.71],
+        [13.75, 13.79],
+        [13.87, 14.23]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Agente",
+      "text": "Le taxi ? C'est cinquante-cinq dollars, monsieur.",
+      "pt": "O táxi? São cinquenta e cinco dólares, senhor.",
+      "times": [
+        [14.52, 14.6],
+        [14.68, 15.32],
+        [15.56, 15.8],
+        [15.88, 16.28],
+        [16.36, 16.68],
+        [16.8, 17.22]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Oh là là !",
+      "pt": "Nossa!",
+      "say": "[gasps] Oh là là !",
+      "times": [
+        [18.21, 18.29],
+        [18.37, 18.45],
+        [18.65, 19.11]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Agente",
+      "text": "Le RER, alors ?",
+      "pt": "O RER, então?",
+      "say": "[laughs] Le RER, alors ?",
+      "times": [
+        [20.54, 20.7],
+        [20.86, 21.3],
+        [21.34, 21.88]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Un billet de RER, s'il vous plaît.",
+      "pt": "Um bilhete de RER, por favor.",
+      "times": [
+        [22.23, 22.31],
+        [22.39, 22.71],
+        [22.75, 22.79],
+        [22.95, 23.47],
+        [23.51, 23.59],
+        [23.67, 23.75],
+        [23.83, 24.19]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Agente",
+      "text": "Voilà. Le quai est à gauche.",
+      "pt": "Aqui está. A plataforma fica à esquerda.",
+      "times": [
+        [24.48, 24.88],
+        [25.28, 25.44],
+        [25.52, 25.68],
+        [25.76, 25.92],
+        [25.96, 26],
+        [26.08, 26.68]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "À gauche, comme ça ?",
+      "pt": "À esquerda, assim?",
+      "times": [
+        [26.97, 27.05],
+        [27.13, 27.69],
+        [27.73, 27.85],
+        [27.93, 28.31]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Agente",
+      "text": "Non, monsieur. Ça, c'est à droite.",
+      "pt": "Não, senhor. Isso é a direita.",
+      "times": [
+        [28.66, 28.98],
+        [29.06, 29.7],
+        [29.78, 30.18],
+        [30.23, 30.34],
+        [30.38, 30.42],
+        [30.5, 31.1]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Merci ! Au revoir !",
+      "pt": "Obrigado! Até logo!",
+      "say": "[laughs] Merci ! Au revoir !",
+      "times": [
+        [32.03, 32.79],
+        [32.83, 32.91],
+        [32.95, 33.77]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Allô, Camille ? Ça y est, je suis dans le train !",
+      "pt": "Alô, Camille? Pronto, estou no trem!",
+      "say": "[excited] Allô, Camille ? Ça y est, je suis dans le train !",
+      "times": [
+        [34.12, 34.44],
+        [34.52, 35.27],
+        [35.29, 35.4],
+        [35.44, 35.48],
+        [35.56, 35.88],
+        [35.92, 35.96],
+        [36.04, 36.2],
+        [36.23, 36.28],
+        [36.32, 36.36],
+        [36.44, 36.92]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Bravo ! Tu as ton billet ?",
+      "pt": "Parabéns! Você está com o bilhete?",
+      "times": [
+        [37.33, 38.16],
+        [38.18, 38.21],
+        [38.29, 38.37],
+        [38.41, 38.45],
+        [38.53, 38.97]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Oui ! J'ai mon billet, mon sac et mon café !",
+      "pt": "Sim! Estou com o bilhete, a mochila e o café!",
+      "times": [
+        [39.34, 39.94],
+        [39.98, 40.14],
+        [40.22, 40.3],
+        [40.38, 40.86],
+        [40.94, 41.02],
+        [41.1, 41.5],
+        [41.58, 41.66],
+        [41.74, 41.82],
+        [41.9, 42.32]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Super ! Tu vas à la gare du Nord ?",
+      "pt": "Que bom! Você vai para a Gare du Nord?",
+      "times": [
+        [42.79, 43.64],
+        [43.7, 43.75],
+        [43.79, 43.83],
+        [43.91, 43.94],
+        [43.96, 43.99],
+        [44.07, 44.23],
+        [44.27, 44.31],
+        [44.39, 44.81]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Oui ! On va à Paris ! Tout le monde a des valises !",
+      "pt": "Sim! Vamos para Paris! Todo mundo está com mala!",
+      "say": "[excited] Oui ! On va à Paris ! Tout le monde a des valises !",
+      "times": [
+        [45.2, 45.81],
+        [45.87, 45.92],
+        [46, 46.08],
+        [46.16, 46.24],
+        [46.44, 47.06],
+        [47.08, 47.12],
+        [47.2, 47.28],
+        [47.32, 47.44],
+        [47.48, 47.52],
+        [47.6, 47.68],
+        [47.76, 48.33]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Des valises ? Où vont les valises ?",
+      "pt": "Malas? Para onde vão as malas?",
+      "say": "[confused] Des valises ? Où vont les valises ?",
+      "times": [
+        [48.73, 48.81],
+        [48.89, 49.88],
+        [49.9, 49.97],
+        [50.01, 50.17],
+        [50.25, 50.33],
+        [50.41, 50.93]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Elles vont à l'hôtel, comme moi.",
+      "pt": "Vão para o hotel, como eu.",
+      "times": [
+        [51.26, 51.38],
+        [51.43, 51.54],
+        [51.57, 51.59],
+        [51.62, 52.26],
+        [52.3, 52.42],
+        [52.5, 52.92]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "À l'hôtel ? Toutes les valises ?",
+      "pt": "Para o hotel? Todas as malas?",
+      "times": [
+        [53.23, 53.31],
+        [53.35, 54.3],
+        [54.32, 54.51],
+        [54.55, 54.59],
+        [54.67, 55.27]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Oui ! Et les personnes aussi. Elles sont contentes !",
+      "pt": "Sim! E as pessoas também. Estão contentes!",
+      "times": [
+        [55.64, 56.23],
+        [56.25, 56.28],
+        [56.36, 56.44],
+        [56.6, 56.84],
+        [56.96, 57.48],
+        [57.52, 57.64],
+        [57.68, 57.88],
+        [58.12, 58.62]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Et le train va où, Lucas ?",
+      "pt": "E o trem vai para onde, Lucas?",
+      "say": "[curious] Et le train va où, Lucas ?",
+      "times": [
+        [58.93, 59.01],
+        [59.05, 59.09],
+        [59.17, 59.33],
+        [59.41, 59.57],
+        [59.65, 59.89],
+        [59.97, 60.43]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Au centre ! Enfin… je pense.",
+      "pt": "Para o centro! Quer dizer... eu acho.",
+      "times": [
+        [60.74, 60.78],
+        [60.94, 61.79],
+        [61.85, 62.54],
+        [62.62, 62.7],
+        [62.78, 63.3]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Lucas… le nom de la gare, s'il te plaît.",
+      "pt": "Lucas... o nome da estação, por favor.",
+      "times": [
+        [63.67, 64.55],
+        [64.59, 64.63],
+        [64.79, 64.95],
+        [65.03, 65.11],
+        [65.19, 65.27],
+        [65.31, 65.62],
+        [65.64, 65.75],
+        [65.83, 65.91],
+        [65.99, 66.37]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Le train est à la gare, là.",
+      "pt": "O trem está na estação agora.",
+      "times": [
+        [66.64, 66.8],
+        [66.88, 67.12],
+        [67.2, 67.36],
+        [67.39, 67.41],
+        [67.44, 67.52],
+        [67.6, 68.08],
+        [68.2, 68.5]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Super ! C'est quelle gare ?",
+      "pt": "Que bom! Que estação é?",
+      "times": [
+        [68.89, 69.65],
+        [69.69, 69.77],
+        [69.85, 70.01],
+        [70.05, 70.5]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Un moment… « Aéroport Charles-de-Gaulle ».",
+      "pt": "Um momento... “Aeroporto Charles de Gaulle”.",
+      "say": "[hesitates] Un moment… « Aéroport Charles-de-Gaulle ».",
+      "times": [
+        [71.14, 71.22],
+        [71.3, 72.34],
+        [72.38, 73.14],
+        [73.3, 74.17]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Pardon ? Encore une fois ?",
+      "pt": "Como? De novo?",
+      "say": "[surprised] Pardon ? Encore une fois ?",
+      "times": [
+        [74.5, 75.28],
+        [75.34, 75.47],
+        [75.55, 75.63],
+        [75.71, 76.09]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "« Aéroport »… Oh.",
+      "pt": "“Aeroporto”... Ah.",
+      "times": [
+        [76.42, 78.09],
+        [78.12, 78.66]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Tu es à l'aéroport !",
+      "pt": "Você está no aeroporto!",
+      "say": "[laughs] Tu es à l'aéroport !",
+      "times": [
+        [79.89, 79.97],
+        [80.05, 80.21],
+        [80.29, 80.37],
+        [80.45, 81.69]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Encore ?",
+      "pt": "De novo?",
+      "say": "[sighs] Encore ?",
+      "times": [
+        [82.86, 83.58]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Tu vas de l'aéroport… à l'aéroport !",
+      "pt": "Você vai do aeroporto... para o aeroporto!",
+      "times": [
+        [83.95, 83.99],
+        [84.15, 84.31],
+        [84.47, 84.55],
+        [84.63, 85.75],
+        [85.79, 85.83],
+        [85.91, 86.83]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "Bonjour, l'aéroport. C'est encore moi.",
+      "pt": "Oi, aeroporto. Sou eu de novo.",
+      "say": "[sighs] Bonjour, l'aéroport. C'est encore moi.",
+      "times": [
+        [88.32, 88.72],
+        [88.8, 89.52],
+        [89.76, 89.92],
+        [90, 90.16],
+        [90.24, 90.66]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Camille",
+      "text": "Change de quai, Lucas ! Je suis à la gare !",
+      "pt": "Troque de plataforma, Lucas! Estou na estação!",
+      "say": "[laughs] Change de quai, Lucas ! Je suis à la gare !",
+      "times": [
+        [91.85, 92.09],
+        [92.17, 92.25],
+        [92.33, 92.65],
+        [92.73, 93.25],
+        [93.29, 93.37],
+        [93.45, 93.61],
+        [93.65, 93.69],
+        [93.77, 93.85],
+        [93.93, 94.49]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Que transporte Lucas escolhe?",
+      "options": [
+        "O táxi",
+        "O ônibus",
+        "O RER"
+      ],
+      "answer": "O RER",
+      "why": "Ele pede un billet de RER.",
+      "lineId": "l9"
+    },
+    {
+      "text": "O que ele nota nos outros passageiros?",
+      "options": [
+        "Todos estão dormindo.",
+        "Todos falam português.",
+        "Todos estão com mala."
+      ],
+      "answer": "Todos estão com mala.",
+      "why": "É uma pista: o trem leva ao aeroporto, e não a Paris.",
+      "lineId": "l18"
+    },
+    {
+      "text": "Por que Camille pede o nome da estação?",
+      "options": [
+        "Porque quer comprar um bilhete.",
+        "Porque ela também está perdida.",
+        "Porque desconfia que ele está no sentido errado."
+      ],
+      "answer": "Porque desconfia que ele está no sentido errado.",
+      "why": "As malas dos passageiros a deixaram desconfiada.",
+      "lineId": "l25"
+    }
+  ],
+  "choice": {
+    "prompt": "A agente explica as plataformas. Mande Lucas para a certa.",
+    "caller": "Agente",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-03-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Agente",
+        "text": "Le quai dix, c'est pour les bus. Le quai onze, c'est pour la gare du Nord.",
+        "pt": "A plataforma dez é para os ônibus. A plataforma onze é para a Gare du Nord.",
+        "times": [
+          [0.3, 0.42],
+          [0.46, 0.58],
+          [0.62, 1.02],
+          [1.26, 1.41],
+          [1.42, 1.56],
+          [1.58, 1.65],
+          [1.66, 2.06],
+          [2.62, 2.7],
+          [2.74, 2.94],
+          [3.02, 3.58],
+          [3.63, 3.74],
+          [3.78, 3.82],
+          [3.9, 3.98],
+          [4.02, 4.14],
+          [4.22, 4.3],
+          [4.38, 5]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Agente",
+        "text": "Et le quai douze, c'est pour l'aéroport.",
+        "pt": "E a plataforma doze é para o aeroporto.",
+        "times": [
+          [5.27, 5.45],
+          [5.51, 5.63],
+          [5.67, 5.79],
+          [5.83, 6.47],
+          [6.52, 6.63],
+          [6.67, 6.71],
+          [6.79, 7.69]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Euh… Je vais à la gare du Nord. Quel quai ?",
+        "pt": "É... Eu vou à Gare du Nord. Qual plataforma?",
+        "times": [
+          [8, 8.72],
+          [8.88, 8.96],
+          [9.04, 9.12],
+          [9.15, 9.17],
+          [9.2, 9.28],
+          [9.36, 9.52],
+          [9.6, 9.68],
+          [9.72, 10.48],
+          [10.52, 10.64],
+          [10.72, 11.12]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Quai 12",
+        "pt": "Plataforma 12",
+        "right": false,
+        "image": {
+          "src": "/images/lessons/etre-retard.webp",
+          "alt": "Lucas corre pelo aeroporto com a mala"
+        },
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "« Bienvenue à l'aéroport ». Oh non.",
+            "pt": "“Bem-vindo ao aeroporto”. Ah, não.",
+            "say": "[sighs] « Bienvenue à l'aéroport ». Oh non.",
+            "times": [
+              [13.08, 13.48],
+              [13.56, 13.59],
+              [13.61, 14.8],
+              [14.84, 15.08],
+              [15.32, 15.96]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Quai 10",
+        "pt": "Plataforma 10",
+        "right": false,
+        "image": {
+          "src": "/images/lessons/transportes.webp",
+          "alt": "Um ônibus e um táxi em Paris"
+        },
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Le bus va au parking. Je suis au parking, Camille !",
+            "pt": "O ônibus vai para o estacionamento. Estou no estacionamento, Camille!",
+            "say": "[sighs] Le bus va au parking. Je suis au parking, Camille !",
+            "times": [
+              [17.76, 17.84],
+              [17.92, 18.16],
+              [18.24, 18.32],
+              [18.36, 18.4],
+              [18.48, 19.28],
+              [19.52, 19.6],
+              [19.68, 19.84],
+              [19.92, 20],
+              [20.16, 20.56],
+              [20.64, 21.2]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Quai 11",
+        "pt": "Plataforma 11",
+        "right": true,
+        "image": {
+          "src": "/images/lessons/aller-gare.webp",
+          "alt": "Lucas e Camille na plataforma, ao lado do trem"
+        },
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Voilà le train de Lucas ! Lucas, je suis là, sur le quai !",
+            "pt": "Lá vem o trem do Lucas! Lucas, estou aqui, na plataforma!",
+            "say": "[excited] Voilà le train de Lucas ! Lucas, je suis là, sur le quai !",
+            "times": [
+              [22.28, 22.52],
+              [22.6, 22.68],
+              [22.76, 22.84],
+              [22.88, 22.92],
+              [23.04, 23.8],
+              [23.88, 24.2],
+              [24.28, 24.36],
+              [24.4, 24.52],
+              [24.6, 24.84],
+              [24.92, 25],
+              [25.08, 25.16],
+              [25.2, 25.66]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Lucas",
+            "text": "Je suis à Paris ! Pour de vrai !",
+            "pt": "Estou em Paris! De verdade!",
+            "times": [
+              [25.97, 26.13],
+              [26.21, 26.37],
+              [26.45, 26.53],
+              [26.73, 27.3],
+              [27.36, 27.41],
+              [27.49, 27.57],
+              [27.65, 28.29]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

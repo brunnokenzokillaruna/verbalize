@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
-import { Loader2, Pause, Phone, RotateCcw } from 'lucide-react';
+import { Loader2, Pause, Phone, Play, RotateCcw } from 'lucide-react';
 import { STAGE } from '@/components/lesson/scripted/LessonFrame';
 import {
   FOCUS_RING,
@@ -25,9 +25,27 @@ const stretch = (lines: PodcastLine[]): [number, number] => [
   lineEnd(lines[lines.length - 1]),
 ];
 
+const WORDS = {
+  phone: {
+    waiting: 'está ligando',
+    talking: 'na linha',
+    done: 'desligou',
+    start: 'Atender',
+    first: 'Atenda a ligação',
+  },
+  here: {
+    waiting: 'quer falar',
+    talking: 'falando',
+    done: 'terminou',
+    start: 'Ouvir',
+    first: 'Ouça a cena',
+  },
+};
+
 /** The learner takes the call and decides. Every answer has its own ending; one is the right one. */
 export function ChoiceStage({ podcast, scenePlayer: player, onDetail, onNext }: PodcastStageProps) {
   const { choice, language } = podcast;
+  const words = choice.onPhone ? WORDS.phone : WORDS.here;
   const { play } = useSoundEffects();
   const [answered, setAnswered] = useState(false);
   const [showText, setShowText] = useState(false);
@@ -94,7 +112,7 @@ export function ChoiceStage({ podcast, scenePlayer: player, onDetail, onNext }: 
         <TucaSays expression={ending.right ? 'animado' : 'quase'}>
           {ending.right
             ? 'Você entendeu a pista e salvou o dia! Toque nas falas para ouvir de novo.'
-            : 'Escapou! Mas rendeu uma boa risada. Atenda de novo e procure a pista.'}
+            : 'Escapou! Mas rendeu uma boa risada. Ouça de novo e procure a pista.'}
         </TucaSays>
         {failed}
         <NextBar
@@ -110,7 +128,7 @@ export function ChoiceStage({ podcast, scenePlayer: player, onDetail, onNext }: 
       <section
         className="text-branco flex items-center gap-4 rounded-3xl px-4 py-3.5"
         style={{ backgroundColor: MUSIC_COVER }}
-        aria-label={`Ligação: ${choice.caller}`}
+        aria-label={`Ouvir ${choice.caller}`}
       >
         {portrait && (
           <Image
@@ -118,12 +136,12 @@ export function ChoiceStage({ podcast, scenePlayer: player, onDetail, onNext }: 
             alt=""
             width={64}
             height={64}
-            className={`border-branco/50 h-16 w-16 shrink-0 rounded-full border-2 object-cover ${answered ? '' : 'animate-pulse'}`}
+            className={`border-branco/50 short:h-12 short:w-12 h-16 w-16 shrink-0 rounded-full border-2 object-cover ${answered ? '' : 'animate-pulse'}`}
           />
         )}
         <p className="min-w-0 flex-1 text-[15px]">
           <strong className="font-display block text-[20px] leading-tight">{choice.caller}</strong>
-          {!answered ? 'está ligando' : player.isPlaying ? 'na linha' : 'desligou'}
+          {!answered ? words.waiting : player.isPlaying ? words.talking : words.done}
         </p>
         <button
           type="button"
@@ -138,10 +156,12 @@ export function ChoiceStage({ podcast, scenePlayer: player, onDetail, onNext }: 
             <Pause size={20} aria-hidden />
           ) : answered ? (
             <RotateCcw size={19} aria-hidden />
-          ) : (
+          ) : choice.onPhone ? (
             <Phone size={20} aria-hidden />
+          ) : (
+            <Play size={20} fill="currentColor" aria-hidden />
           )}
-          {player.isPlaying ? 'Pausar' : answered ? 'De novo' : 'Atender'}
+          {player.isPlaying ? 'Pausar' : answered ? 'De novo' : words.start}
         </button>
       </section>
 
@@ -195,9 +215,7 @@ export function ChoiceStage({ podcast, scenePlayer: player, onDetail, onNext }: 
       {failed}
       <NextBar
         label="Escolher"
-        disabledLabel={
-          !answered ? 'Atenda a ligação' : !heard ? 'Ouça até o fim' : 'Escolha um final'
-        }
+        disabledLabel={!answered ? words.first : !heard ? 'Ouça até o fim' : 'Escolha um final'}
         onClick={() => {}}
       />
     </div>
