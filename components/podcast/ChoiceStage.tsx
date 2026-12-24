@@ -93,7 +93,7 @@ export function ChoiceStage({ podcast, scenePlayer: player, onDetail, onNext }: 
       <div key={ending.text} className={STAGE}>
         <h1 className="font-display text-text-primary short:text-[21px] text-[23px] leading-tight font-bold">
           <span lang={language}>{ending.text}</span>
-          {ending.pt !== ending.text && (
+          {ending.pt !== ending.text.replace(/\s/g, ' ') && (
             <span className="text-text-secondary font-body block text-[16px] font-normal">
               {ending.pt}
             </span>
@@ -124,7 +124,10 @@ export function ChoiceStage({ podcast, scenePlayer: player, onDetail, onNext }: 
 
   return (
     <div className={STAGE}>
-      <StageTitle sub={choice.prompt}>A sua vez</StageTitle>
+      {/* With the text and the answers on screen, a small phone has no room left for Tuca. */}
+      <StageTitle sub={showText && heard && !player.failed ? undefined : choice.prompt}>
+        A sua vez
+      </StageTitle>
       <section
         className="text-branco flex items-center gap-4 rounded-3xl px-4 py-3.5"
         style={{ backgroundColor: MUSIC_COVER }}
@@ -235,6 +238,7 @@ function Lines({
 }) {
   const { time, isPlaying } = player;
   const active = lines.findLast((line) => time >= lineStart(line));
+  const oneVoice = lines.every((line) => line.speaker === lines[0].speaker);
   return (
     <ol className="short:gap-0 flex flex-col gap-1">
       {lines.map((line) => (
@@ -244,6 +248,7 @@ function Lines({
             language={language}
             time={isPlaying && line === active ? time : null}
             showPt={showPt}
+            showFace={showPt || !oneVoice}
             onPlay={() => player.playRange(lineStart(line), lineEnd(line))}
           />
         </li>

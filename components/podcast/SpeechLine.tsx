@@ -11,6 +11,7 @@ export function SpeechLine({
   language,
   time,
   showPt,
+  showFace = true,
   onPlay,
 }: {
   line: PodcastLine;
@@ -18,6 +19,8 @@ export function SpeechLine({
   /** Audio time while this line is the current one, or null. */
   time: number | null;
   showPt: boolean;
+  /** Off when a single person speaks and is already on screen. */
+  showFace?: boolean;
   onPlay: () => void;
 }) {
   const portrait = getCharacterVoice(language, line.speaker)?.portrait;
@@ -31,7 +34,7 @@ export function SpeechLine({
         lit ? 'bg-surface-raised' : ''
       } ${FOCUS_RING}`}
     >
-      {portrait && (
+      {showFace && portrait && (
         <Image
           src={portrait}
           alt={line.speaker}
