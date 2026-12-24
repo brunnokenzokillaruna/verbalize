@@ -23,6 +23,7 @@ export const SCENES = {
   palco: scene('palco', '70%'),
   biblioteca: scene('biblioteca', '52%'),
   oficina: scene('oficina', '56%'),
+  balcao: scene('balcao', '64%'),
 };
 
 /** Words in a theme's name that place it somewhere. The first match wins. */

@@ -172,6 +172,12 @@ A lesson is one page of the same passport (`LessonDesk`, also used by the music 
 - Photos of verbs come from Pexels. Only fixed pieces are painted: the boot on a card without a photo, the workshop on an open verb without one.
 - The drill runs in `ReviewDesk`, with the time as the bar on the strap. Options never move when the answer appears.
 
+### The profile page
+
+- Same spread (`PassportBook`, plus `components/profile/profileCss.ts`). Left page: the stamping desk, Tuca, the holder of the passport, three numbers and "Continuar o curso". Right page: Progresso, Gostos or Conta. Phones show the four as tabs.
+- Rows separated by lines, not cards inside cards. Answers are chips, ochre when chosen. Changes save on their own, and a pill at the bottom of the page says so.
+- Dialogs use `ProfileDialog`. The safe choice is the ochre button.
+
 ### Waiting screens
 
 Outside lessons, a whole-page wait is `PassportLoader`: the closed passport with Tuca behind it, on the painted table (`desk`) or inside a page (`page`). The title says what is being prepared. Waits inside a button or a card keep the small spinner.
