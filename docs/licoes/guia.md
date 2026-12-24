@@ -100,7 +100,7 @@ O Tuca é um tucano viajante e parceiro de viagem do aluno: caloroso, brincalhã
    `npx tsx scripts/lessons/check.ts verify <ids>`
 7. **Só com o texto fechado**, veja o custo das falas e grave. Ele grava apenas o que falta:
    `npx tsx scripts/generate-lesson-audio.ts` e depois com `--write`
-8. Confira as gravações: `npx tsx scripts/lessons/check.ts audio <ids>`. Depois envie-as (veja "Onde ficam os áudios"):
+8. Confira as gravações: `npx tsx scripts/lessons/check.ts audio <ids>`. Depois envie-as (veja "Onde ficam os áudios e vídeos"):
    `npx tsx scripts/upload-media.ts --write`
 9. Percorra cada lição no navegador, em 390×844 claro e 360×640 escuro. As instruções estão no início de `scripts/lessons/walk.cjs`. Não pode haver linha `OVER`, e olhe as telas.
 10. Atualize o controle: `npx tsx scripts/lessons/status.ts`
@@ -109,14 +109,14 @@ O Tuca é um tucano viajante e parceiro de viagem do aluno: caloroso, brincalhã
 As chaves `GEMINI_API_KEY` e `ELEVENLABS_API_KEY` vêm do ambiente. Nunca peça uma chave na conversa.
 Quando o ambiente põe as chaves pelo proxy, rode os scripts com `NODE_USE_ENV_PROXY=1` e um valor qualquer nas duas variáveis.
 
-## Onde ficam os áudios
+## Onde ficam os áudios e vídeos
 
-Músicas, podcasts e falas ficam no Cloudflare R2 (`media.pineclair.com`), **nunca no repositório**: cada publicação guardaria mais uma cópia deles na Vercel.
+Músicas, podcasts, vozes das lições e vídeos ficam no Cloudflare R2 (`media.pineclair.com`), **nunca no repositório**: cada publicação guardaria mais uma cópia deles na Vercel.
 
-- O áudio novo vai para `public/audio/…` só na sua máquina. O git ignora essa pasta; não force com `git add -f`.
+- O áudio novo vai para `public/audio/…` e o vídeo (MP4) para `public/video/…`, só na sua máquina. O git ignora essas pastas; não force com `git add -f`.
 - No conteúdo, escreva o caminho curto: `"/audio/songs/fr-tema-46.mp3"`. O app completa o endereço (`lib/media.ts`).
 - Envie **antes** de abrir o pull request: `npx tsx scripts/upload-media.ts` mostra o que é novo e `--write` envia. O que já está lá é pulado.
-- Para trocar um áudio publicado, use `--write --replace`. A troca vale na hora também para o app no ar e leva até um dia para chegar a todos.
+- Para trocar um arquivo publicado, use `--write --replace`. A troca vale na hora também para o app no ar e leva até um dia para chegar a todos.
 - O ambiente põe a chave da Cloudflare pelo proxy. Rode tudo com `NODE_USE_ENV_PROXY=1`, também os testes, que conferem se cada áudio está no R2.
 - As imagens continuam em `public/images/`, em WebP e pequenas.
 

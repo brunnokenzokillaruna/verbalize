@@ -1,5 +1,5 @@
 /**
- * Sends the recordings in public/audio to Cloudflare R2, where the app plays them from.
+ * Sends the recordings in public/audio and the videos in public/video to Cloudflare R2, where the app plays them from.
  * Files that are already there are skipped, so running it again is safe.
  *
  *   npx tsx scripts/upload-media.ts              shows what is new
@@ -12,13 +12,14 @@
  */
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { extname, join } from 'node:path';
 import { inParallel, localFile, publishedMd5 } from './mediaFiles';
 
 const BUCKET = 'verbalize-media';
 const PARALLEL = 6;
 /** One day: a replaced recording reaches everyone by the next day. */
 const CACHE_CONTROL = 'public, max-age=86400';
+const TYPES: Record<string, string> = { '.mp3': 'audio/mpeg', '.mp4': 'video/mp4' };
 
 async function cloudflare(path: string, init: RequestInit = {}): Promise<unknown> {
   for (let attempt = 1; ; attempt++) {
@@ -60,12 +61,13 @@ async function main() {
     return;
   }
 
-  const root = localFile('/audio');
-  const paths = existsSync(root)
-    ? readdirSync(root, { recursive: true, encoding: 'utf8' })
-        .filter((name) => name.endsWith('.mp3'))
-        .map((name) => `/${join('audio', name).replaceAll('\\', '/')}`)
-    : [];
+  const paths = ['audio', 'video'].flatMap((folder) => {
+    const root = localFile(folder);
+    if (!existsSync(root)) return [];
+    return readdirSync(root, { recursive: true, encoding: 'utf8' })
+      .filter((name) => TYPES[extname(name)])
+      .map((name) => `/${join(folder, name).replaceAll('\\', '/')}`);
+  });
   const fresh: string[] = [];
   const changed: string[] = [];
   await inParallel(paths, async (path) => {
@@ -87,7 +89,7 @@ async function main() {
     async (path) => {
       await cloudflare(`${bucket}/objects${path}`, {
         method: 'PUT',
-        headers: { 'Content-Type': 'audio/mpeg', 'Cache-Control': CACHE_CONTROL },
+        headers: { 'Content-Type': TYPES[extname(path)], 'Cache-Control': CACHE_CONTROL },
         body: new Uint8Array(readFileSync(localFile(path))),
       });
       console.log(`sent ${path}`);
