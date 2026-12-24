@@ -25,7 +25,7 @@ export function PrepareStage({ song, onNext }: MusicStageProps) {
                 setCurrent(word);
                 void speak(word, song.language);
               }}
-              className={`border-border bg-surface hover:border-border-strong flex h-full w-full items-center gap-2.5 rounded-2xl border px-3 py-3 text-left active:translate-y-px ${FOCUS_RING}`}
+              className={`border-border bg-surface hover:border-border-strong short:py-1.5 flex h-full w-full items-center gap-2.5 rounded-2xl border px-3 py-3 text-left active:translate-y-px ${FOCUS_RING}`}
             >
               <Volume2
                 size={21}
