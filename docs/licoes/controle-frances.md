@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**45 prontas, 433 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**50 prontas, 428 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 43, Fotos da família (`fr-a1-v5-031`), Tema 8: Família.
+**Próxima a criar:** lição 49, Um dia normal (`fr-a1-v5-037`), Tema 9: Rotina diária.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 44 | 110 | 14 |
+| A1 | 49 | 105 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -96,11 +96,11 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 43 | ⬜ Falta | DIAL | Fotos da família | `fr-a1-v5-031` |
-| 44 | ⬜ Falta | VOC | A família | `fr-a1-v5-032` |
-| 45 | ⬜ Falta | VERB | Verbos em -er | `fr-a1-v5-033` |
-| 46 | ⬜ Falta | GRAM | Mon, ma, mes | `fr-a1-v5-034` |
-| 47 | ⬜ Falta | GRAM | Notre, votre, leur | `fr-a1-v5-035` |
+| 43 | ✅ Pronta | DIAL | Fotos da família | `fr-a1-v5-031` |
+| 44 | ✅ Pronta | VOC | A família | `fr-a1-v5-032` |
+| 45 | ✅ Pronta | VERB | Verbos em -er | `fr-a1-v5-033` |
+| 46 | ✅ Pronta | GRAM | Mon, ma, mes | `fr-a1-v5-034` |
+| 47 | ✅ Pronta | GRAM | Notre, votre, leur | `fr-a1-v5-035` |
 | 48 | 🔁 Automática | REVIEW | Revisão dos temas 7 e 8 | `fr-a1-v5-036` |
 
 ## Tema 9: Rotina diária (A1)

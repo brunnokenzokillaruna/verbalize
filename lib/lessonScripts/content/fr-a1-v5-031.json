@@ -1,0 +1,356 @@
+{
+  "lessonId": "fr-a1-v5-031",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Quem são as pessoas nesta foto?",
+  "goal": "Mostrar uma foto e dizer quem é quem na família.",
+  "startLabel": "Abrir o álbum",
+  "newItems": [
+    {
+      "word": "la famille",
+      "pt": "a família",
+      "kind": "word"
+    },
+    {
+      "word": "mes parents",
+      "pt": "os meus pais",
+      "kind": "chunk"
+    },
+    {
+      "word": "mon frère",
+      "pt": "o meu irmão",
+      "kind": "chunk",
+      "image": "/images/lessons/familia-frere.webp"
+    },
+    {
+      "word": "ma sœur",
+      "pt": "a minha irmã",
+      "kind": "chunk",
+      "image": "/images/lessons/familia-soeur.webp"
+    },
+    {
+      "word": "mon grand-père",
+      "pt": "o meu avô",
+      "kind": "chunk",
+      "image": "/images/lessons/familia-grand-pere.webp"
+    },
+    {
+      "word": "un garçon",
+      "pt": "um menino",
+      "kind": "word"
+    },
+    {
+      "word": "un chapeau",
+      "pt": "um chapéu",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "lucas",
+      "text": "Oh, un album ! C'est ta famille ?",
+      "pt": "Ah, um álbum! É a sua família?"
+    },
+    {
+      "id": "l2",
+      "who": "camille",
+      "text": "Oui ! Voici mes parents. Ils habitent à Lyon.",
+      "pt": "Sim! Estes são os meus pais. Eles moram em Lyon."
+    },
+    {
+      "id": "l3",
+      "who": "lucas",
+      "text": "Et là, qui est-ce ?",
+      "pt": "E ali, quem é?"
+    },
+    {
+      "id": "l4",
+      "who": "camille",
+      "text": "C'est mon frère, Paul.",
+      "pt": "É o meu irmão, o Paul."
+    },
+    {
+      "id": "l5",
+      "who": "lucas",
+      "text": "Tu as une sœur aussi ?",
+      "pt": "Você tem uma irmã também?"
+    },
+    {
+      "id": "l6",
+      "who": "camille",
+      "text": "Oui, Julie. Elle a vingt-deux ans.",
+      "pt": "Sim, a Julie. Ela tem vinte e dois anos."
+    },
+    {
+      "id": "l7",
+      "who": "lucas",
+      "text": "Et le monsieur au chapeau ?",
+      "pt": "E o senhor de chapéu?"
+    },
+    {
+      "id": "l8",
+      "who": "camille",
+      "text": "C'est mon grand-père. Il a quatre-vingt-cinq ans !",
+      "pt": "É o meu avô. Ele tem oitenta e cinco anos!"
+    },
+    {
+      "id": "l9",
+      "who": "lucas",
+      "text": "Oh, un petit garçon ! C'est ton cousin ?",
+      "pt": "Ah, um menininho! É o seu primo?",
+      "sceneBreak": "Na última página"
+    },
+    {
+      "id": "l10",
+      "who": "camille",
+      "text": "Non… C'est moi !",
+      "pt": "Não… Sou eu!"
+    },
+    {
+      "id": "l11",
+      "who": "lucas",
+      "text": "C'est toi ?",
+      "pt": "É você?"
+    },
+    {
+      "id": "l12",
+      "who": "camille",
+      "text": "Oui ! J'ai cinq ans, sur la photo !",
+      "pt": "Sim! Eu tenho cinco anos na foto!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Camille abriu o álbum da família, e o Lucas quer saber tudo! Só escute.",
+      "image": "/images/lessons/musica-tema-15.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "famille",
+        "clé",
+        "frère",
+        "sœur",
+        "hôtel",
+        "grand-père"
+      ],
+      "answers": [
+        "famille",
+        "frère",
+        "sœur",
+        "grand-père"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/musica-tema-15.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Quem é o Paul?",
+          "options": [
+            "O pai da Camille",
+            "O irmão da Camille",
+            "Um vizinho"
+          ],
+          "answer": 1,
+          "right": "Que ouvido! Mon frère é o meu irmão.",
+          "hint": "A Camille diz mon… logo antes do nome dele. Depois ela fala da Julie!"
+        },
+        {
+          "id": "q2",
+          "question": "Quem é o senhor de chapéu?",
+          "options": [
+            "O avô",
+            "O tio",
+            "O professor"
+          ],
+          "answer": 0,
+          "right": "Na mosca! Grand-père é o avô. E que chapéu elegante!",
+          "hint": "Ele tem 85 anos! Quem na família costuma ter essa idade?"
+        },
+        {
+          "id": "q3",
+          "question": "Quem é o menino da última foto?",
+          "options": [
+            "Um primo",
+            "O Lucas",
+            "A própria Camille"
+          ],
+          "answer": 2,
+          "right": "Surpresa! Com cinco anos e cabelo curtinho, era ela!",
+          "hint": "Ouça o finzinho: o que vem depois de c'est, quando ela responde?"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "ta famille",
+          "pt": "“A sua família”. O ill soa como o i de “praia”."
+        },
+        {
+          "line": "l2",
+          "phrase": "mes parents",
+          "pt": "“Os meus pais”. Só o pai e a mãe, não a família toda."
+        },
+        {
+          "line": "l2",
+          "phrase": "Ils habitent à Lyon",
+          "pt": "“Eles moram em Lyon”. O h é mudo: “ilzabít”."
+        },
+        {
+          "line": "l4",
+          "phrase": "mon frère",
+          "pt": "“O meu irmão”. Sem “o”: é só mon."
+        },
+        {
+          "line": "l5",
+          "phrase": "une sœur",
+          "pt": "“Uma irmã”. O œu soa como em deux heures."
+        },
+        {
+          "line": "l7",
+          "phrase": "au chapeau",
+          "pt": "“De chapéu”. Olha o au de au café!"
+        },
+        {
+          "line": "l8",
+          "phrase": "mon grand-père",
+          "pt": "“O meu avô”. O d de grand é mudo."
+        },
+        {
+          "line": "l9",
+          "phrase": "un petit garçon",
+          "pt": "“Um menininho”. O ç soa como em português."
+        },
+        {
+          "line": "l10",
+          "phrase": "C'est moi",
+          "pt": "“Sou eu”. Serve também para responder à porta!"
+        }
+      ],
+      "tip": "Repare: mon père, ma sœur, mes parents. O “meu” muda, e logo você vai saber por quê!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Agora o álbum é o seu! Camille quer conhecer a sua família. Pode inventar os nomes.",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "camille",
+          "cue": "Oh, des photos ! C'est ta famille ?",
+          "cuePt": "Ah, fotos! É a sua família?",
+          "task": "Diga que sim e mostre a sua mãe.",
+          "model": "Oui ! Voici ma mère.",
+          "alsoOk": [
+            "Oui, c'est ma famille ! Voici ma mère.",
+            "Oui ! Là, c'est ma mère.",
+            "Oui, je te présente ma mère."
+          ],
+          "mustHave": [
+            "oui",
+            "ma mère"
+          ],
+          "help": "Oui ! Voici…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "Elle est belle ! Elle s'appelle comment ?",
+          "cuePt": "Ela é bonita! Como ela se chama?",
+          "task": "Diga o nome dela.",
+          "model": "Elle s'appelle Rosa.",
+          "alsoOk": [
+            "Ma mère s'appelle Ana.",
+            "Elle s'appelle Maria."
+          ],
+          "mustHave": [
+            "s'appelle",
+            "um nome, qualquer que seja"
+          ],
+          "help": "Elle s'appelle…"
+        },
+        {
+          "id": "t3",
+          "speaker": "camille",
+          "cue": "Et là, c'est ton père ?",
+          "cuePt": "E ali, é o seu pai?",
+          "task": "Diga que não: é o seu avô.",
+          "model": "Non, c'est mon grand-père.",
+          "alsoOk": [
+            "Non ! C'est mon grand-père.",
+            "Non, là, c'est mon grand-père."
+          ],
+          "mustHave": [
+            "non",
+            "mon grand-père"
+          ],
+          "help": "Non, c'est…"
+        },
+        {
+          "id": "t4",
+          "speaker": "camille",
+          "cue": "Tu as un frère ou une sœur ?",
+          "cuePt": "Você tem um irmão ou uma irmã?",
+          "task": "Diga que você tem uma irmã.",
+          "model": "Oui, j'ai une sœur.",
+          "alsoOk": [
+            "J'ai une sœur.",
+            "Oui, j'ai une sœur ! Voici ma sœur."
+          ],
+          "mustHave": [
+            "j'ai une sœur"
+          ],
+          "help": "Oui, j'ai…"
+        },
+        {
+          "id": "t5",
+          "speaker": "camille",
+          "cue": "Et ta famille, elle habite où ?",
+          "cuePt": "E a sua família, onde mora?",
+          "task": "Diga que ela mora em São Paulo.",
+          "model": "Elle habite à São Paulo.",
+          "alsoOk": [
+            "Ma famille habite à São Paulo.",
+            "À São Paulo.",
+            "Ils habitent à São Paulo."
+          ],
+          "mustHave": [
+            "à São Paulo"
+          ],
+          "help": "Elle habite…"
+        }
+      ],
+      "done": "Mãe, avô, irmã: a Camille já conhece todo mundo, e tudo em francês!"
+    }
+  ]
+}

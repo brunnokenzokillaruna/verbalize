@@ -37,6 +37,11 @@ import dansSurSous from './content/fr-a1-v5-027.json';
 import plural from './content/fr-a1-v5-028.json';
 import liaison from './content/fr-a1-v5-029.json';
 import minhaCasa from './content/fr-a1-v5-030.json';
+import fotosDaFamilia from './content/fr-a1-v5-031.json';
+import familia from './content/fr-a1-v5-032.json';
+import verbosEr from './content/fr-a1-v5-033.json';
+import monMaMes from './content/fr-a1-v5-034.json';
+import notreVotreLeur from './content/fr-a1-v5-035.json';
 import cafe from './content/fr-a1-v5-043.json';
 import partitivos from './content/fr-a1-v5-044.json';
 import pedidos from './content/fr-a1-v5-046.json';
@@ -89,6 +94,11 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     plural,
     liaison,
     minhaCasa,
+    fotosDaFamilia,
+    familia,
+    verbosEr,
+    monMaMes,
+    notreVotreLeur,
     cafe,
     partitivos,
     pedidos,
