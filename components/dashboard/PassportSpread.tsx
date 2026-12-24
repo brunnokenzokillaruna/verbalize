@@ -239,7 +239,6 @@ export function PassportSpread({
   const stampsDone = theme.lessons.filter((l, i) => isStamped(l, theme.startIndex + i)).length;
   const stops = buildPassportStops(theme, frontierIndex >= themeEnd, songsDone);
   const stop = stops.find((s) => s.kind === selectedStop)!;
-  const stopsDone = stops.filter((s) => s.status === 'done').length;
   const lessonsDone = frontierIndex - catchUp.size;
   const defaultSelected =
     frontierIndex >= theme.startIndex && frontierIndex < themeEnd
@@ -247,7 +246,6 @@ export function PassportSpread({
       : theme.lessons[0]!;
   const selected = theme.lessons.find((l) => l.id === selectedId) ?? defaultSelected;
   const selectedGlobalIdx = theme.startIndex + theme.lessons.indexOf(selected);
-  const selectedLocalIdx = theme.lessons.indexOf(selected);
   const isNew = catchUp.has(selected.id);
   const isCompleted = isStamped(selected, selectedGlobalIdx);
   const isCurrent = selectedGlobalIdx === frontierIndex;
@@ -407,7 +405,7 @@ export function PassportSpread({
                 ) : (
                   <>
                     <p className="pp-kind">
-                      {STAMP_STYLES[selectedTag].label}, lição {selectedLocalIdx + 1} de {theme.lessons.length}
+                      {STAMP_STYLES[selectedTag].label}
                       {statusLabel && <span className="pp-status">{statusLabel}</span>}
                       {topicStage && <span className="pp-status">{topicStage.label}</span>}
                     </p>
@@ -489,7 +487,7 @@ export function PassportSpread({
               </button>
               <div className="min-w-0 flex-1">
                 <p className="pp-theme-no">
-                  {onStops ? `${theme.name}, ${stopsDone} de ${stops.length} selos` : `Tema ${theme.number}, ${stampsDone} de ${theme.lessons.length} selos`}
+                  {onStops ? theme.name : `Tema ${theme.number}`}
                 </p>
                 <h1 id="pp-theme-title" className="pp-theme-title">
                   {onStops ? 'Música, podcast e vídeo' : theme.name}

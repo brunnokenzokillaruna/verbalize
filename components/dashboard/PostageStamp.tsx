@@ -38,9 +38,10 @@ export function PostageStamp({ tag, status, lessonNumber, seed, selected, justSt
         <span className="ps-art" style={{ backgroundColor: status === 'locked' ? undefined : STAMP_PAINT[tag] }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={`/dashboard/selos/${tag.toLowerCase()}.webp`} alt="" draggable={false} />
-          <span className="ps-number">{lessonNumber}</span>
         </span>
       </span>
+      {/* Outside the masked paper: inside it, some graphics cards drop or flicker the digits */}
+      <span className="ps-number">{lessonNumber}</span>
       {status === 'locked' && (
         <span className="ps-lock">
           <Lock size={13} strokeWidth={2.6} aria-hidden="true" />
@@ -92,7 +93,7 @@ export const POSTAGE_STAMP_CSS = `
 .ps-art { position: relative; display: grid; place-items: center; height: 100%; overflow: hidden; border-radius: 2px; background: var(--color-creme-200); }
 .ps-art img { width: 76%; height: 76%; object-fit: contain; transition: transform 260ms cubic-bezier(0.23, 1, 0.32, 1); }
 .ps-number {
-  position: absolute; right: 6%; bottom: 1%; font-family: var(--font-display, 'Fraunces', Georgia, serif);
+  position: absolute; right: 14%; bottom: 8.9%; font-family: var(--font-display, 'Fraunces', Georgia, serif);
   font-size: calc(var(--stamp-w, 100px) * 0.14); font-weight: 800; color: var(--color-creme-50);
 }
 .ps-locked .ps-paper { background: color-mix(in srgb, var(--color-creme-50) 60%, var(--color-creme-200)); }
