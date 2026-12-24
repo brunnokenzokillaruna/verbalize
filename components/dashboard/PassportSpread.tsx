@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { useRouter } from 'next/navigation';
 import { ChevronLeft, ChevronRight, FastForward, Flame, Lock } from 'lucide-react';
-import { LanguageButton, LevelPicker, PASSPORT_CONTROLS_CSS } from '@/components/dashboard/PassportControls';
+import { LevelPicker, PASSPORT_CONTROLS_CSS } from '@/components/dashboard/PassportControls';
 import { GuillocheRosette, PunchedNumber, passportNumber } from '@/components/dashboard/PassportPrint';
 import { POSTAGE_STAMP_CSS, PostageStamp } from '@/components/dashboard/PostageStamp';
 import { TucaScene, useTucaLines } from '@/components/dashboard/TucaScene';
@@ -58,9 +58,7 @@ type PassportSpreadProps = {
   currentStreak: number;
   /** Lessons completed across all languages. */
   totalLessonsCompleted: number;
-  switchingLang: boolean;
   onOpenSkipModal: () => void;
-  onOpenLanguageSheet: () => void;
 };
 
 export function PassportSpread({
@@ -74,9 +72,7 @@ export function PassportSpread({
   songsDone,
   currentStreak,
   totalLessonsCompleted,
-  switchingLang,
   onOpenSkipModal,
-  onOpenLanguageSheet,
 }: PassportSpreadProps) {
   const router = useRouter();
   const themes = useMemo(() => buildPassportThemes(allLessons), [allLessons]);
@@ -356,17 +352,10 @@ export function PassportSpread({
                 viewLevel={viewLevel}
                 userLevel={userLevel}
                 stats={levelStats}
-                disabled={switchingLang}
                 onPick={(level) => {
                   const first = themes.findIndex((t) => t.levels[0] === level);
                   goTo(pageOfTheme(first === -1 ? themes.findIndex((t) => t.levels.includes(level)) : first));
                 }}
-              />
-              <LanguageButton
-                language={language}
-                langName={langName}
-                disabled={switchingLang}
-                onClick={onOpenLanguageSheet}
               />
               <p className="pp-streak">
                 <Flame
@@ -440,7 +429,7 @@ export function PassportSpread({
                         setOpening(true);
                         router.push(stop.href);
                       }}
-                      disabled={!stop.href || stop.status === 'locked' || switchingLang}
+                      disabled={!stop.href || stop.status === 'locked'}
                       className="pp-cta"
                     >
                       {opening ? 'Abrindo…' : stop.status === 'locked' ? 'Bloqueada' : (stop.cta ?? 'Em breve')}
@@ -457,7 +446,7 @@ export function PassportSpread({
                     <button
                       type="button"
                       onClick={startSelected}
-                      disabled={isLocked || switchingLang}
+                      disabled={isLocked}
                       className="pp-cta"
                     >
                       {opening ? 'Abrindo…' : startLabel}
@@ -466,7 +455,7 @@ export function PassportSpread({
                       <button
                         type="button"
                         onClick={onOpenSkipModal}
-                        disabled={switchingLang || opening}
+                        disabled={opening}
                         title="Pular esta lição"
                         className="pp-ghost-btn"
                       >
