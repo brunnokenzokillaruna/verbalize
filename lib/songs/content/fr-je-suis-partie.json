@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer o passado com être numa viagem de trem para Lyon.",
   "audioSrc": "/audio/songs/fr-tema-30.mp3",
   "duration": 130.97,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-30.webp",
+    "alt": "Camille desce do trem com a mala e o violão nas costas"
+  },
   "keywords": [
     {
       "word": "je suis partie",

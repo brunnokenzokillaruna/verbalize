@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer o passado com avoir contando um fim de semana.",
   "audioSrc": "/audio/songs/fr-tema-29.mp3",
   "duration": 128.07,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-29.webp",
+    "alt": "Camille dança com a vassoura na sala cheia de plantas"
+  },
   "keywords": [
     {
       "word": "le ménage",

@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer como pedir, elogiar e reclamar num restaurante.",
   "audioSrc": "/audio/songs/fr-tema-27.mp3",
   "duration": 163.47,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-27.webp",
+    "alt": "Camille e Lucas dividem uma sobremesa à luz de velas"
+  },
   "keywords": [
     {
       "word": "une entrée",

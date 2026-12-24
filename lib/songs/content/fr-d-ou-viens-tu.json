@@ -7,7 +7,10 @@
   "goal": "Você vai reconhecer profissões, o verbo venir e perguntas com où, quand e comment.",
   "audioSrc": "/audio/songs/fr-tema-20.mp3",
   "duration": 120.03,
-  "image": null,
+  "image": {
+    "src": "/images/lessons/musica-tema-20.webp",
+    "alt": "A equipe do escritório recebe Lucas dançando no primeiro dia"
+  },
   "keywords": [
     {
       "word": "nouveau",
