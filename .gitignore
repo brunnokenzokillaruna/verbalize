@@ -64,3 +64,6 @@ build-*.log
 
 # lesson evaluation battery output
 tmp-eval/
+
+# Page used by scripts/lessons/walk.cjs, never deployed
+app/zz-harness/
