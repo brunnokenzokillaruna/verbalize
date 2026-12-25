@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**57 prontas, 421 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**62 prontas, 416 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 61, O que tem na geladeira? (`fr-a1-v6-013`), Tema 11: Cozinhar em casa.
+**Próxima a criar:** lição 67, Entre, fais comme chez toi (`fr-a1-v6-019`), Tema 12: Visitar um amigo.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 56 | 98 | 14 |
+| A1 | 61 | 93 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -129,12 +129,12 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 61 | ⬜ Falta | DIAL | O que tem na geladeira? | `fr-a1-v6-013` |
-| 62 | ⬜ Falta | VERB | Boire | `fr-a1-v6-014` |
-| 63 | ⬜ Falta | GRAM | Pas de viande | `fr-a1-v6-015` |
+| 61 | ✅ Pronta | DIAL | O que tem na geladeira? | `fr-a1-v6-013` |
+| 62 | ✅ Pronta | VERB | Boire | `fr-a1-v6-014` |
+| 63 | ✅ Pronta | GRAM | Pas de viande | `fr-a1-v6-015` |
 | 64 | ✅ Pronta | VOC | Na cozinha | `fr-a1-v6-016` |
-| 65 | ⬜ Falta | VERB | Nous mangeons | `fr-a1-v6-017` |
-| 66 | ⬜ Falta | MISS | Preparar o jantar | `fr-a1-v6-018` |
+| 65 | ✅ Pronta | VERB | Nous mangeons | `fr-a1-v6-017` |
+| 66 | ✅ Pronta | MISS | Preparar o jantar | `fr-a1-v6-018` |
 
 ## Tema 12: Visitar um amigo (A1)
 

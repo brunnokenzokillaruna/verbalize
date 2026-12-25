@@ -1,0 +1,348 @@
+{
+  "lessonId": "fr-a1-v6-017",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Para que serve o e de nous mangeons?",
+  "goal": "Começar a cozinhar, preparar e comer o jantar.",
+  "startLabel": "Acender o fogão",
+  "newItems": [
+    {
+      "word": "nous mangeons",
+      "pt": "nós comemos",
+      "kind": "chunk"
+    },
+    {
+      "word": "commencer",
+      "pt": "começar",
+      "kind": "word"
+    },
+    {
+      "word": "nous commençons",
+      "pt": "nós começamos",
+      "kind": "chunk"
+    },
+    {
+      "word": "préparer",
+      "pt": "preparar",
+      "kind": "word"
+    },
+    {
+      "word": "le dîner",
+      "pt": "o jantar",
+      "kind": "word"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "commencer",
+      "pt": "começar"
+    },
+    {
+      "infinitive": "préparer",
+      "pt": "preparar"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "A omelete vai sair",
+      "subtitle": "Avental, frigideira e muita fome! Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/jantar-frigo.webp",
+          "sentence": "Lucas et Camille préparent le dîner.",
+          "pt": "Lucas e Camille preparam o jantar."
+        },
+        {
+          "image": "/images/lessons/jantar-on-commence.webp",
+          "sentence": "Nous commençons !",
+          "pt": "Vamos começar!"
+        },
+        {
+          "image": "/images/lessons/jantar-on-mange.webp",
+          "sentence": "Nous mangeons l'omelette.",
+          "pt": "Nós comemos a omelete."
+        },
+        {
+          "image": "/images/lessons/rotina-petit-dejeuner.webp",
+          "sentence": "Lucas mange un croissant.",
+          "pt": "O Lucas come um croissant."
+        }
+      ],
+      "tip": "Mangeons ganhou um e, commençons ganhou um ç. Tudo para salvar o som!"
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte manger, comer",
+      "subtitle": "É o molde de parler, com uma surpresa. Descubra onde ela está!",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "mang",
+          "ending": "e",
+          "options": [
+            "e",
+            "es",
+            "eons"
+          ],
+          "audio": "je mange",
+          "hint": "Igual a je parle."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "mang",
+          "ending": "es",
+          "options": [
+            "e",
+            "ez",
+            "es"
+          ],
+          "audio": "tu manges",
+          "hint": "Tu não vive sem o s: tu parles."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "mang",
+          "ending": "e",
+          "options": [
+            "ent",
+            "e",
+            "es"
+          ],
+          "audio": "elle mange",
+          "hint": "Pense na cena do croissant: Lucas mange."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "mang",
+          "ending": "eons",
+          "options": [
+            "ons",
+            "eons",
+            "ez"
+          ],
+          "audio": "nous mangeons",
+          "hint": "Olhe a cena da omelete. Que letra apareceu a mais?"
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "mang",
+          "ending": "ez",
+          "options": [
+            "ez",
+            "eons",
+            "es"
+          ],
+          "audio": "vous mangez",
+          "hint": "Pense em vous parlez."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "mang",
+          "ending": "ent",
+          "options": [
+            "ez",
+            "e",
+            "ent"
+          ],
+          "audio": "ils mangent",
+          "hint": "São vários, como em ils parlent."
+        }
+      ],
+      "tip": "Sem o e, mangons soaria com o g de “gato”. O e guarda o som de j!"
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "commencer",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": [
+            "commence",
+            "commences",
+            "commençe"
+          ],
+          "answer": "commence"
+        },
+        {
+          "id": "s2",
+          "subject": "nous",
+          "options": [
+            "commencons",
+            "commençons",
+            "commencez"
+          ],
+          "answer": "commençons"
+        },
+        {
+          "id": "s3",
+          "subject": "tu",
+          "options": [
+            "commence",
+            "commençes",
+            "commences"
+          ],
+          "answer": "commences"
+        },
+        {
+          "id": "s4",
+          "subject": "Camille",
+          "options": [
+            "commence",
+            "commencent",
+            "commençe"
+          ],
+          "answer": "commence"
+        },
+        {
+          "id": "s5",
+          "subject": "vous",
+          "options": [
+            "commençez",
+            "commencez",
+            "commences"
+          ],
+          "answer": "commencez"
+        },
+        {
+          "id": "s6",
+          "subject": "Lucas et Camille",
+          "options": [
+            "commence",
+            "commençons",
+            "commencent"
+          ],
+          "answer": "commencent"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "commençons",
+            "commence",
+            "commences"
+          ],
+          "answer": "commence"
+        },
+        {
+          "id": "s8",
+          "subject": "Camille et moi, nous",
+          "options": [
+            "commençons",
+            "commencons",
+            "commencent"
+          ],
+          "answer": "commençons"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "O diário do jantar",
+      "subtitle": "O Lucas conta a noite dele. Complete com a forma certa!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "On prépar___ le dîner.",
+          "pt": "A gente prepara o jantar.",
+          "options": [
+            "es",
+            "e",
+            "ons"
+          ],
+          "answer": "e",
+          "hint": "On é “a gente”, mas o verbo anda com il e elle.",
+          "time": "19 h 00",
+          "image": "/images/lessons/jantar-frigo.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Nous commen___ !",
+          "pt": "Vamos começar!",
+          "options": [
+            "cons",
+            "çons",
+            "cez"
+          ],
+          "answer": "çons",
+          "hint": "Qual letra segura o som de s antes do o?",
+          "time": "19 h 15",
+          "image": "/images/lessons/jantar-on-commence.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Nous ___ l'omelette.",
+          "pt": "Nós comemos a omelete.",
+          "options": [
+            "mangons",
+            "mangeons",
+            "mangent"
+          ],
+          "answer": "mangeons",
+          "hint": "O g precisa de ajuda para soar como j!",
+          "time": "19 h 45",
+          "image": "/images/lessons/jantar-on-mange.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Croissant ___ le fromage !",
+          "pt": "O Croissant come o queijo!",
+          "options": [
+            "manges",
+            "mangent",
+            "mange"
+          ],
+          "answer": "mange",
+          "hint": "É um gato só, embora coma por três!",
+          "time": "19 h 50",
+          "image": "/images/lessons/jantar-on-mange.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "Fale de você e da sua família: “Nós comemos às oito horas”.",
+        "models": [
+          "Nous mangeons à huit heures.",
+          "Le soir, nous mangeons à huit heures."
+        ],
+        "mustHave": [
+          "nous mangeons",
+          "à huit heures"
+        ],
+        "help": "Nous…"
+      },
+      "done": "Um e aqui, um ç ali, e o jantar saiu quentinho. Bravo!"
+    }
+  ]
+}

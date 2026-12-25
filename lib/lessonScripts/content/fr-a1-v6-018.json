@@ -1,0 +1,191 @@
+{
+  "lessonId": "fr-a1-v6-018",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "Você consegue organizar um jantar?",
+  "goal": "Combinar o cardápio, ver o que falta e dividir as tarefas.",
+  "startLabel": "Atender a Camille",
+  "newItems": [
+    {
+      "word": "moi, je prépare…",
+      "pt": "eu preparo…",
+      "kind": "chunk"
+    },
+    {
+      "word": "toi, tu achètes…",
+      "pt": "você compra…",
+      "kind": "chunk"
+    },
+    {
+      "word": "bonne idée !",
+      "pt": "boa ideia!",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "Hoje você é chef!",
+      "subtitle": "A Camille vem jantar na sua casa e já está ligando. A sua geladeira é esta aqui.",
+      "image": "/images/lessons/jantar-frigo.webp",
+      "board": [],
+      "objectives": [
+        {
+          "id": "cardapio",
+          "label": "Combinar o cardápio"
+        },
+        {
+          "id": "falta",
+          "label": "Dizer o que tem e o que falta"
+        },
+        {
+          "id": "tarefas",
+          "label": "Dividir as tarefas"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "une omelette au fromage",
+          "pt": "uma omelete de queijo"
+        },
+        {
+          "word": "il y a…",
+          "pt": "tem…"
+        },
+        {
+          "word": "pas de…",
+          "pt": "nada de…"
+        },
+        {
+          "word": "moi, je prépare…",
+          "pt": "eu preparo…"
+        },
+        {
+          "word": "toi, tu achètes…",
+          "pt": "você compra…"
+        },
+        {
+          "word": "bonne idée !",
+          "pt": "boa ideia!"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "No telefone, com a Camille",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "cardapio",
+          "cue": "Allô ! On mange quoi ce soir ?",
+          "cuePt": "Alô! O que a gente vai comer hoje à noite?",
+          "prompt": {
+            "task": "Cumprimente e sugira uma omelete de queijo.",
+            "models": [
+              "Salut, Camille ! Une omelette au fromage !",
+              "Bonsoir ! On mange une omelette au fromage ?"
+            ],
+            "mustHave": [
+              "um cumprimento",
+              "une omelette",
+              "au fromage"
+            ],
+            "help": "Salut ! Une…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "falta",
+          "cue": "Bonne idée ! Il y a quoi dans le frigo ?",
+          "cuePt": "Boa ideia! O que tem na geladeira?",
+          "prompt": {
+            "task": "Diga duas coisas que tem na geladeira.",
+            "models": [
+              "Il y a des œufs et du fromage.",
+              "Il y a du lait et des œufs."
+            ],
+            "mustHave": [
+              "il y a",
+              "duas comidas ou bebidas"
+            ],
+            "help": "Il y a…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "falta",
+          "cue": "Super ! Et du pain ?",
+          "cuePt": "Ótimo! E pão?",
+          "prompt": {
+            "task": "Diga que não tem pão.",
+            "models": [
+              "Non, il n'y a pas de pain.",
+              "Non, pas de pain !"
+            ],
+            "mustHave": [
+              "pas de pain"
+            ],
+            "help": "Non, il n'y a…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "tarefas",
+          "cue": "D'accord ! Moi, j'achète le pain. Et toi ?",
+          "cuePt": "Combinado! Eu compro o pão. E você?",
+          "prompt": {
+            "task": "Diga que você prepara a omelete.",
+            "models": [
+              "Moi, je prépare l'omelette.",
+              "Je prépare l'omelette."
+            ],
+            "mustHave": [
+              "je prépare l'omelette (une omelette também vale)"
+            ],
+            "help": "Moi, je…"
+          }
+        },
+        {
+          "id": "t5",
+          "objective": "tarefas",
+          "cue": "Super ! On commence à quelle heure ?",
+          "cuePt": "Ótimo! A que horas a gente começa?",
+          "prompt": {
+            "task": "Diga que vocês começam às sete e meia.",
+            "models": [
+              "Nous commençons à sept heures et demie.",
+              "On commence à sept heures et demie."
+            ],
+            "mustHave": [
+              "sept heures et demie (sept heures trente também vale)"
+            ],
+            "help": "On commence…"
+          }
+        }
+      ],
+      "done": "Cardápio, compras e tarefas: tudo combinado! Só falta esconder o queijo do gato."
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "Você organizou um jantar inteiro por telefone, tudo em francês!",
+      "tip": "À mesa, os franceses dizem bon appétit ! Já pode treinar hoje."
+    }
+  ]
+}

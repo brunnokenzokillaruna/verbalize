@@ -1,0 +1,335 @@
+{
+  "lessonId": "fr-a1-v6-014",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "O que todo mundo bebe nesta casa?",
+  "goal": "Dizer o que você bebe, e o que os outros bebem.",
+  "startLabel": "Encher os copos",
+  "newItems": [
+    {
+      "word": "boire",
+      "pt": "beber",
+      "kind": "word"
+    },
+    {
+      "word": "boire de l'eau",
+      "pt": "beber água",
+      "kind": "chunk"
+    },
+    {
+      "word": "un verre",
+      "pt": "um copo",
+      "kind": "word"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "boire",
+      "pt": "beber"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Todo mundo com sede",
+      "subtitle": "Na cozinha do Lucas, ninguém fica com sede! Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/jantar-camille-boit.webp",
+          "sentence": "Camille boit un verre de jus.",
+          "pt": "A Camille bebe um copo de suco."
+        },
+        {
+          "image": "/images/lessons/jantar-chat-lait.webp",
+          "sentence": "Croissant boit du lait.",
+          "pt": "O Croissant bebe leite."
+        },
+        {
+          "image": "/images/lessons/prendre-cafe.webp",
+          "sentence": "Ils boivent un café.",
+          "pt": "Eles bebem um café."
+        },
+        {
+          "image": "/images/lessons/rotina-petit-dejeuner.webp",
+          "sentence": "Le matin, Lucas boit du café.",
+          "pt": "De manhã, o Lucas bebe café."
+        }
+      ],
+      "tip": "O oi do francês soa “uá”, como em toi e moi. Então boit é “buá”!"
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte boire, beber",
+      "subtitle": "De olho nas cores! O começo do verbo muda no caminho.",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "boi",
+          "ending": "s",
+          "options": [
+            "s",
+            "t",
+            "e"
+          ],
+          "audio": "je bois",
+          "hint": "Lembre de je prends. Je e tu são gêmeos de novo!"
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "boi",
+          "ending": "s",
+          "options": [
+            "t",
+            "s",
+            "ez"
+          ],
+          "audio": "tu bois",
+          "hint": "Tu adora um s: tu prends, tu vas, tu parles."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "boi",
+          "ending": "t",
+          "options": [
+            "s",
+            "e",
+            "t"
+          ],
+          "audio": "elle boit",
+          "hint": "Volte à primeira cena: Camille boit."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "buv",
+          "ending": "ons",
+          "options": [
+            "ons",
+            "ez",
+            "ent"
+          ],
+          "audio": "nous buvons",
+          "hint": "O final preferido de nous: nous prenons, nous parlons."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "buv",
+          "ending": "ez",
+          "options": [
+            "ent",
+            "ez",
+            "ons"
+          ],
+          "audio": "vous buvez",
+          "hint": "Pense em vous prenez e vous parlez."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "boiv",
+          "ending": "ent",
+          "options": [
+            "ons",
+            "ent",
+            "ez"
+          ],
+          "audio": "ils boivent",
+          "hint": "Lembre da cena do café: são dois bebendo!"
+        }
+      ],
+      "tip": "Só nous e vous usam buv. E o u de buvons é aquele de tu, com biquinho!"
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "boire",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": [
+            "bois",
+            "boit",
+            "buvons"
+          ],
+          "answer": "bois"
+        },
+        {
+          "id": "s2",
+          "subject": "nous",
+          "options": [
+            "boivent",
+            "buvons",
+            "buvez"
+          ],
+          "answer": "buvons"
+        },
+        {
+          "id": "s3",
+          "subject": "Croissant",
+          "options": [
+            "bois",
+            "boivent",
+            "boit"
+          ],
+          "answer": "boit"
+        },
+        {
+          "id": "s4",
+          "subject": "vous",
+          "options": [
+            "buvez",
+            "bois",
+            "buvons"
+          ],
+          "answer": "buvez"
+        },
+        {
+          "id": "s5",
+          "subject": "Lucas et Camille",
+          "options": [
+            "boit",
+            "buvez",
+            "boivent"
+          ],
+          "answer": "boivent"
+        },
+        {
+          "id": "s6",
+          "subject": "tu",
+          "options": [
+            "boit",
+            "bois",
+            "buvez"
+          ],
+          "answer": "bois"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "buvons",
+            "boit",
+            "boivent"
+          ],
+          "answer": "boit"
+        },
+        {
+          "id": "s8",
+          "subject": "mes parents",
+          "options": [
+            "boivent",
+            "buvons",
+            "boit"
+          ],
+          "answer": "boivent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Um dia de copo cheio",
+      "subtitle": "Do café da manhã ao jantar, complete com a forma certa!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Le matin, je ___ du café.",
+          "pt": "De manhã, eu bebo café.",
+          "options": [
+            "bois",
+            "boit",
+            "buvez"
+          ],
+          "answer": "bois",
+          "hint": "Quem fala é je, o gêmeo de tu.",
+          "time": "8 h 00",
+          "image": "/images/lessons/rotina-petit-dejeuner.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Nous ___ un café.",
+          "pt": "Nós bebemos um café.",
+          "options": [
+            "boivent",
+            "buvons",
+            "boit"
+          ],
+          "answer": "buvons",
+          "hint": "Com nous, o verbo troca de cor. Lembra?",
+          "time": "10 h 00",
+          "image": "/images/lessons/prendre-cafe.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Tu ___ du jus, Camille ?",
+          "pt": "Você está bebendo suco, Camille?",
+          "options": [
+            "boit",
+            "buvez",
+            "bois"
+          ],
+          "answer": "bois",
+          "hint": "A pergunta é para tu. Que letra ele adora?",
+          "time": "19 h 00",
+          "image": "/images/lessons/jantar-camille-boit.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Croissant ___ du lait.",
+          "pt": "O Croissant bebe leite.",
+          "options": [
+            "bois",
+            "boit",
+            "boivent"
+          ],
+          "answer": "boit",
+          "hint": "É um gato só: pense em Camille boit.",
+          "time": "19 h 10",
+          "image": "/images/lessons/jantar-chat-lait.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você, o que bebe de manhã? Responda com a frase inteira.",
+        "models": [
+          "Le matin, je bois du café.",
+          "Je bois de l'eau.",
+          "Je bois du thé."
+        ],
+        "mustHave": [
+          "je bois",
+          "uma bebida"
+        ],
+        "help": "Je bois…"
+      },
+      "done": "Eu bebo, nós bebemos, o gato bebe: ninguém passa sede com você!"
+    }
+  ]
+}

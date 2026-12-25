@@ -53,7 +53,12 @@ import cafe from './content/fr-a1-v5-043.json';
 import partitivos from './content/fr-a1-v5-044.json';
 import pedidos from './content/fr-a1-v5-046.json';
 import prendre from './content/fr-a1-v5-047.json';
+import oQueTemNaGeladeira from './content/fr-a1-v6-013.json';
+import boire from './content/fr-a1-v6-014.json';
+import pasDeViande from './content/fr-a1-v6-015.json';
 import cozinha from './content/fr-a1-v6-016.json';
+import nousMangeons from './content/fr-a1-v6-017.json';
+import prepararOJantar from './content/fr-a1-v6-018.json';
 import escola from './content/fr-b1-v5-299.json';
 import { parseLessonScript } from './check';
 import { hasLessonScript } from './ids';
@@ -117,7 +122,12 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     partitivos,
     pedidos,
     prendre,
+    oQueTemNaGeladeira,
+    boire,
+    pasDeViande,
     cozinha,
+    nousMangeons,
+    prepararOJantar,
     escola,
   ].map((s) => [s.lessonId, s]),
 );
