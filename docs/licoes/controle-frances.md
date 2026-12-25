@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**73 prontas, 405 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**78 prontas, 400 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 79, Na loja de roupas (`fr-a1-v5-055`), Tema 14: Roupas e compras.
+**Próxima a criar:** lição 85, Como ele é? (`fr-a1-v6-025`), Tema 15: Aparência e personalidade.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 72 | 82 | 14 |
+| A1 | 77 | 77 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -162,11 +162,11 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 79 | ⬜ Falta | DIAL | Na loja de roupas | `fr-a1-v5-055` |
-| 80 | ⬜ Falta | VOC | Roupas e cores | `fr-a1-v5-056` |
-| 81 | ⬜ Falta | GRAM | Un pull noir | `fr-a1-v5-057` |
-| 82 | ⬜ Falta | GRAM | Une petite robe noire | `fr-a1-v5-058` |
-| 83 | ⬜ Falta | GRAM | Ce, cet, cette, ces | `fr-a1-v5-059` |
+| 79 | ✅ Pronta | DIAL | Na loja de roupas | `fr-a1-v5-055` |
+| 80 | ✅ Pronta | VOC | Roupas e cores | `fr-a1-v5-056` |
+| 81 | ✅ Pronta | GRAM | Un pull noir | `fr-a1-v5-057` |
+| 82 | ✅ Pronta | GRAM | Une petite robe noire | `fr-a1-v5-058` |
+| 83 | ✅ Pronta | GRAM | Ce, cet, cette, ces | `fr-a1-v5-059` |
 | 84 | 🔁 Automática | REVIEW | Revisão dos temas 13 e 14 | `fr-a1-v5-060` |
 
 ## Tema 15: Aparência e personalidade (A1)

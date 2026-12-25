@@ -207,12 +207,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "A lista está na sua mão. Vamos às compras!",
-      "words": [
-        "un kilo de",
-        "une bouteille d'",
-        "un paquet de",
-        "combien de"
-      ],
       "prompts": [
         {
           "id": "c1",

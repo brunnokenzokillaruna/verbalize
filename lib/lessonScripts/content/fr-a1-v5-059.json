@@ -1,0 +1,273 @@
+{
+  "lessonId": "fr-a1-v5-059",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Como apontar uma roupa: este, esta, estes?",
+  "goal": "Mostrar a coisa que você quer: ce pull, cette robe.",
+  "startLabel": "Apontar a vitrine",
+  "newItems": [
+    {
+      "word": "ce, cet, cette",
+      "pt": "este, esta",
+      "kind": "word"
+    },
+    {
+      "word": "ces",
+      "pt": "estes, estas",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Este aqui, por favor!",
+      "subtitle": "Lucas e Camille querem tudo da vitrine! Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Je voudrais",
+          "mark": "ce",
+          "after": "pull.",
+          "pt": "Eu gostaria deste suéter.",
+          "tone": "blue",
+          "base": "un pull"
+        },
+        {
+          "before": "Camille préfère",
+          "mark": "cette",
+          "after": "robe.",
+          "pt": "A Camille prefere este vestido.",
+          "tone": "pink",
+          "base": "une robe"
+        },
+        {
+          "before": "Lucas achète",
+          "mark": "ces",
+          "after": "chaussures.",
+          "pt": "O Lucas compra estes sapatos.",
+          "tone": "yellow",
+          "base": "des chaussures"
+        }
+      ],
+      "clue": "Compare com as etiquetas: quem combina com un, com une e com des?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "J'aime ___ veste.",
+          "pt": "Eu gosto desta jaqueta.",
+          "options": [
+            "ce",
+            "cette",
+            "ces"
+          ],
+          "answer": "cette",
+          "hint": "É une veste. Quem acompanhou une robe?",
+          "base": "une veste",
+          "right": "Boa! Une combina com cette."
+        },
+        {
+          "id": "d2",
+          "sentence": "Je prends ___ chaussettes.",
+          "pt": "Vou levar estas meias.",
+          "options": [
+            "ces",
+            "cette",
+            "ce"
+          ],
+          "answer": "ces",
+          "hint": "É um par, então são várias!",
+          "base": "des chaussettes",
+          "right": "Na mosca! Com vários, é sempre ces."
+        },
+        {
+          "id": "d3",
+          "sentence": "J'adore ___ appartement !",
+          "pt": "Eu adoro este apartamento!",
+          "options": [
+            "ce",
+            "cette",
+            "cet"
+          ],
+          "answer": "cet",
+          "hint": "É masculino, mas começa com vogal. Ce ganhou uma letra para ligar o som!",
+          "base": "un appartement",
+          "right": "Você descobriu cet! Só antes de vogal, no masculino."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Quatro jeitos de apontar",
+      "subtitle": "Olhe para o nome que vem depois. Toque em cada linha.",
+      "rows": [
+        {
+          "from": "un pull",
+          "to": "ce",
+          "example": "ce pull",
+          "pt": "este suéter",
+          "tone": "blue"
+        },
+        {
+          "from": "un ami",
+          "to": "cet",
+          "example": "cet ami",
+          "pt": "este amigo",
+          "tone": "blue"
+        },
+        {
+          "from": "une robe",
+          "to": "cette",
+          "example": "cette robe",
+          "pt": "este vestido",
+          "tone": "pink"
+        },
+        {
+          "from": "des sacs",
+          "to": "ces",
+          "example": "ces sacs",
+          "pt": "estas bolsas",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Cet e cette soam iguais: “sét”. Só a escrita muda.",
+      "tip": "Este, esse ou aquele? Em francês, ce faz o trabalho dos três!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Cet só entra em uma situação. Fique de olho!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “este casaco”.",
+          "options": [
+            "cet manteau",
+            "ce manteau"
+          ],
+          "answer": 1,
+          "right": "Escapou! Manteau começa com m, então basta ce.",
+          "hint": "Cet precisa de uma vogal logo depois. Tem alguma aqui?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “esta laranja”.",
+          "options": [
+            "cette orange",
+            "cet orange"
+          ],
+          "answer": 0,
+          "right": "Muito bem! É une orange, então cette, com vogal ou sem.",
+          "hint": "A vogal só mexe com o masculino. Laranja é un ou une?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “estes sapatos”.",
+          "options": [
+            "ce chaussures",
+            "ces chaussures"
+          ],
+          "answer": 1,
+          "right": "Certinho! Vários pedem ces.",
+          "hint": "É um sapato só ou um par?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Aponte sem medo: o vendedor está esperando!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Mostre o chapéu e diga que gostaria dele: “Eu gostaria deste chapéu”.",
+          "models": [
+            "Je voudrais ce chapeau.",
+            "Je voudrais ce chapeau, s'il vous plaît."
+          ],
+          "mustHave": [
+            "je voudrais",
+            "ce chapeau"
+          ],
+          "help": "Je voudrais…",
+          "words": [
+            {
+              "word": "le chapeau",
+              "pt": "o chapéu"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga que você adora esta saia.",
+          "models": [
+            "J'adore cette jupe !",
+            "J'aime cette jupe."
+          ],
+          "mustHave": [
+            "j'adore ou j'aime",
+            "cette jupe"
+          ],
+          "help": "J'adore…",
+          "words": [
+            {
+              "word": "la jupe",
+              "pt": "a saia"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Pergunte quanto custam estes sapatos.",
+          "models": [
+            "Ces chaussures, c'est combien ?",
+            "C'est combien, ces chaussures ?"
+          ],
+          "mustHave": [
+            "ces chaussures",
+            "c'est combien"
+          ],
+          "help": "Ces…",
+          "words": [
+            {
+              "word": "les chaussures",
+              "pt": "os sapatos"
+            },
+            {
+              "word": "c'est combien ?",
+              "pt": "quanto custa?"
+            }
+          ]
+        }
+      ],
+      "done": "Este, esta, estes: aponte à vontade! Agora o cartão que se cuide."
+    }
+  ]
+}

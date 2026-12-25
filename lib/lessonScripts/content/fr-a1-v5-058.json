@@ -1,0 +1,281 @@
+{
+  "lessonId": "fr-a1-v5-058",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Por que petite vem antes e noire vem depois?",
+  "goal": "Pôr a palavra no lugar certo: une petite robe noire.",
+  "startLabel": "Arrumar o cabide",
+  "newItems": [
+    {
+      "word": "petit, petite",
+      "pt": "pequeno, pequena",
+      "kind": "word"
+    },
+    {
+      "word": "grand, grande",
+      "pt": "grande",
+      "kind": "word"
+    },
+    {
+      "word": "beau, belle",
+      "pt": "bonito, bonita",
+      "kind": "word"
+    },
+    {
+      "word": "bon, bonne",
+      "pt": "bom, boa",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Antes ou depois?",
+      "subtitle": "A palavra que descreve a roupa troca de lugar. Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Camille cherche une robe",
+          "mark": "noire",
+          "after": ".",
+          "pt": "A Camille procura um vestido preto.",
+          "tone": "blue",
+          "base": "a cor"
+        },
+        {
+          "before": "Lucas a un",
+          "mark": "petit",
+          "after": "sac.",
+          "pt": "O Lucas tem uma bolsa pequena.",
+          "tone": "pink",
+          "base": "o tamanho"
+        },
+        {
+          "before": "C'est un",
+          "mark": "beau",
+          "after": "chapeau !",
+          "pt": "É um chapéu bonito!",
+          "tone": "yellow",
+          "base": "a beleza"
+        }
+      ],
+      "clue": "Olhe o nome da coisa em cada frase. A palavra marcada vem antes ou depois?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Je cherche une ___.",
+          "pt": "Estou procurando uma jaqueta verde.",
+          "options": [
+            "verte veste",
+            "veste verte"
+          ],
+          "answer": "veste verte",
+          "hint": "É uma cor, como noire na primeira frase.",
+          "base": "a cor",
+          "right": "Boa! A cor fica depois, igual ao português."
+        },
+        {
+          "id": "d2",
+          "sentence": "J'ai un ___.",
+          "pt": "Eu tenho uma bolsa grande.",
+          "options": [
+            "grand sac",
+            "sac grand"
+          ],
+          "answer": "grand sac",
+          "hint": "Grand fala de tamanho. Onde ficou petit?",
+          "base": "o tamanho",
+          "right": "Na mosca! Tamanho fura a fila e vem antes."
+        },
+        {
+          "id": "d3",
+          "sentence": "Une ___ noire !",
+          "pt": "Um vestidinho preto!",
+          "options": [
+            "robe petite",
+            "petite robe"
+          ],
+          "answer": "petite robe",
+          "hint": "A cor já está no lugar dela. E o tamanho, onde fica?",
+          "base": "tamanho e cor",
+          "right": "Que elegância! Um de cada lado, e a robe no meio."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Quem fura a fila",
+      "subtitle": "A regra é vir depois. Quatro apressadinhos vêm antes!",
+      "rows": [
+        {
+          "from": "cor",
+          "to": "depois",
+          "example": "une robe noire",
+          "pt": "um vestido preto",
+          "tone": "blue"
+        },
+        {
+          "from": "petit, grand",
+          "to": "antes",
+          "example": "un petit sac",
+          "pt": "uma bolsa pequena",
+          "tone": "pink"
+        },
+        {
+          "from": "beau, belle",
+          "to": "antes",
+          "example": "une belle veste",
+          "pt": "uma jaqueta bonita",
+          "tone": "yellow"
+        },
+        {
+          "from": "bon, bonne",
+          "to": "antes",
+          "example": "un bon café",
+          "pt": "um café bom",
+          "tone": "yellow"
+        }
+      ],
+      "note": "No feminino: petite, grande, belle e bonne.",
+      "tip": "Dá para usar os dois lados de uma vez: une petite robe noire."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O português deixa quase tudo depois. O francês, não!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “um casaco grande”.",
+          "options": [
+            "un manteau grand",
+            "un grand manteau"
+          ],
+          "answer": 1,
+          "right": "Escapou! Grand não espera: vem antes.",
+          "hint": "Tamanho é um dos apressadinhos. Onde ele se senta?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “uma bolsa vermelha”.",
+          "options": [
+            "un sac rouge",
+            "un rouge sac"
+          ],
+          "answer": 0,
+          "right": "Muito bem! Cor não fura fila.",
+          "hint": "Vermelho é cor. Ela vem antes ou depois?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “uma saia bonita”.",
+          "options": [
+            "une belle jupe",
+            "une jupe belle"
+          ],
+          "answer": 0,
+          "right": "Linda frase! Belle também vem antes.",
+          "hint": "Volte ao chapéu da Camille: onde estava beau?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Capriche na descrição, que a festa está chegando!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que está procurando uma bolsa pequena.",
+          "models": [
+            "Je cherche un petit sac."
+          ],
+          "mustHave": [
+            "je cherche",
+            "un petit sac, com petit antes"
+          ],
+          "help": "Je cherche…",
+          "words": [
+            {
+              "word": "je cherche",
+              "pt": "estou procurando"
+            },
+            {
+              "word": "le sac",
+              "pt": "a bolsa"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Elogie a jaqueta da Camille: “É uma jaqueta bonita!”",
+          "models": [
+            "C'est une belle veste !"
+          ],
+          "mustHave": [
+            "c'est",
+            "une belle veste, com belle antes"
+          ],
+          "help": "C'est…",
+          "words": [
+            {
+              "word": "c'est",
+              "pt": "é"
+            },
+            {
+              "word": "la veste",
+              "pt": "a jaqueta"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Peça na loja um vestido preto e pequeno, com uma palavra de cada lado.",
+          "models": [
+            "Je voudrais une petite robe noire.",
+            "Je cherche une petite robe noire."
+          ],
+          "mustHave": [
+            "une petite robe noire"
+          ],
+          "help": "Je voudrais une…",
+          "words": [
+            {
+              "word": "la robe",
+              "pt": "o vestido"
+            }
+          ]
+        }
+      ],
+      "done": "Une petite robe noire: a frase mais elegante de Paris já é sua!"
+    }
+  ]
+}
