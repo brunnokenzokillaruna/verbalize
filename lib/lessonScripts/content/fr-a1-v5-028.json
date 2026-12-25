@@ -219,12 +219,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Lucas anota tudo o que tem na casa. Conte para ele!",
-      "words": [
-        "une chambre",
-        "une chaise",
-        "un tableau",
-        "un journal"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -236,7 +230,13 @@
           "mustHave": [
             "deux chambres"
           ],
-          "help": "Il y a…"
+          "help": "Il y a…",
+          "words": [
+            {
+              "word": "une chambre",
+              "pt": "um quarto"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -249,7 +249,13 @@
           "mustHave": [
             "trois tableaux"
           ],
-          "help": "Dans le salon…"
+          "help": "Dans le salon…",
+          "words": [
+            {
+              "word": "un tableau",
+              "pt": "um quadro"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -261,7 +267,17 @@
           "mustHave": [
             "sont sur la table"
           ],
-          "help": "Les journaux…"
+          "help": "Les journaux…",
+          "words": [
+            {
+              "word": "un journal",
+              "pt": "um jornal"
+            },
+            {
+              "word": "la table",
+              "pt": "a mesa"
+            }
+          ]
         }
       ],
       "done": "Quadros, jornais e cadeiras: tudo contado! O Lucas até pediu para descansar."

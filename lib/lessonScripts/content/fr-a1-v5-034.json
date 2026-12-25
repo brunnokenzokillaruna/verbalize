@@ -207,13 +207,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Hora de montar a sua parede de retratos!",
-      "words": [
-        "mon",
-        "ma",
-        "mes",
-        "sa",
-        "voici"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -226,7 +219,13 @@
           "mustHave": [
             "ma mère"
           ],
-          "help": "Voici…"
+          "help": "Voici…",
+          "words": [
+            {
+              "word": "la mère",
+              "pt": "a mãe"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -238,7 +237,13 @@
           "mustHave": [
             "sa sœur"
           ],
-          "help": "C'est…"
+          "help": "C'est…",
+          "words": [
+            {
+              "word": "la sœur",
+              "pt": "a irmã"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -250,7 +255,13 @@
           "mustHave": [
             "j'aime mes parents"
           ],
-          "help": "J'aime…"
+          "help": "J'aime…",
+          "words": [
+            {
+              "word": "les parents",
+              "pt": "os pais"
+            }
+          ]
         }
       ],
       "done": "Meu, seu, dele, dela: ninguém mais troca as famílias nesta parede!"

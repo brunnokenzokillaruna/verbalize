@@ -241,15 +241,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Agora a mesa é sua! Troque le, la, l' e les pela forma certa.",
-      "words": [
-        "le pain",
-        "le beurre",
-        "la confiture",
-        "les céréales",
-        "les œufs",
-        "le yaourt",
-        "la salade de fruits"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -262,7 +253,21 @@
             "je mange",
             "pelo menos duas comidas, com du, de la, de l' ou des quando a quantidade não é contada"
           ],
-          "help": "Le matin, je mange…"
+          "help": "Le matin, je mange…",
+          "words": [
+            {
+              "word": "le pain",
+              "pt": "o pão"
+            },
+            {
+              "word": "la confiture",
+              "pt": "a geleia"
+            },
+            {
+              "word": "les œufs",
+              "pt": "os ovos"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -276,7 +281,17 @@
             "du pain",
             "s'il vous plaît"
           ],
-          "help": "Je voudrais…"
+          "help": "Je voudrais…",
+          "words": [
+            {
+              "word": "l'eau",
+              "pt": "a água"
+            },
+            {
+              "word": "le pain",
+              "pt": "o pão"
+            }
+          ]
         }
       ],
       "done": "Que delícia! Você já sabe dizer o que come e o que bebe sem contar pedaço por pedaço."

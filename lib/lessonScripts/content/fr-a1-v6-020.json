@@ -214,13 +214,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Distribua os copos e os presentes da festa!",
-      "words": [
-        "c'est pour",
-        "avec",
-        "lui",
-        "elle",
-        "eux"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -233,7 +226,13 @@
             "les fleurs",
             "pour elle"
           ],
-          "help": "Les fleurs, c'est…"
+          "help": "Les fleurs, c'est…",
+          "words": [
+            {
+              "word": "les fleurs",
+              "pt": "as flores"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -245,7 +244,17 @@
             "pour moi (o café)",
             "pour lui (o suco)"
           ],
-          "help": "Le café, c'est…"
+          "help": "Le café, c'est…",
+          "words": [
+            {
+              "word": "le café",
+              "pt": "o café"
+            },
+            {
+              "word": "le jus",
+              "pt": "o suco"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -258,7 +267,13 @@
             "je mange",
             "avec eux"
           ],
-          "help": "Je mange…"
+          "help": "Je mange…",
+          "words": [
+            {
+              "word": "je mange",
+              "pt": "eu como"
+            }
+          ]
         }
       ],
       "done": "Cada um com o seu copo, e ninguém ficou sem pronome!"

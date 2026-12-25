@@ -199,12 +199,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Hora de matar a curiosidade! Pergunte sem medo: em festa pode.",
-      "words": [
-        "qui",
-        "est-ce",
-        "qu'est-ce que",
-        "un cadeau"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -243,7 +237,13 @@
           "mustHave": [
             "c'est un cadeau"
           ],
-          "help": "C'est…"
+          "help": "C'est…",
+          "words": [
+            {
+              "word": "un cadeau",
+              "pt": "um presente"
+            }
+          ]
         }
       ],
       "done": "Você já pode perguntar sobre tudo e todos! Só não me pergunte quem comeu o bolo."

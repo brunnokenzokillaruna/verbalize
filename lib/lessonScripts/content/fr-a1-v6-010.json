@@ -237,14 +237,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Mãos à obra: vamos resolver a casa do Lucas!",
-      "words": [
-        "chauffage",
-        "question",
-        "message",
-        "un",
-        "une",
-        "le"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -257,7 +249,13 @@
           "mustHave": [
             "où est le chauffage"
           ],
-          "help": "Où est…"
+          "help": "Où est…",
+          "words": [
+            {
+              "word": "chauffage",
+              "pt": "aquecimento"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -269,7 +267,13 @@
           "mustHave": [
             "j'ai une question"
           ],
-          "help": "J'ai…"
+          "help": "J'ai…",
+          "words": [
+            {
+              "word": "question",
+              "pt": "pergunta"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -283,7 +287,13 @@
             "un message",
             "de Camille"
           ],
-          "help": "Il y a…"
+          "help": "Il y a…",
+          "words": [
+            {
+              "word": "message",
+              "pt": "mensagem"
+            }
+          ]
         }
       ],
       "done": "Você já adivinha o le e o la de um montão de palavras! E o Lucas achou a solução."

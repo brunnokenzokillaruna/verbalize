@@ -17,14 +17,14 @@
       "kind": "chunk"
     },
     {
-      "word": "une photo",
-      "pt": "uma foto",
+      "word": "un ami, des amis",
+      "pt": "um amigo, amigos",
       "kind": "word"
     },
     {
-      "word": "les photos de la fête",
-      "pt": "as fotos da festa",
-      "kind": "chunk"
+      "word": "une photo, des photos",
+      "pt": "uma foto, fotos",
+      "kind": "word"
     }
   ],
   "cast": [
@@ -229,13 +229,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Lucas esqueceu todos os nomes! Ajude com c'est e ce sont.",
-      "words": [
-        "une amie",
-        "un voisin",
-        "des voisins",
-        "les photos",
-        "la fête"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -248,7 +241,13 @@
           "mustHave": [
             "c'est une amie"
           ],
-          "help": "C'est…"
+          "help": "C'est…",
+          "words": [
+            {
+              "word": "une amie",
+              "pt": "uma amiga"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -261,7 +260,13 @@
           "mustHave": [
             "ce sont des voisins"
           ],
-          "help": "Ce…"
+          "help": "Ce…",
+          "words": [
+            {
+              "word": "des voisins",
+              "pt": "vizinhos"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -273,7 +278,13 @@
             "ce sont",
             "les photos de la fête"
           ],
-          "help": "Ce sont les…"
+          "help": "Ce sont les…",
+          "words": [
+            {
+              "word": "les photos de la fête",
+              "pt": "as fotos da festa"
+            }
+          ]
         }
       ],
       "done": "Lucas já sabe quem é quem, graças a você! Só falta trocar os telefones."

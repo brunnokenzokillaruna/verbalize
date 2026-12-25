@@ -26,12 +26,44 @@ function exerciseOf(script: LessonScript, path: string): string | null {
   return JSON.stringify(value, (key, v) => (TUCA_KEYS.has(key) ? undefined : v)) ?? null;
 }
 
+const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
+
+/** The items saved at the end and the words offered for each free sentence, unless a correction changed them. */
+function withBundledWords(
+  stored: LessonScript,
+  base: LessonScript,
+  bundled: LessonScript,
+): LessonScript {
+  const promptsOf = (script: LessonScript) =>
+    script.stages.flatMap((s) => (s.type === 'create' ? s.prompts : []));
+  const before = new Map(promptsOf(base).map((p) => [p.id, p]));
+  const after = new Map(promptsOf(bundled).map((p) => [p.id, p]));
+  return {
+    ...stored,
+    newItems: same(stored.newItems, base.newItems) ? bundled.newItems : stored.newItems,
+    stages: stored.stages.map((stage) =>
+      stage.type !== 'create'
+        ? stage
+        : {
+            ...stage,
+            prompts: stage.prompts.map((prompt) => {
+              const next = after.get(prompt.id);
+              const untouched = same(prompt.words, before.get(prompt.id)?.words);
+              return next && untouched && same(prompt.models, next.models)
+                ? { ...prompt, words: next.words }
+                : prompt;
+            }),
+          },
+    ),
+  };
+}
+
 /**
- * The stored lesson with Tuca's lines from the bundled one. `base` is the bundled lesson
+ * The stored lesson with Tuca's lines and the word lists from the bundled one. `base` is the bundled lesson
  * the stored one came from: a line that is no longer equal to it was corrected, and stays.
  * So does a line about an exercise that is not the same in both lessons.
  */
-export function withBundledTucaLines(
+export function withBundledTexts(
   stored: LessonScript,
   base: LessonScript,
   bundled: LessonScript,
@@ -44,5 +76,6 @@ export function withBundledTucaLines(
     if (before.get(path) !== text || exerciseOf(stored, path) !== exerciseOf(bundled, path)) return [];
     return [{ path, current: text, replacement, reason: '' }];
   });
-  return changes.length > 0 ? (applyCorrections(stored, changes) ?? stored) : stored;
+  const refreshed = changes.length > 0 ? (applyCorrections(stored, changes) ?? stored) : stored;
+  return withBundledWords(refreshed, base, bundled);
 }

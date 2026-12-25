@@ -25,6 +25,11 @@
       "word": "chez le médecin",
       "pt": "no médico",
       "kind": "chunk"
+    },
+    {
+      "word": "le médecin",
+      "pt": "o médico",
+      "kind": "word"
     }
   ],
   "cast": [
@@ -214,12 +219,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Conte por onde você anda hoje!",
-      "words": [
-        "chez",
-        "je vais",
-        "je suis",
-        "la fête"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -233,7 +232,17 @@
             "je mange",
             "chez Lucas"
           ],
-          "help": "Ce soir, je…"
+          "help": "Ce soir, je…",
+          "words": [
+            {
+              "word": "ce soir",
+              "pt": "hoje à noite"
+            },
+            {
+              "word": "je mange",
+              "pt": "eu como"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -246,7 +255,13 @@
             "la fête",
             "chez moi"
           ],
-          "help": "La fête…"
+          "help": "La fête…",
+          "words": [
+            {
+              "word": "la fête",
+              "pt": "a festa"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -258,7 +273,17 @@
             "je vais",
             "chez le médecin"
           ],
-          "help": "Je vais…"
+          "help": "Je vais…",
+          "words": [
+            {
+              "word": "je vais",
+              "pt": "eu vou"
+            },
+            {
+              "word": "le médecin",
+              "pt": "o médico"
+            }
+          ]
         }
       ],
       "done": "Uma palavra de quatro letras, e a porta de todo mundo se abre!"

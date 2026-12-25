@@ -15,6 +15,7 @@ interface LessonCompleteScreenProps {
   totalExercises: number;
   correctExercises: number;
   newVocabulary: string[];
+  newExpressions?: string[];
   weeklyProduction?: WeeklyProductionBreakdown;
   /** The lesson's tag and id: the passport stamp it earns lands on this screen. */
   lessonTag?: LessonTag;
@@ -28,6 +29,7 @@ export function LessonCompleteScreen({
   totalExercises,
   correctExercises,
   newVocabulary,
+  newExpressions = [],
   weeklyProduction,
   lessonTag,
   lessonId,
@@ -88,24 +90,8 @@ export function LessonCompleteScreen({
 
       {weeklyProduction && <ProductionWeekStat breakdown={weeklyProduction} />}
 
-      {newVocabulary.length > 0 && (
-        <section className="animate-slide-up border-border bg-surface w-full max-w-sm rounded-2xl border p-4 delay-225">
-          <h2 className="text-text-primary text-[16px] font-bold">
-            {newVocabulary.length === 1 ? '1 palavra nova' : `${newVocabulary.length} palavras novas`}
-          </h2>
-          <ul className="mt-3 flex flex-wrap gap-2">
-            {newVocabulary.map((w, i) => (
-              <li
-                key={w}
-                className="animate-pop bg-vocab-bg text-vocab rounded-lg px-3 py-1.5 text-[15px] font-bold"
-                style={{ animationDelay: `${900 + i * 70}ms` }}
-              >
-                {w}
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+      <NewItems items={newVocabulary} one="palavra nova" many="palavras novas" />
+      <NewItems items={newExpressions} one="expressão nova" many="expressões novas" />
 
       <div className="animate-slide-up w-full max-w-sm delay-300">
         <button type="button" onClick={onExit} className={`${LESSON_PRIMARY_BUTTON} ${LESSON_CTA_PAINT}`}>
@@ -113,5 +99,27 @@ export function LessonCompleteScreen({
         </button>
       </div>
     </div>
+  );
+}
+
+function NewItems({ items, one, many }: { items: string[]; one: string; many: string }) {
+  if (items.length === 0) return null;
+  return (
+    <section className="animate-slide-up border-border bg-surface w-full max-w-sm rounded-2xl border p-4 delay-225">
+      <h2 className="text-text-primary text-[16px] font-bold">
+        {items.length} {items.length === 1 ? one : many}
+      </h2>
+      <ul className="mt-3 flex flex-wrap gap-2">
+        {items.map((w, i) => (
+          <li
+            key={w}
+            className="animate-pop bg-vocab-bg text-vocab rounded-lg px-3 py-1.5 text-[15px] font-bold"
+            style={{ animationDelay: `${900 + i * 70}ms` }}
+          >
+            {w}
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }

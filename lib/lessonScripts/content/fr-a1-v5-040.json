@@ -221,13 +221,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Conte a sua semana! Sempre, às vezes ou nunca?",
-      "words": [
-        "toujours",
-        "souvent",
-        "parfois",
-        "ne",
-        "jamais"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -239,7 +232,17 @@
             "je me lève toujours",
             "à huit heures"
           ],
-          "help": "Je me lève…"
+          "help": "Je me lève…",
+          "words": [
+            {
+              "word": "je me lève",
+              "pt": "eu me levanto"
+            },
+            {
+              "word": "à huit heures",
+              "pt": "às oito"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -251,7 +254,17 @@
             "je vais souvent",
             "au café"
           ],
-          "help": "Je vais…"
+          "help": "Je vais…",
+          "words": [
+            {
+              "word": "je vais",
+              "pt": "eu vou"
+            },
+            {
+              "word": "au café",
+              "pt": "ao café"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -264,7 +277,17 @@
             "je ne travaille jamais",
             "le soir"
           ],
-          "help": "Je ne…"
+          "help": "Je ne…",
+          "words": [
+            {
+              "word": "je travaille",
+              "pt": "eu trabalho"
+            },
+            {
+              "word": "le soir",
+              "pt": "à noite"
+            }
+          ]
         }
       ],
       "done": "Sempre, às vezes, nunca: a sua semana inteira cabe em quatro palavras!"

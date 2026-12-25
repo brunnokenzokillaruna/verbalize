@@ -236,13 +236,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Última subida até o 35! Agora todo mundo já sabe de que coisa você fala.",
-      "words": [
-        "clé",
-        "chambre",
-        "bagages",
-        "lit",
-        "serviettes"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -255,7 +248,17 @@
             "la clé",
             "de la chambre trente-cinq"
           ],
-          "help": "La clé de…"
+          "help": "La clé de…",
+          "words": [
+            {
+              "word": "clé",
+              "pt": "chave"
+            },
+            {
+              "word": "chambre",
+              "pt": "quarto"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -267,7 +270,13 @@
           "mustHave": [
             "où sont les bagages"
           ],
-          "help": "Où sont…"
+          "help": "Où sont…",
+          "words": [
+            {
+              "word": "bagages",
+              "pt": "malas"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -280,7 +289,17 @@
             "la clé",
             "les bagages"
           ],
-          "help": "J'ai…"
+          "help": "J'ai…",
+          "words": [
+            {
+              "word": "clé",
+              "pt": "chave"
+            },
+            {
+              "word": "bagages",
+              "pt": "malas"
+            }
+          ]
         }
       ],
       "done": "Quarto certo, chave na mão e malas achadas. Você cuidou de tudo em francês!"
