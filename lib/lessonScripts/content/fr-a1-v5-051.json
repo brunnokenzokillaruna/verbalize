@@ -225,7 +225,13 @@
             "un kilo de carottes",
             "s'il vous plaît"
           ],
-          "help": "Je voudrais…"
+          "help": "Je voudrais…",
+          "words": [
+            {
+              "word": "les carottes",
+              "pt": "as cenouras"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -237,7 +243,21 @@
             "une bouteille d'eau",
             "un paquet de café"
           ],
-          "help": "J'achète…"
+          "help": "J'achète…",
+          "words": [
+            {
+              "word": "j'achète",
+              "pt": "eu compro"
+            },
+            {
+              "word": "l'eau",
+              "pt": "a água"
+            },
+            {
+              "word": "le café",
+              "pt": "o café"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -249,7 +269,13 @@
           "mustHave": [
             "combien d'œufs"
           ],
-          "help": "Combien…"
+          "help": "Combien…",
+          "words": [
+            {
+              "word": "l'œuf",
+              "pt": "o ovo"
+            }
+          ]
         }
       ],
       "done": "Tudo pesado e medido! Nem a balança do feirante é tão precisa."
