@@ -71,6 +71,20 @@ import theme70 from './content/fr-a-la-une.json';
 import theme71 from './content/fr-le-pont-sur-lequel-on-danse.json';
 import theme72 from './content/fr-bleu-fatigue.json';
 import theme73 from './content/fr-une-voix-de-plus.json';
+import theme74 from './content/fr-ce-que-je-ne-dis-pas.json';
+import theme75 from './content/fr-j-ai-pose-un-lapin.json';
+import theme76 from './content/fr-autour-de-la-table.json';
+import theme77 from './content/fr-faute-de-monnaie.json';
+import theme78 from './content/fr-jusqu-ou-irons-nous.json';
+import theme79 from './content/fr-veuillez-agreer.json';
+import theme80 from './content/fr-nonobstant-la-pluie.json';
+import theme81 from './content/fr-il-fut-un-soir.json';
+import theme82 from './content/fr-c-est-ainsi-que-je-parle.json';
+import theme83 from './content/fr-le-vertige-et-le-cafe.json';
+import theme84 from './content/fr-ce-monde-je-l-aime.json';
+import theme85 from './content/fr-le-bateau-sans-voyelles.json';
+import theme86 from './content/fr-mille-accents.json';
+import theme87 from './content/fr-le-dernier-mot.json';
 import { songLessonSchema, type SongLesson } from './schema';
 
 /** Every song with its lyrics: for the server and scripts. The browser uses ./catalog. */
@@ -148,6 +162,20 @@ const SONGS: SongLesson[] = [
   theme71,
   theme72,
   theme73,
+  theme74,
+  theme75,
+  theme76,
+  theme77,
+  theme78,
+  theme79,
+  theme80,
+  theme81,
+  theme82,
+  theme83,
+  theme84,
+  theme85,
+  theme86,
+  theme87,
 ].map((song) => songLessonSchema.parse(song));
 
 export function listSongs(): SongLesson[] {

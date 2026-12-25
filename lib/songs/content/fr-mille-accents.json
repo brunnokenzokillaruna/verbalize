@@ -1,0 +1,500 @@
+{
+  "id": "fr-mille-accents",
+  "language": "fr",
+  "themeLessonId": "fr-c2-v5-439",
+  "title": "Mille accents",
+  "titlePt": "Mil sotaques",
+  "goal": "Você vai reconhecer o francês de Marselha, Montreal, Bruxelas, Dacar e Paris.",
+  "audioSrc": "/audio/songs/fr-tema-86.mp3",
+  "duration": 152.79,
+  "image": {
+    "src": "/images/lessons/musica-tema-86.webp",
+    "alt": "Camille e Lucas dançam numa festa de rua e jogam chapéus para o alto"
+  },
+  "keywords": [
+    {
+      "word": "ma blonde",
+      "pt": "minha namorada (Québec)"
+    },
+    {
+      "word": "mon char",
+      "pt": "meu carro (Québec)"
+    },
+    {
+      "word": "il fait frette",
+      "pt": "faz muito frio (Québec)"
+    },
+    {
+      "word": "chelou",
+      "pt": "estranho (gíria)"
+    },
+    {
+      "word": "la teranga",
+      "pt": "a hospitalidade (Senegal)"
+    }
+  ],
+  "question": {
+    "text": "O que “c'est intéressant” quer dizer na música?",
+    "options": ["Adorei", "Conte mais", "Fora daqui"],
+    "answer": "Fora daqui",
+    "why": "“C'est intéressant”, ça veut dire : “Dehors !” É uma ironia."
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "À Marseille, le soleil met des « e » partout,",
+      "pt": "Em Marselha, o sol põe “e” em toda parte,",
+      "times": [
+        [14.32, 14.38],
+        [14.42, 15.02],
+        [15.22, 15.34],
+        [15.46, 15.86],
+        [15.92, 16.04],
+        [16.1, 16.26],
+        [16.3, 16.48],
+        [16.54, 17.2]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "peuchère, viens t'asseoir, on est bien chez nous !",
+      "pt": "coitado, vem se sentar, aqui em casa é bom!",
+      "times": [
+        [17.52, 18.3],
+        [19.06, 19.32],
+        [19.38, 20.04],
+        [20.46, 20.58],
+        [20.62, 20.78],
+        [20.84, 21.04],
+        [21.12, 21.38],
+        [21.46, 21.72]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "À Montréal, ma blonde a pris son char,",
+      "pt": "Em Montreal, minha namorada pegou o carro dela,",
+      "times": [
+        [23.56, 23.62],
+        [23.66, 24.48],
+        [25.02, 25.12],
+        [25.14, 25.48],
+        [25.52, 25.62],
+        [25.7, 25.88],
+        [25.96, 26.14],
+        [26.18, 26.76]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "on jase, il fait frette, on rentre tard.",
+      "pt": "a gente papeia, faz muito frio, a gente volta tarde.",
+      "times": [
+        [27.06, 27.48],
+        [27.58, 28.18],
+        [28.32, 28.42],
+        [28.48, 28.66],
+        [28.72, 29.18],
+        [30.02, 30.32],
+        [30.4, 30.96],
+        [31.12, 31.68]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Mille accents, mille accents, une langue en voyage,",
+      "pt": "Mil sotaques, mil sotaques, uma língua em viagem,",
+      "times": [
+        [32.36, 32.94],
+        [33.02, 33.74],
+        [34.68, 35.3],
+        [35.4, 36.16],
+        [37.02, 37.18],
+        [37.26, 37.56],
+        [37.6, 37.92],
+        [37.98, 38.72]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "elle change de chapeau à chaque virage !",
+      "pt": "ela muda de chapéu a cada curva!",
+      "times": [
+        [38.78, 38.96],
+        [39, 39.28],
+        [39.32, 39.4],
+        [39.44, 39.92],
+        [39.96, 40.02],
+        [40.08, 40.36],
+        [40.38, 41.28]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Mille accents, mille accents, écoute-la danser,",
+      "pt": "Mil sotaques, mil sotaques, escute como ela dança,",
+      "times": [
+        [41.88, 42.48],
+        [42.56, 43.32],
+        [44.22, 44.86],
+        [44.94, 45.86],
+        [46.54, 47.44],
+        [47.54, 48.2]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "de Dakar à Bruxelles, elle a tout mélangé !",
+      "pt": "de Dacar a Bruxelas, ela misturou tudo!",
+      "times": [
+        [48.26, 48.36],
+        [48.42, 48.7],
+        [48.76, 48.84],
+        [48.88, 49.58],
+        [50.58, 50.8],
+        [50.86, 51],
+        [51.1, 51.34],
+        [51.42, 52.86]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "À Bruxelles, il est nonante fois midi,",
+      "pt": "Em Bruxelas, é noventa vezes meio-dia,",
+      "times": [
+        [57.08, 57.16],
+        [57.22, 57.9],
+        [58, 58.1],
+        [58.14, 58.2],
+        [58.42, 58.64],
+        [58.7, 58.92],
+        [58.98, 59.42]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "à Dakar, on partage, c'est la teranga ici.",
+      "pt": "em Dacar, a gente divide, aqui é a teranga.",
+      "times": [
+        [59.5, 59.58],
+        [59.64, 60.24],
+        [60.38, 60.52],
+        [60.64, 61.1],
+        [61.22, 61.34],
+        [61.4, 61.48],
+        [61.54, 61.98],
+        [62.04, 62.32]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "À Paris, c'est chelou, c'est ouf, c'est relou,",
+      "pt": "Em Paris, é estranho, é louco, é chato,",
+      "times": [
+        [62.46, 62.54],
+        [62.6, 62.9],
+        [63, 63.12],
+        [63.16, 63.48],
+        [63.6, 63.74],
+        [63.82, 64],
+        [64.08, 64.2],
+        [64.26, 64.7]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "laisse béton, reuf, on t'aime malgré tout !",
+      "pt": "deixa para lá, mano, a gente te ama mesmo assim!",
+      "times": [
+        [64.8, 65.04],
+        [65.1, 65.62],
+        [65.72, 65.98],
+        [65.98, 66.11],
+        [66.11, 66.5],
+        [66.6, 66.86],
+        [66.92, 67.18]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Mille accents, mille accents, une langue en voyage,",
+      "pt": "Mil sotaques, mil sotaques, uma língua em viagem,",
+      "times": [
+        [68.1, 68.7],
+        [68.74, 69.64],
+        [70.44, 71.1],
+        [71.12, 71.9],
+        [72.76, 72.94],
+        [73.02, 73.32],
+        [73.42, 73.66],
+        [73.74, 74.5]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "elle change de chapeau à chaque virage !",
+      "pt": "ela muda de chapéu a cada curva!",
+      "times": [
+        [74.54, 74.7],
+        [74.78, 75.04],
+        [75.08, 75.16],
+        [75.2, 75.68],
+        [75.72, 75.78],
+        [75.84, 76.08],
+        [76.14, 76.98]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Mille accents, mille accents, écoute-la danser,",
+      "pt": "Mil sotaques, mil sotaques, escute como ela dança,",
+      "times": [
+        [77.62, 78.24],
+        [78.28, 79.08],
+        [79.98, 80.58],
+        [80.66, 81.46],
+        [82.4, 83.2],
+        [83.28, 83.96]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "de Dakar à Bruxelles, elle a tout mélangé !",
+      "pt": "de Dacar a Bruxelas, ela misturou tudo!",
+      "times": [
+        [84.02, 84.12],
+        [84.16, 84.48],
+        [84.56, 84.58],
+        [84.64, 85.48],
+        [86.3, 86.58],
+        [86.62, 86.76],
+        [86.86, 87.1],
+        [87.18, 88.6]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "« Ce n'est pas mauvais », ça veut dire : « J'adore ! »",
+      "pt": "“Não é ruim” quer dizer: “Adorei!”",
+      "times": [
+        [91.3, 91.42],
+        [91.46, 91.6],
+        [91.64, 91.74],
+        [91.78, 92.12],
+        [92.22, 92.34],
+        [92.38, 92.48],
+        [92.54, 92.76],
+        [92.8, 93.38]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "« C'est intéressant », ça veut dire : « Dehors ! »",
+      "pt": "“É interessante” quer dizer: “Fora!”",
+      "times": [
+        [93.68, 93.88],
+        [93.9, 94.54],
+        [94.62, 94.72],
+        [94.76, 94.88],
+        [94.94, 95.16],
+        [95.18, 95.2]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Lis entre les lignes, écoute le ton,",
+      "pt": "Leia nas entrelinhas, escute o tom,",
+      "times": [
+        [96.08, 96.22],
+        [96.26, 96.5],
+        [96.54, 96.66],
+        [96.72, 96.98],
+        [97.26, 97.54],
+        [97.6, 97.74],
+        [97.9, 98.16]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "la langue sourit derrière la chanson.",
+      "pt": "a língua sorri atrás da canção.",
+      "times": [
+        [98.46, 98.62],
+        [98.68, 98.88],
+        [98.94, 99.2],
+        [99.24, 99.66],
+        [99.7, 99.84],
+        [99.9, 100.84]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Mille accents, mille accents, une langue en voyage,",
+      "pt": "Mil sotaques, mil sotaques, uma língua em viagem,",
+      "times": [
+        [101.48, 102.08],
+        [102.12, 102.9],
+        [103.86, 104.42],
+        [104.54, 105.28],
+        [106.18, 106.34],
+        [106.4, 106.7],
+        [106.74, 107.04],
+        [107.1, 107.88]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "elle change de chapeau à chaque virage !",
+      "pt": "ela muda de chapéu a cada curva!",
+      "times": [
+        [107.92, 108.08],
+        [108.16, 108.42],
+        [108.48, 108.54],
+        [108.6, 109.06],
+        [109.1, 109.16],
+        [109.22, 109.46],
+        [109.52, 110.08]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Mille accents, mille accents, écoute-la danser,",
+      "pt": "Mil sotaques, mil sotaques, escute como ela dança,",
+      "times": [
+        [111.02, 111.62],
+        [111.66, 112.48],
+        [113.48, 113.98],
+        [114.08, 114.84],
+        [115.74, 116.58],
+        [116.66, 117.34]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "de Dakar à Bruxelles, elle a tout mélangé !",
+      "pt": "de Dacar a Bruxelas, ela misturou tudo!",
+      "times": [
+        [117.4, 117.5],
+        [117.54, 117.86],
+        [117.9, 117.98],
+        [118.02, 118.84],
+        [119.68, 119.94],
+        [120, 120.14],
+        [120.24, 120.48],
+        [120.58, 122]
+      ]
+    },
+    {
+      "id": "c13",
+      "section": "chorus",
+      "text": "Mille accents, mille accents, une langue en voyage,",
+      "pt": "Mil sotaques, mil sotaques, uma língua em viagem,",
+      "times": [
+        [130.14, 130.68],
+        [130.72, 131.62],
+        [132.44, 133.04],
+        [133.1, 133.92],
+        [134.76, 134.94],
+        [135, 135.3],
+        [135.36, 135.64],
+        [135.7, 136.48]
+      ]
+    },
+    {
+      "id": "c14",
+      "section": "chorus",
+      "text": "elle change de chapeau à chaque virage !",
+      "pt": "ela muda de chapéu a cada curva!",
+      "times": [
+        [136.54, 136.7],
+        [136.78, 137.04],
+        [137.08, 137.16],
+        [137.2, 137.66],
+        [137.72, 137.76],
+        [137.8, 138.08],
+        [138.14, 138.72]
+      ]
+    },
+    {
+      "id": "c15",
+      "section": "chorus",
+      "text": "Mille accents, mille accents, écoute-la danser,",
+      "pt": "Mil sotaques, mil sotaques, escute como ela dança,",
+      "times": [
+        [139.64, 140.2],
+        [140.26, 141.08],
+        [141.98, 142.6],
+        [142.68, 143.46],
+        [144.3, 145.2],
+        [145.28, 145.96]
+      ]
+    },
+    {
+      "id": "c16",
+      "section": "chorus",
+      "text": "de Dakar à Bruxelles, elle a tout mélangé !",
+      "pt": "de Dacar a Bruxelas, ela misturou tudo!",
+      "times": [
+        [146.02, 146.1],
+        [146.14, 146.48],
+        [146.52, 146.58],
+        [146.62, 147.34],
+        [148.3, 148.56],
+        [148.6, 148.76],
+        [148.88, 149.1],
+        [149.18, 150.54]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v3",
+      "answer": "char",
+      "options": ["train", "bus", "char"],
+      "why": "Un char é um carro no Québec."
+    },
+    {
+      "lineId": "c2",
+      "answer": "virage",
+      "options": ["village", "virage", "voyage"],
+      "why": "À chaque virage: a cada curva."
+    },
+    {
+      "lineId": "b3",
+      "answer": "ton",
+      "options": ["ton", "son", "vent"],
+      "why": "Le ton é o tom."
+    },
+    {
+      "lineId": "b4",
+      "answer": "chanson",
+      "options": ["maison", "saison", "chanson"],
+      "why": "La chanson é a canção."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

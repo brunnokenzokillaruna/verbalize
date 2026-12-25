@@ -1,0 +1,447 @@
+{
+  "id": "fr-ce-monde-je-l-aime",
+  "language": "fr",
+  "themeLessonId": "fr-c2-v5-427",
+  "title": "Ce monde, je l'aime",
+  "titlePt": "Este mundo, eu o amo",
+  "goal": "Você vai reconhecer tese, antítese e síntese e frases como ce monde, je l'aime.",
+  "audioSrc": "/audio/songs/fr-tema-84.mp3",
+  "duration": 192.54,
+  "image": {
+    "src": "/images/lessons/musica-tema-84.webp",
+    "alt": "Camille e Lucas de mãos dadas num penhasco diante do mar agitado"
+  },
+  "keywords": [
+    {
+      "word": "la thèse",
+      "pt": "a tese"
+    },
+    {
+      "word": "le doute",
+      "pt": "a dúvida"
+    },
+    {
+      "word": "la peur",
+      "pt": "o medo"
+    },
+    {
+      "word": "la colère",
+      "pt": "a raiva"
+    },
+    {
+      "word": "la paix",
+      "pt": "a paz"
+    }
+  ],
+  "question": {
+    "text": "O que é preciso para ganhar a paz?",
+    "options": ["Um herói", "Duas vozes", "Um bom discurso"],
+    "answer": "Duas vozes",
+    "why": "“Il faut deux voix pour gagner la paix !”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Ce monde, je l'aime, il est beau, ce monde,",
+      "pt": "Este mundo, eu o amo, ele é bonito, este mundo,",
+      "times": [
+        [16.06, 16.32],
+        [16.54, 17.64],
+        [17.88, 18.06],
+        [18.16, 18.74],
+        [19.5, 19.64],
+        [19.68, 19.82],
+        [19.92, 20.36],
+        [23.12, 23.3],
+        [23.64, 24.6]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "ses vagues me portent, sa lumière m'inonde.",
+      "pt": "suas ondas me levam, sua luz me inunda.",
+      "times": [
+        [24.84, 25.08],
+        [25.2, 26.52],
+        [26.7, 26.8],
+        [26.98, 27.68],
+        [28.68, 28.84],
+        [28.9, 29.72],
+        [29.8, 30.62]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Je le dis, je le tiens, je le signe et persiste :",
+      "pt": "Eu digo, eu sustento, eu assino e insisto:",
+      "times": [
+        [31.1, 31.32],
+        [31.38, 31.48],
+        [31.56, 31.9],
+        [32, 32.18],
+        [32.24, 32.32],
+        [32.4, 32.76],
+        [32.88, 33.06],
+        [33.12, 33.2],
+        [33.3, 33.66],
+        [33.7, 33.82],
+        [33.92, 34.66]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "la beauté gagne tant qu'elle résiste.",
+      "pt": "a beleza ganha enquanto resiste.",
+      "times": [
+        [35.08, 35.3],
+        [35.36, 35.88],
+        [35.96, 36.74],
+        [36.84, 37.08],
+        [37.14, 37.42],
+        [37.48, 38.62]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Thèse : je t'aime ! Antithèse : j'ai peur !",
+      "pt": "Tese: eu te amo! Antítese: tenho medo!",
+      "times": [
+        [40.36, 40.88],
+        [41.02, 41.22],
+        [41.22, 41.7],
+        [42.46, 43.32],
+        [43.44, 43.64],
+        [43.72, 43.88]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "Synthèse : je t'aime avec toute ma peur !",
+      "pt": "Síntese: eu te amo com todo o meu medo!",
+      "times": [
+        [44.34, 45.46],
+        [45.94, 46.04],
+        [46.1, 46.4],
+        [46.48, 46.76],
+        [46.82, 46.96],
+        [47, 47.16],
+        [47.26, 47.66]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Tes doutes, je les prends, mes raisons, prends-les,",
+      "pt": "Suas dúvidas, eu as aceito, minhas razões, aceite-as,",
+      "times": [
+        [47.86, 48.26],
+        [48.3, 49.08],
+        [49.44, 49.6],
+        [49.64, 49.78],
+        [49.88, 50.36],
+        [50.38, 50.5],
+        [50.54, 51.24],
+        [51.4, 52.26]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "il faut deux voix pour gagner la paix !",
+      "pt": "são necessárias duas vozes para ganhar a paz!",
+      "times": [
+        [52.38, 52.6],
+        [52.72, 53.1],
+        [53.18, 53.5],
+        [53.6, 53.94],
+        [54.08, 54.28],
+        [54.34, 54.9],
+        [54.98, 55.16],
+        [55.38, 55.7]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Or ce monde, il blesse, il est dur, ce monde,",
+      "pt": "Ora, este mundo, ele machuca, ele é duro, este mundo,",
+      "times": [
+        [68.64, 68.96],
+        [68.96, 69.28],
+        [69.46, 70.48],
+        [70.76, 70.92],
+        [71, 72.4],
+        [72.5, 72.62],
+        [72.66, 72.78],
+        [72.88, 73.86],
+        [76.08, 76.34],
+        [76.56, 77.6]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "ses murs me rejettent, sa colère gronde.",
+      "pt": "seus muros me rejeitam, sua raiva ronca.",
+      "times": [
+        [77.74, 77.98],
+        [78.12, 79.12],
+        [79.2, 79.42],
+        [79.66, 80.98],
+        [81.4, 81.6],
+        [81.78, 82.62],
+        [82.68, 83.42]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Qui oserait dire que tout va bien ?",
+      "pt": "Quem ousaria dizer que vai tudo bem?",
+      "times": [
+        [83.66, 83.96],
+        [84.14, 84.48],
+        [84.54, 84.86],
+        [84.94, 85.22],
+        [85.36, 85.66],
+        [85.72, 85.96],
+        [86.06, 86.5]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "Personne, et pourtant, tu me tends la main.",
+      "pt": "Ninguém, e no entanto você me estende a mão.",
+      "times": [
+        [87.16, 87.88],
+        [87.9, 88],
+        [88.04, 88.78],
+        [88.88, 89.14],
+        [89.22, 89.46],
+        [89.56, 90.16],
+        [90.26, 90.56],
+        [90.66, 91]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Thèse : je t'aime ! Antithèse : j'ai peur !",
+      "pt": "Tese: eu te amo! Antítese: tenho medo!",
+      "times": [
+        [93.28, 93.8],
+        [93.96, 94.16],
+        [94.16, 94.66],
+        [95.38, 96.24],
+        [96.38, 96.54],
+        [96.66, 97.1]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "Synthèse : je t'aime avec toute ma peur !",
+      "pt": "Síntese: eu te amo com todo o meu medo!",
+      "times": [
+        [97.28, 98.2],
+        [98.88, 98.98],
+        [99.04, 99.34],
+        [99.42, 99.72],
+        [99.76, 99.88],
+        [99.92, 100.08],
+        [100.18, 100.64]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Tes doutes, je les prends, mes raisons, prends-les,",
+      "pt": "Suas dúvidas, eu as aceito, minhas razões, aceite-as,",
+      "times": [
+        [100.78, 101.18],
+        [101.28, 102.04],
+        [102.4, 102.54],
+        [102.58, 102.72],
+        [102.82, 103.22],
+        [103.3, 103.44],
+        [103.5, 104.2],
+        [104.32, 105.2]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "il faut deux voix pour gagner la paix !",
+      "pt": "são necessárias duas vozes para ganhar a paz!",
+      "times": [
+        [105.34, 105.5],
+        [105.66, 106.04],
+        [106.12, 106.42],
+        [106.52, 106.9],
+        [107, 107.2],
+        [107.28, 107.84],
+        [107.9, 108.1],
+        [108.34, 108.98]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Je doute, donc j'avance, un pas, puis l'autre,",
+      "pt": "Eu duvido, logo avanço, um passo, depois o outro,",
+      "times": [
+        [121.98, 122.04],
+        [122.46, 123.38],
+        [123.64, 123.88],
+        [123.92, 125.36],
+        [125.58, 125.72],
+        [125.8, 126.08],
+        [126.84, 127.66],
+        [127.74, 128.24]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "cette voix, c'est la mienne, cette voix, c'est la vôtre.",
+      "pt": "esta voz é a minha, esta voz é a de vocês.",
+      "times": [
+        [129.02, 129.32],
+        [129.42, 129.82],
+        [130.36, 130.56],
+        [130.64, 130.84],
+        [130.94, 131.56],
+        [131.68, 132.04],
+        [132.1, 132.42],
+        [132.58, 132.7],
+        [132.76, 132.9],
+        [133.02, 133.54]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Loin de conclure, je vous le demande :",
+      "pt": "Longe de concluir, eu pergunto a vocês:",
+      "times": [
+        [135.66, 135.9],
+        [135.96, 136.04],
+        [136.14, 136.98],
+        [137.42, 137.66],
+        [137.74, 137.84],
+        [137.9, 138.08],
+        [138.14, 138.8]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "et si la réponse était qu'on s'entendait ?",
+      "pt": "e se a resposta fosse que a gente se entendia?",
+      "times": [
+        [139.04, 139.12],
+        [139.2, 139.42],
+        [139.52, 139.64],
+        [139.7, 140.96],
+        [141.1, 141.36],
+        [141.4, 141.6],
+        [141.66, 143]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Thèse : je t'aime ! Antithèse : j'ai peur !",
+      "pt": "Tese: eu te amo! Antítese: tenho medo!",
+      "times": [
+        [144.46, 144.96],
+        [145.1, 145.3],
+        [145.3, 145.82],
+        [146.56, 147.42],
+        [147.54, 147.7],
+        [147.82, 148.26]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "Synthèse : je t'aime avec toute ma peur !",
+      "pt": "Síntese: eu te amo com todo o meu medo!",
+      "times": [
+        [148.44, 149.36],
+        [150.06, 150.16],
+        [150.22, 150.5],
+        [150.58, 150.88],
+        [150.94, 151.08],
+        [151.12, 151.24],
+        [151.36, 151.82]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Tes doutes, je les prends, mes raisons, prends-les,",
+      "pt": "Suas dúvidas, eu as aceito, minhas razões, aceite-as,",
+      "times": [
+        [151.98, 152.36],
+        [152.44, 152.88],
+        [153.58, 153.7],
+        [153.74, 153.9],
+        [154, 154.38],
+        [154.48, 154.6],
+        [154.66, 155.46],
+        [155.54, 156.34]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "il faut deux voix pour gagner la paix !",
+      "pt": "são necessárias duas vozes para ganhar a paz!",
+      "times": [
+        [156.52, 156.68],
+        [156.82, 157.28],
+        [157.3, 157.62],
+        [157.72, 158.06],
+        [158.2, 158.4],
+        [158.46, 159.02],
+        [159.1, 159.3],
+        [159.46, 159.92]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "lumière",
+      "options": ["lumière", "musique", "voix"],
+      "why": "Sa lumière é a luz dele, do mundo."
+    },
+    {
+      "lineId": "c4",
+      "answer": "paix",
+      "options": ["guerre", "course", "paix"],
+      "why": "La paix é a paz."
+    },
+    {
+      "lineId": "v7",
+      "answer": "bien",
+      "options": ["mal", "bien", "vite"],
+      "why": "Tout va bien: vai tudo bem."
+    },
+    {
+      "lineId": "v8",
+      "answer": "main",
+      "options": ["main", "clé", "lettre"],
+      "why": "Tendre la main: estender a mão."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

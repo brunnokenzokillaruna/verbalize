@@ -582,5 +582,117 @@
     "title": "Une voix de plus",
     "goal": "Você vai reconhecer cependant, toutefois, en revanche e d'une part… d'autre part.",
     "duration": 205.11
+  },
+  {
+    "id": "fr-ce-que-je-ne-dis-pas",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-367",
+    "title": "Ce que je ne dis pas",
+    "goal": "Você vai reconhecer ce qui, ce que, ce dont e c'est… que numa música sobre o que a gente esconde.",
+    "duration": 162.11
+  },
+  {
+    "id": "fr-j-ai-pose-un-lapin",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-373",
+    "title": "J'ai posé un lapin",
+    "goal": "Você vai reconhecer expressões do dia a dia, gírias e palavras que soam iguais.",
+    "duration": 149.26
+  },
+  {
+    "id": "fr-autour-de-la-table",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-379",
+    "title": "Autour de la table",
+    "goal": "Você vai reconhecer a diferença entre falar com um amigo e falar com formalidade.",
+    "duration": 189.07
+  },
+  {
+    "id": "fr-faute-de-monnaie",
+    "language": "fr",
+    "themeLessonId": "fr-c1-v5-385",
+    "title": "Faute de monnaie",
+    "goal": "Você vai reconhecer causa e consequência e o subjonctif passé numa música sobre preços.",
+    "duration": 153.91
+  },
+  {
+    "id": "fr-jusqu-ou-irons-nous",
+    "language": "fr",
+    "themeLessonId": "fr-c1-v5-391",
+    "title": "Jusqu'où irons-nous ?",
+    "goal": "Você vai reconhecer peut-être viendra-t-il, il semblerait que e quoi que num punk sobre a ciência.",
+    "duration": 154.43
+  },
+  {
+    "id": "fr-veuillez-agreer",
+    "language": "fr",
+    "themeLessonId": "fr-c1-v5-397",
+    "title": "Veuillez agréer",
+    "goal": "Você vai reconhecer fórmulas de carta formal e três jeitos de dizer a mesma coisa.",
+    "duration": 155.95
+  },
+  {
+    "id": "fr-nonobstant-la-pluie",
+    "language": "fr",
+    "themeLessonId": "fr-c1-v5-403",
+    "title": "Nonobstant la pluie",
+    "goal": "Você vai reconhecer nonobstant, sous réserve de e en vertu de num tribunal de cinema.",
+    "duration": 180.29
+  },
+  {
+    "id": "fr-il-fut-un-soir",
+    "language": "fr",
+    "themeLessonId": "fr-c1-v5-409",
+    "title": "Il fut un soir",
+    "goal": "Você vai reconhecer o passé simple dos livros ao lado do francês falado.",
+    "duration": 195.84
+  },
+  {
+    "id": "fr-c-est-ainsi-que-je-parle",
+    "language": "fr",
+    "themeLessonId": "fr-c1-v5-415",
+    "title": "C'est ainsi que je parle",
+    "goal": "Você vai reconhecer c'est… que, à peine e outras formas de defender uma ideia.",
+    "duration": 191.86
+  },
+  {
+    "id": "fr-le-vertige-et-le-cafe",
+    "language": "fr",
+    "themeLessonId": "fr-c2-v5-421",
+    "title": "Le vertige et le café",
+    "goal": "Você vai reconhecer palavras da filosofia e o subjonctif imparfait dos livros num café de Paris.",
+    "duration": 264.96
+  },
+  {
+    "id": "fr-ce-monde-je-l-aime",
+    "language": "fr",
+    "themeLessonId": "fr-c2-v5-427",
+    "title": "Ce monde, je l'aime",
+    "goal": "Você vai reconhecer tese, antítese e síntese e frases como ce monde, je l'aime.",
+    "duration": 192.54
+  },
+  {
+    "id": "fr-le-bateau-sans-voyelles",
+    "language": "fr",
+    "themeLessonId": "fr-c2-v5-433",
+    "title": "Le bateau sans voyelles",
+    "goal": "Você vai reconhecer imagens da literatura clássica: metáforas, antíteses e frases invertidas.",
+    "duration": 225.3
+  },
+  {
+    "id": "fr-mille-accents",
+    "language": "fr",
+    "themeLessonId": "fr-c2-v5-439",
+    "title": "Mille accents",
+    "goal": "Você vai reconhecer o francês de Marselha, Montreal, Bruxelas, Dacar e Paris.",
+    "duration": 152.79
+  },
+  {
+    "id": "fr-le-dernier-mot",
+    "language": "fr",
+    "themeLessonId": "fr-c2-v5-445",
+    "title": "Le dernier mot",
+    "goal": "Você vai se despedir do curso com uma música que relembra o caminho desde o aeroporto.",
+    "duration": 173.29
   }
 ]

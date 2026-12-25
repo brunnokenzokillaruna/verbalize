@@ -1,0 +1,463 @@
+{
+  "id": "fr-veuillez-agreer",
+  "language": "fr",
+  "themeLessonId": "fr-c1-v5-397",
+  "title": "Veuillez agréer",
+  "titlePt": "Queira aceitar",
+  "goal": "Você vai reconhecer fórmulas de carta formal e três jeitos de dizer a mesma coisa.",
+  "audioSrc": "/audio/songs/fr-tema-79.mp3",
+  "duration": 155.95,
+  "image": {
+    "src": "/images/lessons/musica-tema-79.webp",
+    "alt": "Lucas, de peruca antiga, faz uma reverência para Camille no escritório"
+  },
+  "keywords": [
+    {
+      "word": "suite à",
+      "pt": "em resposta a"
+    },
+    {
+      "word": "veuillez agréer",
+      "pt": "queira aceitar"
+    },
+    {
+      "word": "autrement dit",
+      "pt": "ou seja"
+    },
+    {
+      "word": "l'enjeu",
+      "pt": "o desafio"
+    },
+    {
+      "word": "un désaccord",
+      "pt": "uma discordância"
+    }
+  ],
+  "question": {
+    "text": "Por que ele não quer ficar?",
+    "options": ["O tempo está bonito demais", "A reunião é longa", "Ele está doente"],
+    "answer": "O tempo está bonito demais",
+    "why": "“Il fait trop beau pour rester à bord.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Madame, Monsieur, suite à votre courrier,",
+      "pt": "Senhora, senhor, em resposta à sua correspondência,",
+      "times": [
+        [9.12, 9.6],
+        [9.8, 10.26],
+        [10.66, 10.96],
+        [11.04, 11.14],
+        [11.18, 11.5],
+        [11.6, 12.06]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "j'ai l'honneur de vous informer",
+      "pt": "tenho a honra de informá-los",
+      "times": [
+        [12.72, 12.94],
+        [12.98, 13.62],
+        [13.68, 13.82],
+        [13.88, 14.08],
+        [14.14, 14.96]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "que la réunion, prévue à neuf heures,",
+      "pt": "de que a reunião, prevista para as nove horas,",
+      "times": [
+        [16.36, 16.54],
+        [16.6, 16.78],
+        [16.84, 17.56],
+        [17.9, 18.62],
+        [18.7, 18.8],
+        [18.84, 19.08],
+        [19.12, 19.46]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "a perdu son chef, sa cause et son ardeur.",
+      "pt": "perdeu seu chefe, sua causa e seu ardor.",
+      "times": [
+        [19.8, 19.9],
+        [19.96, 20.44],
+        [20.62, 20.78],
+        [20.82, 21.2],
+        [21.52, 21.66],
+        [21.72, 22],
+        [22.04, 22.14],
+        [22.22, 22.42],
+        [22.48, 23.2]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Veuillez agréer, veuillez agréer",
+      "pt": "Queira aceitar, queira aceitar",
+      "times": [
+        [23.56, 24.48],
+        [24.54, 25.48],
+        [27.16, 28.1],
+        [28.14, 29.1]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "l'expression de mes sentiments distingués !",
+      "pt": "a expressão dos meus sentimentos distintos!",
+      "times": [
+        [30.32, 31.02],
+        [31.26, 31.4],
+        [31.46, 31.62],
+        [31.7, 32.54],
+        [32.62, 33.64]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Autrement dit, en d'autres termes, bref :",
+      "pt": "Ou seja, em outros termos, enfim:",
+      "times": [
+        [34.46, 35.24],
+        [35.32, 35.52],
+        [36.06, 36.18],
+        [36.24, 36.84],
+        [36.92, 37.34],
+        [37.56, 37.9]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "salut, à plus, je quitte la nef !",
+      "pt": "tchau, até mais, eu abandono o barco!",
+      "times": [
+        [38.04, 38.46],
+        [38.76, 38.86],
+        [38.94, 39.34],
+        [39.62, 39.76],
+        [39.84, 40.24],
+        [40.34, 40.52],
+        [40.58, 41.02]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "L'enjeu est crucial, la stratégie est claire,",
+      "pt": "O desafio é crucial, a estratégia é clara,",
+      "times": [
+        [41.62, 42.04],
+        [42.1, 42.22],
+        [42.28, 42.9],
+        [43.22, 43.32],
+        [43.38, 44.1],
+        [44.14, 44.24],
+        [44.3, 44.78]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "la feuille de route s'est perdue dans l'air.",
+      "pt": "o plano de ação se perdeu no ar.",
+      "times": [
+        [45.26, 45.38],
+        [45.48, 45.88],
+        [45.94, 46.08],
+        [46.16, 46.5],
+        [46.6, 46.78],
+        [46.84, 47.44],
+        [47.52, 47.7],
+        [47.76, 48.18]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Je me permets d'exprimer un désaccord :",
+      "pt": "Eu me permito expressar uma discordância:",
+      "times": [
+        [48.84, 49.04],
+        [49.08, 49.18],
+        [49.32, 49.72],
+        [49.76, 50.6],
+        [50.74, 51.06],
+        [51.12, 51.94]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "il fait trop beau pour rester à bord.",
+      "pt": "o tempo está bonito demais para ficar a bordo.",
+      "times": [
+        [52.3, 52.4],
+        [52.48, 52.82],
+        [52.88, 53.14],
+        [53.22, 53.62],
+        [54.06, 54.22],
+        [54.28, 54.92],
+        [55.02, 55.14],
+        [55.22, 55.62]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Veuillez agréer, veuillez agréer",
+      "pt": "Queira aceitar, queira aceitar",
+      "times": [
+        [56.08, 57],
+        [57.04, 57.86],
+        [59.7, 60.6],
+        [60.7, 62.8]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "l'expression de mes sentiments distingués !",
+      "pt": "a expressão dos meus sentimentos distintos!",
+      "times": [
+        [62.82, 63.7],
+        [63.8, 63.92],
+        [63.98, 64.14],
+        [64.22, 65.06],
+        [65.14, 66.24]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Autrement dit, en d'autres termes, bref :",
+      "pt": "Ou seja, em outros termos, enfim:",
+      "times": [
+        [66.92, 67.78],
+        [67.88, 68.06],
+        [68.58, 68.7],
+        [68.76, 69.34],
+        [69.42, 69.84],
+        [70.12, 70.4]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "salut, à plus, je quitte la nef !",
+      "pt": "tchau, até mais, eu abandono o barco!",
+      "times": [
+        [70.54, 70.98],
+        [71.3, 71.4],
+        [71.46, 71.84],
+        [72.14, 72.28],
+        [72.34, 72.74],
+        [72.84, 73.02],
+        [73.08, 73.48]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Soutenu : « Je ne saurais accepter. »",
+      "pt": "Formal: “Eu não poderia aceitar.”",
+      "times": [
+        [74.14, 74.94],
+        [75.3, 75.46],
+        [75.52, 75.64],
+        [75.74, 76.42],
+        [76.5, 77.28]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "Courant : « Je ne peux pas accepter. »",
+      "pt": "Comum: “Eu não posso aceitar.”",
+      "times": [
+        [77.78, 78.36],
+        [78.88, 79.1],
+        [79.14, 79.24],
+        [79.32, 79.5],
+        [79.6, 80.02],
+        [80.1, 80.82]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Familier : « Même pas en rêve, laisse tomber ! »",
+      "pt": "Familiar: “Nem em sonho, deixa para lá!”",
+      "times": [
+        [81.38, 82.16],
+        [82.5, 82.68],
+        [82.74, 83],
+        [83.02, 83.16],
+        [83.22, 83.7],
+        [84.08, 84.48],
+        [84.56, 85.22]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "Trois costumes pour la même idée !",
+      "pt": "Três trajes para a mesma ideia!",
+      "times": [
+        [86.76, 86.98],
+        [87.02, 87.66],
+        [87.72, 87.94],
+        [87.96, 88.1],
+        [88.18, 88.4],
+        [88.52, 89.04]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Veuillez agréer, veuillez agréer",
+      "pt": "Queira aceitar, queira aceitar",
+      "times": [
+        [90.38, 91.32],
+        [91.36, 92.2],
+        [94, 94.92],
+        [95, 95.82]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "l'expression de mes sentiments distingués !",
+      "pt": "a expressão dos meus sentimentos distintos!",
+      "times": [
+        [97.16, 98.02],
+        [98.1, 98.24],
+        [98.3, 98.44],
+        [98.54, 99.38],
+        [99.48, 100.48]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Autrement dit, en d'autres termes, bref :",
+      "pt": "Ou seja, em outros termos, enfim:",
+      "times": [
+        [101.28, 102.08],
+        [102.16, 102.36],
+        [102.9, 103.02],
+        [103.08, 103.68],
+        [103.76, 104.12],
+        [104.38, 104.7]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "salut, à plus, je quitte la nef !",
+      "pt": "tchau, até mais, eu abandono o barco!",
+      "times": [
+        [104.86, 105.3],
+        [105.6, 105.64],
+        [105.78, 106.18],
+        [106.44, 106.48],
+        [106.66, 107.06],
+        [107.14, 107.32],
+        [107.4, 107.82]
+      ]
+    },
+    {
+      "id": "c13",
+      "section": "chorus",
+      "text": "Veuillez agréer, veuillez agréer",
+      "pt": "Queira aceitar, queira aceitar",
+      "times": [
+        [124.38, 125.64],
+        [125.68, 126.92],
+        [129.34, 130.58],
+        [130.62, 131.84]
+      ]
+    },
+    {
+      "id": "c14",
+      "section": "chorus",
+      "text": "l'expression de mes sentiments distingués !",
+      "pt": "a expressão dos meus sentimentos distintos!",
+      "times": [
+        [133.66, 134.74],
+        [134.92, 135.12],
+        [135.2, 135.36],
+        [135.52, 136.64],
+        [136.76, 137.98]
+      ]
+    },
+    {
+      "id": "c15",
+      "section": "chorus",
+      "text": "Autrement dit, en d'autres termes, bref :",
+      "pt": "Ou seja, em outros termos, enfim:",
+      "times": [
+        [139.2, 140.06],
+        [140.16, 140.4],
+        [140.88, 141.02],
+        [141.06, 141.68],
+        [141.76, 142.16],
+        [142.4, 142.72]
+      ]
+    },
+    {
+      "id": "c16",
+      "section": "chorus",
+      "text": "salut, à plus, je quitte la nef !",
+      "pt": "tchau, até mais, eu abandono o barco!",
+      "times": [
+        [142.88, 143.32],
+        [143.62, 143.68],
+        [143.8, 144.2],
+        [144.46, 144.5],
+        [144.72, 145.1],
+        [145.18, 145.36],
+        [145.42, 145.84]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "courrier",
+      "options": ["bureau", "courrier", "réunion"],
+      "why": "Le courrier é a correspondência."
+    },
+    {
+      "lineId": "v3",
+      "answer": "heures",
+      "options": ["heures", "minutes", "personnes"],
+      "why": "À neuf heures: às nove horas."
+    },
+    {
+      "lineId": "v6",
+      "answer": "l'air",
+      "options": ["l'eau", "l'escalier", "l'air"],
+      "why": "Dans l'air: no ar."
+    },
+    {
+      "lineId": "b4",
+      "answer": "idée",
+      "options": ["personne", "idée", "lettre"],
+      "why": "La même idée: a mesma ideia."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}
