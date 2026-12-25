@@ -1,0 +1,504 @@
+{
+  "id": "fr-jusqu-ou-irons-nous",
+  "language": "fr",
+  "themeLessonId": "fr-c1-v5-391",
+  "title": "Jusqu'où irons-nous ?",
+  "titlePt": "Até onde iremos?",
+  "goal": "Você vai reconhecer peut-être viendra-t-il, il semblerait que e quoi que num punk sobre a ciência.",
+  "audioSrc": "/audio/songs/fr-tema-78.mp3",
+  "duration": 154.43,
+  "image": {
+    "src": "/images/lessons/musica-tema-78.webp",
+    "alt": "Camille toca guitarra num laboratório e Lucas toca bateria"
+  },
+  "keywords": [
+    {
+      "word": "jusqu'où",
+      "pt": "até onde"
+    },
+    {
+      "word": "peut-être",
+      "pt": "talvez"
+    },
+    {
+      "word": "la douleur",
+      "pt": "a dor"
+    },
+    {
+      "word": "quoi qu'il en soit",
+      "pt": "seja como for"
+    },
+    {
+      "word": "le doute",
+      "pt": "a dúvida"
+    }
+  ],
+  "question": {
+    "text": "O que a música pergunta?",
+    "options": ["Quem fez a máquina", "Até onde nós iremos", "Quando a cidade dorme"],
+    "answer": "Até onde nós iremos",
+    "why": "“Jusqu'où irons-nous ?”"
+  },
+  "lines": [
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "La ville s'allume, la nuit nous appelle,",
+      "pt": "A cidade se acende, a noite nos chama,",
+      "times": [
+        [14.54, 14.64],
+        [14.68, 14.9],
+        [15, 15.72],
+        [16.88, 16.98],
+        [17.04, 17.3],
+        [17.36, 17.52],
+        [17.58, 18.28]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "jusqu'où irons-nous, en plein ciel ?",
+      "pt": "até onde iremos, em pleno céu?",
+      "times": [
+        [19.36, 19.84],
+        [19.9, 20.8],
+        [22.3, 22.44],
+        [22.52, 22.76],
+        [22.86, 23.5]
+      ]
+    },
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Peut-être viendra-t-il, le jour sans douleur,",
+      "pt": "Talvez ele venha, o dia sem dor,",
+      "times": [
+        [24.3, 24.74],
+        [24.78, 25.84],
+        [26.82, 26.92],
+        [27, 27.24],
+        [27.32, 27.56],
+        [27.64, 28.54]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "sans doute saurons-nous réparer les cœurs.",
+      "pt": "sem dúvida saberemos consertar os corações.",
+      "times": [
+        [29.48, 29.66],
+        [29.72, 29.9],
+        [30, 30.76],
+        [31.08, 32.28],
+        [32.36, 32.54],
+        [32.66, 33.12]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "On roule trop vite, les poings trop vivants,",
+      "pt": "A gente corre demais, os punhos vivos demais,",
+      "times": [
+        [34.62, 34.86],
+        [34.9, 35.14],
+        [35.18, 35.44],
+        [35.5, 35.9],
+        [37.1, 37.3],
+        [37.38, 37.64],
+        [37.7, 37.86],
+        [37.92, 38.7]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "aussi faut-il qu'on freine à temps.",
+      "pt": "por isso é preciso que a gente freie a tempo.",
+      "times": [
+        [39.64, 40.1],
+        [40.24, 41.12],
+        [41.18, 41.66],
+        [41.78, 42.46],
+        [42.5, 42.64],
+        [42.74, 43.24]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Jusqu'où irons-nous ? On ne freine pas !",
+      "pt": "Até onde iremos? A gente não freia!",
+      "times": [
+        [44.66, 45.12],
+        [45.18, 45.9],
+        [47.26, 47.42],
+        [47.5, 47.66],
+        [47.78, 48.08],
+        [48.14, 48.44]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "Jusqu'où irons-nous ? On ne plie pas !",
+      "pt": "Até onde iremos? A gente não se curva!",
+      "times": [
+        [49.7, 50.18],
+        [50.24, 51.06],
+        [52.3, 52.48],
+        [52.56, 52.72],
+        [52.84, 53.06],
+        [53.2, 53.5]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Quoi que l'on trouve, où que l'on aille,",
+      "pt": "O que quer que se encontre, aonde quer que se vá,",
+      "times": [
+        [54.74, 55],
+        [55.1, 55.24],
+        [55.3, 55.48],
+        [55.54, 56.04],
+        [56.1, 56.24],
+        [56.36, 56.5],
+        [56.56, 56.76],
+        [56.92, 57.22]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "qui que nous soyons, le doute travaille !",
+      "pt": "quem quer que sejamos, a dúvida trabalha!",
+      "times": [
+        [57.28, 57.38],
+        [57.44, 57.58],
+        [57.64, 57.8],
+        [57.88, 58.5],
+        [58.6, 58.82],
+        [58.9, 59.1],
+        [59.16, 60]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Il semblerait que tout soit permis,",
+      "pt": "Parece que tudo seria permitido,",
+      "times": [
+        [60.94, 61.04],
+        [61.1, 61.64],
+        [61.72, 61.88],
+        [62.02, 62.5],
+        [62.62, 62.8],
+        [62.88, 63.4]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "dans une certaine mesure, on nous l'a dit.",
+      "pt": "em certa medida, nos disseram isso.",
+      "times": [
+        [63.48, 63.62],
+        [63.64, 63.74],
+        [63.78, 64.2],
+        [64.26, 64.9],
+        [64.96, 65.1],
+        [65.2, 65.32],
+        [65.38, 65.58],
+        [65.66, 65.96]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Si brillante que soit la machine,",
+      "pt": "Por mais brilhante que seja a máquina,",
+      "times": [
+        [66.46, 66.68],
+        [66.74, 67.34],
+        [67.38, 67.48],
+        [67.54, 67.7],
+        [67.74, 67.86],
+        [67.92, 68.62]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "elle n'a ni cicatrice ni racine.",
+      "pt": "ela não tem nem cicatriz nem raiz.",
+      "times": [
+        [68.74, 68.94],
+        [69, 69.24],
+        [69.32, 69.5],
+        [69.6, 70.38],
+        [70.44, 70.54],
+        [70.6, 71.82]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Jusqu'où irons-nous ? On ne freine pas !",
+      "pt": "Até onde iremos? A gente não freia!",
+      "times": [
+        [72.42, 72.92],
+        [73, 73.7],
+        [75.04, 75.22],
+        [75.3, 75.44],
+        [75.6, 75.86],
+        [75.94, 76.22]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "Jusqu'où irons-nous ? On ne plie pas !",
+      "pt": "Até onde iremos? A gente não se curva!",
+      "times": [
+        [77.5, 77.98],
+        [78.04, 78.76],
+        [80.1, 80.3],
+        [80.36, 80.5],
+        [80.62, 80.84],
+        [80.98, 81.46]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Quoi que l'on trouve, où que l'on aille,",
+      "pt": "O que quer que se encontre, aonde quer que se vá,",
+      "times": [
+        [82.56, 82.76],
+        [82.88, 83.04],
+        [83.1, 83.26],
+        [83.36, 83.84],
+        [83.88, 84.02],
+        [84.12, 84.28],
+        [84.32, 84.52],
+        [84.7, 85]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "qui que nous soyons, le doute travaille !",
+      "pt": "quem quer que sejamos, a dúvida trabalha!",
+      "times": [
+        [85.08, 85.18],
+        [85.24, 85.38],
+        [85.42, 85.6],
+        [85.7, 86.26],
+        [86.38, 86.62],
+        [86.7, 86.9],
+        [86.96, 87.82]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Ralentis, juste une seconde,",
+      "pt": "Desacelere, só um segundo,",
+      "times": [
+        [89.22, 90.26],
+        [91.42, 91.74],
+        [91.84, 91.94],
+        [92.02, 92.72]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "écoute la science, elle gronde.",
+      "pt": "escute a ciência, ela ronca.",
+      "times": [
+        [93.98, 94.4],
+        [94.46, 94.64],
+        [94.78, 96.42],
+        [96.52, 97],
+        [97.04, 97.84]
+      ]
+    },
+    {
+      "id": "b5",
+      "section": "bridge",
+      "text": "Quoi qu'il en soit, on tient debout,",
+      "pt": "Seja como for, a gente fica de pé,",
+      "times": [
+        [98.96, 99.2],
+        [99.28, 99.5],
+        [99.54, 99.64],
+        [99.76, 100.14],
+        [100.3, 100.44],
+        [100.54, 100.82],
+        [100.88, 101.5]
+      ]
+    },
+    {
+      "id": "b6",
+      "section": "bridge",
+      "text": "avec une question contre tout.",
+      "pt": "com uma pergunta contra tudo.",
+      "times": [
+        [101.62, 101.86],
+        [101.96, 102.1],
+        [102.16, 102.98],
+        [103.1, 103.52],
+        [103.6, 103.96]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Jusqu'où irons-nous ? On ne freine pas !",
+      "pt": "Até onde iremos? A gente não freia!",
+      "times": [
+        [104.04, 104.52],
+        [104.6, 105.28],
+        [106.62, 106.8],
+        [106.88, 107.04],
+        [107.16, 107.46],
+        [107.52, 107.94]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "Jusqu'où irons-nous ? On ne plie pas !",
+      "pt": "Até onde iremos? A gente não se curva!",
+      "times": [
+        [109.08, 109.54],
+        [109.62, 110.42],
+        [111.68, 111.88],
+        [111.94, 112.08],
+        [112.2, 112.42],
+        [112.56, 112.96]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Quoi que l'on trouve, où que l'on aille,",
+      "pt": "O que quer que se encontre, aonde quer que se vá,",
+      "times": [
+        [114.12, 114.34],
+        [114.46, 114.62],
+        [114.66, 114.82],
+        [114.9, 115.38],
+        [115.44, 115.6],
+        [115.7, 115.88],
+        [115.94, 116.18],
+        [116.28, 116.58]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "qui que nous soyons, le vent travaille !",
+      "pt": "quem quer que sejamos, o vento trabalha!",
+      "times": [
+        [116.68, 116.84],
+        [116.86, 116.94],
+        [117.02, 117.18],
+        [117.28, 117.88],
+        [117.96, 118.18],
+        [118.24, 118.44],
+        [118.52, 119.3]
+      ]
+    },
+    {
+      "id": "c13",
+      "section": "chorus",
+      "text": "Jusqu'où irons-nous ? On ne freine pas !",
+      "pt": "Até onde iremos? A gente não freia!",
+      "times": [
+        [138.1, 138.58],
+        [138.64, 139.32],
+        [140.76, 140.94],
+        [141.02, 141.18],
+        [141.28, 141.54],
+        [141.64, 141.98]
+      ]
+    },
+    {
+      "id": "c14",
+      "section": "chorus",
+      "text": "Jusqu'où irons-nous ? On ne plie pas !",
+      "pt": "Até onde iremos? A gente não se curva!",
+      "times": [
+        [143.18, 143.54],
+        [143.7, 144.44],
+        [145.82, 146],
+        [146.08, 146.22],
+        [146.32, 146.56],
+        [146.66, 146.92]
+      ]
+    },
+    {
+      "id": "c15",
+      "section": "chorus",
+      "text": "Quoi que l'on trouve, où que l'on aille,",
+      "pt": "O que quer que se encontre, aonde quer que se vá,",
+      "times": [
+        [147, 147.22],
+        [147.32, 147.48],
+        [147.52, 147.68],
+        [147.76, 148.14],
+        [148.32, 148.46],
+        [148.58, 148.7],
+        [148.74, 148.98],
+        [149.14, 149.4]
+      ]
+    },
+    {
+      "id": "c16",
+      "section": "chorus",
+      "text": "qui que nous soyons, le doute travaille !",
+      "pt": "quem quer que sejamos, a dúvida trabalha!",
+      "times": [
+        [149.52, 149.62],
+        [149.66, 149.8],
+        [149.84, 150],
+        [150.12, 150.68],
+        [150.78, 151.02],
+        [151.1, 151.38],
+        [151.4, 152.28]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v2",
+      "answer": "cœurs",
+      "options": ["cœurs", "corps", "machines"],
+      "why": "Les cœurs são os corações."
+    },
+    {
+      "lineId": "v4",
+      "answer": "freine",
+      "options": ["parle", "chante", "freine"],
+      "why": "Freiner é frear."
+    },
+    {
+      "lineId": "v5",
+      "answer": "permis",
+      "options": ["perdu", "permis", "fini"],
+      "why": "Permis é permitido."
+    },
+    {
+      "lineId": "b3",
+      "answer": "seconde",
+      "options": ["seconde", "minute", "chanson"],
+      "why": "Une seconde é um segundo."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

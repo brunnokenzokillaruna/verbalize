@@ -1,0 +1,446 @@
+{
+  "id": "fr-faute-de-monnaie",
+  "language": "fr",
+  "themeLessonId": "fr-c1-v5-385",
+  "title": "Faute de monnaie",
+  "titlePt": "Por falta de troco",
+  "goal": "Você vai reconhecer causa e consequência e o subjonctif passé numa música sobre preços.",
+  "audioSrc": "/audio/songs/fr-tema-77.mp3",
+  "duration": 153.91,
+  "image": {
+    "src": "/images/lessons/musica-tema-77.webp",
+    "alt": "Lucas paga a padaria tocando gaita e o padeiro ri"
+  },
+  "keywords": [
+    {
+      "word": "faute de",
+      "pt": "por falta de"
+    },
+    {
+      "word": "la monnaie",
+      "pt": "o troco"
+    },
+    {
+      "word": "en raison de",
+      "pt": "por causa de"
+    },
+    {
+      "word": "si bien que",
+      "pt": "de modo que"
+    },
+    {
+      "word": "le pouvoir d'achat",
+      "pt": "o poder de compra"
+    }
+  ],
+  "question": {
+    "text": "Como ele paga?",
+    "options": ["Com cartão", "Com pão", "Com canções"],
+    "answer": "Com canções",
+    "why": "“Faute de monnaie, je paie en chansons.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "En raison du vent, les prix ont monté,",
+      "pt": "Por causa do vento, os preços subiram,",
+      "times": [
+        [15, 15.14],
+        [15.2, 15.64],
+        [15.7, 15.84],
+        [15.92, 16.32],
+        [16.96, 17.08],
+        [17.12, 17.44],
+        [17.48, 17.6],
+        [17.66, 18.22]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "si bien que mon panier s'est envolé.",
+      "pt": "de modo que minha cesta saiu voando.",
+      "times": [
+        [18.94, 19.06],
+        [19.12, 19.38],
+        [19.44, 19.56],
+        [19.62, 19.88],
+        [19.96, 20.76],
+        [21.12, 21.46],
+        [21.5, 22.3]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Bien que j'aie compté chaque centime,",
+      "pt": "Embora eu tenha contado cada centavo,",
+      "times": [
+        [22.92, 23.1],
+        [23.16, 23.38],
+        [23.42, 23.6],
+        [23.66, 24.38],
+        [25.1, 25.52],
+        [25.62, 26.58]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "le pain, lui, a gravi les cimes.",
+      "pt": "o pão, esse, escalou as montanhas.",
+      "times": [
+        [27.62, 27.76],
+        [27.94, 28.3],
+        [28.64, 28.88],
+        [28.96, 29.04],
+        [29.1, 29.58],
+        [29.64, 29.8],
+        [29.92, 30.5]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Faute de monnaie, je paie en chansons,",
+      "pt": "Por falta de troco, eu pago com canções,",
+      "times": [
+        [31.12, 31.48],
+        [31.5, 31.58],
+        [31.68, 32.24],
+        [32.6, 32.84],
+        [32.96, 33.16],
+        [33.22, 33.38],
+        [33.42, 34.56]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "faute de moisson, je sème des sons !",
+      "pt": "por falta de colheita, eu semeio sons!",
+      "times": [
+        [35.14, 35.4],
+        [35.46, 35.54],
+        [35.64, 36.22],
+        [36.62, 36.9],
+        [37.12, 37.58],
+        [37.64, 37.86],
+        [37.94, 38.28]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "La croissance court, moi, je vais à pied,",
+      "pt": "O crescimento corre, eu vou a pé,",
+      "times": [
+        [38.96, 39.06],
+        [39.12, 39.9],
+        [39.96, 40.54],
+        [40.62, 40.84],
+        [40.94, 41.06],
+        [41.14, 41.48],
+        [41.56, 41.8],
+        [41.9, 42.4]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "faute de monnaie, je me suis fait payer… en papier !",
+      "pt": "por falta de troco, me pagaram… em papel!",
+      "times": [
+        [43.14, 43.46],
+        [43.48, 43.56],
+        [43.66, 44.36],
+        [44.44, 44.52],
+        [44.64, 44.82],
+        [44.88, 45.1],
+        [45.18, 45.48],
+        [45.66, 46.26],
+        [47.2, 47.36],
+        [47.48, 48.12]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Je regrette qu'ils aient fermé l'usine,",
+      "pt": "Lamento que tenham fechado a fábrica,",
+      "times": [
+        [56.42, 56.58],
+        [56.66, 57.36],
+        [57.42, 57.66],
+        [57.7, 57.88],
+        [57.96, 58.36],
+        [58.4, 59.44]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "et que l'on ait vendu les machines.",
+      "pt": "e que tenham vendido as máquinas.",
+      "times": [
+        [60.46, 60.56],
+        [60.62, 60.86],
+        [60.92, 61.12],
+        [61.2, 61.38],
+        [61.42, 61.92],
+        [62.16, 62.36],
+        [62.46, 63.4]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Mon pouvoir d'achat tient dans un dé,",
+      "pt": "Meu poder de compra cabe num dado,",
+      "times": [
+        [64.46, 64.6],
+        [64.68, 65.12],
+        [65.18, 65.72],
+        [66.08, 66.4],
+        [66.46, 66.64],
+        [66.74, 66.96],
+        [67.02, 67.43]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "d'où ce blues que je vais vous chanter.",
+      "pt": "daí este blues que eu vou cantar para vocês.",
+      "times": [
+        [67.43, 68.25],
+        [68.25, 68.66],
+        [68.94, 69.62],
+        [69.66, 69.88],
+        [69.96, 70.06],
+        [70.14, 70.4],
+        [70.44, 70.58],
+        [70.62, 71.1]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Faute de monnaie, je paie en chansons,",
+      "pt": "Por falta de troco, eu pago com canções,",
+      "times": [
+        [71.14, 71.48],
+        [71.5, 71.58],
+        [71.66, 72.12],
+        [72.62, 72.84],
+        [72.96, 73.14],
+        [73.2, 73.36],
+        [73.42, 74.44]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "faute de moisson, je sème des sons !",
+      "pt": "por falta de colheita, eu semeio sons!",
+      "times": [
+        [75.14, 75.46],
+        [75.48, 75.56],
+        [75.6, 76.22],
+        [76.62, 76.9],
+        [77.12, 77.5],
+        [77.52, 77.84],
+        [77.94, 78.26]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "La croissance court, moi, je vais à pied,",
+      "pt": "O crescimento corre, eu vou a pé,",
+      "times": [
+        [78.96, 79.04],
+        [79.12, 79.9],
+        [79.96, 80.42],
+        [80.66, 80.86],
+        [80.94, 80.98],
+        [81.14, 81.46],
+        [81.52, 81.8],
+        [81.94, 82.36]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "faute de monnaie, je me suis fait payer… en papier !",
+      "pt": "por falta de troco, me pagaram… em papel!",
+      "times": [
+        [83.16, 83.42],
+        [83.48, 83.56],
+        [83.68, 84.36],
+        [84.44, 84.56],
+        [84.64, 84.82],
+        [84.88, 85.08],
+        [85.18, 85.48],
+        [85.66, 86.28],
+        [87.2, 87.4],
+        [87.48, 88.12]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "Il est temps que la courbe ait un visage,",
+      "pt": "Já é hora de a curva ter um rosto,",
+      "times": [
+        [96.52, 96.64],
+        [96.7, 96.88],
+        [96.96, 97.38],
+        [97.46, 97.58],
+        [97.66, 97.84],
+        [97.94, 98.46],
+        [98.5, 98.66],
+        [98.74, 98.92],
+        [98.98, 99.66]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "qu'elle ait vu nos mains, qu'elle ait changé d'âge.",
+      "pt": "de ela ter visto nossas mãos, de ter mudado de idade.",
+      "times": [
+        [100.34, 100.5],
+        [100.54, 100.62],
+        [100.68, 100.92],
+        [100.96, 101.12],
+        [101.18, 101.54],
+        [101.64, 101.98],
+        [102.1, 102.53],
+        [102.53, 103.4],
+        [103.4, 104.12]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Un chiffre monte, un autre descend,",
+      "pt": "Um número sobe, outro desce,",
+      "times": [
+        [104.46, 104.56],
+        [104.64, 105.08],
+        [105.16, 105.68],
+        [105.76, 105.96],
+        [106.04, 106.6],
+        [106.66, 107.4]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "derrière chacun, il y a des gens.",
+      "pt": "atrás de cada um, há pessoas.",
+      "times": [
+        [107.96, 108.6],
+        [108.66, 109.3],
+        [110.52, 110.62],
+        [110.68, 110.74],
+        [110.76, 110.92],
+        [110.96, 111.1],
+        [111.16, 111.46]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Faute de monnaie, je paie en chansons,",
+      "pt": "Por falta de troco, eu pago com canções,",
+      "times": [
+        [119.12, 119.38],
+        [119.48, 119.56],
+        [119.64, 120.22],
+        [120.6, 120.84],
+        [120.96, 121.16],
+        [121.22, 121.38],
+        [121.42, 122.44]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "faute de moisson, je sème des sons !",
+      "pt": "por falta de colheita, eu semeio sons!",
+      "times": [
+        [123.16, 123.46],
+        [123.48, 123.56],
+        [123.62, 124.28],
+        [124.62, 124.9],
+        [125.12, 125.48],
+        [125.66, 125.86],
+        [125.96, 126.32]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "La croissance court, moi, je vais à pied,",
+      "pt": "O crescimento corre, eu vou a pé,",
+      "times": [
+        [126.94, 127.06],
+        [127.1, 127.9],
+        [127.96, 128.56],
+        [128.66, 128.84],
+        [128.94, 128.98],
+        [129.16, 129.46],
+        [129.56, 129.82],
+        [129.92, 130.44]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "faute de monnaie, je me suis fait payer… en papier !",
+      "pt": "por falta de troco, me pagaram… em papel!",
+      "times": [
+        [131.18, 131.4],
+        [131.46, 131.56],
+        [131.66, 132.36],
+        [132.44, 132.56],
+        [132.62, 132.82],
+        [132.88, 133.08],
+        [133.18, 133.48],
+        [133.68, 134.42],
+        [135.18, 135.4],
+        [135.48, 136.16]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "prix",
+      "options": ["gens", "jours", "prix"],
+      "why": "Les prix são os preços."
+    },
+    {
+      "lineId": "v3",
+      "answer": "centime",
+      "options": ["billet", "centime", "panier"],
+      "why": "Chaque centime: cada centavo."
+    },
+    {
+      "lineId": "c3",
+      "answer": "pied",
+      "options": ["pied", "vélo", "table"],
+      "why": "À pied é a pé."
+    },
+    {
+      "lineId": "v5",
+      "answer": "l'usine",
+      "options": ["l'école", "l'hôtel", "l'usine"],
+      "why": "L'usine é a fábrica."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}

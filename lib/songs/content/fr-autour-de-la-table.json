@@ -1,0 +1,452 @@
+{
+  "id": "fr-autour-de-la-table",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-379",
+  "title": "Autour de la table",
+  "titlePt": "Em volta da mesa",
+  "goal": "Você vai reconhecer a diferença entre falar com um amigo e falar com formalidade.",
+  "audioSrc": "/audio/songs/fr-tema-76.mp3",
+  "duration": 189.07,
+  "image": {
+    "src": "/images/lessons/musica-tema-76.webp",
+    "alt": "Camille e Lucas jantam com muitos convidados numa mesa redonda"
+  },
+  "keywords": [
+    {
+      "word": "autour de",
+      "pt": "em volta de"
+    },
+    {
+      "word": "se taire",
+      "pt": "calar-se"
+    },
+    {
+      "word": "mon pote",
+      "pt": "meu chapa"
+    },
+    {
+      "word": "convenir",
+      "pt": "ser conveniente"
+    },
+    {
+      "word": "contredire",
+      "pt": "contradizer"
+    }
+  ],
+  "question": {
+    "text": "O que a música repete no refrão?",
+    "options": ["Venha", "Fale", "Espere"],
+    "answer": "Venha",
+    "why": "“Deux façons de dire : viens, viens, viens.”"
+  },
+  "lines": [
+    {
+      "id": "v1",
+      "section": "verse",
+      "text": "Je crois qu'il vient, je doute qu'il vienne,",
+      "pt": "Eu acho que ele vem, eu duvido que ele venha,",
+      "times": [
+        [15.66, 15.82],
+        [15.92, 16.14],
+        [16.2, 16.4],
+        [16.46, 16.72],
+        [17.52, 17.62],
+        [17.66, 17.9],
+        [17.96, 18.14],
+        [18.2, 18.56]
+      ]
+    },
+    {
+      "id": "v2",
+      "section": "verse",
+      "text": "j'avais ma chaise, tu avais la tienne.",
+      "pt": "eu tinha minha cadeira, você tinha a sua.",
+      "times": [
+        [19.36, 19.8],
+        [19.86, 20.02],
+        [20.1, 20.74],
+        [20.8, 20.94],
+        [21.06, 21.38],
+        [21.46, 21.58],
+        [21.68, 22.04]
+      ]
+    },
+    {
+      "id": "v3",
+      "section": "verse",
+      "text": "Quand nous aurons fini de parler,",
+      "pt": "Quando nós tivermos terminado de falar,",
+      "times": [
+        [23.1, 23.3],
+        [23.36, 23.6],
+        [23.66, 24.12],
+        [24.26, 24.66],
+        [24.72, 24.88],
+        [25.02, 25.68]
+      ]
+    },
+    {
+      "id": "v4",
+      "section": "verse",
+      "text": "nous aurions pu simplement chanter.",
+      "pt": "nós poderíamos ter simplesmente cantado.",
+      "times": [
+        [27.04, 27.3],
+        [27.36, 27.74],
+        [27.78, 27.9],
+        [27.98, 28.66],
+        [28.7, 29.5]
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "chorus",
+      "text": "Autour de la table, il y a de la place,",
+      "pt": "Em volta da mesa, há lugar,",
+      "times": [
+        [31.08, 31.66],
+        [31.74, 31.92],
+        [32, 32.12],
+        [32.18, 32.76],
+        [33, 33.1],
+        [33.16, 33.2],
+        [33.24, 33.36],
+        [33.42, 33.54],
+        [33.58, 33.72],
+        [33.84, 34.34]
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "chorus",
+      "text": "pour ceux qui se taisent, pour ceux qui s'embrassent.",
+      "pt": "para os que se calam, para os que se abraçam.",
+      "times": [
+        [34.78, 34.9],
+        [34.96, 35.32],
+        [35.44, 35.6],
+        [35.68, 35.82],
+        [35.9, 36.46],
+        [36.64, 36.76],
+        [36.84, 37.04],
+        [37.1, 37.2],
+        [37.28, 38.02]
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "chorus",
+      "text": "Ça te va, mon pote ? Cela vous convient ?",
+      "pt": "Tudo bem para você, meu chapa? Isso lhe convém?",
+      "times": [
+        [38.2, 38.4],
+        [38.46, 38.62],
+        [38.68, 38.86],
+        [38.98, 39.32],
+        [39.42, 39.9],
+        [40.06, 40.48],
+        [40.54, 40.74],
+        [40.84, 41.62]
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "chorus",
+      "text": "Deux façons de dire : viens, viens, viens.",
+      "pt": "Dois jeitos de dizer: venha, venha, venha.",
+      "times": [
+        [42.36, 42.68],
+        [42.86, 43.72],
+        [43.8, 44.02],
+        [44.08, 44.46],
+        [44.52, 45.46],
+        [48.94, 49.2],
+        [49.84, 49.86]
+      ]
+    },
+    {
+      "id": "v5",
+      "section": "verse",
+      "text": "Si l'on m'avait dit qu'un jour, sans trembler,",
+      "pt": "Se tivessem me dito que um dia, sem tremer,",
+      "times": [
+        [60.82, 60.94],
+        [61, 61.4],
+        [61.48, 61.92],
+        [61.98, 62.12],
+        [62.24, 62.64],
+        [62.7, 63.08],
+        [63.8, 64.14],
+        [64.22, 65.12]
+      ]
+    },
+    {
+      "id": "v6",
+      "section": "verse",
+      "text": "j'oserais répondre et vous contredire en français !",
+      "pt": "eu ousaria responder e contradizer vocês em francês!",
+      "times": [
+        [69.36, 70.08],
+        [70.12, 70.68],
+        [70.82, 70.96],
+        [71.02, 71.18],
+        [71.24, 72.14],
+        [72.22, 72.46],
+        [72.6, 73.46]
+      ]
+    },
+    {
+      "id": "v7",
+      "section": "verse",
+      "text": "Bien que ma langue ait gardé son soleil,",
+      "pt": "Embora minha língua tenha guardado seu sol,",
+      "times": [
+        [74.92, 75.12],
+        [75.2, 75.34],
+        [75.42, 75.72],
+        [75.84, 76.32],
+        [76.36, 76.52],
+        [76.58, 77.14],
+        [77.22, 77.4],
+        [77.5, 78.06]
+      ]
+    },
+    {
+      "id": "v8",
+      "section": "verse",
+      "text": "mes idées marchent sur leurs deux oreilles.",
+      "pt": "minhas ideias vão muito bem.",
+      "times": [
+        [78.86, 79.08],
+        [79.14, 79.88],
+        [79.96, 80.38],
+        [80.46, 80.68],
+        [80.72, 80.88],
+        [80.92, 81.2],
+        [81.24, 82.92]
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "chorus",
+      "text": "Autour de la table, il y a de la place,",
+      "pt": "Em volta da mesa, há lugar,",
+      "times": [
+        [83.1, 83.64],
+        [83.74, 83.94],
+        [84.02, 84.1],
+        [84.18, 84.76],
+        [84.98, 85.06],
+        [85.16, 85.2],
+        [85.22, 85.36],
+        [85.44, 85.54],
+        [85.62, 85.72],
+        [85.84, 86.36]
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "chorus",
+      "text": "pour ceux qui se taisent, pour ceux qui s'embrassent.",
+      "pt": "para os que se calam, para os que se abraçam.",
+      "times": [
+        [86.8, 86.9],
+        [86.98, 87.32],
+        [87.44, 87.6],
+        [87.7, 87.82],
+        [87.88, 88.44],
+        [88.66, 88.76],
+        [88.82, 89.02],
+        [89.1, 89.2],
+        [89.3, 90.04]
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "chorus",
+      "text": "Ça te va, mon pote ? Cela vous convient ?",
+      "pt": "Tudo bem para você, meu chapa? Isso lhe convém?",
+      "times": [
+        [90.22, 90.38],
+        [90.48, 90.62],
+        [90.68, 90.86],
+        [91, 91.32],
+        [91.42, 91.86],
+        [92.06, 92.46],
+        [92.54, 92.74],
+        [92.82, 93.62]
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "chorus",
+      "text": "Deux façons de dire : viens, viens, viens.",
+      "pt": "Dois jeitos de dizer: venha, venha, venha.",
+      "times": [
+        [94.34, 94.64],
+        [94.82, 95.68],
+        [95.74, 95.98],
+        [96.04, 96.42],
+        [96.5, 96.86],
+        [98.1, 98.16],
+        [98.16, 98.26]
+      ]
+    },
+    {
+      "id": "b1",
+      "section": "bridge",
+      "text": "T'as raison, j'avoue. Vous avez raison, j'en conviens.",
+      "pt": "Você está certo, admito. O senhor tem razão, reconheço.",
+      "times": [
+        [113.36, 113.58],
+        [113.68, 114.22],
+        [114.24, 114.88],
+        [115.98, 116.14],
+        [116.2, 116.56],
+        [116.64, 117.32],
+        [117.96, 118.2],
+        [118.26, 118.78]
+      ]
+    },
+    {
+      "id": "b2",
+      "section": "bridge",
+      "text": "On se voit demain ? Je vous dis à demain.",
+      "pt": "A gente se vê amanhã? Eu lhe digo até amanhã.",
+      "times": [
+        [119.74, 120],
+        [120.1, 120.24],
+        [120.34, 120.7],
+        [120.78, 121.48],
+        [121.52, 121.64],
+        [121.72, 121.9],
+        [121.98, 122.18],
+        [122.28, 122.4],
+        [122.52, 123.32]
+      ]
+    },
+    {
+      "id": "b3",
+      "section": "bridge",
+      "text": "Le même cœur sous deux manteaux,",
+      "pt": "O mesmo coração sob dois casacos,",
+      "times": [
+        [123.36, 123.48],
+        [123.56, 123.9],
+        [124, 124.38],
+        [124.48, 124.7],
+        [124.76, 124.9],
+        [124.96, 125.56]
+      ]
+    },
+    {
+      "id": "b4",
+      "section": "bridge",
+      "text": "j'ai choisi le ton, j'ai trouvé les mots.",
+      "pt": "eu escolhi o tom, eu encontrei as palavras.",
+      "times": [
+        [125.62, 125.74],
+        [125.8, 126.3],
+        [126.36, 126.48],
+        [126.62, 127.18],
+        [127.22, 127.58],
+        [127.7, 128.42],
+        [128.48, 128.6],
+        [128.66, 129.14]
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "chorus",
+      "text": "Autour de la table, il y a de la place,",
+      "pt": "Em volta da mesa, há lugar,",
+      "times": [
+        [131.26, 131.8],
+        [131.9, 132.08],
+        [132.16, 132.28],
+        [132.34, 132.88],
+        [133.12, 133.2],
+        [133.3, 133.32],
+        [133.36, 133.5],
+        [133.58, 133.66],
+        [133.74, 133.86],
+        [133.98, 134.46]
+      ]
+    },
+    {
+      "id": "c10",
+      "section": "chorus",
+      "text": "pour ceux qui se taisent, pour ceux qui s'embrassent.",
+      "pt": "para os que se calam, para os que se abraçam.",
+      "times": [
+        [134.9, 135.02],
+        [135.1, 135.42],
+        [135.56, 135.72],
+        [135.82, 135.94],
+        [136.02, 136.64],
+        [136.74, 136.84],
+        [136.92, 137.14],
+        [137.2, 137.3],
+        [137.38, 138.18]
+      ]
+    },
+    {
+      "id": "c11",
+      "section": "chorus",
+      "text": "Ça te va, mon pote ? Cela vous convient ?",
+      "pt": "Tudo bem para você, meu chapa? Isso lhe convém?",
+      "times": [
+        [138.3, 138.48],
+        [138.54, 138.7],
+        [138.76, 138.96],
+        [139.08, 139.4],
+        [139.5, 139.98],
+        [140.14, 140.56],
+        [140.62, 140.84],
+        [140.9, 141.78]
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "chorus",
+      "text": "Deux façons de dire : viens, viens, viens.",
+      "pt": "Dois jeitos de dizer: venha, venha, venha.",
+      "times": [
+        [142.46, 142.82],
+        [142.9, 143.84],
+        [143.88, 144.06],
+        [144.14, 144.52],
+        [144.58, 145.28],
+        [148.98, 151.98],
+        [152.64, 152.68]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "lineId": "v1",
+      "answer": "vienne",
+      "options": ["parte", "vienne", "reste"],
+      "why": "Je doute qu'il vienne: com doute, o verbo vai para o subjonctif."
+    },
+    {
+      "lineId": "c1",
+      "answer": "place",
+      "options": ["place", "nourriture", "musique"],
+      "why": "De la place: lugar, espaço."
+    },
+    {
+      "lineId": "v7",
+      "answer": "soleil",
+      "options": ["accent", "sourire", "soleil"],
+      "why": "Le soleil é o sol."
+    },
+    {
+      "lineId": "b4",
+      "answer": "mots",
+      "options": ["clés", "mots", "notes"],
+      "why": "Les mots são as palavras."
+    }
+  ],
+  "singLineIds": ["c1", "c2", "c3", "c4"]
+}
