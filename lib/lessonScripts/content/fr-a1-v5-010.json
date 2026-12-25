@@ -243,12 +243,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "A agente ainda está confusa. Tenha paciência com ela e responda sempre com uma frase inteira!",
-      "words": [
-        "je ne suis pas",
-        "je n'ai pas",
-        "il n'est pas",
-        "mon sac"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -262,7 +256,13 @@
             "je ne suis pas",
             "canadien ou canadienne"
           ],
-          "help": "Je ne…"
+          "help": "Je ne…",
+          "words": [
+            {
+              "word": "canadien, canadienne",
+              "pt": "canadense"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -275,7 +275,13 @@
             "je n'ai pas",
             "mon sac"
           ],
-          "help": "Je n'…"
+          "help": "Je n'…",
+          "words": [
+            {
+              "word": "mon sac",
+              "pt": "minha mochila"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -289,7 +295,13 @@
             "n'est pas",
             "brésilien"
           ],
-          "help": "Lucas n'…"
+          "help": "Lucas n'…",
+          "words": [
+            {
+              "word": "brésilien",
+              "pt": "brasileiro"
+            }
+          ]
         }
       ],
       "done": "Confusão desfeita, graças a você! Agora você sabe negar o que é e o que tem."

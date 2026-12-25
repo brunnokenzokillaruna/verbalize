@@ -30,7 +30,8 @@ O que está pronto e o que falta: [francês](controle-frances.md) e [inglês](co
 | `REVIEW` Revisão | nenhuma | O app monta com os erros de cada aluno. **Não escreva roteiro.** | |
 
 Use o arquivo modelo do mesmo tipo como ponto de partida e copie a quantidade de itens por etapa.
-Em `newItems` vai o que entra na página de vocabulário quando a lição termina. Em `verbs` vão os verbos que a lição apresenta, no infinitivo e com tradução (`{ "infinitive": "arriver", "pt": "chegar" }`): é isso que aparece na página de verbos. Lição `VERB` sempre tem `verbs`; nas outras, só quando há verbo novo.
+Em `newItems` vai o que entra na página de vocabulário quando a lição termina. A tela final mostra só palavras (`word`) e expressões. Pedaço de frase (`chunk`, como "c'est un ami") é guardado para revisão, mas não aparece lá: se ele traz um substantivo novo, liste o substantivo também.
+Em `create`, cada frase tem as próprias `words`: de uma a três palavras que só ela precisa, com tradução. Nunca ponha palavra de outra frase nem entregue a forma que a lição treina. Em `verbs` vão os verbos que a lição apresenta, no infinitivo e com tradução (`{ "infinitive": "arriver", "pt": "chegar" }`): é isso que aparece na página de verbos. Lição `VERB` sempre tem `verbs`; nas outras, só quando há verbo novo.
 Vocabulário com muitas palavras ou sem artigo (números, `fr-a1-v5-009`): em `memory`, escolha as cartas em `words` e deixe `articles` de fora.
 Pronúncia de sons nasais (`fr-a1-v6-005`): `nasal: true` na etapa `mouth` desenha a boca aberta e o ar saindo pelo nariz.
 Os campos estão em `lib/lessonScripts/schema.ts` e as regras de coerência em `lib/lessonScripts/check.ts`.
@@ -133,5 +134,5 @@ Parada opcional no fim de cada tema, ao lado da música: "Allô, Paris ?", com C
 ## Depois de publicada
 
 - A IA verifica a lição conforme os alunos a fazem, corrige erros e para quando ela fica estável (`lib/lessonScripts/lifecycle.ts`).
-- O arquivo JSON é a versão 1. Depois que a lição é gravada no banco (`lesson_scripts/{id}`), **vale a versão do banco**. Só as falas do Tuca se atualizam sozinhas quando o JSON muda, e só as que nenhuma correção tocou (`lib/lessonScripts/tucaLines.ts`). O resto do JSON não muda a lição de quem já usa.
+- O arquivo JSON é a versão 1. Depois que a lição é gravada no banco (`lesson_scripts/{id}`), **vale a versão do banco**. Só as falas do Tuca, `newItems` e as `words` de `create` se atualizam sozinhas quando o JSON muda, e só o que nenhuma correção tocou (`lib/lessonScripts/tucaLines.ts`). O resto do JSON não muda a lição de quem já usa.
 - Um id de lição nunca muda nem é reaproveitado, porque o progresso dos alunos aponta para ele.

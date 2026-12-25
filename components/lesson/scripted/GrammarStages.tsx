@@ -7,7 +7,7 @@ import { useSoundEffects } from '@/hooks/useSoundEffects';
 import type { StageOf } from '@/lib/lessonScripts/schema';
 import { ChoiceQuestion } from './ChoiceQuestion';
 import { FreePrompt, SaidLine, type FreeAnswer } from './FreePrompt';
-import { GapQuestion } from './GapQuestion';
+import { GapCard } from './GapCard';
 import { STAGE } from './LessonFrame';
 import { getLessonTypeTheme } from './theme';
 import type { StageProps } from './types';
@@ -111,61 +111,38 @@ export function DiscoverStage({
   const { play } = useSoundEffects();
   const { speak } = useAudio(getSceneVoice(script.language, script.cast[0]?.name));
   const { miss, done } = useFirstTry(onItem);
-  const { item, index, isLast, solved, setSolved, next } = useSteps(
+  const { item, isLast, solved, setSolved, next } = useSteps(
     stage.items,
     'Pista',
     onDetail,
     onNext,
   );
-  const [answers, setAnswers] = useState<string[]>([]);
+  // The clue only helps when the sentence does not already show it.
+  const text = `${item.sentence} ${item.pt}`.toLowerCase();
+  const clue = text.includes(item.base.toLowerCase()) ? null : item.base;
 
   return (
     <div className={STAGE}>
       <StageTitle sub={stage.subtitle}>{stage.title}</StageTitle>
-      <section
-        className="text-branco short:gap-1 short:py-2.5 flex flex-col gap-2 rounded-3xl px-5 py-4"
-        style={{ backgroundColor: getLessonTypeTheme(script.tag).cover }}
-      >
-        {/* The learner's own discoveries pile up here, before the rule is stated. */}
-        {stage.items.slice(0, answers.length).map((found, i) => (
-          <p
-            key={found.id}
-            lang={script.language}
-            className="flex items-center justify-between gap-3 text-[17px]"
-          >
-            <span className="opacity-90">{found.base}</span>
-            <strong>{answers[i]}</strong>
-          </p>
-        ))}
-        {!solved && (
-          <p
-            lang={script.language}
-            className={`text-[24px] leading-tight font-bold ${index > 0 ? 'border-branco/40 border-t pt-2.5' : ''}`}
-          >
-            {item.base}
-          </p>
-        )}
-      </section>
-      {solved ? (
-        <TucaSays expression={isLast ? 'animado' : 'feliz'}>{item.right}</TucaSays>
-      ) : (
-        <GapQuestion
-          key={item.id}
-          item={item}
-          language={script.language}
-          onRight={(sentence) => {
-            play('correct');
-            void speak(sentence, script.language);
-            done(item.id);
-            setAnswers((now) => [...now, sentence]);
-            setSolved(true);
-          }}
-          onWrong={() => {
-            play('incorrect');
-            miss(item.id);
-          }}
-        />
-      )}
+      <GapCard
+        key={item.id}
+        item={item}
+        clue={clue}
+        color={getLessonTypeTheme(script.tag).cover}
+        language={script.language}
+        solved={solved}
+        onRight={(sentence) => {
+          play('correct');
+          void speak(sentence, script.language);
+          done(item.id);
+          setSolved(true);
+        }}
+        onWrong={() => {
+          play('incorrect');
+          miss(item.id);
+        }}
+      />
+      {solved && <TucaSays expression={isLast ? 'animado' : 'feliz'}>{item.right}</TucaSays>}
       <NextBar
         label={isLast ? stage.cta : 'Próxima pista'}
         disabledLabel={solved ? null : 'Complete a frase'}
@@ -186,17 +163,24 @@ export function RuleStage({ script, stage, onNext }: StageProps<StageOf<'rule'>>
   return (
     <div className={STAGE}>
       <StageTitle>{stage.title}</StageTitle>
-      <ul className={`flex flex-col ${long ? 'short:gap-1 gap-1.5' : 'gap-2.5'}`}>
+      <ul
+        className={
+          // The columns of a long table are as wide as their longest text, the same in every row.
+          long
+            ? 'short:gap-y-1 grid grid-cols-[fit-content(5.5rem)_fit-content(4.5rem)_minmax(0,1fr)_1.75rem] gap-x-2 gap-y-1.5'
+            : 'flex flex-col gap-2.5'
+        }
+      >
         {stage.rows.map((row) => (
-          <li key={row.from}>
+          <li key={row.from} className={long ? 'col-span-4 grid grid-cols-subgrid' : undefined}>
             <button
               type="button"
               onClick={() => void speak(row.example, script.language)}
               aria-label={`${row.from}, ${row.to}: ouvir ${row.example}`}
-              className={`text-text-primary grid w-full items-center gap-2 text-left ${
+              className={`text-text-primary w-full items-center text-left ${
                 long
-                  ? 'short:min-h-9 short:py-0.5 min-h-10 grid-cols-[4.25rem_4.5rem_minmax(0,1fr)_1.25rem] rounded-xl px-3 py-1'
-                  : 'min-h-14 grid-cols-[2.25rem_1.25rem_4.5rem_minmax(0,1fr)_1.25rem] rounded-2xl px-4 py-2.5'
+                  ? 'short:min-h-9 short:py-0.5 col-span-4 grid min-h-10 grid-cols-subgrid rounded-xl px-2.5 py-1'
+                  : 'short:py-1.5 flex min-h-14 gap-3 rounded-2xl px-4 py-2.5'
               } ${FOCUS_RING}`}
               style={tint(row.tone)}
             >
@@ -206,24 +190,28 @@ export function RuleStage({ script, stage, onNext }: StageProps<StageOf<'rule'>>
                     {row.from}
                   </strong>
                   <span className="text-[15px]">{row.to}</span>
+                  <span lang={script.language} className="min-w-0 text-[16px] font-semibold">
+                    {row.example}
+                  </span>
                 </>
               ) : (
-                <>
-                  <span lang={script.language} className="text-[19px] font-semibold">
-                    {row.from}
+                // The rule on its own line, the example below: neither squeezes the other.
+                <span className="min-w-0 flex-1">
+                  <span className="flex flex-wrap items-center gap-x-2">
+                    <span className="text-[17px] font-semibold">{row.from}</span>
+                    <ArrowRight size={18} className="shrink-0" aria-hidden />
+                    <strong lang={script.language} className="text-[21px] leading-tight">
+                      {row.to}
+                    </strong>
                   </span>
-                  <ArrowRight size={18} aria-hidden />
-                  <strong lang={script.language} className="text-[21px]">
-                    {row.to}
-                  </strong>
-                </>
-              )}
-              <span className="min-w-0">
-                <span lang={script.language} className="block text-[16px] font-semibold">
-                  {row.example}
+                  <span className="mt-0.5 flex flex-wrap items-baseline gap-x-2">
+                    <span lang={script.language} className="text-[16px] font-semibold">
+                      {row.example}
+                    </span>
+                    <span className="text-[14px]">{row.pt}</span>
+                  </span>
                 </span>
-                {!long && <span className="block text-[14px]">{row.pt}</span>}
-              </span>
+              )}
               <Volume2 size={18} aria-hidden />
             </button>
           </li>
@@ -320,17 +308,19 @@ export function CreateStage({
         </>
       ) : (
         <>
-          {stage.words.length > 0 && (
+          {item.words && (
             <div>
-              <p className="text-text-secondary mb-2 text-[15px]">Se faltar palavra:</p>
+              <p className="text-text-secondary mb-2 text-[15px]">Para esta frase:</p>
               <ul className="flex flex-wrap gap-2">
-                {stage.words.map((word) => (
+                {item.words.map(({ word, pt }) => (
                   <li
                     key={word}
-                    lang={script.language}
-                    className="border-border bg-surface text-text-primary rounded-lg border px-3 py-1.5 text-[15px] font-semibold"
+                    className="border-border bg-surface rounded-lg border px-3 py-1.5 text-[15px]"
                   >
-                    {word}
+                    <span lang={script.language} className="text-text-primary font-semibold">
+                      {word}
+                    </span>{' '}
+                    <span className="text-text-secondary">= {pt}</span>
                   </li>
                 ))}
               </ul>

@@ -268,13 +268,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Agora as frases são suas! Use o verbo que você ouviu na lição inteira.",
-      "words": [
-        "j'arrive",
-        "il arrive",
-        "elle arrive",
-        "on arrive",
-        "ils arrivent"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -285,7 +278,13 @@
           "mustHave": [
             "j'arrive"
           ],
-          "help": "J'…"
+          "help": "J'…",
+          "words": [
+            {
+              "word": "arrive",
+              "pt": "chego"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -297,7 +296,13 @@
           "mustHave": [
             "il arrive, ou Lucas arrive"
           ],
-          "help": "Il…"
+          "help": "Il…",
+          "words": [
+            {
+              "word": "arrive",
+              "pt": "chega"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -309,7 +314,13 @@
           "mustHave": [
             "on arrive, ou nous arrivons"
           ],
-          "help": "On…"
+          "help": "On…",
+          "words": [
+            {
+              "word": "arrive",
+              "pt": "chega"
+            }
+          ]
         }
       ],
       "done": "Que orgulho! Você descobriu a regra e já sabe dizer quem faz a ação em qualquer frase."

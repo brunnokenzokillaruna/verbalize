@@ -214,12 +214,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Hora de contar a verdade sobre a sua geladeira!",
-      "words": [
-        "pas de",
-        "il n'y a",
-        "je ne mange",
-        "je ne bois"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -232,7 +226,17 @@
             "pas de lait",
             "dans le frigo"
           ],
-          "help": "Il n'y a…"
+          "help": "Il n'y a…",
+          "words": [
+            {
+              "word": "le lait",
+              "pt": "o leite"
+            },
+            {
+              "word": "le frigo",
+              "pt": "a geladeira"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -243,7 +247,13 @@
           "mustHave": [
             "je ne mange pas de viande"
           ],
-          "help": "Je ne mange…"
+          "help": "Je ne mange…",
+          "words": [
+            {
+              "word": "la viande",
+              "pt": "a carne"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -256,7 +266,17 @@
             "je ne bois pas de café",
             "le soir"
           ],
-          "help": "Je ne bois…"
+          "help": "Je ne bois…",
+          "words": [
+            {
+              "word": "le café",
+              "pt": "o café"
+            },
+            {
+              "word": "le soir",
+              "pt": "à noite"
+            }
+          ]
         }
       ],
       "done": "Geladeira vazia, francês cheio! O pas de já é seu."

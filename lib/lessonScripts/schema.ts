@@ -212,8 +212,17 @@ const createStage = z.object({
   ...header,
   type: z.literal('create'),
   subtitle: text,
-  words: z.array(text),
-  prompts: z.array(freePrompt).min(1),
+  prompts: z
+    .array(
+      freePrompt.extend({
+        /** Up to three words this one sentence needs, never the form the lesson trains. */
+        words: z
+          .array(z.object({ word: text, pt: text }))
+          .max(3)
+          .optional(),
+      }),
+    )
+    .min(1),
   done: text,
 });
 
