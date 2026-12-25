@@ -1,0 +1,384 @@
+{
+  "lessonId": "fr-a1-v5-056",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "De que cor é a roupa na vitrine?",
+  "goal": "Dizer o nome de 8 roupas e a cor de cada uma.",
+  "startLabel": "Olhar a vitrine",
+  "newItems": [
+    {
+      "word": "la robe",
+      "pt": "o vestido",
+      "kind": "word",
+      "image": "/images/lessons/roupa-robe.webp"
+    },
+    {
+      "word": "le pull",
+      "pt": "o suéter",
+      "kind": "word",
+      "image": "/images/lessons/roupa-pull.webp"
+    },
+    {
+      "word": "le pantalon",
+      "pt": "a calça",
+      "kind": "word",
+      "image": "/images/lessons/roupa-pantalon.webp"
+    },
+    {
+      "word": "la veste",
+      "pt": "a jaqueta",
+      "kind": "word",
+      "image": "/images/lessons/roupa-veste.webp"
+    },
+    {
+      "word": "la jupe",
+      "pt": "a saia",
+      "kind": "word",
+      "image": "/images/lessons/roupa-jupe.webp"
+    },
+    {
+      "word": "les chaussettes",
+      "pt": "as meias",
+      "kind": "word",
+      "image": "/images/lessons/roupa-chaussettes.webp"
+    },
+    {
+      "word": "les chaussures",
+      "pt": "os sapatos",
+      "kind": "word",
+      "image": "/images/lessons/roupa-chaussures.webp"
+    },
+    {
+      "word": "le chapeau",
+      "pt": "o chapéu",
+      "kind": "word",
+      "image": "/images/lessons/roupa-chapeau.webp"
+    },
+    {
+      "word": "noir, noire",
+      "pt": "preto, preta",
+      "kind": "word"
+    },
+    {
+      "word": "blanc, blanche",
+      "pt": "branco, branca",
+      "kind": "word"
+    },
+    {
+      "word": "bleu, bleue",
+      "pt": "azul",
+      "kind": "word"
+    },
+    {
+      "word": "vert, verte",
+      "pt": "verde",
+      "kind": "word"
+    },
+    {
+      "word": "rouge",
+      "pt": "vermelho, vermelha",
+      "kind": "word"
+    },
+    {
+      "word": "jaune",
+      "pt": "amarelo, amarela",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/loja-parede.webp",
+    "alt": "Parede de uma loja com quatro roupas em cabides e quatro peças embaixo.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "la robe",
+        "pt": "o vestido",
+        "sentence": "La robe est noire.",
+        "sentencePt": "O vestido é preto.",
+        "note": "Noire é preto no feminino. E, em francês, vestido é menina!",
+        "image": "/images/lessons/roupa-robe.webp",
+        "x": 19.2,
+        "y": 73.1,
+        "width": 19.0,
+        "height": 56.9,
+        "inBackground": true
+      },
+      {
+        "word": "le pull",
+        "pt": "o suéter",
+        "sentence": "Le pull est blanc.",
+        "sentencePt": "O suéter é branco.",
+        "note": "Blanc é branco: o c do fim é mudo. O u de pull tem biquinho.",
+        "image": "/images/lessons/roupa-pull.webp",
+        "x": 40.5,
+        "y": 50.4,
+        "width": 21.0,
+        "height": 33.1,
+        "inBackground": true
+      },
+      {
+        "word": "le pantalon",
+        "pt": "a calça",
+        "sentence": "Le pantalon est bleu.",
+        "sentencePt": "A calça é azul.",
+        "note": "Cuidado: aqui a calça é menino! Le pantalon, bleu.",
+        "image": "/images/lessons/roupa-pantalon.webp",
+        "x": 61.2,
+        "y": 60.9,
+        "width": 13.7,
+        "height": 45.3,
+        "inBackground": true
+      },
+      {
+        "word": "la veste",
+        "pt": "a jaqueta",
+        "sentence": "La veste est verte.",
+        "sentencePt": "A jaqueta é verde.",
+        "note": "Parece “veste”, mas é só jaqueta. Verte é verde.",
+        "image": "/images/lessons/roupa-veste.webp",
+        "x": 81.8,
+        "y": 51.3,
+        "width": 21.8,
+        "height": 35.7,
+        "inBackground": true
+      },
+      {
+        "word": "la jupe",
+        "pt": "a saia",
+        "sentence": "La jupe est bleue.",
+        "sentencePt": "A saia é azul.",
+        "note": "O u pede biquinho: soa “jüp”. Azul no feminino leva um e.",
+        "image": "/images/lessons/roupa-jupe.webp",
+        "x": 39.7,
+        "y": 87.1,
+        "width": 16.0,
+        "height": 30.4,
+        "inBackground": true
+      },
+      {
+        "word": "les chaussettes",
+        "pt": "as meias",
+        "sentence": "Les chaussettes sont jaunes.",
+        "sentencePt": "As meias são amarelas.",
+        "note": "Jaunes é amarelas: soa “jôn”. E o ch soa como x de “xis”!",
+        "image": "/images/lessons/roupa-chaussettes.webp",
+        "x": 54.0,
+        "y": 81.7,
+        "width": 10.0,
+        "height": 15.2,
+        "inBackground": true
+      },
+      {
+        "word": "les chaussures",
+        "pt": "os sapatos",
+        "sentence": "Les chaussures sont rouges.",
+        "sentencePt": "Os sapatos são vermelhos.",
+        "note": "Em francês é feminino! Rouges é vermelhos: soa “ruj”.",
+        "image": "/images/lessons/roupa-chaussures.webp",
+        "x": 66.5,
+        "y": 87.3,
+        "width": 10.7,
+        "height": 10.0,
+        "inBackground": true
+      },
+      {
+        "word": "le chapeau",
+        "pt": "o chapéu",
+        "sentence": "Le chapeau est noir.",
+        "sentencePt": "O chapéu é preto.",
+        "note": "O eau soa “ô”. Compare: noir com chapeau, noire com robe.",
+        "image": "/images/lessons/roupa-chapeau.webp",
+        "x": 80.9,
+        "y": 87.3,
+        "width": 14.8,
+        "height": 10.3,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "nos cabides, da esquerda para a direita: vestido preto, suéter branco, calça azul e jaqueta verde",
+      "embaixo, da esquerda para a direita: saia azul, meias amarelas, sapatos vermelhos e chapéu preto"
+    ],
+    "notInScene": [
+      "le manteau",
+      "le sac",
+      "la chemise"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "A parede da loja"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a imagem e a palavra",
+      "words": [
+        "la robe",
+        "le pantalon",
+        "la veste",
+        "la jupe",
+        "le pull",
+        "le chapeau"
+      ],
+      "articles": {
+        "title": "Agora sem a imagem: le, la ou les?",
+        "options": [
+          "le",
+          "la",
+          "les"
+        ],
+        "items": [
+          {
+            "id": "a1",
+            "noun": "pantalon",
+            "answer": "le"
+          },
+          {
+            "id": "a2",
+            "noun": "robe",
+            "answer": "la"
+          },
+          {
+            "id": "a3",
+            "noun": "chaussures",
+            "answer": "les"
+          },
+          {
+            "id": "a4",
+            "noun": "chapeau",
+            "answer": "le"
+          },
+          {
+            "id": "a5",
+            "noun": "jupe",
+            "answer": "la"
+          }
+        ]
+      }
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque na roupa",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Je cherche une jupe pour la fête.",
+          "pt": "Estou procurando uma saia para a festa.",
+          "question": "O que Camille está procurando?",
+          "answer": "la jupe"
+        },
+        {
+          "id": "e2",
+          "audio": "Oh ! Le pantalon est à cent dollars !",
+          "pt": "Oh! A calça custa cem dólares!",
+          "question": "O que custa cem dólares?",
+          "answer": "le pantalon"
+        },
+        {
+          "id": "e3",
+          "audio": "Croissant est sur le pull blanc !",
+          "pt": "O Croissant está em cima do suéter branco!",
+          "question": "Em cima de que roupa está o gato?",
+          "answer": "le pull"
+        },
+        {
+          "id": "e4",
+          "audio": "Où sont mes chaussures rouges ?",
+          "pt": "Onde estão os meus sapatos vermelhos?",
+          "question": "O que ela não encontra?",
+          "answer": "les chaussures"
+        },
+        {
+          "id": "e5",
+          "audio": "Lucas met toujours une veste verte.",
+          "pt": "O Lucas sempre veste uma jaqueta verde.",
+          "question": "O que o Lucas sempre usa?",
+          "answer": "la veste"
+        },
+        {
+          "id": "e6",
+          "audio": "J'adore les chaussettes jaunes !",
+          "pt": "Eu adoro as meias amarelas!",
+          "question": "Do que a Camille gosta?",
+          "answer": "les chaussettes"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Descreva a vitrine",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Le pull est ___.",
+          "pt": "O suéter é branco.",
+          "options": [
+            "rouge",
+            "blanc",
+            "jaune"
+          ],
+          "answer": "blanc",
+          "hint": "Olhe o suéter na parede. Qual cor é a dele?"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Les chaussures sont ___.",
+          "pt": "Os sapatos são vermelhos.",
+          "options": [
+            "jaunes",
+            "rouges",
+            "noires"
+          ],
+          "answer": "rouges",
+          "hint": "Procure os sapatos na prateleira, ao lado do chapéu."
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Je cherche",
+            "un pantalon",
+            "bleu",
+            "pour Lucas."
+          ],
+          "pt": "Estou procurando uma calça azul para o Lucas.",
+          "answer": "Je cherche un pantalon bleu pour Lucas.",
+          "hint": "A ordem é igual à do português: a roupa e, logo depois, a cor."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Escolha uma roupa desta parede e diga a cor dela.",
+          "model": [
+            "Le chapeau est noir."
+          ],
+          "mustHave": [
+            "uma roupa",
+            "a cor dessa roupa"
+          ],
+          "help": "Le… ou La… est…"
+        }
+      ],
+      "done": "Guarda-roupa completo e colorido! Só tire o gato de cima do suéter."
+    }
+  ]
+}

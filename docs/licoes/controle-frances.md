@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**67 prontas, 411 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**78 prontas, 400 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 73, Na feira (`fr-a1-v5-049`), Tema 13: Feira e supermercado.
+**Próxima a criar:** lição 85, Como ele é? (`fr-a1-v6-025`), Tema 15: Aparência e personalidade.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 66 | 88 | 14 |
+| A1 | 77 | 77 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -151,22 +151,22 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 73 | ⬜ Falta | DIAL | Na feira | `fr-a1-v5-049` |
-| 74 | ⬜ Falta | VOC | Frutas e legumes | `fr-a1-v5-050` |
-| 75 | ⬜ Falta | GRAM | Combien? | `fr-a1-v5-051` |
-| 76 | ⬜ Falta | VOC | Números até 1000 e preços | `fr-a1-v5-052` |
-| 77 | ⬜ Falta | VERB | Vouloir | `fr-a1-v5-053` |
-| 78 | ⬜ Falta | MISS | A lista de compras | `fr-a1-v5-054` |
+| 73 | ✅ Pronta | DIAL | Na feira | `fr-a1-v5-049` |
+| 74 | ✅ Pronta | VOC | Frutas e legumes | `fr-a1-v5-050` |
+| 75 | ✅ Pronta | GRAM | Combien? | `fr-a1-v5-051` |
+| 76 | ✅ Pronta | VOC | Números até 1000 e preços | `fr-a1-v5-052` |
+| 77 | ✅ Pronta | VERB | Vouloir | `fr-a1-v5-053` |
+| 78 | ✅ Pronta | MISS | A lista de compras | `fr-a1-v5-054` |
 
 ## Tema 14: Roupas e compras (A1)
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 79 | ⬜ Falta | DIAL | Na loja de roupas | `fr-a1-v5-055` |
-| 80 | ⬜ Falta | VOC | Roupas e cores | `fr-a1-v5-056` |
-| 81 | ⬜ Falta | GRAM | Un pull noir | `fr-a1-v5-057` |
-| 82 | ⬜ Falta | GRAM | Une petite robe noire | `fr-a1-v5-058` |
-| 83 | ⬜ Falta | GRAM | Ce, cet, cette, ces | `fr-a1-v5-059` |
+| 79 | ✅ Pronta | DIAL | Na loja de roupas | `fr-a1-v5-055` |
+| 80 | ✅ Pronta | VOC | Roupas e cores | `fr-a1-v5-056` |
+| 81 | ✅ Pronta | GRAM | Un pull noir | `fr-a1-v5-057` |
+| 82 | ✅ Pronta | GRAM | Une petite robe noire | `fr-a1-v5-058` |
+| 83 | ✅ Pronta | GRAM | Ce, cet, cette, ces | `fr-a1-v5-059` |
 | 84 | 🔁 Automática | REVIEW | Revisão dos temas 13 e 14 | `fr-a1-v5-060` |
 
 ## Tema 15: Aparência e personalidade (A1)

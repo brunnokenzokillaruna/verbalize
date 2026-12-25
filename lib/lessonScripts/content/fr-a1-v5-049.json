@@ -1,0 +1,340 @@
+{
+  "lessonId": "fr-a1-v5-049",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como fazer compras numa feira francesa?",
+  "goal": "Pedir frutas na feira, perguntar o preço e pagar.",
+  "startLabel": "Pegar a sacola",
+  "newItems": [
+    {
+      "word": "le marché",
+      "pt": "a feira",
+      "kind": "word"
+    },
+    {
+      "word": "le kilo",
+      "pt": "o quilo",
+      "kind": "word"
+    },
+    {
+      "word": "C'est combien ?",
+      "pt": "Quanto custa?",
+      "kind": "expression"
+    },
+    {
+      "word": "Et avec ça ?",
+      "pt": "E mais alguma coisa?",
+      "kind": "expression"
+    },
+    {
+      "word": "C'est tout.",
+      "pt": "É só isso.",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "serveur",
+      "name": "Serveur",
+      "image": "/images/lessons/rosto-serveur.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "lucas",
+      "text": "Bonjour, monsieur ! Vous n'êtes pas au café ?",
+      "pt": "Bom dia! O senhor não está no café?"
+    },
+    {
+      "id": "l2",
+      "who": "serveur",
+      "text": "Le samedi, je travaille au marché ! Vous désirez ?",
+      "pt": "No sábado, eu trabalho na feira! O que deseja?"
+    },
+    {
+      "id": "l3",
+      "who": "lucas",
+      "text": "Les pommes, c'est combien ?",
+      "pt": "As maçãs, quanto custam?"
+    },
+    {
+      "id": "l4",
+      "who": "serveur",
+      "text": "Quatre dollars le kilo.",
+      "pt": "Quatro dólares o quilo."
+    },
+    {
+      "id": "l5",
+      "who": "lucas",
+      "text": "Un kilo, s'il vous plaît. Et les fraises ?",
+      "pt": "Um quilo, por favor. E os morangos?"
+    },
+    {
+      "id": "l6",
+      "who": "serveur",
+      "text": "Six dollars. Elles sont très bonnes !",
+      "pt": "Seis dólares. São muito bons!"
+    },
+    {
+      "id": "l7",
+      "who": "lucas",
+      "text": "D'accord, un kilo de fraises !",
+      "pt": "Combinado, um quilo de morangos!"
+    },
+    {
+      "id": "l8",
+      "who": "serveur",
+      "text": "Voilà ! Et avec ça ?",
+      "pt": "Aqui está! E mais alguma coisa?"
+    },
+    {
+      "id": "l9",
+      "who": "lucas",
+      "text": "C'est tout, merci. Ça fait combien ?",
+      "pt": "É só isso, obrigado. Quanto fica?"
+    },
+    {
+      "id": "l10",
+      "who": "serveur",
+      "text": "Ça fait dix dollars.",
+      "pt": "Fica em dez dólares."
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Merci, Lucas ! Mais… où sont les fraises ?",
+      "pt": "Obrigada, Lucas! Mas… onde estão os morangos?",
+      "sceneBreak": "Na casa da Camille"
+    },
+    {
+      "id": "l12",
+      "who": "lucas",
+      "text": "Euh… Elles sont très bonnes !",
+      "pt": "É… São muito bons!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Sábado de manhã, sol e feira! O Lucas encontra um rosto conhecido. Só escute.",
+      "image": "/images/lessons/compras-fraises.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "marché",
+        "pommes",
+        "avion",
+        "fraises",
+        "dollars",
+        "clé"
+      ],
+      "answers": [
+        "marché",
+        "pommes",
+        "fraises",
+        "dollars"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/compras-fraises.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Quem está vendendo as frutas?",
+          "options": [
+            "O garçom do café",
+            "O vizinho do Lucas",
+            "O pai da Camille"
+          ],
+          "answer": 0,
+          "right": "Que ouvido! Durante a semana, o café. No sábado, a feira.",
+          "hint": "Lucas estranha: ele não devia estar em outro trabalho?"
+        },
+        {
+          "id": "q2",
+          "question": "Quanto o Lucas paga no total?",
+          "options": [
+            "4 dólares",
+            "6 dólares",
+            "10 dólares"
+          ],
+          "answer": 2,
+          "right": "Conta certinha! Quatro mais seis.",
+          "hint": "São duas frutas, e cada uma tem o seu preço. Some!"
+        },
+        {
+          "id": "q3",
+          "question": "Por que a Camille não encontra os morangos?",
+          "options": [
+            "Ficaram na feira",
+            "O Lucas comeu todos",
+            "O gato roubou"
+          ],
+          "answer": 1,
+          "right": "Pego no flagra! Elles sont très bonnes…",
+          "hint": "Desta vez, o gato é inocente…"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l2",
+          "phrase": "je travaille au marché",
+          "pt": "“Eu trabalho na feira”. Le marché é a feira de rua."
+        },
+        {
+          "line": "l2",
+          "phrase": "Vous désirez",
+          "pt": "“O que o senhor deseja?” É a pergunta de todo vendedor."
+        },
+        {
+          "line": "l3",
+          "phrase": "C'est combien",
+          "pt": "“Quanto custa?” Serve para qualquer coisa!"
+        },
+        {
+          "line": "l4",
+          "phrase": "le kilo",
+          "pt": "“O quilo”. O preço vem primeiro, e le kilo depois."
+        },
+        {
+          "line": "l6",
+          "phrase": "très bonnes",
+          "pt": "“Muito boas”. Fala das frutas, no feminino plural."
+        },
+        {
+          "line": "l8",
+          "phrase": "Et avec ça",
+          "pt": "“E mais alguma coisa?” Ao pé da letra: e com isso?"
+        },
+        {
+          "line": "l9",
+          "phrase": "C'est tout",
+          "pt": "“É só isso”. Fecha o pedido com educação."
+        },
+        {
+          "line": "l10",
+          "phrase": "Ça fait",
+          "pt": "“Dá” ou “fica em”. É a frase da hora de pagar."
+        }
+      ],
+      "tip": "C'est combien ? pergunta um preço. Ça fait combien ? pergunta o total!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "A fila andou e chegou a sua vez! Compre as frutas da semana.",
+      "speaker": "serveur",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "serveur",
+          "cue": "Bonjour ! Vous désirez ?",
+          "cuePt": "Bom dia! O que deseja?",
+          "task": "Cumprimente e peça um quilo de maçãs, com educação.",
+          "model": "Bonjour ! Je voudrais un kilo de pommes, s'il vous plaît.",
+          "alsoOk": [
+            "Bonjour ! Un kilo de pommes, s'il vous plaît."
+          ],
+          "mustHave": [
+            "um cumprimento",
+            "un kilo de pommes",
+            "je voudrais ou s'il vous plaît"
+          ],
+          "help": "Bonjour ! Je voudrais…"
+        },
+        {
+          "id": "t2",
+          "speaker": "serveur",
+          "cue": "Voilà ! Et avec ça ?",
+          "cuePt": "Aqui está! E mais alguma coisa?",
+          "task": "Pergunte quanto custam os morangos.",
+          "model": "Les fraises, c'est combien ?",
+          "alsoOk": [
+            "C'est combien, les fraises ?",
+            "C'est combien ?"
+          ],
+          "mustHave": [
+            "c'est combien"
+          ],
+          "help": "Les fraises, c'est…"
+        },
+        {
+          "id": "t3",
+          "speaker": "serveur",
+          "cue": "Six dollars le kilo.",
+          "cuePt": "Seis dólares o quilo.",
+          "task": "Concorde e peça um quilo.",
+          "model": "D'accord ! Un kilo, s'il vous plaît.",
+          "alsoOk": [
+            "D'accord, je voudrais un kilo.",
+            "Un kilo, s'il vous plaît."
+          ],
+          "mustHave": [
+            "un kilo"
+          ],
+          "help": "D'accord ! Un…"
+        },
+        {
+          "id": "t4",
+          "speaker": "serveur",
+          "cue": "Voilà ! Et avec ça ?",
+          "cuePt": "Aqui está! E mais alguma coisa?",
+          "task": "Diga que é só isso e agradeça.",
+          "model": "C'est tout, merci !",
+          "alsoOk": [
+            "Merci, c'est tout.",
+            "Non merci, c'est tout."
+          ],
+          "mustHave": [
+            "c'est tout",
+            "merci"
+          ],
+          "help": "C'est…"
+        },
+        {
+          "id": "t5",
+          "speaker": "serveur",
+          "cue": "Très bien ! Vous avez un sac ?",
+          "cuePt": "Muito bem! Você tem uma sacola?",
+          "task": "Diga que sim, você tem uma sacola.",
+          "model": "Oui, j'ai un sac.",
+          "alsoOk": [
+            "Oui, voilà mon sac !"
+          ],
+          "mustHave": [
+            "oui",
+            "un sac ou mon sac"
+          ],
+          "help": "Oui, j'ai…"
+        }
+      ],
+      "done": "Sacola cheia e troco no bolso! Só não coma os morangos no caminho."
+    }
+  ]
+}

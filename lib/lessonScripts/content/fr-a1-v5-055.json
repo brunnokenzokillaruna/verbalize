@@ -1,0 +1,335 @@
+{
+  "lessonId": "fr-a1-v5-055",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como comprar uma roupa em francês?",
+  "goal": "Dizer o que procura, o tamanho e a cor, e achar o provador.",
+  "startLabel": "Entrar na loja",
+  "newItems": [
+    {
+      "word": "la robe",
+      "pt": "o vestido",
+      "kind": "word"
+    },
+    {
+      "word": "la taille",
+      "pt": "o tamanho",
+      "kind": "word"
+    },
+    {
+      "word": "la couleur",
+      "pt": "a cor",
+      "kind": "word"
+    },
+    {
+      "word": "la cabine",
+      "pt": "o provador",
+      "kind": "word"
+    },
+    {
+      "word": "Je cherche…",
+      "pt": "Estou procurando…",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "serveur",
+      "name": "Serveur",
+      "image": "/images/lessons/rosto-serveur.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "camille",
+      "text": "Bonjour, monsieur ! Vous travaillez ici aussi ?",
+      "pt": "Bom dia! O senhor trabalha aqui também?"
+    },
+    {
+      "id": "l2",
+      "who": "serveur",
+      "text": "Oui, le lundi ! Vous désirez ?",
+      "pt": "Sim, às segundas! O que deseja?"
+    },
+    {
+      "id": "l3",
+      "who": "camille",
+      "text": "Je cherche une robe pour une fête.",
+      "pt": "Estou procurando um vestido para uma festa."
+    },
+    {
+      "id": "l4",
+      "who": "serveur",
+      "text": "Très bien ! Quelle taille ?",
+      "pt": "Muito bem! Que tamanho?"
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Taille trente-huit, s'il vous plaît.",
+      "pt": "Tamanho trinta e oito, por favor."
+    },
+    {
+      "id": "l6",
+      "who": "serveur",
+      "text": "Et quelle couleur ?",
+      "pt": "E que cor?"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "En noir, s'il vous plaît.",
+      "pt": "Em preto, por favor."
+    },
+    {
+      "id": "l8",
+      "who": "serveur",
+      "text": "Voilà ! La cabine est à gauche.",
+      "pt": "Aqui está! O provador fica à esquerda."
+    },
+    {
+      "id": "l9",
+      "who": "camille",
+      "text": "Alors, Lucas ?",
+      "pt": "E então, Lucas?",
+      "sceneBreak": "Cinco minutos depois"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Elle est très belle ! C'est combien ?",
+      "pt": "Ele é muito bonito! Quanto custa?"
+    },
+    {
+      "id": "l11",
+      "who": "serveur",
+      "text": "Neuf cents dollars !",
+      "pt": "Novecentos dólares!"
+    },
+    {
+      "id": "l12",
+      "who": "camille",
+      "text": "Oh là là… Au revoir, monsieur !",
+      "pt": "Minha nossa… Até logo!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "A Camille tem uma festa e nada para vestir. E olha só quem trabalha na loja! Só escute.",
+      "image": "/images/lessons/loja-vestido.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "robe",
+        "fromage",
+        "taille",
+        "cabine",
+        "gare",
+        "dollars"
+      ],
+      "answers": [
+        "robe",
+        "taille",
+        "cabine",
+        "dollars"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/loja-vestido.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Para que a Camille quer o vestido?",
+          "options": [
+            "Para uma viagem",
+            "Para uma festa",
+            "Para o trabalho"
+          ],
+          "answer": 1,
+          "right": "Que ouvido! Une robe pour une fête.",
+          "hint": "Lembra do corredor do prédio, cheio de luzinhas e vizinhos?"
+        },
+        {
+          "id": "q2",
+          "question": "Que cor ela escolhe?",
+          "options": [
+            "Preto",
+            "Azul",
+            "Vermelho"
+          ],
+          "answer": 0,
+          "right": "Na mosca! Noir é preto.",
+          "hint": "Espie a cena: o que está no cabide?"
+        },
+        {
+          "id": "q3",
+          "question": "Por que ela vai embora?",
+          "options": [
+            "O vestido é feio",
+            "A loja fechou",
+            "O vestido é muito caro"
+          ],
+          "answer": 2,
+          "right": "Pois é! Neuf cents dollars, e a Camille sumiu.",
+          "hint": "Ouça o número que o vendedor diz no final. Ui!"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "ici aussi",
+          "pt": "“Aqui também”. Café, feira e agora a loja!"
+        },
+        {
+          "line": "l3",
+          "phrase": "Je cherche une robe",
+          "pt": "“Estou procurando um vestido”. Serve em toda loja!"
+        },
+        {
+          "line": "l4",
+          "phrase": "Quelle taille",
+          "pt": "“Que tamanho?” Quelle é “que” ou “qual”."
+        },
+        {
+          "line": "l5",
+          "phrase": "Taille trente-huit",
+          "pt": "“Tamanho 38”. Na França, a numeração lembra a nossa."
+        },
+        {
+          "line": "l6",
+          "phrase": "quelle couleur",
+          "pt": "“Que cor?” O r do fim se ouve."
+        },
+        {
+          "line": "l7",
+          "phrase": "En noir",
+          "pt": "“Em preto”. Basta en e a cor!"
+        },
+        {
+          "line": "l8",
+          "phrase": "La cabine",
+          "pt": "“O provador”. É onde se experimenta a roupa."
+        }
+      ],
+      "tip": "Quelle taille ? Quelle couleur ? São as duas perguntas de toda loja!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Esfriou, e você precisa de um suéter. O vendedor já vem sorrindo!",
+      "speaker": "serveur",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "serveur",
+          "cue": "Bonjour ! Vous désirez ?",
+          "cuePt": "Bom dia! O que deseja?",
+          "task": "Cumprimente e diga que está procurando um suéter.",
+          "model": "Bonjour ! Je cherche un pull.",
+          "alsoOk": [
+            "Bonjour, monsieur ! Je cherche un pull, s'il vous plaît.",
+            "Bonjour ! Je voudrais un pull."
+          ],
+          "mustHave": [
+            "um cumprimento",
+            "un pull"
+          ],
+          "help": "Bonjour ! Je cherche…"
+        },
+        {
+          "id": "t2",
+          "speaker": "serveur",
+          "cue": "Très bien ! Quelle taille ?",
+          "cuePt": "Muito bem! Que tamanho?",
+          "task": "Diga que é o tamanho 40, por favor.",
+          "model": "Taille quarante, s'il vous plaît.",
+          "alsoOk": [
+            "Quarante, s'il vous plaît."
+          ],
+          "mustHave": [
+            "quarante, em palavras ou em algarismos"
+          ],
+          "help": "Taille…"
+        },
+        {
+          "id": "t3",
+          "speaker": "serveur",
+          "cue": "Et quelle couleur ?",
+          "cuePt": "E que cor?",
+          "task": "Escolha: preto ou azul.",
+          "model": "En noir.",
+          "alsoOk": [
+            "En bleu.",
+            "Bleu, s'il vous plaît.",
+            "Noir !"
+          ],
+          "mustHave": [
+            "noir ou bleu"
+          ],
+          "help": "En…"
+        },
+        {
+          "id": "t4",
+          "speaker": "serveur",
+          "cue": "Voilà un beau pull !",
+          "cuePt": "Aqui está um belo suéter!",
+          "task": "Agradeça e pergunte onde fica o provador.",
+          "model": "Merci ! Où est la cabine ?",
+          "alsoOk": [
+            "Merci, monsieur. La cabine est où ?"
+          ],
+          "mustHave": [
+            "merci",
+            "où",
+            "la cabine"
+          ],
+          "help": "Merci ! Où est…"
+        },
+        {
+          "id": "t5",
+          "speaker": "serveur",
+          "cue": "À gauche. Alors, vous prenez le pull ?",
+          "cuePt": "À esquerda. E então, vai levar o suéter?",
+          "task": "Antes de decidir, pergunte quanto custa.",
+          "model": "C'est combien ?",
+          "alsoOk": [
+            "Le pull, c'est combien ?",
+            "Il est à combien ?"
+          ],
+          "mustHave": [
+            "c'est combien (il est à combien também vale)"
+          ],
+          "help": "C'est…"
+        }
+      ],
+      "done": "Tamanho, cor e preço: você compra roupa como gente de Paris!"
+    }
+  ]
+}

@@ -64,6 +64,17 @@ import moiToiLui from './content/fr-a1-v6-020.json';
 import chezMoi from './content/fr-a1-v6-021.json';
 import mettre from './content/fr-a1-v6-022.json';
 import moiAussiMoiNonPlus from './content/fr-a1-v6-023.json';
+import naFeira from './content/fr-a1-v5-049.json';
+import frutasELegumes from './content/fr-a1-v5-050.json';
+import combien from './content/fr-a1-v5-051.json';
+import numerosAte1000 from './content/fr-a1-v5-052.json';
+import vouloir from './content/fr-a1-v5-053.json';
+import listaDeCompras from './content/fr-a1-v5-054.json';
+import naLojaDeRoupas from './content/fr-a1-v5-055.json';
+import roupasECores from './content/fr-a1-v5-056.json';
+import unPullNoir from './content/fr-a1-v5-057.json';
+import unePetiteRobeNoire from './content/fr-a1-v5-058.json';
+import demonstrativos from './content/fr-a1-v5-059.json';
 import escola from './content/fr-b1-v5-299.json';
 import { parseLessonScript } from './check';
 import { hasLessonScript } from './ids';
@@ -138,6 +149,17 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     chezMoi,
     mettre,
     moiAussiMoiNonPlus,
+    naFeira,
+    frutasELegumes,
+    combien,
+    numerosAte1000,
+    vouloir,
+    listaDeCompras,
+    naLojaDeRoupas,
+    roupasECores,
+    unPullNoir,
+    unePetiteRobeNoire,
+    demonstrativos,
     escola,
   ].map((s) => [s.lessonId, s]),
 );

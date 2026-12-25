@@ -1,0 +1,276 @@
+{
+  "lessonId": "fr-a1-v5-057",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Por que a robe é noire e o pull é noir?",
+  "goal": "Combinar a cor com a roupa: um ou vários, le ou la.",
+  "startLabel": "Dobrar as roupas",
+  "newItems": [
+    {
+      "word": "noir, noire",
+      "pt": "preto, preta",
+      "kind": "word"
+    },
+    {
+      "word": "vert, verte",
+      "pt": "verde",
+      "kind": "word"
+    },
+    {
+      "word": "blanc, blanche",
+      "pt": "branco, branca",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "A mesma cor, três jeitos",
+      "subtitle": "Tudo aqui é preto, mas a palavra muda! Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Lucas met un pull",
+          "mark": "noir",
+          "after": ".",
+          "pt": "O Lucas veste um suéter preto.",
+          "tone": "blue",
+          "base": "un pull"
+        },
+        {
+          "before": "Camille met une robe",
+          "mark": "noire",
+          "after": ".",
+          "pt": "A Camille veste um vestido preto.",
+          "tone": "pink",
+          "base": "une robe"
+        },
+        {
+          "before": "Voilà des chaussures",
+          "mark": "noires",
+          "after": ".",
+          "pt": "Aqui estão uns sapatos pretos.",
+          "tone": "yellow",
+          "base": "des chaussures"
+        }
+      ],
+      "clue": "Repare em un, une e des. O que cada um fez com o fim da cor?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "La jupe est ___.",
+          "pt": "A saia é azul.",
+          "options": [
+            "bleu",
+            "bleue",
+            "bleus"
+          ],
+          "answer": "bleue",
+          "hint": "É la jupe. O que noir ganhou com une robe?",
+          "base": "la jupe",
+          "right": "Boa! No feminino, a cor ganha um e."
+        },
+        {
+          "id": "d2",
+          "sentence": "Les pantalons sont ___.",
+          "pt": "As calças são azuis.",
+          "options": [
+            "bleus",
+            "bleu",
+            "bleues"
+          ],
+          "answer": "bleus",
+          "hint": "São várias, mas é le pantalon: masculino!",
+          "base": "les pantalons",
+          "right": "Na mosca! Masculino e vários: só um s."
+        },
+        {
+          "id": "d3",
+          "sentence": "La robe est ___.",
+          "pt": "O vestido é vermelho.",
+          "options": [
+            "rougee",
+            "rouges",
+            "rouge"
+          ],
+          "answer": "rouge",
+          "hint": "Esta cor já termina em e. Precisa de outro?",
+          "base": "la robe",
+          "right": "Boa observação! Rouge já tem o seu e, então não muda."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "A cor imita a roupa",
+      "subtitle": "Um e para ela, um s para vários. Toque em cada linha.",
+      "rows": [
+        {
+          "from": "un pull",
+          "to": "noir",
+          "example": "un pull noir",
+          "pt": "um suéter preto",
+          "tone": "blue"
+        },
+        {
+          "from": "une robe",
+          "to": "noire",
+          "example": "une robe noire",
+          "pt": "um vestido preto",
+          "tone": "pink"
+        },
+        {
+          "from": "des pulls",
+          "to": "noirs",
+          "example": "des pulls noirs",
+          "pt": "suéteres pretos",
+          "tone": "yellow"
+        },
+        {
+          "from": "des robes",
+          "to": "noires",
+          "example": "des robes noires",
+          "pt": "vestidos pretos",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Rouge e jaune já têm e: un pull rouge, une robe rouge.",
+      "tip": "Verte: com o e, o t se ouve! E blanc é rebelde: vira blanche."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Em português é uma coisa, em francês é outra. Confie no le e no la!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “sapatos pretos”.",
+          "options": [
+            "des chaussures noires",
+            "des chaussures noirs"
+          ],
+          "answer": 0,
+          "right": "Escapou! Chaussures é feminino em francês.",
+          "hint": "Sapato é masculino em português. E chaussure, como era?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “a calça é verde”.",
+          "options": [
+            "Le pantalon est verte",
+            "Le pantalon est vert"
+          ],
+          "answer": 1,
+          "right": "Muito bem! Le pantalon, então nada de e.",
+          "hint": "Olhe o começo da frase: é le ou la?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “uma saia branca”.",
+          "options": [
+            "une jupe blanche",
+            "une jupe blanc"
+          ],
+          "answer": 0,
+          "right": "Certíssimo! O branco rebelde vira blanche.",
+          "hint": "Uma destas cores é a rebelde. Lembra em que ela se transforma?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Hora de falar das suas roupas!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "A saia da Camille é verde. Conte isso.",
+          "models": [
+            "La jupe de Camille est verte.",
+            "La jupe est verte."
+          ],
+          "mustHave": [
+            "la jupe",
+            "verte, com e"
+          ],
+          "help": "La jupe…",
+          "words": [
+            {
+              "word": "la jupe",
+              "pt": "a saia"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga que você está procurando sapatos pretos.",
+          "models": [
+            "Je cherche des chaussures noires."
+          ],
+          "mustHave": [
+            "je cherche",
+            "des chaussures noires"
+          ],
+          "help": "Je cherche…",
+          "words": [
+            {
+              "word": "je cherche",
+              "pt": "estou procurando"
+            },
+            {
+              "word": "les chaussures",
+              "pt": "os sapatos"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Diga que as calças são azuis.",
+          "models": [
+            "Les pantalons sont bleus."
+          ],
+          "mustHave": [
+            "les pantalons sont",
+            "bleus, com s"
+          ],
+          "help": "Les pantalons…",
+          "words": [
+            {
+              "word": "le pantalon",
+              "pt": "a calça"
+            }
+          ]
+        }
+      ],
+      "done": "Tudo combinando, da roupa à gramática. Que elegância!"
+    }
+  ]
+}
