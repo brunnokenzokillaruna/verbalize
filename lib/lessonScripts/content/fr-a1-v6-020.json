@@ -1,0 +1,267 @@
+{
+  "lessonId": "fr-a1-v6-020",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Por que o presente é para moi, e não para je?",
+  "goal": "Dizer para quem é e com quem você está.",
+  "startLabel": "Abrir os presentes",
+  "newItems": [
+    {
+      "word": "avec moi",
+      "pt": "comigo",
+      "kind": "chunk"
+    },
+    {
+      "word": "avec lui",
+      "pt": "com ele",
+      "kind": "chunk"
+    },
+    {
+      "word": "pour elle",
+      "pt": "para ela",
+      "kind": "chunk"
+    },
+    {
+      "word": "avec eux",
+      "pt": "com eles",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Je sumiu da frase",
+      "subtitle": "Todo mundo já chegou à casa da Camille! Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Le verre d'eau, c'est pour",
+          "mark": "moi",
+          "after": "!",
+          "pt": "O copo de água é para mim!",
+          "tone": "blue",
+          "base": "je"
+        },
+        {
+          "before": "Les fleurs, c'est pour",
+          "mark": "toi",
+          "after": "!",
+          "pt": "As flores são para você!",
+          "tone": "pink",
+          "base": "tu"
+        },
+        {
+          "before": "Croissant est avec",
+          "mark": "lui",
+          "after": ".",
+          "pt": "O Croissant está com ele.",
+          "tone": "yellow",
+          "base": "il"
+        }
+      ],
+      "clue": "As etiquetas mostram quem é. Que palavrinhas vêm antes de moi, toi e lui?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Le café, c'est pour ___.",
+          "pt": "O café é para mim.",
+          "options": [
+            "je",
+            "moi",
+            "mon"
+          ],
+          "answer": "moi",
+          "hint": "Olhe o copo de água da primeira frase.",
+          "base": "je",
+          "right": "Boa! Depois de pour, je vira moi."
+        },
+        {
+          "id": "d2",
+          "sentence": "Je mange avec ___.",
+          "pt": "Eu como com eles.",
+          "options": [
+            "ils",
+            "il",
+            "eux"
+          ],
+          "answer": "eux",
+          "hint": "Depois de avec, il mudou. Ils também tem uma forma especial!",
+          "base": "ils",
+          "right": "Você descobriu eux! Um biquinho, e pronto."
+        },
+        {
+          "id": "d3",
+          "sentence": "Les fleurs, c'est pour ___.",
+          "pt": "As flores são para ela.",
+          "options": [
+            "elle",
+            "lui",
+            "eux"
+          ],
+          "answer": "elle",
+          "hint": "Uma opção é de um homem, outra é de um grupo…",
+          "base": "elle",
+          "right": "Surpresa boa: elle não muda nada!"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Depois de pour e avec",
+      "subtitle": "Quatro pronomes trocam de roupa. Toque em cada linha.",
+      "rows": [
+        {
+          "from": "je",
+          "to": "moi",
+          "example": "avec moi",
+          "pt": "comigo",
+          "tone": "blue"
+        },
+        {
+          "from": "tu",
+          "to": "toi",
+          "example": "avec toi",
+          "pt": "com você",
+          "tone": "pink"
+        },
+        {
+          "from": "il",
+          "to": "lui",
+          "example": "avec lui",
+          "pt": "com ele",
+          "tone": "yellow"
+        },
+        {
+          "from": "ils",
+          "to": "eux",
+          "example": "avec eux",
+          "pt": "com eles",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Elle, nous, vous e elles não mudam: avec elle, pour nous.",
+      "tip": "Também servem para dar destaque: Moi, j'adore le fromage !"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O português diz “com ele” e nem pisca. O francês troca!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “eu estou com ele”.",
+          "options": [
+            "Je suis avec il",
+            "Je suis avec lui"
+          ],
+          "answer": 1,
+          "right": "Escapou! Depois de avec, il vira lui.",
+          "hint": "Lembra do gato? Ele estava avec…"
+        },
+        {
+          "id": "a2",
+          "question": "Batem à porta e perguntam quem é. Você quer dizer “sou eu!”.",
+          "options": [
+            "C'est moi !",
+            "C'est je !"
+          ],
+          "answer": 0,
+          "right": "Isso! Je nunca anda sem um verbo depois dele.",
+          "hint": "Je precisa de um verbo logo depois. Aqui tem algum?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “eu gosto de queijo”, com destaque no eu.",
+          "options": [
+            "Moi aime le fromage",
+            "Moi, j'aime le fromage"
+          ],
+          "answer": 1,
+          "right": "Boa! Moi dá o destaque, mas o je continua lá.",
+          "hint": "Moi é só o enfeite. Quem conjuga o verbo?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Distribua os copos e os presentes da festa!",
+      "words": [
+        "c'est pour",
+        "avec",
+        "lui",
+        "elle",
+        "eux"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "A Camille adora flores. Diga que as flores são para ela.",
+          "models": [
+            "Les fleurs, c'est pour elle.",
+            "Les fleurs sont pour elle."
+          ],
+          "mustHave": [
+            "les fleurs",
+            "pour elle"
+          ],
+          "help": "Les fleurs, c'est…"
+        },
+        {
+          "id": "c2",
+          "task": "Reparta as bebidas: “O café é para mim, e o suco é para ele”.",
+          "models": [
+            "Le café, c'est pour moi, et le jus, c'est pour lui."
+          ],
+          "mustHave": [
+            "pour moi (o café)",
+            "pour lui (o suco)"
+          ],
+          "help": "Le café, c'est…"
+        },
+        {
+          "id": "c3",
+          "task": "Lucas e Camille jantam às oito. Diga que você come com eles.",
+          "models": [
+            "Je mange avec eux.",
+            "Ce soir, je mange avec eux."
+          ],
+          "mustHave": [
+            "je mange",
+            "avec eux"
+          ],
+          "help": "Je mange…"
+        }
+      ],
+      "done": "Cada um com o seu copo, e ninguém ficou sem pronome!"
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "lessonId": "fr-a1-v6-019",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como se comportar na casa de um amigo francês?",
+  "goal": "Chegar para um jantar e receber alguém em casa.",
+  "startLabel": "Tocar a campainha",
+  "newItems": [
+    {
+      "word": "Entre !",
+      "pt": "Entre!",
+      "kind": "expression"
+    },
+    {
+      "word": "les fleurs",
+      "pt": "as flores",
+      "kind": "word"
+    },
+    {
+      "word": "c'est pour toi",
+      "pt": "é para você",
+      "kind": "chunk"
+    },
+    {
+      "word": "Fais comme chez toi !",
+      "pt": "Fique à vontade!",
+      "kind": "expression"
+    },
+    {
+      "word": "Assieds-toi !",
+      "pt": "Sente-se!",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "camille",
+      "text": "Bonsoir, Lucas ! Entre !",
+      "pt": "Boa noite, Lucas! Entre!"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Bonsoir ! Les fleurs, c'est pour toi !",
+      "pt": "Boa noite! As flores são para você!"
+    },
+    {
+      "id": "l3",
+      "who": "camille",
+      "text": "Oh, merci ! Elles sont belles !",
+      "pt": "Ah, obrigada! São lindas!"
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Et mon manteau ?",
+      "pt": "E o meu casaco?"
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Là, sur la chaise. Fais comme chez toi !",
+      "pt": "Ali, na cadeira. Fique à vontade!"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "C'est beau, chez toi !",
+      "pt": "É bonita, a sua casa!"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Assieds-toi ! Un jus d'orange ?",
+      "pt": "Sente-se! Um suco de laranja?"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Oui, s'il te plaît. J'ai soif !",
+      "pt": "Sim, por favor. Estou com sede!"
+    },
+    {
+      "id": "l9",
+      "who": "camille",
+      "text": "Lucas… Il y a un chat dans ton sac !",
+      "pt": "Lucas… Tem um gato na sua bolsa!",
+      "sceneBreak": "Cinco minutos depois"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Croissant ? Oh non !",
+      "pt": "Croissant? Ah, não!"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Entre, Croissant ! Fais comme chez toi !",
+      "pt": "Entre, Croissant! Fique à vontade!"
+    },
+    {
+      "id": "l12",
+      "who": "lucas",
+      "text": "Camille… où est le fromage ?",
+      "pt": "Camille… onde está o queijo?"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Hoje o jantar é na casa da Camille, e o Lucas acabou de chegar. Só escute.",
+      "image": "/images/lessons/musica-tema-12.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "fleurs",
+        "train",
+        "manteau",
+        "chaise",
+        "hôtel",
+        "sac"
+      ],
+      "answers": [
+        "fleurs",
+        "manteau",
+        "chaise",
+        "sac"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/visita-manteau.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "O que o Lucas trouxe para a Camille?",
+          "options": [
+            "Flores",
+            "Um bolo",
+            "Um livro"
+          ],
+          "answer": 0,
+          "right": "Que ouvido! Les fleurs, c'est pour toi.",
+          "hint": "É um presente cheiroso, e a Camille achou lindo."
+        },
+        {
+          "id": "q2",
+          "question": "Onde fica o casaco?",
+          "options": [
+            "No armário",
+            "Na cama",
+            "Na cadeira"
+          ],
+          "answer": 2,
+          "right": "Na mosca! Sur la chaise.",
+          "hint": "A Camille aponta um lugar onde também dá para sentar."
+        },
+        {
+          "id": "q3",
+          "question": "Quem veio escondido na bolsa?",
+          "options": [
+            "O vizinho",
+            "O gato",
+            "O irmão do Lucas"
+          ],
+          "answer": 1,
+          "right": "Croissant não perde um jantar!",
+          "hint": "Ele tem quatro patas e adora queijo…"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "Entre",
+          "pt": "“Entre!” É o que se diz ao abrir a porta."
+        },
+        {
+          "line": "l2",
+          "phrase": "c'est pour toi",
+          "pt": "“É para você”. Perfeito para dar um presente!"
+        },
+        {
+          "line": "l3",
+          "phrase": "Elles sont belles",
+          "pt": "“Elas são lindas”. Fala das flores, por isso o s."
+        },
+        {
+          "line": "l5",
+          "phrase": "Fais comme chez toi",
+          "pt": "“Fique à vontade”. Ao pé da letra: faça como na sua casa."
+        },
+        {
+          "line": "l6",
+          "phrase": "chez toi",
+          "pt": "“Na sua casa”. Chez já traz a palavra casa dentro."
+        },
+        {
+          "line": "l7",
+          "phrase": "Assieds-toi",
+          "pt": "“Sente-se”. O d não se ouve: soa “assiê tuá”."
+        },
+        {
+          "line": "l9",
+          "phrase": "dans ton sac",
+          "pt": "“Dentro da sua bolsa”."
+        }
+      ],
+      "tip": "A Camille disse fais comme chez toi duas vezes. A segunda foi para o gato!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "A porta da Camille se abriu, e você chegou com flores na mão!",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "camille",
+          "cue": "Bonsoir ! Entre !",
+          "cuePt": "Boa noite! Entre!",
+          "task": "Cumprimente e diga que as flores são para ela.",
+          "model": "Bonsoir, Camille ! Les fleurs, c'est pour toi.",
+          "alsoOk": [
+            "Bonsoir ! C'est pour toi !",
+            "Salut ! Les fleurs sont pour toi."
+          ],
+          "mustHave": [
+            "um cumprimento",
+            "pour toi"
+          ],
+          "help": "Bonsoir ! Les fleurs…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "Oh, merci ! Fais comme chez toi !",
+          "cuePt": "Ah, obrigada! Fique à vontade!",
+          "task": "Agradeça e pergunte: “E o meu casaco?”",
+          "model": "Merci ! Et mon manteau ?",
+          "alsoOk": [
+            "Merci, Camille ! Et mon manteau ?",
+            "Merci ! Mon manteau, sur la chaise ?"
+          ],
+          "mustHave": [
+            "merci",
+            "mon manteau"
+          ],
+          "help": "Merci ! Et mon…"
+        },
+        {
+          "id": "t3",
+          "speaker": "camille",
+          "cue": "Sur la chaise ! Assieds-toi. Un jus d'orange ?",
+          "cuePt": "Na cadeira! Sente-se. Um suco de laranja?",
+          "task": "Aceite com educação.",
+          "model": "Oui, s'il te plaît !",
+          "alsoOk": [
+            "Oui, merci !",
+            "Un jus d'orange, s'il te plaît."
+          ],
+          "mustHave": [
+            "oui ou un jus d'orange",
+            "s'il te plaît ou merci"
+          ],
+          "help": "Oui, s'il…"
+        },
+        {
+          "id": "t4",
+          "speaker": "camille",
+          "cue": "Voilà ! Tu as faim ?",
+          "cuePt": "Pronto! Você está com fome?",
+          "task": "Diga que sim, está com fome.",
+          "model": "Oui, j'ai faim !",
+          "alsoOk": [
+            "J'ai faim !",
+            "Oui, j'ai très faim !"
+          ],
+          "mustHave": [
+            "j'ai faim"
+          ],
+          "help": "Oui, j'ai…"
+        },
+        {
+          "id": "t5",
+          "speaker": "camille",
+          "cue": "Super ! Et Croissant, il est où ?",
+          "cuePt": "Ótimo! E o Croissant, onde está?",
+          "task": "Diga que ele está na sua bolsa.",
+          "model": "Il est dans mon sac !",
+          "alsoOk": [
+            "Croissant est dans mon sac.",
+            "Dans mon sac !"
+          ],
+          "mustHave": [
+            "dans mon sac"
+          ],
+          "help": "Il est…"
+        }
+      ],
+      "done": "Visita nota dez! Da próxima vez, confira a bolsa antes de sair."
+    }
+  ]
+}

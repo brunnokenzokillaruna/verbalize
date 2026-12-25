@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**62 prontas, 416 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**67 prontas, 411 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 67, Entre, fais comme chez toi (`fr-a1-v6-019`), Tema 12: Visitar um amigo.
+**Próxima a criar:** lição 73, Na feira (`fr-a1-v5-049`), Tema 13: Feira e supermercado.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 61 | 93 | 14 |
+| A1 | 66 | 88 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -140,11 +140,11 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 67 | ⬜ Falta | DIAL | Entre, fais comme chez toi | `fr-a1-v6-019` |
-| 68 | ⬜ Falta | GRAM | Moi, toi, lui | `fr-a1-v6-020` |
-| 69 | ⬜ Falta | GRAM | Chez moi | `fr-a1-v6-021` |
-| 70 | ⬜ Falta | VERB | Mettre | `fr-a1-v6-022` |
-| 71 | ⬜ Falta | EXPR | Moi aussi, moi non plus | `fr-a1-v6-023` |
+| 67 | ✅ Pronta | DIAL | Entre, fais comme chez toi | `fr-a1-v6-019` |
+| 68 | ✅ Pronta | GRAM | Moi, toi, lui | `fr-a1-v6-020` |
+| 69 | ✅ Pronta | GRAM | Chez moi | `fr-a1-v6-021` |
+| 70 | ✅ Pronta | VERB | Mettre | `fr-a1-v6-022` |
+| 71 | ✅ Pronta | EXPR | Moi aussi, moi non plus | `fr-a1-v6-023` |
 | 72 | 🔁 Automática | REVIEW | Revisão dos temas 11 e 12 | `fr-a1-v6-024` |
 
 ## Tema 13: Feira e supermercado (A1)

@@ -59,6 +59,11 @@ import pasDeViande from './content/fr-a1-v6-015.json';
 import cozinha from './content/fr-a1-v6-016.json';
 import nousMangeons from './content/fr-a1-v6-017.json';
 import prepararOJantar from './content/fr-a1-v6-018.json';
+import entreFaisCommeChezToi from './content/fr-a1-v6-019.json';
+import moiToiLui from './content/fr-a1-v6-020.json';
+import chezMoi from './content/fr-a1-v6-021.json';
+import mettre from './content/fr-a1-v6-022.json';
+import moiAussiMoiNonPlus from './content/fr-a1-v6-023.json';
 import escola from './content/fr-b1-v5-299.json';
 import { parseLessonScript } from './check';
 import { hasLessonScript } from './ids';
@@ -128,6 +133,11 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     cozinha,
     nousMangeons,
     prepararOJantar,
+    entreFaisCommeChezToi,
+    moiToiLui,
+    chezMoi,
+    mettre,
+    moiAussiMoiNonPlus,
     escola,
   ].map((s) => [s.lessonId, s]),
 );

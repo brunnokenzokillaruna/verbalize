@@ -1,0 +1,222 @@
+{
+  "lessonId": "fr-a1-v6-023",
+  "language": "fr",
+  "tag": "EXPR",
+  "question": "Eu também, eu também não: como dizer isso?",
+  "goal": "Concordar e discordar em duas palavrinhas.",
+  "startLabel": "Entrar na conversa",
+  "newItems": [
+    {
+      "word": "Moi aussi !",
+      "pt": "Eu também!",
+      "kind": "expression"
+    },
+    {
+      "word": "Moi non plus !",
+      "pt": "Eu também não!",
+      "kind": "expression"
+    },
+    {
+      "word": "Moi, si !",
+      "pt": "Eu, sim!",
+      "kind": "expression"
+    },
+    {
+      "word": "Moi, non !",
+      "pt": "Eu, não!",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "hunch",
+      "label": "Palpite",
+      "cta": "Descobrir o segredo",
+      "title": "“Moi non plus !”",
+      "expression": "Moi non plus !",
+      "literal": "Ao pé da letra: “eu não mais”. A Camille acabou de dizer je n'aime pas le froid.",
+      "image": "/images/lessons/visita-pull-rosto.webp",
+      "item": {
+        "id": "p1",
+        "question": "O que o Lucas quer dizer?",
+        "options": [
+          "Que ele adora o frio.",
+          "Que ele também não gosta de frio.",
+          "Que ele não está mais com frio."
+        ],
+        "answer": 1,
+        "right": "Bom palpite! Ele concorda com uma frase que tem “não”.",
+        "hint": "Olhe o suéter do Lucas. Ele parece amigo do frio?"
+      }
+    },
+    {
+      "type": "origin",
+      "label": "Segredo",
+      "cta": "Escolher a resposta",
+      "title": "Duas para concordar, duas para discordar",
+      "subtitle": "Cada carta guarda um segredo. Toque para virar e ouvir!",
+      "cards": [
+        {
+          "phrase": "Moi aussi !",
+          "literal": "eu também",
+          "meaning": "eu também",
+          "story": "Responde a uma frase com sim: J'aime le café. Moi aussi !"
+        },
+        {
+          "phrase": "Moi non plus !",
+          "literal": "eu não mais",
+          "meaning": "eu também não",
+          "story": "Responde a uma frase com não. É aqui que o brasileiro tropeça!"
+        },
+        {
+          "phrase": "Moi, si !",
+          "literal": "eu, sim",
+          "meaning": "eu, sim",
+          "story": "Si é um sim teimoso: só aparece para discordar de um não."
+        },
+        {
+          "phrase": "Moi, non !",
+          "literal": "eu, não",
+          "meaning": "eu, não",
+          "story": "O outro gosta, e você não. Sem briga, cada um com o seu prato!"
+        }
+      ]
+    },
+    {
+      "type": "register",
+      "label": "Combina?",
+      "cta": "Responder mensagens",
+      "title": "A resposta combina?",
+      "subtitle": "Leia a frase da pessoa e a resposta. As duas andam juntas?",
+      "items": [
+        {
+          "id": "r1",
+          "to": "À Camille, que disse “J'adore le fromage”",
+          "says": "Moi aussi !",
+          "pt": "Eu também!",
+          "fits": true,
+          "explain": "A frase dela não tem “não”. Moi aussi entra direitinho."
+        },
+        {
+          "id": "r2",
+          "to": "Ao Lucas, que disse “Je n'aime pas le froid”",
+          "says": "Moi aussi !",
+          "pt": "Eu também!",
+          "fits": false,
+          "explain": "A frase dele tem ne… pas. Para concordar, é moi non plus."
+        },
+        {
+          "id": "r3",
+          "to": "À Camille, que disse “Je ne bois pas de café”",
+          "says": "Moi, si !",
+          "pt": "Eu, sim!",
+          "fits": true,
+          "explain": "Ela não bebe, você bebe. Si é perfeito para discordar de um não."
+        },
+        {
+          "id": "r4",
+          "to": "Ao Lucas, que disse “J'aime le thé”",
+          "says": "Moi non plus !",
+          "pt": "Eu também não!",
+          "fits": false,
+          "explain": "Ele gosta! Concorde com moi aussi ou discorde com moi, non."
+        }
+      ],
+      "scale": {
+        "from": "Seco",
+        "to": "Educado",
+        "marks": [
+          {
+            "phrase": "Non !",
+            "at": 10
+          },
+          {
+            "phrase": "Moi, non !",
+            "at": 55
+          },
+          {
+            "phrase": "Moi, non, mais merci !",
+            "at": 94
+          }
+        ]
+      }
+    },
+    {
+      "type": "chat",
+      "label": "Responder",
+      "cta": "Concluir a lição",
+      "title": "A noite na casa da Camille",
+      "contact": "Camille",
+      "about": "sua amiga, depois do jantar",
+      "turns": [
+        {
+          "id": "m1",
+          "incoming": "J'adore les fleurs de Lucas !",
+          "incomingPt": "Eu adoro as flores do Lucas!",
+          "options": [
+            "Moi non plus !",
+            "Moi aussi !",
+            "Moi, si !"
+          ],
+          "answer": 1,
+          "hint": "A frase dela tem algum “não”?"
+        },
+        {
+          "id": "m2",
+          "incoming": "Mais je n'aime pas le froid.",
+          "incomingPt": "Mas eu não gosto do frio.",
+          "options": [
+            "Moi aussi !",
+            "Moi aussi, j'aime le froid !",
+            "Moi non plus !"
+          ],
+          "answer": 2,
+          "hint": "Agora tem ne… pas. Só uma resposta aceita uma frase com “não”."
+        },
+        {
+          "id": "m3",
+          "incoming": "Et je n'aime pas le thé.",
+          "incomingPt": "E eu não gosto de chá.",
+          "options": [
+            "Moi, si ! J'adore le thé !",
+            "Moi aussi ! J'adore le thé !",
+            "Moi non plus ! J'adore le thé !"
+          ],
+          "answer": 0,
+          "hint": "Você adora chá, e ela não. Qual começo discorda de um “não”?"
+        }
+      ],
+      "last": {
+        "incoming": "Le soir, je ne bois pas de café.",
+        "incomingPt": "À noite, eu não bebo café.",
+        "prompt": {
+          "id": "m4",
+          "task": "Concorde com a Camille: você também não.",
+          "models": [
+            "Moi non plus !",
+            "Moi non plus, je ne bois pas de café le soir."
+          ],
+          "mustHave": [
+            "moi non plus"
+          ],
+          "help": "Moi…"
+        }
+      },
+      "done": "Agora você entra em qualquer conversa, e até discorda com charme!"
+    }
+  ]
+}
