@@ -1,0 +1,324 @@
+{
+  "lessonId": "fr-a1-v5-053",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "O que cada um quer do mercado?",
+  "goal": "Dizer o que você quer e perguntar o que os outros querem.",
+  "startLabel": "Entrar no mercado",
+  "newItems": [
+    {
+      "word": "vouloir",
+      "pt": "querer",
+      "kind": "word"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "vouloir",
+      "pt": "querer"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Todo mundo quer alguma coisa",
+      "subtitle": "Dia de compras, e cada um com o seu desejo. Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/compras-fraises.webp",
+          "sentence": "Lucas veut des fraises.",
+          "pt": "O Lucas quer morangos."
+        },
+        {
+          "image": "/images/lessons/compras-cafe.webp",
+          "sentence": "Camille veut de l'eau et du café.",
+          "pt": "A Camille quer água e café."
+        },
+        {
+          "image": "/images/lessons/compras-chat.webp",
+          "sentence": "Croissant veut du fromage !",
+          "pt": "O Croissant quer queijo!"
+        },
+        {
+          "image": "/images/lessons/compras-volta.webp",
+          "sentence": "Ils veulent une bonne salade.",
+          "pt": "Eles querem uma boa salada."
+        }
+      ],
+      "tip": "Je voudrais é o mesmo verbo, com mais doçura. Na loja, prefira ele!"
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte vouloir, querer",
+      "subtitle": "O começo muda três vezes. Siga as cores!",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "veu",
+          "ending": "x",
+          "options": [
+            "x",
+            "s",
+            "t"
+          ],
+          "audio": "je veux",
+          "hint": "Esqueça o s de sempre! Aqui aparece uma letra mais rara."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "veu",
+          "ending": "x",
+          "options": [
+            "t",
+            "x",
+            "s"
+          ],
+          "audio": "tu veux",
+          "hint": "Je e tu são gêmeos de novo."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "veu",
+          "ending": "t",
+          "options": [
+            "x",
+            "e",
+            "t"
+          ],
+          "audio": "elle veut",
+          "hint": "Volte à cena do gato: Croissant veut. Que letra fecha?"
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "voul",
+          "ending": "ons",
+          "options": [
+            "ez",
+            "ons",
+            "ent"
+          ],
+          "audio": "nous voulons",
+          "hint": "O final preferido de nous: nous mettons."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "voul",
+          "ending": "ez",
+          "options": [
+            "ez",
+            "ons",
+            "x"
+          ],
+          "audio": "vous voulez",
+          "hint": "Pense em vous mettez."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "veul",
+          "ending": "ent",
+          "options": [
+            "ons",
+            "ez",
+            "ent"
+          ],
+          "audio": "ils veulent",
+          "hint": "Lembre da cena das sacolas: são dois!"
+        }
+      ],
+      "tip": "Je veux, tu veux e il veut soam iguais: “vê”, com biquinho de “ô”."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "vouloir",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": [
+            "veux",
+            "veut",
+            "voulez"
+          ],
+          "answer": "veux"
+        },
+        {
+          "id": "s2",
+          "subject": "nous",
+          "options": [
+            "veulent",
+            "voulons",
+            "voulez"
+          ],
+          "answer": "voulons"
+        },
+        {
+          "id": "s3",
+          "subject": "Croissant",
+          "options": [
+            "veux",
+            "veulent",
+            "veut"
+          ],
+          "answer": "veut"
+        },
+        {
+          "id": "s4",
+          "subject": "vous",
+          "options": [
+            "voulez",
+            "veux",
+            "voulons"
+          ],
+          "answer": "voulez"
+        },
+        {
+          "id": "s5",
+          "subject": "tu",
+          "options": [
+            "veut",
+            "veux",
+            "voulez"
+          ],
+          "answer": "veux"
+        },
+        {
+          "id": "s6",
+          "subject": "Lucas et Camille",
+          "options": [
+            "veut",
+            "voulons",
+            "veulent"
+          ],
+          "answer": "veulent"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "voulons",
+            "veut",
+            "veux"
+          ],
+          "answer": "veut"
+        },
+        {
+          "id": "s8",
+          "subject": "mes parents",
+          "options": [
+            "veulent",
+            "veut",
+            "voulez"
+          ],
+          "answer": "veulent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Um sábado de compras",
+      "subtitle": "Da feira até em casa, complete com a forma certa!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Tu ___ des fraises, Lucas ?",
+          "pt": "Você quer morangos, Lucas?",
+          "options": [
+            "veut",
+            "veux",
+            "voulez"
+          ],
+          "answer": "veux",
+          "hint": "A pergunta é para tu, o gêmeo de je.",
+          "time": "10 h 00",
+          "image": "/images/lessons/compras-fraises.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Croissant ___ du fromage.",
+          "pt": "O Croissant quer queijo.",
+          "options": [
+            "veut",
+            "veux",
+            "veulent"
+          ],
+          "answer": "veut",
+          "hint": "É um gato só. Lembra da letra que fecha?",
+          "time": "10 h 30",
+          "image": "/images/lessons/compras-chat.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Camille ___ un café.",
+          "pt": "A Camille quer um café.",
+          "options": [
+            "veulent",
+            "veux",
+            "veut"
+          ],
+          "answer": "veut",
+          "hint": "Camille é elle. O final é o mesmo do gato!",
+          "time": "11 h 00",
+          "image": "/images/lessons/compras-cafe.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Nous ___ une salade !",
+          "pt": "Nós queremos uma salada!",
+          "options": [
+            "voulez",
+            "voulons",
+            "veulent"
+          ],
+          "answer": "voulons",
+          "hint": "Com nous, o começo do verbo muda de cor.",
+          "time": "12 h 00",
+          "image": "/images/lessons/compras-volta.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você, o que quer da feira? Responda com a frase inteira.",
+        "models": [
+          "Je veux des pommes.",
+          "Je veux des fraises et des bananes."
+        ],
+        "mustHave": [
+          "je veux",
+          "uma fruta ou um legume"
+        ],
+        "help": "Je veux…"
+      },
+      "done": "Querer é poder, e em francês você já quer com todo mundo!"
+    }
+  ]
+}

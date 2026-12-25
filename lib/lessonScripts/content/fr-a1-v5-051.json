@@ -1,0 +1,258 @@
+{
+  "lessonId": "fr-a1-v5-051",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Por que um quilo é sempre de, e nunca des?",
+  "goal": "Perguntar quanto e pedir por quilo, garrafa ou pacote.",
+  "startLabel": "Abrir a lista de compras",
+  "newItems": [
+    {
+      "word": "combien",
+      "pt": "quanto, quantos",
+      "kind": "word"
+    },
+    {
+      "word": "le kilo",
+      "pt": "o quilo",
+      "kind": "word"
+    },
+    {
+      "word": "la bouteille",
+      "pt": "a garrafa",
+      "kind": "word"
+    },
+    {
+      "word": "le paquet",
+      "pt": "o pacote",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Na hora de medir",
+      "subtitle": "Lucas foi à feira, e a Camille ao mercado. Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Lucas achète un kilo",
+          "mark": "de",
+          "after": "pommes.",
+          "pt": "O Lucas compra um quilo de maçãs.",
+          "tone": "blue",
+          "base": "des pommes"
+        },
+        {
+          "before": "Camille achète un paquet",
+          "mark": "de",
+          "after": "café.",
+          "pt": "A Camille compra um pacote de café.",
+          "tone": "pink",
+          "base": "du café"
+        },
+        {
+          "before": "Et une bouteille",
+          "mark": "d'",
+          "after": "eau.",
+          "pt": "E uma garrafa de água.",
+          "tone": "yellow",
+          "base": "de l'eau"
+        }
+      ],
+      "clue": "As etiquetas mostram a compra sem medida. O que mudou na palavrinha?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Un kilo ___ tomates, s'il vous plaît.",
+          "pt": "Um quilo de tomates, por favor.",
+          "options": [
+            "des",
+            "de",
+            "les"
+          ],
+          "answer": "de",
+          "hint": "Volte ao quilo de maçãs. O que vinha depois de kilo?",
+          "base": "des tomates",
+          "right": "Boa! Com medida, des encolhe para de."
+        },
+        {
+          "id": "d2",
+          "sentence": "Je voudrais une bouteille ___ huile.",
+          "pt": "Eu gostaria de uma garrafa de óleo.",
+          "options": [
+            "de l'",
+            "de",
+            "d'"
+          ],
+          "answer": "d'",
+          "hint": "Huile começa com som de vogal, como eau.",
+          "base": "de l'huile",
+          "right": "Na mosca! Antes de som de vogal, de vira d'."
+        },
+        {
+          "id": "d3",
+          "sentence": "Combien ___ pommes ?",
+          "pt": "Quantas maçãs?",
+          "options": [
+            "de",
+            "des",
+            "les"
+          ],
+          "answer": "de",
+          "hint": "Combien também fala de quantidade!",
+          "base": "des pommes",
+          "right": "Você pegou o espírito! Combien segue a mesma regra."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Medida pede de",
+      "subtitle": "Quilo, garrafa ou pacote, tanto faz. Toque em cada linha.",
+      "rows": [
+        {
+          "from": "des",
+          "to": "de",
+          "example": "un kilo de pommes",
+          "pt": "quilo de maçãs",
+          "tone": "blue"
+        },
+        {
+          "from": "du",
+          "to": "de",
+          "example": "un paquet de café",
+          "pt": "pacote de café",
+          "tone": "pink"
+        },
+        {
+          "from": "de l'",
+          "to": "d'",
+          "example": "une bouteille d'eau",
+          "pt": "garrafa de água",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Combien funciona igual: combien de pommes, combien d'œufs.",
+      "tip": "Já viu isso em pas de pain! Falou de quantidade, até zero, é de."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O português pergunta “quantas maçãs?” sem de. O francês não deixa!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “quantas maçãs?”.",
+          "options": [
+            "Combien pommes ?",
+            "Combien de pommes ?"
+          ],
+          "answer": 1,
+          "right": "Escapou! Combien e o nome precisam do de no meio.",
+          "hint": "O português diz “quantas maçãs”, direto. Falta uma palavrinha aqui!"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “um quilo de cenouras”.",
+          "options": [
+            "un kilo de carottes",
+            "un kilo des carottes"
+          ],
+          "answer": 0,
+          "right": "Certinho! Mesmo com várias cenouras, é de.",
+          "hint": "São muitas cenouras, mas quem manda é a medida."
+        },
+        {
+          "id": "a3",
+          "question": "Você aponta os morangos e quer saber o preço.",
+          "options": [
+            "C'est combien de ?",
+            "C'est combien ?"
+          ],
+          "answer": 1,
+          "right": "Boa! Sem um nome depois, combien fica sozinho.",
+          "hint": "O de só aparece quando vem um nome depois."
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "A lista está na sua mão. Vamos às compras!",
+      "words": [
+        "un kilo de",
+        "une bouteille d'",
+        "un paquet de",
+        "combien de"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Peça um quilo de cenouras, por favor.",
+          "models": [
+            "Un kilo de carottes, s'il vous plaît.",
+            "Je voudrais un kilo de carottes, s'il vous plaît."
+          ],
+          "mustHave": [
+            "un kilo de carottes",
+            "s'il vous plaît"
+          ],
+          "help": "Je voudrais…"
+        },
+        {
+          "id": "c2",
+          "task": "Diga que você compra uma garrafa de água e um pacote de café.",
+          "models": [
+            "J'achète une bouteille d'eau et un paquet de café."
+          ],
+          "mustHave": [
+            "une bouteille d'eau",
+            "un paquet de café"
+          ],
+          "help": "J'achète…"
+        },
+        {
+          "id": "c3",
+          "task": "A Camille vai fazer uma omelete. Pergunte: “Quantos ovos?”",
+          "models": [
+            "Combien d'œufs ?",
+            "Camille, combien d'œufs ?"
+          ],
+          "mustHave": [
+            "combien d'œufs"
+          ],
+          "help": "Combien…"
+        }
+      ],
+      "done": "Tudo pesado e medido! Nem a balança do feirante é tão precisa."
+    }
+  ]
+}

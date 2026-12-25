@@ -1,0 +1,393 @@
+{
+  "lessonId": "fr-a1-v5-050",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "O que tem na banca da feira?",
+  "goal": "Pedir 10 frutas e legumes na feira.",
+  "startLabel": "Chegar perto da banca",
+  "newItems": [
+    {
+      "word": "la pomme",
+      "pt": "a maçã",
+      "kind": "word",
+      "image": "/images/lessons/feira-pomme.webp"
+    },
+    {
+      "word": "la banane",
+      "pt": "a banana",
+      "kind": "word",
+      "image": "/images/lessons/feira-banane.webp"
+    },
+    {
+      "word": "l'orange",
+      "pt": "a laranja",
+      "kind": "word",
+      "image": "/images/lessons/feira-orange.webp"
+    },
+    {
+      "word": "la fraise",
+      "pt": "o morango",
+      "kind": "word",
+      "image": "/images/lessons/feira-fraise.webp"
+    },
+    {
+      "word": "le citron",
+      "pt": "o limão",
+      "kind": "word",
+      "image": "/images/lessons/feira-citron.webp"
+    },
+    {
+      "word": "la tomate",
+      "pt": "o tomate",
+      "kind": "word",
+      "image": "/images/lessons/feira-tomate.webp"
+    },
+    {
+      "word": "la carotte",
+      "pt": "a cenoura",
+      "kind": "word",
+      "image": "/images/lessons/feira-carotte.webp"
+    },
+    {
+      "word": "la salade",
+      "pt": "a alface, a salada",
+      "kind": "word",
+      "image": "/images/lessons/feira-salade.webp"
+    },
+    {
+      "word": "la pomme de terre",
+      "pt": "a batata",
+      "kind": "word",
+      "image": "/images/lessons/feira-pomme-de-terre.webp"
+    },
+    {
+      "word": "l'oignon",
+      "pt": "a cebola",
+      "kind": "word",
+      "image": "/images/lessons/feira-oignon.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/feira-banca.webp",
+    "alt": "Banca de feira com dez caixotes de frutas e legumes, sob um toldo listrado.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "la pomme",
+        "pt": "a maçã",
+        "sentence": "Lucas mange une pomme.",
+        "sentencePt": "O Lucas come uma maçã.",
+        "note": "O e do fim se cala: soa “póm”.",
+        "image": "/images/lessons/feira-pomme.webp",
+        "x": 17.9,
+        "y": 64.5,
+        "width": 18.5,
+        "height": 21.0,
+        "inBackground": true
+      },
+      {
+        "word": "la banane",
+        "pt": "a banana",
+        "sentence": "Je mange une banane le matin.",
+        "sentencePt": "Eu como uma banana de manhã.",
+        "note": "Quase igual ao português! Só o a do fim vira e mudo.",
+        "image": "/images/lessons/feira-banane.webp",
+        "x": 33.8,
+        "y": 64.5,
+        "width": 16.5,
+        "height": 21.0,
+        "inBackground": true
+      },
+      {
+        "word": "l'orange",
+        "pt": "a laranja",
+        "sentence": "L'orange est sur la table.",
+        "sentencePt": "A laranja está na mesa.",
+        "note": "Também é o nome da cor. Lembra do jus d'orange?",
+        "image": "/images/lessons/feira-orange.webp",
+        "x": 50.4,
+        "y": 64.7,
+        "width": 15.5,
+        "height": 21.2,
+        "inBackground": true
+      },
+      {
+        "word": "la fraise",
+        "pt": "o morango",
+        "sentence": "J'adore les fraises !",
+        "sentencePt": "Eu adoro morangos!",
+        "note": "Em francês é feminina. O ai soa “é”, e o s soa z.",
+        "image": "/images/lessons/feira-fraise.webp",
+        "x": 66.9,
+        "y": 64.5,
+        "width": 16.2,
+        "height": 21.0,
+        "inBackground": true
+      },
+      {
+        "word": "le citron",
+        "pt": "o limão",
+        "sentence": "Camille préfère le thé avec du citron.",
+        "sentencePt": "A Camille prefere o chá com limão.",
+        "note": "É o amarelo! E o on sai pelo nariz.",
+        "image": "/images/lessons/feira-citron.webp",
+        "x": 82.8,
+        "y": 64.5,
+        "width": 18.2,
+        "height": 21.0,
+        "inBackground": true
+      },
+      {
+        "word": "la tomate",
+        "pt": "o tomate",
+        "sentence": "J'achète des tomates au marché.",
+        "sentencePt": "Eu compro tomates na feira.",
+        "note": "Cuidado: em francês é la tomate, no feminino!",
+        "image": "/images/lessons/feira-tomate.webp",
+        "x": 12.6,
+        "y": 91.1,
+        "width": 20.5,
+        "height": 25.7,
+        "inBackground": true
+      },
+      {
+        "word": "la carotte",
+        "pt": "a cenoura",
+        "sentence": "La carotte est orange.",
+        "sentencePt": "A cenoura é laranja.",
+        "note": "Com dois t. Não confunda com “garota”!",
+        "image": "/images/lessons/feira-carotte.webp",
+        "x": 32.1,
+        "y": 91.1,
+        "width": 20.2,
+        "height": 29.0,
+        "inBackground": true
+      },
+      {
+        "word": "la salade",
+        "pt": "a alface, a salada",
+        "sentence": "Il y a une salade dans le frigo.",
+        "sentencePt": "Tem uma alface na geladeira.",
+        "note": "Vale para a folha e para o prato pronto!",
+        "image": "/images/lessons/feira-salade.webp",
+        "x": 50.5,
+        "y": 91.3,
+        "width": 18.0,
+        "height": 26.3,
+        "inBackground": true
+      },
+      {
+        "word": "la pomme de terre",
+        "pt": "a batata",
+        "sentence": "Lucas prépare une omelette aux pommes de terre.",
+        "sentencePt": "O Lucas prepara uma omelete de batatas.",
+        "note": "Ao pé da letra: maçã da terra! No plural, pommes de terre.",
+        "image": "/images/lessons/feira-pomme-de-terre.webp",
+        "x": 69.5,
+        "y": 91.3,
+        "width": 18.0,
+        "height": 25.9,
+        "inBackground": true
+      },
+      {
+        "word": "l'oignon",
+        "pt": "a cebola",
+        "sentence": "Je n'aime pas les oignons.",
+        "sentencePt": "Eu não gosto de cebola.",
+        "note": "O i não se ouve: soa “onhon”. E é masculino!",
+        "image": "/images/lessons/feira-oignon.webp",
+        "x": 87.8,
+        "y": 91.1,
+        "width": 20.5,
+        "height": 25.7,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "atrás, da esquerda para a direita: maçãs, bananas, laranjas, morangos e limões amarelos",
+      "na frente: tomates, cenouras, uma alface, batatas e cebolas"
+    ],
+    "notInScene": [
+      "le fromage",
+      "le pain",
+      "le miel"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "A banca está cheia!"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a imagem e a palavra",
+      "words": [
+        "la pomme",
+        "la fraise",
+        "le citron",
+        "la carotte",
+        "la pomme de terre",
+        "l'oignon"
+      ],
+      "articles": {
+        "title": "Agora sem a imagem: le, la ou l'?",
+        "options": [
+          "le",
+          "la",
+          "l'"
+        ],
+        "items": [
+          {
+            "id": "a1",
+            "noun": "tomate",
+            "answer": "la"
+          },
+          {
+            "id": "a2",
+            "noun": "citron",
+            "answer": "le"
+          },
+          {
+            "id": "a3",
+            "noun": "orange",
+            "answer": "l'"
+          },
+          {
+            "id": "a4",
+            "noun": "fraise",
+            "answer": "la"
+          },
+          {
+            "id": "a5",
+            "noun": "oignon",
+            "answer": "l'"
+          }
+        ]
+      }
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque na banca",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Je voudrais une salade, s'il vous plaît.",
+          "pt": "Eu gostaria de uma alface, por favor.",
+          "question": "O que Camille está pedindo?",
+          "answer": "la salade"
+        },
+        {
+          "id": "e2",
+          "audio": "Les bananes, c'est combien ?",
+          "pt": "As bananas, quanto custam?",
+          "question": "De que fruta ela quer saber o preço?",
+          "answer": "la banane"
+        },
+        {
+          "id": "e3",
+          "audio": "J'achète des pommes de terre pour Lucas.",
+          "pt": "Eu compro batatas para o Lucas.",
+          "question": "O que ela compra para o Lucas?",
+          "answer": "la pomme de terre"
+        },
+        {
+          "id": "e4",
+          "audio": "Il n'y a pas de citrons ? Oh non !",
+          "pt": "Não tem limão? Ah, não!",
+          "question": "O que está faltando?",
+          "answer": "le citron"
+        },
+        {
+          "id": "e5",
+          "audio": "Lucas mange toujours une pomme à dix heures.",
+          "pt": "O Lucas sempre come uma maçã às dez.",
+          "question": "O que o Lucas come às dez?",
+          "answer": "la pomme"
+        },
+        {
+          "id": "e6",
+          "audio": "Croissant ! Non ! Le chat n'aime pas les oignons !",
+          "pt": "Croissant! Não! O gato não gosta de cebola!",
+          "question": "Do que o gato não gosta?",
+          "answer": "l'oignon"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Faça a sua feira",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "La ___ est orange.",
+          "pt": "A cenoura é laranja.",
+          "options": [
+            "fraise",
+            "carotte",
+            "salade"
+          ],
+          "answer": "carotte",
+          "hint": "Olhe as cores da banca: qual destas é laranja?"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "J'achète ___ tomates.",
+          "pt": "Eu compro tomates.",
+          "options": [
+            "du",
+            "de la",
+            "des"
+          ],
+          "answer": "des",
+          "hint": "São vários tomates. Qual palavrinha é a do plural?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Je voudrais",
+            "une salade",
+            "et",
+            "des carottes."
+          ],
+          "pt": "Eu gostaria de uma alface e cenouras.",
+          "answer": "Je voudrais une salade et des carottes.",
+          "hint": "Comece pelo pedido educado e siga a ordem do português."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Peça uma fruta e um legume desta banca, por favor.",
+          "model": [
+            "Je voudrais une pomme et des tomates, s'il vous plaît."
+          ],
+          "mustHave": [
+            "uma fruta",
+            "um legume",
+            "s'il vous plaît"
+          ],
+          "help": "Je voudrais…"
+        }
+      ],
+      "done": "Dez nomes na sacola! A feira de sábado já é sua."
+    }
+  ]
+}

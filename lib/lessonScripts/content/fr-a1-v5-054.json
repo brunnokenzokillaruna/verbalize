@@ -1,0 +1,182 @@
+{
+  "lessonId": "fr-a1-v5-054",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "Você dá conta da lista da Camille?",
+  "goal": "Comprar tudo da lista, perguntar o preço e pagar.",
+  "startLabel": "Ir para a feira",
+  "newItems": [
+    {
+      "word": "la liste",
+      "pt": "a lista",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "serveur",
+      "name": "Serveur",
+      "image": "/images/lessons/rosto-serveur.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "Hoje a feira é sua!",
+      "subtitle": "A Camille mandou a lista: tomates, uma alface e cenouras. O garçom do café já está na banca!",
+      "image": "/images/lessons/compras-fraises.webp",
+      "board": [],
+      "objectives": [
+        {
+          "id": "lista",
+          "label": "Comprar tudo da lista"
+        },
+        {
+          "id": "preco",
+          "label": "Perguntar um preço"
+        },
+        {
+          "id": "pagar",
+          "label": "Fechar a compra"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "un kilo de tomates",
+          "pt": "um quilo de tomates"
+        },
+        {
+          "word": "une salade",
+          "pt": "uma alface"
+        },
+        {
+          "word": "quatre carottes",
+          "pt": "quatro cenouras"
+        },
+        {
+          "word": "c'est combien ?",
+          "pt": "quanto custa?"
+        },
+        {
+          "word": "c'est tout",
+          "pt": "é só isso"
+        },
+        {
+          "word": "ça fait combien ?",
+          "pt": "quanto fica?"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "Na banca, com o garçom",
+      "speaker": "serveur",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "lista",
+          "cue": "Bonjour ! Vous désirez ?",
+          "cuePt": "Bom dia! O que deseja?",
+          "prompt": {
+            "task": "Cumprimente e peça um quilo de tomates.",
+            "models": [
+              "Bonjour ! Je voudrais un kilo de tomates, s'il vous plaît.",
+              "Bonjour ! Un kilo de tomates, s'il vous plaît."
+            ],
+            "mustHave": [
+              "um cumprimento",
+              "un kilo de tomates"
+            ],
+            "help": "Bonjour ! Je voudrais…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "lista",
+          "cue": "Voilà ! Et avec ça ?",
+          "cuePt": "Aqui está! E mais alguma coisa?",
+          "prompt": {
+            "task": "Peça uma alface e quatro cenouras.",
+            "models": [
+              "Une salade et quatre carottes, s'il vous plaît.",
+              "Je voudrais une salade et quatre carottes."
+            ],
+            "mustHave": [
+              "une salade",
+              "quatre carottes"
+            ],
+            "help": "Une salade et…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "preco",
+          "cue": "Très bien ! Vous voulez des fraises ?",
+          "cuePt": "Muito bem! Quer morangos?",
+          "prompt": {
+            "task": "Que tentação! Pergunte o preço primeiro.",
+            "models": [
+              "Les fraises, c'est combien ?",
+              "C'est combien ?"
+            ],
+            "mustHave": [
+              "c'est combien"
+            ],
+            "help": "C'est…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "preco",
+          "cue": "Six dollars le kilo !",
+          "cuePt": "Seis dólares o quilo!",
+          "prompt": {
+            "task": "Você decide: peça um quilo ou recuse com educação.",
+            "models": [
+              "D'accord, un kilo, s'il vous plaît.",
+              "Non, merci !"
+            ],
+            "mustHave": [
+              "aceitar (un kilo ou oui) ou recusar (non)",
+              "s'il vous plaît, je voudrais ou merci"
+            ],
+            "help": "Un kilo… ou Non…"
+          }
+        },
+        {
+          "id": "t5",
+          "objective": "pagar",
+          "cue": "D'accord ! C'est tout ?",
+          "cuePt": "Combinado! É só isso?",
+          "prompt": {
+            "task": "Diga que é só isso e pergunte quanto fica.",
+            "models": [
+              "Oui, c'est tout. Ça fait combien ?",
+              "C'est tout, merci. Ça fait combien ?"
+            ],
+            "mustHave": [
+              "c'est tout ou oui",
+              "ça fait combien"
+            ],
+            "help": "Oui, c'est tout. Ça…"
+          }
+        }
+      ],
+      "done": "Lista completa! E os morangos? Isso fica entre você e o garçom."
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "Você fez a feira inteira em francês, do primeiro bonjour até a conta!",
+      "tip": "Na França, o vendedor escolhe as frutas. Espere ele perguntar!"
+    }
+  ]
+}

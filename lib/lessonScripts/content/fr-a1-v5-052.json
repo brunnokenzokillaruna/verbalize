@@ -1,0 +1,383 @@
+{
+  "lessonId": "fr-a1-v5-052",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Como ler um preço de 100 a 1000 dólares?",
+  "goal": "Ler etiquetas e dizer preços de 100 a 1000.",
+  "startLabel": "Olhar as etiquetas",
+  "newItems": [
+    {
+      "word": "cent",
+      "pt": "cem",
+      "kind": "word",
+      "image": "/images/lessons/preco-100.webp"
+    },
+    {
+      "word": "cent un",
+      "pt": "cento e um",
+      "kind": "word",
+      "image": "/images/lessons/preco-101.webp"
+    },
+    {
+      "word": "cent vingt",
+      "pt": "cento e vinte",
+      "kind": "word",
+      "image": "/images/lessons/preco-120.webp"
+    },
+    {
+      "word": "deux cents",
+      "pt": "duzentos",
+      "kind": "word",
+      "image": "/images/lessons/preco-200.webp"
+    },
+    {
+      "word": "deux cent cinquante",
+      "pt": "duzentos e cinquenta",
+      "kind": "word",
+      "image": "/images/lessons/preco-250.webp"
+    },
+    {
+      "word": "trois cents",
+      "pt": "trezentos",
+      "kind": "word",
+      "image": "/images/lessons/preco-300.webp"
+    },
+    {
+      "word": "cinq cents",
+      "pt": "quinhentos",
+      "kind": "word",
+      "image": "/images/lessons/preco-500.webp"
+    },
+    {
+      "word": "six cents",
+      "pt": "seiscentos",
+      "kind": "word",
+      "image": "/images/lessons/preco-600.webp"
+    },
+    {
+      "word": "sept cent cinquante",
+      "pt": "setecentos e cinquenta",
+      "kind": "word",
+      "image": "/images/lessons/preco-750.webp"
+    },
+    {
+      "word": "huit cents",
+      "pt": "oitocentos",
+      "kind": "word",
+      "image": "/images/lessons/preco-800.webp"
+    },
+    {
+      "word": "neuf cents",
+      "pt": "novecentos",
+      "kind": "word",
+      "image": "/images/lessons/preco-900.webp"
+    },
+    {
+      "word": "mille",
+      "pt": "mil",
+      "kind": "word",
+      "image": "/images/lessons/preco-1000.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/mural-bilhetes.webp",
+    "alt": "Mural de cortiça de uma loja, com 12 etiquetas de preço entre 100 e 1000 dólares.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "cent",
+        "pt": "cem",
+        "sentence": "Le sac est à cent dollars.",
+        "sentencePt": "A bolsa custa cem dólares.",
+        "note": "Este você já conhece! E 100 nunca leva un na frente.",
+        "image": "/images/lessons/preco-100.webp",
+        "x": 18.5,
+        "y": 33,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "cent un",
+        "pt": "cento e um",
+        "sentence": "Le billet est à cent un dollars.",
+        "sentencePt": "A passagem custa cento e um dólares.",
+        "note": "Sem et no meio: é só grudar o un.",
+        "image": "/images/lessons/preco-101.webp",
+        "x": 39.5,
+        "y": 33,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "cent vingt",
+        "pt": "cento e vinte",
+        "sentence": "La chaise est à cent vingt dollars.",
+        "sentencePt": "A cadeira custa cento e vinte dólares.",
+        "note": "O português põe “e”, o francês não: cent, vingt.",
+        "image": "/images/lessons/preco-120.webp",
+        "x": 60.5,
+        "y": 33,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "deux cents",
+        "pt": "duzentos",
+        "sentence": "La table est à deux cents dollars.",
+        "sentencePt": "A mesa custa duzentos dólares.",
+        "note": "Dois cens! Com o número redondo, cents ganha um s.",
+        "image": "/images/lessons/preco-200.webp",
+        "x": 81.5,
+        "y": 33,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "deux cent cinquante",
+        "pt": "duzentos e cinquenta",
+        "sentence": "Le manteau est à deux cent cinquante dollars.",
+        "sentencePt": "O casaco custa duzentos e cinquenta dólares.",
+        "note": "Veio outro número depois? O s de cents vai embora.",
+        "image": "/images/lessons/preco-250.webp",
+        "x": 18.5,
+        "y": 61.5,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "trois cents",
+        "pt": "trezentos",
+        "sentence": "Il y a trois cents pommes au marché.",
+        "sentencePt": "Tem trezentas maçãs na feira.",
+        "note": "Siga a fila: trois cents, quatre cents…",
+        "image": "/images/lessons/preco-300.webp",
+        "x": 39.5,
+        "y": 61.5,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "cinq cents",
+        "pt": "quinhentos",
+        "sentence": "L'armoire est à cinq cents dollars.",
+        "sentencePt": "O guarda-roupa custa quinhentos dólares.",
+        "note": "Esqueça “quinhentos”: aqui é cinco cens, simples assim.",
+        "image": "/images/lessons/preco-500.webp",
+        "x": 60.5,
+        "y": 61.5,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "six cents",
+        "pt": "seiscentos",
+        "sentence": "Le lit est à six cents dollars.",
+        "sentencePt": "A cama custa seiscentos dólares.",
+        "note": "O x de six se cala antes de cents: soa “si çan”.",
+        "image": "/images/lessons/preco-600.webp",
+        "x": 81.5,
+        "y": 61.5,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "sept cent cinquante",
+        "pt": "setecentos e cinquenta",
+        "sentence": "Le téléphone est à sept cent cinquante dollars.",
+        "sentencePt": "O telefone custa setecentos e cinquenta dólares.",
+        "note": "Sete, cem, cinquenta. Leia da esquerda para a direita!",
+        "image": "/images/lessons/preco-750.webp",
+        "x": 18.5,
+        "y": 90,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "huit cents",
+        "pt": "oitocentos",
+        "sentence": "Le frigo est à huit cents dollars.",
+        "sentencePt": "A geladeira custa oitocentos dólares.",
+        "note": "Oito cens, sem surpresa! O h de huit é mudo.",
+        "image": "/images/lessons/preco-800.webp",
+        "x": 39.5,
+        "y": 90,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "neuf cents",
+        "pt": "novecentos",
+        "sentence": "Le canapé est à neuf cents dollars.",
+        "sentencePt": "O sofá custa novecentos dólares.",
+        "note": "Quase lá! Falta só mais um cent para chegar a mil.",
+        "image": "/images/lessons/preco-900.webp",
+        "x": 60.5,
+        "y": 90,
+        "width": 19,
+        "height": 24
+      },
+      {
+        "word": "mille",
+        "pt": "mil",
+        "sentence": "Il y a mille tomates !",
+        "sentencePt": "Tem mil tomates!",
+        "note": "Ufa, curtinho! Mille nunca leva un nem s.",
+        "image": "/images/lessons/preco-1000.webp",
+        "x": 81.5,
+        "y": 90,
+        "width": 19,
+        "height": 24
+      }
+    ],
+    "facts": [
+      "há 12 etiquetas de preço presas num mural",
+      "cada etiqueta tem um preço em dólares",
+      "os preços são 100, 101, 120, 200, 250, 300, 500, 600, 750, 800, 900 e 1000"
+    ],
+    "notInScene": [
+      "la clé",
+      "le sac",
+      "le pain"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Hoje tem liquidação!"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte o preço e a palavra",
+      "words": [
+        "cent un",
+        "cent vingt",
+        "deux cents",
+        "deux cent cinquante",
+        "huit cents",
+        "mille"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque no preço",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Le frigo ? Il est à huit cents dollars !",
+          "pt": "A geladeira? Custa oitocentos dólares!",
+          "question": "Quanto custa a geladeira?",
+          "answer": "huit cents"
+        },
+        {
+          "id": "e2",
+          "audio": "Deux cent cinquante dollars pour un manteau ? Oh non !",
+          "pt": "Duzentos e cinquenta dólares por um casaco? Ah, não!",
+          "question": "Qual preço assustou a Camille?",
+          "answer": "deux cent cinquante"
+        },
+        {
+          "id": "e3",
+          "audio": "Ça fait cent vingt dollars, Lucas.",
+          "pt": "Fica em cento e vinte dólares, Lucas.",
+          "question": "Quanto o Lucas tem que pagar?",
+          "answer": "cent vingt"
+        },
+        {
+          "id": "e4",
+          "audio": "J'ai cent un dollars dans mon sac.",
+          "pt": "Tenho cento e um dólares na minha bolsa.",
+          "question": "Quanto dinheiro a Camille tem?",
+          "answer": "cent un"
+        },
+        {
+          "id": "e5",
+          "audio": "Le lit ? Six cents dollars.",
+          "pt": "A cama? Seiscentos dólares.",
+          "question": "E a cama, quanto custa?",
+          "answer": "six cents"
+        },
+        {
+          "id": "e6",
+          "audio": "Mille dollars pour un fromage ? Croissant, non !",
+          "pt": "Mil dólares por um queijo? Croissant, não!",
+          "question": "Quanto custa o queijo dos sonhos do gato?",
+          "answer": "mille"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Diga o preço certo",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Cent, deux cents, ___.",
+          "pt": "Cem, duzentos, trezentos.",
+          "options": [
+            "trois cents",
+            "treize",
+            "trois cent un"
+          ],
+          "answer": "trois cents",
+          "hint": "A fila anda de cem em cem. Que número vem depois do dois?"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Deux ___ cinquante dollars.",
+          "pt": "Duzentos e cinquenta dólares.",
+          "options": [
+            "cents",
+            "mille",
+            "cent"
+          ],
+          "answer": "cent",
+          "hint": "Vem outro número logo depois. O que acontece com o s?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Le frigo",
+            "est",
+            "à huit cents",
+            "dollars."
+          ],
+          "pt": "A geladeira custa oitocentos dólares.",
+          "answer": "Le frigo est à huit cents dollars.",
+          "hint": "Primeiro o produto. O preço vem depois de est à."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "A cadeira tem uma etiqueta de 120 $. Diga o preço dela.",
+          "model": [
+            "La chaise est à cent vingt dollars."
+          ],
+          "mustHave": [
+            "cent vingt dollars, em palavras ou em algarismos"
+          ],
+          "help": "La chaise est à…"
+        }
+      ],
+      "done": "De cem a mil sem tropeçar! Agora nenhum preço engana você."
+    }
+  ]
+}
