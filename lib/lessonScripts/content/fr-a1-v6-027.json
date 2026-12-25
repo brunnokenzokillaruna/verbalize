@@ -1,0 +1,280 @@
+{
+  "lessonId": "fr-a1-v6-027",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Por que ele é heureux e ela é heureuse?",
+  "goal": "Falar do jeito de um homem e de uma mulher: sérieux, sérieuse.",
+  "startLabel": "Conhecer os vizinhos",
+  "newItems": [
+    {
+      "word": "heureux, heureuse",
+      "pt": "feliz",
+      "kind": "word"
+    },
+    {
+      "word": "sérieux, sérieuse",
+      "pt": "sério, séria",
+      "kind": "word"
+    },
+    {
+      "word": "sportif, sportive",
+      "pt": "esportista",
+      "kind": "word"
+    },
+    {
+      "word": "actif, active",
+      "pt": "ativo, ativa",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Ele e ela, lado a lado",
+      "subtitle": "A Camille descreve os vizinhos. Toque nas frases e escute bem o final.",
+      "sentences": [
+        {
+          "before": "Théo est",
+          "mark": "heureux",
+          "after": ".",
+          "pt": "O Théo está feliz.",
+          "tone": "blue",
+          "base": "ele"
+        },
+        {
+          "before": "Nadia est",
+          "mark": "heureuse",
+          "after": ".",
+          "pt": "A Nadia está feliz.",
+          "tone": "pink",
+          "base": "ela"
+        },
+        {
+          "before": "Hugo est",
+          "mark": "sportif",
+          "after": ".",
+          "pt": "O Hugo é esportista.",
+          "tone": "blue",
+          "base": "ele"
+        },
+        {
+          "before": "Inès est",
+          "mark": "sportive",
+          "after": ".",
+          "pt": "A Inès é esportista.",
+          "tone": "pink",
+          "base": "ela"
+        }
+      ],
+      "clue": "Compare o fim das palavras: o que o x virou? E o f?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Nadia est très ___.",
+          "pt": "A Nadia é muito séria.",
+          "options": [
+            "sérieux",
+            "sérieuse"
+          ],
+          "answer": "sérieuse",
+          "hint": "A palavra é nova, mas o final é velho conhecido. Pense em Nadia feliz!",
+          "base": "ela",
+          "right": "Boa! O x de sérieux virou se, como em heureuse."
+        },
+        {
+          "id": "d2",
+          "sentence": "Mon père est ___.",
+          "pt": "Meu pai é ativo.",
+          "options": [
+            "actif",
+            "active"
+          ],
+          "answer": "actif",
+          "hint": "É o pai. Qual era o final do Hugo?",
+          "base": "ele",
+          "right": "Na mosca! Ele fica com o f: actif, sportif."
+        },
+        {
+          "id": "d3",
+          "sentence": "Ma grand-mère est très ___ !",
+          "pt": "Minha avó é muito ativa!",
+          "options": [
+            "active",
+            "actif"
+          ],
+          "answer": "active",
+          "hint": "É a avó. O que aconteceu com o f na frase da Inès?",
+          "base": "ela",
+          "right": "Que avó! Para ela, o f vira ve."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Dois finais, duas trocas",
+      "subtitle": "Aprendeu o final, ganhou várias palavras! Toque em cada linha.",
+      "rows": [
+        {
+          "from": "heureux",
+          "to": "heureuse",
+          "example": "Elle est heureuse.",
+          "pt": "Ela está feliz.",
+          "tone": "pink"
+        },
+        {
+          "from": "sérieux",
+          "to": "sérieuse",
+          "example": "Elle est sérieuse.",
+          "pt": "Ela é séria.",
+          "tone": "pink"
+        },
+        {
+          "from": "sportif",
+          "to": "sportive",
+          "example": "Elle est sportive.",
+          "pt": "Ela é esportista.",
+          "tone": "yellow"
+        },
+        {
+          "from": "actif",
+          "to": "active",
+          "example": "Elle est active.",
+          "pt": "Ela é ativa.",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Dá para ouvir: heureuse termina com som de z, e sportive, com som de v.",
+      "tip": "O x de heureux é mudo. Só ela faz o som de z!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Em português, “feliz” serve para todo mundo. Em francês, não!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “a Camille está feliz”.",
+          "options": [
+            "Camille est heureux.",
+            "Camille est heureuse."
+          ],
+          "answer": 1,
+          "right": "Escapou! Para ela, heureuse, com som de z no fim.",
+          "hint": "“Feliz” não muda em português. E a Nadia, como ficou?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “minha mãe é esportista”.",
+          "options": [
+            "Ma mère est sportive.",
+            "Ma mère est sportife."
+          ],
+          "answer": 0,
+          "right": "Muito bem! Não basta pôr um e: o f vira v.",
+          "hint": "Volte à Inès: que letra apareceu no lugar do f?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “o Lucas e o Hugo estão felizes”.",
+          "options": [
+            "Lucas et Hugo sont heureuses.",
+            "Lucas et Hugo sont heureux."
+          ],
+          "answer": 1,
+          "right": "Certinho! Heureux já termina em x, então não muda no plural.",
+          "hint": "São dois homens. E lembre: o x de tableaux já faz o plural!"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Conte como as pessoas são. O prédio inteiro quer saber!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "A sua irmã ganhou um gatinho! Diga que ela está feliz.",
+          "models": [
+            "Ma sœur est heureuse.",
+            "Elle est heureuse !"
+          ],
+          "mustHave": [
+            "ma sœur ou elle",
+            "heureuse"
+          ],
+          "help": "Ma sœur est…",
+          "words": [
+            {
+              "word": "la sœur",
+              "pt": "a irmã"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga que o seu pai é sério.",
+          "models": [
+            "Mon père est sérieux.",
+            "Il est sérieux."
+          ],
+          "mustHave": [
+            "mon père ou il",
+            "sérieux"
+          ],
+          "help": "Mon père est…",
+          "words": [
+            {
+              "word": "le père",
+              "pt": "o pai"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "E você? Diga se pratica esporte ou não.",
+          "models": [
+            "Je suis sportif.",
+            "Je suis sportive.",
+            "Je ne suis pas sportif.",
+            "Je ne suis pas sportive."
+          ],
+          "mustHave": [
+            "je suis ou je ne suis pas",
+            "sportif ou sportive"
+          ],
+          "help": "Je suis… ou Je ne suis pas…"
+        }
+      ],
+      "done": "Você falou da família e de você. Aqui em cima, este tucano está heureux!"
+    }
+  ]
+}

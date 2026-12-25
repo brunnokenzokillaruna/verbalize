@@ -1,0 +1,320 @@
+{
+  "lessonId": "fr-a1-v6-026",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Quem é quem no prédio da Camille?",
+  "goal": "Descrever 8 vizinhos: o cabelo, o rosto e o jeito de cada um.",
+  "startLabel": "Abrir a foto",
+  "newItems": [
+    {
+      "word": "brun, brune",
+      "pt": "moreno, morena (de cabelo castanho)",
+      "kind": "word",
+      "image": "/images/lessons/vizinho-brun.webp"
+    },
+    {
+      "word": "blond, blonde",
+      "pt": "loiro, loira",
+      "kind": "word",
+      "image": "/images/lessons/vizinho-blonde.webp"
+    },
+    {
+      "word": "roux, rousse",
+      "pt": "ruivo, ruiva",
+      "kind": "word",
+      "image": "/images/lessons/vizinho-roux.webp"
+    },
+    {
+      "word": "mince",
+      "pt": "magro, magra",
+      "kind": "word",
+      "image": "/images/lessons/vizinho-mince.webp"
+    },
+    {
+      "word": "timide",
+      "pt": "tímido, tímida",
+      "kind": "word",
+      "image": "/images/lessons/vizinho-timide.webp"
+    },
+    {
+      "word": "drôle",
+      "pt": "engraçado, engraçada",
+      "kind": "word",
+      "image": "/images/lessons/vizinho-drole.webp"
+    },
+    {
+      "word": "la barbe",
+      "pt": "a barba",
+      "kind": "word",
+      "image": "/images/lessons/vizinho-barbe.webp"
+    },
+    {
+      "word": "les lunettes",
+      "pt": "os óculos",
+      "kind": "word",
+      "image": "/images/lessons/vizinho-lunettes.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/vizinhos-foto.webp",
+    "alt": "Foto dos vizinhos no pátio do prédio: quatro pessoas em pé atrás e, na frente, uma menina, um gato, um menino e uma senhora sentada.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "brun",
+        "pt": "moreno",
+        "sentence": "Hugo est brun.",
+        "sentencePt": "O Hugo é moreno.",
+        "note": "É quem tem cabelo castanho. Para ela, brune, com o n bem claro.",
+        "image": "/images/lessons/vizinho-brun.webp",
+        "x": 23.6,
+        "y": 76.3,
+        "width": 12.8,
+        "height": 60,
+        "inBackground": true
+      },
+      {
+        "word": "blonde",
+        "pt": "loira",
+        "sentence": "Inès est blonde.",
+        "sentencePt": "A Inès é loira.",
+        "note": "Para ele, blond, com o d mudo. Para ela, o d aparece!",
+        "image": "/images/lessons/vizinho-blonde.webp",
+        "x": 36.3,
+        "y": 76,
+        "width": 10,
+        "height": 56,
+        "inBackground": true
+      },
+      {
+        "word": "mince",
+        "pt": "magro",
+        "sentence": "Antoine est très mince.",
+        "sentencePt": "O Antoine é muito magro.",
+        "note": "Serve igual para ele e para ela. O in sai pelo nariz.",
+        "image": "/images/lessons/vizinho-mince.webp",
+        "x": 50.8,
+        "y": 76.3,
+        "width": 10.5,
+        "height": 66.3,
+        "inBackground": true
+      },
+      {
+        "word": "la barbe",
+        "pt": "a barba",
+        "sentence": "Monsieur Martin a une barbe.",
+        "sentencePt": "O senhor Martin tem barba.",
+        "note": "Em francês, a gente tem “uma” barba: une barbe.",
+        "image": "/images/lessons/vizinho-barbe.webp",
+        "x": 75,
+        "y": 47.3,
+        "width": 18,
+        "height": 26,
+        "inBackground": true
+      },
+      {
+        "word": "timide",
+        "pt": "tímida",
+        "sentence": "Chloé est timide.",
+        "sentencePt": "A Chloé é tímida.",
+        "note": "Igual para menino e menina. Até o ursinho ficou com vergonha!",
+        "image": "/images/lessons/vizinho-timide.webp",
+        "x": 14.5,
+        "y": 93.3,
+        "width": 9,
+        "height": 36.7,
+        "inBackground": true
+      },
+      {
+        "word": "roux",
+        "pt": "ruivo",
+        "sentence": "Croissant est roux.",
+        "sentencePt": "O Croissant é ruivo.",
+        "note": "O x é mudo: soa “ru”. E ele está posando, viu?",
+        "image": "/images/lessons/vizinho-roux.webp",
+        "x": 40.8,
+        "y": 95.7,
+        "width": 10.5,
+        "height": 19.3,
+        "inBackground": true
+      },
+      {
+        "word": "drôle",
+        "pt": "engraçado",
+        "sentence": "Jules est drôle.",
+        "sentencePt": "O Jules é engraçado.",
+        "note": "O ô é bem fechado, como em “avô”. Serve para ele e para ela.",
+        "image": "/images/lessons/vizinho-drole.webp",
+        "x": 63,
+        "y": 93.3,
+        "width": 15,
+        "height": 45.6,
+        "inBackground": true
+      },
+      {
+        "word": "les lunettes",
+        "pt": "os óculos",
+        "sentence": "Madame Petit a des lunettes.",
+        "sentencePt": "A senhora Petit usa óculos.",
+        "note": "Sempre no plural, como em português: les lunettes.",
+        "image": "/images/lessons/vizinho-lunettes.webp",
+        "x": 87,
+        "y": 93.6,
+        "width": 16.4,
+        "height": 41.3,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "atrás, da esquerda para a direita: Hugo, de cabelo castanho e suéter azul; Inès, loira de vestido vermelho; Antoine, muito magro, de terno cinza; monsieur Martin, de barba branca",
+      "na frente, da esquerda para a direita: Chloé, tímida, com um ursinho; Croissant, o gato ruivo; Jules, que faz careta; madame Petit, de óculos grandes"
+    ],
+    "notInScene": [
+      "le chapeau",
+      "le sac",
+      "le parapluie"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "A foto dos vizinhos"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a imagem e a palavra",
+      "words": [
+        "brun",
+        "blonde",
+        "roux",
+        "mince",
+        "timide",
+        "drôle"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque na foto",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Mon chat est roux et très beau !",
+          "pt": "Meu gato é ruivo e muito bonito!",
+          "question": "De quem a Camille está falando?",
+          "answer": "roux"
+        },
+        {
+          "id": "e2",
+          "audio": "Elle est blonde et elle a une robe rouge.",
+          "pt": "Ela é loira e está de vestido vermelho.",
+          "question": "Quem é ela?",
+          "answer": "blonde"
+        },
+        {
+          "id": "e3",
+          "audio": "Elle est gentille, mais très timide.",
+          "pt": "Ela é simpática, mas muito tímida.",
+          "question": "Quem é essa menina?",
+          "answer": "timide"
+        },
+        {
+          "id": "e4",
+          "audio": "J'adore ce garçon, il est très drôle !",
+          "pt": "Eu adoro esse menino, ele é muito engraçado!",
+          "question": "De quem ela gosta tanto?",
+          "answer": "drôle"
+        },
+        {
+          "id": "e5",
+          "audio": "Oh ! Elles sont grandes, ces lunettes !",
+          "pt": "Oh! São grandes, esses óculos!",
+          "question": "O que chamou a atenção da Camille?",
+          "answer": "les lunettes"
+        },
+        {
+          "id": "e6",
+          "audio": "Sa barbe est blanche.",
+          "pt": "A barba dele é branca.",
+          "question": "O que é branco nesse senhor?",
+          "answer": "la barbe"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Descreva os vizinhos",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Croissant est ___.",
+          "pt": "O Croissant é ruivo.",
+          "options": [
+            "brun",
+            "roux",
+            "blond"
+          ],
+          "answer": "roux",
+          "hint": "É a cor do pelo dele. A palavra termina com um x mudo."
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Chloé est très ___.",
+          "pt": "A Chloé é muito tímida.",
+          "options": [
+            "drôle",
+            "mince",
+            "timide"
+          ],
+          "answer": "timide",
+          "hint": "Procure a menina do ursinho. Esta palavra parece muito com a nossa!"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Monsieur Martin",
+            "a",
+            "une barbe",
+            "blanche."
+          ],
+          "pt": "O senhor Martin tem uma barba branca.",
+          "answer": "Monsieur Martin a une barbe blanche.",
+          "hint": "A ordem é igual à do português, com a cor no fim."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Escolha alguém da foto e diga como essa pessoa é.",
+          "model": [
+            "Jules est drôle.",
+            "Inès est blonde."
+          ],
+          "mustHave": [
+            "uma pessoa da foto (ou il, elle)",
+            "uma palavra que descreve essa pessoa"
+          ],
+          "help": "Hugo est… ou Inès est…"
+        }
+      ],
+      "done": "Agora você conhece o prédio todo. A Chloé até espiou por trás do urso!"
+    }
+  ]
+}
