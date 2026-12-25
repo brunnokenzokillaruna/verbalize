@@ -75,6 +75,12 @@ import roupasECores from './content/fr-a1-v5-056.json';
 import unPullNoir from './content/fr-a1-v5-057.json';
 import unePetiteRobeNoire from './content/fr-a1-v5-058.json';
 import demonstrativos from './content/fr-a1-v5-059.json';
+import comoEleE from './content/fr-a1-v6-025.json';
+import aparenciaEPersonalidade from './content/fr-a1-v6-026.json';
+import heureuxHeureuse from './content/fr-a1-v6-027.json';
+import blancBlanche from './content/fr-a1-v6-028.json';
+import unBelHomme from './content/fr-a1-v6-029.json';
+import quemEQuemNaFoto from './content/fr-a1-v6-030.json';
 import escola from './content/fr-b1-v5-299.json';
 import { parseLessonScript } from './check';
 import { hasLessonScript } from './ids';
@@ -160,6 +166,12 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     unPullNoir,
     unePetiteRobeNoire,
     demonstrativos,
+    comoEleE,
+    aparenciaEPersonalidade,
+    heureuxHeureuse,
+    blancBlanche,
+    unBelHomme,
+    quemEQuemNaFoto,
     escola,
   ].map((s) => [s.lessonId, s]),
 );

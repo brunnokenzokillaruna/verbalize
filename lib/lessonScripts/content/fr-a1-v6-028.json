@@ -1,0 +1,284 @@
+{
+  "lessonId": "fr-a1-v6-028",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Por que o suéter é blanc e a saia é blanche?",
+  "goal": "Usar os femininos que fogem da regra: blanche, longue, gentille, rousse.",
+  "startLabel": "Abrir o armário",
+  "newItems": [
+    {
+      "word": "blanc, blanche",
+      "pt": "branco, branca",
+      "kind": "word"
+    },
+    {
+      "word": "long, longue",
+      "pt": "comprido, comprida",
+      "kind": "word"
+    },
+    {
+      "word": "gentil, gentille",
+      "pt": "simpático, simpática",
+      "kind": "word"
+    },
+    {
+      "word": "roux, rousse",
+      "pt": "ruivo, ruiva",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Tem algo diferente aqui",
+      "subtitle": "Desta vez, um e no fim não basta. Toque nas frases e escute a mudança.",
+      "sentences": [
+        {
+          "before": "Le pull est",
+          "mark": "blanc",
+          "after": ".",
+          "pt": "O suéter é branco.",
+          "tone": "blue",
+          "base": "le pull"
+        },
+        {
+          "before": "La jupe est",
+          "mark": "blanche",
+          "after": ".",
+          "pt": "A saia é branca.",
+          "tone": "pink",
+          "base": "la jupe"
+        },
+        {
+          "before": "Le voisin est",
+          "mark": "gentil",
+          "after": ".",
+          "pt": "O vizinho é simpático.",
+          "tone": "blue",
+          "base": "le voisin"
+        },
+        {
+          "before": "La voisine est",
+          "mark": "gentille",
+          "after": ".",
+          "pt": "A vizinha é simpática.",
+          "tone": "pink",
+          "base": "la voisine"
+        }
+      ],
+      "clue": "O que apareceu no fim, além do e?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! As dicas valem ouro aqui.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "La veste est ___.",
+          "pt": "A jaqueta é branca.",
+          "options": [
+            "blance",
+            "blanche"
+          ],
+          "answer": "blanche",
+          "hint": "É la veste, como la jupe. Que letra entrou antes do e?",
+          "base": "la veste",
+          "right": "Boa! Blanche, com som de “x” de xícara no fim."
+        },
+        {
+          "id": "d2",
+          "sentence": "La robe est ___.",
+          "pt": "O vestido é comprido.",
+          "options": [
+            "longue",
+            "longe"
+          ],
+          "answer": "longue",
+          "hint": "Para ele é long. Para o g não soar como j, falta uma letrinha!",
+          "base": "la robe",
+          "right": "Na mosca! O u segura o som do g, como em “sangue”."
+        },
+        {
+          "id": "d3",
+          "sentence": "Ma tante est ___.",
+          "pt": "Minha tia é ruiva.",
+          "options": [
+            "rouxe",
+            "rousse"
+          ],
+          "answer": "rousse",
+          "hint": "Croissant é roux. Para ela, o x sai e entra letra dobrada, como em gentille.",
+          "base": "ma tante",
+          "right": "Que faro! Roux perde o x e ganha ss: rousse."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Os quatro rebeldes",
+      "subtitle": "Cada um muda do seu jeito. Toque em cada linha para ouvir.",
+      "rows": [
+        {
+          "from": "blanc",
+          "to": "blanche",
+          "example": "une jupe blanche",
+          "pt": "uma saia branca",
+          "tone": "blue"
+        },
+        {
+          "from": "long",
+          "to": "longue",
+          "example": "une robe longue",
+          "pt": "um vestido comprido",
+          "tone": "pink"
+        },
+        {
+          "from": "gentil",
+          "to": "gentille",
+          "example": "une voisine gentille",
+          "pt": "uma vizinha simpática",
+          "tone": "yellow"
+        },
+        {
+          "from": "roux",
+          "to": "rousse",
+          "example": "une amie rousse",
+          "pt": "uma amiga ruiva",
+          "tone": "grey"
+        }
+      ],
+      "note": "Em gentil, o l é mudo. Em gentille, o final soa como “tíi”.",
+      "tip": "No masculino, a última letra é muda. No feminino, o fim da palavra aparece!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O português tenta ajudar… e atrapalha! Fique de olho.",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “a Nadia é simpática”.",
+          "options": [
+            "Nadia est gentil.",
+            "Nadia est gentille."
+          ],
+          "answer": 1,
+          "right": "Escapou! Em português “gentil” não muda, mas em francês muda.",
+          "hint": "Nadia é la voisine. Como ficou a palavra para ela?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “uma bolsa branca”.",
+          "options": [
+            "un sac blanc",
+            "un sac blanche"
+          ],
+          "answer": 0,
+          "right": "Essa engana! Bolsa é menino em francês: un sac blanc.",
+          "hint": "Em português é “a bolsa”. E em francês, é un ou une?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “um casaco comprido”.",
+          "options": [
+            "un manteau longue",
+            "un manteau long"
+          ],
+          "answer": 1,
+          "right": "Muito bem! Un manteau pede long, com o g mudo.",
+          "hint": "Olhe o un na frente. Quem usa longue: ele ou ela?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Os rebeldes já são seus amigos. Use sem medo!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que a sua vizinha é simpática.",
+          "models": [
+            "Ma voisine est gentille.",
+            "Ma voisine est très gentille."
+          ],
+          "mustHave": [
+            "ma voisine ou elle",
+            "gentille"
+          ],
+          "help": "Ma voisine est…",
+          "words": [
+            {
+              "word": "la voisine",
+              "pt": "a vizinha"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Na loja, diga que está procurando uma saia comprida.",
+          "models": [
+            "Je cherche une jupe longue.",
+            "Je cherche une longue jupe.",
+            "Je voudrais une jupe longue."
+          ],
+          "mustHave": [
+            "je cherche ou je voudrais",
+            "une jupe longue ou une longue jupe"
+          ],
+          "help": "Je cherche…",
+          "words": [
+            {
+              "word": "je cherche",
+              "pt": "estou procurando"
+            },
+            {
+              "word": "la jupe",
+              "pt": "a saia"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "O Croissant fez uma amiga! Diga que ela é ruiva e pequena.",
+          "models": [
+            "Elle est rousse et petite.",
+            "Elle est petite et rousse."
+          ],
+          "mustHave": [
+            "elle est",
+            "rousse",
+            "petite"
+          ],
+          "help": "Elle est…"
+        }
+      ],
+      "done": "Quatro rebeldes domados! E o Croissant agradece o elogio à amiga."
+    }
+  ]
+}

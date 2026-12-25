@@ -1,0 +1,280 @@
+{
+  "lessonId": "fr-a1-v6-029",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Por que un beau chapeau, mas un bel homme?",
+  "goal": "Escolher entre beau e bel, nouveau e nouvel, vieux e vieil.",
+  "startLabel": "Desvendar o mistério",
+  "newItems": [
+    {
+      "word": "beau, bel, belle",
+      "pt": "bonito, bonita",
+      "kind": "word"
+    },
+    {
+      "word": "nouveau, nouvel, nouvelle",
+      "pt": "novo, nova",
+      "kind": "word"
+    },
+    {
+      "word": "vieux, vieil, vieille",
+      "pt": "velho, velha",
+      "kind": "word"
+    },
+    {
+      "word": "un homme",
+      "pt": "um homem",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Bonito, com duas caras",
+      "subtitle": "A Camille fala do Théo e troca a palavra no meio do caminho! Toque para ouvir.",
+      "sentences": [
+        {
+          "before": "C'est un",
+          "mark": "beau",
+          "after": "chapeau.",
+          "pt": "É um chapéu bonito.",
+          "tone": "blue",
+          "base": "chapeau"
+        },
+        {
+          "before": "C'est un",
+          "mark": "bel",
+          "after": "homme.",
+          "pt": "É um homem bonito.",
+          "tone": "yellow",
+          "base": "homme"
+        },
+        {
+          "before": "J'ai un",
+          "mark": "nouveau",
+          "after": "voisin.",
+          "pt": "Eu tenho um vizinho novo.",
+          "tone": "blue",
+          "base": "voisin"
+        },
+        {
+          "before": "J'ai un",
+          "mark": "nouvel",
+          "after": "ami.",
+          "pt": "Eu tenho um amigo novo.",
+          "tone": "yellow",
+          "base": "ami"
+        }
+      ],
+      "clue": "Todos são masculinos! Olhe a primeira letra da palavra que vem depois."
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Lucas a un ___ appartement.",
+          "pt": "O Lucas tem um apartamento novo.",
+          "options": [
+            "nouveau",
+            "nouvel"
+          ],
+          "answer": "nouvel",
+          "hint": "Appartement começa como ami. Qual das duas acompanhou ami?",
+          "base": "appartement",
+          "right": "Boa! Antes de vogal, nouvel. Os sons dão as mãos!"
+        },
+        {
+          "id": "d2",
+          "sentence": "C'est un ___ hôtel.",
+          "pt": "É um hotel bonito.",
+          "options": [
+            "bel",
+            "beau"
+          ],
+          "answer": "bel",
+          "hint": "O h de hôtel é mudo, como o de homme.",
+          "base": "hôtel",
+          "right": "Na mosca! Com h mudo, vale o som da vogal: bel."
+        },
+        {
+          "id": "d3",
+          "sentence": "C'est un ___ manteau.",
+          "pt": "É um casaco velho.",
+          "options": [
+            "vieil",
+            "vieux"
+          ],
+          "answer": "vieux",
+          "hint": "Vieil termina em l, como bel e nouvel. Manteau começa com vogal?",
+          "base": "manteau",
+          "right": "Que faro! Consoante depois, então vieux."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "O l que faz a ponte",
+      "subtitle": "Antes de vogal ou h mudo, os três ganham um l no fim.",
+      "rows": [
+        {
+          "from": "beau",
+          "to": "bel",
+          "example": "un bel homme",
+          "pt": "um homem bonito",
+          "tone": "blue"
+        },
+        {
+          "from": "nouveau",
+          "to": "nouvel",
+          "example": "un nouvel ami",
+          "pt": "um amigo novo",
+          "tone": "pink"
+        },
+        {
+          "from": "vieux",
+          "to": "vieil",
+          "example": "un vieil hôtel",
+          "pt": "um hotel velho",
+          "tone": "yellow"
+        }
+      ],
+      "note": "No feminino, nada disso: belle, nouvelle e vieille, com vogal ou sem.",
+      "tip": "Você já viu esse truque: ce pull, cet ami. Tudo para o som deslizar!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Uma vogal muda tudo. Olhe sempre a palavra seguinte!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “um apartamento bonito”.",
+          "options": [
+            "un beau appartement",
+            "un bel appartement"
+          ],
+          "answer": 1,
+          "right": "Escapou! Appartement começa com vogal, então bel.",
+          "hint": "Diga em voz alta: em qual delas o som desliza melhor?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “um vizinho novo”.",
+          "options": [
+            "un nouveau voisin",
+            "un nouvel voisin"
+          ],
+          "answer": 0,
+          "right": "Muito bem! O v de voisin é consoante: nouveau.",
+          "hint": "O l só faz ponte com vogal. Com que letra começa voisin?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “uma amiga nova”.",
+          "options": [
+            "une nouvel amie",
+            "une nouvelle amie"
+          ],
+          "answer": 1,
+          "right": "Certinho! Com une, é sempre nouvelle, até antes de vogal.",
+          "hint": "A troca do l é só dos masculinos. Aqui é un ou une?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Agora você decide: com l ou sem l?",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Você chegou ao hotel e adorou: “É um hotel bonito!”",
+          "models": [
+            "C'est un bel hôtel !"
+          ],
+          "mustHave": [
+            "c'est",
+            "un bel hôtel"
+          ],
+          "help": "C'est…",
+          "words": [
+            {
+              "word": "l'hôtel",
+              "pt": "o hotel"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Conte que você tem um amigo novo.",
+          "models": [
+            "J'ai un nouvel ami.",
+            "J'ai un nouvel ami !"
+          ],
+          "mustHave": [
+            "j'ai",
+            "un nouvel ami"
+          ],
+          "help": "J'ai…",
+          "words": [
+            {
+              "word": "l'ami",
+              "pt": "o amigo"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Na loja, diga que está procurando um casaco velho.",
+          "models": [
+            "Je cherche un vieux manteau.",
+            "Je voudrais un vieux manteau."
+          ],
+          "mustHave": [
+            "je cherche ou je voudrais",
+            "un vieux manteau"
+          ],
+          "help": "Je cherche…",
+          "words": [
+            {
+              "word": "je cherche",
+              "pt": "estou procurando"
+            },
+            {
+              "word": "le manteau",
+              "pt": "o casaco"
+            }
+          ]
+        }
+      ],
+      "done": "Bel, nouvel, vieil: você pegou o ouvido dos franceses!"
+    }
+  ]
+}

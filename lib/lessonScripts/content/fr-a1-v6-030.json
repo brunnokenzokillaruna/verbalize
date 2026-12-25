@@ -1,0 +1,190 @@
+{
+  "lessonId": "fr-a1-v6-030",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "O Lucas adivinha de quem você está falando?",
+  "goal": "Descrever uma pessoa da foto até o seu amigo acertar quem é.",
+  "startLabel": "Pegar a foto",
+  "newItems": [
+    {
+      "word": "une femme",
+      "pt": "uma mulher",
+      "kind": "word"
+    },
+    {
+      "word": "C'est qui ?",
+      "pt": "Quem é?",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "Quem é quem na foto?",
+      "subtitle": "Escolhi a Inès, a loira de vestido vermelho. Descreva, mas não diga o nome!",
+      "image": "/images/lessons/vizinhos-foto.webp",
+      "board": [],
+      "objectives": [
+        {
+          "id": "aparencia",
+          "label": "Dizer como ela é"
+        },
+        {
+          "id": "roupa",
+          "label": "Falar da roupa dela"
+        },
+        {
+          "id": "jeito",
+          "label": "Contar o jeito dela"
+        },
+        {
+          "id": "adivinhar",
+          "label": "Adivinhar o escolhido do Lucas"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "une femme",
+          "pt": "uma mulher"
+        },
+        {
+          "word": "blonde",
+          "pt": "loira"
+        },
+        {
+          "word": "une robe rouge",
+          "pt": "um vestido vermelho"
+        },
+        {
+          "word": "gentille",
+          "pt": "simpática"
+        },
+        {
+          "word": "drôle",
+          "pt": "engraçada"
+        },
+        {
+          "word": "c'est qui ?",
+          "pt": "quem é?"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "Adivinhe, Lucas!",
+      "speaker": "lucas",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "aparencia",
+          "cue": "D'accord ! C'est un homme ou une femme ?",
+          "cuePt": "Combinado! É um homem ou uma mulher?",
+          "prompt": {
+            "task": "Diga que é uma mulher.",
+            "models": [
+              "C'est une femme.",
+              "Une femme !"
+            ],
+            "mustHave": [
+              "une femme"
+            ],
+            "help": "C'est…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "aparencia",
+          "cue": "Une femme… Elle est comment ?",
+          "cuePt": "Uma mulher… Como ela é?",
+          "prompt": {
+            "task": "Conte que ela é loira.",
+            "models": [
+              "Elle est blonde.",
+              "Elle est blonde et mince."
+            ],
+            "mustHave": [
+              "blonde"
+            ],
+            "help": "Elle est…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "roupa",
+          "cue": "Et sa robe, elle est comment ?",
+          "cuePt": "E o vestido dela, como é?",
+          "prompt": {
+            "task": "Diga a cor do vestido: vermelho.",
+            "models": [
+              "Elle est rouge.",
+              "Sa robe est rouge.",
+              "Elle a une robe rouge."
+            ],
+            "mustHave": [
+              "rouge"
+            ],
+            "help": "Sa robe est…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "jeito",
+          "cue": "Très bien ! Et elle est timide ?",
+          "cuePt": "Muito bem! E ela é tímida?",
+          "prompt": {
+            "task": "Diga que não, que ela é engraçada e simpática.",
+            "models": [
+              "Non, elle est drôle et gentille.",
+              "Non ! Elle est gentille et drôle."
+            ],
+            "mustHave": [
+              "non",
+              "drôle",
+              "gentille"
+            ],
+            "help": "Non, elle est…"
+          }
+        },
+        {
+          "id": "t5",
+          "objective": "adivinhar",
+          "cue": "C'est Inès ! Et maintenant, il est petit, roux et il adore le fromage. C'est qui ?",
+          "cuePt": "É a Inès! E agora: ele é pequeno, ruivo e adora queijo. Quem é?",
+          "prompt": {
+            "task": "O Lucas acertou! Agora responda ao enigma dele.",
+            "models": [
+              "C'est Croissant !",
+              "C'est Croissant, le chat de Camille !"
+            ],
+            "mustHave": [
+              "Croissant"
+            ],
+            "help": "C'est…"
+          }
+        }
+      ],
+      "done": "Ele acertou, você acertou, e o Croissant nem sabia que era famoso!"
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "Você descreveu uma pessoa inteira em francês, e o Lucas acertou de primeira!",
+      "tip": "Comece pelo que se vê: brun, blonde, grand. Depois conte o jeito!"
+    }
+  ]
+}

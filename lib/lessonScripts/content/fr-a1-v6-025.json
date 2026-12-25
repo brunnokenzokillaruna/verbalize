@@ -1,0 +1,342 @@
+{
+  "lessonId": "fr-a1-v6-025",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como descrever alguém para um amigo?",
+  "goal": "Perguntar como uma pessoa é e contar da aparência e do jeito dela.",
+  "startLabel": "Contar a novidade",
+  "newItems": [
+    {
+      "word": "Il est comment ?",
+      "pt": "Como ele é?",
+      "kind": "expression"
+    },
+    {
+      "word": "brun, brune",
+      "pt": "moreno, morena (de cabelo castanho)",
+      "kind": "word"
+    },
+    {
+      "word": "roux, rousse",
+      "pt": "ruivo, ruiva",
+      "kind": "word"
+    },
+    {
+      "word": "mince",
+      "pt": "magro, magra",
+      "kind": "word"
+    },
+    {
+      "word": "timide",
+      "pt": "tímido, tímida",
+      "kind": "word"
+    },
+    {
+      "word": "drôle",
+      "pt": "engraçado, engraçada",
+      "kind": "word"
+    },
+    {
+      "word": "les lunettes",
+      "pt": "os óculos",
+      "kind": "word"
+    },
+    {
+      "word": "un peu",
+      "pt": "um pouco",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "lucas",
+      "text": "Camille, tu as un nouveau voisin ?",
+      "pt": "Camille, você tem um vizinho novo?"
+    },
+    {
+      "id": "l2",
+      "who": "camille",
+      "text": "Oui ! Il s'appelle Théo.",
+      "pt": "Sim! Ele se chama Théo."
+    },
+    {
+      "id": "l3",
+      "who": "lucas",
+      "text": "Il est comment ?",
+      "pt": "Como ele é?"
+    },
+    {
+      "id": "l4",
+      "who": "camille",
+      "text": "Il est grand, brun et mince.",
+      "pt": "Ele é alto, moreno e magro."
+    },
+    {
+      "id": "l5",
+      "who": "lucas",
+      "text": "Et il est gentil ?",
+      "pt": "E ele é simpático?"
+    },
+    {
+      "id": "l6",
+      "who": "camille",
+      "text": "Oui ! Il est un peu timide, mais très drôle.",
+      "pt": "Sim! Ele é um pouco tímido, mas muito engraçado."
+    },
+    {
+      "id": "l7",
+      "who": "lucas",
+      "text": "Oh ! Ce monsieur est grand, brun et mince. C'est Théo ?",
+      "pt": "Oh! Aquele senhor é alto, moreno e magro. É o Théo?",
+      "sceneBreak": "Cinco minutos depois"
+    },
+    {
+      "id": "l8",
+      "who": "camille",
+      "text": "Mais non ! Théo a des lunettes !",
+      "pt": "Claro que não! O Théo usa óculos!"
+    },
+    {
+      "id": "l9",
+      "who": "camille",
+      "text": "Et il a un ami, petit et roux. Il adore le fromage !",
+      "pt": "E ele tem um amigo, baixinho e ruivo. Ele adora queijo!"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Petit, roux… Oh, c'est Croissant !",
+      "pt": "Baixinho, ruivo… Ah, é o Croissant!"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Oui ! Il va chez Théo tous les jours !",
+      "pt": "Sim! Ele vai à casa do Théo todos os dias!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Tem vizinho novo no prédio da Camille, e o Lucas quer saber tudo! Só escute.",
+      "image": "/images/lessons/vizinho-cafe.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "voisin",
+        "gare",
+        "lunettes",
+        "fromage",
+        "robe",
+        "timide"
+      ],
+      "answers": [
+        "voisin",
+        "lunettes",
+        "fromage",
+        "timide"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/vizinho-cafe.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Quem é o Théo?",
+          "options": [
+            "O irmão da Camille",
+            "O vizinho novo",
+            "Um garçom do café"
+          ],
+          "answer": 1,
+          "right": "Que ouvido! Un nouveau voisin é um vizinho novo.",
+          "hint": "Ouça a primeira pergunta do Lucas. Voisin apareceu na festa do prédio!"
+        },
+        {
+          "id": "q2",
+          "question": "O homem que o Lucas viu não é o Théo. Por quê?",
+          "options": [
+            "O Théo usa óculos",
+            "O Théo é baixo",
+            "O Théo está em casa"
+          ],
+          "answer": 0,
+          "right": "Na mosca! Théo a des lunettes, e o homem da rua, não.",
+          "hint": "Olhe bem o homem da rua, na imagem. O que falta no rosto dele?"
+        },
+        {
+          "id": "q3",
+          "question": "Quem é o amigo baixinho que adora queijo?",
+          "options": [
+            "O Lucas",
+            "O senhor Martin",
+            "O gato da Camille"
+          ],
+          "answer": 2,
+          "right": "É ele mesmo! Croissant já achou outra geladeira para visitar.",
+          "hint": "Quem sempre some quando tem queijo na mesa?"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "un nouveau voisin",
+          "pt": "“Um vizinho novo”. Para mulher: une nouvelle voisine."
+        },
+        {
+          "line": "l3",
+          "phrase": "Il est comment",
+          "pt": "“Como ele é?” Para mulher: elle est comment ?"
+        },
+        {
+          "line": "l4",
+          "phrase": "grand, brun et mince",
+          "pt": "“Alto, moreno e magro”. Brun fala do cabelo castanho."
+        },
+        {
+          "line": "l6",
+          "phrase": "un peu timide",
+          "pt": "“Um pouco tímido”. Un peu deixa tudo mais leve!"
+        },
+        {
+          "line": "l6",
+          "phrase": "très drôle",
+          "pt": "“Muito engraçado”. Drôle serve para ele e para ela."
+        },
+        {
+          "line": "l8",
+          "phrase": "a des lunettes",
+          "pt": "“Usa óculos”. Em francês, a pessoa “tem” óculos."
+        },
+        {
+          "line": "l9",
+          "phrase": "petit et roux",
+          "pt": "“Baixinho e ruivo”. Roux é a cor do cabelo, ou do pelo!"
+        }
+      ],
+      "tip": "Il est conta como a pessoa é. Il a conta o que ela tem: il a des lunettes."
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Você também tem um vizinho novo: o Marc. O Lucas está louco para saber!",
+      "speaker": "lucas",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "lucas",
+          "cue": "Tu as un nouveau voisin ?",
+          "cuePt": "Você tem um vizinho novo?",
+          "task": "Diga que sim e que ele se chama Marc.",
+          "model": "Oui, il s'appelle Marc.",
+          "alsoOk": [
+            "Oui ! Il s'appelle Marc !",
+            "Oui, c'est Marc."
+          ],
+          "mustHave": [
+            "oui",
+            "o nome Marc"
+          ],
+          "help": "Oui, il s'appelle…"
+        },
+        {
+          "id": "t2",
+          "speaker": "lucas",
+          "cue": "Il est comment ?",
+          "cuePt": "Como ele é?",
+          "task": "Diga que ele é baixo e moreno.",
+          "model": "Il est petit et brun.",
+          "alsoOk": [
+            "Il est brun et petit.",
+            "Petit et brun."
+          ],
+          "mustHave": [
+            "petit",
+            "brun"
+          ],
+          "help": "Il est…"
+        },
+        {
+          "id": "t3",
+          "speaker": "lucas",
+          "cue": "Il a des lunettes ?",
+          "cuePt": "Ele usa óculos?",
+          "task": "Diga que sim, ele usa óculos.",
+          "model": "Oui, il a des lunettes.",
+          "alsoOk": [
+            "Oui, il a des lunettes !",
+            "Oui, Marc a des lunettes."
+          ],
+          "mustHave": [
+            "oui",
+            "a des lunettes"
+          ],
+          "help": "Oui, il a…"
+        },
+        {
+          "id": "t4",
+          "speaker": "lucas",
+          "cue": "Et il est gentil ?",
+          "cuePt": "E ele é simpático?",
+          "task": "Diga que sim, mas um pouco tímido.",
+          "model": "Oui, mais il est un peu timide.",
+          "alsoOk": [
+            "Oui, mais un peu timide.",
+            "Oui, il est gentil, mais un peu timide."
+          ],
+          "mustHave": [
+            "oui",
+            "un peu timide"
+          ],
+          "help": "Oui, mais il est un…"
+        },
+        {
+          "id": "t5",
+          "speaker": "lucas",
+          "cue": "Moi aussi, j'ai une nouvelle voisine !",
+          "cuePt": "Eu também tenho uma vizinha nova!",
+          "task": "Sua vez de ser curioso como o Lucas: pergunte como ela é.",
+          "model": "Elle est comment ?",
+          "alsoOk": [
+            "Ah oui ? Elle est comment ?",
+            "Comment est-elle ?",
+            "Et elle est comment ?"
+          ],
+          "mustHave": [
+            "uma pergunta de como ela é, com elle e comment"
+          ],
+          "help": "Elle est…"
+        }
+      ],
+      "done": "Você descreveu o Marc tão bem que eu já sei quem é no elevador!"
+    }
+  ]
+}

@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**78 prontas, 400 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**84 prontas, 394 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 85, Como ele é? (`fr-a1-v6-025`), Tema 15: Aparência e personalidade.
+**Próxima a criar:** lição 91, C'est trop cher! (`fr-a1-v6-031`), Tema 16: Passeio no mercado de pulgas.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 77 | 77 | 14 |
+| A1 | 83 | 71 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -173,12 +173,12 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 85 | ⬜ Falta | DIAL | Como ele é? | `fr-a1-v6-025` |
-| 86 | ⬜ Falta | VOC | Aparência e personalidade | `fr-a1-v6-026` |
-| 87 | ⬜ Falta | GRAM | Heureux, heureuse | `fr-a1-v6-027` |
-| 88 | ⬜ Falta | GRAM | Blanc, blanche | `fr-a1-v6-028` |
-| 89 | ⬜ Falta | GRAM | Un bel homme | `fr-a1-v6-029` |
-| 90 | ⬜ Falta | MISS | Quem é quem na foto | `fr-a1-v6-030` |
+| 85 | ✅ Pronta | DIAL | Como ele é? | `fr-a1-v6-025` |
+| 86 | ✅ Pronta | VOC | Aparência e personalidade | `fr-a1-v6-026` |
+| 87 | ✅ Pronta | GRAM | Heureux, heureuse | `fr-a1-v6-027` |
+| 88 | ✅ Pronta | GRAM | Blanc, blanche | `fr-a1-v6-028` |
+| 89 | ✅ Pronta | GRAM | Un bel homme | `fr-a1-v6-029` |
+| 90 | ✅ Pronta | MISS | Quem é quem na foto | `fr-a1-v6-030` |
 
 ## Tema 16: Passeio no mercado de pulgas (A1)
 
