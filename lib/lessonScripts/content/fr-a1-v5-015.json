@@ -236,13 +236,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Diga para onde cada um vai. Troque le, la, l' e les pela forma certa. Você consegue!",
-      "words": [
-        "le centre",
-        "le café",
-        "la gare",
-        "l'hôtel",
-        "les toilettes"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -255,7 +248,13 @@
             "je vais",
             "au centre"
           ],
-          "help": "Je vais…"
+          "help": "Je vais…",
+          "words": [
+            {
+              "word": "le centre",
+              "pt": "o centro"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -268,7 +267,13 @@
             "il va, ou Lucas va",
             "à l'hôtel"
           ],
-          "help": "Lucas va…"
+          "help": "Lucas va…",
+          "words": [
+            {
+              "word": "l'hôtel",
+              "pt": "o hotel"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -282,7 +287,13 @@
             "on va, ou nous allons",
             "aux toilettes"
           ],
-          "help": "On va…"
+          "help": "On va…",
+          "words": [
+            {
+              "word": "les toilettes",
+              "pt": "o banheiro"
+            }
+          ]
         }
       ],
       "done": "Centro, estação, hotel ou banheiro: você já sabe dizer aonde vai. Rumo a Paris!"

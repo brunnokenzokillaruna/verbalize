@@ -241,14 +241,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Junte duas palavras da lista em cada frase. Sem pressa, a estação espera!",
-      "words": [
-        "la sortie",
-        "le métro",
-        "le quai",
-        "les trains",
-        "le nom",
-        "l'hôtel"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -261,7 +253,17 @@
             "où est",
             "la sortie du métro"
           ],
-          "help": "Où est la sortie…"
+          "help": "Où est la sortie…",
+          "words": [
+            {
+              "word": "la sortie",
+              "pt": "a saída"
+            },
+            {
+              "word": "le métro",
+              "pt": "o metrô"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -274,7 +276,17 @@
             "où est",
             "le quai des trains"
           ],
-          "help": "Où est le quai…"
+          "help": "Où est le quai…",
+          "words": [
+            {
+              "word": "le quai",
+              "pt": "a plataforma"
+            },
+            {
+              "word": "les trains",
+              "pt": "os trens"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -286,7 +298,17 @@
             "j'ai",
             "le nom de l'hôtel"
           ],
-          "help": "J'ai…"
+          "help": "J'ai…",
+          "words": [
+            {
+              "word": "le nom",
+              "pt": "o nome"
+            },
+            {
+              "word": "l'hôtel",
+              "pt": "o hotel"
+            }
+          ]
         }
       ],
       "done": "Você já lê as placas e acha a saída certa. Só falta comprar o bilhete!"

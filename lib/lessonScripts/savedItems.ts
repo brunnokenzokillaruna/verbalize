@@ -30,3 +30,15 @@ export function lessonSavedItems(script: LessonScript): LessonSavedItem[] {
       }),
   ];
 }
+
+/**
+ * What the last screen lists. A chunk ("c'est un ami") is a sentence the learner built, not a
+ * new word: it is saved for the reviews but left out here.
+ */
+export function lessonNewItems(script: LessonScript): { words: string[]; expressions: string[] } {
+  const shown = lessonSavedItems(script).filter((i) => i.entryType !== 'chunk');
+  return {
+    words: shown.filter((i) => i.wordClass !== 'expression').map((i) => i.word),
+    expressions: shown.filter((i) => i.wordClass === 'expression').map((i) => i.word),
+  };
+}

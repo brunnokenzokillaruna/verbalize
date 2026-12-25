@@ -199,13 +199,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "A casa encheu! Fale de todo mundo sem confundir ninguém.",
-      "words": [
-        "notre",
-        "vos",
-        "leur",
-        "grand",
-        "où sont"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -217,7 +210,13 @@
           "mustHave": [
             "notre grand-père"
           ],
-          "help": "C'est…"
+          "help": "C'est…",
+          "words": [
+            {
+              "word": "le grand-père",
+              "pt": "o avô"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -231,7 +230,13 @@
             "où sont",
             "vos photos"
           ],
-          "help": "Où sont…"
+          "help": "Où sont…",
+          "words": [
+            {
+              "word": "les photos",
+              "pt": "as fotos"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -244,7 +249,17 @@
             "leur appartement",
             "est grand"
           ],
-          "help": "Leur…"
+          "help": "Leur…",
+          "words": [
+            {
+              "word": "l'appartement",
+              "pt": "o apartamento"
+            },
+            {
+              "word": "grand",
+              "pt": "grande"
+            }
+          ]
         }
       ],
       "done": "Nosso, de vocês, deles: a família inteira coube em seis palavrinhas!"

@@ -12,7 +12,7 @@ import { hasLessonScript } from './lib/lessonScripts/ids';
 import { findScriptProblems } from './lib/lessonScripts/check';
 import { applyCorrections, listEditableTexts } from './lib/lessonScripts/corrections';
 import type { LessonScript } from './lib/lessonScripts/schema';
-import { withBundledTucaLines } from './lib/lessonScripts/tucaLines';
+import { withBundledTexts } from './lib/lessonScripts/tucaLines';
 import {
   healthAfterCheck,
   healthAfterReport,
@@ -23,7 +23,7 @@ import { missingMedia } from './scripts/mediaFiles';
 import { listSpokenLines } from './lib/lessonScripts/spokenLines';
 import { renderLessonStatus, STATUS_FILES } from './scripts/lessons/statusReport';
 import { compareWords } from './components/lesson/scripted/useVoiceTake';
-import { lessonSavedItems } from './lib/lessonScripts/savedItems';
+import { lessonNewItems, lessonSavedItems } from './lib/lessonScripts/savedItems';
 import { canonicalVocabKey, vocabDisplayWord } from './lib/vocabCanonical';
 import { isVerbItem } from './lib/vocabWordClass';
 import { scriptToHook } from './lib/lessonScripts/toHook';
@@ -74,6 +74,12 @@ assert.equal(vocabDisplayWord("j'arrive\u00a0!"), "j'arrive");
 assert.equal(vocabDisplayWord('canadien, canadienne'), 'canadien, canadienne');
 assert.equal(vocabDisplayWord("'pain',"), 'pain');
 assert.equal(canonicalVocabKey("j'arrive"), canonicalVocabKey('jarrive'), 'older items are found');
+
+assert.deepEqual(
+  lessonNewItems(getSeedLessonScript('fr-a1-v6-002')!),
+  { words: ['un ami, des amis', 'une photo, des photos'], expressions: [] },
+  'the last screen lists words, not pieces of sentences',
+);
 
 // ── Corrections ──────────────────────────────────────────────────────────────
 const texts = listEditableTexts(cafe);
@@ -128,7 +134,7 @@ guessOf(bundled).items[1].right = 'Acerto novo.';
 guessOf(bundled).items[2].hint = 'Outra dica nova.';
 guessOf(bundled).items[2].question = 'Pergunta nova?';
 
-const refreshed = guessOf(withBundledTucaLines(cafe, cafe, bundled));
+const refreshed = guessOf(withBundledTexts(cafe, cafe, bundled));
 assert.equal(refreshed.items[0].hint, 'Dica nova.', 'a line nobody corrected is refreshed');
 assert.equal(
   refreshed.items[2].question,
@@ -143,10 +149,28 @@ assert.equal(
 
 const corrected = structuredClone(cafe);
 guessOf(corrected).items[0].hint = 'Dica corrigida.';
-const kept = guessOf(withBundledTucaLines(corrected, cafe, bundled));
+const kept = guessOf(withBundledTexts(corrected, cafe, bundled));
 assert.equal(kept.items[0].hint, 'Dica corrigida.', 'a corrected line stays');
 assert.equal(kept.items[1].right, 'Acerto novo.', 'the others are refreshed');
 assert.equal(guessOf(corrected).items[1].right, guessOf(cafe).items[1].right, 'original untouched');
+
+// ── Word lists in lessons that are already stored ───────────────────────────
+type CreatePrompts = { prompts: Array<{ words?: Array<{ word: string; pt: string }> }> };
+const cest = getSeedLessonScript('fr-a1-v6-002')!;
+const promptsOf = (s: LessonScript) => (s.stages[4] as unknown as CreatePrompts).prompts;
+const older = structuredClone(cest);
+older.newItems = older.newItems.slice(0, 1);
+for (const prompt of promptsOf(older)) delete prompt.words;
+const updated = withBundledTexts(older, older, cest);
+assert.deepEqual(updated.newItems, cest.newItems, 'an older copy gets the new items');
+assert.deepEqual(promptsOf(updated), promptsOf(cest), 'and the words of each sentence');
+const edited = structuredClone(older);
+edited.newItems[0].pt = 'corrigido';
+assert.equal(
+  withBundledTexts(edited, older, cest).newItems[0].pt,
+  'corrigido',
+  'a corrected list stays',
+);
 
 // ── Lifecycle ────────────────────────────────────────────────────────────────
 let health: ScriptHealth = { status: 'testing', cleanChecks: 0 };

@@ -234,13 +234,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Ajude a Camille a achar tudo no meio das caixas!",
-      "words": [
-        "dans",
-        "sur",
-        "sous",
-        "devant",
-        "derrière"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -252,7 +245,17 @@
           "mustHave": [
             "sur la table"
           ],
-          "help": "La clé est…"
+          "help": "La clé est…",
+          "words": [
+            {
+              "word": "la clé",
+              "pt": "a chave"
+            },
+            {
+              "word": "la table",
+              "pt": "a mesa"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -265,7 +268,17 @@
           "mustHave": [
             "sous le lit"
           ],
-          "help": "Le chat est…"
+          "help": "Le chat est…",
+          "words": [
+            {
+              "word": "le chat",
+              "pt": "o gato"
+            },
+            {
+              "word": "le lit",
+              "pt": "a cama"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -278,7 +291,13 @@
             "je suis",
             "devant la porte"
           ],
-          "help": "Je suis…"
+          "help": "Je suis…",
+          "words": [
+            {
+              "word": "la porte",
+              "pt": "a porta"
+            }
+          ]
         }
       ],
       "done": "Chave, gato e Lucas encontrados! Agora nada mais se perde."

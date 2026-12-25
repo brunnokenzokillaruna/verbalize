@@ -229,12 +229,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "A Camille quer saber tudo do hotel, e o guia é você! Use il y a.",
-      "words": [
-        "un café",
-        "une piscine",
-        "un ascenseur",
-        "des serviettes"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -247,7 +241,13 @@
           "mustHave": [
             "il y a un café"
           ],
-          "help": "Il y a…"
+          "help": "Il y a…",
+          "words": [
+            {
+              "word": "un café",
+              "pt": "um café"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -260,7 +260,13 @@
           "mustHave": [
             "il n'y a pas de piscine"
           ],
-          "help": "Il n'y a…"
+          "help": "Il n'y a…",
+          "words": [
+            {
+              "word": "une piscine",
+              "pt": "uma piscina"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -273,7 +279,13 @@
           "mustHave": [
             "il y a un ascenseur, em tom de pergunta"
           ],
-          "help": "Il y a…"
+          "help": "Il y a…",
+          "words": [
+            {
+              "word": "un ascenseur",
+              "pt": "um elevador"
+            }
+          ]
         }
       ],
       "done": "Você já conta tudo o que tem num hotel! E, sem elevador, o Lucas vai de escada. Força!"

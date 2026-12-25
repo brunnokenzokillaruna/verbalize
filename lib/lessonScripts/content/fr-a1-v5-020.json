@@ -229,13 +229,6 @@
       "cta": "Concluir a lição",
       "title": "Agora a frase é sua",
       "subtitle": "Agora o quarto é seu! Conte para a Camille o que você tem. Pode se gabar!",
-      "words": [
-        "clé",
-        "lit",
-        "fenêtre",
-        "douche",
-        "serviettes"
-      ],
       "prompts": [
         {
           "id": "c1",
@@ -248,7 +241,13 @@
             "j'ai",
             "une clé"
           ],
-          "help": "J'ai…"
+          "help": "J'ai…",
+          "words": [
+            {
+              "word": "clé",
+              "pt": "chave"
+            }
+          ]
         },
         {
           "id": "c2",
@@ -261,7 +260,17 @@
             "un lit",
             "une fenêtre"
           ],
-          "help": "Voilà un…"
+          "help": "Voilà un…",
+          "words": [
+            {
+              "word": "lit",
+              "pt": "cama"
+            },
+            {
+              "word": "fenêtre",
+              "pt": "janela"
+            }
+          ]
         },
         {
           "id": "c3",
@@ -273,7 +282,17 @@
             "une douche",
             "des serviettes"
           ],
-          "help": "J'ai une…"
+          "help": "J'ai une…",
+          "words": [
+            {
+              "word": "douche",
+              "pt": "chuveiro"
+            },
+            {
+              "word": "serviettes",
+              "pt": "toalhas"
+            }
+          ]
         }
       ],
       "done": "Você apresentou o quarto inteiro! Só que o chuveiro está estranho… Já volto!"
