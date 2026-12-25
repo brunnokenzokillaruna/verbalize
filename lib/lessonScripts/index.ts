@@ -48,6 +48,7 @@ import jeMeLeve from './content/fr-a1-v5-039.json';
 import toujoursSouventJamais from './content/fr-a1-v5-040.json';
 import jAchete from './content/fr-a1-v5-041.json';
 import minhaRotina from './content/fr-a1-v5-042.json';
+import comidasEBebidas from './content/fr-a1-v5-045.json';
 import cafe from './content/fr-a1-v5-043.json';
 import partitivos from './content/fr-a1-v5-044.json';
 import pedidos from './content/fr-a1-v5-046.json';
@@ -111,6 +112,7 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     toujoursSouventJamais,
     jAchete,
     minhaRotina,
+    comidasEBebidas,
     cafe,
     partitivos,
     pedidos,

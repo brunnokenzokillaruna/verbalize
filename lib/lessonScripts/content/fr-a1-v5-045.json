@@ -1,0 +1,398 @@
+{
+  "lessonId": "fr-a1-v5-045",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "O que tem no café da manhã francês?",
+  "goal": "Pedir 10 comidas e bebidas do café da manhã.",
+  "startLabel": "Sentar à mesa",
+  "newItems": [
+    {
+      "word": "le petit-déjeuner",
+      "pt": "o café da manhã",
+      "kind": "word"
+    },
+    {
+      "word": "la baguette",
+      "pt": "a baguete",
+      "kind": "word",
+      "image": "/images/lessons/mesa-baguette.webp"
+    },
+    {
+      "word": "le beurre",
+      "pt": "a manteiga",
+      "kind": "word",
+      "image": "/images/lessons/mesa-beurre.webp"
+    },
+    {
+      "word": "la confiture",
+      "pt": "a geleia",
+      "kind": "word",
+      "image": "/images/lessons/mesa-confiture.webp"
+    },
+    {
+      "word": "le miel",
+      "pt": "o mel",
+      "kind": "word",
+      "image": "/images/lessons/mesa-miel.webp"
+    },
+    {
+      "word": "le fromage",
+      "pt": "o queijo",
+      "kind": "word",
+      "image": "/images/lessons/mesa-fromage.webp"
+    },
+    {
+      "word": "l'œuf",
+      "pt": "o ovo",
+      "kind": "word",
+      "image": "/images/lessons/mesa-oeuf.webp"
+    },
+    {
+      "word": "le yaourt",
+      "pt": "o iogurte",
+      "kind": "word",
+      "image": "/images/lessons/mesa-yaourt.webp"
+    },
+    {
+      "word": "le lait",
+      "pt": "o leite",
+      "kind": "word",
+      "image": "/images/lessons/mesa-lait.webp"
+    },
+    {
+      "word": "le jus d'orange",
+      "pt": "o suco de laranja",
+      "kind": "word",
+      "image": "/images/lessons/mesa-jus.webp"
+    },
+    {
+      "word": "le thé",
+      "pt": "o chá",
+      "kind": "word",
+      "image": "/images/lessons/mesa-the.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/mesa-cafe-da-manha.webp",
+    "alt": "Mesa de madeira com dez comidas e bebidas de café da manhã.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "la baguette",
+        "pt": "a baguete",
+        "sentence": "J'achète la baguette à la boulangerie.",
+        "sentencePt": "Eu compro a baguete na padaria.",
+        "note": "O pão comprido da padaria. O som de t no fim aparece!",
+        "image": "/images/lessons/mesa-baguette.webp",
+        "x": 18.1,
+        "y": 75.3,
+        "width": 22.9,
+        "height": 27.3,
+        "inBackground": true
+      },
+      {
+        "word": "le beurre",
+        "pt": "a manteiga",
+        "sentence": "Je mange du pain avec du beurre.",
+        "sentencePt": "Eu como pão com manteiga.",
+        "note": "O eu de beurre é o mesmo de heure.",
+        "image": "/images/lessons/mesa-beurre.webp",
+        "x": 36.0,
+        "y": 70.3,
+        "width": 14.6,
+        "height": 15.6,
+        "inBackground": true
+      },
+      {
+        "word": "la confiture",
+        "pt": "a geleia",
+        "sentence": "Lucas mange du pain avec de la confiture.",
+        "sentencePt": "O Lucas come pão com geleia.",
+        "note": "Em francês é feminina também: de la confiture.",
+        "image": "/images/lessons/mesa-confiture.webp",
+        "x": 85.2,
+        "y": 46.7,
+        "width": 12.9,
+        "height": 18.2,
+        "inBackground": true
+      },
+      {
+        "word": "le miel",
+        "pt": "o mel",
+        "sentence": "J'aime le thé avec du miel.",
+        "sentencePt": "Eu gosto de chá com mel.",
+        "note": "Quase igual a “mel”, com um i no meio.",
+        "image": "/images/lessons/mesa-miel.webp",
+        "x": 69.9,
+        "y": 45.2,
+        "width": 11.8,
+        "height": 22.3,
+        "inBackground": true
+      },
+      {
+        "word": "le fromage",
+        "pt": "o queijo",
+        "sentence": "Il y a du fromage sur la table.",
+        "sentencePt": "Tem queijo na mesa.",
+        "note": "O g soa como o nosso j. E o e do fim some!",
+        "image": "/images/lessons/mesa-fromage.webp",
+        "x": 54.4,
+        "y": 70.3,
+        "width": 17.1,
+        "height": 16.4,
+        "inBackground": true
+      },
+      {
+        "word": "l'œuf",
+        "pt": "o ovo",
+        "sentence": "Lucas mange un œuf le matin.",
+        "sentencePt": "O Lucas come um ovo de manhã.",
+        "note": "Um œuf: o f soa. Vários œufs: o f e o s se calam!",
+        "image": "/images/lessons/mesa-oeuf.webp",
+        "x": 70.8,
+        "y": 69.8,
+        "width": 12.5,
+        "height": 16.4,
+        "inBackground": true
+      },
+      {
+        "word": "le yaourt",
+        "pt": "o iogurte",
+        "sentence": "Croissant aime le yaourt !",
+        "sentencePt": "O Croissant adora iogurte!",
+        "note": "Aqui o t do fim fala! O gato já aprendeu.",
+        "image": "/images/lessons/mesa-yaourt.webp",
+        "x": 85.2,
+        "y": 70.1,
+        "width": 12.1,
+        "height": 21.0,
+        "inBackground": true
+      },
+      {
+        "word": "le lait",
+        "pt": "o leite",
+        "sentence": "Il y a du lait dans le frigo.",
+        "sentencePt": "Tem leite na geladeira.",
+        "note": "Soa “lé”: o t do fim é mudo.",
+        "image": "/images/lessons/mesa-lait.webp",
+        "x": 19.4,
+        "y": 45.1,
+        "width": 12.9,
+        "height": 21.4,
+        "inBackground": true
+      },
+      {
+        "word": "le jus d'orange",
+        "pt": "o suco de laranja",
+        "sentence": "Je voudrais un jus d'orange.",
+        "sentencePt": "Eu gostaria de um suco de laranja.",
+        "note": "O s de jus é mudo. E o de vira d' antes de vogal.",
+        "image": "/images/lessons/mesa-jus.webp",
+        "x": 35.9,
+        "y": 45.1,
+        "width": 13.5,
+        "height": 21.1,
+        "inBackground": true
+      },
+      {
+        "word": "le thé",
+        "pt": "o chá",
+        "sentence": "Camille préfère le thé.",
+        "sentencePt": "A Camille prefere o chá.",
+        "note": "O h é mudo: soa “tê”.",
+        "image": "/images/lessons/mesa-the.webp",
+        "x": 52.1,
+        "y": 46.9,
+        "width": 16.2,
+        "height": 27.9,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "atrás, da esquerda para a direita: leite, suco de laranja, chá, mel e geleia de morango",
+      "na frente: baguete, manteiga, queijo, ovo e iogurte"
+    ],
+    "notInScene": [
+      "le café",
+      "les céréales",
+      "le sel"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "A mesa do petit-déjeuner"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a imagem e a palavra",
+      "words": [
+        "le beurre",
+        "le miel",
+        "le fromage",
+        "l'œuf",
+        "le lait",
+        "le yaourt"
+      ],
+      "articles": {
+        "title": "Agora sem a imagem: le, la ou l'?",
+        "options": [
+          "le",
+          "la",
+          "l'"
+        ],
+        "items": [
+          {
+            "id": "a1",
+            "noun": "fromage",
+            "answer": "le"
+          },
+          {
+            "id": "a2",
+            "noun": "confiture",
+            "answer": "la"
+          },
+          {
+            "id": "a3",
+            "noun": "œuf",
+            "answer": "l'"
+          },
+          {
+            "id": "a4",
+            "noun": "lait",
+            "answer": "le"
+          },
+          {
+            "id": "a5",
+            "noun": "baguette",
+            "answer": "la"
+          }
+        ]
+      }
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque na mesa",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Je voudrais du lait, s'il vous plaît.",
+          "pt": "Eu gostaria de leite, por favor.",
+          "question": "O que Camille está pedindo?",
+          "answer": "le lait"
+        },
+        {
+          "id": "e2",
+          "audio": "Lucas, tu as le beurre ?",
+          "pt": "Lucas, você está com a manteiga?",
+          "question": "O que ela está procurando?",
+          "answer": "le beurre"
+        },
+        {
+          "id": "e3",
+          "audio": "Un thé pour moi, s'il vous plaît.",
+          "pt": "Um chá para mim, por favor.",
+          "question": "E para beber, o que ela pede?",
+          "answer": "le thé"
+        },
+        {
+          "id": "e4",
+          "audio": "Croissant ! Non ! C'est mon fromage !",
+          "pt": "Croissant! Não! É o meu queijo!",
+          "question": "O que o gato quer roubar?",
+          "answer": "le fromage"
+        },
+        {
+          "id": "e5",
+          "audio": "Je préfère le pain avec du miel.",
+          "pt": "Eu prefiro o pão com mel.",
+          "question": "O que a Camille põe no pão?",
+          "answer": "le miel"
+        },
+        {
+          "id": "e6",
+          "audio": "Lucas mange toujours un œuf à huit heures.",
+          "pt": "O Lucas sempre come um ovo às oito.",
+          "question": "O que o Lucas sempre come?",
+          "answer": "l'œuf"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Faça o seu pedido",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Je mange du pain avec ___ confiture.",
+          "pt": "Eu como pão com geleia.",
+          "options": [
+            "du",
+            "de la",
+            "des"
+          ],
+          "answer": "de la",
+          "hint": "É le ou la confiture? A resposta está aí dentro!"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "J'achète ___ fromage.",
+          "pt": "Eu compro queijo.",
+          "options": [
+            "du",
+            "de la",
+            "de l'"
+          ],
+          "answer": "du",
+          "hint": "É le fromage. Lembra de du pain e du beurre?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Je voudrais",
+            "un thé",
+            "avec",
+            "du miel."
+          ],
+          "pt": "Eu gostaria de um chá com mel.",
+          "answer": "Je voudrais un thé avec du miel.",
+          "hint": "Comece pelo pedido educado. O mel vem no final."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Peça uma bebida e uma comida desta mesa, por favor.",
+          "model": [
+            "Je voudrais un jus d'orange et du fromage, s'il vous plaît."
+          ],
+          "mustHave": [
+            "uma bebida",
+            "uma comida",
+            "s'il vous plaît"
+          ],
+          "help": "Je voudrais…"
+        }
+      ],
+      "done": "Mesa cheia e tudo em francês! Só vigie o gato, que ele está de olho no queijo."
+    }
+  ]
+}

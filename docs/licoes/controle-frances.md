@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**56 prontas, 422 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**57 prontas, 421 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 57, Comidas e bebidas (`fr-a1-v5-045`), Tema 10: Café da manhã.
+**Próxima a criar:** lição 61, O que tem na geladeira? (`fr-a1-v6-013`), Tema 11: Cozinhar em casa.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 55 | 99 | 14 |
+| A1 | 56 | 98 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -120,7 +120,7 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 |---|---|---|---|---|
 | 55 | ✅ Pronta | DIAL | No café da esquina | `fr-a1-v5-043` |
 | 56 | ✅ Pronta | GRAM | Du pain, de la confiture | `fr-a1-v5-044` |
-| 57 | ⬜ Falta | VOC | Comidas e bebidas | `fr-a1-v5-045` |
+| 57 | ✅ Pronta | VOC | Comidas e bebidas | `fr-a1-v5-045` |
 | 58 | ✅ Pronta | EXPR | Je voudrais… | `fr-a1-v5-046` |
 | 59 | ✅ Pronta | VERB | Prendre | `fr-a1-v5-047` |
 | 60 | 🔁 Automática | REVIEW | Revisão dos temas 9 e 10 | `fr-a1-v5-048` |
