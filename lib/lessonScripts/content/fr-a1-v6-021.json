@@ -1,0 +1,267 @@
+{
+  "lessonId": "fr-a1-v6-021",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Como dizer “na casa de” com uma palavra só?",
+  "goal": "Dizer que você está na casa de alguém ou no médico.",
+  "startLabel": "Pegar o endereço",
+  "newItems": [
+    {
+      "word": "chez Camille",
+      "pt": "na casa da Camille",
+      "kind": "chunk"
+    },
+    {
+      "word": "chez moi",
+      "pt": "na minha casa",
+      "kind": "chunk"
+    },
+    {
+      "word": "chez lui",
+      "pt": "na casa dele",
+      "kind": "chunk"
+    },
+    {
+      "word": "chez le médecin",
+      "pt": "no médico",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Gente ou lugar?",
+      "subtitle": "Três endereços, duas palavrinhas. Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Ce soir, Lucas mange",
+          "mark": "chez",
+          "after": "Camille.",
+          "pt": "Hoje à noite, o Lucas come na casa da Camille.",
+          "tone": "blue",
+          "base": "uma pessoa"
+        },
+        {
+          "before": "Je vais",
+          "mark": "chez",
+          "after": "le médecin.",
+          "pt": "Eu vou ao médico.",
+          "tone": "pink",
+          "base": "uma pessoa"
+        },
+        {
+          "before": "Camille va",
+          "mark": "à",
+          "after": "la boulangerie.",
+          "pt": "A Camille vai à padaria.",
+          "tone": "yellow",
+          "base": "um lugar"
+        }
+      ],
+      "clue": "Olhe as etiquetas: quando aparece chez, e quando aparece à?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Nous mangeons ___ Lucas.",
+          "pt": "Nós comemos na casa do Lucas.",
+          "options": [
+            "à",
+            "chez",
+            "dans"
+          ],
+          "answer": "chez",
+          "hint": "Lucas é gente ou lugar?",
+          "base": "uma pessoa",
+          "right": "Boa! Com gente, é chez."
+        },
+        {
+          "id": "d2",
+          "sentence": "Je suis ___ la gare.",
+          "pt": "Eu estou na estação.",
+          "options": [
+            "chez",
+            "avec",
+            "à"
+          ],
+          "answer": "à",
+          "hint": "Ninguém se chama “estação”! Olhe a frase da padaria.",
+          "base": "um lugar",
+          "right": "Na mosca! Lugar pede à."
+        },
+        {
+          "id": "d3",
+          "sentence": "Croissant habite chez ___.",
+          "pt": "O Croissant mora na casa dele.",
+          "options": [
+            "lui",
+            "il",
+            "le"
+          ],
+          "answer": "lui",
+          "hint": "Chez se comporta como avec. O que il vira depois de avec?",
+          "base": "il",
+          "right": "Você ligou as duas lições! Chez também pede moi, toi, lui…"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Chez gosta de gente",
+      "subtitle": "Pessoa de um lado, lugar do outro. Toque em cada linha.",
+      "rows": [
+        {
+          "from": "moi",
+          "to": "chez",
+          "example": "chez moi",
+          "pt": "na minha casa",
+          "tone": "blue"
+        },
+        {
+          "from": "lui",
+          "to": "chez",
+          "example": "chez lui",
+          "pt": "na casa dele",
+          "tone": "pink"
+        },
+        {
+          "from": "eux",
+          "to": "chez",
+          "example": "chez eux",
+          "pt": "na casa deles",
+          "tone": "pink"
+        },
+        {
+          "from": "gare",
+          "to": "à",
+          "example": "à la gare",
+          "pt": "na estação",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Com nome e profissão também: chez Lucas, chez le médecin.",
+      "tip": "O z não se ouve: chez soa “chê”. Mas em chez elle, ele acorda: “chezél”!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Aqui o português coloca palavras demais. Corte sem dó!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “na casa da Camille”.",
+          "options": [
+            "chez de Camille",
+            "chez Camille"
+          ],
+          "answer": 1,
+          "right": "Curtinho e certo! O “de” já mora dentro de chez.",
+          "hint": "Volte à primeira frase da lição. Tinha alguma coisa entre chez e Camille?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “na minha casa”.",
+          "options": [
+            "chez moi",
+            "chez ma maison"
+          ],
+          "answer": 0,
+          "right": "Boa! A casa já está dentro de chez.",
+          "hint": "Depois de chez vem gente. Uma casa é gente?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “eu estou na padaria”.",
+          "options": [
+            "Je suis chez la boulangerie",
+            "Je suis à la boulangerie"
+          ],
+          "answer": 1,
+          "right": "Escapou! Padaria é lugar, então à.",
+          "hint": "A padaria é uma pessoa ou um lugar?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Conte por onde você anda hoje!",
+      "words": [
+        "chez",
+        "je vais",
+        "je suis",
+        "la fête"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Avise que hoje à noite você come na casa do Lucas.",
+          "models": [
+            "Ce soir, je mange chez Lucas.",
+            "Je mange chez Lucas ce soir."
+          ],
+          "mustHave": [
+            "ce soir",
+            "je mange",
+            "chez Lucas"
+          ],
+          "help": "Ce soir, je…"
+        },
+        {
+          "id": "c2",
+          "task": "A festa é na sua casa. Conte para a Camille!",
+          "models": [
+            "La fête est chez moi !",
+            "Camille, la fête est chez moi."
+          ],
+          "mustHave": [
+            "la fête",
+            "chez moi"
+          ],
+          "help": "La fête…"
+        },
+        {
+          "id": "c3",
+          "task": "Diga que você vai ao médico.",
+          "models": [
+            "Je vais chez le médecin."
+          ],
+          "mustHave": [
+            "je vais",
+            "chez le médecin"
+          ],
+          "help": "Je vais…"
+        }
+      ],
+      "done": "Uma palavra de quatro letras, e a porta de todo mundo se abre!"
+    }
+  ]
+}

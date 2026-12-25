@@ -30,7 +30,7 @@ import { scriptToHook } from './lib/lessonScripts/toHook';
 
 const ids = listSeedLessonIds();
 const recordings = new Map<string, string>();
-assert.equal(ids.length, 56);
+assert.equal(ids.length, 67);
 for (const id of ids) {
   assert.ok(hasLessonScript(id), `${id} is listed in ids.ts`);
   const script = getSeedLessonScript(id)!;

@@ -29,6 +29,7 @@ const SAY_AS: Record<string, string> = {
   sept: 'cette',
   vin: 'vingt',
   chaude: 'chôde',
+  "Il n'y a pas d'œufs.": "Il n'y a pas d'eux.",
   // Names of the letters.
   G: 'gé',
   J: 'ji',

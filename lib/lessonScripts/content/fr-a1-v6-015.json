@@ -1,0 +1,265 @@
+{
+  "lessonId": "fr-a1-v6-015",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Por que du pain vira pas de pain?",
+  "goal": "Dizer o que não tem, o que você não come e não bebe.",
+  "startLabel": "Procurar na geladeira",
+  "newItems": [
+    {
+      "word": "pas de pain",
+      "pt": "nada de pão",
+      "kind": "chunk"
+    },
+    {
+      "word": "pas de viande",
+      "pt": "nada de carne",
+      "kind": "chunk"
+    },
+    {
+      "word": "pas d'eau",
+      "pt": "nada de água",
+      "kind": "chunk"
+    },
+    {
+      "word": "pas d'œufs",
+      "pt": "nada de ovos",
+      "kind": "chunk"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Do cheio ao vazio",
+      "subtitle": "A geladeira do Lucas esvaziou de novo! Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Il n'y a",
+          "mark": "pas de",
+          "after": "pain.",
+          "pt": "Não tem pão.",
+          "tone": "blue",
+          "base": "du pain"
+        },
+        {
+          "before": "Je ne mange",
+          "mark": "pas de",
+          "after": "viande.",
+          "pt": "Eu não como carne.",
+          "tone": "pink",
+          "base": "de la viande"
+        },
+        {
+          "before": "Croissant ne boit",
+          "mark": "pas d'",
+          "after": "eau.",
+          "pt": "O Croissant não bebe água.",
+          "tone": "yellow",
+          "base": "de l'eau"
+        }
+      ],
+      "clue": "As etiquetas mostram a frase com sim. O que sobrou de du e de la?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Il n'y a pas ___ fromage.",
+          "pt": "Não tem queijo.",
+          "options": [
+            "du",
+            "de",
+            "le"
+          ],
+          "answer": "de",
+          "hint": "Olhe o pão da primeira frase. Du ficou como?",
+          "base": "du fromage",
+          "right": "Boa! Quantidade zero, palavrinha curta: de."
+        },
+        {
+          "id": "d2",
+          "sentence": "Il n'y a pas ___ œufs.",
+          "pt": "Não tem ovos.",
+          "options": [
+            "des",
+            "de",
+            "d'"
+          ],
+          "answer": "d'",
+          "hint": "Œufs começa com vogal, igual a eau!",
+          "base": "des œufs",
+          "right": "Na mosca! Antes de vogal, de vira d'."
+        },
+        {
+          "id": "d3",
+          "sentence": "Je n'aime pas ___ lait.",
+          "pt": "Eu não gosto de leite.",
+          "options": [
+            "le",
+            "de",
+            "du"
+          ],
+          "answer": "le",
+          "hint": "Olhe bem a etiqueta: ela tem du ou le?",
+          "base": "le lait",
+          "right": "Você achou a exceção! Le não muda: gosto não é quantidade."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Quantidade zero",
+      "subtitle": "No zero, todas viram de. Toque em cada linha.",
+      "rows": [
+        {
+          "from": "du",
+          "to": "pas de",
+          "example": "pas de pain",
+          "pt": "nada de pão",
+          "tone": "blue"
+        },
+        {
+          "from": "de la",
+          "to": "pas de",
+          "example": "pas de viande",
+          "pt": "nada de carne",
+          "tone": "pink"
+        },
+        {
+          "from": "de l'",
+          "to": "pas d'",
+          "example": "pas d'eau",
+          "pt": "nada de água",
+          "tone": "yellow"
+        },
+        {
+          "from": "des",
+          "to": "pas de",
+          "example": "pas de fruits",
+          "pt": "nada de frutas",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Quatro palavrinhas viram uma só: de. Ficou até mais fácil!",
+      "tip": "Com aimer nada muda: j'aime le lait, je n'aime pas le lait."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Agora o du quer voltar para a frase. Não deixe!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “não tem pão”.",
+          "options": [
+            "Il n'y a pas du pain",
+            "Il n'y a pas de pain"
+          ],
+          "answer": 1,
+          "right": "Escapou! Zero pão, então pas de.",
+          "hint": "Volte à geladeira vazia da primeira etapa. O du ainda estava lá?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “eu não bebo água”.",
+          "options": [
+            "Je ne bois pas d'eau",
+            "Je ne bois pas de l'eau"
+          ],
+          "answer": 0,
+          "right": "Boa! Pas d'eau, curtinho e certo.",
+          "hint": "O gato também não bebe! Como era a frase dele?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “eu não gosto de queijo”.",
+          "options": [
+            "Je n'aime pas de fromage",
+            "Je n'aime pas le fromage"
+          ],
+          "answer": 1,
+          "right": "Essa engana! O português tem “de”, mas aimer fica com le.",
+          "hint": "Aqui se fala de gosto, não de quantidade. Lembra do leite?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Hora de contar a verdade sobre a sua geladeira!",
+      "words": [
+        "pas de",
+        "il n'y a",
+        "je ne mange",
+        "je ne bois"
+      ],
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Avise a Camille: não tem leite na geladeira.",
+          "models": [
+            "Il n'y a pas de lait dans le frigo.",
+            "Camille, il n'y a pas de lait dans le frigo !"
+          ],
+          "mustHave": [
+            "pas de lait",
+            "dans le frigo"
+          ],
+          "help": "Il n'y a…"
+        },
+        {
+          "id": "c2",
+          "task": "Diga que você não come carne.",
+          "models": [
+            "Je ne mange pas de viande."
+          ],
+          "mustHave": [
+            "je ne mange pas de viande"
+          ],
+          "help": "Je ne mange…"
+        },
+        {
+          "id": "c3",
+          "task": "Diga que você não bebe café à noite.",
+          "models": [
+            "Je ne bois pas de café le soir.",
+            "Le soir, je ne bois pas de café."
+          ],
+          "mustHave": [
+            "je ne bois pas de café",
+            "le soir"
+          ],
+          "help": "Je ne bois…"
+        }
+      ],
+      "done": "Geladeira vazia, francês cheio! O pas de já é seu."
+    }
+  ]
+}

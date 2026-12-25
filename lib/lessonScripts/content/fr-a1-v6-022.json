@@ -1,0 +1,335 @@
+{
+  "lessonId": "fr-a1-v6-022",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "O que mesa, casaco e flores têm em comum?",
+  "goal": "Pôr a mesa, vestir uma roupa e colocar cada coisa no lugar.",
+  "startLabel": "Arregaçar as mangas",
+  "newItems": [
+    {
+      "word": "mettre",
+      "pt": "pôr, colocar, vestir",
+      "kind": "word"
+    },
+    {
+      "word": "mettre la table",
+      "pt": "pôr a mesa",
+      "kind": "chunk"
+    },
+    {
+      "word": "mettre un pull",
+      "pt": "vestir um suéter",
+      "kind": "chunk"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "mettre",
+      "pt": "pôr, colocar, vestir"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Um verbo faz-tudo",
+      "subtitle": "Antes do jantar, todo mundo ajuda! Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/visita-table.webp",
+          "sentence": "Camille met la table.",
+          "pt": "A Camille põe a mesa."
+        },
+        {
+          "image": "/images/lessons/visita-fleurs.webp",
+          "sentence": "Ils mettent les fleurs dans l'eau.",
+          "pt": "Eles colocam as flores na água."
+        },
+        {
+          "image": "/images/lessons/visita-pull.webp",
+          "sentence": "Lucas met un pull.",
+          "pt": "O Lucas veste um suéter."
+        },
+        {
+          "image": "/images/lessons/visita-manteau.webp",
+          "sentence": "Il met son manteau sur la chaise.",
+          "pt": "Ele coloca o casaco na cadeira."
+        }
+      ],
+      "tip": "Pôr, colocar, vestir: em francês, tudo isso é mettre. Três em um!"
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte mettre, pôr",
+      "subtitle": "Uma letra t ou duas? As cores contam o segredo.",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "met",
+          "ending": "s",
+          "options": [
+            "s",
+            "e",
+            "–"
+          ],
+          "audio": "je mets",
+          "hint": "Lembre de je prends e je bois."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "met",
+          "ending": "s",
+          "options": [
+            "–",
+            "s",
+            "ez"
+          ],
+          "audio": "tu mets",
+          "hint": "Tu e je são gêmeos aqui. E tu adora um s!"
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "met",
+          "ending": "–",
+          "options": [
+            "e",
+            "–",
+            "s"
+          ],
+          "audio": "elle met",
+          "hint": "Volte à cena da mesa: Camille met. Sobrou alguma letra?"
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "mett",
+          "ending": "ons",
+          "options": [
+            "ez",
+            "ent",
+            "ons"
+          ],
+          "audio": "nous mettons",
+          "hint": "O final preferido de nous: nous buvons."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "mett",
+          "ending": "ez",
+          "options": [
+            "ez",
+            "ons",
+            "–"
+          ],
+          "audio": "vous mettez",
+          "hint": "Pense em vous buvez."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "mett",
+          "ending": "ent",
+          "options": [
+            "ons",
+            "ent",
+            "ez"
+          ],
+          "audio": "ils mettent",
+          "hint": "Lembre da cena das flores: são dois!"
+        }
+      ],
+      "tip": "Je mets, tu mets e elle met soam iguais: “mé”. Em ils mettent, o t se ouve!"
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "mettre",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": [
+            "mets",
+            "met",
+            "mettez"
+          ],
+          "answer": "mets"
+        },
+        {
+          "id": "s2",
+          "subject": "Camille",
+          "options": [
+            "mets",
+            "met",
+            "mettent"
+          ],
+          "answer": "met"
+        },
+        {
+          "id": "s3",
+          "subject": "nous",
+          "options": [
+            "mettez",
+            "mettons",
+            "mettent"
+          ],
+          "answer": "mettons"
+        },
+        {
+          "id": "s4",
+          "subject": "tu",
+          "options": [
+            "mettez",
+            "met",
+            "mets"
+          ],
+          "answer": "mets"
+        },
+        {
+          "id": "s5",
+          "subject": "vous",
+          "options": [
+            "mettez",
+            "mettons",
+            "mets"
+          ],
+          "answer": "mettez"
+        },
+        {
+          "id": "s6",
+          "subject": "Lucas et Camille",
+          "options": [
+            "met",
+            "mettons",
+            "mettent"
+          ],
+          "answer": "mettent"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "mettons",
+            "met",
+            "mets"
+          ],
+          "answer": "met"
+        },
+        {
+          "id": "s8",
+          "subject": "mes amis",
+          "options": [
+            "mettent",
+            "met",
+            "mettez"
+          ],
+          "answer": "mettent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Antes do jantar",
+      "subtitle": "O Lucas conta como foi a chegada. Complete com a forma certa!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Je ___ mon manteau là.",
+          "pt": "Eu coloco o meu casaco ali.",
+          "options": [
+            "met",
+            "mets",
+            "mettons"
+          ],
+          "answer": "mets",
+          "hint": "Quem fala é je, o gêmeo de tu.",
+          "time": "19 h 00",
+          "image": "/images/lessons/visita-manteau.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Nous ___ les fleurs dans l'eau.",
+          "pt": "Nós colocamos as flores na água.",
+          "options": [
+            "mettons",
+            "mettent",
+            "mettez"
+          ],
+          "answer": "mettons",
+          "hint": "Com nous, qual é o final de sempre?",
+          "time": "19 h 05",
+          "image": "/images/lessons/visita-fleurs.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Camille ___ la table.",
+          "pt": "A Camille põe a mesa.",
+          "options": [
+            "mets",
+            "mettent",
+            "met"
+          ],
+          "answer": "met",
+          "hint": "Uma pessoa só, e nenhuma letra a mais.",
+          "time": "19 h 15",
+          "image": "/images/lessons/visita-table.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "J'ai froid, je ___ un pull.",
+          "pt": "Estou com frio, visto um suéter.",
+          "options": [
+            "mets",
+            "mettez",
+            "met"
+          ],
+          "answer": "mets",
+          "hint": "A primeira frase tinha o mesmo pronome!",
+          "time": "19 h 30",
+          "image": "/images/lessons/visita-pull.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "Você está com frio! Diga isso e conte o que você veste.",
+        "models": [
+          "J'ai froid, je mets un pull.",
+          "J'ai froid ! Je mets mon manteau."
+        ],
+        "mustHave": [
+          "j'ai froid",
+          "je mets",
+          "uma roupa"
+        ],
+        "help": "J'ai froid, je…"
+      },
+      "done": "Mesa posta, flores na água e suéter no corpo. Que ajuda!"
+    }
+  ]
+}

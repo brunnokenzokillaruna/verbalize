@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**56 prontas, 422 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**67 prontas, 411 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 57, Comidas e bebidas (`fr-a1-v5-045`), Tema 10: Café da manhã.
+**Próxima a criar:** lição 73, Na feira (`fr-a1-v5-049`), Tema 13: Feira e supermercado.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 55 | 99 | 14 |
+| A1 | 66 | 88 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -120,7 +120,7 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 |---|---|---|---|---|
 | 55 | ✅ Pronta | DIAL | No café da esquina | `fr-a1-v5-043` |
 | 56 | ✅ Pronta | GRAM | Du pain, de la confiture | `fr-a1-v5-044` |
-| 57 | ⬜ Falta | VOC | Comidas e bebidas | `fr-a1-v5-045` |
+| 57 | ✅ Pronta | VOC | Comidas e bebidas | `fr-a1-v5-045` |
 | 58 | ✅ Pronta | EXPR | Je voudrais… | `fr-a1-v5-046` |
 | 59 | ✅ Pronta | VERB | Prendre | `fr-a1-v5-047` |
 | 60 | 🔁 Automática | REVIEW | Revisão dos temas 9 e 10 | `fr-a1-v5-048` |
@@ -129,22 +129,22 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 61 | ⬜ Falta | DIAL | O que tem na geladeira? | `fr-a1-v6-013` |
-| 62 | ⬜ Falta | VERB | Boire | `fr-a1-v6-014` |
-| 63 | ⬜ Falta | GRAM | Pas de viande | `fr-a1-v6-015` |
+| 61 | ✅ Pronta | DIAL | O que tem na geladeira? | `fr-a1-v6-013` |
+| 62 | ✅ Pronta | VERB | Boire | `fr-a1-v6-014` |
+| 63 | ✅ Pronta | GRAM | Pas de viande | `fr-a1-v6-015` |
 | 64 | ✅ Pronta | VOC | Na cozinha | `fr-a1-v6-016` |
-| 65 | ⬜ Falta | VERB | Nous mangeons | `fr-a1-v6-017` |
-| 66 | ⬜ Falta | MISS | Preparar o jantar | `fr-a1-v6-018` |
+| 65 | ✅ Pronta | VERB | Nous mangeons | `fr-a1-v6-017` |
+| 66 | ✅ Pronta | MISS | Preparar o jantar | `fr-a1-v6-018` |
 
 ## Tema 12: Visitar um amigo (A1)
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 67 | ⬜ Falta | DIAL | Entre, fais comme chez toi | `fr-a1-v6-019` |
-| 68 | ⬜ Falta | GRAM | Moi, toi, lui | `fr-a1-v6-020` |
-| 69 | ⬜ Falta | GRAM | Chez moi | `fr-a1-v6-021` |
-| 70 | ⬜ Falta | VERB | Mettre | `fr-a1-v6-022` |
-| 71 | ⬜ Falta | EXPR | Moi aussi, moi non plus | `fr-a1-v6-023` |
+| 67 | ✅ Pronta | DIAL | Entre, fais comme chez toi | `fr-a1-v6-019` |
+| 68 | ✅ Pronta | GRAM | Moi, toi, lui | `fr-a1-v6-020` |
+| 69 | ✅ Pronta | GRAM | Chez moi | `fr-a1-v6-021` |
+| 70 | ✅ Pronta | VERB | Mettre | `fr-a1-v6-022` |
+| 71 | ✅ Pronta | EXPR | Moi aussi, moi non plus | `fr-a1-v6-023` |
 | 72 | 🔁 Automática | REVIEW | Revisão dos temas 11 e 12 | `fr-a1-v6-024` |
 
 ## Tema 13: Feira e supermercado (A1)

@@ -43,7 +43,7 @@ export function ObserveStage({ script, stage, onNext }: StageProps<StageOf<'obse
       <StageTitle sub={stage.subtitle}>{stage.title}</StageTitle>
       <ul className="short:gap-1.5 grid gap-2.5 lg:grid-cols-2 lg:gap-3">
         {stage.sentences.map((s, i) => (
-          <li key={s.base}>
+          <li key={s.before + s.after}>
             <button
               type="button"
               onClick={() => {

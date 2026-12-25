@@ -1,0 +1,339 @@
+{
+  "lessonId": "fr-a1-v6-013",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "O que dá para jantar com esta geladeira?",
+  "goal": "Decidir o jantar com o que tem em casa.",
+  "startLabel": "Abrir a geladeira",
+  "newItems": [
+    {
+      "word": "ce soir",
+      "pt": "hoje à noite",
+      "kind": "chunk"
+    },
+    {
+      "word": "on mange quoi ?",
+      "pt": "o que a gente vai comer?",
+      "kind": "expression"
+    },
+    {
+      "word": "la viande",
+      "pt": "a carne",
+      "kind": "word"
+    },
+    {
+      "word": "une omelette au fromage",
+      "pt": "uma omelete de queijo",
+      "kind": "chunk"
+    },
+    {
+      "word": "super !",
+      "pt": "ótimo!",
+      "kind": "expression"
+    },
+    {
+      "word": "sans",
+      "pt": "sem",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "camille",
+      "text": "Lucas, j'ai faim ! On mange quoi ce soir ?",
+      "pt": "Lucas, estou com fome! O que a gente vai comer hoje à noite?"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Bonne question ! Il y a quoi dans le frigo ?",
+      "pt": "Boa pergunta! O que tem na geladeira?"
+    },
+    {
+      "id": "l3",
+      "who": "camille",
+      "text": "Il y a des œufs, du lait et du fromage.",
+      "pt": "Tem ovos, leite e queijo."
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Et de la viande ?",
+      "pt": "E carne?"
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Non, il n'y a pas de viande. Et il n'y a pas de pain !",
+      "pt": "Não, não tem carne. E não tem pão!"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "J'ai une idée : une omelette au fromage !",
+      "pt": "Tenho uma ideia: uma omelete de queijo!"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Super ! J'adore l'omelette !",
+      "pt": "Ótimo! Eu adoro omelete!"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Camille, où est le fromage ?",
+      "pt": "Camille, onde está o queijo?",
+      "sceneBreak": "Cinco minutos depois"
+    },
+    {
+      "id": "l9",
+      "who": "camille",
+      "text": "Sur la table !",
+      "pt": "Na mesa!"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Non, il n'y a pas de fromage sur la table !",
+      "pt": "Não, não tem queijo na mesa!"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Oh non ! Croissant est sous la table, avec le fromage !",
+      "pt": "Ah, não! O Croissant está embaixo da mesa, com o queijo!"
+    },
+    {
+      "id": "l12",
+      "who": "lucas",
+      "text": "Alors, une omelette… sans fromage !",
+      "pt": "Então, uma omelete… sem queijo!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Hora do jantar na casa do Lucas, e a barriga já está roncando! Só escute.",
+      "image": "/images/lessons/jantar-frigo.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "frigo",
+        "train",
+        "œufs",
+        "fromage",
+        "hôtel",
+        "pain"
+      ],
+      "answers": [
+        "frigo",
+        "œufs",
+        "fromage",
+        "pain"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/jantar-frigo.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "O que falta na geladeira?",
+          "options": [
+            "Leite",
+            "Carne",
+            "Ovos"
+          ],
+          "answer": 1,
+          "right": "Que ouvido! Pas de viande: nada de carne.",
+          "hint": "Lucas pergunta por uma comida, e Camille responde que não tem."
+        },
+        {
+          "id": "q2",
+          "question": "Qual é a ideia do Lucas?",
+          "options": [
+            "Uma pizza",
+            "Uma salada",
+            "Uma omelete"
+          ],
+          "answer": 2,
+          "right": "Na mosca! E a palavra é quase igual em português.",
+          "hint": "Pense no que dá para fazer com ovos e queijo!"
+        },
+        {
+          "id": "q3",
+          "question": "Quem pegou o queijo?",
+          "options": [
+            "O gato",
+            "A Camille",
+            "O vizinho"
+          ],
+          "answer": 0,
+          "right": "Croissant ataca de novo! E a omelete ficou sem queijo.",
+          "hint": "Alguém está embaixo da mesa… Ouça o finzinho!"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "On mange quoi",
+          "pt": "“O que a gente vai comer?” É assim que se fala em casa."
+        },
+        {
+          "line": "l1",
+          "phrase": "ce soir",
+          "pt": "“Hoje à noite”."
+        },
+        {
+          "line": "l2",
+          "phrase": "Bonne question",
+          "pt": "“Boa pergunta”. Ótimo para ganhar tempo!"
+        },
+        {
+          "line": "l3",
+          "phrase": "des œufs",
+          "pt": "“Ovos”. No plural, o f e o s se calam: soa “dezê”."
+        },
+        {
+          "line": "l5",
+          "phrase": "pas de viande",
+          "pt": "“Nada de carne”. Repare no de sozinho!"
+        },
+        {
+          "line": "l6",
+          "phrase": "une omelette au fromage",
+          "pt": "“Uma omelete de queijo”. O recheio vem com au."
+        },
+        {
+          "line": "l11",
+          "phrase": "sous la table",
+          "pt": "“Embaixo da mesa”. O lugar preferido do ladrão!"
+        },
+        {
+          "line": "l12",
+          "phrase": "sans fromage",
+          "pt": "“Sem queijo”. Sans é o contrário de avec."
+        }
+      ],
+      "tip": "Du fromage, mas pas de fromage: o du sumiu! Logo você vai saber por quê."
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Agora a cozinha é a sua, e a Camille chegou com fome! Decida o jantar com ela.",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "camille",
+          "cue": "J'ai faim ! On mange quoi ce soir ?",
+          "cuePt": "Estou com fome! O que a gente vai comer hoje à noite?",
+          "task": "Sugira uma omelete de queijo.",
+          "model": "Une omelette au fromage !",
+          "alsoOk": [
+            "J'ai une idée : une omelette au fromage !",
+            "On mange une omelette au fromage !"
+          ],
+          "mustHave": [
+            "une omelette",
+            "au fromage"
+          ],
+          "help": "Une omelette…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "Super ! Il y a des œufs ?",
+          "cuePt": "Ótimo! Tem ovos?",
+          "task": "Diga que sim, tem ovos na geladeira.",
+          "model": "Oui, il y a des œufs dans le frigo.",
+          "alsoOk": [
+            "Oui, dans le frigo.",
+            "Oui, il y a des œufs !"
+          ],
+          "mustHave": [
+            "oui",
+            "des œufs ou dans le frigo"
+          ],
+          "help": "Oui, il y a…"
+        },
+        {
+          "id": "t3",
+          "speaker": "camille",
+          "cue": "Et du pain ?",
+          "cuePt": "E pão?",
+          "task": "Diga que não tem pão.",
+          "model": "Non, il n'y a pas de pain.",
+          "alsoOk": [
+            "Il n'y a pas de pain.",
+            "Non, pas de pain !"
+          ],
+          "mustHave": [
+            "pas de pain"
+          ],
+          "help": "Non, il n'y a…"
+        },
+        {
+          "id": "t4",
+          "speaker": "camille",
+          "cue": "Et le fromage, il est où ?",
+          "cuePt": "E o queijo, onde está?",
+          "task": "Diga que ele está na mesa.",
+          "model": "Il est sur la table.",
+          "alsoOk": [
+            "Le fromage est sur la table.",
+            "Sur la table !"
+          ],
+          "mustHave": [
+            "sur la table"
+          ],
+          "help": "Il est…"
+        },
+        {
+          "id": "t5",
+          "speaker": "camille",
+          "cue": "On mange à quelle heure ?",
+          "cuePt": "A que horas a gente come?",
+          "task": "Diga que às sete e meia.",
+          "model": "À sept heures et demie.",
+          "alsoOk": [
+            "On mange à sept heures et demie."
+          ],
+          "mustHave": [
+            "sept heures et demie (sept heures trente também vale)"
+          ],
+          "help": "À sept…"
+        }
+      ],
+      "done": "Jantar decidido em francês! Agora vigie esse queijo com carinho."
+    }
+  ]
+}

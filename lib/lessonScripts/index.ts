@@ -48,11 +48,22 @@ import jeMeLeve from './content/fr-a1-v5-039.json';
 import toujoursSouventJamais from './content/fr-a1-v5-040.json';
 import jAchete from './content/fr-a1-v5-041.json';
 import minhaRotina from './content/fr-a1-v5-042.json';
+import comidasEBebidas from './content/fr-a1-v5-045.json';
 import cafe from './content/fr-a1-v5-043.json';
 import partitivos from './content/fr-a1-v5-044.json';
 import pedidos from './content/fr-a1-v5-046.json';
 import prendre from './content/fr-a1-v5-047.json';
+import oQueTemNaGeladeira from './content/fr-a1-v6-013.json';
+import boire from './content/fr-a1-v6-014.json';
+import pasDeViande from './content/fr-a1-v6-015.json';
 import cozinha from './content/fr-a1-v6-016.json';
+import nousMangeons from './content/fr-a1-v6-017.json';
+import prepararOJantar from './content/fr-a1-v6-018.json';
+import entreFaisCommeChezToi from './content/fr-a1-v6-019.json';
+import moiToiLui from './content/fr-a1-v6-020.json';
+import chezMoi from './content/fr-a1-v6-021.json';
+import mettre from './content/fr-a1-v6-022.json';
+import moiAussiMoiNonPlus from './content/fr-a1-v6-023.json';
 import escola from './content/fr-b1-v5-299.json';
 import { parseLessonScript } from './check';
 import { hasLessonScript } from './ids';
@@ -111,11 +122,22 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     toujoursSouventJamais,
     jAchete,
     minhaRotina,
+    comidasEBebidas,
     cafe,
     partitivos,
     pedidos,
     prendre,
+    oQueTemNaGeladeira,
+    boire,
+    pasDeViande,
     cozinha,
+    nousMangeons,
+    prepararOJantar,
+    entreFaisCommeChezToi,
+    moiToiLui,
+    chezMoi,
+    mettre,
+    moiAussiMoiNonPlus,
     escola,
   ].map((s) => [s.lessonId, s]),
 );
