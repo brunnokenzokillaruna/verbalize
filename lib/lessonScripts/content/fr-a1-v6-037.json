@@ -1,0 +1,294 @@
+{
+  "lessonId": "fr-a1-v6-037",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como se inscrever num curso?",
+  "goal": "Perguntar dia, hora e preço, e fazer uma inscrição.",
+  "startLabel": "Entrar na escola",
+  "newItems": [
+    {
+      "word": "le cours",
+      "pt": "a aula, o curso",
+      "kind": "word"
+    },
+    {
+      "word": "s'inscrire",
+      "pt": "inscrever-se",
+      "kind": "word"
+    },
+    {
+      "word": "l'inscription",
+      "pt": "a inscrição",
+      "kind": "word"
+    },
+    {
+      "word": "le stylo",
+      "pt": "a caneta",
+      "kind": "word"
+    },
+    {
+      "word": "par mois",
+      "pt": "por mês",
+      "kind": "expression"
+    },
+    {
+      "word": "parfait",
+      "pt": "perfeito",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "agente",
+      "name": "Agente",
+      "image": "/images/lessons/rosto-agente.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "agente",
+      "text": "Bonjour, monsieur ! C'est pour le cours de français ?",
+      "pt": "Bom dia, senhor! É para o curso de francês?"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Oui ! Pour mes amis brésiliens.",
+      "pt": "É! Para os meus amigos brasileiros."
+    },
+    {
+      "id": "l3",
+      "who": "agente",
+      "text": "Très bien ! Ils parlent un peu français ?",
+      "pt": "Muito bem! Eles falam um pouco de francês?"
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Oui, ils parlent bien ! Quels sont les jours ?",
+      "pt": "Falam, eles falam bem! Quais são os dias?"
+    },
+    {
+      "id": "l5",
+      "who": "agente",
+      "text": "Le cours est le lundi et le jeudi, à dix-neuf heures.",
+      "pt": "A aula é às segundas e quintas, às sete da noite."
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "Et c'est combien ?",
+      "pt": "E quanto custa?"
+    },
+    {
+      "id": "l7",
+      "who": "agente",
+      "text": "Cent dollars par mois.",
+      "pt": "Cem dólares por mês."
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Parfait ! On s'inscrit où ?",
+      "pt": "Perfeito! Onde a gente se inscreve?"
+    },
+    {
+      "id": "l9",
+      "who": "agente",
+      "text": "Ici ! Voici la fiche d'inscription et un stylo.",
+      "pt": "Aqui! Aqui estão a ficha de inscrição e uma caneta."
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Merci ! Et le professeur, il est comment ?",
+      "pt": "Obrigado! E o professor, como ele é?"
+    },
+    {
+      "id": "l11",
+      "who": "agente",
+      "text": "Il est très drôle, et il a un bel accent !",
+      "pt": "Ele é muito engraçado e tem um belo sotaque!"
+    },
+    {
+      "id": "l12",
+      "who": "lucas",
+      "text": "Oh, merci ! Euh… Merci, madame !",
+      "pt": "Ah, obrigado! Ahn… Obrigado, senhora!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "O Lucas entra na escola do bairro. A secretária está pronta, a caneta também! Só escute.",
+      "image": "/images/lessons/curso-secretaria.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": ["cours", "lundi", "parapluie", "stylo", "professeur", "fromage"],
+      "answers": ["cours", "lundi", "stylo", "professeur"]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/curso-secretaria.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Para quem é o curso?",
+          "options": ["Para o Lucas", "Para os amigos dele", "Para a Camille"],
+          "answer": 1,
+          "right": "Que ouvido! Pour mes amis brésiliens. Será que é você?",
+          "hint": "O Lucas já fala francês desde pequeno!"
+        },
+        {
+          "id": "q2",
+          "question": "Quando são as aulas?",
+          "options": ["Segunda e quinta", "Terça e sexta", "Só no sábado"],
+          "answer": 0,
+          "right": "Na mosca! Le lundi et le jeudi.",
+          "hint": "Um dos dias é o que ninguém ama no domingo à noite."
+        },
+        {
+          "id": "q3",
+          "question": "Como é o professor?",
+          "options": ["Muito sério", "Engraçado, com um belo sotaque", "Tímido"],
+          "answer": 1,
+          "right": "Hum… E por que o Lucas ficou tão contente?",
+          "hint": "Ouça o elogio. Quem disse merci?"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "le cours de français",
+          "pt": "“O curso de francês”. O s do fim é mudo: “cur”."
+        },
+        {
+          "line": "l5",
+          "phrase": "le lundi et le jeudi",
+          "pt": "“Às segundas e quintas”. Toda semana!"
+        },
+        {
+          "line": "l7",
+          "phrase": "par mois",
+          "pt": "“Por mês”. Também: par jour, par semaine."
+        },
+        {
+          "line": "l8",
+          "phrase": "On s'inscrit où",
+          "pt": "“Onde a gente se inscreve?” Do verbo s'inscrire."
+        },
+        {
+          "line": "l9",
+          "phrase": "la fiche d'inscription",
+          "pt": "“A ficha de inscrição”. Quase português!"
+        },
+        {
+          "line": "l9",
+          "phrase": "un stylo",
+          "pt": "“Uma caneta”. É masculino em francês."
+        },
+        {
+          "line": "l11",
+          "phrase": "un bel accent",
+          "pt": "“Um belo sotaque”. Bel, porque accent começa com vogal."
+        }
+      ],
+      "tip": "Un cours é uma aula ou um curso. O s já está na palavra: un cours, deux cours."
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Agora é você quem vai se inscrever. A secretária está esperando!",
+      "speaker": "agente",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "agente",
+          "cue": "Bonjour ! Je peux vous aider ?",
+          "cuePt": "Bom dia! Posso ajudar?",
+          "task": "Diga que é para o curso de francês.",
+          "model": "Bonjour ! C'est pour le cours de français.",
+          "alsoOk": [
+            "C'est pour le cours de français.",
+            "Oui, bonjour ! Je voudrais m'inscrire au cours de français."
+          ],
+          "mustHave": ["le cours de français"],
+          "help": "C'est pour…"
+        },
+        {
+          "id": "t2",
+          "speaker": "agente",
+          "cue": "Parfait ! Vous parlez un peu français ?",
+          "cuePt": "Perfeito! Você fala um pouco de francês?",
+          "task": "Diga que sim, um pouco.",
+          "model": "Oui, un peu.",
+          "alsoOk": ["Oui, je parle un peu français.", "Oui, un petit peu."],
+          "mustHave": ["oui", "un peu"],
+          "help": "Oui, un…"
+        },
+        {
+          "id": "t3",
+          "speaker": "agente",
+          "cue": "Très bien ! Vous avez des questions ?",
+          "cuePt": "Muito bem! Tem perguntas?",
+          "task": "Pergunte a que horas é a aula.",
+          "model": "Le cours est à quelle heure ?",
+          "alsoOk": [
+            "C'est à quelle heure ?",
+            "À quelle heure est le cours ?",
+            "Oui, le cours est à quelle heure ?"
+          ],
+          "mustHave": ["à quelle heure"],
+          "help": "Le cours est…"
+        },
+        {
+          "id": "t4",
+          "speaker": "agente",
+          "cue": "À dix-neuf heures. Autre chose ?",
+          "cuePt": "Às sete da noite. Mais alguma coisa?",
+          "task": "Pergunte quanto custa.",
+          "model": "C'est combien ?",
+          "alsoOk": ["Oui, c'est combien ?", "Combien ça coûte ?", "C'est combien par mois ?"],
+          "mustHave": ["combien"],
+          "help": "C'est…"
+        },
+        {
+          "id": "t5",
+          "speaker": "agente",
+          "cue": "Cent dollars par mois. Voici la fiche d'inscription !",
+          "cuePt": "Cem dólares por mês. Aqui está a ficha de inscrição!",
+          "task": "Você está sem caneta. Pergunte se ela tem uma!",
+          "model": "Vous avez un stylo ?",
+          "alsoOk": [
+            "Merci ! Vous avez un stylo ?",
+            "Est-ce que vous avez un stylo ?",
+            "Merci, vous avez un stylo, s'il vous plaît ?"
+          ],
+          "mustHave": ["vous avez", "un stylo"],
+          "help": "Vous avez…"
+        }
+      ],
+      "done": "Inscrição feita! Já pode escolher um lugar na primeira fila."
+    }
+  ]
+}

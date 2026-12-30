@@ -1,0 +1,261 @@
+{
+  "lessonId": "fr-a1-v5-089",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Posso? Consigo? Um verbo resolve?",
+  "goal": "Dizer o que você pode fazer e pedir licença.",
+  "startLabel": "Pedir licença",
+  "newItems": [
+    {
+      "word": "pouvoir",
+      "pt": "poder, conseguir",
+      "kind": "word"
+    },
+    {
+      "word": "Je peux entrer ?",
+      "pt": "Posso entrar?",
+      "kind": "expression"
+    },
+    {
+      "word": "Tu peux venir ?",
+      "pt": "Você pode vir?",
+      "kind": "expression"
+    },
+    {
+      "word": "entrer",
+      "pt": "entrar",
+      "kind": "word"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "pouvoir",
+      "pt": "poder, conseguir"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Pode ou não pode?",
+      "subtitle": "Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/jantar-frigo.webp",
+          "sentence": "On ne peut pas dîner !",
+          "pt": "A gente não pode jantar!"
+        },
+        {
+          "image": "/images/lessons/rotina-reveil-chat.webp",
+          "sentence": "Lucas ne peut pas dormir.",
+          "pt": "O Lucas não consegue dormir."
+        },
+        {
+          "image": "/images/lessons/prendre-photo.webp",
+          "sentence": "Je peux prendre une photo ?",
+          "pt": "Posso tirar uma foto?"
+        },
+        {
+          "image": "/images/lessons/jantar-on-commence.webp",
+          "sentence": "Ils peuvent manger une omelette.",
+          "pt": "Eles podem comer uma omelete."
+        }
+      ],
+      "tip": "Como depois de aimer, o segundo verbo fica inteiro: je peux dormir."
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte pouvoir, poder",
+      "subtitle": "Ele é irmão de vouloir: je veux, je peux!",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "peu",
+          "ending": "x",
+          "options": ["x", "s", "t"],
+          "audio": "je peux",
+          "hint": "Lembra de je veux? O mesmo fim."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "peu",
+          "ending": "x",
+          "options": ["s", "x", "t"],
+          "audio": "tu peux",
+          "hint": "Je e tu são gêmeos outra vez."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "peu",
+          "ending": "t",
+          "options": ["x", "t", "s"],
+          "audio": "on peut",
+          "hint": "Volte à geladeira: on ne peut pas."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "pouv",
+          "ending": "ons",
+          "options": ["ons", "ent", "ez"],
+          "audio": "nous pouvons",
+          "hint": "O final preferido de nous."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "pouv",
+          "ending": "ez",
+          "options": ["es", "ez", "ons"],
+          "audio": "vous pouvez",
+          "hint": "E vous fica com o ez de sempre."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "peuv",
+          "ending": "ent",
+          "options": ["ont", "ez", "ent"],
+          "audio": "ils peuvent",
+          "hint": "O v aparece e o final é mudo."
+        }
+      ],
+      "tip": "Peux e peut têm o mesmo som: a boca faz biquinho para dizer “ê”."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "pouvoir",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": ["peut", "peux", "peuvent"],
+          "answer": "peux"
+        },
+        {
+          "id": "s2",
+          "subject": "nous",
+          "options": ["pouvons", "pouvez", "peuvent"],
+          "answer": "pouvons"
+        },
+        {
+          "id": "s3",
+          "subject": "Croissant",
+          "options": ["peux", "pouvez", "peut"],
+          "answer": "peut"
+        },
+        {
+          "id": "s4",
+          "subject": "vous",
+          "options": ["pouvez", "peuvent", "pouvons"],
+          "answer": "pouvez"
+        },
+        {
+          "id": "s5",
+          "subject": "mes voisins",
+          "options": ["peut", "peuvent", "pouvons"],
+          "answer": "peuvent"
+        },
+        {
+          "id": "s6",
+          "subject": "tu",
+          "options": ["peux", "peut", "pouvez"],
+          "answer": "peux"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": ["pouvons", "peut", "peux"],
+          "answer": "peut"
+        },
+        {
+          "id": "s8",
+          "subject": "Lucas et Camille",
+          "options": ["peut", "pouvez", "peuvent"],
+          "answer": "peuvent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Quem pode ir ao jogo?",
+      "subtitle": "Complete com a forma certa, antes de a bola rolar!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Tu ___ venir, Lucas ?",
+          "pt": "Você pode vir, Lucas?",
+          "options": ["peut", "peux", "pouvez"],
+          "answer": "peux",
+          "hint": "A pergunta é para tu, o gêmeo de je.",
+          "time": "9 h 00",
+          "image": "/images/lessons/faire-sport.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Vous ___ jouer !",
+          "pt": "Vocês podem jogar!",
+          "options": ["pouvez", "peuvent", "pouvons"],
+          "answer": "pouvez",
+          "hint": "Vous quer o final ez.",
+          "time": "11 h 00",
+          "image": "/images/lessons/vizinhos-foto.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Il ne ___ pas marcher !",
+          "pt": "Ele não consegue andar!",
+          "options": ["peux", "peuvent", "peut"],
+          "answer": "peut",
+          "hint": "É um só: ele.",
+          "time": "18 h 00",
+          "image": "/images/lessons/avoir-sommeil.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Ils ___ dormir.",
+          "pt": "Eles podem dormir.",
+          "options": ["peut", "peuvent", "pouvons"],
+          "answer": "peuvent",
+          "hint": "São dois, o Lucas e o gato!",
+          "time": "22 h 00",
+          "image": "/images/lessons/dormir-gato.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "Você está na porta da Camille. Pergunte se pode entrar.",
+        "models": ["Je peux entrer ?", "Est-ce que je peux entrer ?", "Je peux entrer, Camille ?"],
+        "mustHave": ["je peux entrer"],
+        "help": "Je peux…"
+      },
+      "done": "Com pouvoir na bagagem, todas as portas se abrem!"
+    }
+  ]
+}

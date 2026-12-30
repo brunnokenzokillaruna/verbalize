@@ -1,0 +1,293 @@
+{
+  "lessonId": "fr-a1-v5-085",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "O que você faz quando não está trabalhando?",
+  "goal": "Contar o que você gosta e o que detesta fazer no tempo livre.",
+  "startLabel": "Desligar o computador",
+  "newItems": [
+    {
+      "word": "le temps libre",
+      "pt": "o tempo livre",
+      "kind": "word"
+    },
+    {
+      "word": "nager",
+      "pt": "nadar",
+      "kind": "word"
+    },
+    {
+      "word": "danser",
+      "pt": "dançar",
+      "kind": "word"
+    },
+    {
+      "word": "dormir",
+      "pt": "dormir",
+      "kind": "word"
+    },
+    {
+      "word": "la musique",
+      "pt": "a música",
+      "kind": "word"
+    },
+    {
+      "word": "le match",
+      "pt": "o jogo",
+      "kind": "word"
+    },
+    {
+      "word": "jouer au foot",
+      "pt": "jogar futebol",
+      "kind": "collocation"
+    },
+    {
+      "word": "détester",
+      "pt": "detestar",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "camille",
+      "text": "Lucas, tu travailles trop ! Tu fais quoi pendant ton temps libre ?",
+      "pt": "Lucas, você trabalha demais! O que você faz no seu tempo livre?"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Moi ? J'aime manger !",
+      "pt": "Eu? Eu gosto de comer!"
+    },
+    {
+      "id": "l3",
+      "who": "camille",
+      "text": "Ce n'est pas un sport ! Tu aimes nager ?",
+      "pt": "Isso não é um esporte! Você gosta de nadar?"
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Non, je déteste nager. L'eau est trop froide !",
+      "pt": "Não, eu detesto nadar. A água é fria demais!"
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Et danser ? Moi, j'adore danser !",
+      "pt": "E dançar? Eu adoro dançar!"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "Danser ? Non… Mais j'aime la musique !",
+      "pt": "Dançar? Não… Mas eu gosto de música!"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Et le foot ?",
+      "pt": "E futebol?"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Oui ! À Montréal, je joue au foot avec mes cousins.",
+      "pt": "Gosto! Em Montreal, eu jogo futebol com os meus primos."
+    },
+    {
+      "id": "l9",
+      "who": "camille",
+      "text": "Super ! Dimanche, mes voisins font un match au parc.",
+      "pt": "Ótimo! No domingo, os meus vizinhos fazem um jogo no parque."
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Dimanche matin ? Mais j'adore dormir !",
+      "pt": "Domingo de manhã? Mas eu adoro dormir!"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Le match est à trois heures, Lucas !",
+      "pt": "O jogo é às três da tarde, Lucas!"
+    },
+    {
+      "id": "l12",
+      "who": "lucas",
+      "text": "Ah, d'accord ! Je viens !",
+      "pt": "Ah, então está bem! Eu vou!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "A Camille acha que o Lucas precisa de um hobby. Ele não tem tanta certeza! Só escute.",
+      "image": "/images/lessons/musica-tema-21.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": ["nager", "danser", "guitare", "foot", "parapluie", "dimanche"],
+      "answers": ["nager", "danser", "foot", "dimanche"]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/musica-tema-21.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Do que o Lucas não gosta?",
+          "options": ["De futebol", "De nadar", "De música"],
+          "answer": 1,
+          "right": "Que ouvido! Je déteste nager. A água é fria demais!",
+          "hint": "Pense na água fria. Brrr!"
+        },
+        {
+          "id": "q2",
+          "question": "O que vai ter no domingo?",
+          "options": ["Um jogo de futebol", "Uma festa", "Uma aula de dança"],
+          "answer": 0,
+          "right": "Na mosca! Un match au parc.",
+          "hint": "Os vizinhos da Camille vão se reunir no parque…"
+        },
+        {
+          "id": "q3",
+          "question": "Por que o Lucas quase não vai?",
+          "options": ["Ele trabalha", "Ele quer dormir", "Ele não sabe jogar"],
+          "answer": 1,
+          "right": "Pois é! Por sorte, o jogo é só às três.",
+          "hint": "O que ele adora fazer no domingo de manhã?"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "ton temps libre",
+          "pt": "“O seu tempo livre”. Le temps é o tempo."
+        },
+        {
+          "line": "l2",
+          "phrase": "J'aime manger",
+          "pt": "“Gosto de comer”. Igual a j'aime le café, só que com uma ação."
+        },
+        {
+          "line": "l4",
+          "phrase": "je déteste nager",
+          "pt": "“Detesto nadar”. O contrário de j'adore."
+        },
+        {
+          "line": "l5",
+          "phrase": "j'adore danser",
+          "pt": "“Adoro dançar”. Sem “de” no meio!"
+        },
+        {
+          "line": "l8",
+          "phrase": "je joue au foot",
+          "pt": "“Eu jogo futebol”. Le foot é o apelido de football."
+        },
+        {
+          "line": "l9",
+          "phrase": "font un match",
+          "pt": "“Fazem um jogo”. Match é o jogo, a partida."
+        },
+        {
+          "line": "l10",
+          "phrase": "j'adore dormir",
+          "pt": "“Adoro dormir”. Quem nunca, no domingo?"
+        }
+      ],
+      "tip": "Depois de j'aime, j'adore e je déteste, o segundo verbo fica inteiro: nager, danser, dormir."
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "A Camille quer achar um hobby para você. Conte tudo!",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "camille",
+          "cue": "Tu aimes danser ?",
+          "cuePt": "Você gosta de dançar?",
+          "task": "Diga que sim, que adora dançar.",
+          "model": "Oui, j'adore danser !",
+          "alsoOk": ["Oui, j'adore !", "Oui, j'aime danser.", "Oui, j'aime beaucoup danser."],
+          "mustHave": ["oui", "j'adore ou j'aime"],
+          "help": "Oui, j'…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "Super ! Et nager ?",
+          "cuePt": "Que bom! E nadar?",
+          "task": "Diga que não, que detesta nadar.",
+          "model": "Non, je déteste nager.",
+          "alsoOk": ["Non, je déteste !", "Non, je n'aime pas nager."],
+          "mustHave": ["non", "je déteste ou je n'aime pas"],
+          "help": "Non, je…"
+        },
+        {
+          "id": "t3",
+          "speaker": "camille",
+          "cue": "Ah, comme Lucas ! Et le foot ?",
+          "cuePt": "Ah, igual ao Lucas! E futebol?",
+          "task": "Diga que gosta de futebol.",
+          "model": "Oui, j'aime le foot.",
+          "alsoOk": ["J'aime le foot !", "Oui, j'aime beaucoup le foot.", "Oui, j'adore le foot !"],
+          "mustHave": ["le foot"],
+          "help": "J'aime…"
+        },
+        {
+          "id": "t4",
+          "speaker": "camille",
+          "cue": "Il y a un match dimanche ! Tu viens ?",
+          "cuePt": "Tem um jogo no domingo! Você vem?",
+          "task": "Aceite o convite!",
+          "model": "D'accord, je viens !",
+          "alsoOk": ["Oui, je viens !", "Oui, d'accord !", "Oui, super !"],
+          "mustHave": ["um sim: oui ou d'accord"],
+          "help": "D'accord, je…"
+        },
+        {
+          "id": "t5",
+          "speaker": "camille",
+          "cue": "Super ! C'est au parc !",
+          "cuePt": "Ótimo! É no parque!",
+          "task": "Falta a hora. Pergunte: a que horas?",
+          "model": "À quelle heure ?",
+          "alsoOk": ["C'est à quelle heure ?", "Le match est à quelle heure ?"],
+          "mustHave": ["à quelle heure"],
+          "help": "À quelle…"
+        }
+      ],
+      "done": "Do sofá para a pista de dança! A Camille já conhece os seus gostos."
+    }
+  ]
+}

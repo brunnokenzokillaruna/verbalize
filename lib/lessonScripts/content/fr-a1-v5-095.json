@@ -1,0 +1,230 @@
+{
+  "lessonId": "fr-a1-v5-095",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Nous ou on: quem vai?",
+  "goal": "Falar como um francês: on no lugar de nous.",
+  "startLabel": "Chamar a turma",
+  "newItems": [
+    {
+      "word": "On y va ?",
+      "pt": "Vamos?",
+      "kind": "expression"
+    },
+    {
+      "word": "on sort",
+      "pt": "a gente sai",
+      "kind": "expression"
+    },
+    {
+      "word": "Lucas et moi, on…",
+      "pt": "O Lucas e eu, a gente…",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Todo mundo na porta",
+      "subtitle": "Quem convida, quem responde? Toque para ouvir.",
+      "sentences": [
+        {
+          "before": "Nous",
+          "mark": "sortons",
+          "after": "ce soir.",
+          "pt": "Nós saímos hoje à noite.",
+          "tone": "grey",
+          "base": "mais formal"
+        },
+        {
+          "before": "On",
+          "mark": "sort",
+          "after": "ce soir !",
+          "pt": "A gente sai hoje à noite!",
+          "tone": "blue",
+          "base": "no dia a dia"
+        },
+        {
+          "before": "Lucas et moi, on",
+          "mark": "va",
+          "after": "au concert.",
+          "pt": "O Lucas e eu, a gente vai ao show.",
+          "tone": "blue",
+          "base": "a turma na frente"
+        },
+        {
+          "before": "Il est huit heures. On y",
+          "mark": "va",
+          "after": "?",
+          "pt": "São oito horas. Vamos?",
+          "tone": "yellow",
+          "base": "para sair já"
+        }
+      ],
+      "clue": "On e nous falam da mesma turma. Mas o verbo depois de on se parece com o de quem?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "On ___ au restaurant.",
+          "pt": "A gente janta no restaurante.",
+          "options": ["dînons", "dîne", "dînent"],
+          "answer": "dîne",
+          "hint": "On é a gente. No português, “a gente janta” ou “a gente jantamos”?",
+          "base": "nous dînons",
+          "right": "Boa! Com on, o verbo é o de il: on dîne."
+        },
+        {
+          "id": "d2",
+          "sentence": "Camille et moi, ___ part demain.",
+          "pt": "A Camille e eu, a gente parte amanhã.",
+          "options": ["nous", "on"],
+          "answer": "on",
+          "hint": "Olhe o verbo: part ou partons?",
+          "base": "part",
+          "right": "Na mosca! Part só combina com on."
+        },
+        {
+          "id": "d3",
+          "sentence": "Le film commence ! On y ___ ?",
+          "pt": "O filme está começando! Vamos?",
+          "options": ["va", "allons", "vont"],
+          "answer": "va",
+          "hint": "É a frase de quem está com a mão na porta.",
+          "base": "vamos?",
+          "right": "Que faro! On y va: três sopros e todo mundo sai."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "On é o nosso “a gente”",
+      "subtitle": "Vale por nous, com o verbo de il e elle.",
+      "rows": [
+        {
+          "from": "nous allons",
+          "to": "on va",
+          "example": "on va au cinéma",
+          "pt": "a gente vai ao cinema",
+          "tone": "blue"
+        },
+        {
+          "from": "nous sortons",
+          "to": "on sort",
+          "example": "on sort ce soir",
+          "pt": "a gente sai hoje à noite",
+          "tone": "yellow"
+        },
+        {
+          "from": "Allons-y !",
+          "to": "On y va !",
+          "example": "on y va !",
+          "pt": "vamos!",
+          "tone": "pink"
+        }
+      ],
+      "note": "On y va ? convida. On y va ! responde: vamos!",
+      "tip": "Em textos e discursos, use nous. Na conversa, quase todo mundo diz on."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "A turma é grande, mas o verbo de on é de um só. Atenção!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “A gente come”.",
+          "options": ["On mangeons.", "On mange."],
+          "answer": 1,
+          "right": "Escapou! “A gente comemos” também não dá, né?",
+          "hint": "On usa o verbo de nous ou o de il?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “Vamos?”, já de casaco.",
+          "options": ["On y va ?", "On va ?"],
+          "answer": 0,
+          "right": "Muito bem! O y é o “lá” da frase. Sem ele, fica no ar.",
+          "hint": "Falta uma letrinha que quer dizer “lá”?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “O Lucas e eu, a gente dança”.",
+          "options": ["Lucas et moi, on danse.", "Lucas et moi, on dansons."],
+          "answer": 0,
+          "right": "Certinho! Dois na pista, um só no verbo.",
+          "hint": "Mesmo com o Lucas, quem manda no verbo é o on."
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Chame a turma, sempre com on!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que a gente sai hoje à noite.",
+          "models": ["On sort ce soir.", "Ce soir, on sort.", "On sort ce soir !"],
+          "mustHave": ["on sort", "ce soir"],
+          "help": "On sort…",
+          "words": [
+            {
+              "word": "ce soir",
+              "pt": "hoje à noite"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga que a gente vai ao cinema.",
+          "models": ["On va au cinéma.", "On va au cinéma !"],
+          "mustHave": ["on va au cinéma"],
+          "help": "On va…",
+          "words": [
+            {
+              "word": "le cinéma",
+              "pt": "o cinema"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "O show vai começar. Chame todo mundo: vamos?",
+          "models": ["On y va ?", "On y va !", "Alors, on y va ?"],
+          "mustHave": ["on y va"],
+          "help": "On…"
+        }
+      ],
+      "done": "Todo mundo na rua! Você já fala como quem mora em Paris."
+    }
+  ]
+}

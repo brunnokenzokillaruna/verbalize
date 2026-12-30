@@ -1,0 +1,244 @@
+{
+  "lessonId": "fr-a1-v5-099",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Acabei de chegar: como dizer?",
+  "goal": "Falar do que aconteceu agorinha.",
+  "startLabel": "Olhar para trás",
+  "newItems": [
+    {
+      "word": "je viens d'arriver",
+      "pt": "acabei de chegar",
+      "kind": "expression"
+    },
+    {
+      "word": "il vient de partir",
+      "pt": "ele acabou de sair",
+      "kind": "expression"
+    },
+    {
+      "word": "tu viens de manger",
+      "pt": "você acabou de comer",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Faz só um minutinho!",
+      "subtitle": "Tudo isto acabou de acontecer. Toque para ouvir.",
+      "sentences": [
+        {
+          "before": "Je",
+          "mark": "viens d'",
+          "after": "arriver !",
+          "pt": "Acabei de chegar!",
+          "tone": "pink",
+          "base": "antes de vogal"
+        },
+        {
+          "before": "Le métro",
+          "mark": "vient de",
+          "after": "partir.",
+          "pt": "O metrô acabou de partir.",
+          "tone": "blue",
+          "base": "agorinha"
+        },
+        {
+          "before": "Croissant",
+          "mark": "vient de",
+          "after": "manger.",
+          "pt": "O Croissant acabou de comer.",
+          "tone": "blue",
+          "base": "agorinha"
+        },
+        {
+          "before": "Ils",
+          "mark": "viennent de",
+          "after": "commencer.",
+          "pt": "Eles acabaram de começar.",
+          "tone": "yellow",
+          "base": "agorinha"
+        }
+      ],
+      "clue": "O verbo venir você já conhece. Que palavrinha ele traz antes da ação?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Le film ___ de commencer.",
+          "pt": "O filme acabou de começar.",
+          "options": ["viens", "vient", "venir"],
+          "answer": "vient",
+          "hint": "É um filme só. Qual é a forma de il?",
+          "base": "le film",
+          "right": "Boa! Só venir muda: le film vient de…"
+        },
+        {
+          "id": "d2",
+          "sentence": "Je viens ___ manger.",
+          "pt": "Acabei de comer.",
+          "options": ["à", "de"],
+          "answer": "de",
+          "hint": "Veja o que ficou entre vient e partir.",
+          "base": "agorinha",
+          "right": "Na mosca! Venir de, sempre com de."
+        },
+        {
+          "id": "d3",
+          "sentence": "Lucas vient de ___.",
+          "pt": "O Lucas acabou de sair.",
+          "options": ["sort", "sortir"],
+          "answer": "sortir",
+          "hint": "Partir e manger vieram inteiros ou cortados?",
+          "base": "o verbo",
+          "right": "Que faro! O segundo verbo fica inteiro."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Venir de + verbo inteiro",
+      "subtitle": "O passado de um minuto atrás.",
+      "rows": [
+        {
+          "from": "daqui a pouco",
+          "to": "je vais",
+          "example": "je vais manger",
+          "pt": "vou comer",
+          "tone": "yellow"
+        },
+        {
+          "from": "agora",
+          "to": "en train de",
+          "example": "je suis en train de manger",
+          "pt": "estou comendo",
+          "tone": "blue"
+        },
+        {
+          "from": "agorinha",
+          "to": "je viens de",
+          "example": "je viens de manger",
+          "pt": "acabei de comer",
+          "tone": "pink"
+        }
+      ],
+      "note": "Compare: je vais manger é daqui a pouco. Je viens de manger já foi!",
+      "tip": "Sem outro verbo depois, é lugar mesmo: je viens de Rio."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "“Acabar” em francês? Nem precisa. Quem trabalha é venir!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “Acabei de comer”.",
+          "options": ["Je viens manger.", "Je viens de manger."],
+          "answer": 1,
+          "right": "Escapou! Sem de, vira “venho comer”. Que fome!",
+          "hint": "Um pedacinho faz toda a diferença. Qual?"
+        },
+        {
+          "id": "a2",
+          "question": "O Lucas diz: “Je viens de dîner.” Ele ainda está com fome?",
+          "options": ["Não, ele já jantou.", "Sim, ele vai jantar."],
+          "answer": 0,
+          "right": "Muito bem! Venir de olha para trás.",
+          "hint": "Je viens de fala de antes ou de depois?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “Ela acabou de chegar”.",
+          "options": ["Elle vient d'arriver.", "Elle vient de arriver."],
+          "answer": 0,
+          "right": "Certinho! De e arriver se abraçam: d'arriver.",
+          "hint": "Duas vogais se encontram. O que acontece?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Tudo aconteceu agorinha. Conte!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que você acabou de chegar.",
+          "models": ["Je viens d'arriver.", "Je viens d'arriver !"],
+          "mustHave": ["je viens d'arriver"],
+          "help": "Je viens…",
+          "words": [
+            {
+              "word": "arriver",
+              "pt": "chegar"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga que o trem acabou de partir.",
+          "models": ["Le train vient de partir.", "Le train vient de partir !"],
+          "mustHave": ["le train vient de partir"],
+          "help": "Le train…",
+          "words": [
+            {
+              "word": "le train",
+              "pt": "o trem"
+            },
+            {
+              "word": "partir",
+              "pt": "partir"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "O Lucas oferece um bolo. Diga que não, que você acabou de comer.",
+          "models": [
+            "Non merci, je viens de manger.",
+            "Non, je viens de manger.",
+            "Merci, je viens de manger."
+          ],
+          "mustHave": ["je viens de manger"],
+          "help": "Non merci, je…",
+          "words": [
+            {
+              "word": "manger",
+              "pt": "comer"
+            }
+          ]
+        }
+      ],
+      "done": "Notícias fresquinhas! Você acabou de falar um passado em francês."
+    }
+  ]
+}

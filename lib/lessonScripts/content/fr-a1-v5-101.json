@@ -1,0 +1,306 @@
+{
+  "lessonId": "fr-a1-v5-101",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "O que tem dentro do celular?",
+  "goal": "Dizer oito palavras do celular e das mensagens.",
+  "startLabel": "Desbloquear a tela",
+  "newItems": [
+    {
+      "word": "le portable",
+      "pt": "o celular",
+      "kind": "word",
+      "image": "/images/lessons/cel-portable.webp"
+    },
+    {
+      "word": "le message",
+      "pt": "a mensagem",
+      "kind": "word",
+      "image": "/images/lessons/cel-message.webp"
+    },
+    {
+      "word": "l'appel",
+      "pt": "a ligação",
+      "kind": "word",
+      "image": "/images/lessons/cel-appel.webp"
+    },
+    {
+      "word": "l'écran",
+      "pt": "a tela",
+      "kind": "word",
+      "image": "/images/lessons/cel-ecran.webp"
+    },
+    {
+      "word": "la batterie",
+      "pt": "a bateria",
+      "kind": "word",
+      "image": "/images/lessons/cel-batterie.webp"
+    },
+    {
+      "word": "le mot de passe",
+      "pt": "a senha",
+      "kind": "word",
+      "image": "/images/lessons/cel-motdepasse.webp"
+    },
+    {
+      "word": "le message vocal",
+      "pt": "a mensagem de voz",
+      "kind": "word",
+      "image": "/images/lessons/cel-vocal.webp"
+    },
+    {
+      "word": "l'application",
+      "pt": "o aplicativo",
+      "kind": "word",
+      "image": "/images/lessons/cel-application.webp"
+    },
+    {
+      "word": "Je n'ai plus de batterie !",
+      "pt": "Estou sem bateria!",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/celular-parede.webp",
+    "alt": "Oito cenas de celular: aparelho na mão, mensagens, ligação, tela quebrada, bateria fraca, senha, mensagem de voz e aplicativos.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "le portable",
+        "pt": "o celular",
+        "sentence": "Mon portable est sur la table.",
+        "sentencePt": "O meu celular está em cima da mesa.",
+        "note": "É o telefone que a gente leva. Também se diz le téléphone.",
+        "image": "/images/lessons/cel-portable.webp",
+        "x": 12.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le message",
+        "pt": "a mensagem",
+        "sentence": "J'envoie un message à Camille.",
+        "sentencePt": "Eu mando uma mensagem para a Camille.",
+        "note": "Cuidado: é masculino! Lembra das palavras em -age?",
+        "image": "/images/lessons/cel-message.webp",
+        "x": 37.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "l'appel",
+        "pt": "a ligação",
+        "sentence": "L'appel est pour Lucas.",
+        "sentencePt": "A ligação é para o Lucas.",
+        "note": "É masculino: un appel. Vem de appeler, chamar.",
+        "image": "/images/lessons/cel-appel.webp",
+        "x": 62.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "l'écran",
+        "pt": "a tela",
+        "sentence": "Oh non, l'écran est cassé !",
+        "sentencePt": "Ah, não, a tela está quebrada!",
+        "note": "É masculino: un écran. O an sai pelo nariz.",
+        "image": "/images/lessons/cel-ecran.webp",
+        "x": 87.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "la batterie",
+        "pt": "a bateria",
+        "sentence": "Je n'ai plus de batterie !",
+        "sentencePt": "Estou sem bateria!",
+        "note": "Quando acaba: je n'ai plus de batterie. Socorro!",
+        "image": "/images/lessons/cel-batterie.webp",
+        "x": 12.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le mot de passe",
+        "pt": "a senha",
+        "sentence": "Quel est ton mot de passe ?",
+        "sentencePt": "Qual é a sua senha?",
+        "note": "Ao pé da letra, “palavra de passar”. Nunca conte!",
+        "image": "/images/lessons/cel-motdepasse.webp",
+        "x": 37.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le message vocal",
+        "pt": "a mensagem de voz",
+        "sentence": "Le message vocal est trop long !",
+        "sentencePt": "A mensagem de voz é longa demais!",
+        "note": "Os amigos dizem só un vocal. Sete minutos? Não!",
+        "image": "/images/lessons/cel-vocal.webp",
+        "x": 62.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "l'application",
+        "pt": "o aplicativo",
+        "sentence": "L'application est en français.",
+        "sentencePt": "O aplicativo está em francês.",
+        "note": "É feminina: une application. O apelido é l'appli.",
+        "image": "/images/lessons/cel-application.webp",
+        "x": 87.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "em cima, da esquerda para a direita: celular na mão, balões de mensagem, mulher ao telefone, tela trincada",
+      "embaixo: bateria quase vazia, cadeado com senha, microfone de mensagem de voz, tela cheia de aplicativos"
+    ],
+    "notInScene": ["le chat", "la table", "le vélo"]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Oito cenas de celular"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a cena e a palavra",
+      "words": [
+        "le message",
+        "l'appel",
+        "l'écran",
+        "la batterie",
+        "le mot de passe",
+        "l'application"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque na cena",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Allô, maman ? Ça va ?",
+          "pt": "Alô, mãe? Tudo bem?",
+          "question": "O que a Camille está fazendo?",
+          "answer": "l'appel"
+        },
+        {
+          "id": "e2",
+          "audio": "Un, deux, trois, quatre ? Non, c'est trop facile !",
+          "pt": "Um, dois, três, quatro? Não, é fácil demais!",
+          "question": "O que ela está escolhendo?",
+          "answer": "le mot de passe"
+        },
+        {
+          "id": "e3",
+          "audio": "Cinq pour cent ! Où est mon chargeur ?",
+          "pt": "Cinco por cento! Onde está o meu carregador?",
+          "question": "Qual é o problema?",
+          "answer": "la batterie"
+        },
+        {
+          "id": "e4",
+          "audio": "Oh non ! Il est cassé !",
+          "pt": "Ah, não! Está quebrada!",
+          "question": "O que quebrou?",
+          "answer": "l'écran"
+        },
+        {
+          "id": "e5",
+          "audio": "J'adore écouter ta voix, mais sept minutes…",
+          "pt": "Adoro ouvir a sua voz, mas sete minutos…",
+          "question": "O que ela recebeu?",
+          "answer": "le message vocal"
+        },
+        {
+          "id": "e6",
+          "audio": "Lucas m'écrit : « J'arrive ! »",
+          "pt": "O Lucas me escreve: “Estou chegando!”",
+          "question": "O que chegou?",
+          "answer": "le message"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Resolva o dia do seu celular",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "J'envoie un ___ à ma mère.",
+          "pt": "Eu mando uma mensagem para a minha mãe.",
+          "options": ["message", "écran", "appel"],
+          "answer": "message",
+          "hint": "É o que a gente manda, com letras."
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Je n'ai plus de ___, où est la prise ?",
+          "pt": "Estou sem bateria, onde está a tomada?",
+          "options": ["batterie", "portable", "application"],
+          "answer": "batterie",
+          "hint": "O que acaba quando a gente esquece o carregador?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": ["Mon portable", "est", "en train de", "sonner."],
+          "pt": "O meu celular está tocando.",
+          "answer": "Mon portable est en train de sonner.",
+          "hint": "Quem, être e a ação que está acontecendo. Sonner é tocar."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "O seu celular morreu! Diga que está sem bateria.",
+          "model": [
+            "Je n'ai plus de batterie.",
+            "Je n'ai pas de batterie.",
+            "Je n'ai plus de batterie !"
+          ],
+          "mustHave": ["je n'ai plus de ou je n'ai pas de", "batterie"],
+          "help": "Je n'ai plus…"
+        }
+      ],
+      "done": "Celular dominado! E a bateria, como está?"
+    }
+  ]
+}

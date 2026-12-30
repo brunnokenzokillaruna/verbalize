@@ -1,0 +1,236 @@
+{
+  "lessonId": "fr-a1-v5-098",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Estou comendo: como dizer que é agora?",
+  "goal": "Contar o que está acontecendo neste momento.",
+  "startLabel": "Espiar pela janela",
+  "newItems": [
+    {
+      "word": "je suis en train de manger",
+      "pt": "estou comendo",
+      "kind": "expression"
+    },
+    {
+      "word": "Tu es en train de faire quoi ?",
+      "pt": "O que você está fazendo?",
+      "kind": "expression"
+    },
+    {
+      "word": "lire",
+      "pt": "ler",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Liguei em má hora?",
+      "subtitle": "A Camille liga, e todo mundo está ocupado. Toque para ouvir!",
+      "sentences": [
+        {
+          "before": "Je suis",
+          "mark": "en train de",
+          "after": "manger.",
+          "pt": "Estou comendo.",
+          "tone": "blue",
+          "base": "agora mesmo"
+        },
+        {
+          "before": "Lucas est",
+          "mark": "en train de",
+          "after": "travailler.",
+          "pt": "O Lucas está trabalhando.",
+          "tone": "blue",
+          "base": "agora mesmo"
+        },
+        {
+          "before": "Croissant est",
+          "mark": "en train de",
+          "after": "dormir.",
+          "pt": "O Croissant está dormindo.",
+          "tone": "blue",
+          "base": "agora mesmo"
+        },
+        {
+          "before": "Ils sont",
+          "mark": "en train d'",
+          "after": "arriver !",
+          "pt": "Eles estão chegando!",
+          "tone": "pink",
+          "base": "antes de vogal"
+        }
+      ],
+      "clue": "Que pedacinho aparece em todas as frases, sempre antes da ação?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Je suis en train ___ lire.",
+          "pt": "Estou lendo.",
+          "options": ["à", "de"],
+          "answer": "de",
+          "hint": "Olhe o que vem depois de train em todas as frases.",
+          "base": "agora mesmo",
+          "right": "Boa! En train de, sempre com de."
+        },
+        {
+          "id": "d2",
+          "sentence": "Tu es en train de ___ ?",
+          "pt": "Você está dormindo?",
+          "options": ["dors", "dormir"],
+          "answer": "dormir",
+          "hint": "Manger, travailler… os verbos mudaram?",
+          "base": "o verbo",
+          "right": "Na mosca! O verbo fica inteiro."
+        },
+        {
+          "id": "d3",
+          "sentence": "Elle est en train ___ écouter la radio.",
+          "pt": "Ela está ouvindo rádio.",
+          "options": ["de", "d'"],
+          "answer": "d'",
+          "hint": "Écouter começa com vogal, como arriver.",
+          "base": "antes de vogal",
+          "right": "Que faro! De vira d' antes de vogal."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Être + en train de + verbo inteiro",
+      "subtitle": "É o nosso “estou comendo”. Só être muda!",
+      "rows": [
+        {
+          "from": "je mange",
+          "to": "en train de",
+          "example": "je suis en train de manger",
+          "pt": "estou comendo",
+          "tone": "blue"
+        },
+        {
+          "from": "il lit",
+          "to": "en train de",
+          "example": "il est en train de lire",
+          "pt": "ele está lendo",
+          "tone": "yellow"
+        },
+        {
+          "from": "on arrive",
+          "to": "en train d'",
+          "example": "on est en train d'arriver",
+          "pt": "a gente está chegando",
+          "tone": "pink"
+        }
+      ],
+      "note": "O presente comum também serve: je mange já pode ser “estou comendo”.",
+      "tip": "Use en train de para mostrar que você está bem no meio da ação."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Aqui ninguém pega trem nenhum! É só uma ação em andamento.",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “Estou trabalhando”.",
+          "options": ["Je suis travaillant.", "Je suis en train de travailler."],
+          "answer": 1,
+          "right": "Escapou! O “-ando” do português não viaja assim.",
+          "hint": "Existe “-ando” em alguma frase da Camille?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “O Lucas está comendo”.",
+          "options": ["Lucas est en train de manger.", "Lucas est en train de mange."],
+          "answer": 0,
+          "right": "Muito bem! O verbo fica inteiro: manger.",
+          "hint": "Depois de de, o verbo vem inteiro ou cortado?"
+        },
+        {
+          "id": "a3",
+          "question": "O que quer dizer “Je suis en train de lire”?",
+          "options": ["Estou lendo no trem.", "Estou lendo."],
+          "answer": 1,
+          "right": "Certinho! Dá para ler em casa, sem trem.",
+          "hint": "No trem seria dans le train. Aqui é a ação!"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "O telefone toca. Diga o que você está fazendo!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que você está comendo.",
+          "models": ["Je suis en train de manger.", "Je suis en train de manger !"],
+          "mustHave": ["je suis en train de manger"],
+          "help": "Je suis…",
+          "words": [
+            {
+              "word": "manger",
+              "pt": "comer"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga que o Lucas está dormindo.",
+          "models": ["Lucas est en train de dormir.", "Il est en train de dormir."],
+          "mustHave": ["est en train de dormir"],
+          "help": "Lucas est…",
+          "words": [
+            {
+              "word": "dormir",
+              "pt": "dormir"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Pergunte à Camille o que ela está fazendo.",
+          "models": ["Tu es en train de faire quoi ?", "Qu'est-ce que tu es en train de faire ?"],
+          "mustHave": ["en train de faire", "quoi ou qu'est-ce que"],
+          "help": "Tu es…",
+          "words": [
+            {
+              "word": "faire",
+              "pt": "fazer"
+            }
+          ]
+        }
+      ],
+      "done": "Ocupadíssimo, este seu francês! Continue em movimento."
+    }
+  ]
+}

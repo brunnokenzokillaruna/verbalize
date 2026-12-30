@@ -1,0 +1,179 @@
+{
+  "lessonId": "fr-a1-v5-090",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "Você acha alguém para jogar com você?",
+  "goal": "Descobrir um gosto em comum e marcar um dia.",
+  "startLabel": "Procurar um parceiro",
+  "newItems": [
+    {
+      "word": "ensemble",
+      "pt": "juntos",
+      "kind": "word"
+    },
+    {
+      "word": "On joue ensemble ?",
+      "pt": "Vamos jogar juntos?",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "Procura-se um parceiro!",
+      "subtitle": "O Lucas também quer companhia. Descubram um gosto em comum!",
+      "image": "/images/lessons/faire-sport.webp",
+      "board": [],
+      "objectives": [
+        {
+          "id": "perguntar",
+          "label": "Perguntar do que gosta"
+        },
+        {
+          "id": "contar",
+          "label": "Contar os seus gostos"
+        },
+        {
+          "id": "convidar",
+          "label": "Convidar para jogar"
+        },
+        {
+          "id": "marcar",
+          "label": "Marcar o dia e a hora"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "qu'est-ce que tu aimes ?",
+          "pt": "do que você gosta?"
+        },
+        {
+          "word": "je n'aime pas",
+          "pt": "não gosto"
+        },
+        {
+          "word": "jouer au tennis",
+          "pt": "jogar tênis"
+        },
+        {
+          "word": "ensemble",
+          "pt": "juntos"
+        },
+        {
+          "word": "tu peux ?",
+          "pt": "você pode?"
+        },
+        {
+          "word": "samedi",
+          "pt": "sábado"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "No parque, com o Lucas",
+      "speaker": "lucas",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "perguntar",
+          "cue": "Salut ! Tu fais du sport ? Moi aussi !",
+          "cuePt": "Oi! Você faz esporte? Eu também!",
+          "prompt": {
+            "task": "Pergunte ao Lucas o que ele gosta de fazer.",
+            "models": [
+              "Qu'est-ce que tu aimes faire ?",
+              "Tu aimes faire quoi ?",
+              "Qu'est-ce que tu aimes ?"
+            ],
+            "mustHave": ["uma pergunta com tu aimes"],
+            "help": "Qu'est-ce que…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "contar",
+          "cue": "J'aime le foot et le tennis. Et toi, tu aimes nager ?",
+          "cuePt": "Gosto de futebol e de tênis. E você, gosta de nadar?",
+          "prompt": {
+            "task": "Diga que não gosta de nadar.",
+            "models": ["Non, je n'aime pas nager.", "Non, je déteste nager."],
+            "mustHave": ["je n'aime pas ou je déteste"],
+            "help": "Non, je…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "contar",
+          "cue": "Ah, moi non plus ! Et tu joues au tennis ?",
+          "cuePt": "Ah, eu também não! E você joga tênis?",
+          "prompt": {
+            "task": "Diga que sim, que joga tênis.",
+            "models": [
+              "Oui, je joue au tennis.",
+              "Oui, je joue au tennis !",
+              "Oui, je joue un peu au tennis."
+            ],
+            "mustHave": ["oui", "je joue"],
+            "help": "Oui, je…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "convidar",
+          "cue": "Super !",
+          "cuePt": "Que ótimo!",
+          "prompt": {
+            "task": "Convide: vamos jogar juntos?",
+            "models": [
+              "On joue ensemble ?",
+              "Tu veux jouer avec moi ?",
+              "On peut jouer ensemble ?",
+              "On joue au tennis ensemble ?"
+            ],
+            "mustHave": ["um convite com jouer"],
+            "help": "On joue…"
+          }
+        },
+        {
+          "id": "t5",
+          "objective": "marcar",
+          "cue": "D'accord ! Quel jour ? Et à quelle heure ?",
+          "cuePt": "Combinado! Que dia? E a que horas?",
+          "prompt": {
+            "task": "Marque para sábado, às dez.",
+            "models": [
+              "Samedi, à dix heures.",
+              "Samedi à dix heures !",
+              "Samedi matin, à dix heures."
+            ],
+            "mustHave": ["samedi", "dix heures"],
+            "help": "Samedi, à…"
+          }
+        }
+      ],
+      "done": "Parceiro encontrado! Agora é só achar a raquete."
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "Você perguntou, contou, convidou e marcou. O Lucas já está se aquecendo!",
+      "tip": "Para puxar assunto, uma pergunta basta: qu'est-ce que tu aimes faire ?"
+    }
+  ]
+}

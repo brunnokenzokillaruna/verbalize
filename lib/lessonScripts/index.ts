@@ -108,6 +108,34 @@ import profissoes from './content/fr-a1-v5-080.json';
 import quiQuestCeQue from './content/fr-a1-v5-081.json';
 import quandComment from './content/fr-a1-v5-082.json';
 import jeViensDuBresil from './content/fr-a1-v5-083.json';
+import oQueVoceGosta from './content/fr-a1-v5-085.json';
+import jaimeNager from './content/fr-a1-v5-086.json';
+import hobbies from './content/fr-a1-v5-087.json';
+import jouerFaire from './content/fr-a1-v5-088.json';
+import pouvoir from './content/fr-a1-v5-089.json';
+import parceiroDeHobby from './content/fr-a1-v5-090.json';
+import planosDoFimDeSemana from './content/fr-a1-v5-091.json';
+import jeVaisVisiter from './content/fr-a1-v5-092.json';
+import sortirPartirDormir from './content/fr-a1-v5-093.json';
+import programas from './content/fr-a1-v5-094.json';
+import onYVa from './content/fr-a1-v5-095.json';
+import aoTelefone from './content/fr-a1-v5-097.json';
+import enTrainDe from './content/fr-a1-v5-098.json';
+import jeViensDarriver from './content/fr-a1-v5-099.json';
+import dire from './content/fr-a1-v5-100.json';
+import celular from './content/fr-a1-v5-101.json';
+import deixarUmRecado from './content/fr-a1-v5-102.json';
+import naoEstouBem from './content/fr-a1-v5-103.json';
+import oCorpo from './content/fr-a1-v5-104.json';
+import jaiMal from './content/fr-a1-v5-105.json';
+import auSecours from './content/fr-a1-v5-106.json';
+import savoir from './content/fr-a1-v5-107.json';
+import primeiraAula from './content/fr-a1-v6-037.json';
+import lireEcrire from './content/fr-a1-v6-038.json';
+import devoir from './content/fr-a1-v6-039.json';
+import salaDeAula from './content/fr-a1-v6-040.json';
+import leLundi from './content/fr-a1-v6-041.json';
+import rotinaDeEstudo from './content/fr-a1-v6-042.json';
 import escola from './content/fr-b1-v5-299.json';
 import { parseLessonScript } from './check';
 import { hasLessonScript } from './ids';
@@ -226,6 +254,34 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     quiQuestCeQue,
     quandComment,
     jeViensDuBresil,
+    oQueVoceGosta,
+    jaimeNager,
+    hobbies,
+    jouerFaire,
+    pouvoir,
+    parceiroDeHobby,
+    planosDoFimDeSemana,
+    jeVaisVisiter,
+    sortirPartirDormir,
+    programas,
+    onYVa,
+    aoTelefone,
+    enTrainDe,
+    jeViensDarriver,
+    dire,
+    celular,
+    deixarUmRecado,
+    naoEstouBem,
+    oCorpo,
+    jaiMal,
+    auSecours,
+    savoir,
+    primeiraAula,
+    lireEcrire,
+    devoir,
+    salaDeAula,
+    leLundi,
+    rotinaDeEstudo,
     escola,
   ].map((s) => [s.lessonId, s]),
 );

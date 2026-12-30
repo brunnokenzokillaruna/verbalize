@@ -1,0 +1,209 @@
+{
+  "lessonId": "fr-a1-v5-106",
+  "language": "fr",
+  "tag": "EXPR",
+  "question": "E se for uma emergência?",
+  "goal": "Pedir socorro e chamar ajuda em francês.",
+  "startLabel": "Manter a calma",
+  "newItems": [
+    {
+      "word": "Au secours !",
+      "pt": "Socorro!",
+      "kind": "expression"
+    },
+    {
+      "word": "Au feu !",
+      "pt": "Fogo!",
+      "kind": "expression"
+    },
+    {
+      "word": "Appelez une ambulance !",
+      "pt": "Chame uma ambulância!",
+      "kind": "expression"
+    },
+    {
+      "word": "C'est urgent !",
+      "pt": "É urgente!",
+      "kind": "expression"
+    },
+    {
+      "word": "les pompiers",
+      "pt": "os bombeiros",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "serveur",
+      "name": "Serveur",
+      "image": "/images/lessons/rosto-serveur.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "hunch",
+      "label": "Palpite",
+      "cta": "Descobrir o segredo",
+      "title": "“Au secours !”",
+      "expression": "Au secours !",
+      "literal": "Na cozinha, o garçom esqueceu a frigideira…",
+      "image": "/images/lessons/socorro-cozinha.webp",
+      "item": {
+        "id": "p1",
+        "question": "O que o garçom está gritando?",
+        "options": ["“Está pronto!”", "“Socorro!”", "“Que calor!”"],
+        "answer": 1,
+        "right": "Bom palpite! Secours e socorro são primos.",
+        "hint": "Olhe o fogo, os braços e a corrida do gato!"
+      }
+    },
+    {
+      "type": "origin",
+      "label": "Segredo",
+      "cta": "Escolher a frase",
+      "title": "Quatro frases que salvam",
+      "subtitle": "Cada carta guarda um segredo. Toque para virar e ouvir!",
+      "cards": [
+        {
+          "phrase": "Au secours !",
+          "literal": "ao socorro",
+          "meaning": "socorro!",
+          "story": "Para perigo de verdade."
+        },
+        {
+          "phrase": "Au feu !",
+          "literal": "ao fogo",
+          "meaning": "fogo!",
+          "story": "Avisa todo mundo na hora."
+        },
+        {
+          "phrase": "Appelez une ambulance !",
+          "literal": "chamem uma ambulância",
+          "meaning": "chame uma ambulância!",
+          "story": "Para um amigo: appelle !"
+        },
+        {
+          "phrase": "C'est urgent !",
+          "literal": "é urgente",
+          "meaning": "é urgente!",
+          "story": "O t do fim é mudo."
+        }
+      ]
+    },
+    {
+      "type": "register",
+      "label": "Combina?",
+      "cta": "Responder mensagens",
+      "title": "A frase combina?",
+      "subtitle": "Leia a situação e a frase. As duas andam juntas?",
+      "items": [
+        {
+          "id": "r1",
+          "to": "A todos no café: a cozinha está pegando fogo",
+          "says": "Au feu !",
+          "pt": "Fogo!",
+          "fits": true,
+          "explain": "Curto e claro. Agora, todo mundo para fora!"
+        },
+        {
+          "id": "r2",
+          "to": "Ao garçom: o seu café está frio",
+          "says": "Au secours !",
+          "pt": "Socorro!",
+          "fits": false,
+          "explain": "Café frio é triste, mas não é perigo. Guarde o grito!"
+        },
+        {
+          "id": "r3",
+          "to": "A uma senhora na rua: um homem caiu e não se mexe",
+          "says": "Appelez une ambulance !",
+          "pt": "Chame uma ambulância!",
+          "fits": true,
+          "explain": "Na França, o 112 atende qualquer emergência."
+        },
+        {
+          "id": "r4",
+          "to": "Ao Lucas: você quer ver um filme no sábado",
+          "says": "C'est urgent !",
+          "pt": "É urgente!",
+          "fits": false,
+          "explain": "O filme pode esperar. Urgente é o que não dá para deixar para depois."
+        }
+      ],
+      "scale": {
+        "from": "Calmo",
+        "to": "Urgente",
+        "marks": [
+          {
+            "phrase": "Ça ne va pas.",
+            "at": 10
+          },
+          {
+            "phrase": "C'est urgent !",
+            "at": 54
+          },
+          {
+            "phrase": "Au secours !",
+            "at": 94
+          }
+        ]
+      }
+    },
+    {
+      "type": "chat",
+      "label": "Responder",
+      "cta": "Concluir a lição",
+      "title": "Confusão na cozinha",
+      "contact": "Serveur",
+      "about": "o garçom, na cozinha do café",
+      "turns": [
+        {
+          "id": "m1",
+          "incoming": "Au secours ! Il y a du feu dans la cuisine !",
+          "incomingPt": "Socorro! Tem fogo na cozinha!",
+          "options": ["Bonne idée !", "Sortez tout de suite !", "Bon appétit !"],
+          "answer": 1,
+          "hint": "Fogo! Ficar ou sair?"
+        },
+        {
+          "id": "m2",
+          "incoming": "Je suis dans la rue. Je fais quoi ?",
+          "incomingPt": "Estou na rua. O que eu faço?",
+          "options": [
+            "Appelez les pompiers !",
+            "Entrez dans la cuisine !",
+            "Appelez le boulanger !"
+          ],
+          "answer": 0,
+          "hint": "Quem apaga o fogo?"
+        },
+        {
+          "id": "m3",
+          "incoming": "Ils arrivent ! Mais j'ai mal à la main…",
+          "incomingPt": "Eles estão chegando! Mas estou com dor na mão…",
+          "options": ["Allez au cinéma !", "Allez voir un médecin !", "Allez au marché !"],
+          "answer": 1,
+          "hint": "Quem cuida de uma mão machucada?"
+        }
+      ],
+      "last": {
+        "incoming": "Et ce monsieur ne peut pas marcher !",
+        "incomingPt": "E este senhor não consegue andar!",
+        "prompt": {
+          "id": "m4",
+          "task": "Alguém precisa de ajuda médica. Mande chamar uma ambulância!",
+          "models": [
+            "Appelez une ambulance !",
+            "Appelez une ambulance, vite !",
+            "Appelez une ambulance, c'est urgent !"
+          ],
+          "mustHave": ["appelez", "une ambulance"],
+          "help": "Appelez…"
+        }
+      },
+      "done": "Todos bem! Que você nunca precise destas frases, mas agora elas são suas."
+    }
+  ]
+}

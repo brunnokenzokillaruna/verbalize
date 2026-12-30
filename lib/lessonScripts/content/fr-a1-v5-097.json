@@ -1,0 +1,300 @@
+{
+  "lessonId": "fr-a1-v5-097",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Quem atendeu o telefone da Camille?",
+  "goal": "Atender, perguntar quem fala e pedir para esperar.",
+  "startLabel": "Atender a ligação",
+  "newItems": [
+    {
+      "word": "C'est de la part de qui ?",
+      "pt": "Quem gostaria?",
+      "kind": "expression"
+    },
+    {
+      "word": "Ne quittez pas !",
+      "pt": "Não desligue!",
+      "kind": "expression"
+    },
+    {
+      "word": "laisser un message",
+      "pt": "deixar um recado",
+      "kind": "expression"
+    },
+    {
+      "word": "la voix",
+      "pt": "a voz",
+      "kind": "word"
+    },
+    {
+      "word": "le film",
+      "pt": "o filme",
+      "kind": "word"
+    },
+    {
+      "word": "tout de suite",
+      "pt": "agora mesmo",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "serveur",
+      "name": "Serveur",
+      "image": "/images/lessons/rosto-serveur.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "serveur",
+      "text": "Allô ?",
+      "pt": "Alô?"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Allô, Camille ? C'est moi !",
+      "pt": "Alô, Camille? Sou eu!"
+    },
+    {
+      "id": "l3",
+      "who": "lucas",
+      "text": "Oh là là, Camille ! Tu as une voix bizarre !",
+      "pt": "Nossa, Camille! Você está com uma voz estranha!"
+    },
+    {
+      "id": "l4",
+      "who": "serveur",
+      "text": "C'est de la part de qui ?",
+      "pt": "Quem gostaria?"
+    },
+    {
+      "id": "l5",
+      "who": "lucas",
+      "text": "C'est Lucas ! Et vous, vous êtes qui ?",
+      "pt": "É o Lucas! E o senhor, quem é?"
+    },
+    {
+      "id": "l6",
+      "who": "serveur",
+      "text": "Je suis le serveur du café ! Le téléphone de Camille est sur la table.",
+      "pt": "Eu sou o garçom do café! O telefone da Camille está em cima da mesa."
+    },
+    {
+      "id": "l7",
+      "who": "serveur",
+      "text": "Mais elle n'est pas là. Vous voulez laisser un message ?",
+      "pt": "Mas ela não está. Quer deixar um recado?"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Oui ! Je suis au cinéma, et le film va commencer !",
+      "pt": "Quero! Eu estou no cinema, e o filme vai começar!"
+    },
+    {
+      "id": "l9",
+      "who": "serveur",
+      "text": "Ah, la voilà ! Ne quittez pas !",
+      "pt": "Ah, aí está ela! Não desligue!"
+    },
+    {
+      "id": "l10",
+      "who": "camille",
+      "text": "Allô, Lucas ? Tu es où ?",
+      "pt": "Alô, Lucas? Onde você está?"
+    },
+    {
+      "id": "l11",
+      "who": "lucas",
+      "text": "Au cinéma ! Il est huit heures, Camille !",
+      "pt": "No cinema! São oito horas, Camille!"
+    },
+    {
+      "id": "l12",
+      "who": "camille",
+      "text": "Oh non, le film ! J'arrive tout de suite !",
+      "pt": "Ah, não, o filme! Estou indo agora mesmo!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "O Lucas liga para a Camille. Mas que voz é essa? Só escute.",
+      "image": "/images/lessons/telefone-garcom.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": ["voix", "message", "robe", "cinéma", "table", "pomme"],
+      "answers": ["voix", "message", "cinéma", "table"]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/telefone-garcom.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Quem atende o telefone?",
+          "options": ["A Camille", "O garçom", "A mãe da Camille"],
+          "answer": 1,
+          "right": "Que ouvido! E que voz diferente da voz da Camille!",
+          "hint": "Olhe a imagem: quem está com o telefone na orelha?"
+        },
+        {
+          "id": "q2",
+          "question": "Onde está o Lucas?",
+          "options": ["No cinema", "Em casa", "No café"],
+          "answer": 0,
+          "right": "Na mosca! Je suis au cinéma.",
+          "hint": "O filme já vai começar…"
+        },
+        {
+          "id": "q3",
+          "question": "O que a Camille esqueceu?",
+          "options": ["O telefone e a hora", "O dinheiro", "As chaves"],
+          "answer": 0,
+          "right": "Pois é! Pelo menos ela vem agora mesmo.",
+          "hint": "Uma coisa ficou na mesa. A outra é às oito!"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l3",
+          "phrase": "Tu as une voix bizarre",
+          "pt": "“Você está com uma voz estranha”. La voix é a voz, com x mudo."
+        },
+        {
+          "line": "l4",
+          "phrase": "C'est de la part de qui",
+          "pt": "“Quem gostaria?” Ao pé da letra: é da parte de quem?"
+        },
+        {
+          "line": "l7",
+          "phrase": "elle n'est pas là",
+          "pt": "“Ela não está”. Là é aqui ou aí, conforme a cena."
+        },
+        {
+          "line": "l7",
+          "phrase": "laisser un message",
+          "pt": "“Deixar um recado”. Message serve para voz e texto."
+        },
+        {
+          "line": "l8",
+          "phrase": "le film va commencer",
+          "pt": "“O filme vai começar”. Um plano com aller!"
+        },
+        {
+          "line": "l9",
+          "phrase": "Ne quittez pas",
+          "pt": "“Não desligue”. Para um amigo: ne quitte pas."
+        },
+        {
+          "line": "l12",
+          "phrase": "tout de suite",
+          "pt": "“Agora mesmo”. Soa grudado: “tutsuít”."
+        }
+      ],
+      "tip": "Allô é só para o telefone. Na rua, continue com bonjour ou salut!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Agora é você quem liga para a Camille. Adivinhe quem atende!",
+      "speaker": "serveur",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "serveur",
+          "cue": "Allô ? C'est de la part de qui ?",
+          "cuePt": "Alô? Quem gostaria?",
+          "task": "Diga alô e o seu nome.",
+          "model": "Allô, c'est Alex.",
+          "alsoOk": ["Allô ! C'est Dani.", "Bonjour, c'est Alex.", "C'est Alex."],
+          "mustHave": ["c'est ou je suis", "um nome qualquer"],
+          "help": "Allô, c'est…"
+        },
+        {
+          "id": "t2",
+          "speaker": "serveur",
+          "cue": "Ah, bonjour ! Ça va ?",
+          "cuePt": "Ah, bom dia! Tudo bem?",
+          "task": "Responda e pergunte se a Camille está.",
+          "model": "Oui, ça va. Camille est là ?",
+          "alsoOk": [
+            "Ça va, merci ! Est-ce que Camille est là ?",
+            "Oui, merci. Est-ce que Camille est là ?",
+            "Camille est là ?"
+          ],
+          "mustHave": ["Camille est là"],
+          "help": "Ça va. Camille est…"
+        },
+        {
+          "id": "t3",
+          "speaker": "serveur",
+          "cue": "Non, elle n'est pas là. Vous voulez laisser un message ?",
+          "cuePt": "Não, ela não está. Quer deixar um recado?",
+          "task": "Diga que sim, por favor.",
+          "model": "Oui, s'il vous plaît.",
+          "alsoOk": [
+            "Oui, merci.",
+            "Oui, je veux laisser un message.",
+            "Oui, je voudrais laisser un message."
+          ],
+          "mustHave": ["oui"],
+          "help": "Oui, s'il…"
+        },
+        {
+          "id": "t4",
+          "speaker": "serveur",
+          "cue": "Je vous écoute !",
+          "cuePt": "Pode falar!",
+          "task": "O recado: você está no cinema.",
+          "model": "Je suis au cinéma.",
+          "alsoOk": ["Voilà : je suis au cinéma.", "Je suis au cinéma, merci !"],
+          "mustHave": ["je suis au cinéma"],
+          "help": "Je suis au…"
+        },
+        {
+          "id": "t5",
+          "speaker": "serveur",
+          "cue": "C'est noté ! Au revoir !",
+          "cuePt": "Anotado! Até logo!",
+          "task": "Agradeça e despeça-se.",
+          "model": "Merci, au revoir !",
+          "alsoOk": [
+            "Merci beaucoup, au revoir !",
+            "Merci, bonne soirée !",
+            "Merci, bonne journée !"
+          ],
+          "mustHave": ["merci", "uma despedida"],
+          "help": "Merci, au…"
+        }
+      ],
+      "done": "Ligação perfeita! O garçom já pode ser secretário também."
+    }
+  ]
+}

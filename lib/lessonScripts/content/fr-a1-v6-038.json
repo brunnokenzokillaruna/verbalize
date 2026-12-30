@@ -1,0 +1,270 @@
+{
+  "lessonId": "fr-a1-v6-038",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "O que você lê e escreve todo dia?",
+  "goal": "Contar o que cada um lê e escreve.",
+  "startLabel": "Abrir o livro",
+  "newItems": [
+    {
+      "word": "lire",
+      "pt": "ler",
+      "kind": "word"
+    },
+    {
+      "word": "écrire",
+      "pt": "escrever",
+      "kind": "word"
+    },
+    {
+      "word": "lire un livre",
+      "pt": "ler um livro",
+      "kind": "collocation"
+    },
+    {
+      "word": "écrire un message",
+      "pt": "escrever uma mensagem",
+      "kind": "collocation"
+    },
+    {
+      "word": "la phrase",
+      "pt": "a frase",
+      "kind": "word"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "lire",
+      "pt": "ler"
+    },
+    {
+      "infinitive": "écrire",
+      "pt": "escrever"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "De olho na letra",
+      "subtitle": "Livro, caderno, celular… Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/aula-lire.webp",
+          "sentence": "Camille lit un livre au café.",
+          "pt": "A Camille lê um livro no café."
+        },
+        {
+          "image": "/images/lessons/aula-ecrire.webp",
+          "sentence": "Lucas écrit dans son cahier.",
+          "pt": "O Lucas escreve no caderno dele."
+        },
+        {
+          "image": "/images/lessons/puces-envoyer.webp",
+          "sentence": "J'écris un message à Lucas.",
+          "pt": "Eu escrevo uma mensagem para o Lucas."
+        },
+        {
+          "image": "/images/lessons/ecole-bac.webp",
+          "sentence": "Ils lisent leur nom sur la liste !",
+          "pt": "Eles leem o nome deles na lista!"
+        }
+      ],
+      "tip": "No singular, lire e écrire seguem dire: je dis, je lis, j'écris."
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte lire e écrire",
+      "subtitle": "No plural, cada um ganha uma letra: lis e écriv.",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "li",
+          "ending": "s",
+          "options": ["s", "t", "x"],
+          "audio": "je lis",
+          "hint": "O s de je dis."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "écri",
+          "ending": "s",
+          "options": ["t", "s", "es"],
+          "audio": "tu écris",
+          "hint": "Je e tu são gêmeos em qualquer página."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "li",
+          "ending": "t",
+          "options": ["t", "s", "e"],
+          "audio": "elle lit",
+          "hint": "Volte à cena do café: Camille lit."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "écriv",
+          "ending": "ons",
+          "options": ["ons", "ent", "ez"],
+          "audio": "nous écrivons",
+          "hint": "O v entrou, e nous quer o final de sempre."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "lis",
+          "ending": "ez",
+          "options": ["tes", "ez", "ons"],
+          "audio": "vous lisez",
+          "hint": "Não é como vous dites. Aqui é ez!"
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "écriv",
+          "ending": "ent",
+          "options": ["ont", "ez", "ent"],
+          "audio": "ils écrivent",
+          "hint": "O v se ouve. O final, não!"
+        }
+      ],
+      "tip": "Vous lisez, vous écrivez: aqui, vous não se rebela!"
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "lire e écrire",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": ["lis", "lit", "lisent"],
+          "answer": "lis"
+        },
+        {
+          "id": "s2",
+          "subject": "vous",
+          "options": ["écrites", "écrivez", "écrivent"],
+          "answer": "écrivez"
+        },
+        {
+          "id": "s3",
+          "subject": "Camille",
+          "options": ["lis", "lisent", "lit"],
+          "answer": "lit"
+        },
+        {
+          "id": "s4",
+          "subject": "nous",
+          "options": ["lisons", "lisez", "lisent"],
+          "answer": "lisons"
+        },
+        {
+          "id": "s5",
+          "subject": "les élèves",
+          "options": ["écrit", "écrivent", "écrivons"],
+          "answer": "écrivent"
+        },
+        {
+          "id": "s6",
+          "subject": "tu",
+          "options": ["écrit", "écrivez", "écris"],
+          "answer": "écris"
+        },
+        {
+          "id": "s7",
+          "subject": "mes parents",
+          "options": ["lit", "lisent", "lisez"],
+          "answer": "lisent"
+        },
+        {
+          "id": "s8",
+          "subject": "on",
+          "options": ["écrit", "écris", "écrivons"],
+          "answer": "écrit"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Uma tarde de leitura",
+      "subtitle": "Complete com a forma certa, página por página!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Camille ___ un livre.",
+          "pt": "A Camille lê um livro.",
+          "options": ["lis", "lit", "lisent"],
+          "answer": "lit",
+          "hint": "É ela, uma só.",
+          "time": "15 h 00",
+          "image": "/images/lessons/aula-lire.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Tu ___ à qui ?",
+          "pt": "Para quem você está escrevendo?",
+          "options": ["écrit", "écris", "écrivez"],
+          "answer": "écris",
+          "hint": "A pergunta é para tu, o gêmeo de je.",
+          "time": "16 h 00",
+          "image": "/images/lessons/puces-envoyer.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Vous ___ quoi ?",
+          "pt": "O que vocês estão lendo?",
+          "options": ["lisez", "lites", "lisent"],
+          "answer": "lisez",
+          "hint": "Só êtes, faites e dites são rebeldes!",
+          "time": "17 h 00",
+          "image": "/images/lessons/ecole-album.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Lucas ___ dix phrases !",
+          "pt": "O Lucas escreve dez frases!",
+          "options": ["écris", "écrivent", "écrit"],
+          "answer": "écrit",
+          "hint": "É ele sozinho, na mesa.",
+          "time": "21 h 00",
+          "image": "/images/lessons/aula-ecrire.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você, o que lê? Conte com uma frase.",
+        "models": ["Je lis un livre.", "Je lis des messages.", "Je lis le journal."],
+        "mustHave": ["je lis", "algo que se lê"],
+        "help": "Je lis…"
+      },
+      "done": "Você lê, escreve e ainda conta. Que orgulho destas páginas!"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "lessonId": "fr-a1-v5-093",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Três verbos com o mesmo truque?",
+  "goal": "Usar sortir, partir e dormir sem se perder.",
+  "startLabel": "Sair de casa",
+  "newItems": [
+    {
+      "word": "sortir",
+      "pt": "sair",
+      "kind": "word"
+    },
+    {
+      "word": "partir",
+      "pt": "partir, ir embora",
+      "kind": "word"
+    },
+    {
+      "word": "dormir",
+      "pt": "dormir",
+      "kind": "word"
+    },
+    {
+      "word": "On sort ce soir ?",
+      "pt": "Vamos sair hoje à noite?",
+      "kind": "expression"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "sortir",
+      "pt": "sair"
+    },
+    {
+      "infinitive": "partir",
+      "pt": "partir, ir embora"
+    },
+    {
+      "infinitive": "dormir",
+      "pt": "dormir"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Sair, partir, dormir",
+      "subtitle": "Uma noite daquelas! Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/musica-tema-22.webp",
+          "sentence": "Camille et Lucas sortent.",
+          "pt": "A Camille e o Lucas saem."
+        },
+        {
+          "image": "/images/lessons/aller-gare.webp",
+          "sentence": "Le train part à dix heures.",
+          "pt": "O trem parte às dez."
+        },
+        {
+          "image": "/images/lessons/dormir-gato.webp",
+          "sentence": "Croissant dort sur Lucas.",
+          "pt": "O Croissant dorme em cima do Lucas."
+        },
+        {
+          "image": "/images/lessons/rotina-reveil-chat.webp",
+          "sentence": "Tu ne dors pas, Croissant ?",
+          "pt": "Você não dorme, Croissant?"
+        }
+      ],
+      "tip": "Sortir é sair para passear ou sair de um lugar. Partir é ir embora."
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Um molde para os três",
+      "subtitle": "No singular, some uma letra. No plural, ela volta!",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "sor",
+          "ending": "s",
+          "options": ["s", "ts", "t"],
+          "audio": "je sors",
+          "hint": "O s de je fais e je viens. O t de sortir sumiu!"
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "par",
+          "ending": "s",
+          "options": ["t", "s", "ts"],
+          "audio": "tu pars",
+          "hint": "Je e tu são gêmeos aqui também."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "dor",
+          "ending": "t",
+          "options": ["m", "s", "t"],
+          "audio": "il dort",
+          "hint": "Volte à cena do gato em cima do Lucas."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "sort",
+          "ending": "ons",
+          "options": ["ons", "ent", "ez"],
+          "audio": "nous sortons",
+          "hint": "O t voltou, e nous quer o final de sempre."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "part",
+          "ending": "ez",
+          "options": ["es", "ez", "ons"],
+          "audio": "vous partez",
+          "hint": "Vous quer o ez de sempre."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "dorm",
+          "ending": "ent",
+          "options": ["ont", "ez", "ent"],
+          "audio": "ils dorment",
+          "hint": "O m voltou. O final não se ouve!"
+        }
+      ],
+      "tip": "Sort, part e dort terminam em r para o ouvido: o t é mudo."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "sortir, partir, dormir",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": ["dors", "dort", "dorment"],
+          "answer": "dors"
+        },
+        {
+          "id": "s2",
+          "subject": "le train",
+          "options": ["pars", "partent", "part"],
+          "answer": "part"
+        },
+        {
+          "id": "s3",
+          "subject": "nous",
+          "options": ["sortons", "sortez", "sortent"],
+          "answer": "sortons"
+        },
+        {
+          "id": "s4",
+          "subject": "vous",
+          "options": ["partons", "partez", "partent"],
+          "answer": "partez"
+        },
+        {
+          "id": "s5",
+          "subject": "mes parents",
+          "options": ["dort", "dormez", "dorment"],
+          "answer": "dorment"
+        },
+        {
+          "id": "s6",
+          "subject": "tu",
+          "options": ["sors", "sort", "sortez"],
+          "answer": "sors"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": ["sortons", "sort", "sors"],
+          "answer": "sort"
+        },
+        {
+          "id": "s8",
+          "subject": "Lucas et Camille",
+          "options": ["part", "partent", "partons"],
+          "answer": "partent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Da sexta à noite ao domingo",
+      "subtitle": "Complete com a forma certa. Sem dormir no ponto!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "On ___ ce soir ?",
+          "pt": "Vamos sair hoje à noite?",
+          "options": ["sors", "sort", "sortons"],
+          "answer": "sort",
+          "hint": "On pega a mesma forma de il.",
+          "time": "20 h 00",
+          "image": "/images/lessons/musica-tema-22.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Le métro ___ dans deux minutes !",
+          "pt": "O metrô parte em dois minutos!",
+          "options": ["part", "pars", "partent"],
+          "answer": "part",
+          "hint": "É um metrô só, como il.",
+          "time": "23 h 00",
+          "image": "/images/lessons/prendre-metro.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Tu ne ___ pas, Croissant ?",
+          "pt": "Você não dorme, Croissant?",
+          "options": ["dort", "dors", "dormez"],
+          "answer": "dors",
+          "hint": "É com tu: qual é a letra dos gêmeos?",
+          "time": "3 h 00",
+          "image": "/images/lessons/rotina-reveil-chat.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Chut ! Ils ___.",
+          "pt": "Shh! Eles estão dormindo.",
+          "options": ["dort", "dormons", "dorment"],
+          "answer": "dorment",
+          "hint": "São dois, e o m volta no plural.",
+          "time": "9 h 00",
+          "image": "/images/lessons/dormir-gato.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "Hoje é sexta! Diga que você vai sair hoje à noite, com sortir.",
+        "models": [
+          "Je sors ce soir.",
+          "Ce soir, je sors.",
+          "Je sors ce soir !",
+          "Je vais sortir ce soir.",
+          "Ce soir, je vais sortir."
+        ],
+        "mustHave": ["je sors ou je vais sortir", "ce soir"],
+        "help": "Ce soir, je…"
+      },
+      "done": "Você saiu, partiu e dormiu. Um fim de semana completo!"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "lessonId": "fr-a1-v5-092",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Como falar do que ainda vai acontecer?",
+  "goal": "Contar planos com aller e outro verbo.",
+  "startLabel": "Espiar o futuro",
+  "newItems": [
+    {
+      "word": "je vais visiter",
+      "pt": "vou visitar",
+      "kind": "expression"
+    },
+    {
+      "word": "on va dîner",
+      "pt": "a gente vai jantar",
+      "kind": "expression"
+    },
+    {
+      "word": "visiter",
+      "pt": "visitar",
+      "kind": "word"
+    },
+    {
+      "word": "dîner",
+      "pt": "jantar",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "O sábado já está marcado",
+      "subtitle": "Nada disso aconteceu ainda. Toque para ouvir os planos!",
+      "sentences": [
+        {
+          "before": "Demain, je",
+          "mark": "vais visiter",
+          "after": "un musée.",
+          "pt": "Amanhã, vou visitar um museu.",
+          "tone": "blue",
+          "base": "je vais"
+        },
+        {
+          "before": "Lucas",
+          "mark": "va jouer",
+          "after": "au foot.",
+          "pt": "O Lucas vai jogar futebol.",
+          "tone": "yellow",
+          "base": "il va"
+        },
+        {
+          "before": "On",
+          "mark": "va dîner",
+          "after": "à huit heures.",
+          "pt": "A gente vai jantar às oito.",
+          "tone": "yellow",
+          "base": "on va"
+        },
+        {
+          "before": "Je ne",
+          "mark": "vais pas travailler",
+          "after": "!",
+          "pt": "Eu não vou trabalhar!",
+          "tone": "pink",
+          "base": "com “não”"
+        }
+      ],
+      "clue": "São dois verbos lado a lado. Qual deles muda e qual fica inteiro?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Tu ___ voir le concert ?",
+          "pt": "Você vai ver o show?",
+          "options": ["vas", "va", "aller"],
+          "answer": "vas",
+          "hint": "É o verbo aller de sempre: je vais, tu…",
+          "base": "tu + aller",
+          "right": "Boa! Só aller muda: tu vas."
+        },
+        {
+          "id": "d2",
+          "sentence": "Nous allons ___ demain.",
+          "pt": "Nós vamos jantar amanhã.",
+          "options": ["dînons", "dîner", "dînez"],
+          "answer": "dîner",
+          "hint": "O segundo verbo mudou em alguma das frases?",
+          "base": "o segundo verbo",
+          "right": "Na mosca! O segundo fica inteiro: dîner."
+        },
+        {
+          "id": "d3",
+          "sentence": "Lucas ___ dormir.",
+          "pt": "O Lucas não vai dormir.",
+          "options": ["ne va pas", "va ne pas"],
+          "answer": "ne va pas",
+          "hint": "Na última frase, quem ficou no meio de ne e pas?",
+          "base": "com “não”",
+          "right": "Que faro! Ne e pas abraçam só o aller."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Aller + verbo inteiro",
+      "subtitle": "É o nosso “vou jantar”, com as mesmas peças.",
+      "rows": [
+        {
+          "from": "je visite",
+          "to": "je vais visiter",
+          "example": "je vais visiter Paris",
+          "pt": "vou visitar Paris",
+          "tone": "blue"
+        },
+        {
+          "from": "on dîne",
+          "to": "on va dîner",
+          "example": "on va dîner ici",
+          "pt": "a gente vai jantar aqui",
+          "tone": "yellow"
+        },
+        {
+          "from": "je ne dîne pas",
+          "to": "je ne vais pas dîner",
+          "example": "je ne vais pas dîner",
+          "pt": "não vou jantar",
+          "tone": "pink"
+        }
+      ],
+      "note": "Combina com demain, ce soir e samedi prochain.",
+      "tip": "O “não” abraça o aller. O outro verbo fica de fora: je ne vais pas dormir."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "É tão parecido com o português que dá para relaxar. Nem tanto!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “Vou trabalhar”.",
+          "options": ["Je vais travailler.", "Je vais à travailler."],
+          "answer": 0,
+          "right": "Escapou! Aller e o verbo, sem nada no meio.",
+          "hint": "No português, tem alguma coisa entre “vou” e “trabalhar”?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “Não vou sair do hotel”: escolha o começo.",
+          "options": ["Je vais ne pas…", "Je ne vais pas…"],
+          "answer": 1,
+          "right": "Muito bem! Ne vais pas: o abraço de sempre.",
+          "hint": "Quem fica abraçado: aller ou o outro verbo?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “Ela vai cantar”.",
+          "options": ["Elle va chante.", "Elle va chanter."],
+          "answer": 1,
+          "right": "Certinho! O segundo verbo não muda nunca.",
+          "hint": "Chanter ou chante: qual é o verbo inteiro?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "E o seu fim de semana? Conte!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que amanhã você vai visitar um museu.",
+          "models": ["Demain, je vais visiter un musée.", "Je vais visiter un musée demain."],
+          "mustHave": ["demain", "je vais visiter", "un musée"],
+          "help": "Demain, je…",
+          "words": [
+            {
+              "word": "visiter",
+              "pt": "visitar"
+            },
+            {
+              "word": "le musée",
+              "pt": "o museu"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga que hoje à noite você não vai jantar.",
+          "models": ["Ce soir, je ne vais pas dîner.", "Je ne vais pas dîner ce soir."],
+          "mustHave": ["je ne vais pas dîner"],
+          "help": "Ce soir, je ne…",
+          "words": [
+            {
+              "word": "dîner",
+              "pt": "jantar"
+            },
+            {
+              "word": "ce soir",
+              "pt": "hoje à noite"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Pergunte ao Lucas se ele vai jogar futebol.",
+          "models": [
+            "Tu vas jouer au foot ?",
+            "Est-ce que tu vas jouer au foot ?",
+            "Tu vas jouer au foot, Lucas ?"
+          ],
+          "mustHave": ["tu vas jouer au foot"],
+          "help": "Tu vas…",
+          "words": [
+            {
+              "word": "jouer au foot",
+              "pt": "jogar futebol"
+            }
+          ]
+        }
+      ],
+      "done": "Que fim de semana cheio! O futuro já fala francês."
+    }
+  ]
+}

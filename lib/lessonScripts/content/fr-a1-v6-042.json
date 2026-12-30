@@ -1,0 +1,175 @@
+{
+  "lessonId": "fr-a1-v6-042",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "Você monta uma rotina de estudo?",
+  "goal": "Combinar dias, horas e tarefas para estudar com a Camille.",
+  "startLabel": "Abrir o caderno",
+  "newItems": [
+    {
+      "word": "On étudie ensemble ?",
+      "pt": "Vamos estudar juntos?",
+      "kind": "expression"
+    },
+    {
+      "word": "faire ses devoirs",
+      "pt": "fazer a lição de casa",
+      "kind": "collocation"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "Uma rotina que funciona",
+      "subtitle": "A Camille é professora e quer estudar com você. Combinem tudo!",
+      "image": "/images/lessons/ecole-album.webp",
+      "board": [],
+      "objectives": [
+        {
+          "id": "aulas",
+          "label": "Dizer os dias da aula"
+        },
+        {
+          "id": "tarefas",
+          "label": "Dizer o que você tem que fazer"
+        },
+        {
+          "id": "horario",
+          "label": "Marcar um horário fixo"
+        },
+        {
+          "id": "material",
+          "label": "Combinar o que levar"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "le lundi et le jeudi",
+          "pt": "às segundas e quintas"
+        },
+        {
+          "word": "je dois",
+          "pt": "eu tenho que"
+        },
+        {
+          "word": "écrire",
+          "pt": "escrever"
+        },
+        {
+          "word": "le mardi soir",
+          "pt": "às terças, à noite"
+        },
+        {
+          "word": "mon cahier",
+          "pt": "o meu caderno"
+        },
+        {
+          "word": "mon livre",
+          "pt": "o meu livro"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "Na sala, com a Camille",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "aulas",
+          "cue": "Ton cours, c'est quels jours ?",
+          "cuePt": "A sua aula é em que dias?",
+          "prompt": {
+            "task": "Diga que é às segundas e quintas.",
+            "models": [
+              "C'est le lundi et le jeudi.",
+              "Le lundi et le jeudi.",
+              "J'ai cours le lundi et le jeudi."
+            ],
+            "mustHave": ["le lundi", "le jeudi"],
+            "help": "C'est le…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "tarefas",
+          "cue": "Très bien ! Et tu as des devoirs ?",
+          "cuePt": "Muito bem! E você tem lição de casa?",
+          "prompt": {
+            "task": "Diga que sim, que tem que escrever dez frases.",
+            "models": ["Oui, je dois écrire dix phrases.", "Oui ! Je dois écrire dix phrases."],
+            "mustHave": ["je dois écrire", "dix phrases"],
+            "help": "Oui, je dois…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "horario",
+          "cue": "Dix phrases ? On étudie ensemble ! Quel jour ?",
+          "cuePt": "Dez frases? Vamos estudar juntos! Que dia?",
+          "prompt": {
+            "task": "Proponha as terças, à noite.",
+            "models": [
+              "Le mardi soir ?",
+              "Le mardi soir !",
+              "On étudie le mardi soir ?",
+              "Le mardi, le soir."
+            ],
+            "mustHave": ["le mardi soir (le mardi, le soir também vale)"],
+            "help": "Le mardi…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "horario",
+          "cue": "Parfait ! À quelle heure ?",
+          "cuePt": "Perfeito! A que horas?",
+          "prompt": {
+            "task": "Marque às sete da noite.",
+            "models": ["À sept heures.", "À dix-neuf heures.", "À sept heures du soir."],
+            "mustHave": ["sept heures ou dix-neuf heures"],
+            "help": "À…"
+          }
+        },
+        {
+          "id": "t5",
+          "objective": "material",
+          "cue": "D'accord ! Moi, j'ai du thé. Et toi ?",
+          "cuePt": "Combinado! Eu tenho chá. E você?",
+          "prompt": {
+            "task": "Diga que tem um livro e um caderno.",
+            "models": [
+              "J'ai un livre et un cahier.",
+              "Moi, j'ai un livre et un cahier.",
+              "J'ai mon livre et mon cahier."
+            ],
+            "mustHave": ["livre", "cahier"],
+            "help": "J'ai un…"
+          }
+        }
+      ],
+      "done": "Rotina montada! A Camille leva o chá, você leva o caderno."
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "Dias, horas, tarefas e material: você montou uma rotina inteira em francês!",
+      "tip": "Um pouquinho todo dia vale mais que tudo no domingo. Un peu, tous les jours !"
+    }
+  ]
+}

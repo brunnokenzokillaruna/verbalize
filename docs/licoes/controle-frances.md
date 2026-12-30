@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**111 prontas, 367 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**139 prontas, 339 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 121, O que você gosta de fazer? (`fr-a1-v5-085`), Tema 21: Tempo livre e gostos.
+**Próxima a criar:** lição 151, Por que Paris? (`fr-a1-v6-043`), Tema 26: Fazer amigos.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 110 | 44 | 14 |
+| A1 | 138 | 16 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -22,7 +22,7 @@ A ordem vale para as gravações com o ElevenLabs. Os créditos são estimativas
 | Ordem | O que fazer | Falta | Créditos | Por que nesta ordem |
 |---|---|---|---|---|
 | ✅ | Podcasts dos temas | Nada: 87 de 87 gravados | 0 | |
-| 1 | Lições, na ordem do curso, com as palavras novas | 367 lições: escrever o roteiro e gravar | 70 mil | São o centro do curso. Sem roteiro, o aluno recebe conteúdo criado na hora, com vozes que mudam. |
+| 1 | Lições, na ordem do curso, com as palavras novas | 339 lições: escrever o roteiro e gravar | 70 mil | São o centro do curso. Sem roteiro, o aluno recebe conteúdo criado na hora, com vozes que mudam. |
 | 2 | Conjugação dos verbos já ensinados | Página dos verbos, ainda com a voz do Google | 16 mil | Deixa a página dos verbos com a voz da Camille. |
 | 3 | Gramática | Ver o [progresso da gramática](../gramatica/progresso.md) | 70 mil | Complementa as lições e pode avançar aos poucos. |
 
@@ -252,56 +252,56 @@ A ordem vale para as gravações com o ElevenLabs. Os créditos são estimativas
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 121 | ⬜ Falta | DIAL | O que você gosta de fazer? | `fr-a1-v5-085` |
-| 122 | ⬜ Falta | GRAM | J'aime nager | `fr-a1-v5-086` |
-| 123 | ⬜ Falta | VOC | Hobbies e esportes | `fr-a1-v5-087` |
-| 124 | ⬜ Falta | GRAM | Jouer au foot, faire du vélo | `fr-a1-v5-088` |
-| 125 | ⬜ Falta | VERB | Pouvoir | `fr-a1-v5-089` |
-| 126 | ⬜ Falta | MISS | Encontrar um parceiro de hobby | `fr-a1-v5-090` |
+| 121 | ✅ Pronta | DIAL | O que você gosta de fazer? | `fr-a1-v5-085` |
+| 122 | ✅ Pronta | GRAM | J'aime nager | `fr-a1-v5-086` |
+| 123 | ✅ Pronta | VOC | Hobbies e esportes | `fr-a1-v5-087` |
+| 124 | ✅ Pronta | GRAM | Jouer au foot, faire du vélo | `fr-a1-v5-088` |
+| 125 | ✅ Pronta | VERB | Pouvoir | `fr-a1-v5-089` |
+| 126 | ✅ Pronta | MISS | Encontrar um parceiro de hobby | `fr-a1-v5-090` |
 
 ## Tema 22: Planos do fim de semana (A1)
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 127 | ⬜ Falta | DIAL | Qual é o plano? | `fr-a1-v5-091` |
-| 128 | ⬜ Falta | GRAM | Je vais visiter | `fr-a1-v5-092` |
-| 129 | ⬜ Falta | VERB | Sortir, partir, dormir | `fr-a1-v5-093` |
-| 130 | ⬜ Falta | VOC | Programas na cidade | `fr-a1-v5-094` |
-| 131 | ⬜ Falta | GRAM | On y va? | `fr-a1-v5-095` |
+| 127 | ✅ Pronta | DIAL | Qual é o plano? | `fr-a1-v5-091` |
+| 128 | ✅ Pronta | GRAM | Je vais visiter | `fr-a1-v5-092` |
+| 129 | ✅ Pronta | VERB | Sortir, partir, dormir | `fr-a1-v5-093` |
+| 130 | ✅ Pronta | VOC | Programas na cidade | `fr-a1-v5-094` |
+| 131 | ✅ Pronta | GRAM | On y va? | `fr-a1-v5-095` |
 | 132 | 🔁 Automática | REVIEW | Revisão dos temas 21 e 22 | `fr-a1-v5-096` |
 
 ## Tema 23: Telefone e mensagens (A1)
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 133 | ⬜ Falta | DIAL | Ao telefone | `fr-a1-v5-097` |
-| 134 | ⬜ Falta | GRAM | Je suis en train de | `fr-a1-v5-098` |
-| 135 | ⬜ Falta | GRAM | Je viens d'arriver | `fr-a1-v5-099` |
-| 136 | ⬜ Falta | VERB | Dire | `fr-a1-v5-100` |
-| 137 | ⬜ Falta | VOC | Celular e mensagens | `fr-a1-v5-101` |
-| 138 | ⬜ Falta | MISS | Deixar um recado | `fr-a1-v5-102` |
+| 133 | ✅ Pronta | DIAL | Ao telefone | `fr-a1-v5-097` |
+| 134 | ✅ Pronta | GRAM | Je suis en train de | `fr-a1-v5-098` |
+| 135 | ✅ Pronta | GRAM | Je viens d'arriver | `fr-a1-v5-099` |
+| 136 | ✅ Pronta | VERB | Dire | `fr-a1-v5-100` |
+| 137 | ✅ Pronta | VOC | Celular e mensagens | `fr-a1-v5-101` |
+| 138 | ✅ Pronta | MISS | Deixar um recado | `fr-a1-v5-102` |
 
 ## Tema 24: Corpo e saúde básica (A1)
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 139 | ⬜ Falta | DIAL | Não estou bem | `fr-a1-v5-103` |
-| 140 | ⬜ Falta | VOC | O corpo | `fr-a1-v5-104` |
-| 141 | ⬜ Falta | GRAM | J'ai mal à la tête | `fr-a1-v5-105` |
-| 142 | ⬜ Falta | EXPR | Au secours! | `fr-a1-v5-106` |
-| 143 | ⬜ Falta | VERB | Savoir | `fr-a1-v5-107` |
+| 139 | ✅ Pronta | DIAL | Não estou bem | `fr-a1-v5-103` |
+| 140 | ✅ Pronta | VOC | O corpo | `fr-a1-v5-104` |
+| 141 | ✅ Pronta | GRAM | J'ai mal à la tête | `fr-a1-v5-105` |
+| 142 | ✅ Pronta | EXPR | Au secours! | `fr-a1-v5-106` |
+| 143 | ✅ Pronta | VERB | Savoir | `fr-a1-v5-107` |
 | 144 | 🔁 Automática | REVIEW | Revisão dos temas 23 e 24 | `fr-a1-v5-108` |
 
 ## Tema 25: Aula de francês (A1)
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 145 | ⬜ Falta | DIAL | Primeira aula | `fr-a1-v6-037` |
-| 146 | ⬜ Falta | VERB | Lire, écrire | `fr-a1-v6-038` |
-| 147 | ⬜ Falta | VERB | Je dois étudier | `fr-a1-v6-039` |
-| 148 | ⬜ Falta | VOC | Na sala de aula | `fr-a1-v6-040` |
-| 149 | ⬜ Falta | GRAM | Le lundi, le matin | `fr-a1-v6-041` |
-| 150 | ⬜ Falta | MISS | Montar a rotina de estudo | `fr-a1-v6-042` |
+| 145 | ✅ Pronta | DIAL | Primeira aula | `fr-a1-v6-037` |
+| 146 | ✅ Pronta | VERB | Lire, écrire | `fr-a1-v6-038` |
+| 147 | ✅ Pronta | VERB | Je dois étudier | `fr-a1-v6-039` |
+| 148 | ✅ Pronta | VOC | Na sala de aula | `fr-a1-v6-040` |
+| 149 | ✅ Pronta | GRAM | Le lundi, le matin | `fr-a1-v6-041` |
+| 150 | ✅ Pronta | MISS | Montar a rotina de estudo | `fr-a1-v6-042` |
 
 ## Tema 26: Fazer amigos (A1)
 
