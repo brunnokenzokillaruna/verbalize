@@ -23,8 +23,8 @@ import { vocabDisplayWord } from '../lib/vocabCanonical';
 import { localFile, missingMedia } from './mediaFiles';
 
 const PARALLEL = 3;
-/** Credits per letter through the API, measured in the account's history in December 2026. */
-const CREDITS_PER_LETTER = 0.4;
+/** Credits per letter through the API on the Creator plan (Starter: 0.4), measured in December 2026. */
+const CREDITS_PER_LETTER = 0.44;
 /** Mean volume of every file, so the waiter is as loud as the station agent. */
 const TARGET_DB = -20;
 /** Words the voice misreads when they stand alone, spelled the way they sound. */
