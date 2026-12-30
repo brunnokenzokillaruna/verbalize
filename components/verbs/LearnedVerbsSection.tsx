@@ -3,6 +3,7 @@
 import { useMemo, useState } from 'react';
 import Image from 'next/image';
 import { ArrowDownAZ, Clock3, Search, X } from 'lucide-react';
+import { LibraryHead, type LibraryKind } from '@/components/vocabulary/LibraryHead';
 import { isVandertrampVerb } from '@/lib/pedagogy/vandertramp';
 import { normalizeForSearch } from '@/utils/vocabPageHelpers';
 import type { SupportedLanguage } from '@/types';
@@ -26,6 +27,9 @@ type LearnedVerbsSectionProps = {
   placeholder: string;
   error: string | null;
   language: SupportedLanguage;
+  /** Items of each kind; while searching, how many match. */
+  kindCounts: Record<LibraryKind, number>;
+  onKindChange: (kind: LibraryKind) => void;
   onQueryChange: (query: string) => void;
   /** Open the conjugation of any verb, from the list or typed. */
   onOpen: (word: string) => void;
@@ -66,6 +70,8 @@ export function LearnedVerbsSection({
   placeholder,
   error,
   language,
+  kindCounts,
+  onKindChange,
   onQueryChange,
   onOpen,
 }: LearnedVerbsSectionProps) {
@@ -101,21 +107,12 @@ export function LearnedVerbsSection({
   const hiddenCount = results.length - visible.length;
 
   return (
-    <section aria-labelledby="verbs-heading" className="vb-right">
-      <div className="vb-words-head">
-        <h2 id="verbs-heading" className="vb-title vb-words-title">
-          Seus verbos
-        </h2>
-        {verbs.length > 0 && (
-          <p className="vb-verbs-count">
-            {verbs.length} {verbs.length === 1 ? 'visto' : 'vistos'} nas lições
-          </p>
-        )}
-      </div>
+    <section aria-labelledby="library-heading" className="vb-right">
+      <LibraryHead kind="verb" counts={kindCounts} onKindChange={onKindChange} />
 
       <form
         role="search"
-        className="vb-tools pb-3"
+        className="vb-tools is-last"
         onSubmit={(event) => {
           event.preventDefault();
           if (trimmed) onOpen(trimmed);

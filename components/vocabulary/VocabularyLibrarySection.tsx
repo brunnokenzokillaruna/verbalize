@@ -1,7 +1,9 @@
 'use client';
 
-import { useMemo, useState, type ReactNode } from 'react';
+import { useMemo, useState } from 'react';
 import { ArrowDownAZ, Clock3, LayoutGrid, List, Search, X } from 'lucide-react';
+import { LIBRARY_KIND_LABELS, LIBRARY_KINDS, LibraryHead, type LibraryKind } from '@/components/vocabulary/LibraryHead';
+import { Segmented } from '@/components/vocabulary/Segmented';
 import { VocabCard } from '@/components/vocabulary/VocabCard';
 import { VocabListRow } from '@/components/vocabulary/VocabListRow';
 import { lastLearnedMs, normalizeForSearch, type SrsFilter } from '@/utils/vocabPageHelpers';
@@ -32,40 +34,12 @@ type VocabularyLibrarySectionProps = {
   onEnrich: (word: string) => void;
   /** 'expression' = the Expressões tab: list only, no photos. */
   kind: 'word' | 'expression';
-  wordCount: number;
-  expressionCount: number;
-  onKindChange: (kind: 'word' | 'expression') => void;
+  /** Items of each kind; while searching, how many match. */
+  kindCounts: Record<LibraryKind, number>;
+  onKindChange: (kind: LibraryKind) => void;
+  /** Conjugate what was typed, when nothing in the bank matches it. */
+  onConjugate: (word: string) => void;
 };
-
-function Segmented<T extends string>({
-  label,
-  value,
-  options,
-  onChange,
-}: {
-  label: string;
-  value: T;
-  options: { key: T; label: string; icon?: ReactNode; count?: number }[];
-  onChange: (value: T) => void;
-}) {
-  return (
-    <div className="vb-seg" role="group" aria-label={label}>
-      {options.map(({ key, label: text, icon, count }) => (
-        <button
-          key={key}
-          type="button"
-          aria-pressed={value === key}
-          aria-label={icon ? text : undefined}
-          title={icon ? text : undefined}
-          onClick={() => onChange(key)}
-        >
-          {icon ?? text}
-          {count !== undefined && <span className="vb-seg-count">{count}</span>}
-        </button>
-      ))}
-    </div>
-  );
-}
 
 export function VocabularyLibrarySection({
   items,
@@ -83,9 +57,9 @@ export function VocabularyLibrarySection({
   onLayoutChange,
   onEnrich,
   kind,
-  wordCount,
-  expressionCount,
+  kindCounts,
   onKindChange,
+  onConjugate,
 }: VocabularyLibrarySectionProps) {
   const isExpressions = kind === 'expression';
   // Phrases have no photo, so they always show as a list.
@@ -94,6 +68,9 @@ export function VocabularyLibrarySection({
   const [showAll, setShowAll] = useState(false);
 
   const isSearching = searchQuery.trim().length > 0;
+  const searched = searchQuery.trim();
+  /** Another tab that has what was searched for. */
+  const elsewhere = isSearching ? LIBRARY_KINDS.find((other) => other !== kind && kindCounts[other] > 0) : undefined;
   const isFiltered = isSearching || srsFilter !== 'all';
 
   const byRecent = useMemo(() => [...items].sort((a, b) => lastLearnedMs(b) - lastLearnedMs(a)), [items]);
@@ -150,21 +127,8 @@ export function VocabularyLibrarySection({
   const hiddenCount = flatList.length - visible.length;
 
   return (
-    <section aria-labelledby="words-heading" className="vb-right">
-      <div className="vb-words-head">
-        <h2 id="words-heading" className="vb-title vb-words-title">
-          {isExpressions ? 'Suas expressões' : 'Suas palavras'}
-        </h2>
-        <Segmented
-          label="Tipo de item"
-          value={kind}
-          onChange={onKindChange}
-          options={[
-            { key: 'word', label: 'Palavras', count: wordCount },
-            { key: 'expression', label: 'Expressões', count: expressionCount },
-          ]}
-        />
-      </div>
+    <section aria-labelledby="library-heading" className="vb-right">
+      <LibraryHead kind={kind} counts={kindCounts} onKindChange={onKindChange} />
 
       <div className="vb-tools">
         <div className="vb-search">
@@ -220,20 +184,44 @@ export function VocabularyLibrarySection({
       <div key={`${kind}-${sort}-${srsFilter}`} className="vb-list" tabIndex={-1}>
       {items.length === 0 ? (
         <div className="flex flex-col items-center gap-2 rounded-xl border border-dashed border-border-strong px-6 py-8 text-center">
-          <p className="font-display text-[17px] font-bold text-text-primary">{isExpressions ? 'Nenhuma expressão encontrada' : 'Nenhuma palavra encontrada'}</p>
-          <p className="max-w-xs text-sm text-text-secondary">
-            {isSearching ? `Nada combina com “${searchQuery.trim()}” neste filtro.` : (isExpressions ? 'Nenhuma expressão neste estágio ainda.' : 'Nenhuma palavra neste estágio ainda.')}
+          <p className="font-display text-[17px] font-bold text-text-primary">
+            {isFiltered
+              ? isExpressions ? 'Nenhuma expressão encontrada' : 'Nenhuma palavra encontrada'
+              : isExpressions ? 'Nenhuma expressão ainda' : 'Nenhuma palavra ainda'}
           </p>
-          <button
-            type="button"
-            onClick={() => {
-              onSearchChange('');
-              onSrsFilterChange('all');
-            }}
-            className="mt-1 rounded-lg px-3 py-2 text-sm font-bold text-text-primary hover:bg-surface-raised cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-          >
-            {isExpressions ? 'Ver todas as expressões' : 'Ver todas as palavras'}
-          </button>
+          <p className="max-w-xs text-[15px] leading-snug text-text-secondary">
+            {!isFiltered
+              ? 'O que você aprender nas lições aparece aqui.'
+              : !isSearching
+                ? isExpressions ? 'Nenhuma expressão neste estágio ainda.' : 'Nenhuma palavra neste estágio ainda.'
+                : elsewhere
+                  ? `“${searched}” está em outra parte da sua coleção.`
+                  : srsFilter === 'all'
+                    ? `“${searched}” ainda não apareceu nas suas lições.`
+                    : `Nada combina com “${searched}” neste filtro.`}
+          </p>
+          {isSearching && elsewhere && (
+            <button type="button" onClick={() => onKindChange(elsewhere)} className="vb-conjugate mt-2">
+              Ver em {LIBRARY_KIND_LABELS[elsewhere]}
+            </button>
+          )}
+          {isSearching && !elsewhere && !isExpressions && srsFilter === 'all' && (
+            <button type="button" onClick={() => onConjugate(searched)} className="vb-conjugate mt-2">
+              É um verbo? Conjugar
+            </button>
+          )}
+          {isFiltered && (
+            <button
+              type="button"
+              onClick={() => {
+                onSearchChange('');
+                onSrsFilterChange('all');
+              }}
+              className="mt-1 rounded-lg px-3 py-2 text-[15px] font-bold text-text-primary hover:bg-surface-raised cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              {isExpressions ? 'Ver todas as expressões' : 'Ver todas as palavras'}
+            </button>
+          )}
         </div>
       ) : sort === 'alpha' && !isFiltered ? (
         <div className="flex flex-col gap-5">
