@@ -1,0 +1,373 @@
+{
+  "id": "negacao",
+  "summary": "Para dizer “não” numa frase, o francês usa dois pedaços, um de cada lado do verbo: {ne} antes e {pas} depois. Antes de vogal, {ne} vira {n'}.",
+  "sections": [
+    {
+      "id": "ideia",
+      "label": "A ideia",
+      "title": "O verbo no meio",
+      "blocks": [
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "Sim",
+              "fr": "Je suis canadien.",
+              "pt": "Eu sou canadense.",
+              "why": "O verbo está sozinho."
+            },
+            {
+              "head": "Não",
+              "fr": "Je [ne] suis [pas] canadien.",
+              "pt": "Eu não sou canadense.",
+              "why": "O verbo fica entre {ne} e {pas}."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Pense num sanduíche: {ne} e {pas} são o pão, e o verbo é o recheio."
+        }
+      ]
+    },
+    {
+      "id": "formas",
+      "label": "Com être e avoir",
+      "title": "Os dois verbos que você já conhece",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "",
+            "Être",
+            "Avoir"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{je}",
+                "{je [ne] suis [pas]}",
+                "{je [n']ai [pas]}"
+              ],
+              "say": "je ne suis pas, je n'ai pas"
+            },
+            {
+              "cells": [
+                "{tu}",
+                "{tu [n']es [pas]}",
+                "{tu [n']as [pas]}"
+              ],
+              "say": "tu n'es pas, tu n'as pas"
+            },
+            {
+              "cells": [
+                "{il}, {elle}",
+                "{il [n']est [pas]}",
+                "{il [n']a [pas]}"
+              ],
+              "say": "il n'est pas, il n'a pas"
+            },
+            {
+              "cells": [
+                "{nous}",
+                "{nous [ne] sommes [pas]}",
+                "{nous [n']avons [pas]}"
+              ],
+              "say": "nous ne sommes pas, nous n'avons pas"
+            },
+            {
+              "cells": [
+                "{vous}",
+                "{vous [n']êtes [pas]}",
+                "{vous [n']avez [pas]}"
+              ],
+              "say": "vous n'êtes pas, vous n'avez pas"
+            },
+            {
+              "cells": [
+                "{ils}, {elles}",
+                "{ils [ne] sont [pas]}",
+                "{ils [n']ont [pas]}"
+              ],
+              "say": "ils ne sont pas, ils n'ont pas"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Olhe a letra depois de {ne}. Se é vogal, ele encolhe: {n'es}, {n'ai}. Repare que {j'ai} vira {je n'ai pas}: o {je} volta a ficar inteiro."
+        },
+        {
+          "type": "text",
+          "text": "Com {être} e {avoir}, os dois pedaços são sempre os mesmos. Com os outros verbos também: {je ne parle pas français} (eu não falo francês)."
+        }
+      ]
+    },
+    {
+      "id": "non",
+      "label": "Non ou ne… pas",
+      "title": "Os dois “não”",
+      "blocks": [
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "Non: a resposta",
+              "fr": "Non, merci.",
+              "pt": "Não, obrigado.",
+              "why": "Fica fora da frase."
+            },
+            {
+              "head": "Ne… pas: dentro da frase",
+              "fr": "Je ne suis pas en retard.",
+              "pt": "Eu não estou atrasado.",
+              "why": "Nega o verbo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Os dois podem vir juntos, como em português:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Non, je ne suis pas français.",
+              "pt": "Não, eu não sou francês."
+            },
+            {
+              "fr": "Non, il n'est pas là.",
+              "pt": "Não, ele não está aqui."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "falado",
+      "label": "Na conversa",
+      "title": "O ne que some",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Na fala do dia a dia, muita gente engole o {ne} e deixa só o {pas}. É o contrário do português: quem carrega o “não” é o **segundo** pedaço."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Você escreve",
+            "Você ouve"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{je n'ai pas}",
+                "{j'ai pas}"
+              ],
+              "say": "J'ai pas."
+            },
+            {
+              "cells": [
+                "{ce n'est pas grave}",
+                "{c'est pas grave}"
+              ],
+              "say": "C'est pas grave."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "{Ce n'est pas grave} é “não faz mal”. Entenda a forma curta quando ouvir. Para escrever e em situações formais, use sempre os dois pedaços."
+        }
+      ]
+    },
+    {
+      "id": "excecoes",
+      "label": "Exceções",
+      "title": "Quando muda",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**1. Sem verbo, é só pas.** Não há o que abraçar: {Pas moi !} (eu não!), {pas maintenant} (agora não)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Pas moi !",
+              "pt": "Eu não!"
+            },
+            {
+              "fr": "Pas de problème !",
+              "pt": "Sem problema!"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**2. Com avoir e quase todos os verbos, un e une viram de.** {J'ai un sac} (eu tenho uma mochila) vira {je n'ai pas de sac}. Antes de vogal, é {d'}: {je n'ai pas d'idée}."
+        },
+        {
+          "type": "text",
+          "text": "**3. Être é diferente: un e une ficam.** {Ce n'est pas un problème} (não é um problema)."
+        },
+        {
+          "type": "text",
+          "text": "**4. Mon, le e la também ficam.** {Je n'ai pas mon passeport} (não estou com o meu passaporte)."
+        },
+        {
+          "type": "tip",
+          "text": "O “de” da segunda exceção volta com calma numa lição mais à frente. Por enquanto, só reconheça!"
+        }
+      ]
+    },
+    {
+      "id": "erros",
+      "label": "Erros comuns",
+      "title": "As armadilhas do brasileiro",
+      "blocks": [
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "pt": "Eu não sou francês.",
+              "wrong": "Je non suis français.",
+              "right": "Je ne suis pas français.",
+              "why": "{Non} é só para responder."
+            },
+            {
+              "pt": "Eu não estou atrasado.",
+              "wrong": "Je ne suis en retard.",
+              "right": "Je ne suis pas en retard.",
+              "why": "Falta o segundo pedaço."
+            },
+            {
+              "pt": "Ele não está aqui.",
+              "wrong": "Il ne est pas là.",
+              "right": "Il n'est pas là.",
+              "why": "Antes de vogal, {ne} vira {n'}."
+            },
+            {
+              "pt": "Nós não estamos em Paris.",
+              "wrong": "Nous ne pas sommes à Paris.",
+              "right": "Nous ne sommes pas à Paris.",
+              "why": "O verbo fica no meio, não na ponta."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "sentence": "Je ne suis ___ français.",
+      "pt": "Eu não sou francês.",
+      "options": [
+        "pas",
+        "non",
+        "ne"
+      ],
+      "answer": "pas",
+      "hint": "Falta o segundo pedaço, depois do verbo.",
+      "right": "Isso! {Ne} antes, {pas} depois."
+    },
+    {
+      "id": "p2",
+      "sentence": "Il ___ est pas là.",
+      "pt": "Ele não está aqui.",
+      "options": [
+        "ne",
+        "n'",
+        "non"
+      ],
+      "answer": "n'",
+      "hint": "{Est} começa com vogal.",
+      "right": "Boa! Antes de vogal, {n'}."
+    },
+    {
+      "id": "p3",
+      "sentence": "Nous ___ sommes pas en retard.",
+      "pt": "Nós não estamos atrasados.",
+      "options": [
+        "ne",
+        "n'",
+        "non"
+      ],
+      "answer": "ne",
+      "hint": "{Sommes} começa com consoante.",
+      "right": "Perfeito! Antes de consoante, {ne} fica inteiro."
+    },
+    {
+      "id": "p4",
+      "sentence": "Je n'___ pas mon sac.",
+      "pt": "Eu não estou com a minha mochila.",
+      "options": [
+        "ai",
+        "suis",
+        "as"
+      ],
+      "answer": "ai",
+      "hint": "“Estar com” uma coisa é “ter”.",
+      "right": "Na mosca! {Je n'ai pas}."
+    },
+    {
+      "id": "p5",
+      "sentence": "___, merci !",
+      "pt": "Não, obrigado!",
+      "options": [
+        "Pas",
+        "Ne",
+        "Non"
+      ],
+      "answer": "Non",
+      "hint": "É uma resposta, sem verbo.",
+      "right": "Isso! Para responder, {non}."
+    },
+    {
+      "id": "p6",
+      "sentence": "Vous ___ canadien, monsieur ?",
+      "pt": "O senhor não é canadense?",
+      "options": [
+        "n'êtes pas",
+        "ne êtes pas",
+        "n'avez pas"
+      ],
+      "answer": "n'êtes pas",
+      "hint": "É “ser”, e {êtes} começa com vogal.",
+      "right": "Que olho! {Vous n'êtes pas}."
+    },
+    {
+      "id": "p7",
+      "sentence": "Ce n'est pas ___ problème.",
+      "pt": "Não é um problema.",
+      "options": [
+        "un",
+        "de"
+      ],
+      "answer": "un",
+      "hint": "O verbo é {être}. O que acontece com {un}?",
+      "right": "Escapou da exceção! Com {être}, {un} fica."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tex's French Grammar, ne… pas",
+      "url": "https://laits.utexas.edu/tex/gr/neg2.html",
+      "checks": "O lugar de ne e pas e o n' antes de vogal"
+    },
+    {
+      "name": "Lawless French, Informal Negation",
+      "url": "https://www.lawlessfrench.com/grammar/informal-negation/",
+      "checks": "O ne que some na conversa"
+    },
+    {
+      "name": "Lawless French, Negative de",
+      "url": "https://www.lawlessfrench.com/grammar/negative-de/",
+      "checks": "Un e une que viram de, e a exceção com être"
+    }
+  ],
+  "checkedAt": "2026-12-30",
+  "secondReadingAt": "2026-12-30"
+}

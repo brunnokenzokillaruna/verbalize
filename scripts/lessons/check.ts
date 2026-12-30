@@ -11,42 +11,14 @@
  * judge an accent or how pleasant a voice is.
  */
 import { getCharacterVoice, recordedLinePath, spokenText } from '../../lib/characterVoices';
-import { readMedia } from '../mediaFiles';
+import { askGemini, checkRecordings } from '../gemini';
 import { getSeedLessonScript } from '../../lib/lessonScripts';
 import { listSpokenLines } from '../../lib/lessonScripts/spokenLines';
 import { verifyLessonScript } from '../../lib/lessonScripts/verify';
 import type { LessonScript } from '../../lib/lessonScripts/schema';
 
-const MODEL = 'gemini-3.8-flash';
-const PARALLEL = 8;
 /** Fields the learner never reads. */
 const NOT_TEXT = new Set(['image', 'background', 'x', 'y', 'top', 'width', 'height', 'id', 'tone']);
-
-type Part = { text: string } | { inlineData: { mimeType: string; data: string } };
-
-async function askGemini<T>(parts: Part[], attempt = 1): Promise<T> {
-  const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`,
-    {
-      method: 'POST',
-      headers: {
-        'x-goog-api-key': process.env.GEMINI_API_KEY ?? '',
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        contents: [{ parts }],
-        generationConfig: { responseMimeType: 'application/json', temperature: 0 },
-      }),
-    },
-  );
-  if (!res.ok) {
-    if (attempt === 3) throw new Error(`Gemini ${res.status}: ${(await res.text()).slice(0, 200)}`);
-    await new Promise((resolve) => setTimeout(resolve, 2000 * attempt));
-    return askGemini(parts, attempt + 1);
-  }
-  const data = await res.json();
-  return JSON.parse(data.candidates[0].content.parts.at(-1).text) as T;
-}
 
 async function verify(scripts: LessonScript[]) {
   await Promise.all(
@@ -99,30 +71,7 @@ async function audio(scripts: LessonScript[]) {
       return { text: spokenText(line.text), path: recordedLinePath(voice, line.text) };
     }),
   );
-  const queue = [...new Map(lines.map((l) => [l.path, l])).values()];
-  const total = queue.length;
-  let wrong = 0;
-  await Promise.all(
-    Array.from({ length: PARALLEL }, async () => {
-      for (let line = queue.shift(); line; line = queue.shift()) {
-        const file = await readMedia(line.path);
-        const { heard, ok, problem } = await askGemini<{
-          heard: string;
-          ok: boolean;
-          problem: string;
-        }>([
-          {
-            text: `The recording should say exactly: "${line.text}" (homophones are fine). JSON: {"heard": literal transcription, "ok": boolean (every word is there, nothing extra, no noise, no cut start or end), "problem": short string or ""}`,
-          },
-          { inlineData: { mimeType: 'audio/mp3', data: file.toString('base64') } },
-        ]);
-        if (ok) continue;
-        wrong++;
-        console.log(`${line.path}  "${line.text}" -> "${heard}" | ${problem}`);
-      }
-    }),
-  );
-  console.log(`${total - wrong} of ${total} recordings are right`);
+  await checkRecordings(lines);
 }
 
 const CHECKS = { verify, sequence, audio };

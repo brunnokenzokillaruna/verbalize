@@ -1,11 +1,13 @@
 'use client';
 
 import React from 'react';
+import { ChevronRight } from 'lucide-react';
 import { Tuca } from '@/components/mascot/Tuca';
 import { ProductionWeekStat } from '@/components/lesson/ProductionWeekStat';
 import type { WeeklyProductionBreakdown } from '@/lib/productionStatsHelpers';
 import { LESSON_CTA_PAINT, LESSON_PRIMARY_BUTTON } from '@/components/lesson/LessonBottomBar';
 import { POSTAGE_STAMP_CSS, PostageStamp } from '@/components/dashboard/PostageStamp';
+import type { GrammarTopic } from '@/lib/grammarGuide/map';
 import { Confetti } from '@/components/ui/Confetti';
 import { useCountUp } from '@/hooks/useCountUp';
 import { lessonResultLine } from '@/lib/tucaFalas';
@@ -22,6 +24,9 @@ interface LessonCompleteScreenProps {
   lessonId?: string;
   /** Number printed on the stamp: position of the lesson in its passport page. */
   lessonNumber?: number;
+  /** Pages of the grammar guide opened by this lesson. */
+  grammarTopics?: GrammarTopic[];
+  onOpenGrammar?: (topicId: string) => void;
   onExit: () => void;
 }
 
@@ -34,6 +39,8 @@ export function LessonCompleteScreen({
   lessonTag,
   lessonId,
   lessonNumber = 1,
+  grammarTopics = [],
+  onOpenGrammar,
   onExit,
 }: LessonCompleteScreenProps) {
   const pct = totalExercises > 0 ? Math.min(Math.round((correctExercises / totalExercises) * 100), 100) : 100;
@@ -97,6 +104,21 @@ export function LessonCompleteScreen({
         <button type="button" onClick={onExit} className={`${LESSON_PRIMARY_BUTTON} ${LESSON_CTA_PAINT}`}>
           Voltar ao passaporte
         </button>
+        {onOpenGrammar &&
+          grammarTopics.map((topic) => (
+            <button
+              key={topic.id}
+              type="button"
+              onClick={() => onOpenGrammar(topic.id)}
+              className="border-border-strong bg-surface text-text-primary hover:border-primary focus-visible:ring-primary mt-3 flex min-h-14 w-full cursor-pointer items-center justify-between gap-3 rounded-2xl border-2 px-4 py-2 text-left transition-colors focus-visible:ring-2 focus-visible:outline-none"
+            >
+              <span className="min-w-0">
+                <span className="text-text-secondary block text-[14px] leading-snug">Aprofundar na gramática</span>
+                <span className="block text-[16px] leading-snug font-bold">{topic.title}</span>
+              </span>
+              <ChevronRight size={20} strokeWidth={2.4} aria-hidden="true" className="shrink-0" />
+            </button>
+          ))}
       </div>
     </div>
   );

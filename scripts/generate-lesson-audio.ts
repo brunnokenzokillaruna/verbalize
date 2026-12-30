@@ -1,6 +1,6 @@
 /**
- * Records every line of the prepared lessons, and the key words of the French songs and
- * podcasts, once, in public/audio/lessons.
+ * Records every line of the prepared lessons, the grammar guide, and the key words of
+ * the French songs and podcasts, once, in public/audio/lessons.
  * Lines that already have a file, here or in R2, are skipped, so running it again costs nothing.
  * Then send the new files with scripts/upload-media.ts.
  *
@@ -12,11 +12,13 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { basename, dirname } from 'node:path';
 import { getCharacterVoice, recordedLinePath, spokenText } from '../lib/characterVoices';
 import { ELEVENLABS_MODEL_ID, LEARNER_VOICE_SETTINGS } from '../lib/elevenLabsModel';
+import { listGrammarLines } from '../lib/grammarGuide/text';
 import { getSeedLessonScript, listSeedLessonIds } from '../lib/lessonScripts';
 import { listPodcasts } from '../lib/podcasts';
 import { listSongs } from '../lib/songs';
 import { SONG_READER } from '../lib/songs/catalog';
 import { listSpokenLines } from '../lib/lessonScripts/spokenLines';
+import { listGrammarPages } from './grammar/pages';
 import { localFile, missingMedia } from './mediaFiles';
 
 const PARALLEL = 3;
@@ -32,6 +34,9 @@ const SAY_AS: Record<string, string> = {
   "Il n'y a pas d'œufs.": "Il n'y a pas d'eux.",
   // Names of the letters.
   G: 'gé',
+  H: 'ache',
+  W: 'double vé',
+  Y: 'i grec',
   J: 'ji',
   U: 'u',
   I: 'i',
@@ -70,6 +75,9 @@ for (const song of listSongs().filter((s) => s.language === 'fr')) {
 }
 for (const podcast of listPodcasts().filter((p) => p.language === 'fr')) {
   for (const { word } of podcast.words) addLine(podcast.id, SONG_READER, word);
+}
+for (const page of listGrammarPages()) {
+  for (const text of listGrammarLines(page)) addLine(page.id, 'Camille', text);
 }
 
 function ffmpeg(args: string[], input: Buffer) {

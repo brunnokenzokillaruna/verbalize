@@ -1,0 +1,364 @@
+{
+  "id": "nacionalidades",
+  "summary": "Quase toda nacionalidade ganha um {-e} no feminino, e aí a consoante do fim aparece na fala: {français}, {française}. As que terminam em {-ien} dobram o “n”: {brésilien}, {brésilienne}.",
+  "sections": [
+    {
+      "id": "ideia",
+      "label": "A ideia",
+      "title": "Uma palavra, duas formas",
+      "blocks": [
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "Um homem",
+              "fr": "Il est brésilien.",
+              "pt": "Ele é brasileiro.",
+              "why": "O fim sai pelo nariz."
+            },
+            {
+              "head": "Uma mulher",
+              "fr": "Elle est brésilienne.",
+              "pt": "Ela é brasileira.",
+              "why": "O fim soa como “éne”."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "É como “brasileiro” e “brasileira”. A diferença está no jeito de formar: em francês, o feminino quase sempre ganha um {-e}."
+        }
+      ]
+    },
+    {
+      "id": "formar",
+      "label": "Como formar",
+      "title": "Três caminhos",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fim",
+            "Homem",
+            "Mulher"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "**-ien**",
+                "{canad[ien]}",
+                "{canad[ienne]}"
+              ],
+              "say": "canadien, canadienne"
+            },
+            {
+              "cells": [
+                "**-ien**",
+                "{ital[ien]}",
+                "{ital[ienne]}"
+              ],
+              "say": "italien, italienne"
+            },
+            {
+              "cells": [
+                "**-ais**",
+                "{franç[ais]}",
+                "{franç[aise]}"
+              ],
+              "say": "français, française"
+            },
+            {
+              "cells": [
+                "**-ais**",
+                "{portug[ais]}",
+                "{portug[aise]}"
+              ],
+              "say": "portugais, portugaise"
+            },
+            {
+              "cells": [
+                "**-ain**",
+                "{améric[ain]}",
+                "{améric[aine]}"
+              ],
+              "say": "américain, américaine"
+            },
+            {
+              "cells": [
+                "**outras**",
+                "{alleman[d]}",
+                "{alleman[de]}"
+              ],
+              "say": "allemand, allemande"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "{Allemand} é “alemão”. No masculino, a última consoante é muda: o {s} de {français}, o {d} de {allemand}. O {-e} do feminino faz a consoante soar."
+        },
+        {
+          "type": "tip",
+          "text": "Capriche no fim da palavra: é ele que diz se você fala de um homem ou de uma mulher!"
+        }
+      ]
+    },
+    {
+      "id": "grupo",
+      "label": "Mais de um",
+      "title": "Quando são várias pessoas",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "No plural entra um {-s}, que não se ouve: {brésiliens}, {brésiliennes}. Se há um homem no grupo, vale o masculino."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Ils sont canadiens.",
+              "pt": "Eles são canadenses."
+            },
+            {
+              "fr": "Elles sont brésiliennes.",
+              "pt": "Elas são brasileiras."
+            },
+            {
+              "fr": "Julie et Marc ? Ils sont français.",
+              "pt": "Julie e Marc? Eles são franceses."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quem já termina em {-s} não ganha outro: {il est français}, {ils sont français}. No feminino, o {-s} entra: {elles sont françaises}."
+        }
+      ]
+    },
+    {
+      "id": "escrita",
+      "label": "Maiúscula?",
+      "title": "Letra grande ou pequena",
+      "blocks": [
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "Descreve: minúscula",
+              "fr": "Camille est française.",
+              "pt": "A Camille é francesa.",
+              "why": "Diz como a pessoa é."
+            },
+            {
+              "head": "É a pessoa: maiúscula",
+              "fr": "un Français",
+              "pt": "um francês",
+              "why": "Tem {un} ou {une} antes: fala da pessoa em si."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "O idioma é sempre com letra pequena: {le français} (o francês)."
+        }
+      ]
+    },
+    {
+      "id": "excecoes",
+      "label": "Exceções",
+      "title": "As que fogem",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**1. Algumas não mudam nada.** Já terminam em {-e} no masculino e servem para os dois:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Francês",
+            "Português"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{belge}",
+                "belga"
+              ],
+              "say": "belge"
+            },
+            {
+              "cells": [
+                "{suisse}",
+                "suíço, suíça"
+              ],
+              "say": "suisse"
+            },
+            {
+              "cells": [
+                "{russe}",
+                "russo, russa"
+              ],
+              "say": "russe"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**2. Espagnol (espanhol) muda só na escrita.** No feminino, {espagnole} tem exatamente o mesmo som."
+        },
+        {
+          "type": "text",
+          "text": "**3. Grec (grego) troca o fim.** O feminino é {grecque}. O som é igual."
+        },
+        {
+          "type": "text",
+          "text": "**4. Coréen (coreano) dobra o “n”**, mesmo sem ser {-ien}: {coréenne}."
+        }
+      ]
+    },
+    {
+      "id": "erros",
+      "label": "Erros comuns",
+      "title": "As armadilhas do brasileiro",
+      "blocks": [
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "pt": "Eu sou brasileira. (uma mulher)",
+              "wrong": "Je suis brésilien.",
+              "right": "Je suis brésilienne.",
+              "why": "Uma mulher usa o feminino."
+            },
+            {
+              "pt": "Ela é canadense.",
+              "wrong": "Elle est canadien.",
+              "right": "Elle est canadienne.",
+              "why": "“Canadense” não muda em português, mas em francês muda."
+            },
+            {
+              "pt": "Eu sou brasileiro.",
+              "wrong": "Je suis un brésilien.",
+              "right": "Je suis brésilien.",
+              "why": "Para dizer a sua nacionalidade, vá sem {un}, como em português."
+            },
+            {
+              "pt": "Lucas é canadense.",
+              "wrong": "Lucas est Canadien.",
+              "right": "Lucas est canadien.",
+              "why": "Depois de {être}, para descrever, use letra pequena."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "sentence": "Camille est ___.",
+      "pt": "A Camille é francesa.",
+      "options": [
+        "français",
+        "française"
+      ],
+      "answer": "française",
+      "hint": "Camille é uma mulher.",
+      "right": "Isso! Com {-e}, o {s} aparece e soa como “z”."
+    },
+    {
+      "id": "p2",
+      "sentence": "Lucas est ___.",
+      "pt": "O Lucas é canadense.",
+      "options": [
+        "canadien",
+        "canadienne"
+      ],
+      "answer": "canadien",
+      "hint": "Lucas é um homem.",
+      "right": "Boa! Um homem: {canadien}."
+    },
+    {
+      "id": "p3",
+      "sentence": "Julie ? Elle est ___.",
+      "pt": "Julie? Ela é brasileira.",
+      "options": [
+        "brésilien",
+        "brésilienne",
+        "brésiliens"
+      ],
+      "answer": "brésilienne",
+      "hint": "É uma mulher só, e {-ien} dobra o “n”.",
+      "right": "Perfeito! {-ien} vira {-ienne}."
+    },
+    {
+      "id": "p4",
+      "sentence": "Ils sont ___.",
+      "pt": "Eles são brasileiros.",
+      "options": [
+        "brésilien",
+        "brésiliens",
+        "brésiliennes"
+      ],
+      "answer": "brésiliens",
+      "hint": "São vários, e há homens no grupo.",
+      "right": "Isso! O {-s} entra na escrita e não se ouve."
+    },
+    {
+      "id": "p5",
+      "sentence": "Marc est ___.",
+      "pt": "O Marc é belga.",
+      "options": [
+        "belge",
+        "belgien"
+      ],
+      "answer": "belge",
+      "hint": "É uma das que não mudam nunca.",
+      "right": "Na mosca! {Belge} serve para homem e mulher."
+    },
+    {
+      "id": "p6",
+      "sentence": "Vous êtes ___, madame ?",
+      "pt": "A senhora é portuguesa?",
+      "options": [
+        "portugais",
+        "portugaise"
+      ],
+      "answer": "portugaise",
+      "hint": "A pergunta é para uma mulher.",
+      "right": "Que olho! {Portugaise}, com o {s} soando “z”."
+    },
+    {
+      "id": "p7",
+      "sentence": "Elle est ___.",
+      "pt": "Ela é grega.",
+      "options": [
+        "grec",
+        "grecque",
+        "grece"
+      ],
+      "answer": "grecque",
+      "hint": "É a que troca o fim por letras novas.",
+      "right": "Escapou da armadilha! {Grec}, {grecque}."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Lawless French, Nationalities",
+      "url": "https://www.lawlessfrench.com/vocabulary/nationalities/",
+      "checks": "As formas de homem e de mulher, belge, suisse e russe"
+    },
+    {
+      "name": "Académie française, Questions de langue",
+      "url": "https://dictionnaire-academie.fr/article/QDL006",
+      "checks": "Maiúscula para a pessoa, minúscula para o adjetivo e o idioma"
+    },
+    {
+      "name": "Office québécois de la langue française, feminino dos adjetivos",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/25840/banque-de-depannage-linguistique/la-grammaire/ladjectif/formation-de-ladjectif-au-feminin",
+      "checks": "-ien, -ais e grec, grecque"
+    }
+  ],
+  "checkedAt": "2026-12-30",
+  "secondReadingAt": "2026-12-30"
+}

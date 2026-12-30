@@ -1,0 +1,444 @@
+{
+  "id": "soletrar",
+  "summary": "Para soletrar, diga as letras e, no fim, avise o que elas têm de especial: {accent aigu}, {deux L}, {trait d'union}. As que mais enganam são {J}, {H} e {E}.",
+  "sections": [
+    {
+      "id": "ideia",
+      "label": "A ideia",
+      "title": "Para que serve soletrar",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hotel, banco, escola: alguém sempre vai pedir para você soletrar o seu nome. As frases são estas:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Comment ça s'écrit ?",
+              "pt": "Como se escreve?"
+            },
+            {
+              "fr": "Ça s'écrit L, U, C, A, S.",
+              "pt": "Se escreve L, U, C, A, S."
+            },
+            {
+              "fr": "Vous pouvez épeler, s'il vous plaît ?",
+              "pt": "O senhor pode soletrar, por favor?",
+              "note": "{Épeler} é “soletrar”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grupos",
+      "label": "As letras",
+      "title": "Aprenda por grupos de som",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Letras",
+            "Som do nome"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "B, C, D, G, P, T, V",
+                "terminam em “ê”"
+              ],
+              "say": "B, C, D, G, P, T, V"
+            },
+            {
+              "cells": [
+                "F, L, M, N, R, S",
+                "começam com “é”"
+              ],
+              "say": "F, L, M, N, R, S"
+            },
+            {
+              "cells": [
+                "A, H, K",
+                "têm “a”"
+              ],
+              "say": "A, H, K"
+            },
+            {
+              "cells": [
+                "I, J, X",
+                "têm “i”"
+              ],
+              "say": "I, J, X"
+            },
+            {
+              "cells": [
+                "W, Y, Z",
+                "nome especial"
+              ],
+              "say": "W, Y, Z"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "O H se diz “ax”. O W é “duble vê” ({double vé}), o Y é “i grec” ({i grec}) e o Z é “zéd”."
+        },
+        {
+          "type": "text",
+          "text": "Quatro têm som próprio: o O é “ô”, o E é “ê” com bico, e o U e o Q usam o som de {tu}."
+        }
+      ]
+    },
+    {
+      "id": "sinais",
+      "label": "Acentos e sinais",
+      "title": "O que dizer depois da letra",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sinal",
+            "Francês"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "é",
+                "{E accent aigu}"
+              ],
+              "say": "E accent aigu"
+            },
+            {
+              "cells": [
+                "è",
+                "{E accent grave}"
+              ],
+              "say": "E accent grave"
+            },
+            {
+              "cells": [
+                "ê",
+                "{E accent circonflexe}"
+              ],
+              "say": "E accent circonflexe"
+            },
+            {
+              "cells": [
+                "ë",
+                "{E tréma}"
+              ],
+              "say": "E tréma"
+            },
+            {
+              "cells": [
+                "ç",
+                "{C cédille}"
+              ],
+              "say": "C cédille"
+            },
+            {
+              "cells": [
+                "-",
+                "{trait d'union}"
+              ],
+              "say": "trait d'union"
+            },
+            {
+              "cells": [
+                "'",
+                "{apostrophe}"
+              ],
+              "say": "apostrophe"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Letra dobrada se diz com {deux}: em {Camille}, {deux L}. Também se ouve {double L}. O til não existe em francês. Para “João”, soletre e avise: {A tilde}."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Gagné : G, A, G, N, E accent aigu.",
+              "pt": "Gagné: G, A, G, N, E com acento agudo."
+            },
+            {
+              "fr": "Camille : C, A, M, I, deux L, E.",
+              "pt": "Camille: C, A, M, I, dois L, E."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "email",
+      "label": "O e-mail",
+      "title": "Ditando o seu endereço",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sinal",
+            "Na fala"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "@",
+                "{arobase}"
+              ],
+              "say": "arobase"
+            },
+            {
+              "cells": [
+                ".",
+                "{point}"
+              ],
+              "say": "point"
+            },
+            {
+              "cells": [
+                "-",
+                "{trait d'union}, {tiret}"
+              ],
+              "say": "trait d'union, tiret"
+            },
+            {
+              "cells": [
+                "_",
+                "{underscore}"
+              ],
+              "say": "underscore"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "lucas point gagne arobase exemple point com",
+              "pt": "lucas.gagne@exemple.com"
+            },
+            {
+              "fr": "Tout en minuscules.",
+              "pt": "Tudo em minúsculas."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Tem número no e-mail? Diga um por um e devagar. Todo mundo agradece!"
+        }
+      ]
+    },
+    {
+      "id": "excecoes",
+      "label": "Exceções",
+      "title": "O que varia",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**1. No Québec, o @ tem outros nomes.** Você também vai ouvir {a commercial}."
+        },
+        {
+          "type": "text",
+          "text": "**2. O _ não tem um nome só.** Na França é comum {underscore}, e há quem diga {tiret du huit}. No Québec, o recomendado é {trait de soulignement}."
+        },
+        {
+          "type": "text",
+          "text": "**3. O E sem acento é o mais traiçoeiro.** Se a pessoa escrever outra letra, diga {E comme Eugène}: “E de Eugène”."
+        }
+      ]
+    },
+    {
+      "id": "erros",
+      "label": "Erros comuns",
+      "title": "As armadilhas do brasileiro",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Aqui o erro é de som. Ouça e compare:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Letra",
+            "Em português",
+            "Em francês"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "**J**",
+                "“jota”",
+                "“ji”"
+              ],
+              "say": "J"
+            },
+            {
+              "cells": [
+                "**G**",
+                "“gê”",
+                "“gê”, igual"
+              ],
+              "say": "G"
+            },
+            {
+              "cells": [
+                "**H**",
+                "“agá”",
+                "“ax”"
+              ],
+              "say": "H"
+            },
+            {
+              "cells": [
+                "**E**",
+                "“é”",
+                "“ê” com bico"
+              ],
+              "say": "E"
+            },
+            {
+              "cells": [
+                "**Q**",
+                "“quê”",
+                "“k” com o {u} de {tu}"
+              ],
+              "say": "Q"
+            },
+            {
+              "cells": [
+                "**W**",
+                "“dáblio”",
+                "“duble vê”"
+              ],
+              "say": "W"
+            },
+            {
+              "cells": [
+                "**Y**",
+                "“ípsilon”",
+                "“i grec”"
+              ],
+              "say": "Y"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "O perigo é a dupla {G} e {J}: os dois começam com o mesmo som. O que muda é o fim, “ê” ou “i”."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "sentence": "Comment ça s'___ ?",
+      "pt": "Como se escreve?",
+      "options": [
+        "écrit",
+        "appelle"
+      ],
+      "answer": "écrit",
+      "hint": "A outra opção é da pergunta do nome.",
+      "right": "Isso! {Comment ça s'écrit ?}"
+    },
+    {
+      "id": "p2",
+      "sentence": "É ? E accent ___.",
+      "pt": "É? E com acento agudo.",
+      "options": [
+        "grave",
+        "aigu",
+        "circonflexe"
+      ],
+      "answer": "aigu",
+      "hint": "É o acento de {Gagné}.",
+      "right": "Boa! {Accent aigu}."
+    },
+    {
+      "id": "p3",
+      "sentence": "È ? E accent ___.",
+      "pt": "È? E com acento grave.",
+      "options": [
+        "grave",
+        "aigu",
+        "circonflexe"
+      ],
+      "answer": "grave",
+      "hint": "O nome é igual ao do português.",
+      "right": "Perfeito! {Accent grave}."
+    },
+    {
+      "id": "p4",
+      "sentence": "Camille : C, A, M, I, ___ L, E.",
+      "pt": "Camille: C, A, M, I, dois L, E.",
+      "options": [
+        "deux",
+        "deuxième",
+        "dix"
+      ],
+      "answer": "deux",
+      "hint": "É um número que você já conhece.",
+      "right": "Isso! {Deux L}."
+    },
+    {
+      "id": "p5",
+      "sentence": "Ç ? C ___.",
+      "pt": "Ç? C com cedilha.",
+      "options": [
+        "cédille",
+        "tréma"
+      ],
+      "answer": "cédille",
+      "hint": "Parece muito com o português.",
+      "right": "Na mosca! {C cédille}."
+    },
+    {
+      "id": "p6",
+      "sentence": "Jean-Marc ? Avec un ___.",
+      "pt": "Jean-Marc? Com um tracinho.",
+      "options": [
+        "trait d'union",
+        "point",
+        "accent"
+      ],
+      "answer": "trait d'union",
+      "hint": "É o sinal que une dois nomes.",
+      "right": "Boa! {Trait d'union}."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Office québécois de la langue française, endereços de e-mail",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23538/la-prononciation/prononciation-de-mots-particuliers/prononciation-des-adresses-web-et-des-adresses-de-courriel",
+      "checks": "@, ponto, trait d'union e trait de soulignement"
+    },
+    {
+      "name": "Comme une Française, French Email Exchange",
+      "url": "https://www.commeunefrancaise.com/french-email-exchange/",
+      "checks": "Arobase, point, tiret, underscore na França"
+    },
+    {
+      "name": "Lawless French, Alphabet",
+      "url": "https://www.lawlessfrench.com/pronunciation/alphabet/",
+      "checks": "O nome das letras"
+    },
+    {
+      "name": "French Today, How to Spell in French",
+      "url": "https://www.frenchtoday.com/?p=237092",
+      "checks": "Deux L, accent aigu, apostrophe"
+    },
+    {
+      "name": "Introduction to French, Comment ça s’écrit",
+      "url": "https://nmoer.pressbooks.pub/introductiontofrench/?p=257",
+      "checks": "Os acentos, o tréma e a cedilha"
+    }
+  ],
+  "checkedAt": "2026-12-30",
+  "secondReadingAt": "2026-12-30"
+}

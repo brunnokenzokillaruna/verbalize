@@ -1,0 +1,436 @@
+{
+  "id": "etre",
+  "summary": "{Être} é “ser” e “estar” num verbo só. São seis formas para aprender de cor: {suis}, {es}, {est}, {sommes}, {êtes}, {sont}.",
+  "sections": [
+    {
+      "id": "ideia",
+      "label": "A ideia",
+      "title": "Ser e estar são o mesmo verbo",
+      "blocks": [
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "Ser",
+              "fr": "Je suis Lucas.",
+              "pt": "Eu sou o Lucas.",
+              "why": "Quem você é."
+            },
+            {
+              "head": "Estar",
+              "fr": "Je suis à Paris.",
+              "pt": "Eu estou em Paris.",
+              "why": "Onde você está agora."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "O francês não separa os dois. Quem decide se {je suis} é “sou” ou “estou” é o resto da frase."
+        },
+        {
+          "type": "text",
+          "text": "Cuidado com {de} e {à}: {Je suis de Paris} é “eu sou de Paris”, e {Je suis à Paris} é “eu estou em Paris”."
+        }
+      ]
+    },
+    {
+      "id": "formas",
+      "label": "As formas",
+      "title": "As seis formas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Francês",
+            "Português"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{je [suis]}",
+                "eu sou, eu estou"
+              ],
+              "say": "je suis"
+            },
+            {
+              "cells": [
+                "{tu [es]}",
+                "você é, você está"
+              ],
+              "say": "tu es"
+            },
+            {
+              "cells": [
+                "{il}, {elle}, {on [est]}",
+                "ele, ela, a gente é ou está"
+              ],
+              "say": "il est, elle est, on est"
+            },
+            {
+              "cells": [
+                "{nous [sommes]}",
+                "nós somos, nós estamos"
+              ],
+              "say": "nous sommes"
+            },
+            {
+              "cells": [
+                "{vous [êtes]}",
+                "vocês são ou estão, o senhor é ou está"
+              ],
+              "say": "vous êtes"
+            },
+            {
+              "cells": [
+                "{ils}, {elles [sont]}",
+                "eles, elas são ou estão"
+              ],
+              "say": "ils sont, elles sont"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "{Es} e {est} têm o mesmo som. O {s} e o {t} do fim são mudos quando a palavra está sozinha."
+        },
+        {
+          "type": "tip",
+          "text": "Diga as seis em voz alta, como uma música. Três voltas por dia, e elas grudam!"
+        }
+      ]
+    },
+    {
+      "id": "usos",
+      "label": "Para que serve",
+      "title": "Quatro usos do dia a dia",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Uso",
+            "Francês",
+            "Português"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "quem é",
+                "{Je [suis] Camille.}",
+                "Eu sou a Camille."
+              ],
+              "say": "Je suis Camille."
+            },
+            {
+              "cells": [
+                "de onde é",
+                "{Je [suis] brésilien.}",
+                "Eu sou brasileiro."
+              ],
+              "say": "Je suis brésilien."
+            },
+            {
+              "cells": [
+                "onde está",
+                "{Nous [sommes] à l'aéroport.}",
+                "Nós estamos no aeroporto."
+              ],
+              "say": "Nous sommes à l'aéroport."
+            },
+            {
+              "cells": [
+                "como está",
+                "{Je [suis] en retard.}",
+                "Eu estou atrasado."
+              ],
+              "say": "Je suis en retard."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "A nacionalidade muda com a pessoa: um homem diz {brésilien}, e uma mulher diz {brésilienne}."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Camille est française.",
+              "pt": "A Camille é francesa."
+            },
+            {
+              "fr": "Vous êtes de Montréal ?",
+              "pt": "Vocês são de Montreal?"
+            },
+            {
+              "fr": "Où sont les bagages ?",
+              "pt": "Onde estão as malas?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "som",
+      "label": "O som",
+      "title": "As ligações que se ouvem",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Em {vous êtes}, o {s} de {vous} soa como “z” e gruda no verbo. É obrigatório. Em {ils sont}, nada se liga: o verbo já começa com som de “s”."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Vous êtes à Paris ?",
+              "pt": "Vocês estão em Paris?"
+            },
+            {
+              "fr": "Ils sont à Paris.",
+              "pt": "Eles estão em Paris."
+            },
+            {
+              "fr": "On est là !",
+              "pt": "A gente está aqui!",
+              "note": "O {n} de {on} se liga ao verbo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Na conversa rápida, {je suis} costuma soar como “chui”, e {tu es} vira {t'es}. Entenda quando ouvir, mas escreva sempre a forma completa."
+        }
+      ]
+    },
+    {
+      "id": "excecoes",
+      "label": "Exceções",
+      "title": "Quando “ser” e “estar” não são être",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**1. Algumas sensações usam “ter”.** Fome, sede, frio, calor e sono pedem {avoir}, o verbo “ter”:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Português",
+            "Francês"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "estou com fome",
+                "{J'ai faim.}"
+              ],
+              "say": "J'ai faim."
+            },
+            {
+              "cells": [
+                "estou com frio",
+                "{J'ai froid.}"
+              ],
+              "say": "J'ai froid."
+            },
+            {
+              "cells": [
+                "estou com sede",
+                "{J'ai soif.}"
+              ],
+              "say": "J'ai soif."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**2. O clima usa faire, o verbo “fazer”.** “Está frio” é {il fait froid}. “Está calor” é {il fait chaud}."
+        },
+        {
+          "type": "text",
+          "text": "**3. A profissão vai sem “um” e “uma”.** É como em português: {Je suis médecin} é “eu sou médico”. Mas depois de {c'est} o {un} volta: {C'est un médecin} (é um médico)."
+        },
+        {
+          "type": "text",
+          "text": "**4. “Estar fazendo” não precisa de être.** “Estou chegando” é só {j'arrive}."
+        },
+        {
+          "type": "tip",
+          "text": "Por enquanto, guarde os três da tabela como frases prontas. O verbo avoir chega logo!"
+        }
+      ]
+    },
+    {
+      "id": "erros",
+      "label": "Erros comuns",
+      "title": "As armadilhas do brasileiro",
+      "blocks": [
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "pt": "Estou com fome.",
+              "wrong": "Je suis faim.",
+              "right": "J'ai faim.",
+              "why": "Em francês, você “tem” fome."
+            },
+            {
+              "pt": "Eu estou chegando.",
+              "wrong": "Je suis arrive.",
+              "right": "J'arrive.",
+              "why": "Uma forma só do verbo já diz “estou chegando”."
+            },
+            {
+              "pt": "A gente está no aeroporto.",
+              "wrong": "On sommes à l'aéroport.",
+              "right": "On est à l'aéroport.",
+              "why": "{On} usa a forma de {il}: {est}."
+            },
+            {
+              "pt": "Eu sou médica.",
+              "wrong": "Je suis une médecin.",
+              "right": "Je suis médecin.",
+              "why": "Profissão depois de {être} vai sem {un} e {une}."
+            },
+            {
+              "pt": "Vocês são brasileiros?",
+              "wrong": "Vous sont brésiliens ?",
+              "right": "Vous êtes brésiliens ?",
+              "why": "{Sont} é só de {ils} e {elles}."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "sentence": "Je ___ en retard !",
+      "pt": "Estou atrasado!",
+      "options": [
+        "suis",
+        "es",
+        "est"
+      ],
+      "answer": "suis",
+      "hint": "Quem fala é {je}.",
+      "right": "Isso! {Je suis} vale por “sou” e “estou”."
+    },
+    {
+      "id": "p2",
+      "sentence": "Camille ___ à Paris.",
+      "pt": "A Camille está em Paris.",
+      "options": [
+        "es",
+        "est",
+        "sont"
+      ],
+      "answer": "est",
+      "hint": "Camille é uma pessoa só: pense em {elle}.",
+      "right": "Boa! {Elle est}, {Camille est}."
+    },
+    {
+      "id": "p3",
+      "sentence": "Nous ___ à l'aéroport.",
+      "pt": "Nós estamos no aeroporto.",
+      "options": [
+        "sont",
+        "êtes",
+        "sommes"
+      ],
+      "answer": "sommes",
+      "hint": "É a forma mais comprida das seis.",
+      "right": "Perfeito! {Nous sommes}."
+    },
+    {
+      "id": "p4",
+      "sentence": "Vous ___ de Montréal, madame ?",
+      "pt": "A senhora é de Montreal?",
+      "options": [
+        "êtes",
+        "est",
+        "sommes"
+      ],
+      "answer": "êtes",
+      "hint": "O francês diz {vous}, e o verbo acompanha.",
+      "right": "Isso! Com {vous}, sempre {êtes}."
+    },
+    {
+      "id": "p5",
+      "sentence": "Où ___ les bagages ?",
+      "pt": "Onde estão as malas?",
+      "options": [
+        "est",
+        "sont",
+        "sommes"
+      ],
+      "answer": "sont",
+      "hint": "São várias malas: pense em {ils}.",
+      "right": "Na mosca! {Les bagages sont}."
+    },
+    {
+      "id": "p6",
+      "sentence": "On ___ à Paris !",
+      "pt": "A gente está em Paris!",
+      "options": [
+        "sommes",
+        "sont",
+        "est"
+      ],
+      "answer": "est",
+      "hint": "{On} usa o verbo de {il}.",
+      "right": "Isso! {On est}, como “a gente está”."
+    },
+    {
+      "id": "p7",
+      "sentence": "Tu ___ où ?",
+      "pt": "Onde você está?",
+      "options": [
+        "est",
+        "es",
+        "êtes"
+      ],
+      "answer": "es",
+      "hint": "Tem o som de {est}, mas com o {s} de {tu}.",
+      "right": "Que olho! {Tu es}."
+    },
+    {
+      "id": "p8",
+      "sentence": "___ faim !",
+      "pt": "Estou com fome!",
+      "options": [
+        "Je suis",
+        "J'ai",
+        "J'es"
+      ],
+      "answer": "J'ai",
+      "hint": "Em francês, fome não se “está”: se “tem”.",
+      "right": "Escapou da armadilha! {J'ai faim}."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tex's French Grammar, être",
+      "url": "https://laits.utexas.edu/tex/gr/virr1.html",
+      "checks": "As seis formas e a ligação em vous êtes"
+    },
+    {
+      "name": "Lawless French, Être",
+      "url": "https://www.lawlessfrench.com/grammar/etre-lesson/",
+      "checks": "Usos, profissão sem artigo, avoir e faire no lugar de être"
+    },
+    {
+      "name": "Lawless French, Informal Pronouns",
+      "url": "https://www.lawlessfrench.com/grammar/informal-pronouns/",
+      "checks": "Je suis e tu es na conversa rápida"
+    },
+    {
+      "name": "LibreTexts, Expressions avec avoir",
+      "url": "https://human.libretexts.org/Bookshelves/Languages/French/French_OER_1_(Carrasco_Zahedi_and_Parrish)/03%3A_Unite_3_-_La_famille/3.16%3A_Structure_-_Expressions_avec_avoir",
+      "checks": "Avoir faim, soif, froid, chaud, sommeil"
+    }
+  ],
+  "checkedAt": "2026-12-30",
+  "secondReadingAt": "2026-12-30"
+}
