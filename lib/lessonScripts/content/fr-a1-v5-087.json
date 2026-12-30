@@ -1,0 +1,293 @@
+{
+  "lessonId": "fr-a1-v5-087",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Qual é o hobby de cada vizinho?",
+  "goal": "Dizer oito esportes e passatempos.",
+  "startLabel": "Espiar o tempo livre dos vizinhos",
+  "newItems": [
+    {
+      "word": "la natation",
+      "pt": "a natação",
+      "kind": "word",
+      "image": "/images/lessons/hob-natation.webp"
+    },
+    {
+      "word": "la danse",
+      "pt": "a dança",
+      "kind": "word",
+      "image": "/images/lessons/hob-danse.webp"
+    },
+    {
+      "word": "la course",
+      "pt": "a corrida",
+      "kind": "word",
+      "image": "/images/lessons/hob-course.webp"
+    },
+    {
+      "word": "la lecture",
+      "pt": "a leitura",
+      "kind": "word",
+      "image": "/images/lessons/hob-lecture.webp"
+    },
+    {
+      "word": "le foot",
+      "pt": "o futebol",
+      "kind": "word",
+      "image": "/images/lessons/hob-foot.webp"
+    },
+    {
+      "word": "le vélo",
+      "pt": "a bicicleta",
+      "kind": "word",
+      "image": "/images/lessons/hob-velo.webp"
+    },
+    {
+      "word": "la guitare",
+      "pt": "o violão",
+      "kind": "word",
+      "image": "/images/lessons/hob-guitare.webp"
+    },
+    {
+      "word": "le jeu vidéo, les jeux vidéo",
+      "pt": "o videogame, os videogames",
+      "kind": "word",
+      "image": "/images/lessons/hob-jeux.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/hobbies-parede.webp",
+    "alt": "Oito cenas de tempo livre: natação, dança, corrida, leitura, futebol, bicicleta, violão e videogame.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "la natation",
+        "pt": "a natação",
+        "sentence": "La natation commence à midi.",
+        "sentencePt": "A natação começa ao meio-dia.",
+        "note": "É o esporte de quem gosta de nager. O Lucas passa longe!",
+        "image": "/images/lessons/hob-natation.webp",
+        "x": 12.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "la danse",
+        "pt": "a dança",
+        "sentence": "Camille adore la danse.",
+        "sentencePt": "A Camille adora dança.",
+        "note": "Vem de danser. O an sai pelo nariz.",
+        "image": "/images/lessons/hob-danse.webp",
+        "x": 37.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "la course",
+        "pt": "a corrida",
+        "sentence": "La course est à dix heures.",
+        "sentencePt": "A corrida é às dez.",
+        "note": "Vem de courir. Já les courses são as compras!",
+        "image": "/images/lessons/hob-course.webp",
+        "x": 62.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "la lecture",
+        "pt": "a leitura",
+        "sentence": "J'adore la lecture.",
+        "sentencePt": "Eu adoro leitura.",
+        "note": "Vem de lire, ler. É o esporte do sofá!",
+        "image": "/images/lessons/hob-lecture.webp",
+        "x": 87.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le foot",
+        "pt": "o futebol",
+        "sentence": "On aime le foot, ici !",
+        "sentencePt": "A gente gosta de futebol aqui!",
+        "note": "É o apelido de football. O t do fim se ouve!",
+        "image": "/images/lessons/hob-foot.webp",
+        "x": 12.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le vélo",
+        "pt": "a bicicleta",
+        "sentence": "Mon vélo est derrière la porte.",
+        "sentencePt": "A minha bicicleta está atrás da porta.",
+        "note": "É masculino: un vélo. Paris tem muitos!",
+        "image": "/images/lessons/hob-velo.webp",
+        "x": 37.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "la guitare",
+        "pt": "o violão",
+        "sentence": "La guitare de mon frère est belle.",
+        "sentencePt": "O violão do meu irmão é bonito.",
+        "note": "Parece guitarra, mas é também o violão.",
+        "image": "/images/lessons/hob-guitare.webp",
+        "x": 62.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "les jeux vidéo",
+        "pt": "os videogames",
+        "sentence": "Mes cousins aiment les jeux vidéo.",
+        "sentencePt": "Os meus primos gostam de videogame.",
+        "note": "Un jeu, des jeux: o x é mudo, como em gâteaux.",
+        "image": "/images/lessons/hob-jeux.webp",
+        "x": 87.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "em cima, da esquerda para a direita: homem nadando, casal dançando, mulher correndo no parque, menina lendo na poltrona",
+      "embaixo: jogador chutando a bola, mulher de bicicleta, homem tocando violão, rapaz jogando videogame no sofá"
+    ],
+    "notInScene": ["le pain", "la gare", "le manteau"]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Oito jeitos de aproveitar o domingo"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a cena e o passatempo",
+      "words": ["la natation", "la danse", "la lecture", "le foot", "le vélo", "la guitare"]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque no passatempo",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Elle met ses chaussures et elle va au parc, très vite !",
+          "pt": "Ela calça os tênis e vai ao parque, bem rápido!",
+          "question": "O que ela vai fazer?",
+          "answer": "la course"
+        },
+        {
+          "id": "e2",
+          "audio": "Tu aimes nager ?",
+          "pt": "Você gosta de nadar?",
+          "question": "De que esporte a Camille está falando?",
+          "answer": "la natation"
+        },
+        {
+          "id": "e3",
+          "audio": "Il est dix-sept heures, le match commence !",
+          "pt": "São cinco da tarde, o jogo começa!",
+          "question": "Que jogo é esse?",
+          "answer": "le foot"
+        },
+        {
+          "id": "e4",
+          "audio": "Elle a un bon livre et une tasse de thé.",
+          "pt": "Ela tem um bom livro e uma xícara de chá.",
+          "question": "Qual é o passatempo dela?",
+          "answer": "la lecture"
+        },
+        {
+          "id": "e5",
+          "audio": "Écoute ! Comme c'est beau, sa musique !",
+          "pt": "Escute! Que linda, a música dele!",
+          "question": "De onde vem a música?",
+          "answer": "la guitare"
+        },
+        {
+          "id": "e6",
+          "audio": "Il est minuit et mon cousin joue toujours !",
+          "pt": "É meia-noite e o meu primo ainda está jogando!",
+          "question": "O que não o deixa dormir?",
+          "answer": "les jeux vidéo"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Conte quem gosta de quê",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Mon frère aime ___ foot.",
+          "pt": "O meu irmão gosta de futebol.",
+          "options": ["le", "la", "de"],
+          "answer": "le",
+          "hint": "Um passatempo é uma coisa. E foot é masculino."
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Elle adore la ___, elle va à la piscine.",
+          "pt": "Ela adora natação, ela vai à piscina.",
+          "options": ["lecture", "natation", "danse"],
+          "answer": "natation",
+          "hint": "O que se faz numa piscina?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": ["Camille", "aime", "la danse", "et", "le vélo."],
+          "pt": "A Camille gosta de dança e de bicicleta.",
+          "answer": "Camille aime la danse et le vélo.",
+          "hint": "Quem, o verbo e os dois gostos."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Diga de que passatempo você gosta.",
+          "model": ["J'aime la lecture.", "J'adore le foot."],
+          "mustHave": [
+            "j'aime ou j'adore",
+            "um esporte ou passatempo, com le, la ou les, ou uma ação"
+          ],
+          "help": "J'aime…"
+        }
+      ],
+      "done": "Oito passatempos! Agora só falta achar tempo livre."
+    }
+  ]
+}

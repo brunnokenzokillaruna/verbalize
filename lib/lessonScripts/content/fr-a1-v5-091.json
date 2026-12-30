@@ -1,0 +1,290 @@
+{
+  "lessonId": "fr-a1-v5-091",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "O que vocês vão fazer no fim de semana?",
+  "goal": "Combinar os programas de sexta a domingo.",
+  "startLabel": "Pegar a agenda",
+  "newItems": [
+    {
+      "word": "voir",
+      "pt": "ver",
+      "kind": "word"
+    },
+    {
+      "word": "l'exposition",
+      "pt": "a exposição",
+      "kind": "word"
+    },
+    {
+      "word": "le concert",
+      "pt": "o show",
+      "kind": "word"
+    },
+    {
+      "word": "On fait quoi ?",
+      "pt": "O que a gente faz?",
+      "kind": "expression"
+    },
+    {
+      "word": "C'est vrai !",
+      "pt": "É verdade!",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "serveur",
+      "name": "Serveur",
+      "image": "/images/lessons/rosto-serveur.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "camille",
+      "text": "C'est vendredi ! On fait quoi ce week-end ?",
+      "pt": "É sexta-feira! O que a gente faz neste fim de semana?"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Moi ? Je vais dormir !",
+      "pt": "Eu? Eu vou dormir!"
+    },
+    {
+      "id": "l3",
+      "who": "camille",
+      "text": "Ah non ! Samedi, on va voir une exposition.",
+      "pt": "Ah, não! No sábado, a gente vai ver uma exposição."
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Au musée ? D'accord. Et après ?",
+      "pt": "No museu? Tudo bem. E depois?"
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Le soir, il y a un concert dans le parc !",
+      "pt": "À noite, tem um show no parque!"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "Super ! Et dimanche, je vais dormir ?",
+      "pt": "Ótimo! E no domingo, eu vou dormir?"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Non, dimanche, il y a ton match de foot !",
+      "pt": "Não, no domingo tem o seu jogo de futebol!"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "C'est vrai ! Et vous, monsieur, vous allez faire quoi ?",
+      "pt": "É verdade! E o senhor, o que vai fazer?"
+    },
+    {
+      "id": "l9",
+      "who": "serveur",
+      "text": "Moi ? Samedi, je vais travailler au musée.",
+      "pt": "Eu? No sábado, vou trabalhar no museu."
+    },
+    {
+      "id": "l10",
+      "who": "camille",
+      "text": "Au musée aussi ? Et samedi soir ?",
+      "pt": "No museu também? E no sábado à noite?"
+    },
+    {
+      "id": "l11",
+      "who": "serveur",
+      "text": "Samedi soir, je vais chanter au concert !",
+      "pt": "No sábado à noite, eu vou cantar no show!"
+    },
+    {
+      "id": "l12",
+      "who": "lucas",
+      "text": "Alors, à demain, monsieur !",
+      "pt": "Então até amanhã, senhor!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Sexta à noite, no café. A Camille tem mil planos, e o Lucas só quer a cama. Só escute.",
+      "image": "/images/lessons/cafe-noite.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": ["exposition", "concert", "avion", "match", "robe", "musée"],
+      "answers": ["exposition", "concert", "match", "musée"]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/cafe-noite.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "O que o Lucas quer fazer?",
+          "options": ["Dormir", "Trabalhar", "Viajar"],
+          "answer": 0,
+          "right": "Que ouvido! Je vais dormir. Coitado, não vai dar!",
+          "hint": "É a atividade preferida dele aos domingos."
+        },
+        {
+          "id": "q2",
+          "question": "O que tem no sábado à noite?",
+          "options": ["Um filme", "Um show", "Um jantar"],
+          "answer": 1,
+          "right": "Na mosca! Un concert dans le parc.",
+          "hint": "É no parque, e tem música."
+        },
+        {
+          "id": "q3",
+          "question": "O que o garçom vai fazer no show?",
+          "options": ["Servir café", "Dormir", "Cantar"],
+          "answer": 2,
+          "right": "Ele canta! Esse homem não para nunca.",
+          "hint": "Ouça a última resposta dele. Que voz!"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "On fait quoi",
+          "pt": "“O que a gente faz?” Perfeito para uma sexta à noite."
+        },
+        {
+          "line": "l2",
+          "phrase": "Je vais dormir",
+          "pt": "“Eu vou dormir”. Montado igual ao português!"
+        },
+        {
+          "line": "l3",
+          "phrase": "on va voir une exposition",
+          "pt": "“A gente vai ver uma exposição”. Voir é ver."
+        },
+        {
+          "line": "l5",
+          "phrase": "un concert",
+          "pt": "“Um show”. Em francês, show de música é concert."
+        },
+        {
+          "line": "l8",
+          "phrase": "C'est vrai",
+          "pt": "“É verdade!” Serve para quando a memória volta."
+        },
+        {
+          "line": "l8",
+          "phrase": "vous allez faire quoi",
+          "pt": "“O que o senhor vai fazer?” Aller e faire, juntos."
+        },
+        {
+          "line": "l11",
+          "phrase": "je vais chanter",
+          "pt": "“Eu vou cantar”. Que surpresa!"
+        }
+      ],
+      "tip": "Para falar de um plano, use je vais e o verbo inteiro: je vais dormir. É o nosso “vou dormir”!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "O garçom quer saber do seu fim de semana. Conte os seus planos!",
+      "speaker": "serveur",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "serveur",
+          "cue": "Alors, vous allez faire quoi demain ?",
+          "cuePt": "E então, o que vai fazer amanhã?",
+          "task": "Diga que vai ver uma exposição.",
+          "model": "Je vais voir une exposition.",
+          "alsoOk": [
+            "Demain, je vais voir une exposition.",
+            "Je vais voir une exposition au musée."
+          ],
+          "mustHave": ["je vais", "une exposition"],
+          "help": "Je vais…"
+        },
+        {
+          "id": "t2",
+          "speaker": "serveur",
+          "cue": "Ah, au musée ! Et le soir ?",
+          "cuePt": "Ah, no museu! E à noite?",
+          "task": "Diga que vai ao show.",
+          "model": "Je vais au concert.",
+          "alsoOk": [
+            "Le soir, je vais au concert.",
+            "Je vais voir un concert.",
+            "Je vais voir le concert."
+          ],
+          "mustHave": ["je vais", "concert"],
+          "help": "Je vais…"
+        },
+        {
+          "id": "t3",
+          "speaker": "serveur",
+          "cue": "Super, je vais chanter ! Vous aimez la musique ?",
+          "cuePt": "Ótimo, eu vou cantar! Gosta de música?",
+          "task": "Diga que sim, que adora música.",
+          "model": "Oui, j'adore la musique !",
+          "alsoOk": ["Oui, j'aime la musique.", "Oui, j'adore !", "Oui, beaucoup !"],
+          "mustHave": ["oui", "j'adore, j'aime ou beaucoup"],
+          "help": "Oui, j'…"
+        },
+        {
+          "id": "t4",
+          "speaker": "serveur",
+          "cue": "Et dimanche, vous travaillez ?",
+          "cuePt": "E no domingo, você trabalha?",
+          "task": "Diga que não, que vai dormir.",
+          "model": "Non, je vais dormir !",
+          "alsoOk": ["Non, dimanche, je vais dormir.", "Non, je vais dormir."],
+          "mustHave": ["non", "je vais dormir"],
+          "help": "Non, je…"
+        },
+        {
+          "id": "t5",
+          "speaker": "serveur",
+          "cue": "Vous aussi ! Alors, à demain !",
+          "cuePt": "Você também! Então, até amanhã!",
+          "task": "Despeça-se: até amanhã!",
+          "model": "À demain !",
+          "alsoOk": ["À demain, monsieur !", "Merci, à demain !", "Au revoir, à demain !"],
+          "mustHave": ["à demain"],
+          "help": "À…"
+        }
+      ],
+      "done": "Agenda cheia! Agora só falta o Lucas acordar."
+    }
+  ]
+}

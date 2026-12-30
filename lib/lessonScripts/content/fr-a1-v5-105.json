@@ -1,0 +1,240 @@
+{
+  "lessonId": "fr-a1-v5-105",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Dor de cabeça, dor nas costas: como dizer?",
+  "goal": "Contar onde dói sem errar a palavrinha do meio.",
+  "startLabel": "Consultar a doutora Camille",
+  "newItems": [
+    {
+      "word": "j'ai mal à la tête",
+      "pt": "estou com dor de cabeça",
+      "kind": "expression"
+    },
+    {
+      "word": "j'ai mal au dos",
+      "pt": "estou com dor nas costas",
+      "kind": "expression"
+    },
+    {
+      "word": "j'ai mal aux dents",
+      "pt": "estou com dor de dente",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Onde dói, Lucas?",
+      "subtitle": "Ele jogou uma partida e sente o corpo todo. Toque para ouvir!",
+      "sentences": [
+        {
+          "before": "J'ai mal",
+          "mark": "à la",
+          "after": "tête.",
+          "pt": "Estou com dor de cabeça.",
+          "tone": "pink",
+          "base": "la tête"
+        },
+        {
+          "before": "J'ai mal",
+          "mark": "au",
+          "after": "dos.",
+          "pt": "Estou com dor nas costas.",
+          "tone": "blue",
+          "base": "le dos"
+        },
+        {
+          "before": "J'ai mal",
+          "mark": "aux",
+          "after": "jambes.",
+          "pt": "Estou com dor nas pernas.",
+          "tone": "yellow",
+          "base": "les jambes"
+        },
+        {
+          "before": "Et Croissant a mal",
+          "mark": "au",
+          "after": "ventre !",
+          "pt": "E o Croissant está com dor de barriga!",
+          "tone": "blue",
+          "base": "le ventre"
+        }
+      ],
+      "clue": "J'ai mal não muda. E o que vem antes de cada parte do corpo?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "J'ai mal ___ gorge.",
+          "pt": "Estou com dor de garganta.",
+          "options": ["au", "à la", "aux"],
+          "answer": "à la",
+          "hint": "La gorge é feminina, como la tête.",
+          "base": "la gorge",
+          "right": "Boa! Feminina: à la gorge."
+        },
+        {
+          "id": "d2",
+          "sentence": "Tu as mal ___ bras ?",
+          "pt": "Você está com dor no braço?",
+          "options": ["au", "à la", "aux"],
+          "answer": "au",
+          "hint": "Le bras é masculino, como le dos.",
+          "base": "le bras",
+          "right": "Na mosca! À + le = au."
+        },
+        {
+          "id": "d3",
+          "sentence": "Il a mal ___ dents.",
+          "pt": "Ele está com dor de dente.",
+          "options": ["au", "à la", "aux"],
+          "answer": "aux",
+          "hint": "Les dents: são várias!",
+          "base": "les dents",
+          "right": "Que faro! À + les = aux."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Avoir mal + à + a parte do corpo",
+      "subtitle": "É a mesma mistura de au café e aux toilettes.",
+      "rows": [
+        {
+          "from": "la tête",
+          "to": "à la",
+          "example": "j'ai mal à la tête",
+          "pt": "dor de cabeça",
+          "tone": "pink"
+        },
+        {
+          "from": "le ventre",
+          "to": "au",
+          "example": "j'ai mal au ventre",
+          "pt": "dor de barriga",
+          "tone": "blue"
+        },
+        {
+          "from": "les pieds",
+          "to": "aux",
+          "example": "j'ai mal aux pieds",
+          "pt": "dor nos pés",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Antes de vogal: à l'. J'ai mal à l'oreille, estou com dor de ouvido.",
+      "tip": "Só avoir muda: tu as mal, il a mal, nous avons mal."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Dor já basta a do Lucas. Escape destas!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “Estou com dor de cabeça”.",
+          "options": ["J'ai mal de tête.", "J'ai mal à la tête."],
+          "answer": 1,
+          "right": "Escapou! O francês diz onde dói: à la tête.",
+          "hint": "A pergunta é “onde?”. Que palavrinha indica lugar?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “Estou com dor nas costas”.",
+          "options": ["Je suis mal au dos.", "J'ai mal au dos."],
+          "answer": 1,
+          "right": "Muito bem! Dor se tem, como fome e frio: avoir.",
+          "hint": "Fome, sede, frio… que verbo o francês usa?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “Ela está com dor de barriga”.",
+          "options": ["Elle a mal au ventre.", "Elle a mal à le ventre."],
+          "answer": 0,
+          "right": "Certinho! À e le sempre viram au.",
+          "hint": "À le existe? Pense em au café."
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "A doutora Camille quer saber de tudo!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que você está com dor de barriga.",
+          "models": ["J'ai mal au ventre.", "Aïe, j'ai mal au ventre !"],
+          "mustHave": ["j'ai mal au ventre"],
+          "help": "J'ai…",
+          "words": [
+            {
+              "word": "le ventre",
+              "pt": "a barriga"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga que você está com dor nos pés.",
+          "models": ["J'ai mal aux pieds.", "J'ai mal aux pieds !"],
+          "mustHave": ["j'ai mal aux pieds"],
+          "help": "J'ai…",
+          "words": [
+            {
+              "word": "les pieds",
+              "pt": "os pés"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Pergunte ao Lucas se ele está com dor de cabeça.",
+          "models": [
+            "Tu as mal à la tête ?",
+            "Est-ce que tu as mal à la tête ?",
+            "Tu as mal à la tête, Lucas ?"
+          ],
+          "mustHave": ["tu as mal à la tête"],
+          "help": "Tu as…",
+          "words": [
+            {
+              "word": "la tête",
+              "pt": "a cabeça"
+            }
+          ]
+        }
+      ],
+      "done": "Diagnóstico pronto: o seu francês está com ótima saúde."
+    }
+  ]
+}

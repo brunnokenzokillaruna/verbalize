@@ -1,0 +1,295 @@
+{
+  "lessonId": "fr-a1-v6-040",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "O que não pode faltar na sala de aula?",
+  "goal": "Dizer oito palavras da aula de francês.",
+  "startLabel": "Entrar na sala",
+  "newItems": [
+    {
+      "word": "le cahier",
+      "pt": "o caderno",
+      "kind": "word",
+      "image": "/images/lessons/aula-cahier.webp"
+    },
+    {
+      "word": "le stylo",
+      "pt": "a caneta",
+      "kind": "word",
+      "image": "/images/lessons/aula-stylo.webp"
+    },
+    {
+      "word": "le livre",
+      "pt": "o livro",
+      "kind": "word",
+      "image": "/images/lessons/aula-livre.webp"
+    },
+    {
+      "word": "le crayon",
+      "pt": "o lápis",
+      "kind": "word",
+      "image": "/images/lessons/aula-crayon.webp"
+    },
+    {
+      "word": "le tableau",
+      "pt": "o quadro",
+      "kind": "word",
+      "image": "/images/lessons/aula-tableau.webp"
+    },
+    {
+      "word": "l'élève, les élèves",
+      "pt": "o aluno, os alunos",
+      "kind": "word",
+      "image": "/images/lessons/aula-eleves.webp"
+    },
+    {
+      "word": "le devoir, les devoirs",
+      "pt": "o dever, a lição de casa",
+      "kind": "word",
+      "image": "/images/lessons/aula-devoirs.webp"
+    },
+    {
+      "word": "la question",
+      "pt": "a pergunta",
+      "kind": "word",
+      "image": "/images/lessons/aula-question.webp"
+    },
+    {
+      "word": "la leçon",
+      "pt": "a lição",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/aula-parede.webp",
+    "alt": "Oito cenas de aula: caderno, caneta, livro, lápis, quadro, alunos, lição de casa e aluno com uma pergunta.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "le cahier",
+        "pt": "o caderno",
+        "sentence": "J'écris dans mon cahier.",
+        "sentencePt": "Eu escrevo no meu caderno.",
+        "note": "O r é mudo: “caiê”. Não confunda com le café!",
+        "image": "/images/lessons/aula-cahier.webp",
+        "x": 12.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le stylo",
+        "pt": "a caneta",
+        "sentence": "Tu as un stylo bleu ?",
+        "sentencePt": "Você tem uma caneta azul?",
+        "note": "Em francês é masculino. O y soa i: “stilô”.",
+        "image": "/images/lessons/aula-stylo.webp",
+        "x": 37.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le livre",
+        "pt": "o livro",
+        "sentence": "Le livre est sur la table.",
+        "sentencePt": "O livro está em cima da mesa.",
+        "note": "Livre é livro. Quem está livre é libre, com b!",
+        "image": "/images/lessons/aula-livre.webp",
+        "x": 62.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le crayon",
+        "pt": "o lápis",
+        "sentence": "J'écris avec un crayon.",
+        "sentencePt": "Eu escrevo com um lápis.",
+        "note": "Lápis pede borracha: une gomme!",
+        "image": "/images/lessons/aula-crayon.webp",
+        "x": 87.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le tableau",
+        "pt": "o quadro",
+        "sentence": "Le professeur écrit au tableau.",
+        "sentencePt": "O professor escreve no quadro.",
+        "note": "Serve para o quadro da sala e o do museu.",
+        "image": "/images/lessons/aula-tableau.webp",
+        "x": 12.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "les élèves",
+        "pt": "os alunos",
+        "sentence": "Les élèves arrivent à dix-neuf heures.",
+        "sentencePt": "Os alunos chegam às sete da noite.",
+        "note": "Un élève, une élève: igual para ele e para ela.",
+        "image": "/images/lessons/aula-eleves.webp",
+        "x": 37.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "les devoirs",
+        "pt": "a lição de casa",
+        "sentence": "Je fais mes devoirs le soir.",
+        "sentencePt": "Eu faço a minha lição de casa à noite.",
+        "note": "Vem de devoir, ter que. Faz sentido, né?",
+        "image": "/images/lessons/aula-devoirs.webp",
+        "x": 62.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "la question",
+        "pt": "a pergunta",
+        "sentence": "J'ai une question !",
+        "sentencePt": "Eu tenho uma pergunta!",
+        "note": "Fazer uma pergunta é poser une question.",
+        "image": "/images/lessons/aula-question.webp",
+        "x": 87.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "em cima, da esquerda para a direita: caderno aberto, caneta azul, livro vermelho, lápis amarelo",
+      "embaixo: quadro verde, alunos sentados, mulher fazendo lição à noite, aluno de mão levantada"
+    ],
+    "notInScene": ["le chat", "la pomme", "le métro"]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Oito cenas da sala de aula"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a cena e a palavra",
+      "words": ["le cahier", "le stylo", "le livre", "le crayon", "le tableau", "les devoirs"]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque na cena",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Il est bleu, et je signe avec.",
+          "pt": "Ela é azul, e eu assino com ela.",
+          "question": "Do que a Camille está falando?",
+          "answer": "le stylo"
+        },
+        {
+          "id": "e2",
+          "audio": "Madame, je ne comprends pas !",
+          "pt": "Professora, eu não entendo!",
+          "question": "O que o aluno tem?",
+          "answer": "la question"
+        },
+        {
+          "id": "e3",
+          "audio": "Regardez ! J'écris la phrase en grand, ici.",
+          "pt": "Olhem! Escrevo a frase bem grande aqui.",
+          "question": "Onde ela escreve?",
+          "answer": "le tableau"
+        },
+        {
+          "id": "e4",
+          "audio": "Il est tard, mais je dois finir pour demain.",
+          "pt": "É tarde, mas tenho que terminar para amanhã.",
+          "question": "O que ela está terminando?",
+          "answer": "les devoirs"
+        },
+        {
+          "id": "e5",
+          "audio": "Je lis une page tous les soirs.",
+          "pt": "Leio uma página todas as noites.",
+          "question": "O que ela lê?",
+          "answer": "le livre"
+        },
+        {
+          "id": "e6",
+          "audio": "Bonsoir tout le monde ! Vous êtes combien ?",
+          "pt": "Boa noite a todos! Quantos vocês são?",
+          "question": "Com quem ela fala?",
+          "answer": "les élèves"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Prepare a sua mochila",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "J'écris dans mon ___.",
+          "pt": "Eu escrevo no meu caderno.",
+          "options": ["cahier", "stylo", "crayon"],
+          "answer": "cahier",
+          "hint": "Dentro de que objeto a gente escreve?"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Je fais mes ___ le soir.",
+          "pt": "Eu faço a minha lição de casa à noite.",
+          "options": ["élèves", "devoirs", "livres"],
+          "answer": "devoirs",
+          "hint": "Tem que fazer: o nome vem daí!"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": ["Le professeur", "écrit", "la leçon", "au tableau."],
+          "pt": "O professor escreve a lição no quadro.",
+          "answer": "Le professeur écrit la leçon au tableau.",
+          "hint": "Quem, o que faz, o quê e onde. La leçon é a lição."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Você esqueceu a caneta! Pergunte à colega se ela tem uma.",
+          "model": ["Tu as un stylo ?", "Est-ce que tu as un stylo ?", "Vous avez un stylo ?"],
+          "mustHave": ["tu as ou vous avez", "un stylo"],
+          "help": "Tu as…"
+        }
+      ],
+      "done": "Material completo! Você já pode sentar na primeira fila."
+    }
+  ]
+}

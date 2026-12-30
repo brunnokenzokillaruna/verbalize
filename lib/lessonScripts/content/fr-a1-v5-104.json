@@ -1,0 +1,397 @@
+{
+  "lessonId": "fr-a1-v5-104",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Você conhece o corpo inteiro em francês?",
+  "goal": "Dizer doze partes do corpo.",
+  "startLabel": "Olhar no espelho",
+  "newItems": [
+    {
+      "word": "la tête",
+      "pt": "a cabeça",
+      "kind": "word",
+      "image": "/images/lessons/corpo-tete.webp"
+    },
+    {
+      "word": "l'œil, les yeux",
+      "pt": "o olho, os olhos",
+      "kind": "word",
+      "image": "/images/lessons/corpo-yeux.webp"
+    },
+    {
+      "word": "le nez",
+      "pt": "o nariz",
+      "kind": "word",
+      "image": "/images/lessons/corpo-nez.webp"
+    },
+    {
+      "word": "la bouche",
+      "pt": "a boca",
+      "kind": "word",
+      "image": "/images/lessons/corpo-bouche.webp"
+    },
+    {
+      "word": "la dent, les dents",
+      "pt": "o dente, os dentes",
+      "kind": "word",
+      "image": "/images/lessons/corpo-dents.webp"
+    },
+    {
+      "word": "la gorge",
+      "pt": "a garganta",
+      "kind": "word",
+      "image": "/images/lessons/corpo-gorge.webp"
+    },
+    {
+      "word": "le bras",
+      "pt": "o braço",
+      "kind": "word",
+      "image": "/images/lessons/corpo-bras.webp"
+    },
+    {
+      "word": "la main",
+      "pt": "a mão",
+      "kind": "word",
+      "image": "/images/lessons/corpo-main.webp"
+    },
+    {
+      "word": "le dos",
+      "pt": "as costas",
+      "kind": "word",
+      "image": "/images/lessons/corpo-dos.webp"
+    },
+    {
+      "word": "le ventre",
+      "pt": "a barriga",
+      "kind": "word",
+      "image": "/images/lessons/corpo-ventre.webp"
+    },
+    {
+      "word": "la jambe",
+      "pt": "a perna",
+      "kind": "word",
+      "image": "/images/lessons/corpo-jambe.webp"
+    },
+    {
+      "word": "le pied",
+      "pt": "o pé",
+      "kind": "word",
+      "image": "/images/lessons/corpo-pied.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/corpo-parede.webp",
+    "alt": "Doze quadros com partes do corpo: cabeça, olhos, nariz, boca, dentes, garganta, braço, mão, costas, barriga, perna e pé.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "la tête",
+        "pt": "a cabeça",
+        "sentence": "J'ai un chapeau sur la tête.",
+        "sentencePt": "Estou com um chapéu na cabeça.",
+        "note": "O chapeuzinho do ê guarda o lugar de um s: testa!",
+        "image": "/images/lessons/corpo-tete.webp",
+        "x": 12.5,
+        "y": 32.9,
+        "width": 23,
+        "height": 30.833333333333336,
+        "inBackground": true
+      },
+      {
+        "word": "les yeux",
+        "pt": "os olhos",
+        "sentence": "Camille a de beaux yeux.",
+        "sentencePt": "A Camille tem olhos bonitos.",
+        "note": "Um só é un œil. Dois são les yeux: “lezyê”!",
+        "image": "/images/lessons/corpo-yeux.webp",
+        "x": 37.5,
+        "y": 32.9,
+        "width": 23,
+        "height": 30.833333333333336,
+        "inBackground": true
+      },
+      {
+        "word": "le nez",
+        "pt": "o nariz",
+        "sentence": "Il a un petit nez.",
+        "sentencePt": "Ele tem um nariz pequeno.",
+        "note": "O z é mudo: “nê”. Sim, o nariz fica sem z!",
+        "image": "/images/lessons/corpo-nez.webp",
+        "x": 62.5,
+        "y": 32.9,
+        "width": 23,
+        "height": 30.833333333333336,
+        "inBackground": true
+      },
+      {
+        "word": "la bouche",
+        "pt": "a boca",
+        "sentence": "Croissant ouvre la bouche !",
+        "sentencePt": "O Croissant abre a boca!",
+        "note": "O ch soa como o nosso ch de chuva.",
+        "image": "/images/lessons/corpo-bouche.webp",
+        "x": 87.5,
+        "y": 32.9,
+        "width": 23,
+        "height": 30.833333333333336,
+        "inBackground": true
+      },
+      {
+        "word": "les dents",
+        "pt": "os dentes",
+        "sentence": "Je me lave les dents.",
+        "sentencePt": "Eu escovo os dentes.",
+        "note": "É feminina: une dent. O nt não se ouve.",
+        "image": "/images/lessons/corpo-dents.webp",
+        "x": 12.5,
+        "y": 66.3,
+        "width": 23,
+        "height": 30.833333333333336,
+        "inBackground": true
+      },
+      {
+        "word": "la gorge",
+        "pt": "a garganta",
+        "sentence": "La gorge est toute rouge !",
+        "sentencePt": "A garganta está toda vermelha!",
+        "note": "É ali que mora o R francês. Dois R de uma vez!",
+        "image": "/images/lessons/corpo-gorge.webp",
+        "x": 37.5,
+        "y": 66.3,
+        "width": 23,
+        "height": 30.833333333333336,
+        "inBackground": true
+      },
+      {
+        "word": "le bras",
+        "pt": "o braço",
+        "sentence": "Il a un chat dans les bras.",
+        "sentencePt": "Ele está com um gato no colo.",
+        "note": "O s é mudo. Un bras, deux bras: o som não muda.",
+        "image": "/images/lessons/corpo-bras.webp",
+        "x": 62.5,
+        "y": 66.3,
+        "width": 23,
+        "height": 30.833333333333336,
+        "inBackground": true
+      },
+      {
+        "word": "la main",
+        "pt": "a mão",
+        "sentence": "Je mange avec la main.",
+        "sentencePt": "Eu como com a mão.",
+        "note": "Sai pelo nariz, com o mesmo som de pain.",
+        "image": "/images/lessons/corpo-main.webp",
+        "x": 87.5,
+        "y": 66.3,
+        "width": 23,
+        "height": 30.833333333333336,
+        "inBackground": true
+      },
+      {
+        "word": "le dos",
+        "pt": "as costas",
+        "sentence": "Mon sac est sur mon dos.",
+        "sentencePt": "A minha mochila está nas minhas costas.",
+        "note": "Em francês é um só: le dos. O s é mudo.",
+        "image": "/images/lessons/corpo-dos.webp",
+        "x": 12.5,
+        "y": 99.6,
+        "width": 23,
+        "height": 30.833333333333336,
+        "inBackground": true
+      },
+      {
+        "word": "le ventre",
+        "pt": "a barriga",
+        "sentence": "Croissant a un gros ventre.",
+        "sentencePt": "O Croissant tem uma barriga grande.",
+        "note": "O en sai pelo nariz, como em vent.",
+        "image": "/images/lessons/corpo-ventre.webp",
+        "x": 37.5,
+        "y": 99.6,
+        "width": 23,
+        "height": 30.833333333333336,
+        "inBackground": true
+      },
+      {
+        "word": "la jambe",
+        "pt": "a perna",
+        "sentence": "Il a de longues jambes.",
+        "sentencePt": "Ele tem pernas compridas.",
+        "note": "O am sai pelo nariz. O b se ouve bem.",
+        "image": "/images/lessons/corpo-jambe.webp",
+        "x": 62.5,
+        "y": 99.6,
+        "width": 23,
+        "height": 30.833333333333336,
+        "inBackground": true
+      },
+      {
+        "word": "le pied",
+        "pt": "o pé",
+        "sentence": "Je vais au café à pied.",
+        "sentencePt": "Vou ao café a pé.",
+        "note": "O d é mudo: “piê”. Você já conhecia: à pied!",
+        "image": "/images/lessons/corpo-pied.webp",
+        "x": 87.5,
+        "y": 99.6,
+        "width": 23,
+        "height": 30.833333333333336,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "em cima, da esquerda para a direita: cabeça, olhos, nariz, boca",
+      "no meio: dentes com escova, garganta, braço, mão aberta",
+      "embaixo: costas, barriga, perna, pé"
+    ],
+    "notInScene": ["le gâteau", "la chaise", "le train"]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Doze partes do corpo"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a imagem e a palavra",
+      "words": ["la tête", "les yeux", "le nez", "la bouche", "la main", "le pied"],
+      "articles": {
+        "title": "Um ou dois? La, le ou les?",
+        "options": ["la", "le", "les"],
+        "items": [
+          {
+            "id": "a1",
+            "noun": "nez",
+            "answer": "le"
+          },
+          {
+            "id": "a2",
+            "noun": "jambe",
+            "answer": "la"
+          },
+          {
+            "id": "a3",
+            "noun": "dents",
+            "answer": "les"
+          },
+          {
+            "id": "a4",
+            "noun": "bras",
+            "answer": "le"
+          }
+        ]
+      }
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque na parte do corpo",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Oh, mes chaussures sont trop petites !",
+          "pt": "Ai, os meus sapatos são pequenos demais!",
+          "question": "O que está apertado?",
+          "answer": "le pied"
+        },
+        {
+          "id": "e2",
+          "audio": "Un, deux, trois, quatre, cinq doigts !",
+          "pt": "Um, dois, três, quatro, cinco dedos!",
+          "question": "O que ela está contando está onde?",
+          "answer": "la main"
+        },
+        {
+          "id": "e3",
+          "audio": "Trop de gâteaux ! Je ne peux plus manger…",
+          "pt": "Bolo demais! Não consigo mais comer…",
+          "question": "O que está cheio?",
+          "answer": "le ventre"
+        },
+        {
+          "id": "e4",
+          "audio": "Où est mon chapeau ?",
+          "pt": "Onde está o meu chapéu?",
+          "question": "Onde ela vai pôr o chapéu?",
+          "answer": "la tête"
+        },
+        {
+          "id": "e5",
+          "audio": "Je mets mes lunettes et je lis.",
+          "pt": "Eu ponho os meus óculos e leio.",
+          "question": "Do que ela precisa para ler?",
+          "answer": "les yeux"
+        },
+        {
+          "id": "e6",
+          "audio": "Le matin et le soir, deux minutes !",
+          "pt": "De manhã e à noite, dois minutos!",
+          "question": "O que ela escova?",
+          "answer": "les dents"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Monte o corpo em frases",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Je mets mon sac sur le ___.",
+          "pt": "Eu ponho a mochila nas costas.",
+          "options": ["nez", "dos", "pied"],
+          "answer": "dos",
+          "hint": "Em português são “as costas”. Em francês, um só."
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Croissant a de beaux ___ verts.",
+          "pt": "O Croissant tem belos olhos verdes.",
+          "options": ["yeux", "dents", "mains"],
+          "answer": "yeux",
+          "hint": "São dois e são verdes. O que é?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": ["Tu as", "un chapeau", "sur", "la tête !"],
+          "pt": "Você está com um chapéu na cabeça!",
+          "answer": "Tu as un chapeau sur la tête !",
+          "hint": "Quem tem, o que tem e onde."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "O Croissant tem olhos verdes. Conte em francês!",
+          "model": [
+            "Croissant a les yeux verts.",
+            "Il a les yeux verts.",
+            "Croissant a de beaux yeux verts."
+          ],
+          "mustHave": ["a", "yeux verts"],
+          "help": "Croissant a…"
+        }
+      ],
+      "done": "Da cabeça aos pés! De la tête aux pieds, em francês."
+    }
+  ]
+}

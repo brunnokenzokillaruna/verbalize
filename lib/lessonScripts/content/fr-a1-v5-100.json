@@ -1,0 +1,265 @@
+{
+  "lessonId": "fr-a1-v5-100",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Quem disse o quê?",
+  "goal": "Contar o que cada um diz, com o verbo dire.",
+  "startLabel": "Ouvir as conversas",
+  "newItems": [
+    {
+      "word": "dire",
+      "pt": "dizer",
+      "kind": "word"
+    },
+    {
+      "word": "dire bonjour",
+      "pt": "dizer bom dia",
+      "kind": "collocation"
+    },
+    {
+      "word": "dire la vérité",
+      "pt": "dizer a verdade",
+      "kind": "collocation"
+    },
+    {
+      "word": "Comment on dit… ?",
+      "pt": "Como se diz…?",
+      "kind": "expression"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "dire",
+      "pt": "dizer"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Diz que diz!",
+      "subtitle": "Todo mundo fala nesta história. Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/telefone-garcom.webp",
+          "sentence": "Le serveur dit : « Allô ? »",
+          "pt": "O garçom diz: “Alô?”"
+        },
+        {
+          "image": "/images/lessons/cafe-merci.webp",
+          "sentence": "Camille dit merci au serveur.",
+          "pt": "A Camille diz obrigada ao garçom."
+        },
+        {
+          "image": "/images/lessons/corredor-festa.webp",
+          "sentence": "Ils disent bonsoir aux voisins.",
+          "pt": "Eles dizem boa noite aos vizinhos."
+        },
+        {
+          "image": "/images/lessons/aeroporto-chegada.webp",
+          "sentence": "Tu dis bonjour à Lucas ?",
+          "pt": "Você diz bom dia ao Lucas?"
+        }
+      ],
+      "tip": "Para dizer algo a alguém, use à: dire bonjour à Lucas."
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte dire, dizer",
+      "subtitle": "Vous vai aprontar de novo. Fique de olho!",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "di",
+          "ending": "s",
+          "options": ["s", "t", "x"],
+          "audio": "je dis",
+          "hint": "O s de je fais e je sors."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "di",
+          "ending": "s",
+          "options": ["t", "s", "es"],
+          "audio": "tu dis",
+          "hint": "Je e tu, os gêmeos de sempre."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "di",
+          "ending": "t",
+          "options": ["t", "s", "e"],
+          "audio": "elle dit",
+          "hint": "Volte ao café: Camille dit merci."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "dis",
+          "ending": "ons",
+          "options": ["ons", "ent", "ez"],
+          "audio": "nous disons",
+          "hint": "O final preferido de nous."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "di",
+          "ending": "tes",
+          "options": ["sez", "tes", "sons"],
+          "audio": "vous dites",
+          "hint": "Nada de ez! Pense em vous faites."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "dis",
+          "ending": "ent",
+          "options": ["ons", "ont", "ent"],
+          "audio": "ils disent",
+          "hint": "Como na festa dos vizinhos: final mudo."
+        }
+      ],
+      "tip": "Com dites, já são três: vous êtes, vous faites, vous dites. Os rebeldes!"
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "dire",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "vous",
+          "options": ["disez", "dites", "disons"],
+          "answer": "dites"
+        },
+        {
+          "id": "s2",
+          "subject": "je",
+          "options": ["dis", "dit", "disent"],
+          "answer": "dis"
+        },
+        {
+          "id": "s3",
+          "subject": "Camille",
+          "options": ["dis", "disent", "dit"],
+          "answer": "dit"
+        },
+        {
+          "id": "s4",
+          "subject": "nous",
+          "options": ["disons", "dites", "disent"],
+          "answer": "disons"
+        },
+        {
+          "id": "s5",
+          "subject": "mes voisins",
+          "options": ["dit", "disent", "dites"],
+          "answer": "disent"
+        },
+        {
+          "id": "s6",
+          "subject": "tu",
+          "options": ["dites", "dit", "dis"],
+          "answer": "dis"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": ["disons", "dit", "dis"],
+          "answer": "dit"
+        },
+        {
+          "id": "s8",
+          "subject": "Lucas et Camille",
+          "options": ["disent", "disons", "dit"],
+          "answer": "disent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Um dia cheio de conversas",
+      "subtitle": "Complete com a forma certa!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Je ___ bonjour !",
+          "pt": "Eu digo bom dia!",
+          "options": ["dit", "dis", "dites"],
+          "answer": "dis",
+          "hint": "Com je, o fim é o s de sempre.",
+          "time": "8 h 00",
+          "image": "/images/lessons/rotina-boulangerie.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Et vous, vous ___ quoi ?",
+          "pt": "E vocês, o que dizem?",
+          "options": ["disez", "disent", "dites"],
+          "answer": "dites",
+          "hint": "Lembra dos rebeldes? Vous êtes, vous faites…",
+          "time": "12 h 00",
+          "image": "/images/lessons/cafe-pedido.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Camille ___ non !",
+          "pt": "A Camille diz não!",
+          "options": ["dis", "dit", "disent"],
+          "answer": "dit",
+          "hint": "É ela, uma só.",
+          "time": "15 h 00",
+          "image": "/images/lessons/loja-vestido.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Ils ___ bonsoir.",
+          "pt": "Eles dizem boa noite.",
+          "options": ["disent", "dit", "disons"],
+          "answer": "disent",
+          "hint": "São dois chegando ao café.",
+          "time": "20 h 00",
+          "image": "/images/lessons/cafe-noite.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "Pergunte ao Lucas como se diz “obrigado” em francês.",
+        "models": [
+          "Comment on dit « obrigado » en français ?",
+          "On dit comment « obrigado » en français ?",
+          "Comment on dit « obrigado » ?"
+        ],
+        "mustHave": ["comment", "on dit"],
+        "help": "Comment on…"
+      },
+      "done": "Agora, quando faltar uma palavra, você já sabe perguntar!"
+    }
+  ]
+}

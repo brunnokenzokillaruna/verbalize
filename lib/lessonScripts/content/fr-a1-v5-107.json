@@ -1,0 +1,261 @@
+{
+  "lessonId": "fr-a1-v5-107",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Você sabe ou não sabe?",
+  "goal": "Dizer o que você sabe, o que não sabe e o que sabe fazer.",
+  "startLabel": "Responder ao teste",
+  "newItems": [
+    {
+      "word": "savoir",
+      "pt": "saber",
+      "kind": "word"
+    },
+    {
+      "word": "Je ne sais pas.",
+      "pt": "Não sei.",
+      "kind": "expression"
+    },
+    {
+      "word": "savoir nager",
+      "pt": "saber nadar",
+      "kind": "collocation"
+    },
+    {
+      "word": "Tu sais où est… ?",
+      "pt": "Você sabe onde fica…?",
+      "kind": "expression"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "savoir",
+      "pt": "saber"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Quem sabe o quê?",
+      "subtitle": "Um sabe tudo, outro não sabe nada! Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/faire-gateau.webp",
+          "sentence": "Camille sait faire un gâteau.",
+          "pt": "A Camille sabe fazer um bolo."
+        },
+        {
+          "image": "/images/lessons/rua-direcao.webp",
+          "sentence": "Lucas ne sait pas où est le musée.",
+          "pt": "O Lucas não sabe onde fica o museu."
+        },
+        {
+          "image": "/images/lessons/jantar-frigo.webp",
+          "sentence": "Ils ne savent pas quoi manger.",
+          "pt": "Eles não sabem o que comer."
+        },
+        {
+          "image": "/images/lessons/prendre-photo.webp",
+          "sentence": "Tu sais prendre une photo ?",
+          "pt": "Você sabe tirar uma foto?"
+        }
+      ],
+      "tip": "Savoir com um verbo é talento: elle sait nager. Pouvoir é ter como ou ter licença."
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte savoir, saber",
+      "subtitle": "Ai no singular, av no plural. Siga as cores!",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "sai",
+          "ending": "s",
+          "options": ["s", "t", "x"],
+          "audio": "je sais",
+          "hint": "O s de je fais e je dis."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "sai",
+          "ending": "s",
+          "options": ["t", "s", "es"],
+          "audio": "tu sais",
+          "hint": "Je e tu, sempre gêmeos."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "sai",
+          "ending": "t",
+          "options": ["t", "s", "e"],
+          "audio": "elle sait",
+          "hint": "Volte à cena do bolo: Camille sait."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "sav",
+          "ending": "ons",
+          "options": ["ons", "ont", "ez"],
+          "audio": "nous savons",
+          "hint": "O final preferido de nous."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "sav",
+          "ending": "ez",
+          "options": ["es", "ez", "ons"],
+          "audio": "vous savez",
+          "hint": "Vous se comporta: ez!"
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "sav",
+          "ending": "ent",
+          "options": ["ont", "ent", "ons"],
+          "audio": "ils savent",
+          "hint": "Como na cena da geladeira."
+        }
+      ],
+      "tip": "Sais e sait têm o mesmo som. Je ne sais pas, falado rápido, vira “chépa”!"
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "savoir",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": ["sais", "sait", "savent"],
+          "answer": "sais"
+        },
+        {
+          "id": "s2",
+          "subject": "nous",
+          "options": ["savez", "savons", "savent"],
+          "answer": "savons"
+        },
+        {
+          "id": "s3",
+          "subject": "le serveur",
+          "options": ["sais", "savent", "sait"],
+          "answer": "sait"
+        },
+        {
+          "id": "s4",
+          "subject": "vous",
+          "options": ["savez", "savons", "sais"],
+          "answer": "savez"
+        },
+        {
+          "id": "s5",
+          "subject": "mes amis",
+          "options": ["sait", "savent", "savez"],
+          "answer": "savent"
+        },
+        {
+          "id": "s6",
+          "subject": "tu",
+          "options": ["sais", "savez", "sait"],
+          "answer": "sais"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": ["savons", "sais", "sait"],
+          "answer": "sait"
+        },
+        {
+          "id": "s8",
+          "subject": "Lucas et Camille",
+          "options": ["savent", "sait", "savons"],
+          "answer": "savent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Alguém sabe a resposta?",
+      "subtitle": "Complete com a forma certa!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Tu ___ où est la gare ?",
+          "pt": "Você sabe onde fica a estação?",
+          "options": ["sait", "sais", "savez"],
+          "answer": "sais",
+          "hint": "A pergunta é para tu, o gêmeo de je.",
+          "time": "10 h 00",
+          "image": "/images/lessons/rua-direcao.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Le serveur ___ tout faire !",
+          "pt": "O garçom sabe fazer de tudo!",
+          "options": ["sait", "sais", "savent"],
+          "answer": "sait",
+          "hint": "É um só. Mas trabalha por três!",
+          "time": "14 h 00",
+          "image": "/images/lessons/puces-lampe.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Vous ___ jouer de la guitare ?",
+          "pt": "Vocês sabem tocar violão?",
+          "options": ["savent", "savons", "savez"],
+          "answer": "savez",
+          "hint": "Vous quer o ez de sempre.",
+          "time": "17 h 00",
+          "image": "/images/lessons/avoir-froid.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Ils ne ___ pas cuisiner !",
+          "pt": "Eles não sabem cozinhar!",
+          "options": ["sait", "savent", "savons"],
+          "answer": "savent",
+          "hint": "São dois, o Lucas e a Camille.",
+          "time": "20 h 00",
+          "image": "/images/lessons/jantar-on-commence.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você, sabe nadar? Responda com a frase inteira.",
+        "models": ["Oui, je sais nager.", "Non, je ne sais pas nager."],
+        "mustHave": ["je sais nager ou je ne sais pas nager"],
+        "help": "Oui, je… ou Non, je ne…"
+      },
+      "done": "Agora você sabe saber! E je ne sais pas também é uma boa resposta."
+    }
+  ]
+}

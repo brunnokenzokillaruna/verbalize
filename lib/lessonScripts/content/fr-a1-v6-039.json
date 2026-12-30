@@ -1,0 +1,260 @@
+{
+  "lessonId": "fr-a1-v6-039",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "O que você tem que fazer hoje?",
+  "goal": "Falar de deveres e obrigações com devoir.",
+  "startLabel": "Ver a lista de tarefas",
+  "newItems": [
+    {
+      "word": "devoir",
+      "pt": "dever, ter que",
+      "kind": "word"
+    },
+    {
+      "word": "je dois étudier",
+      "pt": "tenho que estudar",
+      "kind": "expression"
+    },
+    {
+      "word": "étudier",
+      "pt": "estudar",
+      "kind": "word"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "devoir",
+      "pt": "dever, ter que"
+    },
+    {
+      "infinitive": "étudier",
+      "pt": "estudar"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Dever é dever!",
+      "subtitle": "Ninguém escapa das tarefas, nem no domingo. Toque para ouvir!",
+      "scenes": [
+        {
+          "image": "/images/lessons/etre-retard.webp",
+          "sentence": "Lucas doit courir !",
+          "pt": "O Lucas tem que correr!"
+        },
+        {
+          "image": "/images/lessons/faire-vaisselle.webp",
+          "sentence": "Je dois faire la vaisselle…",
+          "pt": "Eu tenho que lavar a louça…"
+        },
+        {
+          "image": "/images/lessons/jantar-frigo.webp",
+          "sentence": "Ils doivent faire les courses.",
+          "pt": "Eles têm que fazer as compras."
+        },
+        {
+          "image": "/images/lessons/aula-ecrire.webp",
+          "sentence": "On doit étudier ce soir.",
+          "pt": "A gente tem que estudar hoje à noite."
+        }
+      ],
+      "tip": "Como com pouvoir, o segundo verbo fica inteiro. E nada de “que” no meio!"
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte devoir, ter que",
+      "subtitle": "Oi no singular, ev no plural. E um v que aparece e some!",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "doi",
+          "ending": "s",
+          "options": ["s", "t", "x"],
+          "audio": "je dois",
+          "hint": "O s de je bois. A rima ajuda!"
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "doi",
+          "ending": "s",
+          "options": ["t", "s", "es"],
+          "audio": "tu dois",
+          "hint": "Gêmeo de je, como sempre."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "doi",
+          "ending": "t",
+          "options": ["s", "t", "e"],
+          "audio": "il doit",
+          "hint": "Volte ao aeroporto: Lucas doit courir."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "dev",
+          "ending": "ons",
+          "options": ["ons", "ez", "ent"],
+          "audio": "nous devons",
+          "hint": "O final preferido de nous."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "dev",
+          "ending": "ez",
+          "options": ["es", "ons", "ez"],
+          "audio": "vous devez",
+          "hint": "Vous se comporta de novo."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "doiv",
+          "ending": "ent",
+          "options": ["ent", "ont", "ez"],
+          "audio": "ils doivent",
+          "hint": "O oi volta e traz o v, como em ils boivent."
+        }
+      ],
+      "tip": "O oi soa “uá”: dois, doit. O s e o t do fim são mudos."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "devoir",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": ["dois", "doit", "doivent"],
+          "answer": "dois"
+        },
+        {
+          "id": "s2",
+          "subject": "nous",
+          "options": ["devez", "doivent", "devons"],
+          "answer": "devons"
+        },
+        {
+          "id": "s3",
+          "subject": "Lucas",
+          "options": ["dois", "doit", "devez"],
+          "answer": "doit"
+        },
+        {
+          "id": "s4",
+          "subject": "vous",
+          "options": ["devez", "devons", "doivent"],
+          "answer": "devez"
+        },
+        {
+          "id": "s5",
+          "subject": "les élèves",
+          "options": ["doit", "devons", "doivent"],
+          "answer": "doivent"
+        },
+        {
+          "id": "s6",
+          "subject": "tu",
+          "options": ["doit", "dois", "devez"],
+          "answer": "dois"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": ["doit", "devons", "dois"],
+          "answer": "doit"
+        },
+        {
+          "id": "s8",
+          "subject": "mes parents",
+          "options": ["devez", "doivent", "doit"],
+          "answer": "doivent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "A lista do dia",
+      "subtitle": "Complete com a forma certa e risque cada tarefa!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Je ___ étudier ce matin.",
+          "pt": "Tenho que estudar hoje de manhã.",
+          "options": ["doit", "dois", "devez"],
+          "answer": "dois",
+          "hint": "Com je, o fim é o s de sempre.",
+          "time": "9 h 00",
+          "image": "/images/lessons/aula-lire.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Vous ___ payer ici.",
+          "pt": "O senhor tem que pagar aqui.",
+          "options": ["doivent", "devez", "devons"],
+          "answer": "devez",
+          "hint": "Vous quer o ez.",
+          "time": "11 h 00",
+          "image": "/images/lessons/puces-payer.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Ils ___ cuisiner.",
+          "pt": "Eles têm que cozinhar.",
+          "options": ["doit", "devons", "doivent"],
+          "answer": "doivent",
+          "hint": "São dois na cozinha.",
+          "time": "19 h 00",
+          "image": "/images/lessons/jantar-on-commence.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Tu ___ dormir, Lucas !",
+          "pt": "Você tem que dormir, Lucas!",
+          "options": ["dois", "doit", "devez"],
+          "answer": "dois",
+          "hint": "A ordem é para tu, o gêmeo de je.",
+          "time": "23 h 00",
+          "image": "/images/lessons/avoir-sommeil.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você, o que tem que fazer hoje? Conte uma tarefa.",
+        "models": ["Je dois travailler.", "Je dois étudier.", "Je dois faire les courses."],
+        "mustHave": ["je dois", "um verbo inteiro"],
+        "help": "Je dois…"
+      },
+      "done": "Lista cumprida! Agora você deve… descansar um pouco."
+    }
+  ]
+}

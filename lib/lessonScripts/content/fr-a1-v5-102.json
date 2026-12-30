@@ -1,0 +1,188 @@
+{
+  "lessonId": "fr-a1-v5-102",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "Você consegue deixar um recado?",
+  "goal": "Ligar, dizer quem fala e deixar um recado para a Camille.",
+  "startLabel": "Fazer a ligação",
+  "newItems": [
+    {
+      "word": "Est-ce que Camille est là ?",
+      "pt": "A Camille está?",
+      "kind": "expression"
+    },
+    {
+      "word": "Je peux laisser un message ?",
+      "pt": "Posso deixar um recado?",
+      "kind": "expression"
+    },
+    {
+      "word": "rappeler",
+      "pt": "ligar de volta",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "serveur",
+      "name": "Serveur",
+      "image": "/images/lessons/rosto-serveur.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "Ligação para a Camille",
+      "subtitle": "O jantar mudou de hora! Avise a Camille, mas o celular dela ficou de novo no café…",
+      "image": "/images/lessons/telefone-garcom.webp",
+      "board": [],
+      "objectives": [
+        {
+          "id": "falar",
+          "label": "Dizer quem está falando"
+        },
+        {
+          "id": "procurar",
+          "label": "Perguntar pela Camille"
+        },
+        {
+          "id": "recado",
+          "label": "Deixar o recado do jantar"
+        },
+        {
+          "id": "despedir",
+          "label": "Encerrar a ligação"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "c'est… à l'appareil",
+          "pt": "aqui é…"
+        },
+        {
+          "word": "elle est là ?",
+          "pt": "ela está?"
+        },
+        {
+          "word": "laisser un message",
+          "pt": "deixar um recado"
+        },
+        {
+          "word": "le dîner",
+          "pt": "o jantar"
+        },
+        {
+          "word": "à neuf heures",
+          "pt": "às nove horas"
+        },
+        {
+          "word": "au revoir",
+          "pt": "até logo"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "Ao telefone, com o café",
+      "speaker": "serveur",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "falar",
+          "cue": "Allô ? C'est de la part de qui ?",
+          "cuePt": "Alô? Quem gostaria?",
+          "prompt": {
+            "task": "Diga o seu nome.",
+            "models": [
+              "C'est Alex.",
+              "Allô, c'est Dani.",
+              "Bonjour, c'est Alex.",
+              "C'est Alex à l'appareil."
+            ],
+            "mustHave": ["c'est ou je suis", "um nome qualquer"],
+            "help": "Allô, c'est…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "procurar",
+          "cue": "Ah, bonjour ! Vous cherchez Camille ?",
+          "cuePt": "Ah, bom dia! Está procurando a Camille?",
+          "prompt": {
+            "task": "Diga que sim e pergunte se ela está.",
+            "models": [
+              "Oui, elle est là ?",
+              "Oui, est-ce que Camille est là ?",
+              "Oui, est-ce qu'elle est là ?"
+            ],
+            "mustHave": ["oui", "elle est là ou Camille est là"],
+            "help": "Oui, elle est…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "recado",
+          "cue": "Non, elle vient de partir !",
+          "cuePt": "Não, ela acabou de sair!",
+          "prompt": {
+            "task": "Pergunte se pode deixar um recado.",
+            "models": [
+              "Je peux laisser un message ?",
+              "Est-ce que je peux laisser un message ?",
+              "Je voudrais laisser un message."
+            ],
+            "mustHave": ["laisser un message"],
+            "help": "Je peux…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "recado",
+          "cue": "Oui, j'ai un stylo. Je vous écoute !",
+          "cuePt": "Pode, tenho uma caneta. Estou ouvindo!",
+          "prompt": {
+            "task": "Diga que o jantar é às nove horas.",
+            "models": [
+              "Le dîner est à neuf heures.",
+              "On dîne à neuf heures.",
+              "On va dîner à neuf heures."
+            ],
+            "mustHave": ["dîner ou dîne", "neuf heures"],
+            "help": "Le dîner est…"
+          }
+        },
+        {
+          "id": "t5",
+          "objective": "despedir",
+          "cue": "À neuf heures, c'est noté !",
+          "cuePt": "Às nove, anotado!",
+          "prompt": {
+            "task": "Agradeça muito e despeça-se.",
+            "models": [
+              "Merci beaucoup, au revoir !",
+              "Merci beaucoup ! Bonne journée !",
+              "Merci beaucoup, bonne soirée !"
+            ],
+            "mustHave": ["merci", "uma despedida"],
+            "help": "Merci…"
+          }
+        }
+      ],
+      "done": "Recado entregue! A Camille só não pode esquecer o jantar."
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "Você ligou, se apresentou e deixou o recado. E tudo sem ver a boca de ninguém!",
+      "tip": "Não entendeu? Pardon ? com a voz subindo salva qualquer ligação."
+    }
+  ]
+}

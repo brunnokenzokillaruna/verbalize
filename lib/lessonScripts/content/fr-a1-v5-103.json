@@ -1,0 +1,283 @@
+{
+  "lessonId": "fr-a1-v5-103",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "O que o Lucas tem hoje?",
+  "goal": "Dizer que você não está bem e contar onde dói.",
+  "startLabel": "Bater na porta",
+  "newItems": [
+    {
+      "word": "Ça ne va pas ?",
+      "pt": "Você não está bem?",
+      "kind": "expression"
+    },
+    {
+      "word": "malade",
+      "pt": "doente",
+      "kind": "word"
+    },
+    {
+      "word": "j'ai mal à la tête",
+      "pt": "estou com dor de cabeça",
+      "kind": "expression"
+    },
+    {
+      "word": "partout",
+      "pt": "em todo lugar",
+      "kind": "word"
+    },
+    {
+      "word": "la fièvre",
+      "pt": "a febre",
+      "kind": "word"
+    },
+    {
+      "word": "la tête",
+      "pt": "a cabeça",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "camille",
+      "text": "Lucas ? Ça ne va pas ?",
+      "pt": "Lucas? Você não está bem?"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Non… Je suis malade.",
+      "pt": "Não… Estou doente."
+    },
+    {
+      "id": "l3",
+      "who": "camille",
+      "text": "Oh là là ! Tu as mal où ?",
+      "pt": "Nossa! Onde dói?"
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "J'ai mal partout ! J'ai mal à la tête, j'ai froid…",
+      "pt": "Dói tudo! Estou com dor de cabeça, estou com frio…"
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Et la fièvre ?",
+      "pt": "E a febre?"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "Trente-neuf !",
+      "pt": "Trinta e nove!"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Voilà ! Un match sous la pluie, ce n'est pas une bonne idée !",
+      "pt": "Está vendo? Jogo debaixo de chuva não é uma boa ideia!"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Mais on est les champions !",
+      "pt": "Mas nós somos os campeões!"
+    },
+    {
+      "id": "l9",
+      "who": "camille",
+      "text": "Bravo, champion ! Et maintenant, au lit !",
+      "pt": "Parabéns, campeão! E agora, cama!"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Je peux prendre un café ?",
+      "pt": "Posso tomar um café?"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Non ! Tu vas boire un thé, et tu vas dormir.",
+      "pt": "Não! Você vai tomar um chá e vai dormir."
+    },
+    {
+      "id": "l12",
+      "who": "lucas",
+      "text": "Merci, docteur Camille !",
+      "pt": "Obrigado, doutora Camille!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Segunda-feira. A Camille visita o Lucas depois do jogo na chuva. Coitado! Só escute.",
+      "image": "/images/lessons/lucas-doente.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": ["malade", "tête", "gâteau", "fièvre", "thé", "piscine"],
+      "answers": ["malade", "tête", "fièvre", "thé"]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/lucas-doente.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Como o Lucas está?",
+          "options": ["Doente", "Com fome", "Atrasado"],
+          "answer": 0,
+          "right": "Que ouvido! Je suis malade: estou doente.",
+          "hint": "Olhe a imagem: isso na boca dele não é um pirulito…"
+        },
+        {
+          "id": "q2",
+          "question": "Onde dói?",
+          "options": ["Só na cabeça", "Só no pé", "No corpo todo"],
+          "answer": 2,
+          "right": "Coitado! Partout: em todo lugar.",
+          "hint": "Ele começa pela cabeça, mas não fica só nisso."
+        },
+        {
+          "id": "q3",
+          "question": "O que a Camille manda o Lucas beber?",
+          "options": ["Um café", "Um chá", "Um queijo"],
+          "answer": 1,
+          "right": "Na mosca! Un thé, e cama.",
+          "hint": "Ele pede um café. E o que ela responde?"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "Ça ne va pas",
+          "pt": "“Você não está bem?” É ça va ? do avesso."
+        },
+        {
+          "line": "l2",
+          "phrase": "malade",
+          "pt": "“Doente”. Igual para ele e para ela."
+        },
+        {
+          "line": "l3",
+          "phrase": "Tu as mal où",
+          "pt": "“Onde dói?” Com o verbo avoir: tu as mal."
+        },
+        {
+          "line": "l4",
+          "phrase": "J'ai mal à la tête",
+          "pt": "“Estou com dor de cabeça”. La tête é a cabeça."
+        },
+        {
+          "line": "l5",
+          "phrase": "la fièvre",
+          "pt": "“A febre”. Soa “fiévr”."
+        },
+        {
+          "line": "l7",
+          "phrase": "sous la pluie",
+          "pt": "“Debaixo de chuva”. La pluie vem de il pleut."
+        },
+        {
+          "line": "l11",
+          "phrase": "tu vas dormir",
+          "pt": "“Você vai dormir”. Ordens da doutora Camille!"
+        }
+      ],
+      "tip": "Para dizer onde dói, use j'ai mal. Ao pé da letra: “eu tenho mal”."
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Hoje quem está doente é você. A Camille vem ajudar!",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "camille",
+          "cue": "Oh, ça ne va pas ?",
+          "cuePt": "Ah, você não está bem?",
+          "task": "Diga que não, que está doente.",
+          "model": "Non, je suis malade.",
+          "alsoOk": ["Non, ça ne va pas. Je suis malade.", "Non, ça ne va pas, je suis malade."],
+          "mustHave": ["je suis malade"],
+          "help": "Non, je…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "Tu as mal où ?",
+          "cuePt": "Onde dói?",
+          "task": "Diga que está com dor de cabeça.",
+          "model": "J'ai mal à la tête.",
+          "alsoOk": ["J'ai très mal à la tête.", "À la tête."],
+          "mustHave": ["à la tête"],
+          "help": "J'ai mal…"
+        },
+        {
+          "id": "t3",
+          "speaker": "camille",
+          "cue": "Tu as de la fièvre ?",
+          "cuePt": "Você está com febre?",
+          "task": "Diga que sim, um pouco.",
+          "model": "Oui, un peu.",
+          "alsoOk": ["Oui, j'ai un peu de fièvre.", "Oui, un peu de fièvre."],
+          "mustHave": ["oui", "un peu"],
+          "help": "Oui, un…"
+        },
+        {
+          "id": "t4",
+          "speaker": "camille",
+          "cue": "Tu veux un thé ?",
+          "cuePt": "Você quer um chá?",
+          "task": "Aceite com educação.",
+          "model": "Oui, merci !",
+          "alsoOk": ["Oui, s'il te plaît.", "Oui, je veux bien, merci."],
+          "mustHave": ["oui"],
+          "help": "Oui, s'il…"
+        },
+        {
+          "id": "t5",
+          "speaker": "camille",
+          "cue": "Et maintenant, au lit !",
+          "cuePt": "E agora, cama!",
+          "task": "Obedeça: diga que vai dormir.",
+          "model": "D'accord, je vais dormir.",
+          "alsoOk": ["Oui, je vais dormir.", "Je vais dormir. Merci !"],
+          "mustHave": ["je vais dormir"],
+          "help": "D'accord, je…"
+        }
+      ],
+      "done": "Chá, cama e carinho. Melhoras, e até a próxima lição!"
+    }
+  ]
+}

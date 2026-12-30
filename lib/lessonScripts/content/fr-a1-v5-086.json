@@ -1,0 +1,245 @@
+{
+  "lessonId": "fr-a1-v5-086",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Gosto de nadar: cadê o “de”?",
+  "goal": "Falar de gostos com uma ação ou com uma coisa.",
+  "startLabel": "Contar um segredo",
+  "newItems": [
+    {
+      "word": "j'aime nager",
+      "pt": "gosto de nadar",
+      "kind": "expression"
+    },
+    {
+      "word": "j'aime le sport",
+      "pt": "gosto de esporte",
+      "kind": "expression"
+    },
+    {
+      "word": "courir",
+      "pt": "correr",
+      "kind": "word"
+    },
+    {
+      "word": "chanter",
+      "pt": "cantar",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Do que eles gostam?",
+      "subtitle": "Uma ação ou uma coisa? Toque para ouvir cada frase.",
+      "sentences": [
+        {
+          "before": "J'adore",
+          "mark": "danser",
+          "after": "!",
+          "pt": "Eu adoro dançar!",
+          "tone": "blue",
+          "base": "uma ação"
+        },
+        {
+          "before": "Lucas aime",
+          "mark": "le foot",
+          "after": ".",
+          "pt": "O Lucas gosta de futebol.",
+          "tone": "yellow",
+          "base": "uma coisa"
+        },
+        {
+          "before": "Lucas déteste",
+          "mark": "nager",
+          "after": ".",
+          "pt": "O Lucas detesta nadar.",
+          "tone": "blue",
+          "base": "uma ação"
+        },
+        {
+          "before": "Et Croissant aime",
+          "mark": "les gâteaux",
+          "after": "!",
+          "pt": "E o Croissant gosta de bolos!",
+          "tone": "yellow",
+          "base": "uma coisa"
+        }
+      ],
+      "clue": "O que vem logo depois de aimer, adorer e détester? Procure o “de” do português!"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "J'aime ___.",
+          "pt": "Gosto de cantar.",
+          "options": ["chanter", "de chanter", "chante"],
+          "answer": "chanter",
+          "hint": "Volte à primeira frase: algo separa j'adore e danser?",
+          "base": "uma ação",
+          "right": "Boa! Colou direto: j'aime chanter."
+        },
+        {
+          "id": "d2",
+          "sentence": "Camille aime ___ musique.",
+          "pt": "A Camille gosta de música.",
+          "options": ["la", "de", "une"],
+          "answer": "la",
+          "hint": "O futebol do Lucas não veio sozinho. Quem estava na frente dele?",
+          "base": "uma coisa",
+          "right": "Na mosca! Coisa pede le, la ou les."
+        },
+        {
+          "id": "d3",
+          "sentence": "Tu détestes ___ ?",
+          "pt": "Você detesta correr?",
+          "options": ["cours", "courir", "de courir"],
+          "answer": "courir",
+          "hint": "O segundo verbo veio inteiro nas frases da pista.",
+          "base": "uma ação",
+          "right": "Que faro! O segundo verbo fica inteiro."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Nada de “de”!",
+      "subtitle": "Aimer, adorer e détester vão direto ao assunto.",
+      "rows": [
+        {
+          "from": "uma ação",
+          "to": "nager",
+          "example": "j'aime nager",
+          "pt": "gosto de nadar",
+          "tone": "blue"
+        },
+        {
+          "from": "uma coisa",
+          "to": "le sport",
+          "example": "j'aime le sport",
+          "pt": "gosto de esporte",
+          "tone": "yellow"
+        },
+        {
+          "from": "não gosto",
+          "to": "pas nager",
+          "example": "je n'aime pas nager",
+          "pt": "não gosto de nadar",
+          "tone": "pink"
+        }
+      ],
+      "note": "Para dizer que não: je n'aime pas nager.",
+      "tip": "Com coisas, o francês fala do assunto todo: le café, la musique, les chats."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O “de” do português adora se intrometer. Barre a entrada!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “Gosto de dançar”.",
+          "options": ["J'aime de danser.", "J'aime danser."],
+          "answer": 1,
+          "right": "Escapou! Depois de aimer, a ação vem direto.",
+          "hint": "Precisa mesmo daquele “de”?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “Adoro café”.",
+          "options": ["J'adore le café.", "J'adore café."],
+          "answer": 0,
+          "right": "Muito bem! O café nunca vem sozinho.",
+          "hint": "Falta uma palavrinha antes do café?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “Não gosto de correr”.",
+          "options": ["Je n'aime courir pas.", "Je n'aime pas courir."],
+          "answer": 1,
+          "right": "Certinho! Ne e pas abraçam só o aime.",
+          "hint": "Quem fica no meio do abraço de ne e pas?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Agora conte os seus gostos!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que você adora cantar.",
+          "models": ["J'adore chanter.", "J'adore chanter !", "Moi, j'adore chanter !"],
+          "mustHave": ["j'adore chanter"],
+          "help": "J'adore…",
+          "words": [
+            {
+              "word": "chanter",
+              "pt": "cantar"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga que você não gosta de correr.",
+          "models": ["Je n'aime pas courir.", "Moi, je n'aime pas courir."],
+          "mustHave": ["je n'aime pas courir"],
+          "help": "Je n'aime…",
+          "words": [
+            {
+              "word": "courir",
+              "pt": "correr"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Diga que você gosta de música.",
+          "models": [
+            "J'aime la musique.",
+            "J'aime beaucoup la musique.",
+            "Moi, j'aime la musique."
+          ],
+          "mustHave": ["j'aime", "la musique"],
+          "help": "J'aime…",
+          "words": [
+            {
+              "word": "la musique",
+              "pt": "a música"
+            }
+          ]
+        }
+      ],
+      "done": "A Camille já sabe o que dar de presente no seu aniversário!"
+    }
+  ]
+}

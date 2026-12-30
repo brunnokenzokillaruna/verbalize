@@ -1,0 +1,245 @@
+{
+  "lessonId": "fr-a1-v6-041",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Lundi ou le lundi: qual é a diferença?",
+  "goal": "Separar um dia só de um hábito de toda semana.",
+  "startLabel": "Virar a página da agenda",
+  "newItems": [
+    {
+      "word": "lundi",
+      "pt": "nesta segunda",
+      "kind": "expression"
+    },
+    {
+      "word": "le lundi",
+      "pt": "às segundas, toda segunda",
+      "kind": "expression"
+    },
+    {
+      "word": "le matin",
+      "pt": "de manhã",
+      "kind": "expression"
+    },
+    {
+      "word": "l'après-midi",
+      "pt": "a tarde",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Uma vez ou toda semana?",
+      "subtitle": "Duas agendas, quase as mesmas palavras. Toque para ouvir!",
+      "sentences": [
+        {
+          "before": "Je vais au cinéma",
+          "mark": "lundi",
+          "after": ".",
+          "pt": "Vou ao cinema na segunda.",
+          "tone": "grey",
+          "base": "uma vez só"
+        },
+        {
+          "before": "J'ai mon cours",
+          "mark": "le lundi",
+          "after": ".",
+          "pt": "Tenho aula às segundas.",
+          "tone": "blue",
+          "base": "toda semana"
+        },
+        {
+          "before": "Samedi",
+          "mark": "matin",
+          "after": ", je vais courir.",
+          "pt": "Sábado de manhã, vou correr.",
+          "tone": "grey",
+          "base": "uma vez só"
+        },
+        {
+          "before": "Lucas travaille",
+          "mark": "le matin",
+          "after": ".",
+          "pt": "O Lucas trabalha de manhã.",
+          "tone": "blue",
+          "base": "todo dia"
+        }
+      ],
+      "clue": "Uma palavrinha minúscula muda tudo. Qual?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "___, je fais du sport. Toutes les semaines !",
+          "pt": "Às terças, faço esporte. Toda semana!",
+          "options": ["Mardi", "Le mardi"],
+          "answer": "Le mardi",
+          "hint": "É toda semana. Qual frase das pistas também era?",
+          "base": "toda semana",
+          "right": "Boa! Hábito leva le: le mardi."
+        },
+        {
+          "id": "d2",
+          "sentence": "Je vais chez le médecin ___.",
+          "pt": "Vou ao médico nesta quinta.",
+          "options": ["jeudi", "le jeudi"],
+          "answer": "jeudi",
+          "hint": "É uma consulta só, como o cinema da segunda.",
+          "base": "uma vez só",
+          "right": "Na mosca! Uma vez só: jeudi, sozinho."
+        },
+        {
+          "id": "d3",
+          "sentence": "___ soir, je lis au lit.",
+          "pt": "À noite, leio na cama.",
+          "options": ["Le", "Au"],
+          "answer": "Le",
+          "hint": "Olhe a frase do trabalho do Lucas: o que vem antes de matin?",
+          "base": "todo dia",
+          "right": "Que faro! Le soir: à noite, de costume."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "O le faz virar hábito",
+      "subtitle": "Sem le, é um dia só. Com le, é sempre.",
+      "rows": [
+        {
+          "from": "uma vez só",
+          "to": "lundi",
+          "example": "je travaille lundi",
+          "pt": "trabalho nesta segunda",
+          "tone": "grey"
+        },
+        {
+          "from": "toda semana",
+          "to": "le lundi",
+          "example": "je travaille le lundi",
+          "pt": "trabalho às segundas",
+          "tone": "blue"
+        },
+        {
+          "from": "todo dia",
+          "to": "le matin",
+          "example": "je travaille le matin",
+          "pt": "trabalho de manhã",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Vale para as horas do dia: le matin, l'après-midi, le soir.",
+      "tip": "Nada de “na” ou “de”: o francês não traduz essas palavrinhas."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O “na” e o “de” do português querem entrar. Hoje não!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “Tenho aula às segundas”.",
+          "options": ["J'ai cours le lundi.", "J'ai cours les lundis à la semaine."],
+          "answer": 0,
+          "right": "Escapou! Um le só já diz “toda segunda”.",
+          "hint": "Qual das duas é a mais simples?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “Eu trabalho de manhã”.",
+          "options": ["Je travaille de matin.", "Je travaille le matin."],
+          "answer": 1,
+          "right": "Muito bem! De manhã é le matin, sem de.",
+          "hint": "O que o Lucas pôs antes de matin?"
+        },
+        {
+          "id": "a3",
+          "question": "A Camille diz: “Je suis libre samedi.” Quando ela está livre?",
+          "options": ["Neste sábado", "Todo sábado"],
+          "answer": 0,
+          "right": "Certinho! Sem le, é só neste. Corra e convide!",
+          "hint": "Tem le antes de samedi?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Conte a sua semana em francês!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que você estuda à noite, todo dia.",
+          "models": ["J'étudie le soir.", "Le soir, j'étudie."],
+          "mustHave": ["j'étudie", "le soir"],
+          "help": "J'étudie…",
+          "words": [
+            {
+              "word": "j'étudie",
+              "pt": "eu estudo"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga que você faz esporte aos sábados.",
+          "models": ["Je fais du sport le samedi.", "Le samedi, je fais du sport."],
+          "mustHave": ["je fais du sport", "le samedi"],
+          "help": "Je fais…",
+          "words": [
+            {
+              "word": "faire du sport",
+              "pt": "fazer esporte"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Diga que nesta sexta você vai ao cinema.",
+          "models": ["Vendredi, je vais au cinéma.", "Je vais au cinéma vendredi."],
+          "mustHave": ["vendredi", "je vais au cinéma"],
+          "help": "Vendredi, je…",
+          "words": [
+            {
+              "word": "vendredi",
+              "pt": "sexta-feira"
+            },
+            {
+              "word": "le cinéma",
+              "pt": "o cinema"
+            }
+          ]
+        }
+      ],
+      "done": "Agenda em ordem! O seu francês já tem hora marcada."
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "lessonId": "fr-a1-v5-094",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Qual programa combina com você?",
+  "goal": "Falar de oito programas para o fim de semana.",
+  "startLabel": "Ver a programação",
+  "newItems": [
+    {
+      "word": "le concert",
+      "pt": "o show",
+      "kind": "word",
+      "image": "/images/lessons/prog-concert.webp"
+    },
+    {
+      "word": "l'exposition",
+      "pt": "a exposição",
+      "kind": "word",
+      "image": "/images/lessons/prog-exposition.webp"
+    },
+    {
+      "word": "le cinéma",
+      "pt": "o cinema",
+      "kind": "word",
+      "image": "/images/lessons/prog-cinema.webp"
+    },
+    {
+      "word": "le théâtre",
+      "pt": "o teatro",
+      "kind": "word",
+      "image": "/images/lessons/prog-theatre.webp"
+    },
+    {
+      "word": "le pique-nique",
+      "pt": "o piquenique",
+      "kind": "word",
+      "image": "/images/lessons/prog-piquenique.webp"
+    },
+    {
+      "word": "le restaurant",
+      "pt": "o restaurante",
+      "kind": "word",
+      "image": "/images/lessons/prog-restaurant.webp"
+    },
+    {
+      "word": "le match",
+      "pt": "o jogo",
+      "kind": "word",
+      "image": "/images/lessons/prog-match.webp"
+    },
+    {
+      "word": "la fête",
+      "pt": "a festa",
+      "kind": "word",
+      "image": "/images/lessons/prog-fete.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/programas-parede.webp",
+    "alt": "Oito programas: show, exposição, cinema, teatro, piquenique, restaurante, jogo de futebol e festa.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "le concert",
+        "pt": "o show",
+        "sentence": "Le concert commence à neuf heures.",
+        "sentencePt": "O show começa às nove.",
+        "note": "É qualquer show de música, do rock ao clássico. O t é mudo.",
+        "image": "/images/lessons/prog-concert.webp",
+        "x": 12.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "l'exposition",
+        "pt": "a exposição",
+        "sentence": "L'exposition est au musée.",
+        "sentencePt": "A exposição está no museu.",
+        "note": "Os amigos dizem l'expo. É feminina: une exposition.",
+        "image": "/images/lessons/prog-exposition.webp",
+        "x": 37.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le cinéma",
+        "pt": "o cinema",
+        "sentence": "On va au cinéma mardi.",
+        "sentencePt": "A gente vai ao cinema na terça.",
+        "note": "Os franceses encurtam: le ciné!",
+        "image": "/images/lessons/prog-cinema.webp",
+        "x": 62.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le théâtre",
+        "pt": "o teatro",
+        "sentence": "Le théâtre est en face de la mairie.",
+        "sentencePt": "O teatro fica em frente à prefeitura.",
+        "note": "O h não se ouve: “teatr”.",
+        "image": "/images/lessons/prog-theatre.webp",
+        "x": 87.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le pique-nique",
+        "pt": "o piquenique",
+        "sentence": "On fait un pique-nique au parc ?",
+        "sentencePt": "Vamos fazer um piquenique no parque?",
+        "note": "Soa quase igual ao português. Leve queijo!",
+        "image": "/images/lessons/prog-piquenique.webp",
+        "x": 12.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le restaurant",
+        "pt": "o restaurante",
+        "sentence": "Le restaurant est à côté du cinéma.",
+        "sentencePt": "O restaurante fica ao lado do cinema.",
+        "note": "O t do fim é mudo. Os amigos dizem le resto!",
+        "image": "/images/lessons/prog-restaurant.webp",
+        "x": 37.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le match",
+        "pt": "o jogo",
+        "sentence": "Je vais voir le match avec mon frère.",
+        "sentencePt": "Vou ver o jogo com o meu irmão.",
+        "note": "Serve para futebol, tênis e muito mais.",
+        "image": "/images/lessons/prog-match.webp",
+        "x": 62.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "la fête",
+        "pt": "a festa",
+        "sentence": "La fête est chez Inès.",
+        "sentencePt": "A festa é na casa da Inès.",
+        "note": "O chapeuzinho do ê guarda o lugar de um s: festa!",
+        "image": "/images/lessons/prog-fete.webp",
+        "x": 87.5,
+        "y": 99.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "em cima, da esquerda para a direita: banda no palco, exposição de quadros, sala de cinema, atores no teatro",
+      "embaixo: piquenique no parque, jantar à luz de velas, jogo num estádio, festa com balões"
+    ],
+    "notInScene": ["la clé", "le bus", "la pomme"]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Oito convites para o sábado"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a cena e o programa",
+      "words": [
+        "le concert",
+        "l'exposition",
+        "le théâtre",
+        "le pique-nique",
+        "le restaurant",
+        "la fête"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque no programa",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "On prend du pain, du fromage, et on va au parc !",
+          "pt": "A gente pega pão, queijo, e vai ao parque!",
+          "question": "Aonde eles vão?",
+          "answer": "le pique-nique"
+        },
+        {
+          "id": "e2",
+          "audio": "Une table pour deux, s'il vous plaît.",
+          "pt": "Uma mesa para dois, por favor.",
+          "question": "Onde a Camille está?",
+          "answer": "le restaurant"
+        },
+        {
+          "id": "e3",
+          "audio": "Comme ils chantent bien !",
+          "pt": "Como eles cantam bem!",
+          "question": "O que ela está vendo?",
+          "answer": "le concert"
+        },
+        {
+          "id": "e4",
+          "audio": "J'adore ce tableau bleu !",
+          "pt": "Adoro este quadro azul!",
+          "question": "Onde ela está?",
+          "answer": "l'exposition"
+        },
+        {
+          "id": "e5",
+          "audio": "Bon anniversaire, Inès ! Voilà ton cadeau !",
+          "pt": "Feliz aniversário, Inès! Aqui está o seu presente!",
+          "question": "Onde ela está?",
+          "answer": "la fête"
+        },
+        {
+          "id": "e6",
+          "audio": "Allez ! Allez ! Cours !",
+          "pt": "Vai! Vai! Corre!",
+          "question": "O que ela está vendo?",
+          "answer": "le match"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Monte o seu sábado",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "On va ___ cinéma ce soir ?",
+          "pt": "Vamos ao cinema hoje à noite?",
+          "options": ["au", "à la", "le"],
+          "answer": "au",
+          "hint": "À + le se misturam. Lembra de au café?"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Il y a une belle ___ au musée.",
+          "pt": "Tem uma bela exposição no museu.",
+          "options": ["exposition", "match", "concert"],
+          "answer": "exposition",
+          "hint": "É feminina e fica num museu."
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": ["Samedi,", "on va", "faire", "un pique-nique."],
+          "pt": "No sábado, vamos fazer um piquenique.",
+          "answer": "Samedi, on va faire un pique-nique.",
+          "hint": "O dia, on va e o verbo inteiro."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "E você? Diga aonde vai no sábado.",
+          "model": ["Samedi, je vais au cinéma.", "Je vais au restaurant samedi."],
+          "mustHave": ["je vais", "um programa, como au cinéma ou à la fête"],
+          "help": "Samedi, je vais…"
+        }
+      ],
+      "done": "Programação pronta! O sofá vai sentir a sua falta."
+    }
+  ]
+}

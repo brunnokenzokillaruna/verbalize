@@ -1,0 +1,255 @@
+{
+  "lessonId": "fr-a1-v5-088",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Jogar bola, tocar violão: é o mesmo verbo?",
+  "goal": "Usar jouer e faire com esportes e instrumentos.",
+  "startLabel": "Entrar em campo",
+  "newItems": [
+    {
+      "word": "jouer au foot",
+      "pt": "jogar futebol",
+      "kind": "expression"
+    },
+    {
+      "word": "jouer de la guitare",
+      "pt": "tocar violão",
+      "kind": "expression"
+    },
+    {
+      "word": "faire du vélo",
+      "pt": "andar de bicicleta",
+      "kind": "expression"
+    },
+    {
+      "word": "faire de la natation",
+      "pt": "fazer natação",
+      "kind": "expression"
+    },
+    {
+      "word": "le piano",
+      "pt": "o piano",
+      "kind": "word"
+    },
+    {
+      "word": "le tennis",
+      "pt": "o tênis",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Um domingo bem cheio",
+      "subtitle": "Jogo, música e bicicleta. Toque para ouvir!",
+      "sentences": [
+        {
+          "before": "Lucas joue",
+          "mark": "au foot",
+          "after": ".",
+          "pt": "O Lucas joga futebol.",
+          "tone": "pink",
+          "base": "um jogo"
+        },
+        {
+          "before": "Mon frère joue",
+          "mark": "de la guitare",
+          "after": ".",
+          "pt": "O meu irmão toca violão.",
+          "tone": "yellow",
+          "base": "um instrumento"
+        },
+        {
+          "before": "Camille fait",
+          "mark": "du vélo",
+          "after": ".",
+          "pt": "A Camille anda de bicicleta.",
+          "tone": "blue",
+          "base": "uma atividade"
+        },
+        {
+          "before": "Elle fait",
+          "mark": "de la danse",
+          "after": ".",
+          "pt": "Ela faz dança.",
+          "tone": "blue",
+          "base": "uma atividade"
+        }
+      ],
+      "clue": "Jouer aparece com bola e com música. O que muda logo depois dele?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Tu joues ___ tennis ?",
+          "pt": "Você joga tênis?",
+          "options": ["au", "du"],
+          "answer": "au",
+          "hint": "Tennis é jogo, como o foot do Lucas.",
+          "base": "um jogo",
+          "right": "Boa! Jogo pede à, e à + le vira au."
+        },
+        {
+          "id": "d2",
+          "sentence": "Camille joue ___ piano.",
+          "pt": "A Camille toca piano.",
+          "options": ["au", "du"],
+          "answer": "du",
+          "hint": "Piano é música. Pense no violão do irmão!",
+          "base": "um instrumento",
+          "right": "Na mosca! Música pede de, e de + le vira du."
+        },
+        {
+          "id": "d3",
+          "sentence": "Je fais ___ natation.",
+          "pt": "Eu faço natação.",
+          "options": ["à la", "de la"],
+          "answer": "de la",
+          "hint": "Como a Camille diz que faz dança?",
+          "base": "uma atividade",
+          "right": "Que faro! Faire anda sempre com de."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Jogo, música ou atividade?",
+      "subtitle": "O que vem depois decide entre à e de.",
+      "rows": [
+        {
+          "from": "um jogo",
+          "to": "jouer à",
+          "example": "jouer au foot",
+          "pt": "jogar futebol",
+          "tone": "pink"
+        },
+        {
+          "from": "um instrumento",
+          "to": "jouer de",
+          "example": "jouer de la guitare",
+          "pt": "tocar violão",
+          "tone": "yellow"
+        },
+        {
+          "from": "uma atividade",
+          "to": "faire de",
+          "example": "faire du vélo",
+          "pt": "andar de bicicleta",
+          "tone": "blue"
+        }
+      ],
+      "note": "Você já conhece a mistura: à + le = au, de + le = du.",
+      "tip": "Na bicicleta não se joga nem se toca: só dá faire du vélo!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Uma palavrinha errada e você chuta o piano. Cuidado!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “Ele toca piano”.",
+          "options": ["Il joue au piano.", "Il joue du piano."],
+          "answer": 1,
+          "right": "Escapou! Au piano seria jogar bola com ele.",
+          "hint": "É um jogo ou um instrumento?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “Eu ando de bicicleta”.",
+          "options": ["Je fais du vélo.", "Je joue au vélo."],
+          "answer": 0,
+          "right": "Muito bem! Bicicleta é com faire.",
+          "hint": "Bicicleta é jogo de bola ou atividade?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “Jogamos futebol”.",
+          "options": ["On joue le foot.", "On joue au foot."],
+          "answer": 1,
+          "right": "Certinho! Jouer precisa do au antes do jogo.",
+          "hint": "Olhe a primeira frase do Lucas. O que vem antes de foot?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "E o seu domingo, como é?",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que você joga tênis.",
+          "models": ["Je joue au tennis.", "Moi, je joue au tennis."],
+          "mustHave": ["je joue au tennis"],
+          "help": "Je joue…",
+          "words": [
+            {
+              "word": "le tennis",
+              "pt": "o tênis"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga que você toca violão.",
+          "models": ["Je joue de la guitare.", "Moi, je joue de la guitare."],
+          "mustHave": ["je joue de la guitare"],
+          "help": "Je joue…",
+          "words": [
+            {
+              "word": "la guitare",
+              "pt": "o violão"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Pergunte à Camille se ela faz natação.",
+          "models": [
+            "Tu fais de la natation ?",
+            "Est-ce que tu fais de la natation ?",
+            "Tu fais de la natation, Camille ?"
+          ],
+          "mustHave": ["tu fais de la natation"],
+          "help": "Tu fais…",
+          "words": [
+            {
+              "word": "la natation",
+              "pt": "a natação"
+            }
+          ]
+        }
+      ],
+      "done": "Bola, música e bicicleta: que domingo animado!"
+    }
+  ]
+}
