@@ -2,7 +2,7 @@
 
 Arquivo gerado por `npx tsx scripts/grammar/map.ts` a partir de `lib/grammarGuide/map.ts`. Não edite à mão.
 
-**276 assuntos: 131 guias e 145 pares que confundem.** 6 prontos, 270 faltando. Próximo: O verbo avoir (`avoir`).
+**279 assuntos: 134 guias e 145 pares que confundem.** 11 prontos, 268 faltando. Próximo: Au, aux, du, des (`contracoes`).
 
 Um assunto abre quando o aluno chega à lição indicada. Os 96 marcados com ➕ vão além das lições: preparam para viver fora e abrem quando o aluno já tem vocabulário para eles.
 
@@ -37,6 +37,7 @@ Um assunto abre quando o aluno chega à lição indicada. Os 96 marcados com ➕
 
 | Situação | Tipo | Assunto | O que ensina | Abre na lição | Tema |
 |---|---|---|---|---|---|
+| ✅ Pronto | Guia | Brésilien, brésilienne | As nacionalidades no masculino, no feminino e no plural, e quando usar maiúscula | 7 | Tema 2: Documentos e identidade (A1) |
 | ⬜ Falta | Guia | Mon, ton, son, notre, votre, leur | Os possessivos e o mon antes de vogal feminina | 47 | Tema 8: Família (A1) |
 | ⬜ Falta | Par | Son, sa ou leur? | Dele, dela, deles e delas em francês | 47 | Tema 8: Família (A1) |
 | ⬜ Falta | Guia | A concordância do adjetivo | Masculino, feminino, singular e plural, e o que se ouve | 81 | Tema 14: Roupas e compras (A1) |
@@ -130,7 +131,7 @@ Um assunto abre quando o aluno chega à lição indicada. Os 96 marcados com ➕
 | Situação | Tipo | Assunto | O que ensina | Abre na lição | Tema |
 |---|---|---|---|---|---|
 | ✅ Pronto | Guia | O verbo être | Ser e estar num verbo só: as seis formas, os usos e quando o francês usa outro verbo | 4 | Tema 1: Chegada ao aeroporto (A1) |
-| ⬜ Falta | Guia | O verbo avoir | Ter, a idade e as expressões em que o português usa estar | 8 | Tema 2: Documentos e identidade (A1) |
+| ✅ Pronto | Guia | O verbo avoir | Ter, a idade e as expressões em que o português usa estar | 8 | Tema 2: Documentos e identidade (A1) |
 | ⬜ Falta | Guia | O presente dos verbos em -er | As terminações, o som e o presente para o que está acontecendo | 45 | Tema 8: Família (A1) |
 | ⬜ Falta | Guia | Se lever, s'appeler | Verbos com me, te, se | 51 | Tema 9: Rotina diária (A1) |
 | ⬜ Falta | Guia | Verbos em -er que mudam | Acheter, préférer, appeler, manger, commencer, payer | 94 | Tema 16: Passeio no mercado de pulgas (A1) |
@@ -227,7 +228,7 @@ Um assunto abre quando o aluno chega à lição indicada. Os 96 marcados com ➕
 
 | Situação | Tipo | Assunto | O que ensina | Abre na lição | Tema |
 |---|---|---|---|---|---|
-| ⬜ Falta | Guia | Ne… pas | A negação básica e o n' antes de vogal | 10 | Tema 2: Documentos e identidade (A1) |
+| ✅ Pronto | Guia | Ne… pas | A negação básica e o n' antes de vogal | 10 | Tema 2: Documentos e identidade (A1) |
 | ⬜ Falta | Par | Oui, si, moi aussi, moi non plus | Concordar e discordar conforme a pergunta | 71 | Tema 12: Visitar um amigo (A1) |
 | ⬜ Falta | Guia | Combien, combien de ➕ | Perguntar preço e quantidade | 75 | Tema 13: Feira e supermercado (A1) |
 | ⬜ Falta | Guia | Quel, quelle, quels, quelles | Qual e que antes do nome | 100 | Tema 17: Calendário e datas (A1) |
@@ -279,6 +280,7 @@ Um assunto abre quando o aluno chega à lição indicada. Os 96 marcados com ➕
 | Situação | Tipo | Assunto | O que ensina | Abre na lição | Tema |
 |---|---|---|---|---|---|
 | ✅ Pronto | Guia | Bonjour, salut, bonne soirée | A hora certa de cada saudação e de cada despedida | 1 | Tema 1: Chegada ao aeroporto (A1) |
+| ✅ Pronto | Guia | Os números de 0 a 20 | Os nomes, as somas de 17 a 19 e o som do fim, que muda conforme a palavra seguinte | 9 | Tema 2: Documentos e identidade (A1) |
 | ⬜ Falta | Par | Nombre, numéro ou chiffre? ➕ | Quantidade × número de telefone ou de quarto × algarismo | 27 | Tema 5: Conhecendo os vizinhos (A1) |
 | ⬜ Falta | Par | Ici, là ou là-bas? ➕ | Aqui, aí e lá, e por que je suis là quer dizer estou aqui | 39 | Tema 7: A casa por dentro (A1) |
 | ⬜ Falta | Par | Ami, copain ou petit ami? ➕ | Amigo, amigo de turma e namorado, e o que mon copain dá a entender | 44 | Tema 8: Família (A1) |
@@ -314,6 +316,7 @@ Um assunto abre quando o aluno chega à lição indicada. Os 96 marcados com ➕
 | Situação | Tipo | Assunto | O que ensina | Abre na lição | Tema |
 |---|---|---|---|---|---|
 | ✅ Pronto | Guia | Ou, u, ai, au, eau | Vogais que se juntam num som só, o u francês e as que se separam | 5 | Tema 1: Chegada ao aeroporto (A1) |
+| ✅ Pronto | Guia | Soletrar o seu nome | As letras em grupos de som, os acentos e como ditar um e-mail | 11 | Tema 2: Documentos e identidade (A1) |
 | ⬜ Falta | Par | A ou à? Ou ou où? Et ou est? ➕ | Palavras pequenas que se confundem na escrita, e um teste para cada uma | 17 | Tema 3: Do aeroporto ao centro (A1) |
 | ⬜ Falta | Guia | Un, on, an, in ➕ | Os sons nasais que mudam a palavra: vent, vin, vont | 20 | Tema 4: Check-in no hotel (A1) |
 | ⬜ Falta | Guia | J'ai, l'hôtel, d'eau ➕ | Quem perde a vogal, quem não perde, e s'il | 23 | Tema 4: Check-in no hotel (A1) |

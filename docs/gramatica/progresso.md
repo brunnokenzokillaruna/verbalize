@@ -2,11 +2,11 @@
 
 Arquivo gerado por `npx tsx scripts/grammar/map.ts`. Não edite à mão. O que cada assunto ensina está no [mapa](mapa.md).
 
-**6 de 276 assuntos prontos.** Próximo: Tema 2: Documentos e identidade.
+**11 de 279 assuntos prontos.** Próximo: Tema 3: Do aeroporto ao centro.
 
 | Nível | Prontos |
 |---|---|
-| A1 | 6 de 109 |
+| A1 | 11 de 112 |
 | A2 | 0 de 88 |
 | B1 | 0 de 44 |
 | B2 | 0 de 26 |
@@ -30,6 +30,11 @@ Arquivo gerado por `npx tsx scripts/grammar/map.ts`. Não edite à mão. O que c
 | 2 | Je, tu, il, elle… | 30/12/2026 | 30/12/2026 | 26 | 8 frases |
 | 4 | O verbo être | 30/12/2026 | 30/12/2026 | 31 | 8 frases |
 | 5 | Ou, u, ai, au, eau | 30/12/2026 | 30/12/2026 | 33 | 8 frases |
+| 7 | Brésilien, brésilienne | 30/12/2026 | 30/12/2026 | 25 | 7 frases |
+| 8 | O verbo avoir | 30/12/2026 | 30/12/2026 | 29 | 8 frases |
+| 9 | Os números de 0 a 20 | 30/12/2026 | 30/12/2026 | 31 | 7 frases |
+| 10 | Ne… pas | 30/12/2026 | 30/12/2026 | 24 | 7 frases |
+| 11 | Soletrar o seu nome | 30/12/2026 | 30/12/2026 | 34 | 6 frases |
 | 17 | À ou de? | 30/12/2026 | 30/12/2026 | 37 | 9 frases |
 | 34 | Masculino ou feminino | 30/12/2026 | 30/12/2026 | 63 | 10 frases |
 
@@ -44,10 +49,13 @@ O número é a lição que abre o assunto. ➕ vai além das lições.
 - [x] 4. O verbo être
 - [x] 5. Ou, u, ai, au, eau
 
-### Tema 2: Documentos e identidade (0 de 2)
+### Tema 2: Documentos e identidade (5 de 5)
 
-- [ ] 8. O verbo avoir
-- [ ] 10. Ne… pas
+- [x] 7. Brésilien, brésilienne
+- [x] 8. O verbo avoir
+- [x] 9. Os números de 0 a 20
+- [x] 10. Ne… pas
+- [x] 11. Soletrar o seu nome
 
 ### Tema 3: Do aeroporto ao centro (1 de 3)
 

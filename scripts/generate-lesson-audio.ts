@@ -34,6 +34,9 @@ const SAY_AS: Record<string, string> = {
   "Il n'y a pas d'œufs.": "Il n'y a pas d'eux.",
   // Names of the letters.
   G: 'gé',
+  H: 'ache',
+  W: 'double vé',
+  Y: 'i grec',
   J: 'ji',
   U: 'u',
   I: 'i',

@@ -1,0 +1,416 @@
+{
+  "id": "numeros-0-20",
+  "summary": "De 0 a 16, cada número tem o seu nome. De 17 a 19, é só somar: {dix-sept} é 10 + 7. A surpresa está no som do fim, que muda conforme a palavra seguinte.",
+  "sections": [
+    {
+      "id": "ideia",
+      "label": "A ideia",
+      "title": "Três somas, e o resto é nome",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "",
+            "Francês"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "0 a 4",
+                "{zéro}, {un}, {deux}, {trois}, {quatre}"
+              ],
+              "say": "zéro, un, deux, trois, quatre"
+            },
+            {
+              "cells": [
+                "5 a 8",
+                "{cinq}, {six}, {sept}, {huit}"
+              ],
+              "say": "cinq, six, sept, huit"
+            },
+            {
+              "cells": [
+                "9 a 12",
+                "{neuf}, {dix}, {onze}, {douze}"
+              ],
+              "say": "neuf, dix, onze, douze"
+            },
+            {
+              "cells": [
+                "13 a 16",
+                "{treize}, {quatorze}, {quinze}, {seize}"
+              ],
+              "say": "treize, quatorze, quinze, seize"
+            },
+            {
+              "cells": [
+                "17 a 20",
+                "{dix-sept}, {dix-huit}, {dix-neuf}, {vingt}"
+              ],
+              "say": "dix-sept, dix-huit, dix-neuf, vingt"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "De 11 a 16, todos terminam em {-ze} e soam com “z” no fim. De 17 a 19, a soma leva um tracinho."
+        }
+      ]
+    },
+    {
+      "id": "som",
+      "label": "O som muda",
+      "title": "Seis e dez têm três sons",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "O {x} de {six} e {dix} muda conforme o que vem depois:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Depois vem",
+            "Six",
+            "Dix"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "nada",
+                "“sis”",
+                "“dis”"
+              ],
+              "say": "six, dix"
+            },
+            {
+              "cells": [
+                "vogal: {ans}",
+                "“siz”",
+                "“diz”"
+              ],
+              "say": "six ans, dix ans"
+            },
+            {
+              "cells": [
+                "consoante: {sacs}",
+                "“si”",
+                "“di”"
+              ],
+              "say": "six sacs, dix sacs"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "{Deux} e {trois} têm só dois sons: o fim é mudo sozinho e antes de consoante, e soa “z” antes de vogal."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "deux sacs",
+              "pt": "duas mochilas"
+            },
+            {
+              "fr": "deux ans",
+              "pt": "dois anos"
+            },
+            {
+              "fr": "trois ans",
+              "pt": "três anos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fim",
+      "label": "Fim que se ouve",
+      "title": "Cinq, sept, huit, neuf",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Número",
+            "Sozinho",
+            "Antes de consoante"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{cinq}",
+                "o {q} soa “k”",
+                "pode sumir"
+              ],
+              "say": "cinq, cinq sacs"
+            },
+            {
+              "cells": [
+                "{sept}",
+                "o {t} soa",
+                "soa sempre"
+              ],
+              "say": "sept, sept sacs"
+            },
+            {
+              "cells": [
+                "{huit}",
+                "o {t} soa",
+                "costuma sumir"
+              ],
+              "say": "huit, huit sacs"
+            },
+            {
+              "cells": [
+                "{neuf}",
+                "o {f} soa",
+                "soa sempre"
+              ],
+              "say": "neuf, neuf sacs"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Antes de vogal, todos se ouvem: {cinq ans}, {sept ans}, {huit ans}."
+        }
+      ]
+    },
+    {
+      "id": "un-une",
+      "label": "Un ou une",
+      "title": "O único que muda de gênero",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "De 0 a 20, só o 1 tem masculino e feminino, como em português: {un passeport}, {une porte}. O 2 não muda: “dois” e “duas” são {deux}."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "un sac",
+              "pt": "uma mochila",
+              "note": "{Sac} é masculino em francês."
+            },
+            {
+              "fr": "une idée",
+              "pt": "uma ideia"
+            },
+            {
+              "fr": "deux idées",
+              "pt": "duas ideias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "excecoes",
+      "label": "Exceções",
+      "title": "Quatro surpresas",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**1. Neuf às vezes soa com “v”.** Só antes de poucas palavras, como {ans} (anos) e {heures} (horas). Nas outras, o {f} continua “f”."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "neuf ans",
+              "pt": "nove anos"
+            },
+            {
+              "fr": "neuf heures",
+              "pt": "nove horas"
+            },
+            {
+              "fr": "neuf idées",
+              "pt": "nove ideias",
+              "note": "Aqui o {f} soa “f”."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**2. Onze e huit não deixam encolher.** Diga {le onze} e {le huit}, com o {le} inteiro. Também não se liga: em {les onze}, o {s} é mudo."
+        },
+        {
+          "type": "text",
+          "text": "**3. Nas datas, o fim costuma soar.** Em {le cinq mai} (5 de maio), o {q} se ouve."
+        },
+        {
+          "type": "text",
+          "text": "**4. Vingt muda de lugar para lugar.** O {t} é mudo quando o número está sozinho e soa antes de vogal: {vingt ans}. Em algumas regiões, você vai ouvir o {t} sempre."
+        }
+      ]
+    },
+    {
+      "id": "erros",
+      "label": "Erros comuns",
+      "title": "As armadilhas do brasileiro",
+      "blocks": [
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "pt": "duas mochilas",
+              "wrong": "deuxes sacs",
+              "right": "deux sacs",
+              "why": "{Deux} não muda nunca, nem no plural."
+            },
+            {
+              "pt": "dezessete",
+              "wrong": "dix et sept",
+              "right": "dix-sept",
+              "why": "É só juntar com o tracinho, sem “e”."
+            },
+            {
+              "pt": "Ela tem um ano.",
+              "wrong": "Elle a une an.",
+              "right": "Elle a un an.",
+              "why": "{An} é masculino, como “ano”."
+            },
+            {
+              "pt": "o onze",
+              "wrong": "l'onze",
+              "right": "le onze",
+              "why": "{Onze} é exceção: o {le} fica inteiro."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "sentence": "Quinze, ___, dix-sept.",
+      "pt": "Quinze, dezesseis, dezessete.",
+      "options": [
+        "seize",
+        "treize",
+        "six"
+      ],
+      "answer": "seize",
+      "hint": "É o último que termina com som de “z”.",
+      "right": "Isso! Depois dele, começam as somas."
+    },
+    {
+      "id": "p2",
+      "sentence": "Dix-sept, dix-huit, ___.",
+      "pt": "Dezessete, dezoito, dezenove.",
+      "options": [
+        "dix-neuf",
+        "vingt",
+        "neuf"
+      ],
+      "answer": "dix-neuf",
+      "hint": "É 10 + 9.",
+      "right": "Boa! {Dix} e {neuf} com um tracinho."
+    },
+    {
+      "id": "p3",
+      "sentence": "Onze, douze, ___.",
+      "pt": "Onze, doze, treze.",
+      "options": [
+        "trois",
+        "treize",
+        "quatorze"
+      ],
+      "answer": "treize",
+      "hint": "Vem de {trois}.",
+      "right": "Perfeito! {Trois}, {treize}."
+    },
+    {
+      "id": "p4",
+      "sentence": "J'ai ___ sacs.",
+      "pt": "Eu tenho duas mochilas.",
+      "options": [
+        "deux",
+        "douze",
+        "deuxes"
+      ],
+      "answer": "deux",
+      "hint": "“Dois” e “duas” são a mesma palavra.",
+      "right": "Isso! {Deux} nunca muda."
+    },
+    {
+      "id": "p5",
+      "sentence": "Il y a ___ porte.",
+      "pt": "Há uma porta.",
+      "options": [
+        "un",
+        "une"
+      ],
+      "answer": "une",
+      "hint": "{Porte} é feminina, como em português.",
+      "right": "Na mosca! Só o 1 muda: {un}, {une}."
+    },
+    {
+      "id": "p6",
+      "sentence": "Lucas a ___ ans.",
+      "pt": "O Lucas tem seis anos.",
+      "options": [
+        "dix",
+        "six",
+        "seize"
+      ],
+      "answer": "six",
+      "hint": "Cuidado: três opções parecidas. Quanto é “seis”?",
+      "right": "Boa! E antes de {ans}, o {x} soa “z”."
+    },
+    {
+      "id": "p7",
+      "sentence": "C'est ___ onze.",
+      "pt": "É o onze.",
+      "options": [
+        "l'",
+        "le"
+      ],
+      "answer": "le",
+      "hint": "{Onze} começa com vogal, mas é uma exceção.",
+      "right": "Que atenção! {Le onze}, sem encolher."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Office québécois de la langue française, six e dix",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23137/la-prononciation/prononciation-des-nombres/prononciation-de-six-et-dix",
+      "checks": "Os três sons do x"
+    },
+    {
+      "name": "Office québécois de la langue française, cinq",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23135/la-prononciation/prononciation-des-nombres/prononciation-de-cinq",
+      "checks": "O q antes de consoante e nas datas"
+    },
+    {
+      "name": "Office québécois de la langue française, sept e neuf",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23136/la-prononciation/prononciation-des-nombres/prononciation-de-sept-et-neuf",
+      "checks": "Neuf ans e neuf heures com v"
+    },
+    {
+      "name": "Office québécois de la langue française, huit",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23149/la-prononciation/prononciation-des-nombres/prononciation-de-huit",
+      "checks": "O t final e a falta de elisão"
+    },
+    {
+      "name": "Office québécois de la langue française, onze",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23140/la-prononciation/prononciation-des-nombres/prononciation-de-onze-et-de-onzieme",
+      "checks": "Le onze, les onze"
+    },
+    {
+      "name": "Office québécois de la langue française, vingt",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23141/la-prononciation/prononciation-des-nombres/prononciation-de-vingt",
+      "checks": "O t de vingt"
+    },
+    {
+      "name": "Lawless French, Numbers",
+      "url": "https://www.lawlessfrench.com/vocabulary/numbers/",
+      "checks": "Os nomes e os sons de cinq, six, huit e dix"
+    }
+  ],
+  "checkedAt": "2026-12-30",
+  "secondReadingAt": "2026-12-30"
+}

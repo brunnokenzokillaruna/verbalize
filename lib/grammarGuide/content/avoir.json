@@ -1,0 +1,426 @@
+{
+  "id": "avoir",
+  "summary": "{Avoir} é “ter”. Ele também aparece onde o português usa “estar com”: fome, frio, medo. São seis formas: {ai}, {as}, {a}, {avons}, {avez}, {ont}.",
+  "sections": [
+    {
+      "id": "ideia",
+      "label": "A ideia",
+      "title": "Ter, e um pouco mais",
+      "blocks": [
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "Ter",
+              "fr": "J'ai une idée.",
+              "pt": "Eu tenho uma ideia.",
+              "why": "Igual ao português."
+            },
+            {
+              "head": "Estar com",
+              "fr": "J'ai faim.",
+              "pt": "Eu estou com fome.",
+              "why": "Em francês, a fome a gente “tem”."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Guarde a regra: “ter” e “estar com” viram {avoir}."
+        }
+      ]
+    },
+    {
+      "id": "formas",
+      "label": "As formas",
+      "title": "As seis formas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Francês",
+            "Português"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{j'[ai]}",
+                "eu tenho"
+              ],
+              "say": "j'ai"
+            },
+            {
+              "cells": [
+                "{tu [as]}",
+                "você tem"
+              ],
+              "say": "tu as"
+            },
+            {
+              "cells": [
+                "{il}, {elle}, {on [a]}",
+                "ele, ela, a gente tem"
+              ],
+              "say": "il a, elle a, on a"
+            },
+            {
+              "cells": [
+                "{nous [avons]}",
+                "nós temos"
+              ],
+              "say": "nous avons"
+            },
+            {
+              "cells": [
+                "{vous [avez]}",
+                "vocês têm, o senhor tem"
+              ],
+              "say": "vous avez"
+            },
+            {
+              "cells": [
+                "{ils}, {elles [ont]}",
+                "eles, elas têm"
+              ],
+              "say": "ils ont, elles ont"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Todas começam com vogal. Por isso {je} vira {j'}, e o {s} de {nous}, {vous}, {ils} e {elles} se liga ao verbo com som de “z”."
+        },
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "Têm",
+              "fr": "Ils ont un problème.",
+              "pt": "Eles têm um problema.",
+              "why": "O {s} soa como “z”."
+            },
+            {
+              "head": "Estão",
+              "fr": "Ils sont à Paris.",
+              "pt": "Eles estão em Paris.",
+              "why": "Som de “s”: é {être}."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "idade",
+      "label": "A idade",
+      "title": "Quantos anos você tem?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A idade funciona como em português: a gente “tem” anos. Mas a palavra {ans} não pode faltar."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "J'ai vingt-huit ans.",
+              "pt": "Eu tenho 28 anos."
+            },
+            {
+              "fr": "Julie a vingt ans.",
+              "pt": "A Julie tem 20 anos."
+            },
+            {
+              "fr": "Tu as quel âge ?",
+              "pt": "Quantos anos você tem?",
+              "note": "É a pergunta mais comum entre amigos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com",
+      "label": "Estar com",
+      "title": "Fome, frio, medo",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Português",
+            "Francês"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "estou com fome",
+                "{j'ai faim}"
+              ],
+              "say": "J'ai faim."
+            },
+            {
+              "cells": [
+                "estou com sede",
+                "{j'ai soif}"
+              ],
+              "say": "J'ai soif."
+            },
+            {
+              "cells": [
+                "estou com frio",
+                "{j'ai froid}"
+              ],
+              "say": "J'ai froid."
+            },
+            {
+              "cells": [
+                "estou com calor",
+                "{j'ai chaud}"
+              ],
+              "say": "J'ai chaud."
+            },
+            {
+              "cells": [
+                "estou com sono",
+                "{j'ai sommeil}"
+              ],
+              "say": "J'ai sommeil."
+            },
+            {
+              "cells": [
+                "estou com medo",
+                "{j'ai peur}"
+              ],
+              "say": "J'ai peur."
+            },
+            {
+              "cells": [
+                "estou certo",
+                "{j'ai raison}"
+              ],
+              "say": "J'ai raison."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Repare: não há {un}, {le} nem {de} antes dessas palavras. É {avoir} e pronto."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "J'ai mon passeport.",
+              "pt": "Eu estou com o meu passaporte.",
+              "note": "Também serve para o que você leva com você."
+            },
+            {
+              "fr": "Vous avez votre passeport ?",
+              "pt": "O senhor está com o seu passaporte?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "excecoes",
+      "label": "Exceções",
+      "title": "Quando a regra falha",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**1. Nem todo “estar com” é avoir.** Estar com uma pessoa é {être avec}: {Je suis avec Camille} (eu estou com a Camille). Estar com pressa é {être pressé}."
+        },
+        {
+          "type": "text",
+          "text": "**2. “Tem”, no sentido de “existe”, é il y a.** “Tem um problema” é {il y a un problème}. Dizer só {a un problème} não funciona."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Il y a un problème.",
+              "pt": "Tem um problema."
+            },
+            {
+              "fr": "Je suis avec Camille.",
+              "pt": "Eu estou com a Camille."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**3. Pessoa e coisa são diferentes.** {J'ai chaud} é a pessoa com calor. Para uma coisa quente, use {être}: {le café est chaud}."
+        },
+        {
+          "type": "text",
+          "text": "**4. “Ter que” não é avoir que.** “Eu tenho que” usa outro verbo, {devoir}, que tem a sua própria lição mais à frente."
+        }
+      ]
+    },
+    {
+      "id": "erros",
+      "label": "Erros comuns",
+      "title": "As armadilhas do brasileiro",
+      "blocks": [
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "pt": "Estou com frio.",
+              "wrong": "Je suis froid.",
+              "right": "J'ai froid.",
+              "why": "A pessoa “tem” frio."
+            },
+            {
+              "pt": "Eu tenho 28 anos.",
+              "wrong": "J'ai vingt-huit.",
+              "right": "J'ai vingt-huit ans.",
+              "why": "Em francês, {ans} é obrigatório."
+            },
+            {
+              "pt": "Eles têm uma ideia.",
+              "wrong": "Ils sont une idée.",
+              "right": "Ils ont une idée.",
+              "why": "{Sont} é “são” ou “estão”."
+            },
+            {
+              "pt": "Tem um problema.",
+              "wrong": "A un problème.",
+              "right": "Il y a un problème.",
+              "why": "Para “existe”, é {il y a}."
+            },
+            {
+              "pt": "Estou com fome.",
+              "wrong": "J'ai une faim.",
+              "right": "J'ai faim.",
+              "why": "Nada entre {avoir} e {faim}."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "sentence": "J'___ mon passeport.",
+      "pt": "Eu estou com o meu passaporte.",
+      "options": [
+        "ai",
+        "as",
+        "a"
+      ],
+      "answer": "ai",
+      "hint": "Quem fala é {je}, que virou {j'}.",
+      "right": "Isso! {J'ai} serve para “tenho” e “estou com”."
+    },
+    {
+      "id": "p2",
+      "sentence": "Tu ___ une idée ?",
+      "pt": "Você tem uma ideia?",
+      "options": [
+        "a",
+        "as",
+        "es"
+      ],
+      "answer": "as",
+      "hint": "Com {tu}, a forma termina em {s}. E é “ter”, não “ser”.",
+      "right": "Boa! {Tu as}."
+    },
+    {
+      "id": "p3",
+      "sentence": "Camille ___ vingt ans.",
+      "pt": "A Camille tem 20 anos.",
+      "options": [
+        "a",
+        "est",
+        "as"
+      ],
+      "answer": "a",
+      "hint": "Idade é com “ter”, e Camille é {elle}.",
+      "right": "Perfeito! {Elle a vingt ans}."
+    },
+    {
+      "id": "p4",
+      "sentence": "Nous ___ un problème !",
+      "pt": "Nós temos um problema!",
+      "options": [
+        "avons",
+        "avez",
+        "sommes"
+      ],
+      "answer": "avons",
+      "hint": "Termina como {nous arrivons}.",
+      "right": "Isso! {Nous avons}."
+    },
+    {
+      "id": "p5",
+      "sentence": "Vous ___ votre passeport, monsieur ?",
+      "pt": "O senhor está com o seu passaporte?",
+      "options": [
+        "êtes",
+        "avez",
+        "avons"
+      ],
+      "answer": "avez",
+      "hint": "“Estar com” uma coisa é “ter”.",
+      "right": "Na mosca! {Vous avez}."
+    },
+    {
+      "id": "p6",
+      "sentence": "Ils ___ une idée !",
+      "pt": "Eles têm uma ideia!",
+      "options": [
+        "sont",
+        "ont"
+      ],
+      "answer": "ont",
+      "hint": "Uma das opções é “são”. Qual é “têm”?",
+      "right": "Que ouvido! {Ils ont}, com som de “z”."
+    },
+    {
+      "id": "p7",
+      "sentence": "Je ___ avec Camille.",
+      "pt": "Eu estou com a Camille.",
+      "options": [
+        "suis",
+        "ai"
+      ],
+      "answer": "suis",
+      "hint": "É companhia, não é fome nem frio. E olhe: {je} está inteiro.",
+      "right": "Escapou da exceção! Com pessoas, {être avec}."
+    },
+    {
+      "id": "p8",
+      "sentence": "J'ai ___.",
+      "pt": "Estou com frio.",
+      "options": [
+        "froid",
+        "un froid",
+        "le froid"
+      ],
+      "answer": "froid",
+      "hint": "Nada entra entre {avoir} e a sensação.",
+      "right": "Isso! {J'ai froid}, direto."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tex's French Grammar, avoir",
+      "url": "https://laits.utexas.edu/tex/gr/virr3.html",
+      "checks": "Il y a e as expressões com avoir"
+    },
+    {
+      "name": "Lawless French, Avoir Expressions",
+      "url": "https://www.lawlessfrench.com/expressions/avoir-expressions/",
+      "checks": "Faim, soif, froid, chaud, sommeil, peur, raison e a idade"
+    },
+    {
+      "name": "LibreTexts, Expressions avec avoir",
+      "url": "https://human.libretexts.org/Bookshelves/Languages/French/French_OER_1_(Carrasco_Zahedi_and_Parrish)/03%3A_Unite_3_-_La_famille/3.16%3A_Structure_-_Expressions_avec_avoir",
+      "checks": "Avoir onde outras línguas usam ser e estar"
+    }
+  ],
+  "checkedAt": "2026-12-30",
+  "secondReadingAt": "2026-12-30"
+}

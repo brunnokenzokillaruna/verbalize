@@ -69,6 +69,7 @@ export const GRAMMAR_TOPICS: readonly GrammarTopic[] = [
   topic('nomes', 'guia', 'nominalizacao', 'Do verbo ao nome', 'Découvrir e la découverte: transformar ações em nomes', 'fr-b2-v5-323'),
 
   // adjetivos
+  topic('adjetivos', 'guia', 'nacionalidades', 'Brésilien, brésilienne', 'As nacionalidades no masculino, no feminino e no plural, e quando usar maiúscula', 'fr-a1-v5-007'),
   topic('adjetivos', 'guia', 'adjetivos', 'A concordância do adjetivo', 'Masculino, feminino, singular e plural, e o que se ouve', 'fr-a1-v5-057'),
   topic('adjetivos', 'guia', 'lugar-do-adjetivo', 'O lugar do adjetivo', 'Depois do nome e os poucos que vêm antes', 'fr-a1-v5-058'),
   topic('adjetivos', 'guia', 'femininos-irregulares', 'Femininos que mudam mais', 'Heureuse, sportive, blanche, longue, gentille', 'fr-a1-v6-028'),
@@ -234,6 +235,7 @@ export const GRAMMAR_TOPICS: readonly GrammarTopic[] = [
 
   // expressoes
   topic('expressoes', 'guia', 'bonjour-e-despedidas', 'Bonjour, salut, bonne soirée', 'A hora certa de cada saudação e de cada despedida', 'fr-a1-v5-001'),
+  topic('expressoes', 'guia', 'numeros-0-20', 'Os números de 0 a 20', 'Os nomes, as somas de 17 a 19 e o som do fim, que muda conforme a palavra seguinte', 'fr-a1-v5-009'),
   topic('expressoes', 'guia', 'pedir-com-educacao', "Je voudrais, s'il vous plaît", 'Pedir com gentileza no dia a dia', 'fr-a1-v5-046'),
   topic('expressoes', 'guia', 'expressoes-com-faire', 'Il fait beau, faire les courses', 'Expressões com faire e o tempo que faz', 'fr-a1-v5-069'),
   topic('expressoes', 'guia', 'datas-e-horas', 'Datas e horas', 'Le 14 juillet, il est huit heures, en 2026', 'fr-a1-v5-063'),
@@ -249,6 +251,7 @@ export const GRAMMAR_TOPICS: readonly GrammarTopic[] = [
 
   // escrita
   topic('escrita', 'guia', 'sons-das-vogais', 'Ou, u, ai, au, eau', 'Vogais que se juntam num som só, o u francês e as que se separam', 'fr-a1-v5-005'),
+  topic('escrita', 'guia', 'soletrar', 'Soletrar o seu nome', 'As letras em grupos de som, os acentos e como ditar um e-mail', 'fr-a1-v5-011'),
 
   // ── Beyond the lessons ──
   // nomes
