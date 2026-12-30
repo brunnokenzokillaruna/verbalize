@@ -78,5 +78,621 @@
     "title": "Le déjeuner de Lucas",
     "goal": "Descubra por que o Lucas quer almoçar às oito da manhã.",
     "duration": 88.7
+  },
+  {
+    "id": "fr-la-soupe-de-lucas",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-013",
+    "title": "La soupe de Lucas",
+    "goal": "Descubra o que o Lucas colocou na sopa da avó.",
+    "duration": 83.53
+  },
+  {
+    "id": "fr-chez-moi-chez-toi",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-019",
+    "title": "Chez moi, chez toi",
+    "goal": "Entenda por que ninguém abre a porta para a Camille nem para o Lucas.",
+    "duration": 86.89
+  },
+  {
+    "id": "fr-douze-kilos-de-citrons",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-049",
+    "title": "Douze kilos de citrons",
+    "goal": "Descubra por que o Lucas voltou da feira com quatro sacolas de limão.",
+    "duration": 87.29
+  },
+  {
+    "id": "fr-une-petite-robe-noire",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-055",
+    "title": "Une petite robe noire",
+    "goal": "Ajude a Camille a encontrar um vestido para a festa.",
+    "duration": 82.29
+  },
+  {
+    "id": "fr-le-bel-homme-de-la-photo",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-025",
+    "title": "Le bel homme de la photo",
+    "goal": "Descubra quem é o homem bonito da foto antiga.",
+    "duration": 77.86
+  },
+  {
+    "id": "fr-la-lampe-a-quarante-dollars",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-031",
+    "title": "La lampe à quarante dollars",
+    "goal": "Ouça a pior pechincha da história do mercado de pulgas.",
+    "duration": 74.1
+  },
+  {
+    "id": "fr-le-treize-juillet",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-061",
+    "title": "Le treize juillet",
+    "goal": "Descubra por que o Lucas janta sozinho com um pato.",
+    "duration": 80.87
+  },
+  {
+    "id": "fr-il-fait-chaud-non",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-067",
+    "title": "Il fait chaud, non ?",
+    "goal": "Descubra do que um canadense tem medo no outono de Paris.",
+    "duration": 83.38
+  },
+  {
+    "id": "fr-au-premier-etage",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-073",
+    "title": "Au premier étage",
+    "goal": "Ajude o Lucas a achar o dentista antes que cortem o cabelo dele.",
+    "duration": 86.46
+  },
+  {
+    "id": "fr-le-monsieur-du-cafe",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-079",
+    "title": "Le monsieur du café",
+    "goal": "Descubra quem é o homem simpático da máquina de café.",
+    "duration": 78.78
+  },
+  {
+    "id": "fr-lucas-champion-de-hockey",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-085",
+    "title": "Lucas, champion de hockey",
+    "goal": "Descubra o segredo do grande campeão de hóquei.",
+    "duration": 78.22
+  },
+  {
+    "id": "fr-en-fin-de-semaine",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-091",
+    "title": "En fin de semaine",
+    "goal": "Entenda por que o Lucas está de pantufas na hora do show.",
+    "duration": 77.79
+  },
+  {
+    "id": "fr-je-suis-dans-le-metro",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-097",
+    "title": "Je suis dans le métro",
+    "goal": "Descubra onde o Lucas está de verdade.",
+    "duration": 78.31
+  },
+  {
+    "id": "fr-docteur-j-ai-mal-partout",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-103",
+    "title": "Docteur, j'ai mal partout",
+    "goal": "Descubra por que o Lucas está com dor no corpo todo.",
+    "duration": 79.58
+  },
+  {
+    "id": "fr-le-premier-jour-de-classe",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-037",
+    "title": "Le premier jour de classe",
+    "goal": "Descubra o que o Lucas faz às segundas numa escola de francês.",
+    "duration": 84.44
+  },
+  {
+    "id": "fr-pourquoi-paris",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v6-043",
+    "title": "Pourquoi Paris ?",
+    "goal": "Ouça a pergunta que o Lucas não quer responder.",
+    "duration": 84.86
+  },
+  {
+    "id": "fr-un-steak-bleu",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-109",
+    "title": "Un steak bleu",
+    "goal": "Descubra o que chega à mesa quando se pede um bife azul.",
+    "duration": 81.02
+  },
+  {
+    "id": "fr-un-mois-a-paris",
+    "language": "fr",
+    "themeLessonId": "fr-a1-v5-115",
+    "title": "Un mois à Paris",
+    "goal": "Ouça a mensagem do Lucas para a avó e a resposta surpreendente dela.",
+    "duration": 81.81
+  },
+  {
+    "id": "fr-le-grand-menage",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-121",
+    "title": "Le grand ménage",
+    "goal": "Descubra o que deu errado na faxina surpresa do Lucas.",
+    "duration": 82.74
+  },
+  {
+    "id": "fr-la-double-surprise",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-127",
+    "title": "La double surprise",
+    "goal": "Entenda como duas surpresas viraram uma confusão de trens.",
+    "duration": 80.43
+  },
+  {
+    "id": "fr-le-sac-qui-a-miaule",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v6-049",
+    "title": "Le sac qui a miaulé",
+    "goal": "Descubra o que a mochila perdida do Lucas andou fazendo.",
+    "duration": 88.53
+  },
+  {
+    "id": "fr-le-garcon-du-bateau",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v6-055",
+    "title": "Le garçon du bateau",
+    "goal": "Ouça a história de um amor num navio e reconheça o rapaz da foto.",
+    "duration": 76.23
+  },
+  {
+    "id": "fr-tu-ne-vas-pas-me-croire",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-133",
+    "title": "Tu ne vas pas me croire",
+    "goal": "Siga a manhã mais atrapalhada do Lucas, na ordem certa.",
+    "duration": 83.7
+  },
+  {
+    "id": "fr-la-maitresse-savait-tout",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-139",
+    "title": "La maîtresse savait tout",
+    "goal": "Descubra como a professora do Lucas sabia tudo sobre ele.",
+    "duration": 77.6
+  },
+  {
+    "id": "fr-il-faisait-nuit",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-145",
+    "title": "Il faisait nuit",
+    "goal": "Descubra quem toca piano no escuro na casa dos pais da Camille.",
+    "duration": 87.54
+  },
+  {
+    "id": "fr-le-canape-le-moins-cher",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-151",
+    "title": "Le canapé le moins cher",
+    "goal": "Descubra por que o sofá novo do Lucas foi tão barato.",
+    "duration": 80.2
+  },
+  {
+    "id": "fr-le-cinquieme-etage",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-157",
+    "title": "Le cinquième étage",
+    "goal": "Suba 112 degraus com os amigos e descubra a surpresa do prédio.",
+    "duration": 78.17
+  },
+  {
+    "id": "fr-je-l-ai-eu",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-163",
+    "title": "Je l'ai eu !",
+    "goal": "Descubra o que o Lucas esqueceu ao correr para o trem.",
+    "duration": 73.33
+  },
+  {
+    "id": "fr-un-cadeau-pour-une-amie",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-169",
+    "title": "Un cadeau pour une amie",
+    "goal": "Descubra quem é a amiga misteriosa que vai ganhar o presente.",
+    "duration": 77.44
+  },
+  {
+    "id": "fr-les-comprimes-du-chat",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-175",
+    "title": "Les comprimés du chat",
+    "goal": "Descubra que remédio o Lucas tomou por engano.",
+    "duration": 77.21
+  },
+  {
+    "id": "fr-le-colis-de-montreal",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-181",
+    "title": "Le colis de Montréal",
+    "goal": "Descubra quem mandou uma encomenda para o Lucas.",
+    "duration": 81.06
+  },
+  {
+    "id": "fr-je-n-ai-jamais",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-187",
+    "title": "Je n'ai jamais…",
+    "goal": "Jogue com a Camille e o Lucas: verdade ou mentira?",
+    "duration": 77.86
+  },
+  {
+    "id": "fr-le-journal-de-l-immeuble",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-193",
+    "title": "Le journal de l'immeuble",
+    "goal": "Ouça o telejornal do prédio e descubra quem faz tanto barulho.",
+    "duration": 73.69
+  },
+  {
+    "id": "fr-la-reunion-de-lundi",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-199",
+    "title": "La réunion de lundi",
+    "goal": "Descubra quem ouviu o ensaio do Lucas sem ele saber.",
+    "duration": 78.41
+  },
+  {
+    "id": "fr-mon-telephone-est-mort",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-205",
+    "title": "Mon téléphone est mort",
+    "goal": "Resolva com a Camille o estranho caso do celular morto.",
+    "duration": 78.86
+  },
+  {
+    "id": "fr-la-marmotte-voleuse",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-211",
+    "title": "La marmotte voleuse",
+    "goal": "Descubra quem assobia na trilha e o que aconteceu com o sanduíche.",
+    "duration": 76.17
+  },
+  {
+    "id": "fr-une-petite-fete",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-217",
+    "title": "Une petite fête",
+    "goal": "Descubra por que uma festa para seis pessoas lotou o prédio.",
+    "duration": 77.83
+  },
+  {
+    "id": "fr-vous-etes-parisien",
+    "language": "fr",
+    "themeLessonId": "fr-a2-v5-223",
+    "title": "Vous êtes parisien ?",
+    "goal": "Ouça o dia em que o Lucas resolveu tudo sozinho.",
+    "duration": 79.7
+  },
+  {
+    "id": "fr-l-entretien",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-229",
+    "title": "L'entretien",
+    "goal": "Descubra por que o Lucas entra em pânico antes da entrevista.",
+    "duration": 103.1
+  },
+  {
+    "id": "fr-vue-sur-la-tour-eiffel",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-235",
+    "title": "Vue sur la tour Eiffel",
+    "goal": "Visite com o Lucas um apartamento bom demais para ser verdade.",
+    "duration": 93.5
+  },
+  {
+    "id": "fr-la-liste-de-janvier",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-241",
+    "title": "La liste de janvier",
+    "goal": "Ouça as metas do Lucas para o ano e descubra o segredo da lista.",
+    "duration": 98.99
+  },
+  {
+    "id": "fr-dix-millions",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-247",
+    "title": "Dix millions",
+    "goal": "Ouça uma briga por um dinheiro que ninguém ganhou.",
+    "duration": 96.27
+  },
+  {
+    "id": "fr-il-parait-que-tu-te-maries",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-253",
+    "title": "Il paraît que tu te maries",
+    "goal": "Descubra como nasceu o boato do casamento do Lucas.",
+    "duration": 99.18
+  },
+  {
+    "id": "fr-la-poubelle-la-plus-propre",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-259",
+    "title": "La poubelle la plus propre",
+    "goal": "Descubra por que o prédio ganhou o concurso de reciclagem.",
+    "duration": 103.1
+  },
+  {
+    "id": "fr-deux-millions-de-vues",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-265",
+    "title": "Deux millions de vues",
+    "goal": "Descubra quem é a verdadeira estrela do vídeo do Lucas.",
+    "duration": 102.92
+  },
+  {
+    "id": "fr-je-veux-que-tu-restes",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-271",
+    "title": "Je veux que tu restes",
+    "goal": "Ouça a despedida mais dramática da estação.",
+    "duration": 97.46
+  },
+  {
+    "id": "fr-ne-me-raconte-pas-la-fin",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-277",
+    "title": "Ne me raconte pas la fin",
+    "goal": "Descubra por que a série do Lucas começa pelo fim.",
+    "duration": 98.62
+  },
+  {
+    "id": "fr-j-avais-tout-prevu",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-283",
+    "title": "J'avais tout prévu",
+    "goal": "Descubra por que o hotel do Lucas desapareceu.",
+    "duration": 101.35
+  },
+  {
+    "id": "fr-rendez-le-moi",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-289",
+    "title": "Rendez-le-moi !",
+    "goal": "Descubra por que a loja não devolve o dinheiro do Lucas.",
+    "duration": 107.35
+  },
+  {
+    "id": "fr-retour-a-l-universite",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-295",
+    "title": "Retour à l'université",
+    "goal": "Descubra que curso o Lucas anda fazendo há um mês.",
+    "duration": 99.84
+  },
+  {
+    "id": "fr-toc-toc-toc",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v6-061",
+    "title": "Toc, toc, toc",
+    "goal": "Descubra quem faz barulho às três da manhã.",
+    "duration": 102.19
+  },
+  {
+    "id": "fr-il-faut-mettre-du-gaz",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v6-067",
+    "title": "Il faut mettre du gaz",
+    "goal": "Entenda por que a Camille tem medo de explodir na estrada.",
+    "duration": 104.19
+  },
+  {
+    "id": "fr-quatorze-heures-de-sommeil",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-301",
+    "title": "Quatorze heures de sommeil",
+    "goal": "Descubra por que o relógio do Lucas tem resultados perfeitos.",
+    "duration": 100.34
+  },
+  {
+    "id": "fr-un-an-deja",
+    "language": "fr",
+    "themeLessonId": "fr-b1-v5-307",
+    "title": "Un an déjà",
+    "goal": "Volte ao aeroporto e descubra a grande notícia do Lucas.",
+    "duration": 104
+  },
+  {
+    "id": "fr-pour-ou-contre",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-313",
+    "title": "Pour ou contre ?",
+    "goal": "Ouça um debate em que cada um acaba com a opinião do outro.",
+    "duration": 108.11
+  },
+  {
+    "id": "fr-le-chocolat-rend-intelligent",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-319",
+    "title": "Le chocolat rend intelligent",
+    "goal": "Descubra se um estudo sobre chocolate merece confiança.",
+    "duration": 99.18
+  },
+  {
+    "id": "fr-si-j-avais-su",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-325",
+    "title": "Si j'avais su",
+    "goal": "Ouça os arrependimentos da noite e descubra onde está a carta.",
+    "duration": 96.03
+  },
+  {
+    "id": "fr-bureau-avec-vue",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-331",
+    "title": "Bureau avec vue",
+    "goal": "Descubra de onde o Lucas está trabalhando de verdade.",
+    "duration": 99.11
+  },
+  {
+    "id": "fr-quarante-secondes-de-silence",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-337",
+    "title": "Quarante secondes de silence",
+    "goal": "Descubra o segredo do maior negociador do escritório.",
+    "duration": 99.19
+  },
+  {
+    "id": "fr-le-voleur-du-onzieme",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-343",
+    "title": "Le voleur du onzième",
+    "goal": "Siga as pistas do jornal e descubra quem rouba os queijos.",
+    "duration": 97.02
+  },
+  {
+    "id": "fr-le-quart-d-heure-de-politesse",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-349",
+    "title": "Le quart d'heure de politesse",
+    "goal": "Aprenda com os erros do Lucas num jantar francês.",
+    "duration": 99.08
+  },
+  {
+    "id": "fr-une-oeuvre-bouleversante",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-355",
+    "title": "Une œuvre bouleversante",
+    "goal": "Descubra o que o Lucas admira no canto do museu.",
+    "duration": 100.49
+  },
+  {
+    "id": "fr-le-candidat-surprise",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-361",
+    "title": "Le candidat surprise",
+    "goal": "Descubra quem venceu a eleição do prédio.",
+    "duration": 102.37
+  },
+  {
+    "id": "fr-demain-sans-faute",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-367",
+    "title": "Demain, sans faute",
+    "goal": "Descubra por que este episódio demorou tanto para sair.",
+    "duration": 97.89
+  },
+  {
+    "id": "fr-poser-un-lapin",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-373",
+    "title": "Poser un lapin",
+    "goal": "Descubra por que o Lucas levou um coelho ao cinema.",
+    "duration": 104.47
+  },
+  {
+    "id": "fr-changer-de-ton",
+    "language": "fr",
+    "themeLessonId": "fr-b2-v5-379",
+    "title": "Changer de ton",
+    "goal": "Ajude o Lucas a falar no tom certo, ao vivo, no rádio.",
+    "duration": 91.44
+  },
+  {
+    "id": "fr-l-indice-croissant",
+    "language": "fr",
+    "themeLessonId": "fr-c1-v5-385",
+    "title": "L'indice croissant",
+    "goal": "Descubra o erro no gráfico que revoltou a padaria.",
+    "duration": 159.66
+  },
+  {
+    "id": "fr-que-pense-mon-chat",
+    "language": "fr",
+    "themeLessonId": "fr-c1-v5-391",
+    "title": "Que pense mon chat ?",
+    "goal": "Descubra o que o Croissant pensa, segundo um aplicativo.",
+    "duration": 145.59
+  },
+  {
+    "id": "fr-synergie",
+    "language": "fr",
+    "themeLessonId": "fr-c1-v5-397",
+    "title": "Synergie",
+    "goal": "Descubra o que há por trás do discurso do Lucas.",
+    "duration": 140.85
+  },
+  {
+    "id": "fr-l-affaire-croissant",
+    "language": "fr",
+    "themeLessonId": "fr-c1-v5-403",
+    "title": "L'affaire Croissant",
+    "goal": "Acompanhe o julgamento do gato e a surpresa do advogado.",
+    "duration": 146.41
+  },
+  {
+    "id": "fr-le-club-de-lecture",
+    "language": "fr",
+    "themeLessonId": "fr-c1-v5-409",
+    "title": "Le club de lecture",
+    "goal": "Descubra se alguém leu o livro do clube de leitura.",
+    "duration": 147.8
+  },
+  {
+    "id": "fr-paris-contre-montreal",
+    "language": "fr",
+    "themeLessonId": "fr-c1-v5-415",
+    "title": "Paris contre Montréal",
+    "goal": "Ouça um debate em que cada um defende a cidade do outro.",
+    "duration": 150.36
+  },
+  {
+    "id": "fr-en-attendant-l-addition",
+    "language": "fr",
+    "themeLessonId": "fr-c2-v5-421",
+    "title": "En attendant l'addition",
+    "goal": "Descubra por que a conta não chega há quarenta minutos.",
+    "duration": 150
+  },
+  {
+    "id": "fr-l-art-de-ne-pas-payer",
+    "language": "fr",
+    "themeLessonId": "fr-c2-v5-427",
+    "title": "L'art de ne pas payer",
+    "goal": "Ouça como o Lucas discute uma multa até perder para si mesmo.",
+    "duration": 156.72
+  },
+  {
+    "id": "fr-le-manuscrit-inedit",
+    "language": "fr",
+    "themeLessonId": "fr-c2-v5-433",
+    "title": "Le manuscrit inédit",
+    "goal": "Descubra quem escreveu o poema encontrado num livro velho.",
+    "duration": 152.98
+  },
+  {
+    "id": "fr-barre-la-porte",
+    "language": "fr",
+    "themeLessonId": "fr-c2-v5-439",
+    "title": "Barre la porte",
+    "goal": "Entenda os bilhetes da mãe do Lucas, que fala francês do Quebec.",
+    "duration": 155.21
+  },
+  {
+    "id": "fr-allo-je-suis-ou-montreal",
+    "language": "fr",
+    "themeLessonId": "fr-c2-v5-445",
+    "title": "Allô, je suis où ?",
+    "goal": "Volte ao começo: agora é a Camille quem está perdida no aeroporto.",
+    "duration": 154.1
   }
 ]

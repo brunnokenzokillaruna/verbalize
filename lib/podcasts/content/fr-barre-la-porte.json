@@ -1,0 +1,1001 @@
+{
+  "id": "fr-barre-la-porte",
+  "language": "fr",
+  "themeLessonId": "fr-c2-v5-439",
+  "title": "Barre la porte",
+  "titlePt": "Barre a porta",
+  "goal": "Entenda os bilhetes da mãe do Lucas, que fala francês do Quebec.",
+  "image": {
+    "src": "/images/lessons/musica-tema-86.webp",
+    "alt": "Camille e Lucas dançam numa festa de rua e jogam chapéus para o alto"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-86.mp3",
+  "duration": 155.21,
+  "words": [
+    {
+      "word": "barrer",
+      "pt": "trancar (Quebec), riscar ou bloquear (França)"
+    },
+    {
+      "word": "un dépanneur",
+      "pt": "uma loja de conveniência (Quebec), um técnico de consertos (França)"
+    },
+    {
+      "word": "une liqueur",
+      "pt": "um refrigerante (Quebec), um licor (França)"
+    },
+    {
+      "word": "magasiner",
+      "pt": "fazer compras (Quebec)"
+    }
+  ],
+  "question": {
+    "text": "Pourquoi la semaine de Camille a-t-elle été étrange ?",
+    "options": [
+      "La mère de Lucas était en colère.",
+      "Son appartement a été cambriolé.",
+      "Elle a mal compris les mots québécois."
+    ],
+    "answer": "Elle a mal compris les mots québécois.",
+    "why": "Cada bilhete tinha uma palavra com outro sentido no Quebec."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Lucas, ta mère est adorable, mais je ne comprends pas ses messages.",
+      "pt": "Lucas, a sua mãe é adorável, mas não entendo os bilhetes dela.",
+      "say": "[sighs] Lucas, ta mère est adorable, mais je ne comprends pas ses messages.",
+      "times": [
+        [6.13, 6.73],
+        [6.81, 6.89],
+        [6.93, 7.05],
+        [7.17, 7.29],
+        [7.49, 8.17],
+        [8.21, 8.29],
+        [8.33, 8.41],
+        [8.49, 8.57],
+        [8.69, 9.13],
+        [9.21, 9.29],
+        [9.37, 9.45],
+        [9.77, 10.31]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Elle écrit pourtant très bien !",
+      "pt": "Mas ela escreve muito bem!",
+      "times": [
+        [10.58, 10.7],
+        [10.74, 10.98],
+        [11.03, 11.3],
+        [11.34, 11.46],
+        [11.54, 11.92]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Lundi : « N'oublie pas de barrer la porte ». J'ai mis une planche en travers.",
+      "pt": "Segunda: “Não se esqueça de barrer a porta”. Coloquei uma tábua atravessada.",
+      "times": [
+        [12.35, 13.33],
+        [13.35, 13.63],
+        [13.71, 13.79],
+        [13.83, 13.87],
+        [13.95, 14.19],
+        [14.23, 14.27],
+        [14.35, 14.75],
+        [15.15, 15.31],
+        [15.35, 15.39],
+        [15.47, 15.55],
+        [15.63, 15.79],
+        [15.87, 15.91],
+        [15.95, 16.59]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Une planche ? Chez nous, barrer, c'est fermer à clé !",
+      "pt": "Uma tábua? No meu país, barrer é trancar com chave!",
+      "say": "[laughs] Une planche ? Chez nous, barrer, c'est fermer à clé !",
+      "times": [
+        [17.4, 17.64],
+        [17.72, 18.65],
+        [18.71, 18.8],
+        [18.84, 19.16],
+        [19.24, 19.8],
+        [19.84, 20.04],
+        [20.12, 20.36],
+        [20.4, 20.44],
+        [20.56, 20.88]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Je l'ai compris en entendant des coups. J'ai cru que c'était l'orage.",
+      "pt": "Entendi quando ouvi as batidas. Achei que fosse o temporal.",
+      "times": [
+        [21.41, 21.49],
+        [21.53, 21.65],
+        [21.73, 21.97],
+        [22.05, 22.13],
+        [22.21, 22.53],
+        [22.61, 22.69],
+        [22.77, 23.33],
+        [23.38, 23.49],
+        [23.54, 23.65],
+        [23.68, 23.7],
+        [23.73, 23.97],
+        [24, 24.73]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Ma mère frappe comme un orage, c'est exact.",
+      "pt": "A minha mãe bate como um temporal, é verdade.",
+      "times": [
+        [25.02, 25.18],
+        [25.26, 25.5],
+        [25.58, 25.9],
+        [25.98, 26.14],
+        [26.18, 26.22],
+        [26.3, 26.86],
+        [26.9, 27.02],
+        [27.1, 27.68]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Elle est restée coincée dehors une heure. Elle a dit que j'étais « ben prudente ».",
+      "pt": "Ela ficou presa do lado de fora por uma hora. Disse que eu era “bem prudente”.",
+      "say": "[embarrassed] Elle est restée coincée dehors une heure. Elle a dit que j'étais « ben prudente ».",
+      "times": [
+        [28.15, 28.23],
+        [28.27, 28.31],
+        [28.39, 28.71],
+        [28.79, 29.19],
+        [29.23, 29.67],
+        [29.75, 29.91],
+        [29.99, 30.63],
+        [30.71, 30.79],
+        [30.83, 30.87],
+        [30.95, 31.03],
+        [31.11, 31.19],
+        [31.23, 31.59],
+        [31.91, 32.15],
+        [32.23, 33.01]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Traduction : elle te trouve bizarre.",
+      "pt": "Tradução: ela te acha estranha.",
+      "say": "[laughs] Traduction : elle te trouve bizarre.",
+      "times": [
+        [34.04, 34.92],
+        [34.96, 35.04],
+        [35.12, 35.2],
+        [35.28, 35.52],
+        [35.6, 36.28]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Et moi qui l'ai remerciée !",
+      "pt": "E eu que agradeci!",
+      "times": [
+        [36.65, 36.81],
+        [36.85, 36.97],
+        [37.05, 37.13],
+        [37.21, 37.37],
+        [37.45, 38.33]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Elle m'a raconté. Elle te trouve très « fine ».",
+      "pt": "Ela me contou. Ela acha você muito “fine”.",
+      "times": [
+        [38.62, 38.7],
+        [38.74, 38.82],
+        [38.9, 39.7],
+        [39.74, 39.86],
+        [39.94, 40.02],
+        [40.06, 40.34],
+        [40.38, 40.58],
+        [40.9, 41.5]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Mince ? Moi ?",
+      "pt": "Magra? Eu?",
+      "say": "[flattered] Mince ? Moi ?",
+      "times": [
+        [42.03, 42.86],
+        [42.88, 43.43]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Gentille, Camille. Chez nous, « fine », c'est gentille.",
+      "pt": "Gentil, Camille. Lá na minha terra, “fine” é gentil.",
+      "times": [
+        [43.8, 44.44],
+        [44.52, 45.16],
+        [45.24, 45.36],
+        [45.4, 45.8],
+        [45.83, 46.4],
+        [46.44, 46.52],
+        [46.6, 47.32]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Mardi : « Je vais au dépanneur ». J'ai cru que le chauffage était en panne, alors j'en ai appelé un aussi.",
+      "pt": "Terça: “Vou ao dépanneur”. Achei que o aquecimento estivesse quebrado, então chamei um também.",
+      "times": [
+        [47.73, 48.8],
+        [48.83, 48.93],
+        [49.01, 49.09],
+        [49.13, 49.17],
+        [49.25, 50.37],
+        [50.41, 50.53],
+        [50.58, 50.69],
+        [50.73, 50.77],
+        [50.81, 50.85],
+        [50.93, 51.25],
+        [51.37, 51.49],
+        [51.57, 51.65],
+        [51.73, 52.13],
+        [52.21, 52.37],
+        [52.41, 52.53],
+        [52.57, 52.61],
+        [52.69, 52.93],
+        [52.97, 53.01],
+        [53.09, 53.63]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Elle allait acheter du lait ! Un dépanneur, c'est une petite épicerie !",
+      "pt": "Ela ia comprar leite! Um dépanneur é uma mercearia pequena!",
+      "say": "[laughs] Elle allait acheter du lait ! Un dépanneur, c'est une petite épicerie !",
+      "times": [
+        [54.62, 54.74],
+        [54.78, 54.94],
+        [55.02, 55.26],
+        [55.34, 55.42],
+        [55.5, 56.19],
+        [56.25, 56.3],
+        [56.38, 56.94],
+        [56.99, 57.1],
+        [57.18, 57.26],
+        [57.34, 57.58],
+        [57.62, 58.18]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Le mien a démonté le radiateur. Deux cents dollars.",
+      "pt": "O meu desmontou o radiador. Duzentos dólares.",
+      "say": "[sighs] Le mien a démonté le radiateur. Deux cents dollars.",
+      "times": [
+        [59.15, 59.19],
+        [59.27, 59.43],
+        [59.51, 59.59],
+        [59.63, 60.07],
+        [60.11, 60.15],
+        [60.27, 61.07],
+        [61.27, 61.47],
+        [61.59, 61.67],
+        [61.75, 62.49]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Et le lait ?",
+      "pt": "E o leite?",
+      "times": [
+        [62.8, 62.88],
+        [62.92, 62.96],
+        [63.04, 63.38]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Elle en a rapporté. C'est le dépanneur qui l'a bu.",
+      "pt": "Ela trouxe. Quem bebeu foi o técnico.",
+      "times": [
+        [63.77, 63.85],
+        [63.93, 64.01],
+        [64.05, 64.09],
+        [64.17, 64.65],
+        [64.97, 65.05],
+        [65.09, 65.13],
+        [65.21, 65.61],
+        [65.69, 65.77],
+        [65.81, 65.93],
+        [66.05, 66.39]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Et mercredi ?",
+      "pt": "E quarta?",
+      "times": [
+        [66.66, 66.74],
+        [66.86, 67.46]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Le petit voisin est venu. Elle lui a proposé une liqueur. Il a sept ans, Lucas !",
+      "pt": "O vizinho pequeno veio. Ela ofereceu a ele uma liqueur. Ele tem sete anos, Lucas!",
+      "say": "[shocked] Le petit voisin est venu. Elle lui a proposé une liqueur. Il a sept ans, Lucas !",
+      "times": [
+        [68, 68.03],
+        [68.11, 68.43],
+        [68.51, 68.91],
+        [68.99, 69.07],
+        [69.19, 69.87],
+        [69.91, 69.98],
+        [70, 70.07],
+        [70.11, 70.19],
+        [70.27, 70.59],
+        [70.67, 70.75],
+        [70.91, 71.63],
+        [71.67, 71.71],
+        [71.79, 71.87],
+        [72.03, 72.27],
+        [72.35, 72.51],
+        [72.63, 73.13]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Une boisson gazeuse, Camille ! Du soda !",
+      "pt": "Uma bebida com gás, Camille! Refrigerante!",
+      "say": "[laughs] Une boisson gazeuse, Camille ! Du soda !",
+      "times": [
+        [74.04, 74.12],
+        [74.2, 74.6],
+        [74.68, 75.28],
+        [75.32, 76.01],
+        [76.07, 76.12],
+        [76.2, 76.8]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Comment voulais-tu que je le devine ? Elle cherchait des petits verres !",
+      "pt": "Como eu ia adivinhar? Ela estava procurando copinhos!",
+      "times": [
+        [77.33, 77.49],
+        [77.54, 77.89],
+        [77.93, 77.97],
+        [78.05, 78.09],
+        [78.13, 78.21],
+        [78.29, 78.96],
+        [78.98, 79.09],
+        [79.17, 79.41],
+        [79.49, 79.57],
+        [79.65, 79.81],
+        [79.93, 80.41]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Des petits verres pour un petit garçon. C'est d'une logique parfaite.",
+      "pt": "Copinhos para um menininho. É de uma lógica perfeita.",
+      "times": [
+        [80.82, 80.94],
+        [81.02, 81.26],
+        [81.34, 81.66],
+        [81.7, 81.74],
+        [81.82, 81.98],
+        [82.06, 82.22],
+        [82.3, 83.02],
+        [83.07, 83.18],
+        [83.23, 83.34],
+        [83.46, 83.74],
+        [83.82, 84.32]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "J'ai crié si fort que Croissant s'est caché deux jours.",
+      "pt": "Gritei tão alto que Croissant se escondeu por dois dias.",
+      "say": "[embarrassed] J'ai crié si fort que Croissant s'est caché deux jours.",
+      "times": [
+        [84.87, 85.03],
+        [85.15, 85.43],
+        [85.51, 85.75],
+        [85.91, 86.07],
+        [86.15, 86.23],
+        [86.31, 86.63],
+        [86.71, 86.79],
+        [86.87, 87.35],
+        [87.39, 87.59],
+        [87.79, 88.27]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Et ma mère, qu'a-t-elle dit ?",
+      "pt": "E a minha mãe, o que disse?",
+      "times": [
+        [88.56, 88.64],
+        [88.72, 88.8],
+        [88.84, 89.28],
+        [89.31, 89.6],
+        [89.68, 89.91]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "« Énerve-toi pas ! » Ce qui, curieusement, m'a énervée.",
+      "pt": "“Não se irrite!” O que, curiosamente, me irritou.",
+      "times": [
+        [90.28, 90.81],
+        [90.89, 91.51],
+        [91.53, 91.69],
+        [91.81, 92.17],
+        [92.29, 93.05],
+        [93.13, 93.29],
+        [93.37, 94.03]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Remarque, tu n'es pas plus claire. Tu lui as dit : « Le film était pas mal, mais la meuf était relou ».",
+      "pt": "Olha, você também não é mais clara. Você disse a ela: “O filme não era ruim, mas a mina era um saco”.",
+      "say": "[amused] Remarque, tu n'es pas plus claire. Tu lui as dit : « Le film était pas mal, mais la meuf était relou ».",
+      "times": [
+        [94.42, 94.98],
+        [95.06, 95.14],
+        [95.19, 95.3],
+        [95.34, 95.38],
+        [95.46, 95.54],
+        [95.62, 96.42],
+        [96.5, 96.58],
+        [96.61, 96.66],
+        [96.74, 96.82],
+        [96.9, 97.4],
+        [97.41, 97.46],
+        [97.62, 97.78],
+        [97.9, 98.02],
+        [98.1, 98.18],
+        [98.3, 98.58],
+        [98.66, 98.74],
+        [98.82, 98.9],
+        [98.98, 99.14],
+        [99.22, 99.46],
+        [99.58, 99.96]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "C'est du verlan ! Femme, meuf ; lourd, relou. Tout le monde sait ça !",
+      "pt": "É verlan! Femme, meuf; lourd, relou. Todo mundo sabe disso!",
+      "times": [
+        [100.43, 100.59],
+        [100.67, 100.75],
+        [100.83, 101.74],
+        [101.76, 102.35],
+        [102.43, 103.18],
+        [103.2, 103.71],
+        [103.79, 104.43],
+        [104.46, 104.51],
+        [104.55, 104.59],
+        [104.67, 104.83],
+        [104.87, 105.07],
+        [105.15, 105.53]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Tout le monde, sauf une dame de soixante-cinq ans qui débarque de Montréal.",
+      "pt": "Todo mundo, menos uma senhora de sessenta e cinco anos recém-chegada de Montreal.",
+      "times": [
+        [105.84, 105.96],
+        [106, 106.04],
+        [106.16, 106.6],
+        [106.68, 106.92],
+        [107, 107.08],
+        [107.13, 107.24],
+        [107.32, 107.4],
+        [107.48, 108.04],
+        [108.12, 108.2],
+        [108.28, 108.36],
+        [108.44, 108.68],
+        [108.72, 108.76],
+        [108.84, 109.54]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Elle a pourtant pris des notes pendant tout le film.",
+      "pt": "Mas ela tomou nota durante o filme inteiro.",
+      "times": [
+        [109.81, 109.93],
+        [109.97, 110.05],
+        [110.1, 110.37],
+        [110.41, 110.53],
+        [110.57, 110.61],
+        [110.69, 110.85],
+        [110.93, 111.17],
+        [111.25, 111.33],
+        [111.41, 111.49],
+        [111.65, 112.01]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Elle a cherché « relou » dans trois dictionnaires. Elle pensait que c'était breton.",
+      "pt": "Ela procurou “relou” em três dicionários. Achava que era bretão.",
+      "say": "[laughs] Elle a cherché « relou » dans trois dictionnaires. Elle pensait que c'était breton.",
+      "times": [
+        [112.9, 113.02],
+        [113.06, 113.1],
+        [113.18, 113.5],
+        [113.66, 114.17],
+        [114.19, 114.3],
+        [114.38, 114.62],
+        [114.66, 115.58],
+        [115.62, 115.74],
+        [115.79, 115.98],
+        [116.06, 116.09],
+        [116.11, 116.3],
+        [116.38, 116.9]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Et tu ne lui as rien expliqué ?",
+      "pt": "E você não explicou nada para ela?",
+      "times": [
+        [117.27, 117.35],
+        [117.43, 117.51],
+        [117.55, 117.59],
+        [117.62, 117.67],
+        [117.75, 117.83],
+        [117.95, 118.07],
+        [118.15, 118.95]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "Je lui ai dit que ça voulait dire « élégant ».",
+      "pt": "Eu disse que queria dizer “elegante”.",
+      "say": "[embarrassed] Je lui ai dit que ça voulait dire « élégant ».",
+      "times": [
+        [119.44, 119.52],
+        [119.56, 119.68],
+        [119.76, 119.84],
+        [119.92, 120],
+        [120.04, 120.08],
+        [120.16, 120.24],
+        [120.27, 120.48],
+        [120.64, 120.8],
+        [120.96, 121.62]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Camille",
+      "text": "Voilà pourquoi elle a complimenté ma directrice ! « Quel manteau relou, madame ! »",
+      "pt": "É por isso que ela elogiou a minha diretora! “Que casaco relou, senhora!”",
+      "times": [
+        [122.17, 122.57],
+        [122.65, 122.89],
+        [122.93, 122.97],
+        [123.05, 123.09],
+        [123.13, 123.65],
+        [123.69, 123.77],
+        [123.85, 124.83],
+        [124.84, 125.05],
+        [125.09, 125.45],
+        [125.53, 125.93],
+        [126.05, 126.59]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Lucas",
+      "text": "Ma mère est une linguiste de terrain.",
+      "pt": "A minha mãe é uma linguista de campo.",
+      "say": "[laughs] Ma mère est une linguiste de terrain.",
+      "times": [
+        [127.54, 127.62],
+        [127.7, 127.86],
+        [127.94, 128.02],
+        [128.1, 128.18],
+        [128.26, 128.82],
+        [128.86, 128.9],
+        [129.06, 129.52]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Camille",
+      "text": "Et mon oncle de Marseille est passé. Il lui a dit : « Peuchère, vous êtes fatiguée ! ».",
+      "pt": "E o meu tio de Marselha passou por aqui. Disse a ela: “Peuchère, a senhora está cansada!”.",
+      "times": [
+        [129.95, 130.03],
+        [130.11, 130.19],
+        [130.27, 130.51],
+        [130.55, 130.59],
+        [130.67, 131.07],
+        [131.11, 131.15],
+        [131.31, 131.87],
+        [131.95, 132.03],
+        [132.07, 132.15],
+        [132.19, 132.27],
+        [132.35, 132.93],
+        [132.94, 133.63],
+        [133.71, 133.79],
+        [133.91, 134.03],
+        [134.15, 134.82]
+      ]
+    },
+    {
+      "id": "l38",
+      "speaker": "Lucas",
+      "text": "Elle l'a pris comment ?",
+      "pt": "Como ela reagiu?",
+      "say": "[curious] Elle l'a pris comment ?",
+      "times": [
+        [135.16, 135.24],
+        [135.27, 135.32],
+        [135.4, 135.48],
+        [135.56, 135.99]
+      ]
+    },
+    {
+      "id": "l39",
+      "speaker": "Camille",
+      "text": "Elle a répondu : « Peu cher ? Deux cents dollars, le radiateur ! ».",
+      "pt": "Ela respondeu: “Peu cher (barato)? Duzentos dólares, o radiador!”.",
+      "say": "[laughs] Elle a répondu : « Peu cher ? Deux cents dollars, le radiateur ! ».",
+      "times": [
+        [136.93, 137.01],
+        [137.05, 137.09],
+        [137.17, 137.99],
+        [138, 138.13],
+        [138.21, 139.04],
+        [139.06, 139.17],
+        [139.25, 139.41],
+        [139.49, 139.85],
+        [139.89, 139.93],
+        [139.97, 140.81]
+      ]
+    },
+    {
+      "id": "l40",
+      "speaker": "Lucas",
+      "text": "Ils se sont bien entendus, au moins ?",
+      "pt": "Pelo menos eles se deram bem?",
+      "say": "[laughs] Ils se sont bien entendus, au moins ?",
+      "times": [
+        [141.71, 141.82],
+        [141.86, 141.9],
+        [141.98, 142.14],
+        [142.19, 142.3],
+        [142.38, 142.74],
+        [142.78, 142.86],
+        [142.9, 143.24]
+      ]
+    },
+    {
+      "id": "l41",
+      "speaker": "Camille",
+      "text": "À merveille. Ils ont parlé trois heures sans se comprendre.",
+      "pt": "Às mil maravilhas. Conversaram três horas sem se entender.",
+      "times": [
+        [143.59, 143.67],
+        [143.83, 144.63],
+        [144.68, 144.79],
+        [144.87, 144.95],
+        [145.03, 145.35],
+        [145.47, 145.75],
+        [145.83, 146.15],
+        [146.23, 146.31],
+        [146.35, 146.39],
+        [146.47, 147.11]
+      ]
+    },
+    {
+      "id": "l42",
+      "speaker": "Lucas",
+      "text": "C'est la définition d'un repas de famille.",
+      "pt": "É a definição de uma refeição em família.",
+      "times": [
+        [147.44, 147.6],
+        [147.68, 147.76],
+        [147.84, 148.4],
+        [148.48, 148.56],
+        [148.64, 148.84],
+        [148.88, 148.96],
+        [149.01, 149.48]
+      ]
+    },
+    {
+      "id": "l43",
+      "speaker": "Camille",
+      "text": "Elle m'a encore laissé un mot ce matin. Je n'ose plus rien lire sans interprète.",
+      "pt": "Ela me deixou mais um bilhete hoje de manhã. Não tenho mais coragem de ler nada sem intérprete.",
+      "times": [
+        [149.85, 149.97],
+        [150.01, 150.09],
+        [150.21, 150.41],
+        [150.45, 150.73],
+        [150.77, 150.81],
+        [150.89, 150.97],
+        [151.05, 151.13],
+        [151.21, 151.85],
+        [151.89, 151.93],
+        [152.01, 152.33],
+        [152.41, 152.49],
+        [152.61, 152.73],
+        [152.81, 152.97],
+        [153.05, 153.21],
+        [153.37, 154.01]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Que veut dire « barrer la porte » au Québec ?",
+      "options": [
+        "La fermer à clé",
+        "La peindre",
+        "La bloquer avec une planche"
+      ],
+      "answer": "La fermer à clé",
+      "why": "Barrer, c'est fermer à clé.",
+      "lineId": "l6"
+    },
+    {
+      "text": "Comment se forme « relou » ?",
+      "options": [
+        "En inversant les syllabes de « lourd »",
+        "En raccourcissant « relation »",
+        "À partir du breton"
+      ],
+      "answer": "En inversant les syllabes de « lourd »",
+      "why": "É verlan: lourd vira relou, e femme vira meuf.",
+      "lineId": "l29"
+    },
+    {
+      "text": "Que sous-entend la mère avec « ben prudente » ?",
+      "options": [
+        "Que la porte est solide",
+        "Que Camille est un peu étrange",
+        "Que Camille est un modèle"
+      ],
+      "answer": "Que Camille est un peu étrange",
+      "why": "Um eufemismo gentil: Lucas traduz como “ela te acha estranha”.",
+      "lineId": "l9"
+    }
+  ],
+  "choice": {
+    "prompt": "Último bilhete da mãe do Lucas. Ouça e explique a Camille o que ela quis dizer.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-86-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Écoute : « Je m'en vais magasiner tantôt. Je serai revenue pour souper ».",
+        "pt": "Escute: “Vou magasiner tantôt. Estarei de volta para o souper”.",
+        "times": [
+          [0.3, 1.28],
+          [1.3, 1.38],
+          [1.42, 1.5],
+          [1.58, 1.66],
+          [1.74, 2.14],
+          [2.26, 2.86],
+          [2.9, 2.94],
+          [3.02, 3.18],
+          [3.22, 3.5],
+          [3.54, 3.58],
+          [3.66, 4.36]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Elle va travailler dans un magasin ? Et elle revient manger une soupe à minuit ?",
+        "pt": "Ela vai trabalhar numa loja? E volta para tomar uma sopa à meia-noite?",
+        "times": [
+          [4.79, 4.91],
+          [4.95, 5.03],
+          [5.11, 5.43],
+          [5.48, 5.59],
+          [5.63, 5.67],
+          [5.79, 6.58],
+          [6.6, 6.63],
+          [6.71, 6.79],
+          [6.87, 7.11],
+          [7.19, 7.35],
+          [7.43, 7.51],
+          [7.55, 7.75],
+          [7.79, 7.83],
+          [7.91, 8.41]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Non ! Souviens-toi du café, le premier mois : le déjeuner, le dîner, le souper !",
+        "pt": "Não! Lembre-se do café, no primeiro mês: o déjeuner, o dîner, o souper!",
+        "times": [
+          [8.72, 9.52],
+          [9.68, 10.08],
+          [10.16, 10.24],
+          [10.32, 10.8],
+          [10.88, 10.96],
+          [11.04, 11.28],
+          [11.32, 12.03],
+          [12.05, 12.08],
+          [12.16, 12.96],
+          [13, 13.04],
+          [13.2, 13.84],
+          [13.88, 13.92],
+          [14.08, 14.72]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Elle va faire des achats tout à l'heure et rentrera pour le repas du soir.",
+        "pt": "Ela vai fazer compras mais tarde e voltará para o jantar.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "J'ai tout compris ! Je mets la table pour… dix-sept heures ?",
+            "pt": "Entendi tudo! Ponho a mesa para... as cinco da tarde?",
+            "say": "[warmly] J'ai tout compris ! Je mets la table pour… dix-sept heures ?",
+            "times": [
+              [15.86, 16.12],
+              [16.24, 16.36],
+              [16.48, 17.27],
+              [17.29, 17.32],
+              [17.4, 17.48],
+              [17.56, 17.64],
+              [17.72, 18.04],
+              [18.44, 18.87],
+              [18.89, 19.16],
+              [19.24, 19.74]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Lucas",
+            "text": "Tu es prête pour Montréal, Camille !",
+            "pt": "Você está pronta para Montreal, Camille!",
+            "times": [
+              [20.05, 20.13],
+              [20.21, 20.37],
+              [20.45, 20.69],
+              [20.77, 20.85],
+              [20.93, 21.41],
+              [21.49, 22.13]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Elle a trouvé un emploi dans un magasin et mangera sur place.",
+        "pt": "Ela arranjou um emprego numa loja e vai comer lá.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "À soixante ans, en vacances ? Elle est courageuse, mais non !",
+            "pt": "Aos sessenta anos, de férias? Ela é corajosa, mas não!",
+            "say": "[surprised] À soixante ans, en vacances ? Elle est courageuse, mais non !",
+            "times": [
+              [23.34, 23.37],
+              [23.41, 23.85],
+              [23.93, 24.25],
+              [24.33, 24.41],
+              [24.53, 25.48],
+              [25.5, 25.61],
+              [25.69, 25.77],
+              [25.9, 26.65],
+              [26.69, 26.89],
+              [26.97, 27.61]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Elle part pour toujours et veut une soupe d'adieu.",
+        "pt": "Ela vai embora para sempre e quer uma sopa de despedida.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "J'ai pleuré dans la soupe pour rien, alors ?",
+            "pt": "Então chorei na sopa à toa?",
+            "say": "[surprised] J'ai pleuré dans la soupe pour rien, alors ?",
+            "times": [
+              [28.69, 28.93],
+              [29.01, 29.25],
+              [29.29, 29.37],
+              [29.41, 29.49],
+              [29.57, 29.81],
+              [29.89, 29.97],
+              [30.05, 30.33],
+              [30.37, 31.09]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

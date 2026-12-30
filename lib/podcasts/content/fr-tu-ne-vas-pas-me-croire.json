@@ -1,0 +1,698 @@
+{
+  "id": "fr-tu-ne-vas-pas-me-croire",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-133",
+  "title": "Tu ne vas pas me croire",
+  "titlePt": "Você não vai acreditar",
+  "goal": "Siga a manhã mais atrapalhada do Lucas, na ordem certa.",
+  "image": {
+    "src": "/images/lessons/musica-tema-33.webp",
+    "alt": "Lucas e o carteiro riem sentados na rua enquanto o ônibus vai embora"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-33.mp3",
+  "duration": 83.7,
+  "words": [
+    {
+      "word": "le facteur",
+      "pt": "o carteiro"
+    },
+    {
+      "word": "une lettre",
+      "pt": "uma carta"
+    },
+    {
+      "word": "ramasser",
+      "pt": "recolher"
+    },
+    {
+      "word": "rater le bus",
+      "pt": "perder o ônibus"
+    }
+  ],
+  "question": {
+    "text": "Por que Lucas perdeu o ônibus duas vezes?",
+    "options": [
+      "Primeiro dormiu demais, depois ajudou um carteiro.",
+      "O ônibus não parou.",
+      "Ele foi ao ponto errado."
+    ],
+    "answer": "Primeiro dormiu demais, depois ajudou um carteiro.",
+    "why": "Ele acordou tarde e depois trombou com o carteiro."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille, tu ne vas pas me croire !",
+      "pt": "Camille, você não vai acreditar!",
+      "say": "[excited] Camille, tu ne vas pas me croire !",
+      "times": [
+        [5.53, 6.17],
+        [6.25, 6.33],
+        [6.37, 6.41],
+        [6.53, 6.65],
+        [6.73, 6.81],
+        [6.85, 6.89],
+        [6.97, 7.67]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Qu'est-ce qui s'est passé ?",
+      "pt": "O que aconteceu?",
+      "times": [
+        [8.02, 8.18],
+        [8.22, 8.26],
+        [8.34, 8.5],
+        [8.62, 9.16]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "D'abord, je me suis levé en retard. Le réveil n'a pas sonné.",
+      "pt": "Primeiro, eu me levantei atrasado. O despertador não tocou.",
+      "times": [
+        [9.47, 10.11],
+        [10.19, 10.27],
+        [10.31, 10.35],
+        [10.43, 10.51],
+        [10.59, 10.75],
+        [10.79, 10.83],
+        [10.91, 11.55],
+        [11.59, 11.63],
+        [11.71, 11.95],
+        [11.99, 12.19],
+        [12.27, 12.35],
+        [12.43, 12.81]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Le réveil, bien sûr.",
+      "pt": "O despertador, claro.",
+      "say": "[sarcastic] Le réveil, bien sûr.",
+      "times": [
+        [13.24, 13.32],
+        [13.4, 14.28],
+        [14.32, 14.6],
+        [14.64, 15.4]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Puis je me suis habillé très vite, et j'ai couru.",
+      "pt": "Depois me vesti bem rápido e corri.",
+      "times": [
+        [15.67, 15.89],
+        [16.13, 16.17],
+        [16.21, 16.25],
+        [16.29, 16.45],
+        [16.53, 16.85],
+        [16.93, 17.09],
+        [17.17, 17.65],
+        [17.69, 17.73],
+        [17.81, 17.97],
+        [18.05, 18.53]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Tu n'as pas mangé ?",
+      "pt": "Você não comeu?",
+      "times": [
+        [18.78, 18.94],
+        [18.97, 19.1],
+        [19.14, 19.18],
+        [19.22, 19.78]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Si, une banane… et un peu de ma cravate.",
+      "pt": "Comi, uma banana... e um pouco da minha gravata.",
+      "times": [
+        [20.15, 20.71],
+        [20.79, 20.87],
+        [20.95, 21.75],
+        [21.91, 22.07],
+        [22.15, 22.23],
+        [22.27, 22.34],
+        [22.36, 22.39],
+        [22.47, 22.55],
+        [22.59, 23.19]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Et tu as raté le bus.",
+      "pt": "E você perdeu o ônibus.",
+      "say": "[laughs] Et tu as raté le bus.",
+      "times": [
+        [24.12, 24.16],
+        [24.24, 24.32],
+        [24.4, 24.48],
+        [24.6, 24.8],
+        [24.84, 24.88],
+        [24.96, 25.42]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Oui. Ensuite, un autre bus est arrivé. J'ai couru encore… et je n'ai pas vu le facteur.",
+      "pt": "Sim. Em seguida, chegou outro ônibus. Corri de novo... e não vi o carteiro.",
+      "times": [
+        [25.85, 26.17],
+        [26.65, 27.29],
+        [27.41, 27.53],
+        [27.61, 27.85],
+        [27.93, 28.09],
+        [28.17, 28.25],
+        [28.37, 28.65],
+        [29.05, 29.29],
+        [29.41, 29.61],
+        [29.73, 30.57],
+        [30.61, 30.65],
+        [30.69, 30.73],
+        [30.78, 30.89],
+        [30.97, 31.05],
+        [31.09, 31.13],
+        [31.17, 31.21],
+        [31.29, 32.01]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Tu regardais où ?",
+      "pt": "Para onde você estava olhando?",
+      "times": [
+        [32.26, 32.42],
+        [32.5, 32.9],
+        [32.98, 33.24]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Je regardais le chauffeur. Il m'a souri !",
+      "pt": "Estava olhando para o motorista. Ele sorriu para mim!",
+      "times": [
+        [33.71, 33.79],
+        [33.87, 34.15],
+        [34.19, 34.23],
+        [34.27, 35.07],
+        [35.15, 35.23],
+        [35.31, 35.47],
+        [35.55, 36.05]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Oh non ! Il est tombé ?",
+      "pt": "Ah, não! Ele caiu?",
+      "say": "[gasps] Oh non ! Il est tombé ?",
+      "times": [
+        [36.92, 37],
+        [37.08, 37.6],
+        [37.72, 37.8],
+        [37.84, 37.88],
+        [37.96, 38.54]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Nous sommes tombés tous les deux ! Et deux cents lettres sont tombées dans la rue.",
+      "pt": "Nós dois caímos! E duzentas cartas caíram na rua.",
+      "times": [
+        [38.93, 39.01],
+        [39.09, 39.33],
+        [39.37, 39.81],
+        [39.85, 39.97],
+        [40.05, 40.13],
+        [40.21, 40.85],
+        [40.93, 41.01],
+        [41.09, 41.25],
+        [41.33, 41.49],
+        [41.57, 41.81],
+        [41.89, 42.05],
+        [42.13, 42.37],
+        [42.4, 42.45],
+        [42.53, 42.61],
+        [42.69, 43.03]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Vous vous êtes fait mal ?",
+      "pt": "Vocês se machucaram?",
+      "times": [
+        [43.34, 43.5],
+        [43.58, 43.66],
+        [43.74, 43.82],
+        [43.9, 43.98],
+        [44.1, 44.46]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Non. On s'est assis par terre, et on a ri.",
+      "pt": "Não. Nós nos sentamos no chão e rimos.",
+      "say": "[laughs] Non. On s'est assis par terre, et on a ri.",
+      "times": [
+        [45.35, 45.59],
+        [45.91, 46.07],
+        [46.11, 46.23],
+        [46.31, 46.55],
+        [46.63, 46.71],
+        [46.79, 47.27],
+        [47.31, 47.35],
+        [47.43, 47.51],
+        [47.59, 47.67],
+        [47.75, 48.17]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Et les gens, dans la rue ?",
+      "pt": "E as pessoas na rua?",
+      "times": [
+        [48.48, 48.56],
+        [48.64, 48.72],
+        [48.8, 49.04],
+        [49.08, 49.16],
+        [49.2, 49.28],
+        [49.36, 49.76]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Ils nous ont pris en photo. Une dame a applaudi !",
+      "pt": "Tiraram fotos da gente. Uma senhora aplaudiu!",
+      "times": [
+        [50.05, 50.13],
+        [50.17, 50.25],
+        [50.33, 50.41],
+        [50.45, 50.57],
+        [50.61, 50.65],
+        [50.73, 51.21],
+        [51.37, 51.61],
+        [51.65, 51.85],
+        [51.89, 51.93],
+        [52.05, 52.79]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Et le bus ?",
+      "pt": "E o ônibus?",
+      "times": [
+        [53.06, 53.14],
+        [53.18, 53.22],
+        [53.3, 53.78]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Il est parti. On n'a pas bougé, on a dit au revoir.",
+      "pt": "Foi embora. Nem nos mexemos, demos tchau.",
+      "say": "[sighs] Il est parti. On n'a pas bougé, on a dit au revoir.",
+      "times": [
+        [54.95, 54.99],
+        [55.07, 55.15],
+        [55.27, 55.63],
+        [56.11, 56.19],
+        [56.24, 56.35],
+        [56.39, 56.43],
+        [56.51, 57.23],
+        [57.27, 57.31],
+        [57.39, 57.47],
+        [57.51, 57.55],
+        [57.63, 57.67],
+        [57.71, 58.39]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Et après ?",
+      "pt": "E depois?",
+      "times": [
+        [58.68, 58.76],
+        [58.84, 59.4]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Après, on a ramassé les lettres. Et j'ai trouvé une lettre… pour moi !",
+      "pt": "Depois, recolhemos as cartas. E achei uma carta... para mim!",
+      "times": [
+        [59.85, 60.37],
+        [60.45, 60.53],
+        [60.57, 60.61],
+        [60.69, 61.01],
+        [61.09, 61.17],
+        [61.25, 61.69],
+        [61.89, 61.97],
+        [62.01, 62.13],
+        [62.21, 62.45],
+        [62.49, 62.53],
+        [62.61, 63.25],
+        [63.33, 63.41],
+        [63.49, 63.97]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Une lettre pour toi ? Dans la rue ?",
+      "pt": "Uma carta para você? Na rua?",
+      "say": "[surprised] Une lettre pour toi ? Dans la rue ?",
+      "times": [
+        [64.3, 64.46],
+        [64.54, 64.78],
+        [64.94, 65.02],
+        [65.18, 65.79],
+        [65.85, 65.9],
+        [65.98, 66.06],
+        [66.14, 66.54]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Oui ! Le facteur m'a dit : « Voilà, monsieur, livraison rapide ! ».",
+      "pt": "Sim! O carteiro me disse: “Pronto, senhor, entrega rápida!”.",
+      "times": [
+        [66.91, 67.62],
+        [67.64, 67.67],
+        [67.75, 68.07],
+        [68.11, 68.23],
+        [68.31, 68.89],
+        [68.91, 69.16],
+        [69.19, 69.83],
+        [69.91, 70.31],
+        [70.39, 71.01]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Et c'était de qui ?",
+      "pt": "E era de quem?",
+      "say": "[excited] [laughs] Et c'était de qui ?",
+      "times": [
+        [72.2, 72.24],
+        [72.32, 72.56],
+        [72.64, 72.72],
+        [72.8, 73.2]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "De mon patron. Il a écrit : « Lucas, vous arrivez trop souvent en retard ».",
+      "pt": "Do meu chefe. Ele escreveu: “Lucas, o senhor chega atrasado vezes demais”.",
+      "say": "[groans] De mon patron. Il a écrit : « Lucas, vous arrivez trop souvent en retard ».",
+      "times": [
+        [74.37, 74.41],
+        [74.49, 74.65],
+        [74.77, 75.61],
+        [75.65, 75.69],
+        [75.77, 75.85],
+        [75.93, 76.78],
+        [76.83, 77.37],
+        [77.45, 77.53],
+        [77.61, 78.01],
+        [78.05, 78.33],
+        [78.37, 78.65],
+        [78.69, 78.73],
+        [78.85, 79.29]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Au moins, tu l'as reçue à l'heure !",
+      "pt": "Pelo menos essa chegou na hora!",
+      "say": "[laughs] Au moins, tu l'as reçue à l'heure !",
+      "times": [
+        [80.74, 80.82],
+        [80.86, 81.22],
+        [81.26, 81.3],
+        [81.38, 81.46],
+        [81.54, 81.82],
+        [81.86, 81.94],
+        [81.98, 82.5]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Por que ele se atrasou no começo?",
+      "options": [
+        "O elevador quebrou.",
+        "Ele perdeu a chave.",
+        "O despertador não tocou."
+      ],
+      "answer": "O despertador não tocou.",
+      "why": "Le réveil n'a pas sonné.",
+      "lineId": "l5"
+    },
+    {
+      "text": "O que os dois fizeram depois da queda?",
+      "options": [
+        "Brigaram",
+        "Foram ao médico",
+        "Sentaram no chão e riram"
+      ],
+      "answer": "Sentaram no chão e riram",
+      "why": "On s'est assis par terre, et on a ri.",
+      "lineId": "l17"
+    },
+    {
+      "text": "O que dizia a carta?",
+      "options": [
+        "Que ele ganhou um prêmio",
+        "Que o aluguel subiu",
+        "Que ele chega atrasado demais"
+      ],
+      "answer": "Que ele chega atrasado demais",
+      "why": "Uma carta sobre atrasos que ele recebeu por estar atrasado.",
+      "lineId": "l27"
+    }
+  ],
+  "choice": {
+    "prompt": "O chefe pergunta o que aconteceu. Escolha a versão verdadeira.",
+    "caller": "Lucas",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-33-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Je dois dire la vérité, et dans le bon ordre.",
+        "pt": "Preciso dizer a verdade, e na ordem certa.",
+        "times": [
+          [0.3, 0.46],
+          [0.5, 0.62],
+          [0.7, 0.78],
+          [0.86, 0.94],
+          [0.98, 1.74],
+          [1.86, 1.98],
+          [2.06, 2.14],
+          [2.18, 2.22],
+          [2.3, 2.38],
+          [2.46, 2.78]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Le premier bus, puis le facteur, et finalement… les lettres.",
+        "pt": "O primeiro ônibus, depois o carteiro, e finalmente... as cartas.",
+        "times": [
+          [3.33, 3.51],
+          [3.59, 3.83],
+          [3.91, 4.55],
+          [4.63, 4.79],
+          [4.87, 4.95],
+          [5.03, 5.91],
+          [5.99, 6.07],
+          [6.23, 7.19],
+          [7.27, 7.35],
+          [7.43, 7.89]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Oui. Et tu n'as pas pris le deuxième bus !",
+        "pt": "Sim. E você não pegou o segundo ônibus!",
+        "times": [
+          [8.32, 8.64],
+          [9.04, 9.12],
+          [9.2, 9.28],
+          [9.31, 9.52],
+          [9.6, 9.68],
+          [9.72, 9.84],
+          [9.92, 10],
+          [10.08, 10.32],
+          [10.4, 11.04]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "J'ai ramassé des lettres, puis j'ai raté le premier bus.",
+        "pt": "Recolhi cartas e depois perdi o primeiro ônibus.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Il m'a dit : « Dans quel ordre, monsieur Gagné ? Recommencez ! ».",
+            "pt": "Ele me disse: “Em que ordem, senhor Gagné? Comece de novo!”.",
+            "say": "[surprised] Il m'a dit : « Dans quel ordre, monsieur Gagné ? Recommencez ! ».",
+            "times": [
+              [12.12, 12.2],
+              [12.24, 12.36],
+              [12.44, 12.87],
+              [12.9, 13],
+              [13.08, 13.24],
+              [13.32, 13.52],
+              [13.56, 13.72],
+              [13.8, 14.49],
+              [14.55, 15.32]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "J'ai pris le deuxième bus, et il est tombé en panne.",
+        "pt": "Peguei o segundo ônibus, e ele quebrou.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Il a regardé mon pantalon et il a dit : « Et les timbres sur votre pantalon ? ».",
+            "pt": "Ele olhou a minha calça e disse: “E os selos na sua calça?”.",
+            "say": "[surprised] Il a regardé mon pantalon et il a dit : « Et les timbres sur votre pantalon ? ».",
+            "times": [
+              [16.56, 16.64],
+              [16.68, 16.72],
+              [16.8, 17.2],
+              [17.28, 17.36],
+              [17.44, 17.76],
+              [17.84, 17.92],
+              [17.96, 18],
+              [18.08, 18.16],
+              [18.24, 18.82],
+              [18.83, 18.88],
+              [18.96, 19.12],
+              [19.2, 19.44],
+              [19.52, 19.6],
+              [19.68, 19.84],
+              [19.92, 20.56]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "J'ai raté le bus, puis je suis tombé, et ensuite j'ai ramassé des lettres.",
+        "pt": "Perdi o ônibus, depois caí e em seguida recolhi cartas.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Et il m'a cru ! Il a même souri !",
+            "pt": "E ele acreditou! Até sorriu!",
+            "say": "[excited] Et il m'a cru ! Il a même souri !",
+            "times": [
+              [21.7, 21.72],
+              [21.8, 21.88],
+              [21.92, 22.12],
+              [22.16, 22.81],
+              [22.87, 22.92],
+              [23, 23.08],
+              [23.24, 23.4],
+              [23.44, 24.02]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Camille",
+            "text": "Pourquoi ?",
+            "pt": "Por quê?",
+            "times": [
+              [24.49, 25.19]
+            ]
+          },
+          {
+            "id": "f3-3",
+            "speaker": "Lucas",
+            "text": "Le facteur est venu au bureau. Il a apporté des croissants !",
+            "pt": "O carteiro veio ao escritório. Trouxe croissants!",
+            "times": [
+              [25.5, 25.58],
+              [25.66, 25.98],
+              [26.02, 26.06],
+              [26.1, 26.22],
+              [26.26, 26.3],
+              [26.38, 26.94],
+              [26.98, 27.02],
+              [27.1, 27.15],
+              [27.21, 27.5],
+              [27.54, 27.58],
+              [27.66, 28.46]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

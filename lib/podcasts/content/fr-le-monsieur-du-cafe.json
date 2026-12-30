@@ -1,0 +1,695 @@
+{
+  "id": "fr-le-monsieur-du-cafe",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-079",
+  "title": "Le monsieur du café",
+  "titlePt": "O senhor do café",
+  "goal": "Descubra quem é o homem simpático da máquina de café.",
+  "image": {
+    "src": "/images/lessons/musica-tema-20.webp",
+    "alt": "A equipe do escritório recebe Lucas dançando no primeiro dia"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-20.mp3",
+  "duration": 78.78,
+  "words": [
+    {
+      "word": "un collègue, une collègue",
+      "pt": "um colega, uma colega"
+    },
+    {
+      "word": "le directeur",
+      "pt": "o diretor"
+    },
+    {
+      "word": "nouveau",
+      "pt": "novo"
+    },
+    {
+      "word": "un bureau",
+      "pt": "um escritório"
+    }
+  ],
+  "question": {
+    "text": "Quem era o senhor do café?",
+    "options": [
+      "Um cliente",
+      "O diretor da empresa",
+      "O novo garçom"
+    ],
+    "answer": "O diretor da empresa",
+    "why": "Lucas pediu café ao chefe sem saber."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Alors, ton nouveau travail ?",
+      "pt": "E aí, o seu novo trabalho?",
+      "times": [
+        [5.45, 6.09],
+        [6.17, 6.25],
+        [6.28, 6.49],
+        [6.53, 6.97]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Super ! Mes collègues sont très gentils.",
+      "pt": "Ótimo! Os meus colegas são muito legais.",
+      "say": "[excited] Super ! Mes collègues sont très gentils.",
+      "times": [
+        [7.62, 8.55],
+        [8.61, 8.66],
+        [8.74, 8.98],
+        [9.02, 9.3],
+        [9.38, 9.54],
+        [9.62, 10.28]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Qui est-ce ? Qu'est-ce qu'ils font ?",
+      "pt": "Quem são? O que eles fazem?",
+      "times": [
+        [10.59, 10.67],
+        [10.75, 11.31],
+        [11.39, 11.55],
+        [11.63, 11.79],
+        [11.87, 12.25]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Sofia est graphiste. Elle vient de Marseille.",
+      "pt": "A Sofia é designer. Ela vem de Marselha.",
+      "times": [
+        [12.52, 12.92],
+        [12.96, 13],
+        [13.16, 13.88],
+        [13.92, 14],
+        [14.04, 14.12],
+        [14.16, 14.2],
+        [14.24, 14.88]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Et elle travaille où ?",
+      "pt": "E onde ela trabalha?",
+      "times": [
+        [15.25, 15.33],
+        [15.41, 15.49],
+        [15.53, 15.89],
+        [15.93, 16.33]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "À côté de moi. Elle dessine, et moi, je regarde !",
+      "pt": "Do meu lado. Ela desenha, e eu olho!",
+      "times": [
+        [16.62, 16.7],
+        [16.74, 16.9],
+        [16.94, 16.98],
+        [17.02, 17.58],
+        [17.62, 17.74],
+        [17.86, 18.46],
+        [18.54, 18.62],
+        [18.7, 19.1],
+        [19.14, 19.18],
+        [19.26, 20]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Et les autres ?",
+      "pt": "E os outros?",
+      "times": [
+        [20.31, 20.39],
+        [20.47, 20.55],
+        [20.63, 21.19]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Julien est informaticien. Il vient de Lille.",
+      "pt": "O Julien é da informática. Ele vem de Lille.",
+      "times": [
+        [21.52, 21.84],
+        [21.92, 22],
+        [22.16, 23.04],
+        [23.08, 23.12],
+        [23.2, 23.36],
+        [23.4, 23.44],
+        [23.52, 23.96]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Il est sympa ?",
+      "pt": "Ele é legal?",
+      "times": [
+        [24.41, 24.49],
+        [24.53, 24.57],
+        [24.65, 25.27]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Oui, mais il parle beaucoup. Même à son ordinateur !",
+      "pt": "É, mas fala muito. Até com o computador!",
+      "times": [
+        [25.62, 26.1],
+        [26.18, 26.5],
+        [26.62, 26.74],
+        [26.82, 27.06],
+        [27.1, 27.86],
+        [27.94, 28.1],
+        [28.18, 28.22],
+        [28.26, 28.42],
+        [28.66, 29.22]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "C'est tout ?",
+      "pt": "Só isso?",
+      "times": [
+        [29.71, 29.87],
+        [29.99, 30.39]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Non, il y a aussi le monsieur du café.",
+      "pt": "Não, tem também o senhor do café.",
+      "times": [
+        [30.76, 31.24],
+        [31.32, 31.4],
+        [31.44, 31.48],
+        [31.52, 31.56],
+        [31.64, 31.76],
+        [31.8, 31.88],
+        [31.96, 32.12],
+        [32.2, 32.28],
+        [32.36, 32.76]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Le monsieur du café ?",
+      "pt": "O senhor do café?",
+      "say": "[curious] Le monsieur du café ?",
+      "times": [
+        [33.25, 33.33],
+        [33.49, 33.81],
+        [33.89, 33.97],
+        [34.05, 34.77]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Oui ! Il est à côté de la machine. Il est sympa !",
+      "pt": "Sim! Ele fica ao lado da máquina. É simpático!",
+      "times": [
+        [35.1, 35.77],
+        [35.79, 35.82],
+        [35.9, 35.98],
+        [36.06, 36.09],
+        [36.11, 36.26],
+        [36.3, 36.33],
+        [36.35, 36.38],
+        [36.46, 37.18],
+        [37.22, 37.26],
+        [37.34, 37.42],
+        [37.46, 37.94]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Il vient d'où ?",
+      "pt": "De onde ele vem?",
+      "times": [
+        [38.39, 38.47],
+        [38.55, 38.71],
+        [38.75, 39.05]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Je ne sais pas. Il a une belle cravate.",
+      "pt": "Não sei. Ele tem uma gravata bonita.",
+      "times": [
+        [39.6, 39.68],
+        [39.72, 39.76],
+        [39.84, 40],
+        [40.12, 40.64],
+        [40.72, 40.8],
+        [40.84, 40.88],
+        [41, 41.12],
+        [41.17, 41.28],
+        [41.36, 41.96]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Une cravate ? Pour faire le café ?",
+      "pt": "Uma gravata? Para fazer café?",
+      "say": "[suspicious] Une cravate ? Pour faire le café ?",
+      "times": [
+        [42.53, 42.57],
+        [42.65, 43.66],
+        [43.72, 43.77],
+        [43.81, 43.93],
+        [44.01, 44.09],
+        [44.17, 44.67]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Oui ! Quel professionnel !",
+      "pt": "Sim! Que profissional!",
+      "times": [
+        [45.22, 45.97],
+        [45.99, 46.26],
+        [46.54, 47.3]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Et qu'est-ce que tu dis au monsieur ?",
+      "pt": "E o que você diz a esse senhor?",
+      "times": [
+        [47.83, 47.95],
+        [48.11, 48.27],
+        [48.31, 48.35],
+        [48.43, 48.51],
+        [48.59, 48.75],
+        [48.79, 48.83],
+        [48.95, 49.46]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Je dis : « Un café sans sucre, s'il vous plaît ! ».",
+      "pt": "Eu digo: “Um café sem açúcar, por favor!”.",
+      "say": "[cheerfully] Je dis : « Un café sans sucre, s'il vous plaît ! ».",
+      "times": [
+        [49.8, 49.88],
+        [49.96, 50.54],
+        [50.55, 50.6],
+        [50.68, 50.92],
+        [51, 51.16],
+        [51.24, 51.52],
+        [51.56, 51.64],
+        [51.72, 51.8],
+        [51.88, 52.2]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Et il fait le café ?",
+      "pt": "E ele faz o café?",
+      "times": [
+        [52.67, 52.69],
+        [52.77, 52.93],
+        [53.01, 53.09],
+        [53.13, 53.17],
+        [53.25, 53.71]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Oui ! Et Sofia devient toute blanche.",
+      "pt": "Sim! E a Sofia fica toda branca.",
+      "say": "[confused] Oui ! Et Sofia devient toute blanche.",
+      "times": [
+        [54.29, 54.97],
+        [54.99, 55.02],
+        [55.1, 55.42],
+        [55.5, 55.9],
+        [55.94, 56.14],
+        [56.18, 56.78]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Et les autres, ils font quoi ?",
+      "pt": "E os outros, fazem o quê?",
+      "times": [
+        [57.19, 57.27],
+        [57.35, 57.43],
+        [57.51, 57.99],
+        [58.07, 58.15],
+        [58.23, 58.31],
+        [58.43, 58.81]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Ils se lèvent. Ils disent « bonjour, monsieur ».",
+      "pt": "Eles se levantam. Dizem “bom dia, senhor”.",
+      "times": [
+        [59.08, 59.2],
+        [59.28, 59.36],
+        [59.4, 60.08],
+        [60.13, 60.24],
+        [60.36, 60.56],
+        [60.88, 61.28],
+        [61.36, 61.88]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Lucas… comment il s'appelle ?",
+      "pt": "Lucas... como ele se chama?",
+      "say": "[worried] Lucas… comment il s'appelle ?",
+      "times": [
+        [62.41, 63.29],
+        [63.41, 63.53],
+        [63.61, 63.69],
+        [63.73, 64.41]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Monsieur Dubois.",
+      "pt": "Senhor Dubois.",
+      "times": [
+        [64.82, 65.06],
+        [65.14, 65.7]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Et l'entreprise, elle s'appelle comment ?",
+      "pt": "E a empresa, como se chama?",
+      "say": "[nervous] Et l'entreprise, elle s'appelle comment ?",
+      "times": [
+        [66.19, 66.35],
+        [66.43, 67.31],
+        [67.39, 67.47],
+        [67.51, 67.79],
+        [67.95, 68.39]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Dubois et… oh non.",
+      "pt": "Dubois e... ah, não.",
+      "say": "[gasps] Dubois et… oh non.",
+      "times": [
+        [69.6, 69.96],
+        [70.04, 70.76],
+        [70.84, 71.08],
+        [71.24, 71.84]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "C'est ton directeur !",
+      "pt": "É o seu diretor!",
+      "say": "[laughs] C'est ton directeur !",
+      "times": [
+        [72.69, 72.85],
+        [72.93, 73.01],
+        [73.09, 73.97]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Et demain, je voulais du chocolat chaud !",
+      "pt": "E amanhã eu queria chocolate quente!",
+      "say": "[groans] Et demain, je voulais du chocolat chaud !",
+      "times": [
+        [75.3, 75.34],
+        [75.5, 75.86],
+        [75.9, 75.94],
+        [75.98, 76.22],
+        [76.3, 76.38],
+        [76.42, 76.78],
+        [76.94, 77.58]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "De onde vem Sofia?",
+      "options": [
+        "De Lille",
+        "De Montreal",
+        "De Marselha"
+      ],
+      "answer": "De Marselha",
+      "why": "Elle vient de Marseille.",
+      "lineId": "l6"
+    },
+    {
+      "text": "Por que Sofia fica branca?",
+      "options": [
+        "Porque está com frio.",
+        "Porque não gosta de café.",
+        "Porque Lucas está dando ordens ao chefe."
+      ],
+      "answer": "Porque Lucas está dando ordens ao chefe.",
+      "why": "Ela sabe quem é o senhor do café.",
+      "lineId": "l24"
+    },
+    {
+      "text": "O que faz Camille descobrir?",
+      "options": [
+        "A roupa dele",
+        "O sotaque dele",
+        "O nome da empresa"
+      ],
+      "answer": "O nome da empresa",
+      "why": "A empresa se chama Dubois, como ele.",
+      "lineId": "l30"
+    }
+  ],
+  "choice": {
+    "prompt": "No dia seguinte, Lucas precisa entregar uma pasta à chefe da equipe. Ouça e escolha.",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-20-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "La cheffe s'appelle Karima. Elle vient de Lyon.",
+        "pt": "A chefe se chama Karima. Ela vem de Lyon.",
+        "times": [
+          [0.3, 0.46],
+          [0.54, 0.78],
+          [0.82, 1.1],
+          [1.26, 1.74],
+          [2.06, 2.14],
+          [2.22, 2.38],
+          [2.42, 2.46],
+          [2.54, 2.86]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Il y a trois femmes. Une est médecin, elle travaille à l'hôpital.",
+        "pt": "São três mulheres. Uma é médica, trabalha no hospital.",
+        "times": [
+          [3.23, 3.63],
+          [3.67, 3.7],
+          [3.72, 3.75],
+          [3.83, 4.07],
+          [4.15, 4.67],
+          [4.87, 5.03],
+          [5.07, 5.11],
+          [5.19, 5.83],
+          [5.91, 5.99],
+          [6.03, 6.31],
+          [6.34, 6.36],
+          [6.39, 7.11]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Une vient de Lille, avec Julien. Et une vient de Lyon, elle a un pull jaune.",
+        "pt": "Uma vem de Lille, com o Julien. E uma vem de Lyon, está de blusa amarela.",
+        "times": [
+          [7.44, 7.84],
+          [7.92, 8.08],
+          [8.16, 8.24],
+          [8.28, 8.72],
+          [8.84, 8.96],
+          [9.04, 9.84],
+          [9.92, 10],
+          [10.08, 10.24],
+          [10.32, 10.48],
+          [10.56, 10.64],
+          [10.68, 11.2],
+          [11.28, 11.36],
+          [11.4, 11.44],
+          [11.48, 11.52],
+          [11.6, 11.76],
+          [11.84, 12.4]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "La femme médecin",
+        "pt": "A médica",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Elle regarde le dossier et elle dit : « Vous avez mal où ? ».",
+            "pt": "Ela olha a pasta e diz: “Onde dói?”.",
+            "say": "[surprised] Elle regarde le dossier et elle dit : « Vous avez mal où ? ».",
+            "times": [
+              [13.48, 13.64],
+              [13.76, 13.96],
+              [14, 14.04],
+              [14.08, 14.44],
+              [14.52, 14.6],
+              [14.68, 14.76],
+              [14.84, 15.5],
+              [15.52, 15.64],
+              [15.72, 15.88],
+              [16, 16.12],
+              [16.16, 16.76]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "La femme au pull jaune",
+        "pt": "A mulher de blusa amarela",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Bonjour, Karima. C'est pour vous !",
+            "pt": "Bom dia, Karima. É para a senhora!",
+            "say": "[excited] Bonjour, Karima. C'est pour vous !",
+            "times": [
+              [17.84, 18.32],
+              [18.4, 18.92],
+              [19.04, 19.2],
+              [19.28, 19.36],
+              [19.44, 19.76]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Camille",
+            "text": "Et pas de café ?",
+            "pt": "E nada de café?",
+            "times": [
+              [20.29, 20.41],
+              [20.49, 20.57],
+              [20.61, 20.65],
+              [20.73, 21.21]
+            ]
+          },
+          {
+            "id": "f2-3",
+            "speaker": "Lucas",
+            "text": "Non ! Aujourd'hui, c'est moi, le monsieur du café !",
+            "pt": "Não! Hoje, o senhor do café sou eu!",
+            "times": [
+              [21.62, 22.21],
+              [22.23, 22.9],
+              [22.94, 23.14],
+              [23.22, 23.54],
+              [23.62, 23.74],
+              [23.86, 24.18],
+              [24.26, 24.34],
+              [24.42, 24.9]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "La femme de Lille",
+        "pt": "A mulher de Lille",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Ah, vous êtes la sœur de Julien ? Enchanté !",
+            "pt": "Ah, a senhora é a irmã do Julien? Prazer!",
+            "say": "[surprised] Ah, vous êtes la sœur de Julien ? Enchanté !",
+            "times": [
+              [25.98, 26.22],
+              [26.38, 26.54],
+              [26.62, 26.7],
+              [26.74, 26.78],
+              [26.86, 27.02],
+              [27.06, 27.1],
+              [27.18, 27.95],
+              [28.01, 28.86]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

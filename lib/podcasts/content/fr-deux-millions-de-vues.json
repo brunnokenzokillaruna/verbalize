@@ -1,0 +1,821 @@
+{
+  "id": "fr-deux-millions-de-vues",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-265",
+  "title": "Deux millions de vues",
+  "titlePt": "Dois milhões de visualizações",
+  "goal": "Descubra quem é a verdadeira estrela do vídeo do Lucas.",
+  "image": {
+    "src": "/images/lessons/musica-tema-55.webp",
+    "alt": "Lucas fotografa um gato que dorme num prato e Camille se espanta"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-55.mp3",
+  "duration": 102.92,
+  "words": [
+    {
+      "word": "une vidéo",
+      "pt": "um vídeo"
+    },
+    {
+      "word": "un abonné",
+      "pt": "um seguidor"
+    },
+    {
+      "word": "un commentaire",
+      "pt": "um comentário"
+    },
+    {
+      "word": "derrière",
+      "pt": "atrás"
+    }
+  ],
+  "question": {
+    "text": "Pourquoi la vidéo a-t-elle du succès ?",
+    "options": [
+      "Lucas chante très bien.",
+      "Un acteur célèbre l'a partagée.",
+      "Croissant vole une pizza derrière Lucas."
+    ],
+    "answer": "Croissant vole une pizza derrière Lucas.",
+    "why": "Ninguém reparou na música: todos olham o gato."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille ! Ma chanson a deux millions de vues !",
+      "pt": "Camille! A minha música tem dois milhões de visualizações!",
+      "say": "[excited] Camille ! Ma chanson a deux millions de vues !",
+      "times": [
+        [5.53, 6.28],
+        [6.3, 6.33],
+        [6.41, 6.73],
+        [6.85, 6.97],
+        [7.01, 7.13],
+        [7.21, 7.53],
+        [7.57, 7.61],
+        [7.69, 8.17]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Celle que tu as publiée hier ?",
+      "pt": "Aquela que você publicou ontem?",
+      "times": [
+        [8.58, 8.74],
+        [8.78, 8.82],
+        [8.9, 8.98],
+        [9.02, 9.06],
+        [9.14, 9.46],
+        [9.5, 10]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Celle-là ! Je suis célèbre !",
+      "pt": "Essa mesma! Sou famoso!",
+      "say": "[proud] Celle-là ! Je suis célèbre !",
+      "times": [
+        [10.43, 11.28],
+        [11.34, 11.39],
+        [11.55, 11.79],
+        [11.87, 12.63]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Celle où tu chantes sous la douche ?",
+      "pt": "Aquela em que você canta no chuveiro?",
+      "times": [
+        [13.08, 13.32],
+        [13.35, 13.4],
+        [13.48, 13.56],
+        [13.68, 13.84],
+        [13.88, 13.96],
+        [14, 14.04],
+        [14.12, 14.7]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Non, celle de la cuisine, avec la cuillère comme micro !",
+      "pt": "Não, a da cozinha, com a colher de microfone!",
+      "times": [
+        [15.21, 15.57],
+        [15.65, 15.81],
+        [15.85, 15.89],
+        [15.93, 15.97],
+        [16.05, 16.77],
+        [16.89, 17.01],
+        [17.05, 17.09],
+        [17.17, 17.57],
+        [17.61, 17.73],
+        [17.93, 18.41]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Et tu l'as préparée pendant combien de temps ?",
+      "pt": "E você preparou por quanto tempo?",
+      "times": [
+        [18.7, 18.78],
+        [18.82, 18.86],
+        [18.9, 19.02],
+        [19.1, 19.42],
+        [19.5, 19.74],
+        [19.86, 20.06],
+        [20.14, 20.22],
+        [20.3, 20.72]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Trois minutes. Celles que je prépare longtemps, personne ne les regarde !",
+      "pt": "Três minutos. As que eu preparo muito tempo, ninguém assiste!",
+      "times": [
+        [21.03, 21.15],
+        [21.19, 21.91],
+        [21.95, 22.15],
+        [22.19, 22.23],
+        [22.27, 22.31],
+        [22.39, 22.63],
+        [22.75, 23.27],
+        [23.47, 23.71],
+        [23.75, 23.83],
+        [23.87, 23.91],
+        [24.07, 24.51]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "À mon avis, il faut lire les commentaires.",
+      "pt": "Na minha opinião, é preciso ler os comentários.",
+      "times": [
+        [24.96, 25.04],
+        [25.12, 25.2],
+        [25.36, 25.68],
+        [25.76, 25.84],
+        [25.92, 26],
+        [26.08, 26.24],
+        [26.32, 26.4],
+        [26.56, 27.12]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Celui-ci dit : « Quel talent incroyable ! ».",
+      "pt": "Este diz: “Que talento incrível!”.",
+      "say": "[proud] Celui-ci dit : « Quel talent incroyable ! ».",
+      "times": [
+        [27.61, 28.09],
+        [28.17, 28.67],
+        [28.68, 28.89],
+        [29.05, 29.45],
+        [29.53, 30.47]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Et celui-là ?",
+      "pt": "E aquele?",
+      "times": [
+        [31.02, 31.06],
+        [31.22, 31.8]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Celui-là est écrit en majuscules !",
+      "pt": "Esse está escrito em maiúsculas!",
+      "times": [
+        [32.27, 32.64],
+        [32.7, 32.75],
+        [32.79, 32.99],
+        [33.03, 33.07],
+        [33.15, 33.87]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Alors, il est sérieux. Lis !",
+      "pt": "Então é sério. Leia!",
+      "times": [
+        [34.36, 34.56],
+        [34.6, 34.68],
+        [34.76, 34.84],
+        [34.92, 35.48],
+        [35.56, 36.01]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "« Je l'ai regardée vingt fois. Il est si beau ! »",
+      "pt": "“Assisti vinte vezes. Ele é tão lindo!”",
+      "say": "[excited] « Je l'ai regardée vingt fois. Il est si beau ! »",
+      "times": [
+        [36.35, 36.45],
+        [36.49, 36.61],
+        [36.69, 37.17],
+        [37.25, 37.41],
+        [37.49, 38.05],
+        [38.09, 38.13],
+        [38.21, 38.45],
+        [38.53, 38.69],
+        [38.77, 39.17]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Beau ? Je trouve ça un peu exagéré.",
+      "pt": "Lindo? Acho um pouco exagerado.",
+      "say": "[laughs] Beau ? Je trouve ça un peu exagéré.",
+      "times": [
+        [40.18, 40.89],
+        [40.91, 40.94],
+        [40.98, 41.18],
+        [41.3, 41.42],
+        [41.54, 41.66],
+        [41.7, 41.78],
+        [41.82, 42.52]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Tu es jalouse ! J'ai dix mille nouveaux abonnés.",
+      "pt": "Você está com ciúme! Tenho dez mil novos seguidores.",
+      "say": "[smug] Tu es jalouse ! J'ai dix mille nouveaux abonnés.",
+      "times": [
+        [43.08, 43.11],
+        [43.19, 43.27],
+        [43.39, 44.26],
+        [44.28, 44.55],
+        [44.63, 44.71],
+        [44.87, 45.03],
+        [45.11, 45.35],
+        [45.43, 45.91]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Jalouse, moi ? Je préfère ceux qui chantent juste.",
+      "pt": "Com ciúme, eu? Prefiro os que cantam afinado.",
+      "times": [
+        [46.4, 47.04],
+        [47.12, 47.79],
+        [47.81, 47.84],
+        [47.92, 48.24],
+        [48.28, 48.4],
+        [48.44, 48.48],
+        [48.56, 48.88],
+        [49.04, 49.42]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Ceux-là n'ont pas mes abonnés !",
+      "pt": "Esses não têm os meus seguidores!",
+      "times": [
+        [49.77, 50.09],
+        [50.13, 50.33],
+        [50.41, 50.49],
+        [50.57, 50.65],
+        [50.73, 51.33]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Et ceux d'hier, ils étaient combien ?",
+      "pt": "E os de ontem, eram quantos?",
+      "times": [
+        [51.62, 51.7],
+        [51.78, 51.86],
+        [51.94, 52.5],
+        [52.58, 52.66],
+        [52.74, 52.9],
+        [53.02, 53.36]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Douze. Dont ma mère, sur deux comptes.",
+      "pt": "Doze. Contando a minha mãe, com duas contas.",
+      "times": [
+        [53.87, 54.67],
+        [54.71, 54.83],
+        [54.91, 54.99],
+        [55.03, 55.47],
+        [55.59, 55.71],
+        [55.75, 55.87],
+        [55.95, 56.35]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Et ton père ?",
+      "pt": "E o seu pai?",
+      "say": "[laughs] Et ton père ?",
+      "times": [
+        [57.12, 57.16],
+        [57.24, 57.4],
+        [57.48, 57.84]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Il m'a bloqué. À mon avis, c'était une erreur.",
+      "pt": "Ele me bloqueou. Na minha opinião, foi sem querer.",
+      "times": [
+        [58.33, 58.37],
+        [58.41, 58.53],
+        [58.61, 59.33],
+        [59.37, 59.41],
+        [59.49, 59.57],
+        [59.73, 60.13],
+        [60.21, 60.37],
+        [60.41, 60.45],
+        [60.65, 60.91]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Lis encore ceux du début.",
+      "pt": "Leia mais alguns do começo.",
+      "times": [
+        [61.42, 61.58],
+        [61.66, 61.9],
+        [61.98, 62.14],
+        [62.18, 62.22],
+        [62.3, 62.88]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "« Il a des yeux verts magnifiques »… J'ai les yeux marron.",
+      "pt": "“Ele tem olhos verdes magníficos”... Eu tenho olhos castanhos.",
+      "say": "[confused] « Il a des yeux verts magnifiques »… J'ai les yeux marron.",
+      "times": [
+        [63.29, 63.35],
+        [63.39, 63.43],
+        [63.51, 63.67],
+        [63.75, 63.99],
+        [64.07, 64.39],
+        [64.47, 65.83],
+        [65.87, 65.99],
+        [66.03, 66.07],
+        [66.15, 66.31],
+        [66.35, 66.97]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "C'est peut-être la lumière.",
+      "pt": "Talvez seja a luz.",
+      "times": [
+        [67.28, 67.44],
+        [67.48, 67.84],
+        [67.88, 67.92],
+        [68, 68.5]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Dans ma cuisine ? Elle est jaune !",
+      "pt": "Na minha cozinha? Ela é amarela!",
+      "times": [
+        [68.97, 69.05],
+        [69.13, 69.21],
+        [69.37, 70.04],
+        [70.06, 70.13],
+        [70.17, 70.25],
+        [70.33, 70.91]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Et celui d'après ?",
+      "pt": "E o seguinte?",
+      "times": [
+        [71.22, 71.3],
+        [71.38, 71.62],
+        [71.65, 72.17]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "« Il bouge comme un vrai danseur ». Ça, c'est moi !",
+      "pt": "“Ele se mexe como um bailarino de verdade.” Esse sou eu!",
+      "times": [
+        [72.54, 72.67],
+        [72.83, 73.15],
+        [73.23, 73.35],
+        [73.39, 73.47],
+        [73.55, 73.79],
+        [73.91, 74.83],
+        [74.91, 75.15],
+        [75.19, 75.39],
+        [75.43, 75.83]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "Tu bougeais beaucoup ?",
+      "pt": "Você estava se mexendo muito?",
+      "times": [
+        [76.28, 76.36],
+        [76.4, 76.68],
+        [76.72, 77.28]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "J'ai levé un bras. Avec élégance.",
+      "pt": "Levantei um braço. Com elegância.",
+      "times": [
+        [77.57, 77.73],
+        [77.81, 77.97],
+        [78.01, 78.05],
+        [78.13, 78.69],
+        [78.73, 78.85],
+        [78.93, 79.57]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Camille",
+      "text": "Continue.",
+      "pt": "Continue.",
+      "times": [
+        [80.06, 80.9]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Lucas",
+      "text": "« J'adore sa petite queue ». Pardon ?",
+      "pt": "“Adoro o rabinho dele”. Como?",
+      "say": "[confused] « J'adore sa petite queue ». Pardon ?",
+      "times": [
+        [81.25, 81.83],
+        [81.91, 82.07],
+        [82.19, 82.47],
+        [82.55, 83.3],
+        [83.32, 83.83]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Camille",
+      "text": "Lucas, regarde la vidéo. Pas toi. Derrière toi !",
+      "pt": "Lucas, olha o vídeo. Não você. Atrás de você!",
+      "say": "[laughs] Lucas, regarde la vidéo. Pas toi. Derrière toi !",
+      "times": [
+        [84.8, 85.44],
+        [85.52, 85.84],
+        [85.92, 86],
+        [86.08, 86.56],
+        [86.88, 87.04],
+        [87.2, 87.44],
+        [87.68, 88.08],
+        [88.16, 88.64]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Lucas",
+      "text": "C'est Croissant ! Il porte ma pizza sur la tête !",
+      "pt": "É o Croissant! Está levando a minha pizza na cabeça!",
+      "say": "[gasps] C'est Croissant ! Il porte ma pizza sur la tête !",
+      "times": [
+        [89.5, 89.61],
+        [89.69, 90.62],
+        [90.68, 90.73],
+        [90.81, 91.05],
+        [91.13, 91.21],
+        [91.37, 91.53],
+        [91.61, 91.69],
+        [91.73, 91.77],
+        [91.85, 92.35]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Camille",
+      "text": "Et il danse ! Selon moi, c'est lui, la star.",
+      "pt": "E está dançando! Para mim, a estrela é ele.",
+      "say": "[laughs] Et il danse ! Selon moi, c'est lui, la star.",
+      "times": [
+        [93.18, 93.22],
+        [93.3, 93.46],
+        [93.54, 94.5],
+        [94.58, 94.7],
+        [94.74, 95.14],
+        [95.19, 95.3],
+        [95.38, 95.58],
+        [95.62, 95.7],
+        [95.78, 96.42]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Lucas",
+      "text": "Et ma chanson ?",
+      "pt": "E a minha música?",
+      "say": "[hopeful] Et ma chanson ?",
+      "times": [
+        [96.74, 96.76],
+        [96.83, 96.91],
+        [96.95, 97.62]
+      ]
+    },
+    {
+      "id": "l38",
+      "speaker": "Camille",
+      "text": "Il y a un commentaire sur elle : « Peut-on enlever le bruit ? ».",
+      "pt": "Tem um comentário sobre ela: “Dá para tirar o barulho?”.",
+      "say": "[hesitates] Il y a un commentaire sur elle : « Peut-on enlever le bruit ? ».",
+      "times": [
+        [98.28, 98.36],
+        [98.4, 98.44],
+        [98.48, 98.52],
+        [98.56, 98.6],
+        [98.68, 99.16],
+        [99.24, 99.32],
+        [99.4, 100.14],
+        [100.15, 100.52],
+        [100.6, 101],
+        [101.08, 101.16],
+        [101.24, 101.72]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quel détail ne correspond pas à Lucas ?",
+      "options": [
+        "Le talent",
+        "Les abonnés",
+        "Les yeux verts"
+      ],
+      "answer": "Les yeux verts",
+      "why": "J'ai les yeux marron.",
+      "lineId": "l25"
+    },
+    {
+      "text": "Que fait Croissant dans la vidéo ?",
+      "options": [
+        "Il mange du poisson.",
+        "Il danse avec une pizza sur la tête.",
+        "Il dort sur la guitare."
+      ],
+      "answer": "Il danse avec une pizza sur la tête.",
+      "why": "Il porte ma pizza sur la tête… et il danse.",
+      "lineId": "l36"
+    },
+    {
+      "text": "Que pensent les gens de la chanson ?",
+      "options": [
+        "Elle est trop courte.",
+        "C'est un bruit à enlever.",
+        "C'est un chef-d'œuvre."
+      ],
+      "answer": "C'est un bruit à enlever.",
+      "why": "Peut-on enlever le bruit ?",
+      "lineId": "l38"
+    }
+  ],
+  "choice": {
+    "prompt": "Chegaram três propostas. Ouça o que Camille pensa e escolha a melhor.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-55-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Celle de la marque de pizzas est drôle, mais ils veulent que Croissant change de nom.",
+        "pt": "A da marca de pizza é engraçada, mas querem que o Croissant mude de nome.",
+        "times": [
+          [0.3, 0.54],
+          [0.58, 0.62],
+          [0.7, 0.78],
+          [0.86, 1.02],
+          [1.1, 1.18],
+          [1.22, 1.5],
+          [1.58, 1.66],
+          [1.74, 2.3],
+          [2.34, 2.62],
+          [2.7, 2.78],
+          [2.82, 3.02],
+          [3.06, 3.1],
+          [3.18, 3.58],
+          [3.66, 3.9],
+          [3.94, 3.98],
+          [4.06, 4.4]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Celle de la télé paie bien, mais il faudrait partir trois mois.",
+        "pt": "A da TV paga bem, mas seria preciso viajar por três meses.",
+        "times": [
+          [4.95, 5.11],
+          [5.19, 5.23],
+          [5.27, 5.35],
+          [5.43, 5.59],
+          [5.67, 5.83],
+          [5.87, 6.31],
+          [6.35, 6.55],
+          [6.63, 6.71],
+          [6.75, 7.03],
+          [7.15, 7.43],
+          [7.51, 7.67],
+          [7.75, 8.31]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Celle de l'association aide les chats sans maison. Et il n'y a rien à changer !",
+        "pt": "A da associação ajuda gatos sem casa. E não é preciso mudar nada!",
+        "times": [
+          [8.64, 8.8],
+          [8.84, 8.88],
+          [8.92, 9.6],
+          [9.68, 9.84],
+          [9.92, 10],
+          [10.08, 10.32],
+          [10.4, 10.48],
+          [10.56, 11.2],
+          [11.24, 11.28],
+          [11.32, 11.36],
+          [11.44, 11.52],
+          [11.56, 11.6],
+          [11.68, 11.92],
+          [11.96, 12],
+          [12.08, 12.64]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Celle de la télé",
+        "pt": "A da TV",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Trois mois sans Croissant ? Qui dormirait dans mon lit ? À part moi ?",
+            "pt": "Três meses sem o Croissant? Quem dormiria na minha cama? Além de mim?",
+            "say": "[surprised] Trois mois sans Croissant ? Qui dormirait dans mon lit ? À part moi ?",
+            "times": [
+              [13.72, 13.96],
+              [14.12, 14.28],
+              [14.36, 14.44],
+              [14.52, 15.45],
+              [15.51, 15.56],
+              [15.6, 15.96],
+              [16.01, 16.12],
+              [16.16, 16.2],
+              [16.28, 16.87],
+              [16.89, 16.92],
+              [17.04, 17.16],
+              [17.2, 17.72]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Celle de l'association",
+        "pt": "A da associação",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Cent chats ont trouvé une famille grâce à la vidéo !",
+            "pt": "Cem gatos encontraram uma família graças ao vídeo!",
+            "say": "[excited] Cent chats ont trouvé une famille grâce à la vidéo !",
+            "times": [
+              [18.88, 19.12],
+              [19.2, 19.36],
+              [19.44, 19.52],
+              [19.56, 19.76],
+              [19.84, 19.92],
+              [20, 20.32],
+              [20.4, 20.64],
+              [20.67, 20.69],
+              [20.72, 20.8],
+              [20.92, 21.48]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Camille",
+            "text": "Et ta chanson ?",
+            "pt": "E a sua música?",
+            "times": [
+              [21.93, 22.01],
+              [22.09, 22.17],
+              [22.21, 22.97]
+            ]
+          },
+          {
+            "id": "f2-3",
+            "speaker": "Lucas",
+            "text": "Ils l'ont gardée. Sans le son.",
+            "pt": "Ficaram com ela. Sem o som.",
+            "times": [
+              [23.22, 23.3],
+              [23.38, 23.54],
+              [23.66, 24.34],
+              [24.42, 24.5],
+              [24.54, 24.58],
+              [24.66, 25.06]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Celle de la marque de pizzas",
+        "pt": "A da marca de pizza",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "« Voici Pepperoni ! » Il ne nous parle plus depuis hier.",
+            "pt": "“Apresentamos Pepperoni!” Ele não fala com a gente desde ontem.",
+            "say": "[laughs] « Voici Pepperoni ! » Il ne nous parle plus depuis hier.",
+            "times": [
+              [26.86, 27.26],
+              [27.42, 28.48],
+              [28.51, 28.54],
+              [28.58, 28.62],
+              [28.7, 28.78],
+              [28.86, 29.1],
+              [29.18, 29.26],
+              [29.34, 29.58],
+              [29.66, 30.14]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

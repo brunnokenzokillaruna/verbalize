@@ -1,0 +1,695 @@
+{
+  "id": "fr-docteur-j-ai-mal-partout",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-103",
+  "title": "Docteur, j'ai mal partout",
+  "titlePt": "Doutor, dói tudo",
+  "goal": "Descubra por que o Lucas está com dor no corpo todo.",
+  "image": {
+    "src": "/images/lessons/musica-tema-24.webp",
+    "alt": "Lucas dança com dor nas costas, e o doutor dança junto"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-24.mp3",
+  "duration": 79.58,
+  "words": [
+    {
+      "word": "partout",
+      "pt": "em todo lugar"
+    },
+    {
+      "word": "le dos",
+      "pt": "as costas"
+    },
+    {
+      "word": "grave",
+      "pt": "grave"
+    },
+    {
+      "word": "rire",
+      "pt": "rir"
+    },
+    {
+      "word": "ronfler",
+      "pt": "roncar"
+    }
+  ],
+  "question": {
+    "text": "Por que Lucas está com dor?",
+    "options": [
+      "Ele caiu na escada.",
+      "Ele fez esporte demais.",
+      "Ele dorme numa cadeira por causa do gato."
+    ],
+    "answer": "Ele dorme numa cadeira por causa do gato.",
+    "why": "Croissant ocupa a cama, e Lucas dorme na cadeira."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Alors, qu'est-ce que tu as ?",
+      "pt": "E aí, o que você tem?",
+      "times": [
+        [5.45, 6.09],
+        [6.13, 6.29],
+        [6.33, 6.41],
+        [6.49, 6.57],
+        [6.65, 6.89]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "J'ai mal au dos, j'ai mal à la tête, j'ai mal aux jambes…",
+      "pt": "Estou com dor nas costas, na cabeça, nas pernas...",
+      "say": "[groans] J'ai mal au dos, j'ai mal à la tête, j'ai mal aux jambes…",
+      "times": [
+        [8.06, 8.18],
+        [8.26, 8.42],
+        [8.5, 8.58],
+        [8.66, 9.38],
+        [9.46, 9.54],
+        [9.62, 9.78],
+        [9.81, 9.83],
+        [9.86, 9.94],
+        [10.1, 10.82],
+        [10.9, 11.06],
+        [11.14, 11.22],
+        [11.3, 11.38],
+        [11.46, 12.16]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Mon pauvre ! Et aux pieds ?",
+      "pt": "Coitado! E nos pés?",
+      "times": [
+        [12.51, 12.75],
+        [12.83, 13.76],
+        [13.82, 13.87],
+        [13.95, 14.03],
+        [14.08, 14.49]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Aussi ! Même mes cheveux ont mal !",
+      "pt": "Também! Até o meu cabelo dói!",
+      "times": [
+        [14.8, 15.69],
+        [15.75, 15.88],
+        [16, 16.12],
+        [16.2, 16.44],
+        [16.52, 16.6],
+        [16.76, 17.14]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Et au ventre ?",
+      "pt": "E na barriga?",
+      "times": [
+        [17.49, 17.57],
+        [17.61, 17.65],
+        [17.73, 18.27]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Non. Le ventre va bien. Je viens de manger.",
+      "pt": "Não. A barriga vai bem. Acabei de comer.",
+      "times": [
+        [18.74, 19.26],
+        [19.3, 19.34],
+        [19.42, 19.58],
+        [19.66, 19.74],
+        [19.82, 20.3],
+        [20.34, 20.38],
+        [20.42, 20.54],
+        [20.57, 20.59],
+        [20.62, 21.16]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Tu es sûr que c'est grave ?",
+      "pt": "Tem certeza de que é grave?",
+      "times": [
+        [21.51, 21.59],
+        [21.71, 21.83],
+        [21.87, 22.07],
+        [22.15, 22.23],
+        [22.27, 22.39],
+        [22.59, 22.87]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Je ne sais pas. Je vois une lumière…",
+      "pt": "Não sei. Vejo uma luz...",
+      "say": "[dramatic] Je ne sais pas. Je vois une lumière…",
+      "times": [
+        [23.42, 23.44],
+        [23.52, 23.56],
+        [23.6, 23.84],
+        [23.96, 24.64],
+        [24.68, 24.72],
+        [24.88, 25.04],
+        [25.12, 25.2],
+        [25.24, 26.2]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "C'est la lampe du médecin, Lucas.",
+      "pt": "É a lâmpada do médico, Lucas.",
+      "times": [
+        [26.57, 26.65],
+        [26.73, 26.81],
+        [26.89, 27.13],
+        [27.17, 27.21],
+        [27.29, 27.77],
+        [27.89, 28.35]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Ah. Elle est belle.",
+      "pt": "Ah. É bonita.",
+      "times": [
+        [28.74, 29.14],
+        [29.54, 29.66],
+        [29.7, 29.78],
+        [29.82, 30.4]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Et le médecin, qu'est-ce qu'il dit ?",
+      "pt": "E o médico, o que ele diz?",
+      "times": [
+        [30.67, 30.75],
+        [30.79, 30.83],
+        [30.91, 31.47],
+        [31.5, 31.63],
+        [31.67, 31.87],
+        [31.95, 32.27]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Il demande : « Vous dormez bien ? ».",
+      "pt": "Ele pergunta: “O senhor dorme bem?”.",
+      "times": [
+        [32.6, 32.68],
+        [32.88, 33.59],
+        [33.62, 33.72],
+        [33.76, 34.04],
+        [34.09, 34.5]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "C'est une bonne question.",
+      "pt": "É uma boa pergunta.",
+      "times": [
+        [34.85, 35.01],
+        [35.09, 35.17],
+        [35.21, 35.33],
+        [35.57, 35.95]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Oui, et je dois dire la vérité.",
+      "pt": "Sim, e tenho que dizer a verdade.",
+      "times": [
+        [36.3, 36.78],
+        [36.86, 36.94],
+        [36.98, 37.02],
+        [37.06, 37.18],
+        [37.26, 37.34],
+        [37.38, 37.42],
+        [37.5, 38.16]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Et tu dors bien ?",
+      "pt": "E você dorme bem?",
+      "times": [
+        [38.47, 38.79],
+        [38.87, 39.03],
+        [39.07, 39.27],
+        [39.32, 39.67]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Oui, sur ma chaise.",
+      "pt": "Sim, na minha cadeira.",
+      "say": "[hesitates] Oui, sur ma chaise.",
+      "times": [
+        [40.64, 41.28],
+        [41.44, 41.6],
+        [41.68, 41.76],
+        [41.8, 42.36]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Sur ta chaise ? Pourquoi ?",
+      "pt": "Na cadeira? Por quê?",
+      "say": "[surprised] Sur ta chaise ? Pourquoi ?",
+      "times": [
+        [42.87, 42.89],
+        [42.97, 43.13],
+        [43.21, 44.09],
+        [44.17, 44.67]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Croissant est chez moi cette semaine, tu sais.",
+      "pt": "O Croissant está na minha casa esta semana, você sabe.",
+      "times": [
+        [45.06, 45.38],
+        [45.42, 45.46],
+        [45.54, 45.62],
+        [45.66, 45.78],
+        [45.86, 46.02],
+        [46.1, 46.42],
+        [46.5, 46.58],
+        [46.62, 46.92]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Oui, je sais. Et alors ?",
+      "pt": "Sim, eu sei. E daí?",
+      "times": [
+        [47.31, 47.63],
+        [47.71, 47.79],
+        [47.87, 48.43],
+        [48.51, 48.59],
+        [48.63, 49.07]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Il dort dans mon lit. Au milieu.",
+      "pt": "Ele dorme na minha cama. No meio.",
+      "say": "[sighs] Il dort dans mon lit. Au milieu.",
+      "times": [
+        [50.2, 50.28],
+        [50.36, 50.6],
+        [50.65, 50.76],
+        [50.84, 50.92],
+        [51, 51.32],
+        [51.72, 51.8],
+        [51.88, 52.46]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Et toi, tu ne dis rien ?",
+      "pt": "E você não diz nada?",
+      "times": [
+        [52.85, 53.01],
+        [53.13, 53.49],
+        [53.57, 53.65],
+        [53.69, 53.73],
+        [53.81, 53.89],
+        [53.97, 54.35]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Si. Je dis : « Pardon, monsieur Croissant ».",
+      "pt": "Digo. Eu digo: “Com licença, senhor Croissant”.",
+      "times": [
+        [54.86, 55.3],
+        [55.5, 55.58],
+        [55.66, 56.4],
+        [56.41, 56.86],
+        [56.94, 57.1],
+        [57.18, 57.72]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Mais c'est un petit chat !",
+      "pt": "Mas é um gato pequeno!",
+      "say": "[laughs] Mais c'est un petit chat !",
+      "times": [
+        [58.63, 58.71],
+        [58.79, 58.95],
+        [58.99, 59.03],
+        [59.11, 59.35],
+        [59.43, 59.89]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Il a de grands bras, la nuit !",
+      "pt": "Ele tem braços compridos à noite!",
+      "say": "[dramatic] Il a de grands bras, la nuit !",
+      "times": [
+        [60.3, 60.32],
+        [60.36, 60.4],
+        [60.48, 60.64],
+        [60.72, 60.96],
+        [61.04, 61.52],
+        [61.56, 61.6],
+        [61.68, 62.28]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Il ronfle aussi ?",
+      "pt": "Ele ronca também?",
+      "times": [
+        [62.65, 62.73],
+        [62.81, 63.13],
+        [63.25, 63.61]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Oui ! Et il rêve. Il court dans mon lit !",
+      "pt": "Sim! E sonha. Corre na minha cama!",
+      "times": [
+        [64.02, 64.69],
+        [64.71, 64.74],
+        [64.82, 64.9],
+        [64.98, 65.7],
+        [65.78, 65.86],
+        [66.02, 66.26],
+        [66.34, 66.42],
+        [66.5, 66.58],
+        [66.66, 67.06]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Et le médecin, il fait quoi ?",
+      "pt": "E o médico, o que ele faz?",
+      "times": [
+        [67.35, 67.39],
+        [67.47, 67.55],
+        [67.63, 68.19],
+        [68.23, 68.27],
+        [68.35, 68.51],
+        [68.59, 68.93]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Il rit. Et il écrit : « Un lit pour le chat ».",
+      "pt": "Ele ri. E escreve: “Uma cama para o gato”.",
+      "say": "[deadpan] Il rit. Et il écrit : « Un lit pour le chat ».",
+      "times": [
+        [69.37, 69.4],
+        [69.48, 70.2],
+        [70.24, 70.28],
+        [70.32, 70.36],
+        [70.44, 71.26],
+        [71.28, 71.4],
+        [71.48, 71.72],
+        [71.8, 71.88],
+        [71.92, 71.96],
+        [72.12, 72.48]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "C'est un très bon médecin !",
+      "pt": "É um ótimo médico!",
+      "say": "[laughs] C'est un très bon médecin !",
+      "times": [
+        [73.37, 73.57],
+        [73.65, 73.81],
+        [73.89, 74.05],
+        [74.21, 74.29],
+        [74.37, 74.95]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Et pour moi, il écrit : « Une deuxième chaise ».",
+      "pt": "E para mim ele escreve: “Uma segunda cadeira”.",
+      "times": [
+        [75.34, 75.42],
+        [75.5, 75.58],
+        [75.66, 75.98],
+        [76.02, 76.06],
+        [76.14, 76.99],
+        [77.04, 77.18],
+        [77.22, 77.58],
+        [77.66, 78.38]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Onde Lucas NÃO sente dor?",
+      "options": [
+        "Nas pernas",
+        "Na barriga",
+        "Nas costas"
+      ],
+      "answer": "Na barriga",
+      "why": "Le ventre va bien.",
+      "lineId": "l8"
+    },
+    {
+      "text": "De quem é a cama ocupada?",
+      "options": [
+        "Do Lucas",
+        "Da Camille",
+        "Do médico"
+      ],
+      "answer": "Do Lucas",
+      "why": "Il dort dans mon lit.",
+      "lineId": "l22"
+    },
+    {
+      "text": "O que o médico receita?",
+      "options": [
+        "Uma semana de férias",
+        "Uma cama para o gato",
+        "Um remédio"
+      ],
+      "answer": "Uma cama para o gato",
+      "why": "Un lit pour le chat.",
+      "lineId": "l30"
+    }
+  ],
+  "choice": {
+    "prompt": "Uma semana depois, Lucas liga de novo. Ouça e diga aonde ele deve ir.",
+    "caller": "Lucas",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-24-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Aïe ! Camille, aide-moi !",
+        "pt": "Ai! Camille, me ajuda!",
+        "times": [
+          [0.3, 0.94],
+          [1.1, 1.74],
+          [1.78, 2.38]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Je n'ai pas mal au dos. Je n'ai pas mal à la tête.",
+        "pt": "Não estou com dor nas costas. Não estou com dor de cabeça.",
+        "times": [
+          [2.93, 3.03],
+          [3.07, 3.19],
+          [3.23, 3.27],
+          [3.35, 3.43],
+          [3.51, 3.59],
+          [3.71, 3.91],
+          [4.31, 4.39],
+          [4.43, 4.55],
+          [4.63, 4.71],
+          [4.79, 4.87],
+          [4.9, 4.92],
+          [4.95, 5.03],
+          [5.11, 5.93]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Mais je mange un bonbon et… aïe ! Je ne peux pas manger !",
+        "pt": "Mas eu como uma bala e... ai! Não consigo comer!",
+        "times": [
+          [6.24, 6.4],
+          [6.44, 6.48],
+          [6.56, 6.72],
+          [6.76, 6.8],
+          [6.88, 7.28],
+          [7.36, 7.92],
+          [8, 8.53],
+          [8.64, 8.72],
+          [8.76, 8.8],
+          [8.88, 9.04],
+          [9.12, 9.2],
+          [9.24, 9.92]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Va chez le dentiste !",
+        "pt": "Vá ao dentista!",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Tu as raison. Et je sais où c'est : au premier étage !",
+            "pt": "Você tem razão. E eu sei onde é: no primeiro andar!",
+            "say": "[excited] Tu as raison. Et je sais où c'est : au premier étage !",
+            "times": [
+              [11, 11.04],
+              [11.08, 11.16],
+              [11.4, 11.72],
+              [12.04, 12.12],
+              [12.2, 12.28],
+              [12.36, 12.52],
+              [12.57, 12.68],
+              [12.72, 13.29],
+              [13.35, 13.4],
+              [13.48, 13.72],
+              [13.84, 14.38]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Camille",
+            "text": "Le vrai premier étage, Lucas !",
+            "pt": "O primeiro andar de verdade, Lucas!",
+            "times": [
+              [14.85, 15.09],
+              [15.13, 15.41],
+              [15.49, 15.81],
+              [15.93, 16.25],
+              [16.29, 16.93]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Appelle une ambulance !",
+        "pt": "Chame uma ambulância!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Une ambulance pour un bonbon ? Ils vont rire !",
+            "pt": "Uma ambulância por causa de uma bala? Eles vão rir!",
+            "say": "[surprised] Une ambulance pour un bonbon ? Ils vont rire !",
+            "times": [
+              [18.07, 18.09],
+              [18.21, 18.65],
+              [18.73, 18.81],
+              [18.89, 18.97],
+              [19.09, 19.8],
+              [19.82, 20.01],
+              [20.05, 20.25],
+              [20.45, 20.97]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Achète un lit pour le chat !",
+        "pt": "Compre uma cama para o gato!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Il a trois lits, maintenant ! Et moi, j'ai mal aux dents !",
+            "pt": "Agora ele tem três camas! E eu estou com dor de dente!",
+            "say": "[sighs] Il a trois lits, maintenant ! Et moi, j'ai mal aux dents !",
+            "times": [
+              [22.77, 22.85],
+              [22.89, 22.93],
+              [23.09, 23.41],
+              [23.49, 23.81],
+              [23.89, 24.66],
+              [24.72, 24.77],
+              [24.85, 25.33],
+              [25.41, 25.65],
+              [25.73, 25.89],
+              [25.97, 26.05],
+              [26.09, 26.53]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

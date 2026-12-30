@@ -1,0 +1,954 @@
+{
+  "id": "fr-paris-contre-montreal",
+  "language": "fr",
+  "themeLessonId": "fr-c1-v5-415",
+  "title": "Paris contre Montréal",
+  "titlePt": "Paris contra Montreal",
+  "goal": "Ouça um debate em que cada um defende a cidade do outro.",
+  "image": {
+    "src": "/images/lessons/musica-tema-82.webp",
+    "alt": "Camille fala com o braço erguido enquanto Lucas toca violão"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-82.mp3",
+  "duration": 150.36,
+  "words": [
+    {
+      "word": "une plaidoirie",
+      "pt": "uma defesa, um discurso de defesa"
+    },
+    {
+      "word": "concéder",
+      "pt": "conceder, admitir"
+    },
+    {
+      "word": "un orateur, une oratrice",
+      "pt": "um orador, uma oradora"
+    },
+    {
+      "word": "tirer au sort",
+      "pt": "sortear"
+    }
+  ],
+  "question": {
+    "text": "Quelle est la règle du débat ?",
+    "options": [
+      "Le public choisit la ville.",
+      "Chacun défend la ville de l'autre.",
+      "Chacun défend sa ville."
+    ],
+    "answer": "Chacun défend la ville de l'autre.",
+    "why": "Lucas defende Paris, e Camille defende Montreal."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Le sort en a décidé ainsi : Lucas défendra Paris, et moi, Montréal.",
+      "pt": "Assim decidiu o sorteio: Lucas defenderá Paris, e eu, Montreal.",
+      "say": "[solemn] Le sort en a décidé ainsi : Lucas défendra Paris, et moi, Montréal.",
+      "times": [
+        [5.53, 5.69],
+        [5.77, 6.01],
+        [6.09, 6.17],
+        [6.21, 6.25],
+        [6.29, 6.73],
+        [6.89, 7.85],
+        [7.93, 8.17],
+        [8.25, 8.65],
+        [8.85, 9.45],
+        [9.53, 9.61],
+        [9.65, 10.17],
+        [10.25, 10.93]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Ce que Paris offre, nulle autre ville ne l'offre : on y vit dans un film, à ceci près qu'on y paie un loyer.",
+      "pt": "O que Paris oferece, nenhuma outra cidade oferece: vive-se num filme, só que pagando aluguel.",
+      "say": "[passionate] Ce que Paris offre, nulle autre ville ne l'offre : on y vit dans un film, à ceci près qu'on y paie un loyer.",
+      "times": [
+        [11.38, 11.46],
+        [11.54, 11.62],
+        [11.78, 11.94],
+        [12.06, 12.5],
+        [12.58, 12.74],
+        [12.82, 13.06],
+        [13.14, 13.3],
+        [13.38, 13.46],
+        [13.5, 14.21],
+        [14.23, 14.26],
+        [14.34, 14.42],
+        [14.5, 14.58],
+        [14.63, 14.74],
+        [14.86, 14.98],
+        [15.14, 15.62],
+        [15.66, 15.7],
+        [15.78, 16.02],
+        [16.06, 16.26],
+        [16.3, 16.42],
+        [16.5, 16.58],
+        [16.62, 16.7],
+        [16.74, 16.78],
+        [16.82, 17.38]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Certes. Encore faut-il pouvoir y dormir. À Montréal, on a de l'espace, et des voisins qui disent bonjour.",
+      "pt": "Certo. Mas ainda é preciso conseguir dormir nela. Em Montreal, há espaço, e vizinhos que dizem bom dia.",
+      "times": [
+        [17.79, 18.59],
+        [18.67, 18.83],
+        [18.91, 19.23],
+        [19.26, 19.47],
+        [19.55, 19.59],
+        [19.63, 20.59],
+        [20.63, 20.67],
+        [20.75, 21.31],
+        [21.35, 21.39],
+        [21.47, 21.55],
+        [21.58, 21.6],
+        [21.63, 22.43],
+        [22.47, 22.51],
+        [22.59, 22.63],
+        [22.67, 23.07],
+        [23.15, 23.23],
+        [23.27, 23.39],
+        [23.51, 24.09]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Les Parisiens aussi disent bonjour ! Il suffit d'attendre deux ans.",
+      "pt": "Os parisienses também dizem bom dia! Basta esperar dois anos.",
+      "say": "[laughs] Les Parisiens aussi disent bonjour ! Il suffit d'attendre deux ans.",
+      "times": [
+        [25.08, 25.16],
+        [25.24, 25.64],
+        [25.8, 26.04],
+        [26.12, 26.28],
+        [26.4, 27.05],
+        [27.11, 27.16],
+        [27.2, 27.4],
+        [27.43, 27.88],
+        [27.96, 28.12],
+        [28.2, 28.52]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Deux ans ? Ma voisine du troisième m'a saluée au bout de six.",
+      "pt": "Dois anos? A minha vizinha do terceiro andar me cumprimentou depois de seis.",
+      "times": [
+        [28.93, 29.17],
+        [29.25, 29.94],
+        [30, 30.05],
+        [30.09, 30.37],
+        [30.45, 30.53],
+        [30.57, 30.93],
+        [30.98, 31.09],
+        [31.17, 31.41],
+        [31.45, 31.49],
+        [31.57, 31.65],
+        [31.73, 31.81],
+        [31.97, 32.25]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Elle voulait être sûre. À Paris, un bonjour se mérite, il ne se distribue pas.",
+      "pt": "Ela queria ter certeza. Em Paris, um bom-dia se merece, não se distribui.",
+      "times": [
+        [32.62, 32.78],
+        [32.81, 33.02],
+        [33.18, 33.34],
+        [33.42, 34.14],
+        [34.22, 34.3],
+        [34.46, 34.86],
+        [34.94, 35.02],
+        [35.14, 35.42],
+        [35.5, 35.58],
+        [35.66, 36.22],
+        [36.26, 36.3],
+        [36.38, 36.46],
+        [36.54, 36.62],
+        [36.73, 37.1],
+        [37.14, 37.48]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "À Montréal, on te tutoie, on t'invite, et l'on t'aide à pousser ta voiture dans la neige.",
+      "pt": "Em Montreal, tratam você por “tu”, convidam você e ajudam a empurrar o seu carro na neve.",
+      "times": [
+        [37.83, 37.91],
+        [37.99, 38.55],
+        [38.59, 38.63],
+        [38.71, 38.79],
+        [38.87, 39.51],
+        [39.55, 39.59],
+        [39.67, 40.47],
+        [40.51, 40.55],
+        [40.6, 40.71],
+        [40.75, 40.95],
+        [41.03, 41.11],
+        [41.14, 41.35],
+        [41.43, 41.51],
+        [41.55, 41.83],
+        [41.87, 41.95],
+        [41.99, 42.07],
+        [42.15, 42.59]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Tu admets donc qu'il faut la pousser !",
+      "pt": "Então você admite que é preciso empurrar!",
+      "say": "[triumphant] Tu admets donc qu'il faut la pousser !",
+      "times": [
+        [42.96, 43.04],
+        [43.12, 43.44],
+        [43.52, 43.68],
+        [43.72, 43.92],
+        [44, 44.08],
+        [44.16, 44.24],
+        [44.32, 44.9]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Cela crée des liens. Nulle amitié ne vaut celle qui naît autour d'une pelle.",
+      "pt": "Isso cria laços. Nenhuma amizade se compara à que nasce em volta de uma pá.",
+      "times": [
+        [45.25, 45.45],
+        [45.53, 45.69],
+        [45.77, 45.85],
+        [45.93, 46.57],
+        [46.65, 46.89],
+        [46.93, 47.29],
+        [47.33, 47.37],
+        [47.45, 47.61],
+        [47.69, 47.85],
+        [47.93, 48.01],
+        [48.09, 48.22],
+        [48.28, 48.49],
+        [48.57, 48.73],
+        [48.77, 49.29]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Ici, nous avons les grèves : on marche ensemble, et l'on se parle enfin.",
+      "pt": "Aqui, temos as greves: a gente anda junto e, enfim, conversa.",
+      "times": [
+        [49.62, 50.18],
+        [50.26, 50.34],
+        [50.42, 50.58],
+        [50.66, 50.74],
+        [50.82, 51.57],
+        [51.59, 51.62],
+        [51.7, 51.9],
+        [51.94, 52.58],
+        [52.62, 52.66],
+        [52.7, 52.82],
+        [52.9, 52.98],
+        [53.06, 53.3],
+        [53.42, 53.94]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "À peine arrivé là-bas, on est invité à souper. À dix-sept heures, j'en conviens.",
+      "pt": "Mal se chega lá, já se é convidado para jantar. Às cinco da tarde, admito.",
+      "times": [
+        [54.27, 54.43],
+        [54.47, 54.59],
+        [54.71, 54.91],
+        [54.95, 55.39],
+        [55.47, 55.55],
+        [55.63, 55.71],
+        [55.79, 56.03],
+        [56.07, 56.11],
+        [56.15, 56.91],
+        [56.99, 57.03],
+        [57.07, 57.39],
+        [57.47, 57.87],
+        [57.91, 58.03],
+        [58.11, 58.57]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "C'est à Paris que j'ai appris qu'un repas peut durer plus longtemps qu'un hiver.",
+      "pt": "Foi em Paris que aprendi que uma refeição pode durar mais que um inverno.",
+      "say": "[warmly] C'est à Paris que j'ai appris qu'un repas peut durer plus longtemps qu'un hiver.",
+      "times": [
+        [59, 59.16],
+        [59.24, 59.32],
+        [59.48, 59.64],
+        [59.72, 59.8],
+        [59.84, 59.96],
+        [60, 60.2],
+        [60.24, 60.36],
+        [60.44, 60.76],
+        [60.8, 60.92],
+        [60.96, 61.32],
+        [61.4, 61.48],
+        [61.56, 61.88],
+        [61.92, 62.04],
+        [62.12, 62.64]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Trois heures à table pour conclure que l'on n'a plus faim, en somme.",
+      "pt": "Três horas à mesa para concluir que a fome passou, em suma.",
+      "times": [
+        [63.01, 63.25],
+        [63.33, 63.49],
+        [63.53, 63.57],
+        [63.65, 63.89],
+        [63.97, 64.13],
+        [64.25, 64.61],
+        [64.69, 64.77],
+        [64.8, 64.85],
+        [64.89, 65.09],
+        [65.21, 65.33],
+        [65.37, 65.65],
+        [65.73, 65.81],
+        [65.89, 66.31]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "La conversation est le plat principal. On y sert même des désaccords.",
+      "pt": "A conversa é o prato principal. Servem até desacordos.",
+      "times": [
+        [66.62, 66.7],
+        [66.78, 67.42],
+        [67.46, 67.5],
+        [67.54, 67.58],
+        [67.66, 67.82],
+        [68.14, 68.54],
+        [68.86, 68.94],
+        [69.02, 69.1],
+        [69.22, 69.34],
+        [69.42, 69.66],
+        [69.7, 69.74],
+        [69.78, 70.54]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Là-bas, un désaccord dure trois minutes, et l'on va patiner.",
+      "pt": "Lá, um desacordo dura três minutos, e todo mundo vai patinar.",
+      "times": [
+        [70.87, 71.35],
+        [71.39, 71.43],
+        [71.51, 71.91],
+        [71.99, 72.23],
+        [72.31, 72.43],
+        [72.47, 73.03],
+        [73.07, 73.11],
+        [73.14, 73.19],
+        [73.27, 73.35],
+        [73.47, 73.93]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Ici, il dure trois générations. C'est ce qu'on appelle le patrimoine.",
+      "pt": "Aqui, dura três gerações. É o que se chama de patrimônio.",
+      "times": [
+        [74.32, 74.96],
+        [75.04, 75.12],
+        [75.16, 75.44],
+        [75.52, 75.68],
+        [75.76, 76.6],
+        [76.8, 76.88],
+        [76.92, 76.96],
+        [77.01, 77.12],
+        [77.2, 77.52],
+        [77.6, 77.68],
+        [77.76, 78.58]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Parlons-en, de l'hiver ! Moins trente degrés : voilà qui forge le caractère.",
+      "pt": "Falemos do inverno! Trinta graus negativos: isso, sim, forja o caráter.",
+      "say": "[proud] Parlons-en, de l'hiver ! Moins trente degrés : voilà qui forge le caractère.",
+      "times": [
+        [79.02, 79.53],
+        [79.57, 79.61],
+        [79.65, 80.49],
+        [80.53, 80.65],
+        [80.81, 80.97],
+        [81.05, 81.82],
+        [81.88, 82.09],
+        [82.21, 82.33],
+        [82.41, 82.65],
+        [82.69, 82.73],
+        [82.81, 83.59]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Camille, tu portes un manteau à quinze degrés.",
+      "pt": "Camille, você usa casaco com quinze graus.",
+      "say": "[amused] Camille, tu portes un manteau à quinze degrés.",
+      "times": [
+        [84.14, 84.74],
+        [84.82, 84.9],
+        [84.98, 85.1],
+        [85.14, 85.22],
+        [85.3, 85.54],
+        [85.62, 85.7],
+        [85.78, 85.94],
+        [86.02, 86.64]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "C'est l'avocate qui parle, pas la femme.",
+      "pt": "Quem fala é a advogada, não a mulher.",
+      "say": "[dignified] C'est l'avocate qui parle, pas la femme.",
+      "times": [
+        [87.05, 87.07],
+        [87.15, 87.63],
+        [87.75, 87.87],
+        [87.95, 88.35],
+        [88.39, 88.43],
+        [88.51, 88.59],
+        [88.67, 89.13]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "L'avocate claque des dents.",
+      "pt": "A advogada está batendo os dentes.",
+      "times": [
+        [89.48, 90.04],
+        [90.12, 90.36],
+        [90.44, 90.52],
+        [90.56, 90.94]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Elle ponctue. J'ajoute que, là-bas, même les écureuils vous regardent dans les yeux.",
+      "pt": "Ela está pontuando. E acrescento que, lá, até os esquilos olham nos olhos da gente.",
+      "times": [
+        [91.25, 91.41],
+        [91.49, 92.61],
+        [92.65, 93.09],
+        [93.25, 93.44],
+        [93.46, 94.05],
+        [94.13, 94.29],
+        [94.37, 94.45],
+        [94.53, 94.93],
+        [95.01, 95.09],
+        [95.17, 95.41],
+        [95.44, 95.49],
+        [95.57, 95.65],
+        [95.73, 96.03]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Et les pigeons d'ici, donc ? Ils ont un avis sur tout.",
+      "pt": "E os pombos daqui, então? Eles têm opinião sobre tudo.",
+      "times": [
+        [96.38, 96.46],
+        [96.54, 96.62],
+        [96.66, 96.94],
+        [96.97, 97.34],
+        [97.42, 98.02],
+        [98.06, 98.14],
+        [98.22, 98.3],
+        [98.34, 98.38],
+        [98.54, 98.7],
+        [98.82, 98.94],
+        [99.02, 99.32]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "C'est bien le seul point que nos deux villes aient en commun.",
+      "pt": "É mesmo o único ponto que as nossas duas cidades têm em comum.",
+      "times": [
+        [99.67, 99.83],
+        [99.87, 99.99],
+        [100.07, 100.23],
+        [100.31, 100.55],
+        [100.67, 100.79],
+        [100.83, 100.87],
+        [100.95, 101.11],
+        [101.15, 101.23],
+        [101.27, 101.43],
+        [101.47, 101.59],
+        [101.67, 101.75],
+        [101.83, 102.25]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Je ne regrette pas d'être venu ici par erreur. Je regrette seulement que personne ne me l'ait conseillé plus tôt.",
+      "pt": "Não lamento ter vindo aqui por engano. Só lamento que ninguém tenha me aconselhado isso antes.",
+      "say": "[softly] Je ne regrette pas d'être venu ici par erreur. Je regrette seulement que personne ne me l'ait conseillé plus tôt.",
+      "times": [
+        [102.64, 102.72],
+        [102.76, 102.8],
+        [102.88, 103.2],
+        [103.24, 103.28],
+        [103.36, 103.6],
+        [103.68, 103.84],
+        [103.96, 104.08],
+        [104.16, 104.32],
+        [104.52, 105.44],
+        [105.48, 105.52],
+        [105.6, 105.92],
+        [105.96, 106.24],
+        [106.32, 106.56],
+        [106.72, 106.96],
+        [107, 107.04],
+        [107.12, 107.2],
+        [107.23, 107.36],
+        [107.44, 107.76],
+        [107.84, 107.92],
+        [108, 108.26]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Oh. C'est un argument, ça ?",
+      "pt": "Ah. Isso é um argumento?",
+      "say": "[moved] Oh. C'est un argument, ça ?",
+      "times": [
+        [108.91, 109.37],
+        [109.41, 109.53],
+        [109.61, 109.69],
+        [109.93, 110.25],
+        [110.37, 110.69]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "C'est une concession. Je concède que je suis heureux.",
+      "pt": "É uma concessão. Concedo que sou feliz.",
+      "say": "[softly] C'est une concession. Je concède que je suis heureux.",
+      "times": [
+        [111.17, 111.22],
+        [111.3, 111.38],
+        [111.46, 112.42],
+        [112.5, 112.66],
+        [112.82, 113.14],
+        [113.18, 113.22],
+        [113.3, 113.38],
+        [113.42, 113.62],
+        [113.7, 114.06]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Peut-être devrais-je conclure. Montréal a un défaut majeur : elle t'a laissé partir.",
+      "pt": "Talvez eu deva concluir. Montreal tem um grande defeito: deixou você partir.",
+      "say": "[softly] Peut-être devrais-je conclure. Montréal a un défaut majeur : elle t'a laissé partir.",
+      "times": [
+        [114.5, 114.83],
+        [114.91, 115.23],
+        [115.31, 116.19],
+        [116.59, 116.99],
+        [117.03, 117.07],
+        [117.11, 117.15],
+        [117.23, 117.55],
+        [117.63, 118.62],
+        [118.64, 118.67],
+        [118.75, 118.83],
+        [118.91, 119.15],
+        [119.31, 119.89]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "C'est contre ta propre cause que tu plaides !",
+      "pt": "Você está argumentando contra a sua própria causa!",
+      "say": "[laughs] C'est contre ta propre cause que tu plaides !",
+      "times": [
+        [120.81, 120.92],
+        [121.08, 121.24],
+        [121.32, 121.4],
+        [121.48, 121.8],
+        [121.88, 122.12],
+        [122.2, 122.28],
+        [122.36, 122.44],
+        [122.52, 122.92]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Et Paris a une qualité majeure : elle t'a mis à la mauvaise porte.",
+      "pt": "E Paris tem uma grande qualidade: colocou você no portão errado.",
+      "times": [
+        [123.33, 123.41],
+        [123.61, 123.81],
+        [123.89, 123.93],
+        [123.97, 124.13],
+        [124.21, 124.53],
+        [124.61, 125.62],
+        [125.68, 125.73],
+        [125.77, 125.89],
+        [125.97, 126.05],
+        [126.09, 126.13],
+        [126.17, 126.21],
+        [126.29, 126.61],
+        [126.69, 127.21]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "La plus belle erreur de ma vie. Je m'étonne encore que tu aies décroché, ce jour-là.",
+      "pt": "O erro mais bonito da minha vida. Ainda me espanta que você tenha atendido naquele dia.",
+      "say": "[softly] La plus belle erreur de ma vie. Je m'étonne encore que tu aies décroché, ce jour-là.",
+      "times": [
+        [127.63, 127.66],
+        [127.74, 127.82],
+        [127.98, 128.14],
+        [128.3, 128.46],
+        [128.54, 128.62],
+        [128.66, 128.7],
+        [128.78, 129.34],
+        [129.66, 129.74],
+        [129.79, 130.06],
+        [130.14, 130.38],
+        [130.46, 130.54],
+        [130.62, 130.7],
+        [130.73, 130.78],
+        [130.83, 131.5],
+        [131.58, 131.66],
+        [131.74, 132.2]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Je croyais que c'était le plombier.",
+      "pt": "Eu achei que fosse o encanador.",
+      "times": [
+        [132.55, 132.63],
+        [132.71, 132.95],
+        [132.99, 133.03],
+        [133.11, 133.27],
+        [133.31, 133.35],
+        [133.39, 134.05]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "Le public pleure, Camille.",
+      "pt": "O público está chorando, Camille.",
+      "say": "[whispers] Le public pleure, Camille.",
+      "times": [
+        [134.4, 134.48],
+        [134.56, 134.88],
+        [135.04, 135.52],
+        [135.6, 136.08]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Camille",
+      "text": "Non, c'est toi.",
+      "pt": "Não, é você.",
+      "say": "[sniffs] Non, c'est toi.",
+      "times": [
+        [137.09, 137.61],
+        [137.69, 137.85],
+        [137.93, 138.39]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Lucas",
+      "text": "Il convient de nuancer. J'ai une poussière dans chaque œil.",
+      "pt": "Convém nuançar. Tenho um cisco em cada olho.",
+      "say": "[sniffs] Il convient de nuancer. J'ai une poussière dans chaque œil.",
+      "times": [
+        [139.3, 139.38],
+        [139.46, 139.78],
+        [139.82, 139.86],
+        [139.94, 140.7],
+        [140.98, 141.06],
+        [141.14, 141.22],
+        [141.25, 141.62],
+        [141.66, 141.78],
+        [141.86, 142.1],
+        [142.14, 142.44]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Camille",
+      "text": "En somme, nous avons perdu tous les deux.",
+      "pt": "Em suma, nós dois perdemos.",
+      "say": "[laughs] En somme, nous avons perdu tous les deux.",
+      "times": [
+        [143.87, 143.95],
+        [144.03, 144.67],
+        [144.71, 144.83],
+        [144.91, 145.07],
+        [145.15, 145.47],
+        [145.55, 145.63],
+        [145.71, 145.79],
+        [145.87, 146.25]
+      ]
+    },
+    {
+      "id": "l38",
+      "speaker": "Lucas",
+      "text": "Ou chacun a gagné la ville de l'autre.",
+      "pt": "Ou cada um ganhou a cidade do outro.",
+      "times": [
+        [146.6, 146.76],
+        [147.24, 147.64],
+        [147.68, 147.72],
+        [147.8, 148.12],
+        [148.16, 148.2],
+        [148.28, 148.44],
+        [148.48, 148.52],
+        [148.56, 149.16]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quel défaut Lucas reconnaît-il à Paris ?",
+      "options": [
+        "Le bruit",
+        "Le loyer",
+        "Le climat"
+      ],
+      "answer": "Le loyer",
+      "why": "On y vit dans un film, à ceci près qu'on y paie un loyer.",
+      "lineId": "l4"
+    },
+    {
+      "text": "Que veut dire Camille par « c'est l'avocate qui parle » ?",
+      "options": [
+        "Elle accuse Lucas.",
+        "Elle défend une cause, pas son avis personnel.",
+        "Elle a étudié le droit."
+      ],
+      "answer": "Elle défend une cause, pas son avis personnel.",
+      "why": "No debate, ela elogia o frio que detesta.",
+      "lineId": "l21"
+    },
+    {
+      "text": "Pourquoi Lucas dit-il qu'elle plaide contre sa cause ?",
+      "options": [
+        "Elle critique la ville qu'elle doit défendre.",
+        "Elle change de sujet.",
+        "Elle a trop parlé."
+      ],
+      "answer": "Elle critique la ville qu'elle doit défendre.",
+      "why": "Ela devia defender Montreal, mas aponta um defeito da cidade.",
+      "lineId": "l29"
+    }
+  ],
+  "choice": {
+    "prompt": "O júri pede uma conclusão que faça jus aos dois lados. Ouça e escolha.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-82-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Il nous faut une thèse, une concession et une ouverture.",
+        "pt": "Precisamos de uma tese, uma concessão e uma abertura.",
+        "times": [
+          [0.3, 0.46],
+          [0.49, 0.54],
+          [0.62, 0.7],
+          [0.78, 0.94],
+          [1.18, 1.66],
+          [1.74, 1.82],
+          [1.9, 2.62],
+          [2.7, 2.78],
+          [2.86, 2.94],
+          [2.98, 3.88]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Pas un simple match nul ! Et surtout, rien d'agressif envers l'une des deux villes.",
+        "pt": "Não um simples empate! E, sobretudo, nada agressivo contra uma das duas cidades.",
+        "times": [
+          [4.15, 4.39],
+          [4.51, 4.63],
+          [4.71, 5.03],
+          [5.11, 5.35],
+          [5.43, 6.2],
+          [6.26, 6.31],
+          [6.35, 6.95],
+          [7.11, 7.27],
+          [7.31, 7.83],
+          [7.91, 8.15],
+          [8.19, 8.39],
+          [8.43, 8.47],
+          [8.55, 8.63],
+          [8.71, 9.19]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Si séduisante que soit chaque ville, c'est par les gens qu'on s'y attache ; reste à savoir qui invite l'autre à dîner.",
+        "pt": "Por mais sedutora que seja cada cidade, é pelas pessoas que nos apegamos a ela; resta saber quem convida o outro para jantar.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Voilà une ouverture ! Dîner ou souper ?",
+            "pt": "Isso é que é uma abertura! Dîner ou souper?",
+            "say": "[warmly] Voilà une ouverture ! Dîner ou souper ?",
+            "times": [
+              [10.41, 10.67],
+              [10.71, 10.75],
+              [10.83, 11.9],
+              [11.92, 12.27],
+              [12.35, 12.43],
+              [12.51, 13.13]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Camille",
+            "text": "Les deux. Dix-sept heures chez toi, vingt heures chez moi.",
+            "pt": "Os dois. Às cinco na sua casa, às oito na minha.",
+            "times": [
+              [13.48, 13.64],
+              [13.68, 14.2],
+              [14.24, 14.52],
+              [14.56, 14.68],
+              [14.76, 14.84],
+              [14.92, 15.4],
+              [15.48, 15.64],
+              [15.68, 15.8],
+              [15.88, 15.96],
+              [16, 16.28]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Les deux villes se valent, et le débat est clos.",
+        "pt": "As duas cidades se equivalem, e o debate está encerrado.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Ni concession ni ouverture ! Le jury s'est rendormi.",
+            "pt": "Nem concessão nem abertura! O júri voltou a dormir.",
+            "say": "[laughs] Ni concession ni ouverture ! Le jury s'est rendormi.",
+            "times": [
+              [18.24, 18.32],
+              [18.4, 19.04],
+              [19.28, 19.44],
+              [19.52, 20.53],
+              [20.59, 20.64],
+              [20.72, 21.04],
+              [21.08, 21.2],
+              [21.32, 22.16]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Quoi qu'on en dise, Montréal n'est qu'un congélateur avec des vélos.",
+        "pt": "Digam o que disserem, Montreal não passa de um freezer com bicicletas.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Ma mère écoute, Camille. Elle vient de poser sa tasse.",
+            "pt": "A minha mãe está ouvindo, Camille. Ela acabou de pousar a xícara.",
+            "say": "[sighs] Ma mère écoute, Camille. Elle vient de poser sa tasse.",
+            "times": [
+              [24.04, 24.12],
+              [24.2, 24.44],
+              [24.68, 25],
+              [25.08, 25.8],
+              [25.84, 25.92],
+              [25.96, 26.12],
+              [26.16, 26.2],
+              [26.36, 26.52],
+              [26.6, 26.68],
+              [26.72, 27.32]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

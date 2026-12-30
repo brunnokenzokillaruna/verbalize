@@ -1,0 +1,694 @@
+{
+  "id": "fr-le-premier-jour-de-classe",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v6-037",
+  "title": "Le premier jour de classe",
+  "titlePt": "O primeiro dia de aula",
+  "goal": "Descubra o que o Lucas faz às segundas numa escola de francês.",
+  "image": {
+    "src": "/images/lessons/musica-tema-25.webp",
+    "alt": "Lucas canta com uma caneta na mão diante da turma de francês"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-25.mp3",
+  "duration": 84.44,
+  "words": [
+    {
+      "word": "une école",
+      "pt": "uma escola"
+    },
+    {
+      "word": "un élève, une élève",
+      "pt": "um aluno, uma aluna"
+    },
+    {
+      "word": "le professeur",
+      "pt": "o professor"
+    },
+    {
+      "word": "en retard",
+      "pt": "atrasado"
+    }
+  ],
+  "question": {
+    "text": "O que Lucas vai fazer na escola?",
+    "options": [
+      "Dar aula de francês",
+      "Aprender francês",
+      "Consertar as cadeiras"
+    ],
+    "answer": "Dar aula de francês",
+    "why": "Ele é o professor, não o aluno."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Lucas, tu fais quoi le lundi soir ?",
+      "pt": "Lucas, o que você faz às segundas à noite?",
+      "times": [
+        [5.45, 6.09],
+        [6.17, 6.25],
+        [6.3, 6.41],
+        [6.49, 6.57],
+        [6.61, 6.65],
+        [6.73, 6.97],
+        [7.01, 7.37]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Le lundi, je vais à un cours de français.",
+      "pt": "Às segundas, vou a um curso de francês.",
+      "times": [
+        [7.92, 7.94],
+        [7.94, 8.42],
+        [8.5, 8.58],
+        [8.66, 8.74],
+        [8.78, 8.82],
+        [8.86, 8.9],
+        [8.98, 9.22],
+        [9.26, 9.3],
+        [9.38, 10.02]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Un cours ? Le soir ?",
+      "pt": "Uma aula? À noite?",
+      "say": "[surprised] Un cours ? Le soir ?",
+      "times": [
+        [10.57, 10.59],
+        [10.59, 11.36],
+        [11.42, 11.47],
+        [11.63, 12.31]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Oui, à sept heures. Je suis toujours le premier !",
+      "pt": "Sim, às sete. Sou sempre o primeiro!",
+      "times": [
+        [12.86, 13],
+        [13.08, 13.16],
+        [13.2, 13.32],
+        [13.4, 14.04],
+        [14.08, 14.12],
+        [14.2, 14.44],
+        [14.49, 14.76],
+        [14.8, 14.84],
+        [14.92, 15.52]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Toi ? Mais tu parles français !",
+      "pt": "Você? Mas você fala francês!",
+      "say": "[surprised] Toi ? Mais tu parles français !",
+      "times": [
+        [16.07, 16.49],
+        [16.53, 16.69],
+        [16.77, 16.85],
+        [16.93, 17.09],
+        [17.17, 17.93]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Oui, mais je dois beaucoup travailler.",
+      "pt": "Sim, mas preciso trabalhar muito.",
+      "times": [
+        [18.42, 18.7],
+        [18.78, 19.02],
+        [19.1, 19.18],
+        [19.22, 19.5],
+        [19.54, 19.82],
+        [19.86, 20.54]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Tu dois apprendre quoi ?",
+      "pt": "O que você tem que aprender?",
+      "times": [
+        [21.09, 21.11],
+        [21.11, 21.13],
+        [21.19, 21.59],
+        [21.71, 22.23]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Beaucoup de choses. Les verbes, les accents…",
+      "pt": "Muita coisa. Os verbos, os acentos...",
+      "times": [
+        [22.74, 22.76],
+        [22.76, 22.8],
+        [22.88, 23.6],
+        [23.68, 23.76],
+        [23.84, 24.48],
+        [24.56, 24.64],
+        [24.72, 25.52]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Pour le « week-end » et le « déjeuner » ?",
+      "pt": "Por causa do “week-end” e do “déjeuner”?",
+      "say": "[laughs] Pour le « week-end » et le « déjeuner » ?",
+      "times": [
+        [26.49, 26.65],
+        [26.69, 26.73],
+        [26.81, 27.48],
+        [27.5, 27.53],
+        [27.57, 27.61],
+        [27.69, 28.49]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Ha ha. Je lis des textes, j'écris des phrases…",
+      "pt": "Ha ha. Eu leio textos, escrevo frases...",
+      "times": [
+        [28.96, 28.98],
+        [28.98, 29.38],
+        [29.62, 29.7],
+        [29.78, 29.86],
+        [29.94, 30.1],
+        [30.3, 30.74],
+        [30.82, 31.14],
+        [31.18, 31.22],
+        [31.3, 32.18]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Tu as un cahier et un stylo ?",
+      "pt": "Você tem caderno e caneta?",
+      "times": [
+        [32.73, 32.75],
+        [32.75, 32.77],
+        [32.77, 32.79],
+        [32.83, 33.23],
+        [33.27, 33.31],
+        [33.35, 33.39],
+        [33.47, 33.95]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "J'ai vingt cahiers !",
+      "pt": "Tenho vinte cadernos!",
+      "say": "[proud] J'ai vingt cahiers !",
+      "times": [
+        [34.5, 34.68],
+        [34.84, 35.08],
+        [35.16, 35.96]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Vingt ? Tu écris beaucoup !",
+      "pt": "Vinte? Você escreve muito!",
+      "times": [
+        [36.33, 36.9],
+        [36.96, 37.01],
+        [37.09, 37.41],
+        [37.45, 38.29]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Non, je lis. Ce soir, je dois lire vingt devoirs.",
+      "pt": "Não, eu leio. Hoje à noite, preciso ler vinte lições de casa.",
+      "times": [
+        [38.68, 38.94],
+        [39.02, 39.18],
+        [39.26, 39.78],
+        [40.06, 40.22],
+        [40.3, 40.78],
+        [40.86, 40.94],
+        [40.98, 41.1],
+        [41.18, 41.42],
+        [41.58, 41.78],
+        [41.82, 42.62]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Tu dois lire les devoirs des autres ?",
+      "pt": "Você tem que ler a lição dos outros?",
+      "times": [
+        [43.17, 43.19],
+        [43.19, 43.21],
+        [43.23, 43.43],
+        [43.51, 43.59],
+        [43.67, 43.99],
+        [44.07, 44.15],
+        [44.23, 44.75]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Oui, et je dois écrire en rouge.",
+      "pt": "Sim, e tenho que escrever em vermelho.",
+      "times": [
+        [45.3, 45.52],
+        [45.56, 45.6],
+        [45.68, 45.76],
+        [45.8, 46],
+        [46.08, 46.4],
+        [46.48, 46.56],
+        [46.64, 47.28]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "En rouge ? C'est bizarre, pour un élève.",
+      "pt": "De vermelho? Estranho, para um aluno.",
+      "say": "[confused] En rouge ? C'est bizarre, pour un élève.",
+      "times": [
+        [47.83, 47.85],
+        [47.85, 48.69],
+        [48.73, 48.89],
+        [48.93, 49.45],
+        [49.53, 49.61],
+        [49.65, 49.69],
+        [49.77, 50.41]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "J'aime le rouge. Et j'ai vingt cahiers à lire !",
+      "pt": "Eu gosto de vermelho. E tenho vinte cadernos para ler!",
+      "times": [
+        [50.92, 50.94],
+        [50.94, 50.98],
+        [51.06, 51.58],
+        [51.78, 51.86],
+        [51.94, 52.18],
+        [52.26, 52.46],
+        [52.5, 52.82],
+        [52.9, 52.94],
+        [52.98, 53.62]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Vingt ? Il est méchant, ton professeur !",
+      "pt": "Vinte? Que malvado, o seu professor!",
+      "say": "[sympathetic] Vingt ? Il est méchant, ton professeur !",
+      "times": [
+        [54.11, 54.72],
+        [54.78, 54.83],
+        [54.91, 54.99],
+        [55.07, 55.51],
+        [55.55, 55.63],
+        [55.71, 56.59]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Non, il est très gentil ! Et il a un bel accent.",
+      "pt": "Não, ele é muito legal! E tem um belo sotaque.",
+      "say": "[proud] Non, il est très gentil ! Et il a un bel accent.",
+      "times": [
+        [57.1, 57.4],
+        [57.44, 57.48],
+        [57.56, 57.72],
+        [57.8, 57.96],
+        [58.04, 58.87],
+        [58.89, 58.92],
+        [59, 59.08],
+        [59.12, 59.16],
+        [59.24, 59.4],
+        [59.48, 59.56],
+        [59.76, 60.2]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Ah bon ? Quel accent ?",
+      "pt": "Ah, é? Que sotaque?",
+      "say": "[curious] Ah bon ? Quel accent ?",
+      "times": [
+        [60.75, 60.77],
+        [60.77, 61.2],
+        [61.22, 61.33],
+        [61.41, 62.01]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "L'accent du Québec.",
+      "pt": "O sotaque do Quebec.",
+      "times": [
+        [62.54, 62.62],
+        [62.7, 62.78],
+        [62.86, 63.5]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Comme toi ! Et il est beau ?",
+      "pt": "Como você! E ele é bonito?",
+      "times": [
+        [64.03, 64.05],
+        [64.11, 64.79],
+        [64.87, 64.95],
+        [65.03, 65.11],
+        [65.15, 65.19],
+        [65.27, 65.71]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Très beau. Et très drôle !",
+      "pt": "Muito bonito. E muito engraçado!",
+      "say": "[proud] Très beau. Et très drôle !",
+      "times": [
+        [66.24, 66.26],
+        [66.32, 66.84],
+        [66.88, 67.04],
+        [67.12, 67.28],
+        [67.36, 68.01]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Attends… Le professeur, c'est toi ?",
+      "pt": "Espera... O professor é você?",
+      "say": "[surprised] Attends… Le professeur, c'est toi ?",
+      "times": [
+        [68.56, 69.05],
+        [69.13, 69.21],
+        [69.33, 70.09],
+        [70.17, 70.33],
+        [70.41, 70.89]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Oui ! Et le lundi, mes élèves prennent leur déjeuner le matin !",
+      "pt": "Sim! E às segundas, os meus alunos tomam o déjeuner de manhã!",
+      "say": "[laughs] Oui ! Et le lundi, mes élèves prennent leur déjeuner le matin !",
+      "times": [
+        [71.46, 72.21],
+        [72.23, 72.26],
+        [72.34, 72.42],
+        [72.46, 73.06],
+        [73.14, 73.22],
+        [73.3, 73.62],
+        [73.66, 73.86],
+        [73.94, 74.02],
+        [74.1, 74.42],
+        [74.5, 74.58],
+        [74.66, 75.3]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Pauvres élèves ! Ils vont dire « bienvenue » pour « de rien » !",
+      "pt": "Coitados dos alunos! Vão dizer “bem-vindo” no lugar de “de nada”!",
+      "say": "[laughs] Pauvres élèves ! Ils vont dire « bienvenue » pour « de rien » !",
+      "times": [
+        [76.07, 76.51],
+        [76.59, 77.41],
+        [77.43, 77.47],
+        [77.55, 77.71],
+        [77.83, 77.95],
+        [78.19, 79.07],
+        [79.15, 79.23],
+        [79.47, 79.63],
+        [79.71, 80.23]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Et « bonjour » pour dire au revoir !",
+      "pt": "E “bom dia” para se despedir!",
+      "times": [
+        [80.72, 80.74],
+        [80.76, 81.51],
+        [81.53, 81.56],
+        [81.64, 81.88],
+        [82.04, 82.08],
+        [82.12, 82.92]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Em que dia é o curso?",
+      "options": [
+        "Quarta",
+        "Sábado",
+        "Segunda"
+      ],
+      "answer": "Segunda",
+      "why": "Le lundi soir.",
+      "lineId": "l4"
+    },
+    {
+      "text": "Por que Lucas tem vinte cadernos?",
+      "options": [
+        "São dos alunos dele.",
+        "Ele escreve muito.",
+        "Estavam em promoção."
+      ],
+      "answer": "São dos alunos dele.",
+      "why": "Ele precisa ler as lições de vinte alunos.",
+      "lineId": "l16"
+    },
+    {
+      "text": "Que pista revela quem é o professor?",
+      "options": [
+        "O sotaque do Quebec",
+        "A idade",
+        "O nome da escola"
+      ],
+      "answer": "O sotaque do Quebec",
+      "why": "Il a un bel accent… l'accent du Québec.",
+      "lineId": "l24"
+    }
+  ],
+  "choice": {
+    "prompt": "Camille quer entrar no curso de pintura da mesma escola. Ouça e escolha o horário.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-25-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Le lundi, je travaille. Le mardi matin, je dors.",
+        "pt": "Às segundas, eu trabalho. Às terças de manhã, eu durmo.",
+        "times": [
+          [0.3, 0.42],
+          [0.46, 0.94],
+          [1.1, 1.22],
+          [1.26, 2.02],
+          [2.22, 2.3],
+          [2.38, 2.62],
+          [2.74, 3.26],
+          [3.34, 3.42],
+          [3.46, 4.12]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Le jeudi soir, il y a un cours, mais tu dois écrire un livre !",
+        "pt": "Às quintas à noite tem um curso, mas você precisa escrever um livro!",
+        "times": [
+          [4.39, 4.55],
+          [4.59, 4.79],
+          [4.87, 5.35],
+          [5.39, 5.43],
+          [5.51, 5.54],
+          [5.56, 5.59],
+          [5.67, 5.75],
+          [5.79, 6.39],
+          [6.43, 6.55],
+          [6.63, 6.71],
+          [6.75, 6.87],
+          [6.91, 7.19],
+          [7.23, 7.27],
+          [7.35, 7.87]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Un livre ? Non !",
+        "pt": "Um livro? Não!",
+        "times": [
+          [8.24, 8.4],
+          [8.48, 9.24],
+          [9.28, 9.94]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Lucas",
+        "text": "Le mercredi soir, tu dois juste avoir un crayon.",
+        "pt": "Às quartas à noite, você só precisa ter um lápis.",
+        "times": [
+          [10.25, 10.33],
+          [10.41, 10.81],
+          [10.89, 11.37],
+          [11.41, 11.45],
+          [11.53, 11.77],
+          [11.85, 12.09],
+          [12.17, 12.41],
+          [12.45, 12.49],
+          [12.57, 13.05]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Le jeudi soir",
+        "pt": "Às quintas à noite",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Page un. « Il était une fois un professeur méchant… ».",
+            "pt": "Página um. “Era uma vez um professor malvado...”.",
+            "say": "[laughs] Page un. « Il était une fois un professeur méchant… ».",
+            "times": [
+              [15.01, 15.33],
+              [15.49, 15.81],
+              [16.29, 16.37],
+              [16.45, 16.69],
+              [16.77, 16.93],
+              [17.01, 17.25],
+              [17.41, 17.57],
+              [17.65, 18.29],
+              [18.53, 19.25]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le mercredi soir",
+        "pt": "Às quartas à noite",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Parfait ! J'ai un crayon et j'ai du talent !",
+            "pt": "Perfeito! Tenho um lápis e tenho talento!",
+            "say": "[excited] Parfait ! J'ai un crayon et j'ai du talent !",
+            "times": [
+              [20.33, 21.32],
+              [21.34, 21.45],
+              [21.53, 21.61],
+              [21.65, 22.09],
+              [22.17, 22.25],
+              [22.33, 22.41],
+              [22.49, 22.65],
+              [22.73, 23.35]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Lucas",
+            "text": "Et moi, j'ai un stylo et je chante. Bonne leçon !",
+            "pt": "E eu tenho uma caneta e canto. Boa aula!",
+            "times": [
+              [23.7, 23.78],
+              [23.82, 24.29],
+              [24.31, 24.42],
+              [24.46, 24.5],
+              [24.58, 25.14],
+              [25.22, 25.3],
+              [25.34, 25.38],
+              [25.46, 26.26],
+              [26.31, 26.42],
+              [26.5, 27.06]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le mardi matin",
+        "pt": "Às terças de manhã",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Camille ? Camille ! Elle dort sur la table.",
+            "pt": "Camille? Camille! Ela está dormindo na mesa.",
+            "say": "[surprised] Camille ? Camille ! Elle dort sur la table.",
+            "times": [
+              [28.22, 29.1],
+              [29.18, 29.85],
+              [29.87, 29.98],
+              [30.06, 30.22],
+              [30.3, 30.38],
+              [30.42, 30.46],
+              [30.54, 31.1]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

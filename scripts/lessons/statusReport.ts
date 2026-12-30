@@ -43,10 +43,12 @@ function recordingPriorities(missingLessons: number, themes: number) {
     '',
     '| Ordem | O que fazer | Falta | Créditos | Por que nesta ordem |',
     '|---|---|---|---|---|',
-    `| 1 | Podcasts dos temas | ${themes - recorded} de ${themes} episódios | 65 mil para os Temas 11 a 87 | Os roteiros já estão aprovados: falta gravar e montar. |`,
-    `| 2 | Lições, na ordem do curso, com as palavras novas | ${missingLessons} lições: escrever o roteiro e gravar | 70 mil | São o centro do curso. Sem roteiro, o aluno recebe conteúdo criado na hora, com vozes que mudam. |`,
-    '| 3 | Conjugação dos verbos já ensinados | Página dos verbos, ainda com a voz do Google | 16 mil | Deixa a página dos verbos com a voz da Camille. |',
-    '| 4 | Gramática | Ver `docs/gramatica/progresso.md` | 70 mil | Complementa as lições e pode avançar aos poucos. |',
+    recorded === themes
+      ? `| ✅ | Podcasts dos temas | Nada: ${themes} de ${themes} gravados | 0 | |`
+      : `| 0 | Podcasts dos temas | ${themes - recorded} de ${themes} episódios | 850 por episódio | Os roteiros já estão aprovados: falta gravar e montar. |`,
+    `| 1 | Lições, na ordem do curso, com as palavras novas | ${missingLessons} lições: escrever o roteiro e gravar | 70 mil | São o centro do curso. Sem roteiro, o aluno recebe conteúdo criado na hora, com vozes que mudam. |`,
+    '| 2 | Conjugação dos verbos já ensinados | Página dos verbos, ainda com a voz do Google | 16 mil | Deixa a página dos verbos com a voz da Camille. |',
+    '| 3 | Gramática | Ver o [progresso da gramática](../gramatica/progresso.md) | 70 mil | Complementa as lições e pode avançar aos poucos. |',
     '',
     '**Regra para a voz não mudar:** todo texto novo é gravado com as vozes dos personagens antes de ir ao ar, ' +
       'inclusive as palavras do vocabulário. Assim, nada depende da assinatura depois de gravado.',

@@ -1,0 +1,658 @@
+{
+  "id": "fr-un-cadeau-pour-une-amie",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-169",
+  "title": "Un cadeau pour une amie",
+  "titlePt": "Um presente para uma amiga",
+  "goal": "Descubra quem é a amiga misteriosa que vai ganhar o presente.",
+  "image": {
+    "src": "/images/lessons/musica-tema-39.webp",
+    "alt": "Lucas canta para Camille com um bolo de aniversário nas mãos"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-39.mp3",
+  "duration": 77.44,
+  "words": [
+    {
+      "word": "un cadeau",
+      "pt": "um presente"
+    },
+    {
+      "word": "un anniversaire",
+      "pt": "um aniversário"
+    },
+    {
+      "word": "avoir l'air",
+      "pt": "parecer"
+    },
+    {
+      "word": "une montre",
+      "pt": "um relógio de pulso"
+    }
+  ],
+  "question": {
+    "text": "Para quem é o presente?",
+    "options": [
+      "Para a avó do Lucas",
+      "Para Nadia",
+      "Para Camille"
+    ],
+    "answer": "Para Camille",
+    "why": "A “amiga” que ele descreve é a própria Camille."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille, je dois offrir un cadeau à une amie. Tu peux m'aider ?",
+      "pt": "Camille, preciso dar um presente a uma amiga. Você pode me ajudar?",
+      "times": [
+        [5.45, 6.17],
+        [6.21, 6.25],
+        [6.33, 6.49],
+        [6.57, 6.81],
+        [6.89, 6.97],
+        [7.09, 7.29],
+        [7.33, 7.37],
+        [7.45, 7.53],
+        [7.61, 8.17],
+        [8.25, 8.33],
+        [8.36, 8.41],
+        [8.45, 8.91]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Bien sûr ! Parle-moi d'elle.",
+      "pt": "Claro! Me fala dela.",
+      "times": [
+        [9.3, 9.54],
+        [9.62, 10.23],
+        [10.29, 10.5],
+        [10.58, 11.14]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Je la connais bien, mais je ne sais jamais quoi lui offrir.",
+      "pt": "Eu a conheço bem, mas nunca sei o que dar para ela.",
+      "times": [
+        [11.39, 11.55],
+        [11.59, 11.63],
+        [11.71, 11.95],
+        [12.03, 12.43],
+        [12.47, 12.59],
+        [12.63, 12.67],
+        [12.75, 12.83],
+        [12.87, 13.15],
+        [13.27, 13.47],
+        [13.55, 13.63],
+        [13.67, 13.79],
+        [13.87, 14.45]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Elle est comment ?",
+      "pt": "Como ela é?",
+      "times": [
+        [14.84, 15],
+        [15.04, 15.08],
+        [15.24, 15.72]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Elle est gentille, mais elle est toujours en retard.",
+      "pt": "Ela é legal, mas está sempre atrasada.",
+      "times": [
+        [15.97, 16.05],
+        [16.09, 16.13],
+        [16.21, 17.01],
+        [17.05, 17.13],
+        [17.17, 17.25],
+        [17.37, 17.49],
+        [17.53, 17.89],
+        [17.97, 18.05],
+        [18.17, 18.65]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Je déteste ça ! Offre-lui un réveil !",
+      "pt": "Detesto isso! Dê a ela um despertador!",
+      "say": "[annoyed] Je déteste ça ! Offre-lui un réveil !",
+      "times": [
+        [19.16, 19.18],
+        [19.42, 20.06],
+        [20.14, 20.75],
+        [20.81, 21.1],
+        [21.14, 21.18],
+        [21.26, 21.92]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Je lui en ai déjà parlé. Elle ne m'écoute pas.",
+      "pt": "Já falei com ela sobre isso. Ela não me escuta.",
+      "times": [
+        [22.27, 22.31],
+        [22.35, 22.43],
+        [22.47, 22.51],
+        [22.55, 22.63],
+        [22.71, 22.87],
+        [22.99, 23.59],
+        [23.63, 23.71],
+        [23.75, 23.79],
+        [23.83, 24.23],
+        [24.31, 24.59]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Les gens comme ça, ils me fatiguent !",
+      "pt": "Gente assim me cansa!",
+      "say": "[sighs] Les gens comme ça, ils me fatiguent !",
+      "times": [
+        [25.6, 25.68],
+        [25.76, 25.92],
+        [26, 26.16],
+        [26.24, 26.64],
+        [26.72, 26.8],
+        [26.92, 27.04],
+        [27.12, 27.9]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Et elle dit qu'elle se lève à six heures. Ce n'est pas vrai.",
+      "pt": "E ela diz que se levanta às seis. Não é verdade.",
+      "times": [
+        [28.21, 28.25],
+        [28.37, 28.49],
+        [28.57, 28.65],
+        [28.7, 28.81],
+        [28.89, 28.97],
+        [29.05, 29.13],
+        [29.25, 29.37],
+        [29.45, 29.53],
+        [29.61, 30.25],
+        [30.29, 30.33],
+        [30.41, 30.57],
+        [30.65, 30.73],
+        [30.81, 31.19]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Une menteuse, en plus !",
+      "pt": "E ainda por cima mentirosa!",
+      "say": "[shocked] Une menteuse, en plus !",
+      "times": [
+        [31.62, 31.78],
+        [31.86, 32.46],
+        [32.5, 32.58],
+        [32.66, 33.24]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Un peu. Je lui téléphone tous les jours. Elle me parle pendant des heures.",
+      "pt": "Um pouco. Ligo para ela todos os dias. Ela fala comigo por horas.",
+      "say": "[laughs] Un peu. Je lui téléphone tous les jours. Elle me parle pendant des heures.",
+      "times": [
+        [34.19, 34.27],
+        [34.35, 35.07],
+        [35.11, 35.15],
+        [35.19, 35.31],
+        [35.39, 35.79],
+        [35.87, 36.03],
+        [36.11, 36.19],
+        [36.35, 36.75],
+        [36.79, 36.91],
+        [36.99, 37.07],
+        [37.15, 37.31],
+        [37.43, 37.79],
+        [37.91, 38.03],
+        [38.19, 38.71]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Des heures ? Et elle te demande si ça va ?",
+      "pt": "Horas? E ela pergunta se você está bem?",
+      "times": [
+        [39.08, 39.4],
+        [39.48, 40.23],
+        [40.25, 40.28],
+        [40.32, 40.36],
+        [40.44, 40.52],
+        [40.64, 40.84],
+        [40.88, 40.92],
+        [41, 41.08],
+        [41.16, 41.48]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Oui, à la fin. Avant de raccrocher.",
+      "pt": "Sim, no fim. Antes de desligar.",
+      "times": [
+        [41.81, 42.29],
+        [42.37, 42.45],
+        [42.53, 42.61],
+        [42.73, 43.33],
+        [43.41, 43.57],
+        [43.61, 43.65],
+        [43.7, 44.25]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Mon pauvre Lucas ! Elle a l'air fatigante.",
+      "pt": "Coitado de você, Lucas! Ela parece cansativa.",
+      "say": "[sympathetic] Mon pauvre Lucas ! Elle a l'air fatigante.",
+      "times": [
+        [44.7, 44.94],
+        [45.02, 45.34],
+        [45.42, 46.17],
+        [46.19, 46.3],
+        [46.33, 46.35],
+        [46.38, 46.62],
+        [46.74, 47.56]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Non, je l'aime beaucoup. Elle m'a aidé quand je suis arrivé.",
+      "pt": "Não, eu gosto muito dela. Ela me ajudou quando cheguei.",
+      "say": "[warmly] Non, je l'aime beaucoup. Elle m'a aidé quand je suis arrivé.",
+      "times": [
+        [47.99, 48.55],
+        [48.63, 48.71],
+        [48.75, 48.95],
+        [48.99, 49.75],
+        [49.83, 49.91],
+        [49.95, 50.07],
+        [50.15, 50.31],
+        [50.35, 50.47],
+        [50.51, 50.55],
+        [50.58, 50.63],
+        [50.75, 51.13]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Moi aussi, je t'ai aidé quand tu es arrivé !",
+      "pt": "Eu também te ajudei quando você chegou!",
+      "times": [
+        [51.6, 51.76],
+        [51.88, 52.11],
+        [52.13, 52.16],
+        [52.2, 52.32],
+        [52.4, 52.56],
+        [52.6, 52.72],
+        [52.76, 52.8],
+        [52.88, 52.96],
+        [53.08, 53.62]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "C'est vrai. Elle a un chat, aussi.",
+      "pt": "É verdade. Ela também tem um gato.",
+      "times": [
+        [54.01, 54.17],
+        [54.25, 54.81],
+        [54.85, 54.97],
+        [55.01, 55.05],
+        [55.09, 55.13],
+        [55.21, 55.41],
+        [55.45, 55.87]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Comme moi ! C'est drôle. Elle lui donne des croquettes bio, elle aussi ?",
+      "pt": "Como eu! Que engraçado. Ela também dá ração orgânica para ele?",
+      "say": "[laughs] Comme moi ! C'est drôle. Elle lui donne des croquettes bio, elle aussi ?",
+      "times": [
+        [56.7, 56.9],
+        [56.98, 57.65],
+        [57.67, 57.78],
+        [57.86, 58.66],
+        [58.7, 58.78],
+        [58.82, 58.9],
+        [58.98, 59.06],
+        [59.14, 59.22],
+        [59.26, 59.54],
+        [59.62, 59.86],
+        [59.9, 59.94],
+        [60.06, 60.44]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Oui, mais il préfère mon fromage. Et il vole mes affaires !",
+      "pt": "Sim, mas ele prefere o meu queijo. E rouba as minhas coisas!",
+      "times": [
+        [60.83, 61.31],
+        [61.35, 61.63],
+        [61.71, 61.79],
+        [61.87, 62.19],
+        [62.27, 62.35],
+        [62.47, 63.23],
+        [63.27, 63.31],
+        [63.43, 63.55],
+        [63.63, 63.87],
+        [63.95, 64.03],
+        [64.15, 64.71]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Comme Crois… Lucas ? C'est quand, son anniversaire ?",
+      "pt": "Como o Crois... Lucas? Quando é o aniversário dela?",
+      "say": "[hesitates] Comme Crois… Lucas ? C'est quand, son anniversaire ?",
+      "times": [
+        [65.14, 65.24],
+        [65.4, 66.52],
+        [66.68, 67.6],
+        [67.64, 67.8],
+        [67.84, 68.01],
+        [68.07, 68.12],
+        [68.2, 68.94]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Demain.",
+      "pt": "Amanhã.",
+      "say": "[deadpan] Demain.",
+      "times": [
+        [69.41, 69.91]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Oh. Ton amie est merveilleuse.",
+      "pt": "Ah. A sua amiga é maravilhosa.",
+      "say": "[warmly] Oh. Ton amie est merveilleuse.",
+      "times": [
+        [70.46, 71.18],
+        [71.26, 71.34],
+        [71.42, 71.62],
+        [71.66, 71.82],
+        [71.94, 72.68]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Et fatigante ?",
+      "pt": "E cansativa?",
+      "say": "[laughs] Et fatigante ?",
+      "times": [
+        [73.75, 73.91],
+        [74.07, 74.84]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Jamais de la vie !",
+      "pt": "De jeito nenhum!",
+      "say": "[offended] Jamais de la vie !",
+      "times": [
+        [75.28, 75.52],
+        [75.56, 75.6],
+        [75.64, 75.68],
+        [75.76, 76.24]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Que defeito Lucas descreve primeiro?",
+      "options": [
+        "Ela fala alto.",
+        "Ela não gosta de gatos.",
+        "Ela está sempre atrasada."
+      ],
+      "answer": "Ela está sempre atrasada.",
+      "why": "Elle est toujours en retard.",
+      "lineId": "l7"
+    },
+    {
+      "text": "O que Camille acha da amiga no começo?",
+      "options": [
+        "Que ela parece cansativa",
+        "Que ela é maravilhosa",
+        "Que ela é tímida"
+      ],
+      "answer": "Que ela parece cansativa",
+      "why": "Elle a l'air fatigante. Depois ela muda de ideia!",
+      "lineId": "l16"
+    },
+    {
+      "text": "Quando Camille entende?",
+      "options": [
+        "Quando ele abre o presente",
+        "Quando ele fala do gato que rouba",
+        "Quando ele fala do despertador"
+      ],
+      "answer": "Quando ele fala do gato que rouba",
+      "why": "Un chat qui vole mes affaires: só pode ser Croissant.",
+      "lineId": "l22"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas ainda não escolheu. Pense no que você ouviu e ajude.",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-39-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Je peux lui offrir une seule chose. Un cadeau joli et utile.",
+        "pt": "Só posso dar uma coisa. Um presente bonito e útil.",
+        "times": [
+          [0.3, 0.46],
+          [0.5, 0.62],
+          [0.66, 0.78],
+          [0.86, 1.26],
+          [1.38, 1.5],
+          [1.54, 1.66],
+          [1.74, 2.34],
+          [2.54, 2.62],
+          [2.7, 3.02],
+          [3.1, 3.5],
+          [3.54, 3.58],
+          [3.66, 4.38]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Des fleurs ? Croissant les mange. Un livre ? Je lui ai offert un livre à Noël.",
+        "pt": "Flores? O Croissant come. Um livro? Dei um livro para ela no Natal.",
+        "times": [
+          [4.77, 5.03],
+          [5.16, 5.8],
+          [5.86, 6.15],
+          [6.23, 6.31],
+          [6.44, 6.91],
+          [7.11, 7.19],
+          [7.27, 8.04],
+          [8.1, 8.15],
+          [8.19, 8.27],
+          [8.31, 8.39],
+          [8.47, 8.71],
+          [8.75, 8.79],
+          [8.87, 9.03],
+          [9.07, 9.11],
+          [9.19, 9.89]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Et elle ne sait jamais l'heure…",
+        "pt": "E ela nunca sabe que horas são...",
+        "times": [
+          [10.16, 10.24],
+          [10.32, 10.4],
+          [10.44, 10.48],
+          [10.56, 10.8],
+          [10.88, 11.2],
+          [11.3, 11.84]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Un livre",
+        "pt": "Um livro",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Oh… le même livre ! Maintenant, je peux le lire avec les deux yeux !",
+            "pt": "Ah... o mesmo livro! Agora posso ler com os dois olhos!",
+            "say": "[laughs] Oh… le même livre ! Maintenant, je peux le lire avec les deux yeux !",
+            "times": [
+              [13.08, 13.68],
+              [13.88, 14.04],
+              [14.2, 14.44],
+              [14.52, 15.4],
+              [15.48, 15.88],
+              [15.96, 16.04],
+              [16.12, 16.2],
+              [16.24, 16.28],
+              [16.36, 16.52],
+              [16.64, 16.76],
+              [16.88, 17],
+              [17.04, 17.24],
+              [17.28, 17.8]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Une montre",
+        "pt": "Um relógio de pulso",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Une montre ! Elle est magnifique ! Je ne vais plus être en retard !",
+            "pt": "Um relógio! É lindo! Não vou mais me atrasar!",
+            "say": "[excited] Une montre ! Elle est magnifique ! Je ne vais plus être en retard !",
+            "times": [
+              [19.01, 19.04],
+              [19.12, 19.87],
+              [19.89, 20],
+              [20.12, 20.24],
+              [20.32, 21.23],
+              [21.25, 21.28],
+              [21.36, 21.44],
+              [21.52, 21.6],
+              [21.68, 21.76],
+              [21.84, 21.92],
+              [21.96, 22],
+              [22.12, 22.72]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Lucas",
+            "text": "Ton gâteau est prêt depuis deux heures, Camille.",
+            "pt": "O seu bolo está pronto há duas horas, Camille.",
+            "times": [
+              [23.13, 23.21],
+              [23.25, 23.53],
+              [23.61, 23.69],
+              [23.73, 23.85],
+              [23.93, 24.25],
+              [24.29, 24.49],
+              [24.57, 24.81],
+              [24.93, 25.53]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Des fleurs",
+        "pt": "Flores",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Merci ! Elles sont belles et… Croissant ! Non !",
+            "pt": "Obrigada! São lindas e... Croissant! Não!",
+            "say": "[laughs] Merci ! Elles sont belles et… Croissant ! Non !",
+            "times": [
+              [27.21, 28],
+              [28.02, 28.21],
+              [28.25, 28.45],
+              [28.57, 28.85],
+              [29.01, 29.73],
+              [29.81, 30.65],
+              [30.69, 31.57]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

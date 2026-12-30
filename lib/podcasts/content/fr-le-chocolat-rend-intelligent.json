@@ -1,0 +1,739 @@
+{
+  "id": "fr-le-chocolat-rend-intelligent",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-319",
+  "title": "Le chocolat rend intelligent",
+  "titlePt": "Chocolate deixa mais inteligente",
+  "goal": "Descubra se um estudo sobre chocolate merece confiança.",
+  "image": {
+    "src": "/images/lessons/musica-tema-66.webp",
+    "alt": "Lucas mostra uma luz na palma da mão a Camille num observatório"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-66.mp3",
+  "duration": 99.18,
+  "words": [
+    {
+      "word": "une étude",
+      "pt": "um estudo"
+    },
+    {
+      "word": "un chercheur",
+      "pt": "um pesquisador"
+    },
+    {
+      "word": "un échantillon",
+      "pt": "uma amostra"
+    },
+    {
+      "word": "financer",
+      "pt": "financiar"
+    }
+  ],
+  "question": {
+    "text": "De quoi Lucas veut-il convaincre Camille ?",
+    "options": [
+      "Que le chocolat rend intelligent",
+      "Que le chocolat est cher",
+      "Que la science est inutile"
+    ],
+    "answer": "Que le chocolat rend intelligent",
+    "why": "Ele leu um estudo e já comeu seis barras."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille, une découverte majeure vient d'être publiée !",
+      "pt": "Camille, uma descoberta importante acaba de ser publicada!",
+      "say": "[excited] Camille, une découverte majeure vient d'être publiée !",
+      "times": [
+        [5.66, 6.17],
+        [6.29, 6.41],
+        [6.46, 6.97],
+        [7.08, 7.37],
+        [7.45, 7.61],
+        [7.69, 7.85],
+        [7.93, 8.49]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Je sens que ça va me plaire.",
+      "pt": "Sinto que vou gostar disso.",
+      "say": "[suspicious] Je sens que ça va me plaire.",
+      "times": [
+        [8.98, 9.14],
+        [9.3, 9.46],
+        [9.54, 9.62],
+        [9.66, 9.7],
+        [9.78, 9.86],
+        [9.94, 10.02],
+        [10.06, 10.58]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "« La consommation de chocolat augmente l'intelligence. » Ça se lit partout !",
+      "pt": "“O consumo de chocolate aumenta a inteligência.” Está escrito em todo lugar!",
+      "say": "[solemn] « La consommation de chocolat augmente l'intelligence. » Ça se lit partout !",
+      "times": [
+        [11.18, 11.31],
+        [11.39, 11.95],
+        [12.03, 12.11],
+        [12.19, 12.75],
+        [12.87, 13.23],
+        [13.31, 14.46],
+        [14.48, 14.55],
+        [14.59, 14.67],
+        [14.79, 14.91],
+        [15.07, 15.51]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Où ça, partout ?",
+      "pt": "Em toda parte onde?",
+      "times": [
+        [16, 16.12],
+        [16.2, 16.44],
+        [16.56, 17.05]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Dans un magazine qui se distribue gratuitement. À la caisse du supermarché.",
+      "pt": "Numa revista distribuída de graça. No caixa do supermercado.",
+      "say": "[hesitates] Dans un magazine qui se distribue gratuitement. À la caisse du supermarché.",
+      "times": [
+        [17.65, 17.81],
+        [17.89, 17.97],
+        [18.05, 18.45],
+        [18.53, 18.61],
+        [18.69, 18.77],
+        [18.85, 19.25],
+        [19.29, 20.05],
+        [20.29, 20.32],
+        [20.34, 20.37],
+        [20.45, 20.61],
+        [20.69, 20.77],
+        [20.89, 21.43]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Et tu as mangé combien de tablettes ?",
+      "pt": "E quantas barras você comeu?",
+      "times": [
+        [21.9, 21.98],
+        [22.06, 22.14],
+        [22.18, 22.22],
+        [22.3, 22.62],
+        [22.74, 22.94],
+        [22.98, 23.02],
+        [23.18, 23.62]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Six. Je me sens déjà différent.",
+      "pt": "Seis. Já me sinto diferente.",
+      "say": "[proud] Six. Je me sens déjà différent.",
+      "times": [
+        [24.23, 24.95],
+        [24.99, 25.03],
+        [25.07, 25.11],
+        [25.19, 25.51],
+        [25.63, 25.83],
+        [25.91, 26.47]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Différent comment ?",
+      "pt": "Diferente como?",
+      "say": "[laughs] Différent comment ?",
+      "times": [
+        [27.36, 27.68],
+        [27.84, 28.34]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Je comprends enfin les impôts. Presque.",
+      "pt": "Finalmente entendo os impostos. Quase.",
+      "times": [
+        [28.81, 28.89],
+        [29.01, 29.45],
+        [29.53, 29.93],
+        [30.01, 30.09],
+        [30.17, 30.97],
+        [31.09, 31.47]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "C'est ton estomac. Une expérience doit être vérifiée, Lucas.",
+      "pt": "É o seu estômago. Um experimento precisa ser verificado, Lucas.",
+      "say": "[laughs] C'est ton estomac. Une expérience doit être vérifiée, Lucas.",
+      "times": [
+        [32.63, 32.74],
+        [32.82, 32.98],
+        [33.14, 34.02],
+        [34.1, 34.18],
+        [34.46, 34.74],
+        [34.78, 34.9],
+        [35.02, 35.14],
+        [35.22, 35.74],
+        [35.78, 36.28]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Elle l'a été ! Tous les participants ont réussi le test.",
+      "pt": "Foi! Todos os participantes passaram no teste.",
+      "times": [
+        [36.59, 36.67],
+        [36.75, 36.83],
+        [36.91, 37.66],
+        [37.68, 37.79],
+        [37.87, 37.95],
+        [38.23, 38.51],
+        [38.59, 38.67],
+        [38.75, 38.99],
+        [39.07, 39.15],
+        [39.31, 39.61]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Vérifiée par qui ?",
+      "pt": "Verificada por quem?",
+      "times": [
+        [40.04, 40.52],
+        [40.6, 40.68],
+        [40.84, 41.16]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Par les mêmes chercheurs, après le goûter.",
+      "pt": "Pelos mesmos pesquisadores, depois do lanche.",
+      "times": [
+        [41.61, 41.65],
+        [41.73, 41.81],
+        [41.85, 41.97],
+        [42.05, 42.69],
+        [42.81, 42.93],
+        [42.97, 43.01],
+        [43.05, 43.49]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Quel test ?",
+      "pt": "Que teste?",
+      "say": "[curious] Quel test ?",
+      "times": [
+        [43.9, 44.06],
+        [44.14, 44.64]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "On leur a demandé : « Voulez-vous encore du chocolat ? ». Ils ont tous donné la bonne réponse.",
+      "pt": "Perguntaram: “Querem mais chocolate?”. Todos deram a resposta certa.",
+      "times": [
+        [45.11, 45.19],
+        [45.27, 45.35],
+        [45.38, 45.4],
+        [45.43, 46.25],
+        [46.27, 46.63],
+        [46.71, 46.95],
+        [46.99, 47.03],
+        [47.11, 47.96],
+        [47.97, 48.15],
+        [48.27, 48.39],
+        [48.43, 48.63],
+        [48.67, 48.87],
+        [48.91, 48.95],
+        [48.99, 49.11],
+        [49.19, 49.69]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Et c'est un test d'intelligence, ça ?",
+      "pt": "E isso é um teste de inteligência?",
+      "say": "[laughs] Et c'est un test d'intelligence, ça ?",
+      "times": [
+        [50.56, 50.64],
+        [50.69, 50.8],
+        [50.88, 50.96],
+        [51.08, 51.2],
+        [51.24, 51.92],
+        [52, 52.28]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Refuser du chocolat est considéré comme une erreur grave !",
+      "pt": "Recusar chocolate é considerado um erro grave!",
+      "times": [
+        [52.77, 53.13],
+        [53.17, 53.21],
+        [53.29, 53.69],
+        [53.77, 53.85],
+        [53.97, 54.41],
+        [54.45, 54.57],
+        [54.61, 54.65],
+        [54.85, 55.05],
+        [55.13, 55.87]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Et ceux qui n'aimaient pas le chocolat ?",
+      "pt": "E quem não gostava de chocolate?",
+      "times": [
+        [56.26, 56.34],
+        [56.5, 56.62],
+        [56.66, 56.74],
+        [56.78, 57.06],
+        [57.1, 57.14],
+        [57.18, 57.22],
+        [57.26, 57.7]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Ils ont été éliminés dès le début. Par sécurité.",
+      "pt": "Foram eliminados logo no início. Por segurança.",
+      "times": [
+        [58.15, 58.27],
+        [58.35, 58.43],
+        [58.51, 58.59],
+        [58.63, 59.07],
+        [59.11, 59.23],
+        [59.27, 59.31],
+        [59.39, 60.03],
+        [60.07, 60.11],
+        [60.19, 60.79]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Éliminés ? Comme dans un concours ?",
+      "pt": "Eliminados? Como num concurso?",
+      "times": [
+        [61.24, 62.23],
+        [62.25, 62.36],
+        [62.44, 62.52],
+        [62.6, 62.68],
+        [62.8, 63.28]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Une pomme leur a été offerte, pour les consoler.",
+      "pt": "Ganharam uma maçã, como consolo.",
+      "times": [
+        [63.77, 63.89],
+        [63.93, 64.13],
+        [64.21, 64.29],
+        [64.33, 64.37],
+        [64.45, 64.53],
+        [64.61, 65.25],
+        [65.29, 65.33],
+        [65.41, 65.49],
+        [65.61, 65.97]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Et combien étaient-ils, ces participants ?",
+      "pt": "E quantos eram esses participantes?",
+      "times": [
+        [66.46, 66.7],
+        [66.82, 67.02],
+        [67.06, 67.54],
+        [67.58, 67.66],
+        [67.74, 68.48]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "L'échantillon est cité à la page douze, en tout petit… Quatre.",
+      "pt": "A amostra é citada na página doze, em letra miúda... Quatro.",
+      "say": "[hesitates] L'échantillon est cité à la page douze, en tout petit… Quatre.",
+      "times": [
+        [69.11, 69.67],
+        [69.75, 69.83],
+        [69.99, 70.15],
+        [70.19, 70.23],
+        [70.27, 70.31],
+        [70.39, 70.63],
+        [70.79, 71.51],
+        [71.63, 71.75],
+        [71.83, 71.99],
+        [72.15, 73.35],
+        [73.43, 74.03]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Quatre personnes ! Une conclusion ne se tire pas avec quatre personnes !",
+      "pt": "Quatro pessoas! Não se tira uma conclusão com quatro pessoas!",
+      "say": "[shocked] Quatre personnes ! Une conclusion ne se tire pas avec quatre personnes !",
+      "times": [
+        [74.39, 74.64],
+        [74.8, 75.81],
+        [75.87, 75.92],
+        [76, 76.32],
+        [76.4, 76.48],
+        [76.52, 76.56],
+        [76.64, 76.88],
+        [76.96, 77.04],
+        [77.16, 77.28],
+        [77.32, 77.52],
+        [77.6, 78.28]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Mais ils étaient très motivés !",
+      "pt": "Mas estavam muito motivados!",
+      "times": [
+        [78.65, 78.73],
+        [78.81, 78.89],
+        [78.93, 79.21],
+        [79.29, 79.45],
+        [79.57, 80.19]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "La motivation ne se mesure pas en tablettes.",
+      "pt": "Motivação não se mede em barras.",
+      "say": "[sighs] La motivation ne se mesure pas en tablettes.",
+      "times": [
+        [81.1, 81.14],
+        [81.22, 81.78],
+        [81.82, 81.86],
+        [81.94, 82.02],
+        [82.1, 82.42],
+        [82.5, 82.58],
+        [82.66, 82.74],
+        [82.9, 83.4]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Un deuxième laboratoire sera construit l'an prochain. Il sera même visité par le public !",
+      "pt": "Um segundo laboratório será construído no ano que vem. Será até aberto à visitação do público!",
+      "times": [
+        [83.79, 83.95],
+        [83.99, 84.27],
+        [84.35, 84.83],
+        [84.91, 85.07],
+        [85.19, 85.55],
+        [85.59, 85.71],
+        [85.79, 86.51],
+        [86.59, 86.67],
+        [86.75, 86.91],
+        [87.03, 87.15],
+        [87.23, 87.55],
+        [87.59, 87.63],
+        [87.67, 87.71],
+        [87.79, 88.26]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "Un laboratoire qui se visite ? Avec une boutique, peut-être ?",
+      "pt": "Um laboratório que se visita? Com uma lojinha, talvez?",
+      "say": "[suspicious] Un laboratoire qui se visite ? Avec une boutique, peut-être ?",
+      "times": [
+        [88.76, 88.84],
+        [88.92, 89.56],
+        [89.64, 89.72],
+        [89.8, 89.88],
+        [89.96, 91.03],
+        [91.05, 91.24],
+        [91.32, 91.4],
+        [91.48, 91.84],
+        [91.88, 92.4]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "Comment tu le sais ?",
+      "pt": "Como você sabe?",
+      "say": "[surprised] Comment tu le sais ?",
+      "times": [
+        [93.05, 93.09],
+        [93.13, 93.17],
+        [93.25, 93.33],
+        [93.37, 93.72]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Camille",
+      "text": "Une intuition. Regarde donc par qui cette étude a été financée.",
+      "pt": "Uma intuição. Veja por quem esse estudo foi financiado.",
+      "say": "[sarcastic] Une intuition. Regarde donc par qui cette étude a été financée.",
+      "times": [
+        [94.22, 94.3],
+        [94.38, 95.42],
+        [95.54, 95.82],
+        [95.9, 96.06],
+        [96.14, 96.22],
+        [96.3, 96.38],
+        [96.46, 96.62],
+        [96.78, 96.94],
+        [96.98, 97.02],
+        [97.14, 97.26],
+        [97.34, 97.98]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Combien de personnes ont participé à l'étude ?",
+      "options": [
+        "Douze",
+        "Quatre",
+        "Six"
+      ],
+      "answer": "Quatre",
+      "why": "Seis são as barras que Lucas comeu, e doze é a página.",
+      "lineId": "l25"
+    },
+    {
+      "text": "Pourquoi le test n'est-il pas sérieux ?",
+      "options": [
+        "La question n'a rien à voir avec l'intelligence.",
+        "Il est trop difficile.",
+        "Il n'a pas été publié."
+      ],
+      "answer": "La question n'a rien à voir avec l'intelligence.",
+      "why": "Todo mundo responde “sim” a mais chocolate.",
+      "lineId": "l17"
+    },
+    {
+      "text": "Que doit-on faire d'une expérience, selon Camille ?",
+      "options": [
+        "La cacher",
+        "La vérifier",
+        "La vendre"
+      ],
+      "answer": "La vérifier",
+      "why": "Une expérience doit être vérifiée.",
+      "lineId": "l12"
+    }
+  ],
+  "choice": {
+    "prompt": "Aposte: quem financiou o estudo?",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-66-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Il y a un logo, en bas de la dernière page. Une petite vache violette…",
+        "pt": "Tem um logo no pé da última página. Uma vaquinha roxa...",
+        "times": [
+          [0.3, 0.46],
+          [0.49, 0.51],
+          [0.54, 0.62],
+          [0.66, 0.7],
+          [0.9, 1.34],
+          [1.42, 1.5],
+          [1.54, 1.58],
+          [1.66, 1.69],
+          [1.71, 1.74],
+          [1.82, 2.14],
+          [2.3, 2.66],
+          [2.86, 3.1],
+          [3.18, 3.42],
+          [3.5, 3.74],
+          [3.86, 4.88]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Et une phrase : « La réussite de ce projet se fête en croquant une tablette ! ».",
+        "pt": "E uma frase: “O sucesso deste projeto se comemora mordendo uma barra!”.",
+        "times": [
+          [5.19, 5.25],
+          [5.27, 5.4],
+          [5.51, 6.49],
+          [6.51, 6.63],
+          [6.71, 7.11],
+          [7.15, 7.19],
+          [7.27, 7.35],
+          [7.43, 7.75],
+          [7.83, 7.91],
+          [7.99, 8.31],
+          [8.39, 8.47],
+          [8.55, 8.87],
+          [8.91, 8.95],
+          [9.03, 9.83]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Un fabricant de chocolat",
+        "pt": "Um fabricante de chocolate",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Voilà. La vente du chocolat, elle, a sûrement augmenté.",
+            "pt": "Pronto. A venda de chocolate, essa com certeza aumentou.",
+            "say": "[sarcastic] Voilà. La vente du chocolat, elle, a sûrement augmenté.",
+            "times": [
+              [10.99, 11.67],
+              [11.87, 11.95],
+              [12.03, 12.23],
+              [12.27, 12.35],
+              [12.39, 13.04],
+              [13.18, 13.39],
+              [13.47, 13.55],
+              [13.59, 13.95],
+              [14.03, 14.81]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Lucas",
+            "text": "Au moins, l'expérience peut être refaite à la maison. Il en reste ?",
+            "pt": "Pelo menos o experimento pode ser refeito em casa. Sobrou algum?",
+            "times": [
+              [15.16, 15.32],
+              [15.36, 15.8],
+              [15.84, 16.36],
+              [16.44, 16.52],
+              [16.64, 16.76],
+              [16.84, 17.08],
+              [17.12, 17.16],
+              [17.2, 17.24],
+              [17.28, 18.04],
+              [18.08, 18.12],
+              [18.2, 18.28],
+              [18.44, 18.92]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Une université publique",
+        "pt": "Uma universidade pública",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Avec une vache violette sur le logo ? Écoute encore !",
+            "pt": "Com uma vaca roxa no logo? Ouça de novo!",
+            "say": "[laughs] Avec une vache violette sur le logo ? Écoute encore !",
+            "times": [
+              [20.72, 20.96],
+              [21.04, 21.12],
+              [21.2, 21.44],
+              [21.52, 21.84],
+              [21.92, 22],
+              [22.04, 22.08],
+              [22.16, 22.93],
+              [22.99, 23.2],
+              [23.28, 24]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le ministère de la Santé",
+        "pt": "O Ministério da Saúde",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Le ministère me conseillerait plutôt du brocoli. Écoute encore !",
+            "pt": "O ministério me aconselharia brócolis. Ouça de novo!",
+            "say": "[laughs] Le ministère me conseillerait plutôt du brocoli. Écoute encore !",
+            "times": [
+              [25.96, 26.04],
+              [26.12, 26.52],
+              [26.6, 26.68],
+              [26.76, 27.16],
+              [27.2, 27.48],
+              [27.56, 27.64],
+              [27.76, 28.44],
+              [28.68, 28.92],
+              [29, 29.56]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

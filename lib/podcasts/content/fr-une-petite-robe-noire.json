@@ -1,0 +1,669 @@
+{
+  "id": "fr-une-petite-robe-noire",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-055",
+  "title": "Une petite robe noire",
+  "titlePt": "Um pretinho básico",
+  "goal": "Ajude a Camille a encontrar um vestido para a festa.",
+  "image": {
+    "src": "/images/lessons/musica-tema-14.webp",
+    "alt": "Camille escolhe um vestido preto numa loja com globo de discoteca"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-14.mp3",
+  "duration": 82.29,
+  "words": [
+    {
+      "word": "la cabine",
+      "pt": "o provador"
+    },
+    {
+      "word": "une taille",
+      "pt": "um tamanho"
+    },
+    {
+      "word": "un enfant",
+      "pt": "uma criança"
+    },
+    {
+      "word": "chic",
+      "pt": "elegante"
+    }
+  ],
+  "question": {
+    "text": "O que há de errado com o vestido?",
+    "options": [
+      "Está rasgado.",
+      "É muito caro.",
+      "É um vestido de criança."
+    ],
+    "answer": "É um vestido de criança.",
+    "why": "Lucas entendeu petite ao pé da letra e trouxe um vestido de cinco anos."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Lucas ! Je suis dans la cabine. Tu m'aides ?",
+      "pt": "Lucas! Estou no provador. Você me ajuda?",
+      "times": [
+        [5.45, 6.25],
+        [6.3, 6.38],
+        [6.41, 6.54],
+        [6.57, 6.65],
+        [6.69, 6.73],
+        [6.81, 7.45],
+        [7.53, 7.61],
+        [7.64, 8.09]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Oui ! Tu veux ce pull vert ?",
+      "pt": "Sim! Você quer esta blusa verde?",
+      "say": "[excited] Oui ! Tu veux ce pull vert ?",
+      "times": [
+        [8.58, 9.11],
+        [9.17, 9.22],
+        [9.26, 9.38],
+        [9.46, 9.54],
+        [9.62, 9.7],
+        [9.86, 10.26]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Ce pull ? Il est trop grand.",
+      "pt": "Esse suéter? É grande demais.",
+      "times": [
+        [10.67, 10.91],
+        [10.99, 11.6],
+        [11.66, 11.71],
+        [11.75, 11.79],
+        [11.83, 12.11],
+        [12.27, 12.59]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Et cette jupe jaune ?",
+      "pt": "E esta saia amarela?",
+      "times": [
+        [12.92, 13.24],
+        [13.32, 13.48],
+        [13.52, 13.72],
+        [13.76, 14.2]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Jaune ? Non, merci. Je ne suis pas un citron !",
+      "pt": "Amarela? Não, obrigada. Eu não sou um limão!",
+      "times": [
+        [14.61, 15.41],
+        [15.49, 15.69],
+        [15.73, 16.37],
+        [16.41, 16.45],
+        [16.49, 16.53],
+        [16.57, 16.69],
+        [16.77, 16.85],
+        [16.89, 16.93],
+        [17.01, 17.67]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Et ce pantalon orange ?",
+      "pt": "E esta calça laranja?",
+      "times": [
+        [18.06, 18.22],
+        [18.3, 18.46],
+        [18.51, 18.86],
+        [19.1, 19.5]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Non, je voudrais une petite robe noire.",
+      "pt": "Não, eu queria um vestido preto básico.",
+      "times": [
+        [19.99, 20.47],
+        [20.55, 20.63],
+        [20.67, 20.95],
+        [21.07, 21.19],
+        [21.27, 21.43],
+        [21.51, 21.67],
+        [21.75, 22.29]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Une petite robe noire. D'accord !",
+      "pt": "Um vestido preto pequeno. Certo!",
+      "times": [
+        [22.56, 22.8],
+        [22.88, 23.2],
+        [23.28, 23.44],
+        [23.52, 24.16],
+        [24.2, 24.72]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "C'est pour la fête de Nadia. Je veux être chic.",
+      "pt": "É para a festa da Nadia. Quero estar elegante.",
+      "say": "[excited] C'est pour la fête de Nadia. Je veux être chic.",
+      "times": [
+        [25.21, 25.29],
+        [25.37, 25.45],
+        [25.49, 25.53],
+        [25.69, 25.85],
+        [25.89, 25.93],
+        [26.01, 26.65],
+        [26.69, 26.73],
+        [26.81, 26.89],
+        [26.97, 27.21],
+        [27.37, 27.93]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Et moi, je mets quoi pour la fête ?",
+      "pt": "E eu, visto o quê para a festa?",
+      "times": [
+        [28.34, 28.42],
+        [28.46, 28.9],
+        [28.98, 29.06],
+        [29.11, 29.22],
+        [29.3, 29.38],
+        [29.42, 29.46],
+        [29.54, 29.62],
+        [29.66, 30.16]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Ta chemise blanche. Pas ces chaussons !",
+      "pt": "Sua camisa branca. Esses chinelos, não!",
+      "times": [
+        [30.51, 30.59],
+        [30.67, 30.91],
+        [30.95, 31.63],
+        [31.71, 31.79],
+        [31.87, 31.95],
+        [32.03, 32.75]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "J'aime mes chaussons.",
+      "pt": "Eu gosto dos meus chinelos.",
+      "say": "[sighs] J'aime mes chaussons.",
+      "times": [
+        [33.84, 34.12],
+        [34.2, 34.28],
+        [34.32, 34.98]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Et ma robe, Lucas ?",
+      "pt": "E o meu vestido, Lucas?",
+      "times": [
+        [35.33, 35.41],
+        [35.49, 35.57],
+        [35.69, 35.89],
+        [35.97, 36.41]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Voilà ! Elle est noire, et elle est petite.",
+      "pt": "Aqui está! É preto, e é pequeno.",
+      "say": "[proud] Voilà ! Elle est noire, et elle est petite.",
+      "times": [
+        [36.91, 37.53],
+        [37.55, 37.62],
+        [37.66, 37.74],
+        [37.78, 38.38],
+        [38.42, 38.46],
+        [38.54, 38.62],
+        [38.66, 38.7],
+        [38.82, 39.4]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Merci ! Oh… Lucas ?",
+      "pt": "Obrigada! Ah... Lucas?",
+      "say": "[hesitates] Merci ! Oh… Lucas ?",
+      "times": [
+        [40.15, 41.39],
+        [41.43, 42.15],
+        [42.31, 42.97]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Oui ? Ça va ?",
+      "pt": "Sim? Tudo bem?",
+      "times": [
+        [43.32, 43.95],
+        [43.97, 44.04],
+        [44.08, 44.44]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Un bras, ça va. La tête, ça ne va pas !",
+      "pt": "Um braço, tudo bem. A cabeça, não vai!",
+      "say": "[groans] Un bras, ça va. La tête, ça ne va pas !",
+      "times": [
+        [45.53, 45.61],
+        [45.69, 46.25],
+        [46.33, 46.41],
+        [46.49, 47.05],
+        [47.13, 47.21],
+        [47.29, 47.85],
+        [47.93, 48.01],
+        [48.05, 48.09],
+        [48.17, 48.33],
+        [48.41, 48.71]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Elle est belle, non ?",
+      "pt": "É bonito, não é?",
+      "times": [
+        [49.14, 49.22],
+        [49.3, 49.38],
+        [49.42, 49.7],
+        [49.82, 50.1]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Oui, elle est belle. Mais elle est petite !",
+      "pt": "Sim, é bonito. Mas é pequeno!",
+      "times": [
+        [50.51, 50.99],
+        [51.07, 51.15],
+        [51.19, 51.23],
+        [51.31, 51.95],
+        [52.03, 52.11],
+        [52.15, 52.19],
+        [52.27, 52.35],
+        [52.47, 53.09]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Ce n'est pas ta taille ?",
+      "pt": "Não é o seu tamanho?",
+      "times": [
+        [53.48, 53.56],
+        [53.61, 53.72],
+        [53.76, 53.8],
+        [53.88, 53.96],
+        [54.04, 54.4]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Lucas, il y a un lapin rose sur la robe !",
+      "pt": "Lucas, tem um coelho rosa no vestido!",
+      "times": [
+        [54.85, 55.41],
+        [55.49, 55.57],
+        [55.6, 55.62],
+        [55.65, 55.69],
+        [55.73, 55.81],
+        [55.93, 56.21],
+        [56.29, 56.61],
+        [56.69, 56.77],
+        [56.81, 56.85],
+        [56.93, 57.47]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Bien sûr ! Une petite robe noire !",
+      "pt": "Claro! Um vestido preto pequeno!",
+      "say": "[proud] Bien sûr ! Une petite robe noire !",
+      "times": [
+        [57.82, 57.98],
+        [58.14, 58.86],
+        [58.94, 59.02],
+        [59.1, 59.34],
+        [59.42, 59.58],
+        [59.62, 60.16]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Lucas, c'est une robe pour enfant !",
+      "pt": "Lucas, é um vestido de criança!",
+      "say": "[laughs] Lucas, c'est une robe pour enfant !",
+      "times": [
+        [61.59, 62.15],
+        [62.23, 62.39],
+        [62.47, 62.55],
+        [62.67, 62.79],
+        [62.87, 63.03],
+        [63.15, 63.73]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Ah ? Il y a un cinq sur la robe.",
+      "pt": "Ah, é? Tem um cinco no vestido.",
+      "times": [
+        [64.08, 64.6],
+        [64.64, 64.72],
+        [64.76, 64.8],
+        [64.84, 64.88],
+        [64.96, 65.04],
+        [65.08, 65.28],
+        [65.36, 65.44],
+        [65.52, 65.6],
+        [65.72, 65.98]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Cinq ans, Lucas ! Taille cinq ans !",
+      "pt": "Cinco anos, Lucas! Tamanho cinco anos!",
+      "say": "[laughs] Cinq ans, Lucas ! Taille cinq ans !",
+      "times": [
+        [67.61, 67.93],
+        [68.01, 68.25],
+        [68.37, 69.05],
+        [69.13, 69.37],
+        [69.45, 69.77],
+        [69.89, 70.24]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Alors… c'est pour Croissant ?",
+      "pt": "Então... é para o Croissant?",
+      "say": "[hesitates] Alors… c'est pour Croissant ?",
+      "times": [
+        [70.58, 71.46],
+        [71.54, 71.7],
+        [71.78, 71.86],
+        [71.94, 72.6]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Croissant ne porte pas de robe !",
+      "pt": "O Croissant não usa vestido!",
+      "say": "[laughs] Croissant ne porte pas de robe !",
+      "times": [
+        [74.03, 74.43],
+        [74.51, 74.59],
+        [74.67, 74.91],
+        [75.07, 75.15],
+        [75.23, 75.31],
+        [75.39, 75.89]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Avec ce petit chapeau, il est très chic !",
+      "pt": "Com este chapeuzinho, ele fica muito chique!",
+      "times": [
+        [76.24, 76.44],
+        [76.52, 76.6],
+        [76.68, 76.84],
+        [76.92, 77.48],
+        [77.52, 77.56],
+        [77.64, 77.8],
+        [77.84, 78.04],
+        [78.12, 78.61]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Lucas ! Une robe pour moi !",
+      "pt": "Lucas! Um vestido para mim!",
+      "say": "[shouts] Lucas ! Une robe pour moi !",
+      "times": [
+        [79.01, 79.86],
+        [79.92, 79.97],
+        [80.05, 80.29],
+        [80.37, 80.45],
+        [80.53, 81.09]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Para que é o vestido?",
+      "options": [
+        "Para o trabalho",
+        "Para uma viagem",
+        "Para a festa da Nadia"
+      ],
+      "answer": "Para a festa da Nadia",
+      "why": "C'est pour la fête de Nadia.",
+      "lineId": "l11"
+    },
+    {
+      "text": "Que peça Lucas oferece primeiro?",
+      "options": [
+        "Uma blusa verde",
+        "Um chapéu preto",
+        "Uma saia vermelha"
+      ],
+      "answer": "Uma blusa verde",
+      "why": "Ce pull vert.",
+      "lineId": "l4"
+    },
+    {
+      "text": "O que quer dizer o cinco na etiqueta?",
+      "options": [
+        "O preço",
+        "O andar da loja",
+        "O tamanho de cinco anos"
+      ],
+      "answer": "O tamanho de cinco anos",
+      "why": "Taille cinq ans.",
+      "lineId": "l27"
+    }
+  ],
+  "choice": {
+    "prompt": "Agora escolha você. Ouça o que Camille quer.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-14-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Bon. Je veux une robe pour moi, pas pour un enfant !",
+        "pt": "Bom. Quero um vestido para mim, não para criança!",
+        "times": [
+          [0.3, 0.62],
+          [1.02, 1.1],
+          [1.18, 1.26],
+          [1.34, 1.42],
+          [1.54, 1.66],
+          [1.74, 1.82],
+          [1.98, 2.38],
+          [2.46, 2.54],
+          [2.62, 2.7],
+          [2.74, 2.78],
+          [2.86, 3.69]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Pas cette robe rouge. Et pas un pantalon.",
+        "pt": "Não este vestido vermelho. E não uma calça.",
+        "times": [
+          [4.1, 4.15],
+          [4.19, 4.39],
+          [4.51, 4.63],
+          [4.75, 5.15],
+          [5.27, 5.43],
+          [5.51, 5.59],
+          [5.63, 5.67],
+          [5.75, 6.23]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Une robe noire, taille trente-huit, s'il te plaît !",
+        "pt": "Um vestido preto, tamanho trinta e oito, por favor!",
+        "times": [
+          [6.5, 6.96],
+          [7.08, 7.2],
+          [7.28, 7.76],
+          [7.8, 7.92],
+          [8, 8.4],
+          [8.48, 8.56],
+          [8.64, 8.72],
+          [8.8, 9.12]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Cette robe noire, taille 38",
+        "pt": "Este vestido preto, tamanho 38",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Oh ! Elle est parfaite !",
+            "pt": "Ah! É perfeito!",
+            "say": "[excited] Oh ! Elle est parfaite !",
+            "times": [
+              [10.2, 10.71],
+              [10.73, 10.84],
+              [10.96, 11.08],
+              [11.24, 12.04]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Lucas",
+            "text": "Une grande petite robe noire !",
+            "pt": "Um pretinho básico grande!",
+            "times": [
+              [12.57, 12.69],
+              [12.77, 13.17],
+              [13.29, 13.57],
+              [13.69, 13.81],
+              [13.89, 14.61]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Ce pantalon noir, taille 38",
+        "pt": "Esta calça preta, tamanho 38",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Un pantalon, Lucas ? Ça, c'est un pantalon !",
+            "pt": "Uma calça, Lucas? Isso é uma calça!",
+            "say": "[surprised] Un pantalon, Lucas ? Ça, c'est un pantalon !",
+            "times": [
+              [15.82, 15.85],
+              [15.93, 16.45],
+              [16.49, 17.33],
+              [17.37, 17.57],
+              [17.61, 17.77],
+              [17.85, 17.93],
+              [18.01, 18.81]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Cette robe rouge, taille 38",
+        "pt": "Este vestido vermelho, tamanho 38",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Rouge ! Je suis une tomate chic !",
+            "pt": "Vermelho! Sou um tomate elegante!",
+            "say": "[laughs] Rouge ! Je suis une tomate chic !",
+            "times": [
+              [20.77, 21.62],
+              [21.68, 21.73],
+              [21.77, 21.97],
+              [22.09, 22.21],
+              [22.29, 22.61],
+              [22.69, 23.33]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

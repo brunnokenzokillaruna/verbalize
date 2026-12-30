@@ -1,0 +1,837 @@
+{
+  "id": "fr-toc-toc-toc",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v6-061",
+  "title": "Toc, toc, toc",
+  "titlePt": "Toc, toc, toc",
+  "goal": "Descubra quem faz barulho às três da manhã.",
+  "image": {
+    "src": "/images/lessons/musica-tema-61.webp",
+    "alt": "Lucas tapa os ouvidos na cama enquanto o vizinho de cima toca tambor"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-61.mp3",
+  "duration": 102.19,
+  "words": [
+    {
+      "word": "un aspirateur-robot",
+      "pt": "um robô aspirador"
+    },
+    {
+      "word": "le voisin du dessous",
+      "pt": "o vizinho de baixo"
+    },
+    {
+      "word": "un mot",
+      "pt": "um bilhete"
+    },
+    {
+      "word": "programmer",
+      "pt": "programar"
+    }
+  ],
+  "question": {
+    "text": "De quoi se plaint Lucas ?",
+    "options": [
+      "D'une fuite d'eau",
+      "D'un bruit toutes les nuits à trois heures",
+      "D'une odeur"
+    ],
+    "answer": "D'un bruit toutes les nuits à trois heures",
+    "why": "Todas as noites, às três, algo bate: toc, toc, toc."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille, tu dors ?",
+      "pt": "Camille, está dormindo?",
+      "say": "[whispers] Camille, tu dors ?",
+      "times": [
+        [5.53, 6.25],
+        [6.33, 6.49],
+        [6.53, 7.21]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Il est trois heures du matin. Je voudrais dormir, et je voudrais que tu dormes aussi !",
+      "pt": "São três da manhã. Eu queria dormir, e queria que você dormisse também!",
+      "say": "[yawns] Il est trois heures du matin. Je voudrais dormir, et je voudrais que tu dormes aussi !",
+      "times": [
+        [8.62, 8.66],
+        [8.74, 8.82],
+        [8.9, 9.14],
+        [9.22, 9.38],
+        [9.46, 9.54],
+        [9.66, 10.34],
+        [10.38, 10.42],
+        [10.5, 10.74],
+        [10.78, 11.54],
+        [11.58, 11.62],
+        [11.7, 11.78],
+        [11.83, 12.1],
+        [12.14, 12.18],
+        [12.26, 12.42],
+        [12.46, 12.74],
+        [12.86, 13.35]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Écoute. Toc, toc, toc. C'est comme ça toutes les nuits !",
+      "pt": "Escuta. Toc, toc, toc. É assim todas as noites!",
+      "say": "[whispers] Écoute. Toc, toc, toc. C'est comme ça toutes les nuits !",
+      "times": [
+        [13.71, 14.51],
+        [14.56, 14.72],
+        [14.78, 14.91],
+        [15.03, 15.23],
+        [15.63, 15.79],
+        [15.83, 15.95],
+        [16.03, 16.11],
+        [16.27, 16.51],
+        [16.55, 16.59],
+        [16.67, 17.27]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "C'est ton voisin ?",
+      "pt": "É o seu vizinho?",
+      "times": [
+        [17.6, 17.72],
+        [17.8, 17.88],
+        [17.92, 18.36]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Celui du dessous, monsieur Blanc. Je veux qu'il comprenne !",
+      "pt": "O de baixo, o senhor Blanc. Quero que ele entenda!",
+      "say": "[annoyed] Celui du dessous, monsieur Blanc. Je veux qu'il comprenne !",
+      "times": [
+        [18.93, 19.17],
+        [19.25, 19.33],
+        [19.41, 19.89],
+        [20.01, 20.21],
+        [20.29, 20.85],
+        [20.89, 20.93],
+        [21.01, 21.09],
+        [21.13, 21.33],
+        [21.45, 22.05]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Comment tu sais que c'est lui ?",
+      "pt": "Como você sabe que é ele?",
+      "times": [
+        [22.5, 22.62],
+        [22.7, 22.78],
+        [22.86, 22.94],
+        [22.98, 23.02],
+        [23.1, 23.18],
+        [23.26, 23.64]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Il a une canne !",
+      "pt": "Ele tem uma bengala!",
+      "times": [
+        [23.99, 24.07],
+        [24.15, 24.19],
+        [24.23, 24.39],
+        [24.47, 25.17]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "C'est pour marcher, Lucas.",
+      "pt": "É para andar, Lucas.",
+      "say": "[yawns] C'est pour marcher, Lucas.",
+      "times": [
+        [26.37, 26.48],
+        [26.56, 26.64],
+        [26.72, 27.24],
+        [27.28, 27.9]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Ou pour taper au plafond !",
+      "pt": "Ou para bater no teto!",
+      "times": [
+        [28.17, 28.25],
+        [28.33, 28.41],
+        [28.49, 28.81],
+        [28.85, 28.89],
+        [28.97, 29.65]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Tu lui as parlé ?",
+      "pt": "Você falou com ele?",
+      "times": [
+        [29.94, 30.02],
+        [30.06, 30.14],
+        [30.18, 30.26],
+        [30.34, 30.88]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Je lui ai écrit un mot. Je le lui ai mis sous la porte.",
+      "pt": "Escrevi um bilhete. Pus embaixo da porta dele.",
+      "times": [
+        [31.19, 31.23],
+        [31.31, 31.39],
+        [31.47, 31.55],
+        [31.63, 31.87],
+        [31.95, 32.03],
+        [32.11, 32.59],
+        [32.63, 32.67],
+        [32.75, 32.83],
+        [32.87, 32.99],
+        [33.07, 33.15],
+        [33.23, 33.31],
+        [33.35, 33.47],
+        [33.55, 33.63],
+        [33.79, 34.19]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Un mot gentil ?",
+      "pt": "Um bilhete simpático?",
+      "say": "[yawns] Un mot gentil ?",
+      "times": [
+        [35.36, 35.4],
+        [35.48, 35.56],
+        [35.64, 36.35]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "« Cher voisin, je veux que vous dansiez à une autre heure ».",
+      "pt": "“Caro vizinho, quero que o senhor dance em outro horário.”",
+      "times": [
+        [36.64, 36.85],
+        [36.93, 37.65],
+        [37.73, 37.89],
+        [37.97, 38.13],
+        [38.17, 38.21],
+        [38.29, 38.45],
+        [38.56, 39.01],
+        [39.05, 39.09],
+        [39.17, 39.25],
+        [39.37, 39.57],
+        [39.73, 40.09]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Il a quatre-vingts ans, Lucas !",
+      "pt": "Ele tem oitenta anos, Lucas!",
+      "times": [
+        [40.38, 40.46],
+        [40.54, 40.7],
+        [40.74, 41.34],
+        [41.42, 41.58],
+        [41.7, 42.14]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Justement, il a de l'énergie !",
+      "pt": "Pois é, ele tem energia!",
+      "times": [
+        [42.55, 43.27],
+        [43.35, 43.43],
+        [43.47, 43.51],
+        [43.55, 43.59],
+        [43.64, 44.41]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Et qu'est-ce qu'il a répondu ?",
+      "pt": "E o que ele respondeu?",
+      "times": [
+        [44.76, 44.88],
+        [44.96, 45.2],
+        [45.23, 45.28],
+        [45.36, 45.4],
+        [45.44, 45.92]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "C'est ça, le plus fort ! Il m'a écrit : « Je voudrais que VOUS arrêtiez ce bruit ! ».",
+      "pt": "Essa é a melhor parte! Ele me escreveu: “Eu queria que O SENHOR parasse com esse barulho!”.",
+      "say": "[indignant] C'est ça, le plus fort ! Il m'a écrit : « Je voudrais que VOUS arrêtiez ce bruit ! ».",
+      "times": [
+        [46.47, 46.65],
+        [46.73, 47.05],
+        [47.09, 47.13],
+        [47.21, 47.37],
+        [47.53, 48.04],
+        [48.06, 48.09],
+        [48.13, 48.25],
+        [48.33, 49],
+        [49.03, 49.13],
+        [49.17, 49.53],
+        [49.57, 49.61],
+        [49.69, 49.85],
+        [50.01, 50.33],
+        [50.41, 50.49],
+        [50.57, 51.11]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Et c'est écrit comment ?",
+      "pt": "E como está escrito?",
+      "times": [
+        [51.44, 51.46],
+        [51.54, 51.7],
+        [51.78, 51.94],
+        [52.02, 52.51]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "En rouge ! Avec trois points d'exclamation !",
+      "pt": "Em vermelho! Com três pontos de exclamação!",
+      "say": "[offended] En rouge ! Avec trois points d'exclamation !",
+      "times": [
+        [52.83, 52.99],
+        [53.07, 53.74],
+        [53.76, 53.95],
+        [54.03, 54.19],
+        [54.35, 54.51],
+        [54.59, 55.51]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Toi ?",
+      "pt": "Você?",
+      "say": "[surprised] Toi ?",
+      "times": [
+        [55.94, 56.39]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Moi, qui marche en chaussettes ! J'ai demandé au gardien de venir.",
+      "pt": "Eu, que ando de meias! Pedi ao zelador para vir.",
+      "say": "[whispers] Moi, qui marche en chaussettes ! J'ai demandé au gardien de venir.",
+      "times": [
+        [56.77, 57.25],
+        [57.33, 57.41],
+        [57.49, 57.73],
+        [57.81, 57.89],
+        [57.93, 59.04],
+        [59.06, 59.17],
+        [59.29, 59.49],
+        [59.53, 59.57],
+        [59.69, 59.89],
+        [59.97, 60.01],
+        [60.05, 60.53]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Et alors ?",
+      "pt": "E aí?",
+      "say": "[yawns] Et alors ?",
+      "times": [
+        [61.86, 61.9],
+        [61.98, 62.63]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Il est venu à midi. À midi, pas de bruit.",
+      "pt": "Ele veio ao meio-dia. Ao meio-dia, nada de barulho.",
+      "say": "[sighs] Il est venu à midi. À midi, pas de bruit.",
+      "times": [
+        [63.63, 63.67],
+        [63.75, 63.83],
+        [63.87, 63.99],
+        [64.07, 64.15],
+        [64.35, 64.95],
+        [64.99, 65.03],
+        [65.11, 65.75],
+        [65.79, 65.83],
+        [65.91, 65.95],
+        [65.99, 66.43]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Normal, il était midi !",
+      "pt": "Claro, era meio-dia!",
+      "times": [
+        [66.8, 67.44],
+        [67.52, 67.6],
+        [67.72, 67.84],
+        [68.04, 68.48]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Exactement. Le voisin savait qu'on l'attendait !",
+      "pt": "Exatamente. O vizinho sabia que a gente estava esperando!",
+      "times": [
+        [69.01, 69.93],
+        [69.97, 70.01],
+        [70.09, 70.49],
+        [70.61, 70.89],
+        [70.93, 71.05],
+        [71.09, 71.81]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Et qu'est-ce qu'il te conseille ?",
+      "pt": "E o que ele aconselha?",
+      "times": [
+        [72.1, 72.34],
+        [72.42, 72.58],
+        [72.62, 72.74],
+        [72.82, 72.9],
+        [73.02, 73.68]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Il voudrait que je dorme avec des bouchons d'oreilles.",
+      "pt": "Ele queria que eu dormisse com tampões de ouvido.",
+      "times": [
+        [73.95, 74.03],
+        [74.07, 74.35],
+        [74.39, 74.43],
+        [74.51, 74.59],
+        [74.63, 74.83],
+        [74.91, 74.99],
+        [75.07, 75.15],
+        [75.23, 75.55],
+        [75.58, 76.03]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "Bonne idée ! Tu me laisserais dormir !",
+      "pt": "Boa ideia! Você me deixaria dormir!",
+      "say": "[hopeful] Bonne idée ! Tu me laisserais dormir !",
+      "times": [
+        [76.52, 76.68],
+        [76.76, 77.37],
+        [77.43, 77.48],
+        [77.52, 77.56],
+        [77.59, 77.88],
+        [77.96, 78.56]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "Chut ! Ça recommence ! Toc, toc…",
+      "pt": "Psiu! Está recomeçando! Toc, toc...",
+      "times": [
+        [78.97, 79.6],
+        [79.62, 79.69],
+        [79.73, 80.73],
+        [80.77, 80.89],
+        [80.93, 81.53]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Camille",
+      "text": "Je l'entends, maintenant. On dirait des petits pas.",
+      "pt": "Agora estou ouvindo. Parecem passinhos.",
+      "say": "[whispers] Je l'entends, maintenant. On dirait des petits pas.",
+      "times": [
+        [81.89, 81.91],
+        [81.98, 82.46],
+        [82.54, 83.18],
+        [83.26, 83.34],
+        [83.42, 83.58],
+        [83.66, 83.74],
+        [83.82, 84.06],
+        [84.14, 84.38]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Lucas",
+      "text": "Je voudrais que tu restes au téléphone. Si je disparais, occupe-toi de mes fromages.",
+      "pt": "Queria que você ficasse no telefone. Se eu desaparecer, cuide dos meus queijos.",
+      "say": "[whispers] Je voudrais que tu restes au téléphone. Si je disparais, occupe-toi de mes fromages.",
+      "times": [
+        [84.94, 84.96],
+        [85.03, 85.27],
+        [85.31, 85.35],
+        [85.39, 85.43],
+        [85.51, 85.71],
+        [85.75, 85.83],
+        [85.91, 86.79],
+        [86.87, 86.95],
+        [87.03, 87.11],
+        [87.23, 87.99],
+        [88.07, 88.43],
+        [88.47, 88.52],
+        [88.58, 88.63],
+        [88.71, 89.55]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Camille",
+      "text": "Qu'est-ce que tu as changé chez toi, ce mois-ci ?",
+      "pt": "O que você mudou na sua casa este mês?",
+      "times": [
+        [89.84, 90],
+        [90.04, 90.08],
+        [90.16, 90.24],
+        [90.32, 90.4],
+        [90.52, 90.72],
+        [90.8, 90.88],
+        [90.96, 91.2],
+        [91.24, 91.28],
+        [91.36, 91.94]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Lucas",
+      "text": "Rien ! Une lampe, un tapis… et la petite machine que tu m'as offerte.",
+      "pt": "Nada! Um abajur, um tapete... e a maquininha que você me deu.",
+      "times": [
+        [92.29, 93.02],
+        [93.08, 93.13],
+        [93.25, 93.69],
+        [93.73, 93.77],
+        [93.85, 94.81],
+        [94.93, 95.05],
+        [95.13, 95.21],
+        [95.29, 95.53],
+        [95.69, 95.85],
+        [95.89, 95.93],
+        [96.01, 96.09],
+        [96.12, 96.21],
+        [96.25, 96.65]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Camille",
+      "text": "Quelle petite machine ?",
+      "pt": "Que maquininha?",
+      "say": "[suspicious] Quelle petite machine ?",
+      "times": [
+        [97.13, 97.3],
+        [97.38, 97.7],
+        [97.94, 98.28]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Lucas",
+      "text": "Tu sais, celle qui travaille toute seule.",
+      "pt": "Você sabe, a que trabalha sozinha.",
+      "say": "[whispers] Tu sais, celle qui travaille toute seule.",
+      "times": [
+        [98.89, 98.91],
+        [98.99, 99.47],
+        [99.55, 99.71],
+        [99.79, 99.87],
+        [99.91, 100.27],
+        [100.32, 100.43],
+        [100.51, 100.99]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Qui est monsieur Blanc ?",
+      "options": [
+        "Le voisin du dessous",
+        "Le gardien",
+        "Le propriétaire"
+      ],
+      "answer": "Le voisin du dessous",
+      "why": "Celui du dessous.",
+      "lineId": "l7"
+    },
+    {
+      "text": "Que veut monsieur Blanc ?",
+      "options": [
+        "Que Lucas arrête le bruit",
+        "Que Lucas déménage",
+        "Que Lucas l'invite"
+      ],
+      "answer": "Que Lucas arrête le bruit",
+      "why": "Je voudrais que vous arrêtiez ce bruit.",
+      "lineId": "l19"
+    },
+    {
+      "text": "Pourquoi le gardien n'a-t-il rien entendu ?",
+      "options": [
+        "Il est venu à midi.",
+        "Il est sourd.",
+        "Il dormait."
+      ],
+      "answer": "Il est venu à midi.",
+      "why": "O barulho só acontece às três da manhã.",
+      "lineId": "l25"
+    }
+  ],
+  "choice": {
+    "prompt": "Aposte: o que está fazendo o barulho?",
+    "caller": "Camille",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-61-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Lucas, tu l'as programmée pour quelle heure, cette machine ?",
+        "pt": "Lucas, você programou essa máquina para que horas?",
+        "times": [
+          [0.3, 0.94],
+          [0.98, 1.02],
+          [1.06, 1.18],
+          [1.34, 1.66],
+          [1.74, 1.82],
+          [1.94, 2.06],
+          [2.14, 2.25],
+          [2.27, 2.46],
+          [2.66, 3.14]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Pour trois heures. De l'après-midi !",
+        "pt": "Para as três. Da tarde!",
+        "times": [
+          [3.43, 3.59],
+          [3.67, 3.83],
+          [3.91, 4.55],
+          [4.59, 4.63],
+          [4.66, 5.43]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Tu en es sûr ? Et en ce moment, il est…",
+        "pt": "Tem certeza? E agora são...",
+        "times": [
+          [5.68, 5.84],
+          [5.88, 5.92],
+          [6, 6.16],
+          [6.2, 6.93],
+          [6.99, 7.04],
+          [7.08, 7.12],
+          [7.2, 7.28],
+          [7.44, 7.68],
+          [7.76, 7.84],
+          [7.92, 8.46]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Lucas",
+        "text": "Trois heures. Et quelque chose vient de me toucher le pied.",
+        "pt": "Três horas. E alguma coisa acabou de encostar no meu pé.",
+        "times": [
+          [8.81, 8.97],
+          [9.05, 9.85],
+          [9.97, 10.09],
+          [10.17, 10.41],
+          [10.49, 10.65],
+          [10.73, 10.81],
+          [10.89, 10.94],
+          [11, 11.05],
+          [11.13, 11.29],
+          [11.37, 11.45],
+          [11.49, 11.93]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Croissant",
+        "pt": "O Croissant",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Croissant dort sur ma tête en ce moment. Écoute encore !",
+            "pt": "O Croissant está dormindo na minha cabeça agora. Ouça de novo!",
+            "say": "[laughs] Croissant dort sur ma tête en ce moment. Écoute encore !",
+            "times": [
+              [13.81, 14.29],
+              [14.33, 14.53],
+              [14.61, 14.69],
+              [14.77, 14.85],
+              [14.93, 15.09],
+              [15.13, 15.17],
+              [15.25, 15.29],
+              [15.33, 15.89],
+              [15.97, 16.21],
+              [16.29, 16.93]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "L'aspirateur-robot de Lucas",
+        "pt": "O robô aspirador do Lucas",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "C'est lui ! Il essaie de sortir et il tape contre la porte !",
+            "pt": "É ele! Está tentando sair e bate na porta!",
+            "say": "[excited] C'est lui ! Il essaie de sortir et il tape contre la porte !",
+            "times": [
+              [18.07, 18.17],
+              [18.21, 18.92],
+              [18.94, 18.97],
+              [19.05, 19.25],
+              [19.29, 19.37],
+              [19.53, 19.93],
+              [19.97, 20.01],
+              [20.13, 20.25],
+              [20.37, 20.49],
+              [20.61, 20.73],
+              [20.81, 20.89],
+              [21.05, 21.49]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Camille",
+            "text": "Il faut que tu t'excuses auprès de monsieur Blanc.",
+            "pt": "Você precisa pedir desculpas ao senhor Blanc.",
+            "times": [
+              [21.86, 21.94],
+              [22.1, 22.18],
+              [22.26, 22.34],
+              [22.42, 22.5],
+              [22.54, 22.98],
+              [23.03, 23.22],
+              [23.26, 23.3],
+              [23.38, 23.54],
+              [23.62, 24.22]
+            ]
+          },
+          {
+            "id": "f2-3",
+            "speaker": "Lucas",
+            "text": "Je vais lui offrir quelque chose. Tiens, un aspirateur !",
+            "pt": "Vou dar um presente para ele. Olha só, um aspirador!",
+            "times": [
+              [24.51, 24.59],
+              [24.63, 24.67],
+              [24.71, 24.83],
+              [24.91, 25.15],
+              [25.23, 25.39],
+              [25.47, 25.99],
+              [26.19, 26.67],
+              [26.75, 26.83],
+              [26.91, 27.79]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Monsieur Blanc",
+        "pt": "O senhor Blanc",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Le pauvre ! Lui aussi, il est réveillé ! Écoute encore !",
+            "pt": "Coitado! Ele também está acordado! Ouça de novo!",
+            "say": "[laughs] Le pauvre ! Lui aussi, il est réveillé ! Écoute encore !",
+            "times": [
+              [29.43, 29.51],
+              [29.67, 30.66],
+              [30.68, 30.79],
+              [30.91, 31.14],
+              [31.16, 31.19],
+              [31.27, 31.35],
+              [31.43, 32.28],
+              [32.34, 32.55],
+              [32.63, 33.35]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

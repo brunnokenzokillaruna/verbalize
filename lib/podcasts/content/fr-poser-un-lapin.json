@@ -1,0 +1,812 @@
+{
+  "id": "fr-poser-un-lapin",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-373",
+  "title": "Poser un lapin",
+  "titlePt": "Dar um bolo",
+  "goal": "Descubra por que o Lucas levou um coelho ao cinema.",
+  "image": {
+    "src": "/images/lessons/musica-tema-75.webp",
+    "alt": "Lucas corre com um coelho branco no colo e Camille ri ao lado"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-75.mp3",
+  "duration": 104.47,
+  "words": [
+    {
+      "word": "poser un lapin",
+      "pt": "dar um bolo, não aparecer"
+    },
+    {
+      "word": "un lapin",
+      "pt": "um coelho"
+    },
+    {
+      "word": "une carotte",
+      "pt": "uma cenoura"
+    },
+    {
+      "word": "les carottes sont cuites",
+      "pt": "já era, não tem mais jeito"
+    }
+  ],
+  "question": {
+    "text": "Quel malentendu y a-t-il ?",
+    "options": [
+      "Lucas est venu au mauvais cinéma.",
+      "Camille n'aime pas les films.",
+      "Lucas a pris l'expression au pied de la lettre."
+    ],
+    "answer": "Lucas a pris l'expression au pied de la lettre.",
+    "why": "Ele entendeu que Camille queria um coelho de verdade."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Désolée pour le retard ! J'avais peur que tu me poses un lapin.",
+      "pt": "Desculpe o atraso! Eu tinha medo de que você me desse um bolo.",
+      "say": "[breathless] Désolée pour le retard ! J'avais peur que tu me poses un lapin.",
+      "times": [
+        [5.6, 5.93],
+        [6.01, 6.09],
+        [6.13, 6.17],
+        [6.29, 7.08],
+        [7.1, 7.37],
+        [7.41, 7.53],
+        [7.57, 7.61],
+        [7.69, 7.77],
+        [7.85, 7.93],
+        [8.01, 8.09],
+        [8.13, 8.17],
+        [8.29, 8.87]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "J'ai bien eu ton message. Tiens.",
+      "pt": "Recebi a sua mensagem. Toma.",
+      "times": [
+        [9.14, 9.3],
+        [9.34, 9.46],
+        [9.54, 9.62],
+        [9.7, 9.78],
+        [10.02, 10.58],
+        [10.62, 11.12]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "C'est quoi, cette boîte ?",
+      "pt": "O que é essa caixa?",
+      "say": "[curious] C'est quoi, cette boîte ?",
+      "times": [
+        [11.55, 11.79],
+        [11.87, 11.99],
+        [12.03, 12.19],
+        [12.27, 12.81]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Tu as écrit : « Surtout, ne me pose pas un lapin sans prévenir ! ». Alors, je te préviens.",
+      "pt": "Você escreveu: “Por favor, não me dê um bolo sem avisar!”. Então estou avisando.",
+      "times": [
+        [13.16, 13.24],
+        [13.28, 13.32],
+        [13.4, 14.14],
+        [14.16, 14.68],
+        [14.76, 14.84],
+        [14.92, 15],
+        [15.08, 15.32],
+        [15.4, 15.48],
+        [15.52, 15.56],
+        [15.68, 15.88],
+        [15.96, 16.12],
+        [16.2, 17.06],
+        [17.08, 17.56],
+        [17.6, 17.64],
+        [17.72, 17.8],
+        [17.88, 18.3]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Lucas… il y a un lapin dans la boîte ?",
+      "pt": "Lucas... tem um coelho na caixa?",
+      "say": "[worried] Lucas… il y a un lapin dans la boîte ?",
+      "times": [
+        [18.85, 19.73],
+        [19.81, 19.89],
+        [19.92, 19.94],
+        [19.97, 20.01],
+        [20.05, 20.13],
+        [20.25, 20.45],
+        [20.53, 20.61],
+        [20.65, 20.69],
+        [20.77, 21.39]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Il s'appelle Gérard. Je peux le poser où ?",
+      "pt": "Ele se chama Gérard. Onde posso pôr?",
+      "times": [
+        [21.7, 21.74],
+        [21.82, 22.14],
+        [22.22, 23.02],
+        [23.1, 23.18],
+        [23.21, 23.26],
+        [23.3, 23.34],
+        [23.5, 23.66],
+        [23.7, 24.02]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Pas sur moi, en tout cas !",
+      "pt": "Em cima de mim é que não!",
+      "times": [
+        [24.43, 24.55],
+        [24.67, 24.79],
+        [24.83, 25],
+        [25.06, 25.11],
+        [25.15, 25.19],
+        [25.27, 25.69]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Il est très bien élevé. Il n'a mangé que mon écharpe.",
+      "pt": "Ele é muito educado. Só comeu o meu cachecol.",
+      "times": [
+        [26, 26.08],
+        [26.16, 26.24],
+        [26.32, 26.48],
+        [26.56, 26.72],
+        [26.76, 27.36],
+        [27.4, 27.44],
+        [27.52, 27.6],
+        [27.68, 28],
+        [28.04, 28.08],
+        [28.16, 28.24],
+        [28.32, 28.88]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "« Poser un lapin », ça veut dire ne pas venir à un rendez-vous !",
+      "pt": "“Poser un lapin” quer dizer não ir a um encontro!",
+      "say": "[laughs] « Poser un lapin », ça veut dire ne pas venir à un rendez-vous !",
+      "times": [
+        [30.23, 30.49],
+        [30.57, 30.65],
+        [30.81, 31.4],
+        [31.42, 31.45],
+        [31.53, 31.61],
+        [31.69, 31.77],
+        [31.85, 32.09],
+        [32.17, 32.25],
+        [32.41, 32.57],
+        [32.61, 32.65],
+        [32.69, 32.73],
+        [32.81, 33.56]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Ne pas venir ? Mais quel rapport avec les lapins ?",
+      "pt": "Não ir? Mas o que os coelhos têm a ver com isso?",
+      "say": "[confused] Ne pas venir ? Mais quel rapport avec les lapins ?",
+      "times": [
+        [33.94, 34.02],
+        [34.18, 34.26],
+        [34.34, 35.27],
+        [35.33, 35.38],
+        [35.54, 35.7],
+        [35.78, 36.02],
+        [36.14, 36.26],
+        [36.3, 36.34],
+        [36.46, 36.84]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Aucune idée. C'est comme « avoir un chat dans la gorge ».",
+      "pt": "Não faço ideia. É como “ter um gato na garganta”.",
+      "times": [
+        [37.35, 37.63],
+        [37.71, 38.35],
+        [38.4, 38.51],
+        [38.59, 38.83],
+        [39.07, 39.39],
+        [39.47, 39.55],
+        [39.63, 39.79],
+        [39.83, 39.91],
+        [39.95, 40.03],
+        [40.11, 40.67]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Croissant est dans la gorge de quelqu'un ?",
+      "pt": "O Croissant está na garganta de alguém?",
+      "say": "[gasps] Croissant est dans la gorge de quelqu'un ?",
+      "times": [
+        [41.64, 41.96],
+        [42, 42.04],
+        [42.08, 42.16],
+        [42.2, 42.28],
+        [42.36, 42.52],
+        [42.56, 42.6],
+        [42.68, 43.3]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Mais non ! Ça veut dire être enroué !",
+      "pt": "Claro que não! Quer dizer estar rouco!",
+      "say": "[laughs] Mais non ! Ça veut dire être enroué !",
+      "times": [
+        [44.09, 44.21],
+        [44.37, 45.2],
+        [45.22, 45.29],
+        [45.33, 45.41],
+        [45.49, 45.65],
+        [45.73, 45.97],
+        [46.05, 46.88]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Ah ! Pauvre gorge, quand même.",
+      "pt": "Ah! Coitada da garganta, mesmo assim.",
+      "say": "[relieved] Ah ! Pauvre gorge, quand même.",
+      "times": [
+        [47.26, 48.17],
+        [48.19, 48.54],
+        [48.62, 49.02],
+        [49.06, 49.18],
+        [49.26, 49.66]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Tu n'as pas à t'inquiéter, il n'y a aucun chat.",
+      "pt": "Não precisa se preocupar, não tem gato nenhum.",
+      "times": [
+        [50.07, 50.15],
+        [50.23, 50.39],
+        [50.43, 50.47],
+        [50.55, 50.59],
+        [50.63, 51.35],
+        [51.43, 51.51],
+        [51.54, 51.59],
+        [51.71, 51.83],
+        [51.95, 52.15],
+        [52.23, 52.67]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Un lapin qui n'est pas un lapin, un chat qui n'est pas un chat…",
+      "pt": "Um coelho que não é coelho, um gato que não é gato...",
+      "times": [
+        [52.96, 53.12],
+        [53.24, 53.44],
+        [53.52, 53.6],
+        [53.64, 53.76],
+        [53.84, 53.92],
+        [53.96, 54],
+        [54.08, 54.8],
+        [54.88, 54.96],
+        [55.12, 55.36],
+        [55.4, 55.44],
+        [55.48, 55.6],
+        [55.68, 55.76],
+        [55.84, 55.92],
+        [56.08, 56.6]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "C'est une image, Lucas.",
+      "pt": "É uma imagem, Lucas.",
+      "say": "[sighs] C'est une image, Lucas.",
+      "times": [
+        [57.58, 57.69],
+        [57.77, 57.93],
+        [58.17, 58.49],
+        [58.61, 59.17]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Et ton boulot, ta bagnole, ton bouquin… vous avez deux mots pour tout !",
+      "pt": "E o seu trampo, a sua caranga, o seu livro... vocês têm duas palavras para tudo!",
+      "say": "[exasperated] Et ton boulot, ta bagnole, ton bouquin… vous avez deux mots pour tout !",
+      "times": [
+        [59.53, 59.55],
+        [59.62, 59.78],
+        [59.82, 60.42],
+        [60.5, 60.58],
+        [60.62, 61.22],
+        [61.3, 61.38],
+        [61.46, 62.26],
+        [62.34, 62.42],
+        [62.58, 62.74],
+        [62.78, 62.9],
+        [62.98, 63.14],
+        [63.22, 63.3],
+        [63.38, 63.74]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Et encore, tu n'as pas entendu mon grand-père !",
+      "pt": "E olha que você não ouviu o meu avô!",
+      "times": [
+        [64.19, 64.27],
+        [64.39, 64.91],
+        [64.95, 64.99],
+        [65.07, 65.23],
+        [65.31, 65.39],
+        [65.47, 65.75],
+        [65.79, 65.87],
+        [65.95, 66.71]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Il a un troisième mot ?",
+      "pt": "Ele tem uma terceira palavra?",
+      "say": "[groans] Il a un troisième mot ?",
+      "times": [
+        [67.92, 67.96],
+        [68.04, 68.08],
+        [68.12, 68.2],
+        [68.28, 68.68],
+        [68.76, 69.1]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Bienvenue dans le français familier. Et ce lapin, il sort d'où ?",
+      "pt": "Bem-vindo ao francês informal. E esse coelho, de onde saiu?",
+      "times": [
+        [69.57, 70.05],
+        [70.21, 70.29],
+        [70.37, 70.45],
+        [70.53, 70.85],
+        [70.93, 71.69],
+        [71.97, 72.05],
+        [72.13, 72.21],
+        [72.33, 72.85],
+        [72.93, 73.01],
+        [73.09, 73.25],
+        [73.33, 73.73]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "D'une ferme. Je me suis levé à cinq heures pour lui.",
+      "pt": "De uma fazenda. Eu me levantei às cinco por causa dele.",
+      "say": "[yawns] D'une ferme. Je me suis levé à cinq heures pour lui.",
+      "times": [
+        [74.86, 75.02],
+        [75.1, 75.58],
+        [75.98, 76.02],
+        [76.06, 76.14],
+        [76.18, 76.3],
+        [76.38, 76.54],
+        [76.62, 76.7],
+        [76.74, 76.94],
+        [76.98, 77.18],
+        [77.26, 77.34],
+        [77.38, 77.68]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Tu ne racontes pas de salades ?",
+      "pt": "Você não está inventando história?",
+      "say": "[suspicious] Tu ne racontes pas de salades ?",
+      "times": [
+        [78.28, 78.31],
+        [78.35, 78.39],
+        [78.47, 78.79],
+        [78.83, 78.87],
+        [78.95, 79.03],
+        [79.15, 79.79]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Des salades, il en a mangé trois dans le bus.",
+      "pt": "Salada? Ele comeu três no ônibus.",
+      "say": "[proud] Des salades, il en a mangé trois dans le bus.",
+      "times": [
+        [80.16, 80.32],
+        [80.44, 80.88],
+        [80.92, 80.96],
+        [81.04, 81.12],
+        [81.16, 81.2],
+        [81.28, 81.6],
+        [81.68, 81.84],
+        [81.92, 82],
+        [82.04, 82.08],
+        [82.16, 82.6]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Et le chauffeur n'a rien dit ?",
+      "pt": "E o motorista não falou nada?",
+      "say": "[laughs] Et le chauffeur n'a rien dit ?",
+      "times": [
+        [83.65, 83.69],
+        [83.73, 83.77],
+        [83.85, 84.17],
+        [84.25, 84.33],
+        [84.45, 84.57],
+        [84.65, 85.03]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Il a dit que c'était la goutte d'eau. J'ai cherché la fuite partout.",
+      "pt": "Ele disse que era a gota d'água. Procurei o vazamento por toda parte.",
+      "times": [
+        [85.34, 85.38],
+        [85.46, 85.54],
+        [85.58, 85.62],
+        [85.7, 85.74],
+        [85.78, 86.02],
+        [86.06, 86.1],
+        [86.26, 86.5],
+        [86.55, 87.14],
+        [87.18, 87.3],
+        [87.38, 87.62],
+        [87.66, 87.7],
+        [87.78, 88.1],
+        [88.22, 88.74]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Le film commence dans une minute. Avec un lapin, les carottes sont cuites !",
+      "pt": "O filme começa em um minuto. Com um coelho, já era!",
+      "say": "[groans] Le film commence dans une minute. Avec un lapin, les carottes sont cuites !",
+      "times": [
+        [89.91, 89.95],
+        [90.11, 90.35],
+        [90.43, 90.67],
+        [90.75, 90.91],
+        [90.99, 91.07],
+        [91.31, 91.95],
+        [91.99, 92.19],
+        [92.27, 92.31],
+        [92.35, 92.91],
+        [92.99, 93.07],
+        [93.15, 93.39],
+        [93.43, 93.63],
+        [93.67, 94.26]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Cuites ? Non, il les préfère crues.",
+      "pt": "Cozidas? Não, ele prefere cruas.",
+      "say": "[offended] Cuites ? Non, il les préfère crues.",
+      "times": [
+        [94.6, 95.44],
+        [95.48, 95.96],
+        [96, 96.04],
+        [96.12, 96.2],
+        [96.28, 96.6],
+        [96.68, 97.14]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Allez, viens. Cache-le sous ton manteau.",
+      "pt": "Vamos, venha. Esconda ele no casaco.",
+      "times": [
+        [97.49, 97.89],
+        [97.93, 98.45],
+        [98.57, 98.77],
+        [98.85, 98.93],
+        [99.01, 99.09],
+        [99.17, 99.65]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Et si on me demande ce que c'est ?",
+      "pt": "E se me perguntarem o que é?",
+      "times": [
+        [99.9, 100.06],
+        [100.1, 100.14],
+        [100.22, 100.25],
+        [100.27, 100.3],
+        [100.38, 100.62],
+        [100.66, 100.7],
+        [100.74, 100.78],
+        [100.94, 101.18]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Tu diras que tu as pris du ventre !",
+      "pt": "Você diz que ganhou barriga!",
+      "times": [
+        [101.63, 101.67],
+        [101.75, 101.99],
+        [102.03, 102.07],
+        [102.15, 102.23],
+        [102.31, 102.39],
+        [102.43, 102.55],
+        [102.59, 102.63],
+        [102.71, 103.27]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Que veut dire « poser un lapin » ?",
+      "options": [
+        "Offrir un animal",
+        "Arriver en avance",
+        "Ne pas venir à un rendez-vous"
+      ],
+      "answer": "Ne pas venir à un rendez-vous",
+      "why": "Ne pas venir à un rendez-vous.",
+      "lineId": "l11"
+    },
+    {
+      "text": "Que veut dire « raconter des salades » ?",
+      "options": [
+        "Cuisiner",
+        "Manger trop",
+        "Mentir"
+      ],
+      "answer": "Mentir",
+      "why": "Raconter des salades é inventar histórias.",
+      "lineId": "l25"
+    },
+    {
+      "text": "Pourquoi la dernière réplique est-elle drôle ?",
+      "options": [
+        "Il déteste les carottes.",
+        "Il a fait la cuisine.",
+        "Lucas prend encore l'expression au pied de la lettre."
+      ],
+      "answer": "Lucas prend encore l'expression au pied de la lettre.",
+      "why": "Les carottes sont cuites quer dizer “já era”, mas ele fala de comida.",
+      "lineId": "l30"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas quer usar uma expressão certa com o moço do cinema. Ouça a situação e escolha.",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-75-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Le monsieur du cinéma demande pourquoi je parle si bas.",
+        "pt": "O moço do cinema está perguntando por que falo tão baixo.",
+        "times": [
+          [0.3, 0.46],
+          [0.54, 0.7],
+          [0.78, 0.86],
+          [0.94, 1.26],
+          [1.42, 1.74],
+          [1.86, 2.14],
+          [2.22, 2.3],
+          [2.38, 2.62],
+          [2.7, 2.78],
+          [2.86, 3.28]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Tu as crié toute la soirée après ce lapin ! Tu n'as plus de voix.",
+        "pt": "Você gritou a noite toda atrás desse coelho! Está sem voz.",
+        "times": [
+          [3.59, 3.67],
+          [3.75, 3.83],
+          [3.95, 4.31],
+          [4.35, 4.55],
+          [4.59, 4.63],
+          [4.71, 5.03],
+          [5.15, 5.27],
+          [5.35, 5.43],
+          [5.55, 5.91],
+          [6.15, 6.23],
+          [6.31, 6.47],
+          [6.55, 6.63],
+          [6.71, 6.75],
+          [6.79, 7.37]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Il me faut l'expression avec la gorge… Et sans Croissant !",
+        "pt": "Preciso da expressão com a garganta... E sem o Croissant!",
+        "times": [
+          [7.68, 7.76],
+          [7.84, 7.92],
+          [7.95, 8],
+          [8.04, 8.64],
+          [8.76, 8.88],
+          [8.92, 8.96],
+          [9.04, 9.84],
+          [9.96, 10.08],
+          [10.2, 10.32],
+          [10.4, 11.04]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Excusez-moi, je raconte des salades.",
+        "pt": "Desculpe, estou inventando histórias.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Il ne me croit plus. Il veut voir les billets.",
+            "pt": "Ele não acredita mais em mim. Quer ver os ingressos.",
+            "say": "[sighs] Il ne me croit plus. Il veut voir les billets.",
+            "times": [
+              [12.84, 12.92],
+              [13, 13.04],
+              [13.08, 13.16],
+              [13.24, 13.4],
+              [13.48, 13.8],
+              [14.28, 14.36],
+              [14.4, 14.52],
+              [14.6, 14.68],
+              [14.76, 14.84],
+              [14.92, 15.4]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Excusez-moi, j'ai un chat dans la gorge.",
+        "pt": "Desculpe, estou com um gato na garganta (estou rouco).",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Il m'a donné un bonbon au miel ! Et il a gardé Gérard pendant le film !",
+            "pt": "Ele me deu uma bala de mel! E cuidou do Gérard durante o filme!",
+            "say": "[excited] Il m'a donné un bonbon au miel ! Et il a gardé Gérard pendant le film !",
+            "times": [
+              [16.54, 16.56],
+              [16.6, 16.72],
+              [16.76, 16.96],
+              [17.04, 17.12],
+              [17.2, 17.44],
+              [17.48, 17.52],
+              [17.6, 18.27],
+              [18.29, 18.32],
+              [18.4, 18.48],
+              [18.52, 18.56],
+              [18.68, 18.88],
+              [18.96, 19.28],
+              [19.36, 19.6],
+              [19.64, 19.68],
+              [19.76, 20.38]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Camille",
+            "text": "Comme quoi, les expressions, ça sert !",
+            "pt": "Viu só? As expressões servem para alguma coisa!",
+            "times": [
+              [20.73, 20.97],
+              [21.09, 21.37],
+              [21.45, 21.53],
+              [21.61, 22.41],
+              [22.53, 22.65],
+              [22.85, 23.37]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Excusez-moi, on m'a posé un lapin.",
+        "pt": "Desculpe, me deram um bolo.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Pas de chance : il te voit avec moi. Et avec un vrai lapin.",
+            "pt": "Que azar: ele está te vendo comigo. E com um coelho de verdade.",
+            "say": "[laughs] Pas de chance : il te voit avec moi. Et avec un vrai lapin.",
+            "times": [
+              [25.01, 25.09],
+              [25.13, 25.17],
+              [25.25, 26],
+              [26.02, 26.05],
+              [26.13, 26.29],
+              [26.33, 26.45],
+              [26.57, 26.69],
+              [26.73, 27.09],
+              [27.25, 27.41],
+              [27.53, 27.65],
+              [27.73, 27.81],
+              [27.89, 28.05],
+              [28.13, 28.85]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

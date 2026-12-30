@@ -1,0 +1,692 @@
+{
+  "id": "fr-le-canape-le-moins-cher",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-151",
+  "title": "Le canapé le moins cher",
+  "titlePt": "O sofá mais barato",
+  "goal": "Descubra por que o sofá novo do Lucas foi tão barato.",
+  "image": {
+    "src": "/images/lessons/musica-tema-36.webp",
+    "alt": "Camille mostra um suéter vermelho e Lucas um azul, sentados no sofá"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-36.mp3",
+  "duration": 80.2,
+  "words": [
+    {
+      "word": "un colis",
+      "pt": "uma encomenda"
+    },
+    {
+      "word": "un canapé",
+      "pt": "um sofá"
+    },
+    {
+      "word": "la livraison",
+      "pt": "a entrega"
+    },
+    {
+      "word": "une poupée",
+      "pt": "uma boneca"
+    }
+  ],
+  "question": {
+    "text": "Qual é o problema do sofá?",
+    "options": [
+      "Ele é minúsculo.",
+      "Ele é da cor errada.",
+      "Ele chegou quebrado."
+    ],
+    "answer": "Ele é minúsculo.",
+    "why": "É um sofá de casa de bonecas."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille, mon nouveau canapé est arrivé !",
+      "pt": "Camille, o meu sofá novo chegou!",
+      "say": "[excited] Camille, mon nouveau canapé est arrivé !",
+      "times": [
+        [5.66, 6.09],
+        [6.17, 6.33],
+        [6.36, 6.57],
+        [6.65, 6.97],
+        [7.05, 7.13],
+        [7.25, 7.75]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Déjà ? Lequel tu as choisi ?",
+      "pt": "Já? Qual você escolheu?",
+      "times": [
+        [8.1, 8.95],
+        [9.01, 9.22],
+        [9.26, 9.3],
+        [9.38, 9.46],
+        [9.5, 10]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Le moins cher ! Vingt dollars !",
+      "pt": "O mais barato! Vinte dólares!",
+      "say": "[proud] Le moins cher ! Vingt dollars !",
+      "times": [
+        [10.35, 10.43],
+        [10.51, 10.67],
+        [10.75, 11.43],
+        [11.47, 11.63],
+        [11.71, 12.32]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Vingt dollars ? Mon canapé a coûté trente fois plus cher !",
+      "pt": "Vinte dólares? O meu sofá custou trinta vezes mais!",
+      "say": "[surprised] Vingt dollars ? Mon canapé a coûté trente fois plus cher !",
+      "times": [
+        [12.76, 12.92],
+        [13, 13.85],
+        [13.91, 13.96],
+        [14.08, 14.36],
+        [14.4, 14.44],
+        [14.52, 14.84],
+        [14.88, 15.16],
+        [15.24, 15.4],
+        [15.48, 15.56],
+        [15.64, 16.16]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "C'est parce que je cherche mieux que toi.",
+      "pt": "É porque eu procuro melhor que você.",
+      "times": [
+        [16.49, 16.61],
+        [16.69, 16.8],
+        [16.82, 16.85],
+        [16.93, 17.01],
+        [17.09, 17.33],
+        [17.37, 17.49],
+        [17.53, 17.57],
+        [17.65, 18.05]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Et il est aussi confortable que le mien ?",
+      "pt": "E ele é tão confortável quanto o meu?",
+      "times": [
+        [18.38, 18.62],
+        [18.7, 18.78],
+        [18.86, 18.94],
+        [19.02, 19.14],
+        [19.18, 19.66],
+        [19.74, 19.82],
+        [19.86, 19.9],
+        [19.94, 20.36]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Plus confortable ! Il a quatre étoiles et demie !",
+      "pt": "Mais confortável! Tem quatro estrelas e meia!",
+      "times": [
+        [20.75, 20.87],
+        [20.95, 21.86],
+        [21.88, 21.91],
+        [21.99, 22.15],
+        [22.19, 22.39],
+        [22.47, 22.71],
+        [22.75, 22.79],
+        [22.87, 23.27]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Et les commentaires ?",
+      "pt": "E os comentários?",
+      "times": [
+        [23.56, 23.6],
+        [23.68, 23.76],
+        [23.92, 24.53]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "« Ma fille l'adore ». Tu vois ? Les enfants aussi !",
+      "pt": "“Minha filha adorou”. Está vendo? Até as crianças!",
+      "times": [
+        [24.84, 24.97],
+        [25.13, 25.37],
+        [25.53, 26.36],
+        [26.38, 26.41],
+        [26.49, 27.02],
+        [27.08, 27.13],
+        [27.21, 27.45],
+        [27.53, 27.85]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Et la livraison ?",
+      "pt": "E a entrega?",
+      "times": [
+        [28.3, 28.34],
+        [28.38, 28.42],
+        [28.5, 29.16]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Gratuite ! Et plus rapide que la pizza !",
+      "pt": "Grátis! E mais rápida que a pizza!",
+      "say": "[proud] Gratuite ! Et plus rapide que la pizza !",
+      "times": [
+        [29.55, 30.43],
+        [30.51, 30.59],
+        [30.67, 30.75],
+        [30.87, 31.15],
+        [31.19, 31.23],
+        [31.27, 31.31],
+        [31.39, 32.03]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Combien de personnes ont monté le canapé ?",
+      "pt": "Quantas pessoas subiram com o sofá?",
+      "times": [
+        [32.36, 32.52],
+        [32.56, 32.6],
+        [32.68, 33],
+        [33.04, 33.08],
+        [33.16, 33.32],
+        [33.36, 33.4],
+        [33.48, 34.05]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Une. D'une seule main. C'est le livreur le plus fort de Paris !",
+      "pt": "Uma. Com uma mão só. É o entregador mais forte de Paris!",
+      "say": "[impressed] Une. D'une seule main. C'est le livreur le plus fort de Paris !",
+      "times": [
+        [34.37, 35.01],
+        [35.09, 35.33],
+        [35.41, 35.57],
+        [35.65, 36.13],
+        [36.16, 36.21],
+        [36.25, 36.29],
+        [36.37, 36.69],
+        [36.81, 36.93],
+        [37.05, 37.17],
+        [37.29, 37.41],
+        [37.45, 37.49],
+        [37.57, 38.03]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Et le colis est grand ?",
+      "pt": "E o pacote é grande?",
+      "times": [
+        [38.46, 38.62],
+        [38.66, 38.7],
+        [38.78, 39.02],
+        [39.06, 39.1],
+        [39.18, 39.5]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Euh… moins grand qu'une boîte à chaussures.",
+      "pt": "É... menor que uma caixa de sapatos.",
+      "times": [
+        [39.99, 40.79],
+        [40.87, 41.11],
+        [41.23, 41.35],
+        [41.43, 41.59],
+        [41.67, 41.83],
+        [41.87, 41.91],
+        [41.99, 42.55]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "D'une seule main… Lucas, regarde la taille sur le site.",
+      "pt": "Com uma mão só... Lucas, veja o tamanho no site.",
+      "say": "[suspicious] D'une seule main… Lucas, regarde la taille sur le site.",
+      "times": [
+        [43.04, 43.36],
+        [43.4, 43.6],
+        [43.68, 44.4],
+        [44.48, 45.04],
+        [45.12, 45.36],
+        [45.44, 45.52],
+        [45.6, 45.76],
+        [45.84, 45.92],
+        [46, 46.08],
+        [46.24, 46.48]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "« Longueur : quinze »… quinze mètres ?",
+      "pt": "“Comprimento: quinze”... quinze metros?",
+      "say": "[hesitates] « Longueur : quinze »… quinze mètres ?",
+      "times": [
+        [47.03, 48.36],
+        [48.46, 49.45],
+        [49.49, 49.61],
+        [49.69, 50.18]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Quinze centimètres !",
+      "pt": "Quinze centímetros!",
+      "say": "[laughs] Quinze centimètres !",
+      "times": [
+        [50.94, 51.14],
+        [51.3, 52.35]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Oh. J'ouvre le colis. Il est… mignon.",
+      "pt": "Ah. Estou abrindo a encomenda. Ele é... fofo.",
+      "say": "[hesitates] Oh. J'ouvre le colis. Il est… mignon.",
+      "times": [
+        [52.75, 53.07],
+        [53.63, 53.87],
+        [53.95, 54.03],
+        [54.11, 54.43],
+        [54.99, 55.07],
+        [55.15, 55.87],
+        [55.91, 56.39]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "C'est un canapé de poupée !",
+      "pt": "É um sofá de boneca!",
+      "times": [
+        [56.84, 57],
+        [57.08, 57.16],
+        [57.28, 57.6],
+        [57.64, 57.8],
+        [57.88, 58.46]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Ma main est plus grande que lui !",
+      "pt": "A minha mão é maior que ele!",
+      "say": "[sighs] Ma main est plus grande que lui !",
+      "times": [
+        [59.49, 59.57],
+        [59.65, 59.81],
+        [59.89, 59.97],
+        [60.05, 60.13],
+        [60.21, 60.45],
+        [60.53, 60.61],
+        [60.69, 61.09]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Et Croissant aussi !",
+      "pt": "E o Croissant também!",
+      "say": "[laughs] Et Croissant aussi !",
+      "times": [
+        [62.14, 62.3],
+        [62.38, 62.78],
+        [62.9, 63.29]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "C'est quand même le meilleur prix !",
+      "pt": "Mesmo assim, é o melhor preço!",
+      "times": [
+        [63.72, 63.83],
+        [63.87, 63.99],
+        [64.07, 64.15],
+        [64.19, 64.23],
+        [64.31, 64.51],
+        [64.55, 65.05]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Et le retour, il est gratuit aussi ?",
+      "pt": "E a devolução, também é grátis?",
+      "times": [
+        [65.32, 65.36],
+        [65.44, 65.48],
+        [65.52, 66.16],
+        [66.2, 66.24],
+        [66.32, 66.4],
+        [66.44, 66.72],
+        [66.84, 67.28]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Le retour coûte… vingt-cinq dollars.",
+      "pt": "A devolução custa... vinte e cinco dólares.",
+      "times": [
+        [67.61, 67.69],
+        [67.81, 68.09],
+        [68.17, 69.13],
+        [69.21, 69.53],
+        [69.61, 70.09]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Plus cher que le canapé !",
+      "pt": "Mais caro que o sofá!",
+      "say": "[laughs] Plus cher que le canapé !",
+      "times": [
+        [70.98, 71.06],
+        [71.22, 71.46],
+        [71.54, 71.62],
+        [71.66, 71.7],
+        [71.78, 72.46]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "C'est le pire achat de ma vie !",
+      "pt": "É a pior compra da minha vida!",
+      "times": [
+        [72.79, 72.91],
+        [72.95, 72.99],
+        [73.23, 73.47],
+        [73.63, 73.79],
+        [73.83, 73.87],
+        [73.95, 74.03],
+        [74.11, 74.49]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "Alors, félicitations. Croissant a un nouveau canapé.",
+      "pt": "Então, parabéns. O Croissant tem um sofá novo.",
+      "say": "[laughs] Alors, félicitations. Croissant a un nouveau canapé.",
+      "times": [
+        [75.64, 76.12],
+        [76.2, 77.16],
+        [77.24, 77.72],
+        [77.8, 77.88],
+        [77.92, 77.96],
+        [78.04, 78.28],
+        [78.36, 79]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Que pista Lucas não percebeu na entrega?",
+      "options": [
+        "Uma pessoa levou o sofá com uma mão.",
+        "O pacote estava aberto.",
+        "O entregador estava atrasado."
+      ],
+      "answer": "Uma pessoa levou o sofá com uma mão.",
+      "why": "D'une seule main: era leve demais para um sofá.",
+      "lineId": "l15"
+    },
+    {
+      "text": "Quanto mede o sofá?",
+      "options": [
+        "50 centímetros",
+        "15 centímetros",
+        "15 metros"
+      ],
+      "answer": "15 centímetros",
+      "why": "Quinze centimètres.",
+      "lineId": "l20"
+    },
+    {
+      "text": "Por que ele não devolve o sofá?",
+      "options": [
+        "O site fechou.",
+        "A devolução custa mais que o sofá.",
+        "Ele gostou da cor."
+      ],
+      "answer": "A devolução custa mais que o sofá.",
+      "why": "O sofá custou 20 dólares, e a devolução custa 25.",
+      "lineId": "l27"
+    }
+  ],
+  "choice": {
+    "prompt": "Desta vez, Lucas pede a sua ajuda. Ouça e escolha o sofá.",
+    "caller": "Lucas",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-36-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Je veux un canapé plus grand que moi !",
+        "pt": "Quero um sofá maior que eu!",
+        "times": [
+          [0.3, 0.46],
+          [0.5, 0.62],
+          [0.66, 0.7],
+          [0.78, 1.26],
+          [1.34, 1.5],
+          [1.58, 1.74],
+          [1.82, 1.9],
+          [1.94, 2.67]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Le bleu est le plus beau, mais il est aussi petit que Croissant.",
+        "pt": "O azul é o mais bonito, mas é tão pequeno quanto o Croissant.",
+        "times": [
+          [3.06, 3.11],
+          [3.19, 3.43],
+          [3.47, 3.51],
+          [3.59, 3.67],
+          [3.75, 3.83],
+          [3.91, 4.39],
+          [4.43, 4.51],
+          [4.55, 4.63],
+          [4.67, 4.71],
+          [4.83, 5.03],
+          [5.11, 5.43],
+          [5.51, 5.59],
+          [5.67, 6.49]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Le rouge coûte mille dollars. C'est le meilleur, mais c'est trop cher.",
+        "pt": "O vermelho custa mil dólares. É o melhor, mas é caro demais.",
+        "times": [
+          [6.8, 6.96],
+          [7.04, 7.28],
+          [7.32, 7.6],
+          [7.68, 7.84],
+          [7.92, 8.72],
+          [8.75, 8.8],
+          [8.88, 8.92],
+          [8.96, 9.68],
+          [9.72, 9.84],
+          [9.92, 10],
+          [10.04, 10.24],
+          [10.44, 10.82]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Lucas",
+        "text": "Le gris est moins beau, mais il est grand et moins cher que le rouge.",
+        "pt": "O cinza é menos bonito, mas é grande e mais barato que o vermelho.",
+        "times": [
+          [11.29, 11.35],
+          [11.45, 11.69],
+          [11.77, 11.85],
+          [11.89, 12.09],
+          [12.17, 12.65],
+          [12.69, 12.77],
+          [12.81, 12.89],
+          [12.97, 13.05],
+          [13.21, 13.37],
+          [13.45, 13.61],
+          [13.65, 13.85],
+          [13.97, 14.09],
+          [14.13, 14.17],
+          [14.25, 14.29],
+          [14.33, 14.81]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Le canapé bleu",
+        "pt": "O sofá azul",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Maintenant, j'ai deux canapés de poupée.",
+            "pt": "Agora tenho dois sofás de boneca.",
+            "say": "[sighs] Maintenant, j'ai deux canapés de poupée.",
+            "times": [
+              [16.85, 17.57],
+              [17.73, 18.05],
+              [18.09, 18.21],
+              [18.29, 18.69],
+              [18.73, 18.77],
+              [18.81, 19.33]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le canapé rouge",
+        "pt": "O sofá vermelho",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Mille dollars ? Et tu vas manger quoi ce mois-ci ?",
+            "pt": "Mil dólares? E o que você vai comer este mês?",
+            "say": "[surprised] Mille dollars ? Et tu vas manger quoi ce mois-ci ?",
+            "times": [
+              [20.57, 20.81],
+              [20.93, 21.72],
+              [21.74, 21.77],
+              [21.81, 21.85],
+              [21.93, 22.01],
+              [22.05, 22.33],
+              [22.41, 22.49],
+              [22.57, 22.65],
+              [22.69, 23.37]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le canapé gris",
+        "pt": "O sofá cinza",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Deux mètres ! Je peux enfin dormir !",
+            "pt": "Dois metros! Finalmente posso dormir!",
+            "say": "[excited] Deux mètres ! Je peux enfin dormir !",
+            "times": [
+              [24.53, 24.69],
+              [24.85, 25.6],
+              [25.62, 25.65],
+              [25.73, 25.97],
+              [26.05, 26.45],
+              [26.49, 27.31]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Camille",
+            "text": "Regarde bien. Croissant est déjà dessus.",
+            "pt": "Olha bem. O Croissant já está em cima.",
+            "times": [
+              [27.78, 28.06],
+              [28.14, 28.78],
+              [28.86, 29.26],
+              [29.34, 29.42],
+              [29.5, 29.74],
+              [29.82, 30.38]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

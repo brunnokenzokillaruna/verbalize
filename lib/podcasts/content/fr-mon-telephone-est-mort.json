@@ -1,0 +1,693 @@
+{
+  "id": "fr-mon-telephone-est-mort",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-205",
+  "title": "Mon téléphone est mort",
+  "titlePt": "Meu celular morreu",
+  "goal": "Resolva com a Camille o estranho caso do celular morto.",
+  "image": {
+    "src": "/images/lessons/musica-tema-45.webp",
+    "alt": "Lucas puxa os cabelos diante de um celular travado com um cadeado"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-45.mp3",
+  "duration": 78.86,
+  "words": [
+    {
+      "word": "un écran",
+      "pt": "uma tela"
+    },
+    {
+      "word": "un mot de passe",
+      "pt": "uma senha"
+    },
+    {
+      "word": "redémarrer",
+      "pt": "reiniciar"
+    },
+    {
+      "word": "bloqué",
+      "pt": "bloqueado"
+    }
+  ],
+  "question": {
+    "text": "O que há de estranho no problema do Lucas?",
+    "options": [
+      "Ele não tem celular.",
+      "O celular é da Camille.",
+      "Ele liga do celular que diz estar quebrado."
+    ],
+    "answer": "Ele liga do celular que diz estar quebrado.",
+    "why": "Se o telefone estivesse morto, ele não conseguiria ligar."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille ! Aide-moi ! Mon téléphone est mort !",
+      "pt": "Camille! Me ajuda! O meu celular morreu!",
+      "say": "[shouts] Camille ! Aide-moi ! Mon téléphone est mort !",
+      "times": [
+        [5.53, 6.36],
+        [6.38, 7.26],
+        [7.32, 7.37],
+        [7.41, 7.77],
+        [7.85, 7.93],
+        [8.13, 8.57]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Ne t'inquiète pas. Explique-moi calmement.",
+      "pt": "Não se preocupe. Me explique com calma.",
+      "say": "[calmly] Ne t'inquiète pas. Explique-moi calmement.",
+      "times": [
+        [8.98, 9.06],
+        [9.1, 9.46],
+        [9.58, 10.02],
+        [10.14, 10.58],
+        [10.66, 11.46]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "L'écran est complètement noir !",
+      "pt": "A tela está completamente preta!",
+      "say": "[panicked] L'écran est complètement noir !",
+      "times": [
+        [11.79, 12.11],
+        [12.23, 12.35],
+        [12.47, 12.91],
+        [12.99, 13.55]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Tu as branché le chargeur ?",
+      "pt": "Você ligou o carregador?",
+      "times": [
+        [14.04, 14.12],
+        [14.16, 14.2],
+        [14.32, 14.52],
+        [14.56, 14.6],
+        [14.76, 15.34]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Évidemment ! Il ne répond absolument pas.",
+      "pt": "Evidentemente! Ele não responde de jeito nenhum.",
+      "times": [
+        [15.65, 16.64],
+        [16.66, 16.69],
+        [16.73, 16.77],
+        [16.85, 17.17],
+        [17.33, 17.89],
+        [17.97, 18.23]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Tu l'as fait tomber ?",
+      "pt": "Você o deixou cair?",
+      "times": [
+        [18.62, 18.78],
+        [18.81, 18.9],
+        [18.94, 19.02],
+        [19.1, 19.66]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Non ! Enfin… seulement dans la soupe.",
+      "pt": "Não! Bom... só na sopa.",
+      "say": "[hesitates] Non ! Enfin… seulement dans la soupe.",
+      "times": [
+        [20.15, 20.84],
+        [20.9, 21.59],
+        [21.63, 21.91],
+        [21.94, 21.99],
+        [22.07, 22.15],
+        [22.23, 22.55]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Quelle soupe ?",
+      "pt": "Que sopa?",
+      "say": "[confused] Quelle soupe ?",
+      "times": [
+        [23.11, 23.28],
+        [23.44, 24.08]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Une soupe de tomates. Très bonne, d'ailleurs.",
+      "pt": "Sopa de tomate. Aliás, muito boa.",
+      "times": [
+        [24.41, 24.49],
+        [24.57, 24.69],
+        [24.73, 24.81],
+        [24.89, 25.53],
+        [25.57, 25.69],
+        [25.77, 25.96],
+        [25.98, 26.51]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Dans la soupe ? Ne le touche plus !",
+      "pt": "Na sopa? Não toque mais nele!",
+      "say": "[gasps] Dans la soupe ? Ne le touche plus !",
+      "times": [
+        [27.46, 27.54],
+        [27.62, 27.7],
+        [27.86, 28.53],
+        [28.55, 28.58],
+        [28.66, 28.7],
+        [28.74, 28.98],
+        [29.1, 29.58]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Trop tard. Je l'ai lavé.",
+      "pt": "Tarde demais. Eu lavei.",
+      "say": "[sighs] Trop tard. Je l'ai lavé.",
+      "times": [
+        [30.39, 30.59],
+        [30.63, 31.31],
+        [31.35, 31.39],
+        [31.43, 31.55],
+        [31.67, 32.09]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Lavé ? Avec de l'eau ?",
+      "pt": "Lavou? Com água?",
+      "say": "[shocked] Lavé ? Avec de l'eau ?",
+      "times": [
+        [32.52, 33.43],
+        [33.45, 33.64],
+        [33.72, 33.8],
+        [33.84, 34.34]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Et du savon. Il sentait vraiment la tomate !",
+      "pt": "E sabão. Ele cheirava muito a tomate!",
+      "times": [
+        [34.69, 34.77],
+        [34.85, 34.93],
+        [35.01, 35.65],
+        [35.73, 35.81],
+        [35.93, 36.29],
+        [36.33, 36.77],
+        [36.81, 36.85],
+        [36.93, 37.53]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Lucas ! Bon, redémarre-le doucement. Tu sais le faire ?",
+      "pt": "Lucas! Bom, reinicie com cuidado. Você sabe fazer isso?",
+      "times": [
+        [37.98, 39.07],
+        [39.13, 39.5],
+        [39.66, 40.22],
+        [40.25, 40.86],
+        [40.94, 41.02],
+        [41.06, 41.18],
+        [41.22, 41.26],
+        [41.3, 41.68]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Je ne sais pas. Je connais seulement le bouton rouge.",
+      "pt": "Não sei. Só conheço o botão vermelho.",
+      "times": [
+        [42.23, 42.31],
+        [42.39, 42.47],
+        [42.51, 42.63],
+        [42.75, 43.19],
+        [43.27, 43.35],
+        [43.43, 43.67],
+        [43.71, 43.99],
+        [44.03, 44.07],
+        [44.15, 44.39],
+        [44.47, 44.91]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Et tu l'as mis dans du riz ?",
+      "pt": "E você o colocou no arroz?",
+      "times": [
+        [45.28, 45.36],
+        [45.44, 45.52],
+        [45.55, 45.64],
+        [45.68, 45.76],
+        [45.8, 45.92],
+        [46, 46.08],
+        [46.2, 46.56]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Non, il n'y avait que des pâtes.",
+      "pt": "Não, só tinha macarrão.",
+      "times": [
+        [46.97, 47.45],
+        [47.49, 47.53],
+        [47.57, 47.64],
+        [47.66, 47.85],
+        [47.89, 47.93],
+        [48.01, 48.17],
+        [48.21, 48.73]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "N'appuie pas sur le bouton rouge !",
+      "pt": "Não aperte o botão vermelho!",
+      "say": "[shouts] N'appuie pas sur le bouton rouge !",
+      "times": [
+        [49.13, 49.54],
+        [49.62, 49.7],
+        [49.78, 49.86],
+        [49.94, 50.02],
+        [50.1, 50.34],
+        [50.42, 51.12]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Mais il est joli, ce bouton !",
+      "pt": "Mas esse botão é bonito!",
+      "times": [
+        [51.43, 51.47],
+        [51.55, 51.63],
+        [51.71, 51.79],
+        [51.83, 52.24],
+        [52.3, 52.35],
+        [52.43, 52.96]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Ne le touche pas !",
+      "pt": "Não toque nele!",
+      "say": "[firmly] Ne le touche pas !",
+      "times": [
+        [53.32, 53.4],
+        [53.48, 53.56],
+        [53.72, 54.12],
+        [54.2, 54.74]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Pourquoi ?",
+      "pt": "Por quê?",
+      "times": [
+        [55.09, 55.57]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Parce que tu vas raccrocher !",
+      "pt": "Porque você vai desligar!",
+      "times": [
+        [55.98, 56.14],
+        [56.18, 56.22],
+        [56.3, 56.38],
+        [56.46, 56.54],
+        [56.59, 57.46]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Raccrocher quoi ?",
+      "pt": "Desligar o quê?",
+      "times": [
+        [57.79, 58.31],
+        [58.43, 58.78]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Écoute bien ma question.",
+      "pt": "Escute bem a minha pergunta.",
+      "say": "[laughs] Écoute bien ma question.",
+      "times": [
+        [59.84, 60.16],
+        [60.24, 60.4],
+        [60.48, 60.56],
+        [60.64, 61.26]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Vas-y, lentement.",
+      "pt": "Pode falar, devagar.",
+      "times": [
+        [61.69, 62.49],
+        [62.65, 63.37]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Lucas, réponds franchement. Avec quel téléphone tu m'appelles ?",
+      "pt": "Lucas, responda sinceramente. Com que celular você está me ligando?",
+      "say": "[deadpan] Lucas, réponds franchement. Avec quel téléphone tu m'appelles ?",
+      "times": [
+        [63.78, 64.5],
+        [64.58, 64.9],
+        [64.94, 65.86],
+        [65.9, 66.18],
+        [66.3, 66.42],
+        [66.46, 66.9],
+        [66.98, 67.06],
+        [67.1, 67.79]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Avec mon téléphone, évidemment !",
+      "pt": "Com o meu, evidentemente!",
+      "say": "[confident] Avec mon téléphone, évidemment !",
+      "times": [
+        [68.11, 68.35],
+        [68.43, 68.67],
+        [68.75, 69.18],
+        [69.2, 69.93]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "Le mort ?",
+      "pt": "O morto?",
+      "times": [
+        [70.28, 70.36],
+        [70.44, 70.93]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "Oh. Il est vraiment courageux !",
+      "pt": "Ah. Ele é mesmo corajoso!",
+      "say": "[impressed] Oh. Il est vraiment courageux !",
+      "times": [
+        [71.41, 72.01],
+        [72.13, 72.21],
+        [72.29, 72.45],
+        [72.53, 72.93],
+        [73.01, 73.79]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Camille",
+      "text": "Allume l'écran, Lucas ! Tu as baissé la lumière !",
+      "pt": "Aumente o brilho da tela, Lucas! Você deixou no mínimo!",
+      "say": "[laughs] Allume l'écran, Lucas ! Tu as baissé la lumière !",
+      "times": [
+        [74.9, 75.18],
+        [75.22, 75.66],
+        [75.78, 76.33],
+        [76.35, 76.38],
+        [76.46, 76.54],
+        [76.58, 76.78],
+        [76.82, 76.86],
+        [76.94, 77.66]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Onde o celular caiu?",
+      "options": [
+        "Na sopa",
+        "Na piscina",
+        "Na escada"
+      ],
+      "answer": "Na sopa",
+      "why": "Seulement dans la soupe.",
+      "lineId": "l9"
+    },
+    {
+      "text": "Por que ele não deve apertar o botão vermelho?",
+      "options": [
+        "Porque vai tirar uma foto.",
+        "Porque vai desligar a chamada.",
+        "Porque vai apagar as fotos."
+      ],
+      "answer": "Porque vai desligar a chamada.",
+      "why": "Tu vas raccrocher.",
+      "lineId": "l24"
+    },
+    {
+      "text": "Como Camille descobre a verdade?",
+      "options": [
+        "Liga para a loja",
+        "Pergunta de que celular ele liga",
+        "Olha a tela"
+      ],
+      "answer": "Pergunta de que celular ele liga",
+      "why": "Avec quel téléphone tu m'appelles ?",
+      "lineId": "l28"
+    }
+  ],
+  "choice": {
+    "prompt": "O celular pede a senha, e Lucas esqueceu. Ouça as pistas e descubra.",
+    "caller": "Lucas",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-45-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Je connais mon mot de passe ! Enfin, je le connaissais.",
+        "pt": "Eu sei a minha senha! Bom, eu sabia.",
+        "times": [
+          [0.3, 0.46],
+          [0.54, 0.86],
+          [0.94, 1.02],
+          [1.06, 1.1],
+          [1.18, 1.26],
+          [1.39, 1.93],
+          [2.06, 2.62],
+          [2.78, 2.86],
+          [2.9, 2.94],
+          [3.02, 3.5]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "C'est le nom d'un animal que je connais très bien.",
+        "pt": "É o nome de um animal que eu conheço muito bem.",
+        "times": [
+          [4.05, 4.39],
+          [4.43, 4.47],
+          [4.55, 4.63],
+          [4.68, 4.79],
+          [4.99, 5.19],
+          [5.23, 5.27],
+          [5.35, 5.39],
+          [5.43, 5.67],
+          [5.71, 5.91],
+          [5.99, 6.57]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Et ensuite, le numéro de ma chambre, à l'hôtel. Le vrai, pas à l'envers !",
+        "pt": "E depois, o número do meu quarto de hotel. O certo, não de cabeça para baixo!",
+        "times": [
+          [6.88, 6.96],
+          [7.04, 7.6],
+          [7.68, 7.76],
+          [7.84, 8.08],
+          [8.12, 8.16],
+          [8.2, 8.24],
+          [8.32, 8.8],
+          [8.84, 8.88],
+          [8.91, 9.52],
+          [9.68, 9.84],
+          [9.92, 10.4],
+          [10.48, 10.56],
+          [10.59, 10.61],
+          [10.64, 11.4]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Camille",
+        "text": "Dix-neuf à l'envers… Je sais !",
+        "pt": "Dezenove de cabeça para baixo... Já sei!",
+        "times": [
+          [11.69, 12.33],
+          [12.41, 12.45],
+          [12.49, 13.69],
+          [13.77, 13.85],
+          [13.93, 14.33]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "martin61",
+        "pt": "martin61",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Incorrect ! Monsieur Martin n'est pas un animal, Camille !",
+            "pt": "Incorreta! O senhor Martin não é um animal, Camille!",
+            "say": "[sighs] Incorrect ! Monsieur Martin n'est pas un animal, Camille !",
+            "times": [
+              [16.61, 17.52],
+              [17.54, 17.73],
+              [17.81, 18.13],
+              [18.21, 18.37],
+              [18.45, 18.53],
+              [18.61, 18.69],
+              [18.77, 19.25],
+              [19.37, 20.05]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "croissant61",
+        "pt": "croissant61",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Ça marche ! Tu es géniale ! Oh, j'ai quarante messages… de toi.",
+            "pt": "Funcionou! Você é genial! Ah, tenho quarenta mensagens... suas.",
+            "say": "[excited] Ça marche ! Tu es géniale ! Oh, j'ai quarante messages… de toi.",
+            "times": [
+              [21.21, 21.29],
+              [21.37, 22.12],
+              [22.14, 22.17],
+              [22.25, 22.41],
+              [22.49, 23.53],
+              [23.61, 23.85],
+              [23.93, 24.17],
+              [24.21, 24.49],
+              [24.57, 25.45],
+              [25.53, 25.61],
+              [25.73, 26.19]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Camille",
+            "text": "« Lucas, ne mange pas près de ton téléphone ».",
+            "pt": "“Lucas, não coma perto do celular”.",
+            "times": [
+              [26.58, 27.3],
+              [27.38, 27.46],
+              [27.54, 27.7],
+              [27.78, 27.86],
+              [27.9, 28.02],
+              [28.06, 28.1],
+              [28.18, 28.26],
+              [28.3, 29.06]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "croissant19",
+        "pt": "croissant19",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "« Mot de passe incorrect ». C'est la chambre du monsieur qui dort !",
+            "pt": "“Senha incorreta”. É o quarto do senhor que dorme!",
+            "say": "[sighs] « Mot de passe incorrect ». C'est la chambre du monsieur qui dort !",
+            "times": [
+              [31.14, 31.26],
+              [31.3, 31.34],
+              [31.42, 31.66],
+              [31.74, 32.46],
+              [33.02, 33.1],
+              [33.14, 33.18],
+              [33.34, 33.58],
+              [33.66, 33.74],
+              [33.82, 34.14],
+              [34.22, 34.3],
+              [34.38, 35.1]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

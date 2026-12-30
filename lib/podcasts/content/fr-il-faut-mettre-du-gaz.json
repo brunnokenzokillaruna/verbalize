@@ -1,0 +1,834 @@
+{
+  "id": "fr-il-faut-mettre-du-gaz",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v6-067",
+  "title": "Il faut mettre du gaz",
+  "titlePt": "Tem que pôr gás",
+  "goal": "Entenda por que a Camille tem medo de explodir na estrada.",
+  "image": {
+    "src": "/images/lessons/musica-tema-62.webp",
+    "alt": "Camille e Lucas viajam de carro aberto numa estrada à beira-mar"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-62.mp3",
+  "duration": 104.19,
+  "words": [
+    {
+      "word": "une station-service",
+      "pt": "um posto de gasolina"
+    },
+    {
+      "word": "l'essence",
+      "pt": "a gasolina"
+    },
+    {
+      "word": "une boîte manuelle",
+      "pt": "um câmbio manual"
+    },
+    {
+      "word": "caler",
+      "pt": "deixar o carro morrer"
+    }
+  ],
+  "question": {
+    "text": "Quel malentendu y a-t-il ?",
+    "options": [
+      "Au Québec, « gaz » veut dire essence.",
+      "Lucas a perdu les clés.",
+      "Camille ne sait pas lire une carte."
+    ],
+    "answer": "Au Québec, « gaz » veut dire essence.",
+    "why": "Na França, gaz é outra coisa: é o gás do fogão."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Lucas, on n'avance pas.",
+      "pt": "Lucas, não estamos andando.",
+      "say": "[sighs] Lucas, on n'avance pas.",
+      "times": [
+        [6.09, 6.89],
+        [6.97, 7.05],
+        [7.1, 7.45],
+        [7.57, 7.77]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "La voiture a encore calé. Chez nous, elles sont presque toutes automatiques !",
+      "pt": "O carro morreu de novo. No meu país, quase todos são automáticos!",
+      "say": "[frustrated] La voiture a encore calé. Chez nous, elles sont presque toutes automatiques !",
+      "times": [
+        [8.33, 8.35],
+        [8.42, 8.74],
+        [8.82, 8.86],
+        [8.9, 9.14],
+        [9.22, 9.7],
+        [10.1, 10.26],
+        [10.34, 10.47],
+        [10.53, 10.58],
+        [10.62, 10.74],
+        [10.82, 11.14],
+        [11.22, 11.38],
+        [11.5, 12.26]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Tu as calé combien de fois ?",
+      "pt": "Quantas vezes você deixou o carro morrer?",
+      "times": [
+        [12.59, 12.67],
+        [12.75, 12.83],
+        [12.91, 13.07],
+        [13.15, 13.39],
+        [13.47, 13.55],
+        [13.67, 14.01]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Seulement onze. La dernière fois, un cycliste nous a applaudis.",
+      "pt": "Só onze. Na última, um ciclista aplaudiu a gente.",
+      "times": [
+        [14.44, 14.76],
+        [14.84, 15.64],
+        [15.68, 15.72],
+        [15.8, 16.12],
+        [16.24, 16.52],
+        [16.56, 16.6],
+        [16.68, 17.08],
+        [17.13, 17.24],
+        [17.28, 17.32],
+        [17.4, 17.94]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Il nous a même doublés.",
+      "pt": "Ele até ultrapassou a gente.",
+      "times": [
+        [18.29, 18.45],
+        [18.49, 18.61],
+        [18.69, 18.77],
+        [18.89, 19.01],
+        [19.09, 19.69]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Un escargot aussi. Mais lui, il a l'habitude de la route.",
+      "pt": "Um caracol também. Mas ele tem prática de estrada.",
+      "times": [
+        [19.98, 20.06],
+        [20.14, 20.62],
+        [20.7, 21.34],
+        [21.42, 21.5],
+        [21.54, 21.98],
+        [22.02, 22.06],
+        [22.14, 22.18],
+        [22.22, 22.62],
+        [22.66, 22.7],
+        [22.78, 22.82],
+        [22.86, 23.4]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Et la troisième pédale, tu y as pensé ?",
+      "pt": "E o terceiro pedal, você pensou nele?",
+      "times": [
+        [23.67, 23.75],
+        [23.79, 23.83],
+        [23.91, 24.23],
+        [24.27, 24.87],
+        [24.95, 25.03],
+        [25.07, 25.11],
+        [25.15, 25.19],
+        [25.27, 25.67]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Il y en a trois ?",
+      "pt": "Tem três?",
+      "say": "[surprised] Il y en a trois ?",
+      "times": [
+        [26.23, 26.25],
+        [26.32, 26.36],
+        [26.4, 26.48],
+        [26.52, 26.56],
+        [26.64, 27.3]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Tu ne l'as pas dit au monsieur de l'agence ?",
+      "pt": "Você não disse isso ao moço da locadora?",
+      "times": [
+        [27.65, 27.69],
+        [27.77, 27.8],
+        [27.82, 27.93],
+        [28.01, 28.09],
+        [28.17, 28.25],
+        [28.29, 28.33],
+        [28.41, 28.57],
+        [28.61, 28.65],
+        [28.68, 29.35]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "J'y ai pensé… après être parti.",
+      "pt": "Pensei nisso... depois de sair.",
+      "say": "[embarrassed] J'y ai pensé… après être parti.",
+      "times": [
+        [29.85, 29.94],
+        [30.02, 30.1],
+        [30.21, 31.14],
+        [31.3, 31.46],
+        [31.54, 31.78],
+        [31.9, 32.44]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Et pourquoi pas avant ?",
+      "pt": "E por que não antes?",
+      "times": [
+        [32.75, 32.91],
+        [32.99, 33.23],
+        [33.31, 33.39],
+        [33.47, 33.89]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Je cherchais la radio. J'en ai trouvé une, d'ailleurs. Elle ne parle que de bouchons.",
+      "pt": "Eu estava procurando o rádio. Aliás, achei. Ele só fala de engarrafamento.",
+      "times": [
+        [34.28, 34.44],
+        [34.48, 34.68],
+        [34.76, 34.8],
+        [34.84, 35.64],
+        [35.68, 35.8],
+        [35.84, 35.88],
+        [35.96, 36.2],
+        [36.28, 36.38],
+        [36.4, 37.16],
+        [37.2, 37.32],
+        [37.4, 37.48],
+        [37.52, 37.8],
+        [37.88, 37.96],
+        [38, 38.04],
+        [38.12, 38.66]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Tu n'as ni regardé la voiture ni posé de question ?",
+      "pt": "Você não olhou o carro nem fez perguntas?",
+      "say": "[annoyed] Tu n'as ni regardé la voiture ni posé de question ?",
+      "times": [
+        [39.01, 39.09],
+        [39.13, 39.33],
+        [39.41, 39.49],
+        [39.57, 39.89],
+        [39.93, 39.97],
+        [40.05, 40.53],
+        [40.77, 40.93],
+        [41.05, 41.17],
+        [41.21, 41.25],
+        [41.45, 41.89]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Aucune. Il m'a demandé si j'avais l'habitude. J'ai dit oui.",
+      "pt": "Nenhuma. Ele me perguntou se eu estava acostumado. Eu disse que sim.",
+      "times": [
+        [42.18, 43.02],
+        [43.06, 43.1],
+        [43.18, 43.26],
+        [43.38, 43.58],
+        [43.62, 43.66],
+        [43.74, 43.9],
+        [43.94, 44.78],
+        [44.83, 44.94],
+        [44.98, 45.02],
+        [45.1, 45.44]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "L'habitude de quoi ?",
+      "pt": "Acostumado com quê?",
+      "times": [
+        [45.75, 46.23],
+        [46.31, 46.39],
+        [46.47, 46.93]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "De dire oui. Oh, il faut mettre du gaz !",
+      "pt": "A dizer sim. Ah, tem que pôr gás!",
+      "times": [
+        [47.28, 47.36],
+        [47.44, 47.6],
+        [47.68, 48.2],
+        [48.48, 48.88],
+        [48.92, 48.96],
+        [49.04, 49.12],
+        [49.16, 49.36],
+        [49.4, 49.44],
+        [49.52, 50]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Du gaz ? Dans la voiture ?",
+      "pt": "Gás? No carro?",
+      "say": "[confused] Du gaz ? Dans la voiture ?",
+      "times": [
+        [50.46, 50.49],
+        [50.57, 51.34],
+        [51.4, 51.45],
+        [51.49, 51.53],
+        [51.57, 52.27]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Bien sûr ! Sans gaz, elle n'avancera pas !",
+      "pt": "Claro! Sem gás, ele não anda!",
+      "times": [
+        [52.7, 52.82],
+        [52.87, 53.54],
+        [53.62, 53.7],
+        [53.78, 54.07],
+        [54.13, 54.18],
+        [54.21, 54.66],
+        [54.74, 55]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Mais c'est dangereux ! On va exploser !",
+      "pt": "Mas é perigoso! Vamos explodir!",
+      "say": "[panicked] Mais c'est dangereux ! On va exploser !",
+      "times": [
+        [55.45, 55.47],
+        [55.52, 55.63],
+        [55.68, 56.46],
+        [56.48, 56.51],
+        [56.59, 56.67],
+        [56.87, 57.56]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Tout le monde en met !",
+      "pt": "Todo mundo põe!",
+      "times": [
+        [57.91, 57.96],
+        [58.04, 58.12],
+        [58.2, 58.36],
+        [58.44, 58.52],
+        [58.64, 59.02]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Et vous n'avez jamais d'accident ?",
+      "pt": "E vocês nunca têm acidentes?",
+      "times": [
+        [59.33, 59.41],
+        [59.45, 59.49],
+        [59.57, 59.89],
+        [59.97, 60.13],
+        [60.17, 60.83]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Avec du gaz ? Aucun ! C'est sans gaz qu'on a des problèmes !",
+      "pt": "Com “gaz”? Nenhum! É sem “gaz” que a gente tem problema!",
+      "times": [
+        [61.18, 61.34],
+        [61.42, 61.5],
+        [61.58, 62.25],
+        [62.27, 63.13],
+        [63.15, 63.34],
+        [63.46, 63.58],
+        [63.66, 63.9],
+        [63.94, 64.06],
+        [64.1, 64.14],
+        [64.22, 64.3],
+        [64.38, 64.92]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Au Québec ? Dans toutes les voitures ?",
+      "pt": "No Quebec? Em todos os carros?",
+      "say": "[horrified] Au Québec ? Dans toutes les voitures ?",
+      "times": [
+        [65.33, 65.35],
+        [65.43, 66.34],
+        [66.44, 66.55],
+        [66.63, 66.79],
+        [66.83, 66.87],
+        [66.91, 67.63]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Dans toutes ! Même ma mère en met, le dimanche !",
+      "pt": "Em todos! Até a minha mãe põe, no domingo!",
+      "times": [
+        [68, 68.24],
+        [68.32, 69.01],
+        [69.07, 69.2],
+        [69.28, 69.36],
+        [69.44, 69.68],
+        [69.76, 69.84],
+        [69.92, 70.16],
+        [70.2, 70.24],
+        [70.32, 70.95]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "En France, personne ! Le gaz, c'est pour la cuisine !",
+      "pt": "Na França, ninguém! Gás é para a cozinha!",
+      "say": "[shouts] En France, personne ! Le gaz, c'est pour la cuisine !",
+      "times": [
+        [71.29, 71.37],
+        [71.45, 72.01],
+        [72.25, 73.01],
+        [73.05, 73.13],
+        [73.21, 73.61],
+        [73.69, 73.85],
+        [73.89, 73.93],
+        [74.01, 74.09],
+        [74.17, 74.96]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Personne ? Et vous roulez comment ?",
+      "pt": "Ninguém? E como vocês andam de carro?",
+      "say": "[surprised] Personne ? Et vous roulez comment ?",
+      "times": [
+        [75.57, 76.21],
+        [76.23, 76.26],
+        [76.34, 76.42],
+        [76.5, 76.66],
+        [76.74, 77.24]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Avec autre chose !",
+      "pt": "Com outra coisa!",
+      "times": [
+        [77.59, 77.87],
+        [77.95, 78.19],
+        [78.35, 79]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Pour la cuisine ? Vous cuisinez avec ce qu'on met dans les voitures ?",
+      "pt": "Para a cozinha? Vocês cozinham com o que se põe nos carros?",
+      "say": "[shocked] Pour la cuisine ? Vous cuisinez avec ce qu'on met dans les voitures ?",
+      "times": [
+        [79.32, 79.4],
+        [79.48, 79.56],
+        [79.64, 80.65],
+        [80.71, 80.76],
+        [80.8, 81.16],
+        [81.28, 81.4],
+        [81.44, 81.48],
+        [81.52, 81.64],
+        [81.68, 81.72],
+        [81.8, 81.88],
+        [81.92, 81.96],
+        [82.04, 82.74]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Ni dans les voitures ni ailleurs !",
+      "pt": "Nem nos carros nem em outro lugar!",
+      "times": [
+        [83.17, 83.25],
+        [83.33, 83.41],
+        [83.49, 83.57],
+        [83.61, 84.13],
+        [84.37, 84.53],
+        [84.61, 85.23]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Mais il n'y a aucune autre solution !",
+      "pt": "Mas não há nenhuma outra solução!",
+      "say": "[confused] Mais il n'y a aucune autre solution !",
+      "times": [
+        [85.72, 85.74],
+        [85.9, 85.98],
+        [86.06, 86.11],
+        [86.14, 86.22],
+        [86.3, 86.54],
+        [86.62, 86.86],
+        [87.14, 87.71]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Attends… Tu parles de l'essence ?",
+      "pt": "Espera... Você está falando da gasolina?",
+      "say": "[slowly] Attends… Tu parles de l'essence ?",
+      "times": [
+        [88.07, 89.19],
+        [89.31, 89.43],
+        [89.51, 89.83],
+        [90.23, 90.31],
+        [90.47, 91.36]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "L'essence, le gaz, c'est pareil !",
+      "pt": "Gasolina, gaz, é a mesma coisa!",
+      "say": "[shrugging] L'essence, le gaz, c'est pareil !",
+      "times": [
+        [91.83, 92.56],
+        [92.6, 92.64],
+        [92.72, 93.36],
+        [93.44, 93.6],
+        [93.72, 94.27]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Camille",
+      "text": "Pas du tout ! Arrête-toi là, il y a une station.",
+      "pt": "De jeito nenhum! Para ali, tem um posto.",
+      "say": "[laughs] Pas du tout ! Arrête-toi là, il y a une station.",
+      "times": [
+        [95.05, 95.13],
+        [95.21, 95.37],
+        [95.45, 96.22],
+        [96.28, 96.65],
+        [96.73, 96.97],
+        [97.01, 97.05],
+        [97.09, 97.13],
+        [97.16, 97.18],
+        [97.21, 97.29],
+        [97.53, 97.89]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Lucas",
+      "text": "Enfin ! Je vais demander du gaz.",
+      "pt": "Finalmente! Vou pedir “gaz”.",
+      "say": "[relieved] Enfin ! Je vais demander du gaz.",
+      "times": [
+        [98.26, 99.17],
+        [99.19, 99.22],
+        [99.26, 99.3],
+        [99.38, 99.62],
+        [99.7, 99.78],
+        [99.82, 100.36]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Camille",
+      "text": "Lucas ! N'en parle à personne !",
+      "pt": "Lucas! Não fale disso com ninguém!",
+      "say": "[shouts] Lucas ! N'en parle à personne !",
+      "times": [
+        [100.87, 101.5],
+        [101.52, 101.71],
+        [101.79, 101.95],
+        [102.03, 102.11],
+        [102.35, 102.99]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Pourquoi la voiture cale-t-elle ?",
+      "options": [
+        "Il n'y a plus d'essence.",
+        "Le moteur est vieux.",
+        "Lucas n'a pas l'habitude des boîtes manuelles."
+      ],
+      "answer": "Lucas n'a pas l'habitude des boîtes manuelles.",
+      "why": "No Canadá, a maioria dos carros é automática.",
+      "lineId": "l4"
+    },
+    {
+      "text": "Combien de questions Lucas a-t-il posées à l'agence ?",
+      "options": [
+        "Aucune",
+        "Une",
+        "Plusieurs"
+      ],
+      "answer": "Aucune",
+      "why": "Aucune.",
+      "lineId": "l16"
+    },
+    {
+      "text": "Pourquoi Camille a-t-elle peur ?",
+      "options": [
+        "Elle pense au gaz de cuisine.",
+        "Lucas roule trop vite.",
+        "Il fait nuit."
+      ],
+      "answer": "Elle pense au gaz de cuisine.",
+      "why": "On va exploser !",
+      "lineId": "l21"
+    }
+  ],
+  "choice": {
+    "prompt": "No posto, há três bombas. Ouça e escolha a certa.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-62-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Regarde le papier de l'agence. Pense à ce qu'il t'a dit !",
+        "pt": "Olha o papel da locadora. Pense no que ele te disse!",
+        "times": [
+          [0.3, 0.7],
+          [0.74, 0.78],
+          [0.86, 1.1],
+          [1.13, 1.15],
+          [1.18, 1.9],
+          [1.98, 2.14],
+          [2.17, 2.19],
+          [2.22, 2.25],
+          [2.27, 2.38],
+          [2.46, 2.62],
+          [2.74, 3.28]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Je n'y ai pas pensé. Il est écrit : « Ni gazole ni électricité ».",
+        "pt": "Não pensei nisso. Está escrito: “Nem diesel nem eletricidade”.",
+        "times": [
+          [3.59, 3.67],
+          [3.71, 3.8],
+          [3.86, 3.91],
+          [3.95, 3.99],
+          [4.03, 4.47],
+          [4.87, 4.95],
+          [5.03, 5.11],
+          [5.19, 5.93],
+          [5.95, 6.07],
+          [6.15, 6.71],
+          [6.87, 6.95],
+          [7.03, 7.87]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Et il y a un dessin : E dix.",
+        "pt": "E tem um desenho: E10.",
+        "times": [
+          [8.4, 8.52],
+          [8.56, 8.64],
+          [8.67, 8.69],
+          [8.72, 8.76],
+          [8.8, 8.84],
+          [8.88, 9.72],
+          [9.76, 9.92],
+          [10.24, 10.82]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Camille",
+        "text": "« Gazole », Lucas, ce n'est pas ton « gaz » !",
+        "pt": "“Gazole”, Lucas, não é o seu “gaz”!",
+        "times": [
+          [11.29, 12.25],
+          [12.33, 12.89],
+          [12.97, 13.05],
+          [13.13, 13.29],
+          [13.37, 13.45],
+          [13.53, 13.69],
+          [13.77, 14.49]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Gazole",
+        "pt": "Diesel",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Non ! Le moteur va mourir ! Et le monsieur de l'agence aussi !",
+            "pt": "Não! O motor vai morrer! E o moço da locadora também!",
+            "say": "[laughs] Non ! Le moteur va mourir ! Et le monsieur de l'agence aussi !",
+            "times": [
+              [15.97, 16.8],
+              [16.82, 16.85],
+              [16.93, 17.25],
+              [17.33, 17.41],
+              [17.49, 18.4],
+              [18.42, 18.45],
+              [18.49, 18.53],
+              [18.61, 18.85],
+              [18.89, 18.93],
+              [18.96, 19.33],
+              [19.45, 20.13]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Borne électrique",
+        "pt": "Carregador elétrico",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Je cherche où brancher le câble. Il n'y a de place ni devant ni derrière.",
+            "pt": "Estou procurando onde ligar o cabo. Não tem lugar nem na frente nem atrás.",
+            "say": "[sighs] Je cherche où brancher le câble. Il n'y a de place ni devant ni derrière.",
+            "times": [
+              [22.01, 22.09],
+              [22.17, 22.41],
+              [22.45, 22.6],
+              [22.7, 22.89],
+              [22.93, 22.97],
+              [23.05, 23.53],
+              [23.85, 23.93],
+              [23.96, 24.01],
+              [24.05, 24.09],
+              [24.13, 24.17],
+              [24.25, 24.57],
+              [24.65, 24.73],
+              [24.85, 25.21],
+              [25.37, 25.45],
+              [25.53, 26.25]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Essence E10",
+        "pt": "Gasolina E10",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Elle démarre ! Et elle n'a pas explosé !",
+            "pt": "Ligou! E não explodiu!",
+            "say": "[excited] Elle démarre ! Et elle n'a pas explosé !",
+            "times": [
+              [27.32, 27.41],
+              [27.49, 28.24],
+              [28.26, 28.29],
+              [28.37, 28.45],
+              [28.53, 28.69],
+              [28.73, 28.77],
+              [28.85, 29.75]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Camille",
+            "text": "Aucun problème ! Première… deuxième… Lucas ! Pas la marche arrière !",
+            "pt": "Problema nenhum! Primeira... segunda... Lucas! A ré, não!",
+            "times": [
+              [30.06, 30.3],
+              [30.38, 31.26],
+              [31.34, 32.3],
+              [32.34, 33.34],
+              [33.46, 34.09],
+              [34.11, 34.14],
+              [34.18, 34.22],
+              [34.3, 34.62],
+              [34.78, 35.26]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

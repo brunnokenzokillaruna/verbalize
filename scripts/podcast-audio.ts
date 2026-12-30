@@ -191,9 +191,12 @@ class Timeline {
       const shift = (this.end - cuts[i]) / RATE;
       const [first, last] = [this.end / RATE, (this.end + samples.length) / RATE];
       const inside = (seconds: number) => Math.min(last, Math.max(first, seconds + shift));
+      let clock = 0;
       line.times = wordTimes(line, raw, i).map(([a, b]) => {
-        const start = round(inside(a));
-        return [start, Math.max(round(inside(b)), round(start + 0.02))];
+        // Words squeezed at the edge of the cut still run forward.
+        const start = Math.max(round(inside(a)), clock);
+        clock = Math.max(round(inside(b)), round(start + 0.02));
+        return [start, clock];
       });
       this.pieces.push({ from: this.end, samples });
       this.end += samples.length;

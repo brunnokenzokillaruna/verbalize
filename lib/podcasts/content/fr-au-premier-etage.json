@@ -1,0 +1,698 @@
+{
+  "id": "fr-au-premier-etage",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-073",
+  "title": "Au premier étage",
+  "titlePt": "No primeiro andar",
+  "goal": "Ajude o Lucas a achar o dentista antes que cortem o cabelo dele.",
+  "image": {
+    "src": "/images/lessons/musica-tema-19.webp",
+    "alt": "Camille segura um mapa e uma senhora mostra o caminho"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-19.mp3",
+  "duration": 86.46,
+  "words": [
+    {
+      "word": "un étage",
+      "pt": "um andar"
+    },
+    {
+      "word": "le rez-de-chaussée",
+      "pt": "o térreo"
+    },
+    {
+      "word": "monter",
+      "pt": "subir"
+    },
+    {
+      "word": "le chien",
+      "pt": "o cachorro"
+    },
+    {
+      "word": "un ruban",
+      "pt": "uma fita"
+    },
+    {
+      "word": "un miroir",
+      "pt": "um espelho"
+    }
+  ],
+  "question": {
+    "text": "Por que Lucas não acha o dentista?",
+    "options": [
+      "O dentista mudou de rua.",
+      "Ele chegou no dia errado.",
+      "O primeiro andar não é o mesmo na França e no Quebec."
+    ],
+    "answer": "O primeiro andar não é o mesmo na França e no Quebec.",
+    "why": "Na França, depois do térreo vem o primeiro andar. No Quebec, o primeiro andar costuma ser o térreo."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille, je cherche le dentiste.",
+      "pt": "Camille, estou procurando o dentista.",
+      "times": [
+        [5.45, 6.09],
+        [6.17, 6.25],
+        [6.33, 6.57],
+        [6.61, 6.65],
+        [6.77, 7.61]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Tu as mal aux dents ?",
+      "pt": "Você está com dor de dente?",
+      "times": [
+        [7.88, 8.02],
+        [8.06, 8.1],
+        [8.18, 8.26],
+        [8.3, 8.34],
+        [8.38, 8.82]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Oui ! Vite, s'il te plaît !",
+      "pt": "Sim! Rápido, por favor!",
+      "times": [
+        [9.15, 9.71],
+        [9.87, 10.19],
+        [10.27, 10.35],
+        [10.43, 10.51],
+        [10.55, 11.01]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "C'est facile ! Prends la première rue à gauche.",
+      "pt": "É fácil! Pegue a primeira rua à esquerda.",
+      "times": [
+        [11.32, 11.48],
+        [11.6, 12.33],
+        [12.39, 12.52],
+        [12.6, 12.68],
+        [12.8, 13.08],
+        [13.16, 13.24],
+        [13.32, 13.4],
+        [13.44, 14.04]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "La première à gauche… d'accord.",
+      "pt": "A primeira à esquerda... certo.",
+      "times": [
+        [14.37, 14.45],
+        [14.61, 15.09],
+        [15.17, 15.25],
+        [15.41, 16.45],
+        [16.49, 17.15]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Va tout droit. C'est en face de la mairie.",
+      "pt": "Siga em frente. Fica na frente da prefeitura.",
+      "times": [
+        [17.5, 17.66],
+        [17.74, 17.82],
+        [17.9, 18.3],
+        [18.46, 18.62],
+        [18.7, 18.78],
+        [18.9, 19.02],
+        [19.06, 19.1],
+        [19.14, 19.18],
+        [19.26, 19.8]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Je passe devant une boulangerie. Mmm…",
+      "pt": "Estou passando na frente de uma padaria. Hum...",
+      "times": [
+        [20.07, 20.23],
+        [20.31, 20.47],
+        [20.55, 20.71],
+        [20.75, 20.79],
+        [20.87, 21.63],
+        [21.83, 22.65]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Ne t'arrête pas ! Pas de gâteau !",
+      "pt": "Não pare! Nada de bolo!",
+      "times": [
+        [22.96, 23.04],
+        [23.12, 23.44],
+        [23.52, 23.97],
+        [24.03, 24.08],
+        [24.12, 24.16],
+        [24.2, 24.8]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "D'accord. Je marche.",
+      "pt": "Está bem. Estou andando.",
+      "say": "[sighs] D'accord. Je marche.",
+      "times": [
+        [25.73, 26.41],
+        [26.73, 26.81],
+        [26.89, 27.59]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Alors ? Tu vois la mairie ?",
+      "pt": "E então? Está vendo a prefeitura?",
+      "times": [
+        [27.94, 28.61],
+        [28.63, 28.66],
+        [28.74, 28.86],
+        [28.9, 28.98],
+        [29.09, 29.51]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Oui ! Je vois la mairie. À côté de la pharmacie ?",
+      "pt": "Sim! Estou vendo a prefeitura. Ao lado da farmácia?",
+      "say": "[excited] Oui ! Je vois la mairie. À côté de la pharmacie ?",
+      "times": [
+        [29.87, 30.47],
+        [30.51, 30.59],
+        [30.67, 30.83],
+        [30.87, 30.91],
+        [30.95, 31.63],
+        [31.71, 31.79],
+        [31.83, 31.99],
+        [32.03, 32.06],
+        [32.08, 32.11],
+        [32.19, 32.75]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Voilà ! Entre. C'est au premier étage.",
+      "pt": "Isso! Entre. É no primeiro andar.",
+      "times": [
+        [33.16, 34.01],
+        [34.15, 34.52],
+        [34.57, 34.68],
+        [34.72, 34.76],
+        [34.84, 35.08],
+        [35.16, 35.86]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Je suis au premier étage.",
+      "pt": "Estou no primeiro andar.",
+      "times": [
+        [36.21, 36.29],
+        [36.45, 36.61],
+        [36.69, 36.77],
+        [36.85, 37.09],
+        [37.21, 37.81]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Et tu vois le dentiste ?",
+      "pt": "E você está vendo o dentista?",
+      "times": [
+        [38.06, 38.3],
+        [38.46, 38.54],
+        [38.58, 38.7],
+        [38.74, 38.78],
+        [38.86, 39.42]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Non. Je vois un monsieur, des ciseaux… et un chien.",
+      "pt": "Não. Estou vendo um senhor, uma tesoura... e um cachorro.",
+      "say": "[hesitates] Non. Je vois un monsieur, des ciseaux… et un chien.",
+      "times": [
+        [40.23, 40.79],
+        [40.83, 40.87],
+        [40.95, 41.11],
+        [41.19, 41.27],
+        [41.35, 42.31],
+        [42.43, 42.55],
+        [42.63, 43.67],
+        [43.71, 43.75],
+        [43.83, 43.91],
+        [44.07, 44.55]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Un chien chez le dentiste ?",
+      "pt": "Um cachorro no dentista?",
+      "say": "[surprised] Un chien chez le dentiste ?",
+      "times": [
+        [45.02, 45.04],
+        [45.12, 45.36],
+        [45.44, 45.52],
+        [45.56, 45.6],
+        [45.68, 46.56]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Oui. Il est tout blanc, et il a un joli ruban rose.",
+      "pt": "Sim. É todo branco e tem uma fita rosa bonita.",
+      "times": [
+        [46.95, 47.45],
+        [47.49, 47.53],
+        [47.65, 47.77],
+        [47.85, 47.93],
+        [47.97, 48.41],
+        [48.45, 48.49],
+        [48.53, 48.57],
+        [48.65, 48.73],
+        [48.81, 48.89],
+        [48.97, 49.21],
+        [49.29, 49.53],
+        [49.73, 50.17]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "C'est le chien du dentiste ?",
+      "pt": "É o cachorro do dentista?",
+      "say": "[confused] C'est le chien du dentiste ?",
+      "times": [
+        [50.64, 50.66],
+        [50.7, 50.74],
+        [50.9, 51.06],
+        [51.14, 51.22],
+        [51.38, 52.26]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Le monsieur dit : « Asseyez-vous ! ».",
+      "pt": "O senhor diz: “Sente-se!”.",
+      "times": [
+        [52.51, 52.59],
+        [52.71, 52.91],
+        [52.99, 53.58],
+        [53.61, 54.49]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "C'est normal. Assieds-toi !",
+      "pt": "É normal. Sente-se!",
+      "times": [
+        [54.86, 54.88],
+        [55.08, 55.44],
+        [55.56, 56.44]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Oui, mais il parle au chien !",
+      "pt": "Sim, mas ele está falando com o cachorro!",
+      "times": [
+        [56.81, 57.17],
+        [57.21, 57.33],
+        [57.45, 57.57],
+        [57.65, 57.81],
+        [57.85, 57.89],
+        [58.05, 58.77]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Lucas, est-ce que tu montes un escalier ?",
+      "pt": "Lucas, você sobe alguma escada?",
+      "times": [
+        [59.14, 59.66],
+        [59.7, 59.82],
+        [59.86, 59.9],
+        [59.98, 60.14],
+        [60.22, 60.42],
+        [60.46, 60.54],
+        [60.7, 61.34]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Non ! Le premier étage, c'est en bas !",
+      "pt": "Não! O primeiro andar é embaixo!",
+      "say": "[confident] Non ! Le premier étage, c'est en bas !",
+      "times": [
+        [61.77, 62.26],
+        [62.28, 62.31],
+        [62.39, 62.63],
+        [62.75, 63.19],
+        [63.24, 63.35],
+        [63.43, 63.51],
+        [63.59, 64.07]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "En France, en bas, c'est le rez-de-chaussée !",
+      "pt": "Na França, embaixo é o térreo!",
+      "say": "[laughs] En France, en bas, c'est le rez-de-chaussée !",
+      "times": [
+        [64.92, 64.96],
+        [65.12, 65.68],
+        [65.72, 65.76],
+        [65.92, 66.24],
+        [66.27, 66.32],
+        [66.4, 66.48],
+        [66.56, 67.52]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Alors, le premier… c'est le deuxième ?",
+      "pt": "Então o primeiro... é o segundo?",
+      "times": [
+        [67.83, 68.41],
+        [68.53, 68.65],
+        [68.81, 69.85],
+        [69.93, 70.09],
+        [70.13, 70.17],
+        [70.25, 70.97]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Oui ! Enfin, non ! Monte l'escalier !",
+      "pt": "Sim! Quer dizer, não! Suba a escada!",
+      "times": [
+        [71.36, 71.75],
+        [71.81, 72.26],
+        [72.42, 73.06],
+        [73.14, 73.26],
+        [73.3, 74.18]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Ah ! Et ici, c'est quoi ?",
+      "pt": "Ah! E aqui, o que é?",
+      "say": "[worried] Ah ! Et ici, c'est quoi ?",
+      "times": [
+        [74.59, 75.18],
+        [75.2, 75.23],
+        [75.31, 75.87],
+        [75.95, 76.11],
+        [76.23, 76.67]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "C'est le coiffeur… pour chiens !",
+      "pt": "É o cabeleireiro... de cachorros!",
+      "say": "[laughs] C'est le coiffeur… pour chiens !",
+      "times": [
+        [77.59, 77.64],
+        [77.72, 77.8],
+        [77.88, 78.76],
+        [78.84, 78.92],
+        [79, 79.6]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "Oh ! Et il me regarde avec les ciseaux !",
+      "pt": "Ah! E ele está me olhando com a tesoura!",
+      "say": "[gasps] Oh ! Et il me regarde avec les ciseaux !",
+      "times": [
+        [80.61, 81.12],
+        [81.14, 81.17],
+        [81.25, 81.33],
+        [81.41, 81.49],
+        [81.65, 81.89],
+        [82.01, 82.13],
+        [82.21, 82.29],
+        [82.33, 83.09]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Camille",
+      "text": "Sors, Lucas ! Sors !",
+      "pt": "Saia, Lucas! Saia!",
+      "say": "[shouts] Sors, Lucas ! Sors !",
+      "times": [
+        [83.44, 83.7],
+        [83.74, 84.34],
+        [84.38, 85.1]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "O que fica na frente do dentista?",
+      "options": [
+        "O museu",
+        "A prefeitura",
+        "A padaria"
+      ],
+      "answer": "A prefeitura",
+      "why": "En face de la mairie.",
+      "lineId": "l8"
+    },
+    {
+      "text": "Onde fica o dentista?",
+      "options": [
+        "No segundo andar",
+        "Um andar acima do térreo",
+        "No térreo"
+      ],
+      "answer": "Um andar acima do térreo",
+      "why": "Au premier étage: na França, é preciso subir uma escada.",
+      "lineId": "l26"
+    },
+    {
+      "text": "Onde Lucas entrou?",
+      "options": [
+        "Numa farmácia",
+        "Numa escola",
+        "Num salão para cachorros"
+      ],
+      "answer": "Num salão para cachorros",
+      "why": "Le coiffeur pour chiens.",
+      "lineId": "l30"
+    }
+  ],
+  "choice": {
+    "prompt": "Depois do dentista, Camille marca outro encontro. Ouça e diga onde é.",
+    "caller": "Camille",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-19-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Prends la deuxième rue à droite.",
+        "pt": "Pegue a segunda rua à direita.",
+        "times": [
+          [0.3, 0.5],
+          [0.54, 0.62],
+          [0.7, 1.02],
+          [1.1, 1.18],
+          [1.26, 1.34],
+          [1.42, 1.94]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Va jusqu'à la boulangerie, mais n'entre pas !",
+        "pt": "Vá até a padaria, mas não entre!",
+        "times": [
+          [2.31, 2.47],
+          [2.55, 2.83],
+          [2.87, 2.95],
+          [2.99, 3.59],
+          [3.63, 3.75],
+          [3.83, 4.15],
+          [4.23, 4.59]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Je suis en face de la boulangerie, à côté de la banque. Il y a des tableaux ici !",
+        "pt": "Estou na frente da padaria, ao lado do banco. Tem quadros aqui!",
+        "times": [
+          [5.08, 5.2],
+          [5.28, 5.44],
+          [5.52, 5.6],
+          [5.72, 5.84],
+          [5.88, 5.92],
+          [5.96, 6],
+          [6.08, 6.72],
+          [6.76, 6.8],
+          [6.84, 7.04],
+          [7.08, 7.12],
+          [7.16, 7.2],
+          [7.28, 7.76],
+          [7.92, 8],
+          [8.04, 8.08],
+          [8.12, 8.16],
+          [8.24, 8.32],
+          [8.44, 8.64],
+          [8.8, 9.2]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "À la banque",
+        "pt": "No banco",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Bonjour, monsieur. Vous avez des tableaux ? Non ? Au revoir !",
+            "pt": "Bom dia, senhor. O senhor tem quadros? Não? Até logo!",
+            "say": "[surprised] Bonjour, monsieur. Vous avez des tableaux ? Non ? Au revoir !",
+            "times": [
+              [10.36, 10.68],
+              [10.76, 11.48],
+              [11.56, 11.64],
+              [11.72, 11.8],
+              [11.84, 11.88],
+              [11.96, 12.72],
+              [12.76, 13.37],
+              [13.43, 13.48],
+              [13.52, 14.2]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Au musée",
+        "pt": "No museu",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Bravo ! Et sans plan !",
+            "pt": "Parabéns! E sem mapa!",
+            "say": "[excited] Bravo ! Et sans plan !",
+            "times": [
+              [15.41, 16.32],
+              [16.4, 16.48],
+              [16.6, 16.72],
+              [16.8, 17.52]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Lucas",
+            "text": "Une dame m'aide un peu. Merci, madame !",
+            "pt": "Uma senhora me ajuda um pouco. Obrigado, senhora!",
+            "times": [
+              [17.89, 18.01],
+              [18.05, 18.25],
+              [18.28, 18.41],
+              [18.49, 18.57],
+              [18.65, 19.29],
+              [19.41, 19.61],
+              [19.69, 20.25]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "À la boulangerie",
+        "pt": "Na padaria",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Je suis à la boulangerie. J'ai trois croissants, et pas de Camille.",
+            "pt": "Estou na padaria. Tenho três croissants, e nada de Camille.",
+            "say": "[sighs] Je suis à la boulangerie. J'ai trois croissants, et pas de Camille.",
+            "times": [
+              [22.05, 22.13],
+              [22.21, 22.37],
+              [22.41, 22.45],
+              [22.49, 22.53],
+              [22.61, 23.25],
+              [23.65, 23.81],
+              [23.89, 24.05],
+              [24.13, 24.93],
+              [25.05, 25.17],
+              [25.21, 25.25],
+              [25.33, 25.41],
+              [25.53, 26.13]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

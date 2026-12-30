@@ -1,0 +1,803 @@
+{
+  "id": "fr-un-an-deja",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-307",
+  "title": "Un an déjà",
+  "titlePt": "Já faz um ano",
+  "goal": "Volte ao aeroporto e descubra a grande notícia do Lucas.",
+  "image": {
+    "src": "/images/lessons/musica-tema-64.webp",
+    "alt": "Camille e Lucas cantam de braços abertos com um coral"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-64.mp3",
+  "duration": 104,
+  "words": [
+    {
+      "word": "une offre",
+      "pt": "uma proposta"
+    },
+    {
+      "word": "refuser",
+      "pt": "recusar"
+    },
+    {
+      "word": "une enveloppe",
+      "pt": "um envelope"
+    },
+    {
+      "word": "un bilan",
+      "pt": "um balanço"
+    }
+  ],
+  "question": {
+    "text": "Quelle nouvelle Lucas annonce-t-il ?",
+    "options": [
+      "Il a perdu son passeport.",
+      "On lui propose un travail à Montréal.",
+      "Il se marie."
+    ],
+    "answer": "On lui propose un travail à Montréal.",
+    "why": "Uma empresa de Montreal quer contratá-lo."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Pourquoi m'as-tu donné rendez-vous à l'aéroport ?",
+      "pt": "Por que você marcou comigo no aeroporto?",
+      "say": "[curious] Pourquoi m'as-tu donné rendez-vous à l'aéroport ?",
+      "times": [
+        [5.53, 5.85],
+        [5.93, 6.17],
+        [6.21, 6.41],
+        [6.49, 6.81],
+        [6.85, 6.89],
+        [6.94, 7.93]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Comme c'est l'anniversaire de mon arrivée, je voulais que tu sois là.",
+      "pt": "Como é o aniversário da minha chegada, eu queria que você estivesse aqui.",
+      "say": "[warmly] Comme c'est l'anniversaire de mon arrivée, je voulais que tu sois là.",
+      "times": [
+        [8.31, 8.38],
+        [8.42, 8.5],
+        [8.54, 9.06],
+        [9.1, 9.14],
+        [9.22, 9.3],
+        [9.54, 10.02],
+        [10.1, 10.18],
+        [10.23, 10.37],
+        [10.39, 10.42],
+        [10.5, 10.58],
+        [10.62, 10.82],
+        [10.9, 11.2]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Un an déjà ! Tu te souviens ? Tu étais aux départs !",
+      "pt": "Já faz um ano! Você se lembra? Você estava no embarque!",
+      "say": "[laughs] Un an déjà ! Tu te souviens ? Tu étais aux départs !",
+      "times": [
+        [11.95, 12.19],
+        [12.31, 12.43],
+        [12.51, 13.26],
+        [13.28, 13.31],
+        [13.39, 13.43],
+        [13.47, 14.07],
+        [14.11, 14.19],
+        [14.31, 14.43],
+        [14.47, 14.51],
+        [14.63, 15.33]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Je ne savais ni lire un panneau ni mettre du sel dans la soupe.",
+      "pt": "Eu não sabia ler uma placa nem pôr sal na sopa.",
+      "times": [
+        [15.68, 15.72],
+        [15.8, 15.88],
+        [15.96, 16.28],
+        [16.32, 16.36],
+        [16.44, 16.6],
+        [16.68, 16.76],
+        [16.84, 17.16],
+        [17.4, 17.48],
+        [17.56, 17.8],
+        [17.88, 17.96],
+        [18.04, 18.2],
+        [18.23, 18.28],
+        [18.36, 18.44],
+        [18.52, 18.96]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Et tu voulais un déjeuner à huit heures !",
+      "pt": "E você queria um “déjeuner” às oito da manhã!",
+      "times": [
+        [19.33, 19.41],
+        [19.49, 19.57],
+        [19.65, 19.89],
+        [19.97, 20.05],
+        [20.13, 20.53],
+        [20.61, 20.69],
+        [20.85, 21.09],
+        [21.17, 21.71]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Chez nous, c'était l'heure du déjeuner !",
+      "pt": "Lá na minha terra, era a hora do déjeuner!",
+      "times": [
+        [22.06, 22.22],
+        [22.3, 22.7],
+        [22.74, 23.02],
+        [23.06, 23.18],
+        [23.26, 23.34],
+        [23.42, 23.96]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Le serveur en parle encore.",
+      "pt": "O garçom fala disso até hoje.",
+      "say": "[laughs] Le serveur en parle encore.",
+      "times": [
+        [24.79, 24.87],
+        [24.95, 25.35],
+        [25.43, 25.51],
+        [25.59, 25.75],
+        [25.87, 26.41]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Pourtant, tu m'as tout expliqué. Trois fois.",
+      "pt": "E no entanto você me explicou tudo. Três vezes.",
+      "times": [
+        [26.72, 27.28],
+        [27.36, 27.44],
+        [27.48, 27.68],
+        [27.76, 27.84],
+        [27.92, 28.6],
+        [28.8, 29.04],
+        [29.2, 29.56]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Le sel, tu ne sais toujours pas.",
+      "pt": "O sal, você ainda não sabe.",
+      "say": "[laughs] Le sel, tu ne sais toujours pas.",
+      "times": [
+        [30.61, 30.65],
+        [30.81, 31.29],
+        [31.37, 31.45],
+        [31.49, 31.53],
+        [31.57, 31.77],
+        [31.82, 32.17],
+        [32.25, 32.57]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "C'est faux ! Hier, ma soupe était parfaite.",
+      "pt": "Mentira! Ontem a minha sopa estava perfeita.",
+      "times": [
+        [32.9, 33.14],
+        [33.22, 33.99],
+        [34.13, 34.42],
+        [34.5, 34.58],
+        [34.66, 34.82],
+        [34.98, 35.14],
+        [35.26, 35.92]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Oui, puisque c'est moi qui l'avais faite !",
+      "pt": "Estava, porque fui eu que fiz!",
+      "times": [
+        [36.19, 36.67],
+        [36.71, 36.99],
+        [37.07, 37.23],
+        [37.27, 37.39],
+        [37.47, 37.55],
+        [37.59, 37.87],
+        [37.91, 38.27]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Camille, il faut que je te dise quelque chose.",
+      "pt": "Camille, preciso te dizer uma coisa.",
+      "say": "[serious] Camille, il faut que je te dise quelque chose.",
+      "times": [
+        [39.02, 39.88],
+        [39.96, 40.12],
+        [40.15, 40.2],
+        [40.28, 40.32],
+        [40.36, 40.4],
+        [40.44, 40.52],
+        [40.56, 40.76],
+        [40.84, 41],
+        [41.08, 41.48]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Tu m'inquiètes.",
+      "pt": "Você está me preocupando.",
+      "say": "[worried] Tu m'inquiètes.",
+      "times": [
+        [42.1, 42.13],
+        [42.17, 43.01]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "J'ai reçu une offre de travail. À Montréal.",
+      "pt": "Recebi uma proposta de trabalho. Em Montreal.",
+      "say": "[hesitates] J'ai reçu une offre de travail. À Montréal.",
+      "times": [
+        [43.66, 43.9],
+        [43.98, 44.22],
+        [44.3, 44.38],
+        [44.46, 44.62],
+        [44.66, 44.7],
+        [44.78, 45.58],
+        [45.9, 45.98],
+        [46.06, 46.54]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Oh. C'est… c'est bien. Je suis contente que tu aies cette chance.",
+      "pt": "Ah. Que... que bom. Fico contente que você tenha essa chance.",
+      "say": "[sad] Oh. C'est… c'est bien. Je suis contente que tu aies cette chance.",
+      "times": [
+        [47.19, 47.59],
+        [48.07, 48.87],
+        [48.91, 49.11],
+        [49.19, 49.43],
+        [49.99, 50.07],
+        [50.11, 50.23],
+        [50.31, 50.63],
+        [50.67, 50.71],
+        [50.79, 50.87],
+        [50.91, 51.03],
+        [51.08, 51.19],
+        [51.27, 51.89]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Le salaire est bon, donc je pourrais acheter un vrai canapé.",
+      "pt": "O salário é bom, então eu poderia comprar um sofá de verdade.",
+      "times": [
+        [52.16, 52.24],
+        [52.32, 52.56],
+        [52.64, 52.72],
+        [52.8, 53.2],
+        [53.28, 53.52],
+        [53.76, 53.84],
+        [53.92, 54.08],
+        [54.16, 54.4],
+        [54.48, 54.56],
+        [54.6, 54.8],
+        [54.88, 55.52]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Un grand ! Bravo !",
+      "pt": "Um grande! Parabéns!",
+      "say": "[forced cheerfulness] Un grand ! Bravo !",
+      "times": [
+        [55.93, 56.01],
+        [56.09, 56.78],
+        [56.84, 57.57]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Pourtant, tu fais une drôle de tête.",
+      "pt": "Mas você está com uma cara estranha.",
+      "times": [
+        [57.82, 58.66],
+        [58.74, 58.82],
+        [58.9, 58.98],
+        [59.06, 59.14],
+        [59.18, 59.38],
+        [59.42, 59.46],
+        [59.54, 60.02]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Parce que je ne veux pas que tu partes ! Voilà !",
+      "pt": "Porque eu não quero que você vá embora! Pronto!",
+      "say": "[crying] Parce que je ne veux pas que tu partes ! Voilà !",
+      "times": [
+        [60.56, 60.67],
+        [60.71, 60.75],
+        [60.83, 60.91],
+        [60.95, 60.99],
+        [61.03, 61.23],
+        [61.27, 61.31],
+        [61.39, 61.47],
+        [61.59, 61.71],
+        [61.79, 62.56],
+        [62.62, 63.21]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "C'est un très bon poste. Ma famille est là-bas, et le hockey est vrai.",
+      "pt": "É uma vaga muito boa. A minha família está lá, e o hóquei é de verdade.",
+      "times": [
+        [63.52, 63.72],
+        [63.8, 63.88],
+        [63.92, 64.04],
+        [64.12, 64.28],
+        [64.36, 65.08],
+        [65.16, 65.24],
+        [65.32, 65.56],
+        [65.6, 65.64],
+        [65.68, 66.36],
+        [66.4, 66.44],
+        [66.48, 66.52],
+        [66.6, 66.92],
+        [67, 67.08],
+        [67.12, 67.48]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Et le nôtre est dans un jardin. Je sais.",
+      "pt": "E o nosso fica num jardim. Eu sei.",
+      "say": "[sniffs] Et le nôtre est dans un jardin. Je sais.",
+      "times": [
+        [68.53, 68.61],
+        [68.65, 68.69],
+        [68.77, 69.01],
+        [69.05, 69.09],
+        [69.13, 69.25],
+        [69.33, 69.41],
+        [69.49, 70.21],
+        [70.29, 70.37],
+        [70.45, 70.89]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Et ma mère fait très bien la soupe.",
+      "pt": "E a minha mãe faz uma sopa ótima.",
+      "times": [
+        [71.18, 71.26],
+        [71.34, 71.42],
+        [71.46, 71.74],
+        [71.82, 72.06],
+        [72.14, 72.3],
+        [72.38, 72.46],
+        [72.54, 72.62],
+        [72.7, 73.16]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Alors que moi, je n'ai qu'un chat et de mauvais conseils.",
+      "pt": "Enquanto eu só tenho um gato e maus conselhos.",
+      "say": "[sniffs] Alors que moi, je n'ai qu'un chat et de mauvais conseils.",
+      "times": [
+        [74.15, 74.31],
+        [74.39, 74.47],
+        [74.55, 75.03],
+        [75.11, 75.19],
+        [75.27, 75.43],
+        [75.48, 75.59],
+        [75.75, 75.99],
+        [76.23, 76.31],
+        [76.39, 76.47],
+        [76.51, 76.79],
+        [76.91, 77.55]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Ils étaient très mauvais, tes conseils. Je les ai tous suivis.",
+      "pt": "Os seus conselhos eram péssimos. Segui todos.",
+      "say": "[softly] Ils étaient très mauvais, tes conseils. Je les ai tous suivis.",
+      "times": [
+        [77.91, 78],
+        [78.08, 78.32],
+        [78.36, 78.48],
+        [78.56, 78.84],
+        [78.88, 78.96],
+        [79.04, 79.8],
+        [80.08, 80.12],
+        [80.16, 80.32],
+        [80.4, 80.48],
+        [80.56, 80.72],
+        [80.76, 81.18]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Pourtant, tu es toujours vivant !",
+      "pt": "E mesmo assim, você continua vivo!",
+      "say": "[laughs] Pourtant, tu es toujours vivant !",
+      "times": [
+        [82.17, 82.73],
+        [82.81, 82.89],
+        [82.97, 83.05],
+        [83.13, 83.45],
+        [83.49, 84.05]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "J'ai répondu ce matin. J'ai la lettre ici.",
+      "pt": "Respondi hoje de manhã. A carta está aqui.",
+      "times": [
+        [84.42, 84.5],
+        [84.58, 84.9],
+        [84.94, 84.98],
+        [85.06, 85.78],
+        [85.86, 85.94],
+        [85.98, 86.02],
+        [86.1, 86.26],
+        [86.42, 86.66]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Et Croissant ? Tu y as pensé ?",
+      "pt": "E o Croissant? Você pensou nele?",
+      "say": "[sniffs] Et Croissant ? Tu y as pensé ?",
+      "times": [
+        [87.71, 87.79],
+        [87.87, 88.72],
+        [88.78, 88.83],
+        [88.87, 88.91],
+        [88.95, 88.99],
+        [89.07, 89.67]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "J'ai pensé à tout le monde.",
+      "pt": "Pensei em todo mundo.",
+      "times": [
+        [90, 90.12],
+        [90.16, 90.44],
+        [90.52, 90.6],
+        [90.68, 90.76],
+        [90.8, 90.84],
+        [90.92, 91.36]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Même à monsieur Martin ? Et à notre podcast ?",
+      "pt": "Até no senhor Martin? E no nosso podcast?",
+      "times": [
+        [91.73, 91.89],
+        [91.93, 91.97],
+        [92.09, 92.29],
+        [92.49, 93.12],
+        [93.14, 93.17],
+        [93.21, 93.25],
+        [93.33, 93.49],
+        [93.57, 94.29]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Surtout au podcast. Qui dirait « Allô, Paris ? », sans moi ?",
+      "pt": "Principalmente no podcast. Quem diria “Allô, Paris ?” sem mim?",
+      "times": [
+        [94.7, 95.1],
+        [95.14, 95.18],
+        [95.26, 96.22],
+        [96.3, 96.38],
+        [96.46, 96.86],
+        [96.9, 97.18],
+        [97.34, 97.76],
+        [97.79, 97.82],
+        [97.9, 98.38]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Et tu as une valise… Tu pars aujourd'hui ?",
+      "pt": "E você está com uma mala... Vai embora hoje?",
+      "say": "[sad] Et tu as une valise… Tu pars aujourd'hui ?",
+      "times": [
+        [98.71, 98.79],
+        [98.87, 98.95],
+        [99.03, 99.11],
+        [99.15, 99.19],
+        [99.27, 100.31],
+        [100.39, 100.47],
+        [100.55, 100.71],
+        [100.79, 101.52]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "Ouvre l'enveloppe.",
+      "pt": "Abra o envelope.",
+      "say": "[softly] Ouvre l'enveloppe.",
+      "times": [
+        [101.84, 102.08],
+        [102.12, 102.8]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Où se passe cet épisode ?",
+      "options": [
+        "Au bureau",
+        "À l'aéroport",
+        "À la gare"
+      ],
+      "answer": "À l'aéroport",
+      "why": "Rendez-vous à l'aéroport.",
+      "lineId": "l4"
+    },
+    {
+      "text": "Quels sont les avantages de Montréal, selon Lucas ?",
+      "options": [
+        "Le climat et la cuisine",
+        "Le salaire et la mer",
+        "La famille et le hockey"
+      ],
+      "answer": "La famille et le hockey",
+      "why": "Ma famille est là-bas, et le hockey est vrai.",
+      "lineId": "l22"
+    },
+    {
+      "text": "Que ressent vraiment Camille ?",
+      "options": [
+        "De la colère",
+        "De l'ennui",
+        "De la tristesse"
+      ],
+      "answer": "De la tristesse",
+      "why": "Je ne veux pas que tu partes !",
+      "lineId": "l21"
+    }
+  ],
+  "choice": {
+    "prompt": "Camille abre o envelope. Aposte: o que Lucas respondeu?",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-64-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "« Madame, monsieur, je vous remercie de votre offre… »",
+        "pt": "“Prezados senhores, agradeço a sua proposta...”",
+        "times": [
+          [0.3, 0.94],
+          [1.06, 1.66],
+          [1.74, 1.82],
+          [1.9, 1.98],
+          [2.06, 2.46],
+          [2.5, 2.54],
+          [2.58, 2.86],
+          [2.98, 3.8]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "« Cependant, puisque mon chat a besoin de moi… » Ton chat ?",
+        "pt": "“No entanto, já que o meu gato precisa de mim...” O seu gato?",
+        "times": [
+          [4.19, 4.95],
+          [4.99, 5.27],
+          [5.35, 5.43],
+          [5.59, 5.75],
+          [5.79, 5.83],
+          [5.91, 6.15],
+          [6.19, 6.23],
+          [6.31, 7.08],
+          [7.14, 7.19],
+          [7.35, 7.89]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Continue !",
+        "pt": "Continue!",
+        "times": [
+          [8.24, 9.12]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Camille",
+        "text": "« … et que j'ai ici les meilleurs mauvais conseils du monde… »",
+        "pt": "“... e que aqui tenho os melhores maus conselhos do mundo...”",
+        "times": [
+          [9.37, 9.47],
+          [9.5, 9.53],
+          [9.57, 9.61],
+          [9.65, 9.77],
+          [9.93, 10.09],
+          [10.17, 10.41],
+          [10.49, 10.89],
+          [11.05, 11.37],
+          [11.45, 11.77],
+          [11.81, 11.85],
+          [11.93, 12.49]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Il demande un mois pour réfléchir.",
+        "pt": "Ele pede um mês para pensar.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Moi, réfléchir un mois ? Tu me connais mal ! Écoute encore !",
+            "pt": "Eu, pensar um mês? Você me conhece mal! Ouça de novo!",
+            "say": "[laughs] Moi, réfléchir un mois ? Tu me connais mal ! Écoute encore !",
+            "times": [
+              [14.37, 14.85],
+              [15.01, 15.73],
+              [15.81, 15.89],
+              [15.97, 16.65],
+              [16.69, 16.77],
+              [16.85, 16.93],
+              [17.01, 17.17],
+              [17.33, 17.94],
+              [18, 18.21],
+              [18.29, 18.85]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Il a refusé : il reste à Paris.",
+        "pt": "Ele recusou: vai ficar em Paris.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Tu restes ! Mais alors, la valise ?",
+            "pt": "Você vai ficar! Mas e a mala, então?",
+            "say": "[excited] Tu restes ! Mais alors, la valise ?",
+            "times": [
+              [19.99, 20.01],
+              [20.17, 20.86],
+              [20.92, 20.97],
+              [21.05, 21.45],
+              [21.53, 21.61],
+              [21.69, 22.39]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Lucas",
+            "text": "Elle est à ma grand-mère. Elle arrive dans dix minutes, et elle veut revoir monsieur Martin !",
+            "pt": "É da minha avó. Ela chega em dez minutos, e quer rever o senhor Martin!",
+            "times": [
+              [22.7, 22.78],
+              [22.82, 22.9],
+              [22.98, 23.03],
+              [23.09, 23.14],
+              [23.22, 24.02],
+              [24.05, 24.1],
+              [24.18, 24.34],
+              [24.38, 24.58],
+              [24.61, 24.66],
+              [24.74, 25.3],
+              [25.34, 25.38],
+              [25.46, 25.54],
+              [25.58, 25.7],
+              [25.78, 26.1],
+              [26.18, 26.42],
+              [26.62, 27.06]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Il a accepté : il part ce soir.",
+        "pt": "Ele aceitou: vai embora hoje à noite.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "« Cependant », c'est une bonne nouvelle, ici ! Écoute encore !",
+            "pt": "Aqui, “cependant” é uma boa notícia! Ouça de novo!",
+            "say": "[laughs] « Cependant », c'est une bonne nouvelle, ici ! Écoute encore !",
+            "times": [
+              [28.94, 29.94],
+              [29.98, 30.06],
+              [30.14, 30.3],
+              [30.34, 30.46],
+              [30.5, 30.82],
+              [30.86, 31.55],
+              [31.61, 31.82],
+              [31.9, 32.62]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

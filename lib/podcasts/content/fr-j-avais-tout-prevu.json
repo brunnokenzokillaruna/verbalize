@@ -1,0 +1,809 @@
+{
+  "id": "fr-j-avais-tout-prevu",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-283",
+  "title": "J'avais tout prévu",
+  "titlePt": "Eu tinha previsto tudo",
+  "goal": "Descubra por que o hotel do Lucas desapareceu.",
+  "image": {
+    "src": "/images/lessons/musica-tema-58.webp",
+    "alt": "Camille ri de braços abertos no aeroporto enquanto o avião decola"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-58.mp3",
+  "duration": 101.35,
+  "words": [
+    {
+      "word": "prévoir",
+      "pt": "prever, planejar"
+    },
+    {
+      "word": "une correspondance",
+      "pt": "uma conexão"
+    },
+    {
+      "word": "un client",
+      "pt": "um cliente"
+    },
+    {
+      "word": "il fait un froid de canard",
+      "pt": "faz um frio danado"
+    }
+  ],
+  "question": {
+    "text": "Que cherche Lucas ?",
+    "options": [
+      "Le numéro de Julien",
+      "Son hôtel, dans la bonne ville",
+      "Sa valise"
+    ],
+    "answer": "Son hôtel, dans la bonne ville",
+    "why": "O endereço da reserva não existe na cidade em que ele está."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille, je ne comprends pas. J'avais tout prévu !",
+      "pt": "Camille, não estou entendendo. Eu tinha planejado tudo!",
+      "say": "[panicked] Camille, je ne comprends pas. J'avais tout prévu !",
+      "times": [
+        [5.53, 6.17],
+        [6.21, 6.25],
+        [6.33, 6.37],
+        [6.41, 6.73],
+        [6.81, 7.29],
+        [7.34, 7.61],
+        [7.69, 7.77],
+        [7.89, 8.53]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Calme-toi. Vous êtes bien arrivés à Valence ?",
+      "pt": "Calma. Vocês chegaram bem a Valence?",
+      "say": "[calmly] Calme-toi. Vous êtes bien arrivés à Valence ?",
+      "times": [
+        [8.96, 9.86],
+        [9.94, 10.02],
+        [10.1, 10.18],
+        [10.23, 10.34],
+        [10.46, 10.66],
+        [10.7, 10.74],
+        [10.82, 11.44]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Oui ! J'avais réservé le train, l'hôtel et le restaurant.",
+      "pt": "Sim! Eu tinha reservado o trem, o hotel e o restaurante.",
+      "say": "[proud] Oui ! J'avais réservé le train, l'hôtel et le restaurant.",
+      "times": [
+        [11.79, 12.46],
+        [12.48, 12.67],
+        [12.75, 13.07],
+        [13.15, 13.23],
+        [13.39, 13.79],
+        [13.83, 14.35],
+        [14.43, 14.51],
+        [14.55, 14.59],
+        [14.67, 15.35]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Alors, où est le problème ?",
+      "pt": "Então qual é o problema?",
+      "times": [
+        [15.64, 16.2],
+        [16.24, 16.31],
+        [16.33, 16.36],
+        [16.4, 16.44],
+        [16.52, 17]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Quand nous sommes arrivés, il faisait nuit et l'hôtel avait disparu !",
+      "pt": "Quando chegamos, era noite e o hotel tinha desaparecido!",
+      "say": "[dramatic] Quand nous sommes arrivés, il faisait nuit et l'hôtel avait disparu !",
+      "times": [
+        [17.55, 17.65],
+        [17.7, 17.81],
+        [17.85, 17.97],
+        [18.05, 18.69],
+        [18.77, 18.85],
+        [18.9, 19.17],
+        [19.21, 19.41],
+        [19.57, 19.65],
+        [19.73, 20.13],
+        [20.17, 20.37],
+        [20.49, 21.23]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Un hôtel ne disparaît pas.",
+      "pt": "Um hotel não desaparece.",
+      "say": "[laughs] Un hôtel ne disparaît pas.",
+      "times": [
+        [22.22, 22.38],
+        [22.54, 22.7],
+        [22.78, 22.86],
+        [22.98, 23.42],
+        [23.5, 23.86]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Celui-ci, si ! Et le restaurant aussi. À sa place, il y a une pharmacie.",
+      "pt": "Este, sim! E o restaurante também. No lugar dele tem uma farmácia.",
+      "times": [
+        [24.23, 24.95],
+        [25.07, 25.62],
+        [25.64, 25.67],
+        [25.71, 25.75],
+        [25.83, 26.23],
+        [26.35, 27.03],
+        [27.07, 27.11],
+        [27.19, 27.27],
+        [27.35, 27.83],
+        [27.87, 27.91],
+        [27.99, 28.02],
+        [28.04, 28.07],
+        [28.15, 28.23],
+        [28.27, 29.07]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Elle est ouverte, au moins ?",
+      "pt": "Pelo menos está aberta?",
+      "times": [
+        [29.36, 29.44],
+        [29.52, 29.6],
+        [29.72, 30.03],
+        [30.05, 30.08],
+        [30.12, 30.38]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Oui. J'y ai acheté du sirop. J'avais déjà mal à la gorge.",
+      "pt": "Está. Comprei xarope lá. Eu já estava com dor de garganta.",
+      "times": [
+        [30.85, 31.45],
+        [31.53, 31.61],
+        [31.69, 31.74],
+        [31.8, 32.01],
+        [32.09, 32.17],
+        [32.25, 32.89],
+        [32.97, 33.21],
+        [33.29, 33.45],
+        [33.53, 33.61],
+        [33.65, 33.69],
+        [33.73, 33.77],
+        [33.85, 34.31]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Tu avais vérifié l'adresse avant de partir ?",
+      "pt": "Você tinha verificado o endereço antes de sair?",
+      "times": [
+        [34.74, 34.82],
+        [34.86, 35.06],
+        [35.11, 35.46],
+        [35.49, 35.86],
+        [35.9, 36.1],
+        [36.14, 36.18],
+        [36.3, 36.76]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Julien l'avait vérifiée. Enfin, il avait dit qu'il l'avait fait.",
+      "pt": "O Julien tinha verificado. Quer dizer, ele tinha dito que sim.",
+      "times": [
+        [37.23, 37.55],
+        [37.63, 37.79],
+        [37.87, 38.67],
+        [38.75, 39.31],
+        [39.39, 39.47],
+        [39.51, 39.79],
+        [39.87, 39.95],
+        [39.99, 40.11],
+        [40.15, 40.43],
+        [40.51, 40.67]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Julien…",
+      "pt": "Julien...",
+      "say": "[groans] Julien…",
+      "times": [
+        [42, 42.94]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Personne ne connaît la rue. J'ai demandé à six personnes.",
+      "pt": "Ninguém conhece a rua. Perguntei a seis pessoas.",
+      "times": [
+        [43.25, 43.65],
+        [43.73, 43.81],
+        [43.89, 44.05],
+        [44.09, 44.13],
+        [44.21, 44.69],
+        [44.77, 44.85],
+        [44.93, 45.25],
+        [45.37, 45.49],
+        [45.61, 45.73],
+        [45.81, 46.49]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Et le plan de la ville ?",
+      "pt": "E o mapa da cidade?",
+      "times": [
+        [46.78, 46.86],
+        [46.94, 47.02],
+        [47.1, 47.18],
+        [47.26, 47.29],
+        [47.31, 47.34],
+        [47.42, 47.8]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Je l'avais donné à Julien. Il l'avait mis dans son sac, et il a oublié le sac dans le train.",
+      "pt": "Eu tinha dado para o Julien. Ele tinha posto na mochila, e esqueceu a mochila no trem.",
+      "times": [
+        [48.23, 48.31],
+        [48.35, 48.55],
+        [48.63, 48.79],
+        [48.87, 48.91],
+        [48.95, 49.67],
+        [49.71, 49.75],
+        [49.79, 49.99],
+        [50.07, 50.15],
+        [50.2, 50.31],
+        [50.39, 50.47],
+        [50.55, 51.11],
+        [51.15, 51.19],
+        [51.23, 51.27],
+        [51.35, 51.51],
+        [51.59, 51.91],
+        [51.99, 52.07],
+        [52.15, 52.31],
+        [52.35, 52.47],
+        [52.51, 52.55],
+        [52.67, 52.95]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Montre-leur la réservation au lieu de crier !",
+      "pt": "Mostre a reserva a elas em vez de gritar!",
+      "say": "[sighs] Montre-leur la réservation au lieu de crier !",
+      "times": [
+        [54.2, 54.64],
+        [54.68, 54.72],
+        [54.8, 55.44],
+        [55.48, 55.52],
+        [55.6, 55.71],
+        [55.73, 55.76],
+        [55.84, 56.56]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Je l'ai fait. Un monsieur a ri. Il a appelé sa femme, et elle a ri aussi.",
+      "pt": "Já fiz isso. Um senhor riu. Chamou a mulher dele, e ela também riu.",
+      "say": "[offended] Je l'ai fait. Un monsieur a ri. Il a appelé sa femme, et elle a ri aussi.",
+      "times": [
+        [57.02, 57.05],
+        [57.09, 57.37],
+        [57.49, 58.01],
+        [58.09, 58.17],
+        [58.29, 58.49],
+        [58.57, 58.65],
+        [58.73, 59.21],
+        [59.29, 59.37],
+        [59.4, 59.42],
+        [59.45, 59.69],
+        [59.77, 59.85],
+        [59.93, 60.33],
+        [60.37, 60.41],
+        [60.49, 60.57],
+        [60.61, 60.65],
+        [60.73, 60.81],
+        [60.89, 61.31]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Et votre client ?",
+      "pt": "E o cliente de vocês?",
+      "times": [
+        [61.78, 61.86],
+        [61.94, 62.1],
+        [62.18, 62.62]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Il nous attend sur la plage, même s'il fait un froid de canard ici !",
+      "pt": "Está nos esperando na praia, mesmo fazendo um frio danado aqui!",
+      "times": [
+        [63.07, 63.15],
+        [63.2, 63.31],
+        [63.43, 63.55],
+        [63.63, 63.71],
+        [63.75, 63.79],
+        [63.87, 64.43],
+        [64.51, 64.59],
+        [64.67, 64.83],
+        [64.91, 64.99],
+        [65.03, 65.07],
+        [65.15, 65.31],
+        [65.39, 65.47],
+        [65.59, 65.87],
+        [66.03, 66.31]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Et vous, vous portez quoi ?",
+      "pt": "E vocês, estão vestindo o quê?",
+      "say": "[curious] Et vous, vous portez quoi ?",
+      "times": [
+        [66.84, 66.92],
+        [67, 67.32],
+        [67.4, 67.48],
+        [67.56, 67.8],
+        [67.88, 68.28]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Des shorts. Julien avait même mis ses lunettes de plongée.",
+      "pt": "Shorts. O Julien tinha até colocado os óculos de mergulho.",
+      "times": [
+        [68.69, 68.77],
+        [68.93, 69.57],
+        [69.65, 69.89],
+        [69.93, 70.21],
+        [70.33, 70.45],
+        [70.53, 70.61],
+        [70.69, 70.77],
+        [70.82, 71.01],
+        [71.09, 71.17],
+        [71.21, 71.69]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Et toi ?",
+      "pt": "E você?",
+      "say": "[laughs] Et toi ?",
+      "times": [
+        [72.66, 72.7],
+        [72.78, 73.22]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Moi, j'avais pris une serviette, au lieu de prendre un manteau.",
+      "pt": "Eu tinha trazido uma toalha, em vez de um casaco.",
+      "times": [
+        [73.63, 74.07],
+        [74.15, 74.39],
+        [74.43, 74.55],
+        [74.63, 74.71],
+        [74.83, 75.35],
+        [75.39, 75.43],
+        [75.47, 75.59],
+        [75.63, 75.67],
+        [75.75, 75.91],
+        [75.95, 75.99],
+        [76.07, 76.45]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Sur la plage ? À Valence ?",
+      "pt": "Na praia? Em Valence?",
+      "say": "[surprised] Sur la plage ? À Valence ?",
+      "times": [
+        [77.03, 77.05],
+        [77.12, 77.2],
+        [77.28, 78.03],
+        [78.05, 78.08],
+        [78.16, 78.84]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Oui. Il nous avait écrit : « Venez, il fait vingt-cinq degrés ! ».",
+      "pt": "Sim. Ele tinha nos escrito: “Venham, está fazendo vinte e cinco graus!”.",
+      "times": [
+        [79.29, 79.85],
+        [79.93, 79.97],
+        [80.01, 80.09],
+        [80.17, 80.33],
+        [80.41, 81.07],
+        [81.08, 81.61],
+        [81.69, 81.77],
+        [81.89, 82.01],
+        [82.09, 82.41],
+        [82.49, 83.11]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Et il fait combien, là où vous êtes ?",
+      "pt": "E quantos graus faz aí onde vocês estão?",
+      "times": [
+        [83.44, 83.46],
+        [83.54, 83.62],
+        [83.7, 83.78],
+        [83.9, 84.18],
+        [84.22, 84.26],
+        [84.3, 84.42],
+        [84.5, 84.58],
+        [84.7, 84.94]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Deux degrés. Même les canards sont rentrés chez eux.",
+      "pt": "Dois graus. Até os patos voltaram para casa.",
+      "times": [
+        [85.47, 85.63],
+        [85.71, 86.51],
+        [86.59, 86.75],
+        [86.83, 86.91],
+        [86.99, 87.39],
+        [87.43, 87.55],
+        [87.63, 87.87],
+        [87.99, 88.11],
+        [88.16, 88.35]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "Lucas… à Valence, il n'y a pas la mer.",
+      "pt": "Lucas... em Valence não tem mar.",
+      "say": "[slowly] Lucas… à Valence, il n'y a pas la mer.",
+      "times": [
+        [88.92, 89.96],
+        [90.04, 90.12],
+        [90.24, 91],
+        [91.08, 91.16],
+        [91.24, 91.32],
+        [91.44, 91.56],
+        [91.6, 91.64],
+        [91.72, 91.8],
+        [91.88, 92.42]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "C'est ce que le monsieur a dit avant de rire.",
+      "pt": "Foi o que o senhor disse antes de rir.",
+      "say": "[embarrassed] C'est ce que le monsieur a dit avant de rire.",
+      "times": [
+        [92.97, 93.09],
+        [93.17, 93.22],
+        [93.28, 93.33],
+        [93.37, 93.41],
+        [93.53, 93.73],
+        [93.81, 93.89],
+        [93.97, 94.05],
+        [94.13, 94.37],
+        [94.4, 94.42],
+        [94.45, 94.91]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Camille",
+      "text": "Et sa femme ?",
+      "pt": "E a mulher dele?",
+      "say": "[laughs] Et sa femme ?",
+      "times": [
+        [96.02, 96.06],
+        [96.14, 96.3],
+        [96.34, 96.84]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Lucas",
+      "text": "Elle nous a offert une soupe. On avait l'air si tristes !",
+      "pt": "Ela nos ofereceu uma sopa. A gente parecia tão triste!",
+      "times": [
+        [97.15, 97.23],
+        [97.27, 97.35],
+        [97.43, 97.47],
+        [97.51, 97.75],
+        [97.83, 97.91],
+        [97.99, 98.63],
+        [98.67, 98.71],
+        [98.75, 98.87],
+        [98.95, 99.19],
+        [99.27, 99.43],
+        [99.51, 100.15]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Qu'avait réservé Lucas ?",
+      "options": [
+        "Seulement l'hôtel",
+        "L'avion et l'hôtel",
+        "Le train, l'hôtel et le restaurant"
+      ],
+      "answer": "Le train, l'hôtel et le restaurant",
+      "why": "J'avais réservé le train, l'hôtel et le restaurant.",
+      "lineId": "l5"
+    },
+    {
+      "text": "Que fait le monsieur dans la rue ?",
+      "options": [
+        "Il appelle la police.",
+        "Il rit de la réservation.",
+        "Il aide Lucas à marcher."
+      ],
+      "answer": "Il rit de la réservation.",
+      "why": "Un monsieur a ri… e a mulher também.",
+      "lineId": "l19"
+    },
+    {
+      "text": "Qu'est-ce qui est étrange dans le message du client ?",
+      "options": [
+        "Il est en anglais.",
+        "Il est trop court.",
+        "Il parle de plage et de chaleur."
+      ],
+      "answer": "Il parle de plage et de chaleur.",
+      "why": "Vinte e cinco graus e praia não combinam com o frio de onde Lucas está.",
+      "lineId": "l27"
+    }
+  ],
+  "choice": {
+    "prompt": "Aposte: qual foi o erro desta vez?",
+    "caller": "Camille",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-58-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Lis-moi l'adresse de l'hôtel.",
+        "pt": "Leia para mim o endereço do hotel.",
+        "times": [
+          [0.3, 0.62],
+          [0.65, 1.02],
+          [1.06, 1.1],
+          [1.13, 1.74]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "« Calle de la Paz ». C'est joli, « calle ». C'est du vieux français ?",
+        "pt": "“Calle de la Paz”. É bonito, “calle”. É francês antigo?",
+        "times": [
+          [2.15, 2.47],
+          [2.51, 2.55],
+          [2.63, 2.71],
+          [2.75, 3.19],
+          [3.67, 3.83],
+          [3.87, 4.55],
+          [4.57, 5.35],
+          [5.51, 5.59],
+          [5.63, 5.67],
+          [5.75, 5.91],
+          [5.95, 6.55]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Et le restaurant, qu'est-ce qu'il sert ?",
+        "pt": "E o restaurante, o que serve?",
+        "times": [
+          [6.84, 6.96],
+          [7.04, 7.12],
+          [7.36, 7.84],
+          [7.87, 8],
+          [8.04, 8.24],
+          [8.4, 8.64]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Lucas",
+        "text": "De la paella.",
+        "pt": "Paella.",
+        "times": [
+          [9.07, 9.09],
+          [9.09, 9.13],
+          [9.21, 10.01]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Le client s'est trompé de jour.",
+        "pt": "O cliente errou o dia.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Lui, il est à l'heure, et il est bronzé ! Écoute encore !",
+            "pt": "Ele está na hora, e bronzeado! Ouça de novo!",
+            "say": "[laughs] Lui, il est à l'heure, et il est bronzé ! Écoute encore !",
+            "times": [
+              [12.13, 12.53],
+              [12.57, 12.61],
+              [12.69, 12.85],
+              [12.89, 12.93],
+              [12.97, 13.49],
+              [13.53, 13.57],
+              [13.65, 13.73],
+              [13.81, 13.89],
+              [13.97, 14.98],
+              [15.04, 15.25],
+              [15.33, 16.05]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "L'hôtel est à Valence, en Espagne.",
+        "pt": "O hotel fica em Valência, na Espanha.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Il y a deux Valence ? Comme il y a deux Paris ?",
+            "pt": "Existem duas Valence? Como existem duas Paris?",
+            "say": "[surprised] Il y a deux Valence ? Comme il y a deux Paris ?",
+            "times": [
+              [17.13, 17.21],
+              [17.25, 17.29],
+              [17.33, 17.37],
+              [17.45, 17.61],
+              [17.69, 18.52],
+              [18.54, 18.65],
+              [18.69, 18.73],
+              [18.77, 18.81],
+              [18.85, 18.89],
+              [18.93, 19.05],
+              [19.21, 19.75]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Camille",
+            "text": "Lucas, la prochaine fois, avant de cliquer, tu m'appelles !",
+            "pt": "Lucas, da próxima vez, antes de clicar, você me liga!",
+            "times": [
+              [20.14, 20.66],
+              [20.74, 20.82],
+              [20.9, 21.22],
+              [21.34, 21.62],
+              [21.7, 21.86],
+              [21.9, 21.94],
+              [21.98, 22.5],
+              [22.54, 22.58],
+              [22.66, 23.48]
+            ]
+          },
+          {
+            "id": "f2-3",
+            "speaker": "Lucas",
+            "text": "Trop tard. Julien avait déjà acheté sa crème solaire.",
+            "pt": "Tarde demais. O Julien já tinha comprado o protetor solar.",
+            "times": [
+              [23.75, 23.95],
+              [24.03, 24.75],
+              [24.83, 25.07],
+              [25.15, 25.39],
+              [25.47, 25.71],
+              [25.75, 26.03],
+              [26.07, 26.11],
+              [26.15, 26.35],
+              [26.39, 26.99]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "L'hôtel a fermé.",
+        "pt": "O hotel fechou.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Et la plage aussi a fermé ? Écoute encore !",
+            "pt": "E a praia também fechou? Ouça de novo!",
+            "say": "[laughs] Et la plage aussi a fermé ? Écoute encore !",
+            "times": [
+              [28.79, 28.87],
+              [28.95, 29.03],
+              [29.11, 29.27],
+              [29.35, 29.59],
+              [29.63, 29.67],
+              [29.75, 30.52],
+              [30.58, 30.79],
+              [30.91, 31.59]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

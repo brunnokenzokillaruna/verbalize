@@ -1,0 +1,700 @@
+{
+  "id": "fr-le-sac-qui-a-miaule",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v6-049",
+  "title": "Le sac qui a miaulé",
+  "titlePt": "A mochila que miou",
+  "goal": "Descubra o que a mochila perdida do Lucas andou fazendo.",
+  "image": {
+    "src": "/images/lessons/musica-tema-31.webp",
+    "alt": "Lucas encontra a bolsa na prateleira dos achados e perdidos"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-31.mp3",
+  "duration": 88.53,
+  "words": [
+    {
+      "word": "miauler",
+      "pt": "miar"
+    },
+    {
+      "word": "un jouet",
+      "pt": "um brinquedo"
+    },
+    {
+      "word": "en tissu",
+      "pt": "de tecido"
+    },
+    {
+      "word": "une étagère",
+      "pt": "uma prateleira"
+    }
+  ],
+  "question": {
+    "text": "O que havia de especial na mochila perdida?",
+    "options": [
+      "Ela era nova.",
+      "O gato estava dentro dela.",
+      "Ela estava cheia de dinheiro."
+    ],
+    "answer": "O gato estava dentro dela.",
+    "why": "Croissant tinha entrado na mochila antes de Lucas sair."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Agente",
+      "text": "Bonjour, monsieur. Qu'est-ce que vous avez perdu ?",
+      "pt": "Bom dia, senhor. O que o senhor perdeu?",
+      "times": [
+        [5.45, 5.85],
+        [5.93, 6.25],
+        [6.33, 6.97],
+        [7.01, 7.05],
+        [7.13, 7.21],
+        [7.33, 7.45],
+        [7.53, 8.11]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Bonjour, madame. J'ai perdu mon sac dans le métro.",
+      "pt": "Bom dia, senhora. Perdi a minha mochila no metrô.",
+      "times": [
+        [8.42, 8.79],
+        [8.85, 9.34],
+        [9.54, 9.7],
+        [9.74, 9.94],
+        [10.06, 10.18],
+        [10.22, 10.42],
+        [10.45, 10.5],
+        [10.54, 10.58],
+        [10.62, 11.08]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Agente",
+      "text": "Quand avez-vous perdu ce sac ?",
+      "pt": "Quando o senhor perdeu essa mochila?",
+      "times": [
+        [11.63, 11.79],
+        [11.87, 12.27],
+        [12.31, 12.51],
+        [12.59, 12.67],
+        [12.75, 13.28]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Ce matin. J'ai lu un message, j'ai ri, et j'ai oublié mon sac.",
+      "pt": "Hoje de manhã. Li uma mensagem, ri e esqueci a mochila.",
+      "say": "[laughs] Ce matin. J'ai lu un message, j'ai ri, et j'ai oublié mon sac.",
+      "times": [
+        [14.04, 14.12],
+        [14.2, 14.6],
+        [15.08, 15.24],
+        [15.28, 15.32],
+        [15.36, 15.4],
+        [15.48, 16.28],
+        [16.36, 16.52],
+        [16.6, 17.08],
+        [17.16, 17.24],
+        [17.32, 17.4],
+        [17.48, 17.72],
+        [17.8, 17.88],
+        [17.96, 18.46]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Agente",
+      "text": "Il est comment ? En cuir ?",
+      "pt": "Como ela é? De couro?",
+      "times": [
+        [18.85, 19.01],
+        [19.05, 19.09],
+        [19.25, 19.78],
+        [19.84, 19.89],
+        [19.97, 20.55]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Non, en tissu. Il est bleu et rond.",
+      "pt": "Não, de tecido. É azul e redonda.",
+      "times": [
+        [20.94, 21.34],
+        [21.42, 21.5],
+        [21.58, 22.18],
+        [22.38, 22.46],
+        [22.54, 22.62],
+        [22.74, 22.94],
+        [23.1, 23.26],
+        [23.3, 23.82]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Agente",
+      "text": "Un sac rond… Il est grand ?",
+      "pt": "Uma bolsa redonda... É grande?",
+      "times": [
+        [24.07, 24.31],
+        [24.39, 24.71],
+        [24.79, 25.67],
+        [25.75, 25.83],
+        [25.87, 25.91],
+        [25.99, 26.55]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Moyen. Il est comme un ballon.",
+      "pt": "Média. Parece uma bola.",
+      "times": [
+        [26.96, 27.64],
+        [27.84, 27.92],
+        [28, 28.08],
+        [28.12, 28.24],
+        [28.28, 28.32],
+        [28.4, 28.94]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Agente",
+      "text": "Qu'est-ce que vous avez mis dedans ?",
+      "pt": "O que o senhor pôs dentro?",
+      "times": [
+        [29.37, 29.61],
+        [29.65, 29.69],
+        [29.77, 29.85],
+        [29.97, 30.09],
+        [30.17, 30.25],
+        [30.33, 30.83]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Un livre, mes clés… et du fromage.",
+      "pt": "Um livro, as minhas chaves... e queijo.",
+      "times": [
+        [31.22, 31.38],
+        [31.54, 32.1],
+        [32.18, 32.34],
+        [32.42, 33.3],
+        [33.38, 33.46],
+        [33.62, 33.7],
+        [33.78, 34.38]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Agente",
+      "text": "Du fromage. Je comprends mieux.",
+      "pt": "Queijo. Agora entendo melhor.",
+      "say": "[sarcastic] Du fromage. Je comprends mieux.",
+      "times": [
+        [34.99, 35.15],
+        [35.23, 36.19],
+        [36.43, 36.51],
+        [36.59, 36.95],
+        [36.99, 37.55]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Pourquoi ? Vous avez vu mon sac ?",
+      "pt": "Por quê? A senhora viu a minha mochila?",
+      "say": "[excited] Pourquoi ? Vous avez vu mon sac ?",
+      "times": [
+        [37.88, 38.65],
+        [38.71, 38.76],
+        [38.84, 38.92],
+        [39, 39.08],
+        [39.16, 39.24],
+        [39.28, 39.9]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Agente",
+      "text": "Monsieur, nous avons eu un problème avec un sac, ce matin.",
+      "pt": "Senhor, tivemos um problema com uma mochila hoje de manhã.",
+      "times": [
+        [40.21, 41.01],
+        [41.09, 41.17],
+        [41.25, 41.41],
+        [41.49, 41.57],
+        [41.65, 41.73],
+        [41.81, 42.13],
+        [42.21, 42.37],
+        [42.45, 42.53],
+        [42.61, 43.09],
+        [43.13, 43.17],
+        [43.25, 43.79]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Quel problème ?",
+      "pt": "Que problema?",
+      "say": "[worried] Quel problème ?",
+      "times": [
+        [44.14, 44.3],
+        [44.38, 45.22]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Agente",
+      "text": "D'abord, il a bougé tout seul.",
+      "pt": "Primeiro, ela se mexeu sozinha.",
+      "times": [
+        [45.59, 46.31],
+        [46.39, 46.47],
+        [46.51, 46.55],
+        [46.63, 46.87],
+        [46.95, 47.11],
+        [47.19, 47.63]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Un sac ne bouge pas, madame !",
+      "pt": "Uma bolsa não se mexe, senhora!",
+      "say": "[laughs] Un sac ne bouge pas, madame !",
+      "times": [
+        [48.48, 48.56],
+        [48.72, 48.96],
+        [49.04, 49.12],
+        [49.2, 49.52],
+        [49.6, 49.72],
+        [49.76, 50.45]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Agente",
+      "text": "Il a miaulé.",
+      "pt": "Ela miou.",
+      "say": "[deadpan] Il a miaulé.",
+      "times": [
+        [50.81, 50.89],
+        [50.93, 50.97],
+        [51.05, 51.83]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Il a… miaulé ?",
+      "pt": "Ela... miou?",
+      "say": "[shocked] Il a… miaulé ?",
+      "times": [
+        [52.18, 52.26],
+        [52.34, 52.74],
+        [52.98, 53.73]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Agente",
+      "text": "Miaou. Comme ça. Trois fois.",
+      "pt": "Miau. Assim. Três vezes.",
+      "say": "[annoyed] Miaou. Comme ça. Trois fois.",
+      "times": [
+        [54.15, 54.75],
+        [55.07, 55.23],
+        [55.31, 55.67],
+        [55.87, 56.03],
+        [56.19, 56.65]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Croissant…",
+      "pt": "Croissant...",
+      "say": "[whispers] Croissant…",
+      "times": [
+        [57.12, 58]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Agente",
+      "text": "Oui. Et il a mangé le sandwich de mon collègue.",
+      "pt": "Sim. E comeu o sanduíche do meu colega.",
+      "times": [
+        [58.53, 58.85],
+        [59.25, 59.29],
+        [59.33, 59.41],
+        [59.49, 59.53],
+        [59.57, 59.89],
+        [59.93, 59.97],
+        [60.05, 60.53],
+        [60.57, 60.61],
+        [60.69, 60.77],
+        [60.85, 61.51]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Quel sandwich ?",
+      "pt": "Que sanduíche?",
+      "times": [
+        [61.82, 62.06],
+        [62.14, 62.76]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Agente",
+      "text": "Au thon. Et après, il a dormi sur mon ordinateur.",
+      "pt": "De atum. E depois dormiu no meu computador.",
+      "times": [
+        [63.19, 63.27],
+        [63.35, 63.99],
+        [64.03, 64.07],
+        [64.15, 64.79],
+        [64.87, 64.95],
+        [64.99, 65.03],
+        [65.11, 65.43],
+        [65.51, 65.67],
+        [65.75, 65.83],
+        [66.07, 66.67]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Oh non. J'ai fermé mon sac sans regarder !",
+      "pt": "Ah, não. Fechei a mochila sem olhar!",
+      "say": "[gasps] Oh non. J'ai fermé mon sac sans regarder !",
+      "times": [
+        [67.68, 67.76],
+        [67.92, 68.44],
+        [68.64, 68.8],
+        [68.88, 69.12],
+        [69.2, 69.28],
+        [69.36, 69.52],
+        [69.6, 69.76],
+        [69.84, 70.66]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Agente",
+      "text": "Vous n'avez rien entendu, dans le métro ?",
+      "pt": "O senhor não ouviu nada no metrô?",
+      "times": [
+        [70.97, 71.05],
+        [71.13, 71.37],
+        [71.45, 71.53],
+        [71.61, 72.25],
+        [72.28, 72.33],
+        [72.37, 72.41],
+        [72.45, 73.07]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Si… J'ai pensé : « Ce monsieur a une drôle de voix ».",
+      "pt": "Ouvi... Pensei: “Esse senhor tem uma voz engraçada”.",
+      "times": [
+        [73.62, 74.42],
+        [74.5, 74.66],
+        [74.74, 75.64],
+        [75.66, 75.78],
+        [75.86, 76.1],
+        [76.18, 76.26],
+        [76.34, 76.42],
+        [76.5, 76.74],
+        [76.78, 76.82],
+        [76.9, 77.52]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Agente",
+      "text": "Le chat est à vous ?",
+      "pt": "O gato é do senhor?",
+      "times": [
+        [77.87, 78.03],
+        [78.11, 78.27],
+        [78.35, 78.43],
+        [78.47, 78.51],
+        [78.59, 78.97]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Non, il est à Camille. Mais le fromage est à moi !",
+      "pt": "Não, é da Camille. Mas o queijo é meu!",
+      "say": "[hesitates] Non, il est à Camille. Mais le fromage est à moi !",
+      "times": [
+        [79.72, 80.2],
+        [80.28, 80.36],
+        [80.44, 80.52],
+        [80.56, 80.6],
+        [80.72, 81.48],
+        [81.56, 81.64],
+        [81.68, 81.72],
+        [81.8, 82.2],
+        [82.28, 82.36],
+        [82.4, 82.44],
+        [82.48, 83]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Agente",
+      "text": "Le fromage ? Il n'y a plus de fromage, monsieur.",
+      "pt": "O queijo? Não tem mais queijo, senhor.",
+      "say": "[sighs] Le fromage ? Il n'y a plus de fromage, monsieur.",
+      "times": [
+        [84.05, 84.13],
+        [84.21, 85.38],
+        [85.44, 85.49],
+        [85.52, 85.57],
+        [85.65, 85.73],
+        [85.81, 85.97],
+        [86.05, 86.13],
+        [86.25, 86.65],
+        [86.69, 87.33]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Como Lucas perdeu a mochila?",
+      "options": [
+        "Correndo do ônibus",
+        "Dormindo",
+        "Distraído com uma mensagem"
+      ],
+      "answer": "Distraído com uma mensagem",
+      "why": "J'ai lu un message, j'ai ri, et j'ai oublié mon sac.",
+      "lineId": "l6"
+    },
+    {
+      "text": "De que material é a mochila?",
+      "options": [
+        "Metal",
+        "Tecido",
+        "Couro"
+      ],
+      "answer": "Tecido",
+      "why": "Non, en tissu.",
+      "lineId": "l8"
+    },
+    {
+      "text": "O que aconteceu com o colega da atendente?",
+      "options": [
+        "O gato o arranhou.",
+        "Ele achou as chaves.",
+        "O gato comeu o sanduíche dele."
+      ],
+      "answer": "O gato comeu o sanduíche dele.",
+      "why": "Il a mangé le sandwich de mon collègue.",
+      "lineId": "l23"
+    }
+  ],
+  "choice": {
+    "prompt": "Há três mochilas na prateleira. Lembre a descrição e escolha.",
+    "caller": "Agente",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-31-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Agente",
+        "text": "Le premier sac est bleu, en cuir, et il est carré.",
+        "pt": "A primeira mochila é azul, de couro, e quadrada.",
+        "times": [
+          [0.3, 0.46],
+          [0.54, 0.78],
+          [0.86, 1.1],
+          [1.18, 1.26],
+          [1.34, 1.9],
+          [1.98, 2.06],
+          [2.14, 2.78],
+          [2.82, 2.86],
+          [2.94, 3.02],
+          [3.06, 3.1],
+          [3.18, 3.92]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Agente",
+        "text": "Le deuxième est rond, en tissu, et il est bleu.",
+        "pt": "A segunda é redonda, de tecido, e azul.",
+        "times": [
+          [4.27, 4.31],
+          [4.39, 4.79],
+          [4.87, 5.03],
+          [5.07, 5.59],
+          [5.63, 5.67],
+          [5.75, 6.47],
+          [6.51, 6.55],
+          [6.63, 6.71],
+          [6.75, 6.79],
+          [6.87, 7.45]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Agente",
+        "text": "Le troisième est rond aussi, mais il est vert.",
+        "pt": "A terceira também é redonda, mas é verde.",
+        "times": [
+          [7.76, 7.84],
+          [7.92, 8.4],
+          [8.48, 8.56],
+          [8.6, 8.8],
+          [8.92, 9.44],
+          [9.52, 9.68],
+          [9.72, 9.76],
+          [9.84, 9.92],
+          [10.12, 10.48]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Le deuxième sac",
+        "pt": "A segunda mochila",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "C'est lui ! Croissant ! Tu as mangé mon fromage aussi ?",
+            "pt": "É ela! Croissant! Você comeu o meu queijo também?",
+            "say": "[excited] C'est lui ! Croissant ! Tu as mangé mon fromage aussi ?",
+            "times": [
+              [11.66, 11.72],
+              [11.76, 12.41],
+              [12.47, 13.35],
+              [13.37, 13.4],
+              [13.44, 13.48],
+              [13.56, 13.8],
+              [13.88, 13.96],
+              [14.08, 14.28],
+              [14.36, 14.9]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Agente",
+            "text": "Au revoir, messieurs !",
+            "pt": "Até logo, senhores!",
+            "times": [
+              [15.25, 15.33],
+              [15.41, 15.69],
+              [15.73, 16.45]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le premier sac",
+        "pt": "A primeira mochila",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Il n'a pas miaulé. Il y a… vingt cravates. Ce n'est pas à moi !",
+            "pt": "Ela não miou. Tem... vinte gravatas. Não é minha!",
+            "say": "[sighs] Il n'a pas miaulé. Il y a… vingt cravates. Ce n'est pas à moi !",
+            "times": [
+              [18.33, 18.41],
+              [18.45, 18.65],
+              [18.73, 18.81],
+              [18.93, 19.69],
+              [20.01, 20.09],
+              [20.17, 20.21],
+              [20.25, 21.05],
+              [21.13, 21.29],
+              [21.37, 22.13],
+              [22.33, 22.41],
+              [22.46, 22.57],
+              [22.65, 22.73],
+              [22.77, 22.81],
+              [22.89, 23.53]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le troisième sac",
+        "pt": "A terceira mochila",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Agente",
+            "text": "Monsieur, ce sac est à une petite fille. Elle a perdu ses poupées.",
+            "pt": "Senhor, esta mochila é de uma menina. Ela perdeu as bonecas.",
+            "say": "[laughs] Monsieur, ce sac est à une petite fille. Elle a perdu ses poupées.",
+            "times": [
+              [25.49, 26.29],
+              [26.37, 26.53],
+              [26.61, 26.77],
+              [26.85, 26.93],
+              [26.97, 27.01],
+              [27.09, 27.17],
+              [27.25, 27.49],
+              [27.57, 28.13],
+              [28.17, 28.29],
+              [28.33, 28.37],
+              [28.45, 28.69],
+              [28.77, 28.85],
+              [28.9, 29.57]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,650 @@
+{
+  "id": "fr-les-comprimes-du-chat",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-175",
+  "title": "Les comprimés du chat",
+  "titlePt": "Os comprimidos do gato",
+  "goal": "Descubra que remédio o Lucas tomou por engano.",
+  "image": {
+    "src": "/images/lessons/musica-tema-40.webp",
+    "alt": "Lucas está doente no sofá e a médica dá conselhos"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-40.mp3",
+  "duration": 77.21,
+  "words": [
+    {
+      "word": "la grippe",
+      "pt": "a gripe"
+    },
+    {
+      "word": "la toux",
+      "pt": "a tosse"
+    },
+    {
+      "word": "un comprimé",
+      "pt": "um comprimido"
+    },
+    {
+      "word": "le poisson",
+      "pt": "o peixe"
+    }
+  ],
+  "question": {
+    "text": "O que Lucas tomou por engano?",
+    "options": [
+      "As vitaminas do gato",
+      "O remédio do vizinho",
+      "Xarope vencido"
+    ],
+    "answer": "As vitaminas do gato",
+    "why": "Ele tomou as vitaminas do Croissant."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ? Tu as une petite voix !",
+      "pt": "Alô, Lucas? Que vozinha!",
+      "times": [
+        [5.45, 6.01],
+        [6.09, 6.69],
+        [6.89, 6.97],
+        [7.01, 7.05],
+        [7.13, 7.21],
+        [7.29, 7.53],
+        [7.57, 8.01]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "J'ai la grippe. J'ai de la fièvre et je tousse.",
+      "pt": "Estou gripado. Estou com febre e tosse.",
+      "say": "[coughs] J'ai la grippe. J'ai de la fièvre et je tousse.",
+      "times": [
+        [9.3, 9.46],
+        [9.5, 9.54],
+        [9.62, 10.1],
+        [10.5, 10.58],
+        [10.62, 10.66],
+        [10.7, 10.74],
+        [10.82, 11.22],
+        [11.38, 11.46],
+        [11.54, 11.62],
+        [11.66, 12.4]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Tu as mal à la gorge ?",
+      "pt": "Está com dor de garganta?",
+      "times": [
+        [12.75, 12.83],
+        [12.87, 12.91],
+        [12.99, 13.15],
+        [13.18, 13.2],
+        [13.23, 13.31],
+        [13.39, 13.91]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Oui. Et mon nez court plus vite que moi !",
+      "pt": "Sim. E o meu nariz corre mais do que eu!",
+      "times": [
+        [14.36, 14.68],
+        [15.08, 15.16],
+        [15.24, 15.32],
+        [15.4, 15.48],
+        [15.56, 15.8],
+        [15.88, 15.96],
+        [16.04, 16.2],
+        [16.28, 16.36],
+        [16.4, 16.8]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Mon pauvre ! Repose-toi ! Il faut boire beaucoup d'eau.",
+      "pt": "Coitado! Descanse! É preciso beber muita água.",
+      "say": "[worried] Mon pauvre ! Repose-toi ! Il faut boire beaucoup d'eau.",
+      "times": [
+        [17.17, 17.41],
+        [17.49, 18.33],
+        [18.37, 19.38],
+        [19.44, 19.49],
+        [19.53, 19.65],
+        [19.69, 19.97],
+        [20.01, 20.29],
+        [20.33, 20.75]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Je me repose. Je bois. Et j'ai pris mes comprimés.",
+      "pt": "Estou descansando. Estou bebendo. E tomei os meus comprimidos.",
+      "say": "[coughs] Je me repose. Je bois. Et j'ai pris mes comprimés.",
+      "times": [
+        [21.9, 21.98],
+        [22.02, 22.06],
+        [22.14, 22.94],
+        [22.98, 23.02],
+        [23.1, 23.82],
+        [23.86, 23.9],
+        [23.98, 24.14],
+        [24.18, 24.26],
+        [24.3, 24.38],
+        [24.46, 25.08]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Très bien. Les comprimés du médecin ?",
+      "pt": "Muito bem. Os do médico?",
+      "say": "[warmly] Très bien. Les comprimés du médecin ?",
+      "times": [
+        [25.43, 25.67],
+        [25.75, 26.31],
+        [26.39, 26.47],
+        [26.55, 26.87],
+        [26.91, 26.95],
+        [27.03, 27.49]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Oui, la petite boîte sur la table. Ils ont un goût bizarre.",
+      "pt": "Sim, a caixinha em cima da mesa. Têm um gosto estranho.",
+      "times": [
+        [27.88, 28.32],
+        [28.4, 28.48],
+        [28.52, 28.72],
+        [28.76, 28.96],
+        [29, 29.04],
+        [29.12, 29.2],
+        [29.28, 30],
+        [30.04, 30.16],
+        [30.24, 30.32],
+        [30.36, 30.4],
+        [30.48, 30.64],
+        [30.68, 31.46]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Bizarre comment ?",
+      "pt": "Estranho como?",
+      "say": "[curious] Bizarre comment ?",
+      "times": [
+        [31.85, 32.25],
+        [32.33, 32.83]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Un goût de poisson.",
+      "pt": "Gosto de peixe.",
+      "times": [
+        [33.22, 33.3],
+        [33.38, 33.5],
+        [33.54, 33.7],
+        [33.78, 34.44]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Et tu en prends combien ?",
+      "pt": "E quantos você toma?",
+      "say": "[confused] Et tu en prends combien ?",
+      "times": [
+        [34.88, 34.91],
+        [34.99, 35.07],
+        [35.15, 35.23],
+        [35.31, 35.47],
+        [35.59, 36.13]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Trois par jour. Croissant me regarde méchamment, d'ailleurs.",
+      "pt": "Três por dia. Aliás, o Croissant me olha feio.",
+      "times": [
+        [36.44, 36.6],
+        [36.68, 36.84],
+        [36.92, 37.64],
+        [37.72, 38.04],
+        [38.08, 38.12],
+        [38.24, 38.52],
+        [38.6, 39.04],
+        [39.08, 39.66]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "De poisson ? Lucas, lis la boîte !",
+      "pt": "De peixe? Lucas, leia a caixa!",
+      "times": [
+        [40.05, 40.13],
+        [40.29, 41.37],
+        [41.41, 42.05],
+        [42.13, 42.29],
+        [42.33, 42.37],
+        [42.45, 43.08]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "« Pour un poil doux et brillant ».",
+      "pt": "“Para um pelo macio e brilhante”.",
+      "say": "[hesitates] « Pour un poil doux et brillant ».",
+      "times": [
+        [43.68, 43.82],
+        [43.94, 44.06],
+        [44.14, 44.7],
+        [44.78, 45.18],
+        [45.26, 45.42],
+        [45.5, 46.12]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Ce sont les vitamines de Croissant !",
+      "pt": "São as vitaminas do Croissant!",
+      "say": "[gasps] Ce sont les vitamines de Croissant !",
+      "times": [
+        [47.07, 47.11],
+        [47.19, 47.27],
+        [47.35, 47.43],
+        [47.55, 47.91],
+        [47.95, 47.99],
+        [48.07, 48.67]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Du chat ? J'ai pris les vitamines du chat ?",
+      "pt": "Do gato? Eu tomei as vitaminas do gato?",
+      "say": "[shocked] Du chat ? J'ai pris les vitamines du chat ?",
+      "times": [
+        [49.18, 49.2],
+        [49.36, 50.12],
+        [50.16, 50.32],
+        [50.36, 50.48],
+        [50.52, 50.56],
+        [50.68, 51.04],
+        [51.12, 51.2],
+        [51.28, 51.76]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Et lui, il a pris quoi ?",
+      "pt": "E ele, tomou o quê?",
+      "times": [
+        [52.09, 52.17],
+        [52.25, 52.73],
+        [52.77, 52.81],
+        [52.89, 52.97],
+        [53.01, 53.21],
+        [53.29, 53.61]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Rien ! Ah… je comprends son regard.",
+      "pt": "Nada! Ah... agora entendo o olhar dele.",
+      "times": [
+        [54.02, 54.98],
+        [55.18, 55.78],
+        [55.86, 55.94],
+        [56.02, 56.42],
+        [56.5, 56.58],
+        [56.66, 57.24]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Ne bouge pas, j'appelle la pharmacie… Bon. Ce n'est pas grave.",
+      "pt": "Não se mexa, vou ligar para a farmácia... Bom. Não é grave.",
+      "say": "[worried] Ne bouge pas, j'appelle la pharmacie… Bon. Ce n'est pas grave.",
+      "times": [
+        [57.63, 57.71],
+        [57.75, 57.95],
+        [58.03, 58.35],
+        [58.39, 58.67],
+        [58.71, 58.75],
+        [58.83, 60.11],
+        [60.19, 60.75],
+        [60.79, 60.83],
+        [60.88, 60.99],
+        [61.03, 61.07],
+        [61.15, 61.69]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Qu'est-ce qu'ils ont dit ?",
+      "pt": "O que eles disseram?",
+      "say": "[nervous] Qu'est-ce qu'ils ont dit ?",
+      "times": [
+        [62.03, 62.2],
+        [62.25, 62.36],
+        [62.44, 62.52],
+        [62.6, 63.02]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Il ne faut plus en prendre. Et il vaut mieux lire les boîtes.",
+      "pt": "Não pode mais tomar. E é melhor ler as caixas.",
+      "times": [
+        [63.37, 63.41],
+        [63.49, 63.53],
+        [63.57, 63.73],
+        [63.81, 63.89],
+        [63.97, 64.05],
+        [64.17, 64.69],
+        [64.81, 64.93],
+        [65.01, 65.09],
+        [65.17, 65.33],
+        [65.38, 65.49],
+        [65.53, 65.65],
+        [65.73, 65.81],
+        [65.85, 66.45]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Et si j'ai envie de manger une souris ?",
+      "pt": "E se me der vontade de comer um rato?",
+      "times": [
+        [66.7, 66.86],
+        [66.94, 67.02],
+        [67.1, 67.18],
+        [67.26, 67.38],
+        [67.42, 67.45],
+        [67.47, 67.74],
+        [67.82, 67.9],
+        [67.95, 68.42]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Alors, il faut rappeler la pharmacie !",
+      "pt": "Aí é preciso ligar de novo para a farmácia!",
+      "say": "[laughs] Alors, il faut rappeler la pharmacie !",
+      "times": [
+        [69.43, 69.83],
+        [69.87, 69.91],
+        [70.07, 70.15],
+        [70.23, 70.55],
+        [70.63, 70.71],
+        [70.75, 71.55]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "C'est tout ?",
+      "pt": "Só isso?",
+      "times": [
+        [71.92, 72.08],
+        [72.2, 72.5]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Non. Tu vas avoir de très beaux cheveux.",
+      "pt": "Não. Você vai ficar com um cabelo muito bonito.",
+      "say": "[laughs] Non. Tu vas avoir de très beaux cheveux.",
+      "times": [
+        [73.49, 74.09],
+        [74.13, 74.17],
+        [74.25, 74.33],
+        [74.41, 74.73],
+        [74.85, 74.97],
+        [75.05, 75.21],
+        [75.29, 75.45],
+        [75.53, 76.01]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Que sintomas Lucas tem?",
+      "options": [
+        "Dor de dente",
+        "Febre e tosse",
+        "Dor de barriga"
+      ],
+      "answer": "Febre e tosse",
+      "why": "J'ai de la fièvre et je tousse.",
+      "lineId": "l4"
+    },
+    {
+      "text": "Que pista revela o engano?",
+      "options": [
+        "O tamanho dos comprimidos",
+        "O gosto de peixe",
+        "A cor da caixa"
+      ],
+      "answer": "O gosto de peixe",
+      "why": "Un goût de poisson.",
+      "lineId": "l12"
+    },
+    {
+      "text": "O que a farmácia recomenda?",
+      "options": [
+        "Tomar mais um",
+        "Não tomar mais",
+        "Ir ao hospital"
+      ],
+      "answer": "Não tomar mais",
+      "why": "Il ne faut plus en prendre.",
+      "lineId": "l23"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas está melhor, mas quer sair. Ouça o que o médico disse e aconselhe.",
+    "caller": "Lucas",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-40-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Le médecin a dit : « Restez au lit jusqu'à demain ».",
+        "pt": "O médico disse: “Fique na cama até amanhã”.",
+        "times": [
+          [0.3, 0.46],
+          [0.5, 0.78],
+          [0.86, 0.94],
+          [1.06, 1.52],
+          [1.54, 1.9],
+          [1.94, 1.98],
+          [2.06, 2.22],
+          [2.26, 2.54],
+          [2.62, 2.94]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "« Prenez un sirop le soir, et pas de sport ! ».",
+        "pt": "“Tome um xarope à noite, e nada de esporte!”.",
+        "times": [
+          [3.49, 3.83],
+          [3.87, 3.91],
+          [3.99, 4.23],
+          [4.27, 4.31],
+          [4.39, 4.87],
+          [4.99, 5.11],
+          [5.19, 5.27],
+          [5.31, 5.35],
+          [5.43, 6.21]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Mais Julien m'invite à jouer au tennis ce soir…",
+        "pt": "Mas o Julien me convidou para jogar tênis hoje à noite...",
+        "times": [
+          [6.58, 6.64],
+          [6.72, 6.96],
+          [7.04, 7.36],
+          [7.4, 7.44],
+          [7.48, 7.6],
+          [7.64, 7.68],
+          [7.76, 8.08],
+          [8.16, 8.24],
+          [8.32, 8.88]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Habille-toi, il faut faire du sport !",
+        "pt": "Vista-se, é preciso fazer esporte!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "J'ai joué une minute. J'ai toussé vingt minutes. Julien a gagné.",
+            "pt": "Joguei um minuto. Tossi vinte minutos. O Julien ganhou.",
+            "say": "[sighs] J'ai joué une minute. J'ai toussé vingt minutes. Julien a gagné.",
+            "times": [
+              [10.76, 10.92],
+              [11, 11.24],
+              [11.32, 11.48],
+              [11.72, 12.2],
+              [12.44, 12.6],
+              [12.64, 13],
+              [13.16, 13.32],
+              [13.4, 14.04],
+              [14.28, 14.52],
+              [14.6, 14.68],
+              [14.72, 15.24]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Prends encore une vitamine de Croissant !",
+        "pt": "Tome mais uma vitamina do Croissant!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Non ! Il ne faut pas ! La pharmacie va me reconnaître !",
+            "pt": "Não! Não pode! A farmácia vai me reconhecer!",
+            "say": "[laughs] Non ! Il ne faut pas ! La pharmacie va me reconnaître !",
+            "times": [
+              [16.72, 17.39],
+              [17.41, 17.44],
+              [17.52, 17.6],
+              [17.68, 17.84],
+              [17.92, 18.51],
+              [18.53, 18.56],
+              [18.64, 19.04],
+              [19.12, 19.2],
+              [19.24, 19.28],
+              [19.36, 20.32]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Repose-toi, il vaut mieux rester au lit.",
+        "pt": "Descanse, é melhor ficar na cama.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Tu as raison. Bonne nuit. Croissant me donne un peu de place, aujourd'hui.",
+            "pt": "Tem razão. Boa noite. O Croissant está me dando um lugarzinho hoje.",
+            "say": "[excited] Tu as raison. Bonne nuit. Croissant me donne un peu de place, aujourd'hui.",
+            "times": [
+              [21.4, 21.44],
+              [21.48, 21.56],
+              [21.64, 22.12],
+              [22.44, 22.6],
+              [22.64, 23.24],
+              [23.32, 23.64],
+              [23.68, 23.72],
+              [23.76, 23.88],
+              [23.96, 24.04],
+              [24.07, 24.12],
+              [24.16, 24.2],
+              [24.36, 24.57],
+              [24.63, 25.26]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Camille",
+            "text": "Il soigne son frère !",
+            "pt": "Ele está cuidando do irmão dele!",
+            "times": [
+              [25.65, 25.81],
+              [25.97, 26.29],
+              [26.41, 26.53],
+              [26.61, 27.25]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

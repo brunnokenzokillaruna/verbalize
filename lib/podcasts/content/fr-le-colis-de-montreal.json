@@ -1,0 +1,676 @@
+{
+  "id": "fr-le-colis-de-montreal",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-181",
+  "title": "Le colis de Montréal",
+  "titlePt": "A encomenda de Montreal",
+  "goal": "Descubra quem mandou uma encomenda para o Lucas.",
+  "image": {
+    "src": "/images/lessons/musica-tema-41.webp",
+    "alt": "Lucas dança na fila do correio com encomendas no ombro"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-41.mp3",
+  "duration": 81.06,
+  "words": [
+    {
+      "word": "l'expéditeur",
+      "pt": "o remetente"
+    },
+    {
+      "word": "le destinataire",
+      "pt": "o destinatário"
+    },
+    {
+      "word": "un timbre",
+      "pt": "um selo"
+    },
+    {
+      "word": "envoyer",
+      "pt": "enviar"
+    }
+  ],
+  "question": {
+    "text": "Quem mandou a encomenda para Lucas?",
+    "options": [
+      "Camille",
+      "Ele mesmo, por engano",
+      "A avó Rose"
+    ],
+    "answer": "Ele mesmo, por engano",
+    "why": "Ele trocou o remetente e o destinatário."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille, j'ai reçu un colis !",
+      "pt": "Camille, recebi uma encomenda!",
+      "say": "[excited] Camille, j'ai reçu un colis !",
+      "times": [
+        [5.66, 6.09],
+        [6.17, 6.33],
+        [6.41, 6.57],
+        [6.65, 6.73],
+        [6.81, 7.63]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Super ! De qui ?",
+      "pt": "Que bom! De quem?",
+      "times": [
+        [7.9, 8.47],
+        [8.53, 8.58],
+        [8.66, 8.97]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Je ne sais pas. J'ouvre… Oh ! Du fromage ! J'en mange tout de suite !",
+      "pt": "Não sei. Vou abrir... Ah! Queijo! Vou comer agora mesmo!",
+      "say": "[excited] Je ne sais pas. J'ouvre… Oh ! Du fromage ! J'en mange tout de suite !",
+      "times": [
+        [9.39, 9.47],
+        [9.51, 9.55],
+        [9.59, 9.71],
+        [9.79, 10.19],
+        [10.23, 11.15],
+        [11.31, 11.84],
+        [11.9, 11.95],
+        [12.03, 12.87],
+        [12.91, 13.07],
+        [13.15, 13.31],
+        [13.35, 13.39],
+        [13.47, 13.55],
+        [13.71, 13.95]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Doucement ! Garde m'en un peu !",
+      "pt": "Calma! Guarde um pouco para mim!",
+      "say": "[laughs] Doucement ! Garde m'en un peu !",
+      "times": [
+        [14.8, 15.68],
+        [15.72, 15.96],
+        [16, 16.12],
+        [16.2, 16.28],
+        [16.32, 16.74]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Trop tard, il n'en reste que la moitié !",
+      "pt": "Tarde demais, só sobrou a metade!",
+      "times": [
+        [17.09, 17.25],
+        [17.33, 17.81],
+        [17.85, 17.89],
+        [17.97, 18.05],
+        [18.13, 18.37],
+        [18.45, 18.53],
+        [18.57, 18.61],
+        [18.69, 19.25]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Attends ! Il y en a combien ?",
+      "pt": "Espera! Tem quantos?",
+      "times": [
+        [19.62, 20.25],
+        [20.27, 20.3],
+        [20.38, 20.41],
+        [20.43, 20.46],
+        [20.5, 20.54],
+        [20.62, 21.14]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Il y en a trois. Et des chocolats. Il y en a douze.",
+      "pt": "Tem três. E chocolates. Tem doze.",
+      "times": [
+        [21.47, 21.51],
+        [21.59, 21.62],
+        [21.64, 21.67],
+        [21.75, 21.83],
+        [21.91, 22.39],
+        [22.47, 22.55],
+        [22.63, 22.71],
+        [22.75, 23.43],
+        [23.47, 23.51],
+        [23.59, 23.62],
+        [23.64, 23.67],
+        [23.71, 23.75],
+        [23.83, 24.35]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Et il y a une carte ?",
+      "pt": "E tem um cartão?",
+      "times": [
+        [24.72, 24.96],
+        [25.12, 25.2],
+        [25.23, 25.25],
+        [25.28, 25.32],
+        [25.36, 25.44],
+        [25.6, 25.92]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Oui, sous le papier. Je la lirai après le chocolat.",
+      "pt": "Tem, embaixo do papel. Leio depois do chocolate.",
+      "times": [
+        [26.29, 26.65],
+        [26.69, 26.81],
+        [26.85, 26.89],
+        [26.94, 27.61],
+        [27.65, 27.69],
+        [27.73, 27.77],
+        [27.85, 28.17],
+        [28.29, 28.41],
+        [28.45, 28.49],
+        [28.53, 29.11]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Quelqu'un te connaît bien !",
+      "pt": "Alguém te conhece bem!",
+      "times": [
+        [29.38, 29.7],
+        [29.78, 29.94],
+        [30.02, 30.18],
+        [30.26, 30.7]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Oui ! J'adore ces chocolats. J'en ai acheté la semaine dernière.",
+      "pt": "Sim! Adoro estes chocolates. Comprei alguns na semana passada.",
+      "say": "[excited] Oui ! J'adore ces chocolats. J'en ai acheté la semaine dernière.",
+      "times": [
+        [31.14, 31.74],
+        [31.76, 32.35],
+        [32.43, 32.51],
+        [32.55, 33.23],
+        [33.28, 33.39],
+        [33.43, 33.47],
+        [33.51, 33.71],
+        [33.75, 33.79],
+        [33.87, 34.06],
+        [34.08, 34.61]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "La semaine dernière ? Les mêmes ?",
+      "pt": "Semana passada? Os mesmos?",
+      "say": "[curious] La semaine dernière ? Les mêmes ?",
+      "times": [
+        [35.08, 35.16],
+        [35.24, 35.44],
+        [35.48, 36.32],
+        [36.36, 36.44],
+        [36.52, 37.02]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Oui, les mêmes ! Quelle coïncidence !",
+      "pt": "Sim, os mesmos! Que coincidência!",
+      "times": [
+        [37.37, 37.73],
+        [37.81, 37.89],
+        [37.93, 38.48],
+        [38.5, 38.69],
+        [38.77, 39.65]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Et qu'est-ce que tu en as fait ?",
+      "pt": "E o que você fez com eles?",
+      "times": [
+        [40.02, 40.14],
+        [40.22, 40.41],
+        [40.43, 40.46],
+        [40.54, 40.62],
+        [40.7, 40.78],
+        [40.86, 40.94],
+        [41.02, 41.18]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Je les ai envoyés à ma grand-mère, à Montréal.",
+      "pt": "Mandei para a minha avó, em Montreal.",
+      "say": "[proud] Je les ai envoyés à ma grand-mère, à Montréal.",
+      "times": [
+        [41.72, 41.74],
+        [41.75, 41.83],
+        [41.91, 41.99],
+        [42.07, 42.31],
+        [42.35, 42.39],
+        [42.47, 42.55],
+        [42.63, 43.19],
+        [43.23, 43.27],
+        [43.35, 43.89]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Tu es allé à la poste ?",
+      "pt": "Você foi ao correio?",
+      "times": [
+        [44.24, 44.4],
+        [44.48, 44.56],
+        [44.6, 44.72],
+        [44.76, 44.8],
+        [44.88, 44.96],
+        [45.12, 45.52]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Oui, j'y suis allé mardi. J'ai payé trente dollars de timbres.",
+      "pt": "Sim, fui na terça. Paguei trinta dólares de selos.",
+      "say": "[sighs] Oui, j'y suis allé mardi. J'ai payé trente dollars de timbres.",
+      "times": [
+        [46.37, 46.89],
+        [46.93, 47.05],
+        [47.13, 47.21],
+        [47.29, 47.45],
+        [47.49, 48.01],
+        [48.33, 48.49],
+        [48.57, 48.81],
+        [48.85, 49.05],
+        [49.13, 49.45],
+        [49.49, 49.53],
+        [49.61, 49.99]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Et la dame de la poste n'a rien dit ?",
+      "pt": "E a moça do correio não disse nada?",
+      "times": [
+        [50.42, 50.5],
+        [50.58, 50.66],
+        [50.7, 50.82],
+        [50.9, 50.98],
+        [51.02, 51.06],
+        [51.14, 51.42],
+        [51.46, 51.54],
+        [51.62, 51.78],
+        [51.86, 52.18]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Si. Elle m'a demandé : « Vous en êtes sûr ? ».",
+      "pt": "Disse. Ela me perguntou: “O senhor tem certeza?”.",
+      "times": [
+        [52.59, 52.99],
+        [53.15, 53.23],
+        [53.26, 53.31],
+        [53.39, 54.21],
+        [54.23, 54.35],
+        [54.43, 54.51],
+        [54.59, 54.67],
+        [54.75, 55.27]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Et tu as écrit quoi sur le colis ?",
+      "pt": "E o que você escreveu na encomenda?",
+      "times": [
+        [55.82, 55.88],
+        [55.96, 56.12],
+        [56.16, 56.2],
+        [56.24, 56.44],
+        [56.52, 56.68],
+        [56.76, 56.84],
+        [56.92, 57],
+        [57.08, 57.49]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Mon adresse en haut, son adresse en bas… Non, attends.",
+      "pt": "O meu endereço em cima, o dela embaixo... Não, espera.",
+      "say": "[hesitates] Mon adresse en haut, son adresse en bas… Non, attends.",
+      "times": [
+        [58.21, 58.37],
+        [58.57, 58.77],
+        [58.85, 59.01],
+        [59.09, 59.73],
+        [59.89, 60.05],
+        [60.25, 60.45],
+        [60.53, 60.61],
+        [60.77, 61.57],
+        [61.65, 61.97],
+        [62.05, 62.35]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Lis la lettre dans le colis.",
+      "pt": "Leia a carta que está na encomenda.",
+      "times": [
+        [62.86, 63.02],
+        [63.1, 63.18],
+        [63.26, 63.42],
+        [63.5, 63.58],
+        [63.62, 63.66],
+        [63.74, 64.22]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "« Chère grand-mère, mange bien. Lucas ». Oh non.",
+      "pt": "“Querida vó, coma bem. Lucas”. Ah, não.",
+      "say": "[groans] « Chère grand-mère, mange bien. Lucas ». Oh non.",
+      "times": [
+        [65.55, 65.83],
+        [65.91, 67.03],
+        [67.11, 67.43],
+        [67.51, 67.91],
+        [68.39, 69.47],
+        [69.51, 69.75],
+        [69.99, 70.49]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Tu as payé trente dollars pour t'écrire !",
+      "pt": "Você pagou trinta dólares para escrever para si mesmo!",
+      "say": "[laughs] Tu as payé trente dollars pour t'écrire !",
+      "times": [
+        [71.4, 71.44],
+        [71.52, 71.68],
+        [71.76, 72],
+        [72.08, 72.4],
+        [72.48, 72.88],
+        [72.96, 73.12],
+        [73.2, 74.08]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Et maintenant, il n'y a plus de chocolats.",
+      "pt": "E agora não tem mais chocolate.",
+      "say": "[mouth full] Et maintenant, il n'y a plus de chocolats.",
+      "times": [
+        [74.47, 74.49],
+        [74.61, 75.21],
+        [75.25, 75.29],
+        [75.37, 75.45],
+        [75.53, 75.61],
+        [75.69, 75.77],
+        [75.81, 75.85],
+        [75.93, 76.65]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Et ta grand-mère n'a que ta gentillesse !",
+      "pt": "E a sua avó só tem a sua gentileza!",
+      "say": "[laughs] Et ta grand-mère n'a que ta gentillesse !",
+      "times": [
+        [77.58, 77.62],
+        [77.7, 77.78],
+        [77.86, 78.26],
+        [78.3, 78.5],
+        [78.58, 78.66],
+        [78.74, 78.82],
+        [78.9, 79.86]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quando Lucas foi ao correio?",
+      "options": [
+        "Ontem",
+        "No sábado",
+        "Na terça"
+      ],
+      "answer": "Na terça",
+      "why": "J'y suis allé mardi.",
+      "lineId": "l19"
+    },
+    {
+      "text": "Quantos chocolates havia?",
+      "options": [
+        "3",
+        "30",
+        "12"
+      ],
+      "answer": "12",
+      "why": "Il y en a douze.",
+      "lineId": "l9"
+    },
+    {
+      "text": "O que Lucas faz enquanto conversa?",
+      "options": [
+        "Vai ao correio",
+        "Come os chocolates",
+        "Escreve outra carta"
+      ],
+      "answer": "Come os chocolates",
+      "why": "Il n'y a plus de chocolats.",
+      "lineId": "l27"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas prepara outra encomenda. Ouça e diga o que ele deve fazer.",
+    "caller": "Lucas",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-41-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "J'ai le colis, mais je n'ai plus de timbres.",
+        "pt": "Tenho a encomenda, mas não tenho mais selos.",
+        "times": [
+          [0.3, 0.46],
+          [0.5, 0.54],
+          [0.62, 1.18],
+          [1.22, 1.42],
+          [1.5, 1.54],
+          [1.58, 1.74],
+          [1.78, 1.82],
+          [1.9, 1.98],
+          [2.1, 2.62]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "La banque ? J'en viens. J'ai de l'argent.",
+        "pt": "O banco? Estou vindo de lá. Tenho dinheiro.",
+        "times": [
+          [3.03, 3.11],
+          [3.19, 3.87],
+          [3.91, 4.07],
+          [4.11, 4.55],
+          [4.59, 4.71],
+          [4.74, 4.76],
+          [4.79, 5.19]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Et le chocolat, j'en ai acheté ce matin.",
+        "pt": "E o chocolate, comprei hoje de manhã.",
+        "times": [
+          [5.58, 5.88],
+          [6.08, 6.16],
+          [6.2, 6.88],
+          [6.92, 7.04],
+          [7.12, 7.17],
+          [7.23, 7.44],
+          [7.48, 7.52],
+          [7.6, 8]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Va à la banque !",
+        "pt": "Vá ao banco!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Encore ? La dame va croire que je l'aime.",
+            "pt": "De novo? A moça vai achar que eu gosto dela.",
+            "say": "[surprised] Encore ? La dame va croire que je l'aime.",
+            "times": [
+              [9.28, 10.08],
+              [10.12, 10.2],
+              [10.24, 10.36],
+              [10.44, 10.52],
+              [10.56, 10.76],
+              [10.8, 10.84],
+              [10.92, 11],
+              [11.08, 11.64]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Va acheter du chocolat !",
+        "pt": "Vá comprar chocolate!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "J'en ai déjà ! Enfin… j'en avais.",
+            "pt": "Já tenho! Bom... eu tinha.",
+            "say": "[sighs] J'en ai déjà ! Enfin… j'en avais.",
+            "times": [
+              [13.32, 13.52],
+              [13.6, 13.68],
+              [13.76, 14.85],
+              [14.91, 15.68],
+              [15.76, 15.92],
+              [16, 16.48]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Va à la poste et achètes-en !",
+        "pt": "Vá ao correio e compre!",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "J'y vais ! Destinataire : Rose. Expéditeur : moi. C'est bon !",
+            "pt": "Estou indo! Destinatário: Rose. Remetente: eu. Certo!",
+            "say": "[excited] J'y vais ! Destinataire : Rose. Expéditeur : moi. C'est bon !",
+            "times": [
+              [17.64, 17.72],
+              [17.8, 18.48],
+              [18.52, 19.72],
+              [19.88, 20.16],
+              [20.28, 21.35],
+              [21.37, 21.76],
+              [21.96, 22.12],
+              [22.24, 22.62]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Camille",
+            "text": "Bravo ! Et il reste des chocolats ?",
+            "pt": "Parabéns! E ainda tem chocolate?",
+            "times": [
+              [22.93, 23.89],
+              [23.97, 24.05],
+              [24.21, 24.29],
+              [24.37, 24.53],
+              [24.61, 24.69],
+              [24.73, 25.29]
+            ]
+          },
+          {
+            "id": "f3-3",
+            "speaker": "Lucas",
+            "text": "Il n'en reste que deux.",
+            "pt": "Só sobraram dois.",
+            "times": [
+              [25.66, 25.82],
+              [25.87, 25.98],
+              [26.1, 26.22],
+              [26.3, 26.38],
+              [26.46, 26.86]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

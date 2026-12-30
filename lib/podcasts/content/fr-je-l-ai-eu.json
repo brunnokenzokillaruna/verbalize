@@ -1,0 +1,708 @@
+{
+  "id": "fr-je-l-ai-eu",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-163",
+  "title": "Je l'ai eu !",
+  "titlePt": "Consegui!",
+  "goal": "Descubra o que o Lucas esqueceu ao correr para o trem.",
+  "image": {
+    "src": "/images/lessons/musica-tema-38.webp",
+    "alt": "Camille e Lucas esperam o trem com uma mala azul e um sanduíche"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-38.mp3",
+  "duration": 73.33,
+  "words": [
+    {
+      "word": "une voie",
+      "pt": "uma via, uma plataforma"
+    },
+    {
+      "word": "monter dans le train",
+      "pt": "subir no trem"
+    },
+    {
+      "word": "un contrôleur",
+      "pt": "um fiscal"
+    },
+    {
+      "word": "prochain",
+      "pt": "próximo"
+    }
+  ],
+  "question": {
+    "text": "O que deu errado na viagem?",
+    "options": [
+      "Lucas subiu no trem sem Camille e com os dois bilhetes.",
+      "O trem foi cancelado.",
+      "Camille perdeu a mala."
+    ],
+    "answer": "Lucas subiu no trem sem Camille e com os dois bilhetes.",
+    "why": "Ele pegou o trem a tempo, mas ela ficou na estação."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille ! Le train ! Je l'ai eu !",
+      "pt": "Camille! O trem! Consegui pegar!",
+      "say": "[breathless] Camille ! Le train ! Je l'ai eu !",
+      "times": [
+        [5.53, 6.36],
+        [6.38, 6.41],
+        [6.49, 7.25],
+        [7.29, 7.37],
+        [7.45, 7.53],
+        [7.65, 7.97]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Bravo ! Tu l'as pris où ?",
+      "pt": "Parabéns! Onde você pegou?",
+      "say": "[excited] Bravo ! Tu l'as pris où ?",
+      "times": [
+        [8.34, 9.25],
+        [9.27, 9.3],
+        [9.34, 9.46],
+        [9.5, 9.62],
+        [9.7, 10]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Voie neuf. Il allait partir, et j'ai sauté dedans ! J'ai couru comme un champion !",
+      "pt": "Via nove. Ele ia partir, e eu pulei para dentro! Corri como um campeão!",
+      "say": "[proud] Voie neuf. Il allait partir, et j'ai sauté dedans ! J'ai couru comme un champion !",
+      "times": [
+        [10.35, 10.51],
+        [10.59, 11.23],
+        [11.27, 11.31],
+        [11.35, 11.55],
+        [11.67, 12.19],
+        [12.23, 12.27],
+        [12.35, 12.59],
+        [12.63, 12.91],
+        [12.99, 13.51],
+        [13.55, 13.79],
+        [13.87, 14.19],
+        [14.23, 14.35],
+        [14.43, 14.51],
+        [14.55, 15.03]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Je t'imagine ! Et ton chapeau ?",
+      "pt": "Imagino! E o seu chapéu?",
+      "say": "[laughs] Je t'imagine ! Et ton chapeau ?",
+      "times": [
+        [15.69, 15.72],
+        [15.88, 16.95],
+        [16.97, 17],
+        [17.08, 17.16],
+        [17.24, 17.74]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Je l'ai perdu, mais une dame l'a trouvé !",
+      "pt": "Eu perdi, mas uma senhora achou!",
+      "times": [
+        [18.13, 18.21],
+        [18.25, 18.37],
+        [18.49, 19.01],
+        [19.05, 19.33],
+        [19.41, 19.49],
+        [19.53, 19.65],
+        [19.69, 19.81],
+        [19.85, 20.31]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Tu as les valises ?",
+      "pt": "Você está com as malas?",
+      "times": [
+        [20.7, 20.78],
+        [20.82, 20.86],
+        [20.9, 20.94],
+        [21.02, 21.7]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Oui, je les ai mises en haut.",
+      "pt": "Sim, coloquei lá em cima.",
+      "times": [
+        [22.25, 22.31],
+        [22.39, 22.47],
+        [22.55, 22.63],
+        [22.67, 22.71],
+        [22.76, 22.87],
+        [22.95, 23.03],
+        [23.08, 23.35]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Et les billets ?",
+      "pt": "E os bilhetes?",
+      "times": [
+        [23.76, 23.84],
+        [23.92, 24],
+        [24.04, 24.42]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Je les ai gardés dans ma poche. Les deux !",
+      "pt": "Guardei no bolso. Os dois!",
+      "say": "[proud] Je les ai gardés dans ma poche. Les deux !",
+      "times": [
+        [24.89, 24.93],
+        [24.97, 25.05],
+        [25.13, 25.21],
+        [25.33, 25.61],
+        [25.65, 25.77],
+        [25.85, 25.93],
+        [26.01, 26.57],
+        [26.69, 26.81],
+        [26.89, 27.39]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Et les sandwichs ?",
+      "pt": "E os sanduíches?",
+      "times": [
+        [27.66, 27.7],
+        [27.78, 27.86],
+        [27.98, 28.52]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Je les ai aussi. J'ai tout !",
+      "pt": "Também estão comigo. Tenho tudo!",
+      "say": "[proud] Je les ai aussi. J'ai tout !",
+      "times": [
+        [28.91, 28.99],
+        [29.07, 29.15],
+        [29.19, 29.23],
+        [29.31, 29.87],
+        [29.91, 30.19],
+        [30.27, 30.69]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Et ton manteau ?",
+      "pt": "E o seu casaco?",
+      "times": [
+        [31, 31.08],
+        [31.12, 31.16],
+        [31.24, 31.76]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Je le porte !",
+      "pt": "Estou usando!",
+      "times": [
+        [32.13, 32.21],
+        [32.29, 32.37],
+        [32.53, 32.81]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Et tes lunettes ?",
+      "pt": "E os seus óculos?",
+      "times": [
+        [33.26, 33.34],
+        [33.38, 33.42],
+        [33.5, 34]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Je les ai sur le nez !",
+      "pt": "Estão no meu nariz!",
+      "times": [
+        [34.47, 34.51],
+        [34.55, 34.71],
+        [34.83, 34.95],
+        [35.03, 35.11],
+        [35.15, 35.19],
+        [35.27, 35.55]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Tu n'as rien oublié ?",
+      "pt": "Você não esqueceu nada?",
+      "times": [
+        [36, 36.08],
+        [36.11, 36.2],
+        [36.24, 36.4],
+        [36.48, 37.04]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Non, rien. J'ai les valises, les billets, les sandwichs…",
+      "pt": "Não, nada. Tenho as malas, os bilhetes, os sanduíches...",
+      "say": "[confident] Non, rien. J'ai les valises, les billets, les sandwichs…",
+      "times": [
+        [37.57, 37.77],
+        [37.93, 38.41],
+        [38.44, 38.49],
+        [38.57, 38.65],
+        [38.73, 39.37],
+        [39.45, 39.53],
+        [39.61, 40.09],
+        [40.17, 40.25],
+        [40.37, 40.99]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Et rien d'autre ? Personne ?",
+      "pt": "E mais nada? Ninguém?",
+      "say": "[annoyed] Et rien d'autre ? Personne ?",
+      "times": [
+        [41.45, 41.47],
+        [41.54, 41.7],
+        [41.78, 42.55],
+        [42.69, 43.3]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Personne ? Non… Pourquoi ?",
+      "pt": "Ninguém? Não... Por quê?",
+      "times": [
+        [43.75, 44.62],
+        [44.72, 45.15],
+        [45.23, 45.63]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Et moi, Lucas ?",
+      "pt": "E eu, Lucas?",
+      "say": "[deadpan] Et moi, Lucas ?",
+      "times": [
+        [46.17, 46.2],
+        [46.24, 46.44],
+        [46.56, 47.12]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Toi ? Tu es dans quelle voiture ?",
+      "pt": "Você? Em que vagão você está?",
+      "times": [
+        [47.49, 48.16],
+        [48.18, 48.21],
+        [48.25, 48.29],
+        [48.32, 48.37],
+        [48.45, 48.53],
+        [48.57, 49.13]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Cherche bien, Lucas. Tu me vois ?",
+      "pt": "Procure bem, Lucas. Está me vendo?",
+      "say": "[annoyed] Cherche bien, Lucas. Tu me vois ?",
+      "times": [
+        [49.57, 49.82],
+        [49.98, 50.22],
+        [50.34, 50.86],
+        [50.9, 50.94],
+        [50.98, 51.02],
+        [51.1, 51.56]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Non… Tu es aux toilettes ?",
+      "pt": "Não... Você está no banheiro?",
+      "times": [
+        [52.07, 52.79],
+        [52.87, 52.95],
+        [52.99, 53.03],
+        [53.07, 53.11],
+        [53.19, 53.81]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Je suis devant le magasin. Avec ta bouteille d'eau !",
+      "pt": "Estou na frente da loja. Com a sua garrafa de água!",
+      "times": [
+        [54.16, 54.24],
+        [54.32, 54.56],
+        [54.68, 54.88],
+        [54.96, 55.04],
+        [55.12, 55.84],
+        [55.92, 56.08],
+        [56.16, 56.24],
+        [56.32, 56.64],
+        [56.72, 57.04]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Oh. Je t'ai oubliée.",
+      "pt": "Ah. Eu esqueci você.",
+      "say": "[gasps] Oh. Je t'ai oubliée.",
+      "times": [
+        [58.21, 58.49],
+        [58.81, 58.89],
+        [58.93, 59.05],
+        [59.13, 59.73]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Oui, tu m'as oubliée ! Et mon billet, tu l'as aussi !",
+      "pt": "Sim, você me esqueceu! E o meu bilhete também está com você!",
+      "say": "[shouts] Oui, tu m'as oubliée ! Et mon billet, tu l'as aussi !",
+      "times": [
+        [60.1, 60.5],
+        [60.54, 60.58],
+        [60.66, 60.82],
+        [60.9, 61.73],
+        [61.75, 61.78],
+        [61.86, 61.94],
+        [62.02, 62.5],
+        [62.54, 62.58],
+        [62.66, 62.74],
+        [62.82, 63.39]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Et le train ne s'arrête pas !",
+      "pt": "E o trem não para!",
+      "say": "[worried] Et le train ne s'arrête pas !",
+      "times": [
+        [63.71, 63.75],
+        [63.79, 63.87],
+        [63.95, 64.11],
+        [64.19, 64.23],
+        [64.27, 64.67],
+        [64.79, 65.09]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "J'ai faim, en plus !",
+      "pt": "E ainda estou com fome!",
+      "say": "[sighs] J'ai faim, en plus !",
+      "times": [
+        [66, 66.28],
+        [66.36, 66.64],
+        [66.68, 66.76],
+        [66.84, 67.5]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "Mange un sandwich, ça va mieux après. Ah non… je les ai.",
+      "pt": "Come um sanduíche, a gente melhora depois. Ah, não... estão comigo.",
+      "say": "[hesitates] Mange un sandwich, ça va mieux après. Ah non… je les ai.",
+      "times": [
+        [68.17, 68.37],
+        [68.41, 68.45],
+        [68.57, 69.17],
+        [69.21, 69.25],
+        [69.33, 69.41],
+        [69.46, 69.57],
+        [69.73, 70.53],
+        [70.61, 70.69],
+        [70.77, 71.41],
+        [71.45, 71.49],
+        [71.61, 71.73],
+        [71.81, 72.13]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Onde Lucas pôs as malas?",
+      "options": [
+        "Embaixo do banco",
+        "Na plataforma",
+        "No bagageiro de cima"
+      ],
+      "answer": "No bagageiro de cima",
+      "why": "Je les ai mises en haut.",
+      "lineId": "l9"
+    },
+    {
+      "text": "Onde está Camille?",
+      "options": [
+        "Na frente de uma loja",
+        "No último vagão",
+        "Em casa"
+      ],
+      "answer": "Na frente de uma loja",
+      "why": "Je suis devant le magasin.",
+      "lineId": "l26"
+    },
+    {
+      "text": "O que Camille tem?",
+      "options": [
+        "Os bilhetes",
+        "Os sanduíches",
+        "Uma garrafa de água"
+      ],
+      "answer": "Uma garrafa de água",
+      "why": "Avec ta bouteille d'eau.",
+      "lineId": "l26"
+    }
+  ],
+  "choice": {
+    "prompt": "Camille vai pegar o próximo trem. Ouça o aviso e leve-a à via certa.",
+    "caller": "Agente",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-38-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Agente",
+        "text": "Mesdames et messieurs, le train pour Dijon de dix heures douze part voie sept.",
+        "pt": "Senhoras e senhores, o trem para Dijon das dez e doze parte da via sete.",
+        "times": [
+          [0.3, 0.7],
+          [0.78, 0.82],
+          [0.86, 1.66],
+          [1.74, 1.82],
+          [1.9, 2.06],
+          [2.14, 2.3],
+          [2.38, 2.78],
+          [2.86, 3.02],
+          [3.05, 3.1],
+          [3.18, 3.42],
+          [3.46, 3.66],
+          [3.9, 4.06],
+          [4.18, 4.3],
+          [4.38, 5.12]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Agente",
+        "text": "Le train pour Marseille de dix heures vingt a trente minutes de retard.",
+        "pt": "O trem para Marselha das dez e vinte está com trinta minutos de atraso.",
+        "times": [
+          [5.43, 5.49],
+          [5.51, 5.72],
+          [5.83, 5.91],
+          [5.99, 6.47],
+          [6.51, 6.55],
+          [6.63, 6.79],
+          [6.87, 7.03],
+          [7.11, 7.31],
+          [7.43, 7.51],
+          [7.59, 7.75],
+          [7.83, 8.07],
+          [8.15, 8.19],
+          [8.23, 9.09]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Agente",
+        "text": "Attention, changement de voie. Le train pour Dijon part voie dix-sept. Je répète, voie dix-sept.",
+        "pt": "Atenção, mudança de via. O trem para Dijon parte da via dezessete. Repito, via dezessete.",
+        "times": [
+          [9.36, 10.08],
+          [10.16, 10.48],
+          [10.52, 10.56],
+          [10.64, 11.28],
+          [11.32, 11.36],
+          [11.44, 11.6],
+          [11.68, 11.76],
+          [11.84, 12.24],
+          [12.32, 12.48],
+          [12.6, 12.72],
+          [12.76, 13.6],
+          [13.64, 13.68],
+          [13.76, 14.48],
+          [14.56, 14.8],
+          [14.96, 15.7]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Camille",
+        "text": "Moi, je vais à Dijon !",
+        "pt": "Eu vou para Dijon!",
+        "times": [
+          [16.09, 16.49],
+          [16.57, 16.65],
+          [16.73, 16.89],
+          [16.93, 16.97],
+          [17.05, 17.69]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Voie 7",
+        "pt": "Via 7",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Il n'y a personne ici. Juste un pigeon. Il l'a raté, lui aussi ?",
+            "pt": "Não tem ninguém aqui. Só um pombo. Ele também perdeu o trem?",
+            "say": "[surprised] Il n'y a personne ici. Juste un pigeon. Il l'a raté, lui aussi ?",
+            "times": [
+              [18.85, 18.93],
+              [18.96, 19.01],
+              [19.05, 19.09],
+              [19.17, 19.49],
+              [19.57, 20.17],
+              [20.45, 20.69],
+              [20.73, 20.77],
+              [20.85, 21.37],
+              [21.57, 21.65],
+              [21.73, 21.81],
+              [21.93, 22.16],
+              [22.18, 22.29],
+              [22.37, 22.93]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Voie 9",
+        "pt": "Via 9",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "C'est la voie de Lucas. Elle est vide, comme mon estomac !",
+            "pt": "É a via do Lucas. Está vazia, como o meu estômago!",
+            "say": "[laughs] C'est la voie de Lucas. Elle est vide, comme mon estomac !",
+            "times": [
+              [24.81, 24.89],
+              [24.97, 25.05],
+              [25.13, 25.21],
+              [25.25, 25.29],
+              [25.41, 25.85],
+              [26.01, 26.13],
+              [26.17, 26.25],
+              [26.41, 26.89],
+              [26.97, 27.13],
+              [27.21, 27.29],
+              [27.37, 28.25]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Voie 17",
+        "pt": "Via 17",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Ça y est, je suis montée ! Lucas, descends à Dijon et attends-moi !",
+            "pt": "Pronto, subi! Lucas, desça em Dijon e me espere!",
+            "say": "[excited] Ça y est, je suis montée ! Lucas, descends à Dijon et attends-moi !",
+            "times": [
+              [29.39, 29.45],
+              [29.49, 29.57],
+              [29.65, 29.81],
+              [29.89, 29.97],
+              [30.05, 30.13],
+              [30.21, 31.09],
+              [31.17, 31.57],
+              [31.69, 31.89],
+              [31.97, 32.01],
+              [32.05, 32.37],
+              [32.45, 32.53],
+              [32.61, 33.27]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Lucas",
+            "text": "Je t'attends ! Avec un demi-sandwich.",
+            "pt": "Estou te esperando! Com meio sanduíche.",
+            "times": [
+              [33.58, 33.74],
+              [33.78, 34.51],
+              [34.57, 34.7],
+              [34.78, 34.86],
+              [34.9, 35.9]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

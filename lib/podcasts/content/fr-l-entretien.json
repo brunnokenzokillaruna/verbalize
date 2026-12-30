@@ -1,0 +1,793 @@
+{
+  "id": "fr-l-entretien",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-229",
+  "title": "L'entretien",
+  "titlePt": "A entrevista",
+  "goal": "Descubra por que o Lucas entra em pânico antes da entrevista.",
+  "image": {
+    "src": "/images/lessons/musica-tema-49.webp",
+    "alt": "Lucas oferece um café a Camille numa entrevista de emprego"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-49.mp3",
+  "duration": 103.1,
+  "words": [
+    {
+      "word": "un entretien",
+      "pt": "uma entrevista de emprego"
+    },
+    {
+      "word": "un défaut",
+      "pt": "um defeito"
+    },
+    {
+      "word": "une recruteuse",
+      "pt": "uma recrutadora"
+    },
+    {
+      "word": "s'excuser",
+      "pt": "pedir desculpas"
+    }
+  ],
+  "question": {
+    "text": "Pourquoi Lucas panique-t-il ?",
+    "options": [
+      "La recruteuse est la dame du métro.",
+      "Il a oublié son CV.",
+      "Il s'est trompé d'entreprise."
+    ],
+    "answer": "La recruteuse est la dame du métro.",
+    "why": "Ele discutiu no metrô com a pessoa que vai entrevistá-lo."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Alors, prêt pour ton entretien ? Moi, à ta place, je serais très stressée.",
+      "pt": "E aí, pronto para a entrevista? Eu, no seu lugar, estaria muito estressada.",
+      "say": "[cheerfully] Alors, prêt pour ton entretien ? Moi, à ta place, je serais très stressée.",
+      "times": [
+        [5.53, 6.09],
+        [6.13, 6.25],
+        [6.33, 6.41],
+        [6.49, 6.57],
+        [6.65, 7.49],
+        [7.53, 7.85],
+        [7.89, 7.93],
+        [8.01, 8.09],
+        [8.17, 8.57],
+        [8.65, 8.73],
+        [8.81, 9.13],
+        [9.21, 9.37],
+        [9.45, 10.17]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Merci, Camille. Tu devrais écrire un livre de conseils.",
+      "pt": "Obrigado, Camille. Você deveria escrever um livro de conselhos.",
+      "say": "[nervous] Merci, Camille. Tu devrais écrire un livre de conseils.",
+      "times": [
+        [10.94, 11.18],
+        [11.22, 11.62],
+        [12.1, 12.18],
+        [12.26, 12.42],
+        [12.5, 12.74],
+        [12.82, 12.9],
+        [12.98, 13.14],
+        [13.22, 13.3],
+        [13.42, 14.02]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "J'ai déjà le titre : « Respire et mange une banane ».",
+      "pt": "Já tenho o título: “Respire e coma uma banana”.",
+      "times": [
+        [14.35, 14.51],
+        [14.59, 14.75],
+        [14.79, 14.83],
+        [14.91, 15.57],
+        [15.59, 16.27],
+        [16.35, 16.43],
+        [16.51, 16.75],
+        [16.83, 16.91],
+        [16.99, 17.51]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Et le chapitre deux ?",
+      "pt": "E o capítulo dois?",
+      "say": "[laughs] Et le chapitre deux ?",
+      "times": [
+        [18.6, 18.68],
+        [18.76, 18.84],
+        [18.92, 19.24],
+        [19.4, 19.79]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "« Ne parle pas la bouche pleine ».",
+      "pt": "“Não fale de boca cheia”.",
+      "times": [
+        [20.08, 20.21],
+        [20.37, 20.61],
+        [20.65, 20.69],
+        [20.77, 20.85],
+        [20.89, 21.09],
+        [21.17, 21.59]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Il me faudrait ce livre tout de suite !",
+      "pt": "Eu precisaria desse livro agora mesmo!",
+      "times": [
+        [21.98, 22.06],
+        [22.14, 22.22],
+        [22.26, 22.54],
+        [22.62, 22.7],
+        [22.78, 23.1],
+        [23.18, 23.26],
+        [23.3, 23.34],
+        [23.42, 23.98]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "On répète ! « Monsieur Gagné, quel est votre plus grand défaut ? »",
+      "pt": "Vamos ensaiar! “Senhor Gagné, qual é o seu maior defeito?”",
+      "say": "[imitating a boss] On répète ! « Monsieur Gagné, quel est votre plus grand défaut ? »",
+      "times": [
+        [24.31, 24.39],
+        [24.47, 25.37],
+        [25.38, 25.67],
+        [25.71, 26.31],
+        [26.39, 26.47],
+        [26.51, 26.55],
+        [26.59, 26.95],
+        [27.03, 27.11],
+        [27.23, 27.35],
+        [27.47, 28.03]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "« Je travaille trop. »",
+      "pt": "“Trabalho demais.”",
+      "say": "[confident] « Je travaille trop. »",
+      "times": [
+        [28.38, 28.48],
+        [28.56, 28.88],
+        [28.92, 29.42]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Lucas, hier, tu as dormi jusqu'à midi !",
+      "pt": "Lucas, ontem você dormiu até meio-dia!",
+      "say": "[laughs] Lucas, hier, tu as dormi jusqu'à midi !",
+      "times": [
+        [30.17, 30.89],
+        [30.97, 31.29],
+        [31.33, 31.37],
+        [31.45, 31.53],
+        [31.58, 31.77],
+        [31.85, 32.17],
+        [32.25, 32.93]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Je travaillais dans mes rêves.",
+      "pt": "Eu estava trabalhando nos sonhos.",
+      "times": [
+        [33.3, 33.38],
+        [33.46, 33.86],
+        [33.9, 33.98],
+        [34.02, 34.18],
+        [34.26, 34.84]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Tout le monde dit ça ! Il faudrait être plus sincère.",
+      "pt": "Todo mundo diz isso! Você precisaria ser mais sincero.",
+      "times": [
+        [35.15, 35.31],
+        [35.35, 35.39],
+        [35.47, 35.71],
+        [35.83, 35.95],
+        [36.07, 36.56],
+        [36.62, 36.67],
+        [36.71, 36.91],
+        [36.99, 37.23],
+        [37.31, 37.39],
+        [37.43, 38.17]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "« J'arrive en retard et j'envoie des fromages à la mauvaise adresse. »",
+      "pt": "“Chego atrasado e mando queijos para o endereço errado.”",
+      "say": "[honestly] « J'arrive en retard et j'envoie des fromages à la mauvaise adresse. »",
+      "times": [
+        [38.49, 38.84],
+        [38.88, 38.92],
+        [39.04, 39.4],
+        [39.56, 39.64],
+        [39.68, 39.96],
+        [40, 40.04],
+        [40.12, 40.44],
+        [40.52, 40.55],
+        [40.57, 40.6],
+        [40.68, 41],
+        [41.24, 41.7]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Un peu moins sincère. Et tes qualités ?",
+      "pt": "Um pouco menos sincero. E as suas qualidades?",
+      "say": "[laughs] Un peu moins sincère. Et tes qualités ?",
+      "times": [
+        [42.57, 42.69],
+        [42.73, 42.85],
+        [42.93, 43.09],
+        [43.17, 44.21],
+        [44.29, 44.45],
+        [44.61, 44.69],
+        [44.77, 45.39]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "« Je suis capable de garder mon calme, même dans une situation difficile. »",
+      "pt": "“Sou capaz de manter a calma, mesmo numa situação difícil.”",
+      "times": [
+        [45.7, 45.82],
+        [45.86, 45.98],
+        [46.06, 46.38],
+        [46.46, 46.54],
+        [46.66, 46.86],
+        [46.94, 47.02],
+        [47.1, 47.66],
+        [47.78, 47.9],
+        [47.95, 48.06],
+        [48.14, 48.22],
+        [48.3, 48.7],
+        [48.82, 49.52]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Parfait ! Tu pourrais donner un exemple ?",
+      "pt": "Perfeito! Você poderia dar um exemplo?",
+      "times": [
+        [49.99, 50.76],
+        [50.82, 50.87],
+        [50.91, 51.11],
+        [51.15, 51.27],
+        [51.31, 51.35],
+        [51.43, 51.91]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Ce matin, dans le métro, une dame a pris ma place. Je lui ai dit qu'elle serait très bien dans un musée, avec les dinosaures.",
+      "pt": "Hoje de manhã, no metrô, uma senhora pegou o meu lugar. Eu disse que ela ficaria bem num museu, com os dinossauros.",
+      "say": "[annoyed] Ce matin, dans le métro, une dame a pris ma place. Je lui ai dit qu'elle serait très bien dans un musée, avec les dinosaures.",
+      "times": [
+        [52.48, 52.56],
+        [52.64, 53.12],
+        [53.15, 53.2],
+        [53.24, 53.28],
+        [53.32, 53.92],
+        [54, 54.08],
+        [54.16, 54.32],
+        [54.36, 54.4],
+        [54.44, 54.56],
+        [54.64, 54.72],
+        [54.8, 55.52],
+        [55.56, 55.6],
+        [55.68, 55.76],
+        [55.8, 55.84],
+        [55.92, 56],
+        [56.04, 56.16],
+        [56.24, 56.48],
+        [56.56, 56.72],
+        [56.8, 56.96],
+        [57, 57.12],
+        [57.2, 57.28],
+        [57.4, 57.84],
+        [57.96, 58.08],
+        [58.12, 58.16],
+        [58.24, 59.04]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Ce n'est pas un bon exemple, Lucas.",
+      "pt": "Esse não é um bom exemplo, Lucas.",
+      "times": [
+        [59.37, 59.53],
+        [59.57, 59.77],
+        [59.85, 59.93],
+        [60.01, 60.09],
+        [60.17, 60.25],
+        [60.49, 60.77],
+        [60.81, 61.35]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Elle avait trois sacs et aucun sourire !",
+      "pt": "Ela estava com três bolsas e nenhum sorriso!",
+      "say": "[defensive] Elle avait trois sacs et aucun sourire !",
+      "times": [
+        [61.69, 61.74],
+        [61.78, 62.02],
+        [62.1, 62.26],
+        [62.42, 62.74],
+        [62.82, 62.9],
+        [63.02, 63.3],
+        [63.38, 64.04]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Lucas…",
+      "pt": "Lucas...",
+      "say": "[firmly] Lucas…",
+      "times": [
+        [64.7, 65.31]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Je sais. Je voudrais être plus gentil le matin.",
+      "pt": "Eu sei. Eu gostaria de ser mais gentil de manhã.",
+      "say": "[sighs] Je sais. Je voudrais être plus gentil le matin.",
+      "times": [
+        [66.24, 66.28],
+        [66.44, 67.08],
+        [67.12, 67.16],
+        [67.2, 67.48],
+        [67.6, 67.72],
+        [67.8, 67.88],
+        [68.04, 68.28],
+        [68.32, 68.36],
+        [68.44, 68.98]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Elle était comment, cette dame ?",
+      "pt": "Como era essa senhora?",
+      "times": [
+        [69.33, 69.45],
+        [69.49, 69.73],
+        [69.89, 70.09],
+        [70.13, 70.29],
+        [70.37, 70.87]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Un manteau rouge, des lunettes, l'air important…",
+      "pt": "Um casaco vermelho, óculos, ar importante...",
+      "times": [
+        [71.18, 71.26],
+        [71.3, 71.58],
+        [71.66, 72.3],
+        [72.34, 72.38],
+        [72.42, 73.26],
+        [73.3, 73.5],
+        [73.82, 74.28]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Et elle est descendue où ?",
+      "pt": "E onde ela desceu?",
+      "times": [
+        [74.63, 74.87],
+        [74.95, 75.03],
+        [75.07, 75.11],
+        [75.23, 75.59],
+        [75.67, 76.05]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Au même arrêt que moi. Quelle drôle de coïncidence !",
+      "pt": "Na mesma parada que eu. Que coincidência engraçada!",
+      "times": [
+        [76.4, 76.48],
+        [76.56, 76.64],
+        [76.72, 76.88],
+        [76.96, 77.04],
+        [77.08, 77.6],
+        [77.64, 77.84],
+        [77.92, 78.16],
+        [78.2, 78.24],
+        [78.32, 79.18]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Bon, une dernière question. « Où est-ce que vous vous voyez dans cinq ans ? »",
+      "pt": "Bom, uma última pergunta. “Onde o senhor se vê daqui a cinco anos?”",
+      "times": [
+        [79.53, 79.93],
+        [80.01, 80.09],
+        [80.17, 80.41],
+        [80.49, 81.17],
+        [81.45, 81.56],
+        [81.58, 81.69],
+        [81.77, 81.85],
+        [81.93, 82.01],
+        [82.09, 82.17],
+        [82.29, 82.49],
+        [82.53, 82.73],
+        [82.77, 82.97],
+        [83.05, 83.29]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "« Sur votre chaise. »",
+      "pt": "“Na sua cadeira.”",
+      "say": "[confident] « Sur votre chaise. »",
+      "times": [
+        [83.87, 83.94],
+        [83.98, 84.26],
+        [84.34, 84.94]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Lucas ! Tu pourrais dire : « J'aimerais avoir plus de responsabilités ».",
+      "pt": "Lucas! Você poderia dizer: “Eu gostaria de ter mais responsabilidades”.",
+      "say": "[gasps] Lucas ! Tu pourrais dire : « J'aimerais avoir plus de responsabilités ».",
+      "times": [
+        [85.95, 86.88],
+        [86.94, 86.99],
+        [87.07, 87.31],
+        [87.43, 87.89],
+        [87.9, 88.19],
+        [88.27, 88.59],
+        [88.71, 88.83],
+        [88.87, 88.91],
+        [88.99, 90.11]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Comme choisir le café du bureau ? Ou… oh.",
+      "pt": "Tipo escolher o café do escritório? Ou... ah.",
+      "times": [
+        [90.44, 90.6],
+        [90.76, 91.08],
+        [91.16, 91.24],
+        [91.28, 91.48],
+        [91.56, 91.64],
+        [91.75, 92.31],
+        [92.33, 93.08],
+        [93.16, 93.66]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Lucas ? Tu es toujours là ?",
+      "pt": "Lucas? Ainda está aí?",
+      "say": "[worried] Lucas ? Tu es toujours là ?",
+      "times": [
+        [94.05, 94.88],
+        [94.9, 94.93],
+        [95.01, 95.09],
+        [95.12, 95.33],
+        [95.41, 95.78]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Oui. Le manteau rouge aussi. Elle vient d'ouvrir la porte et elle a dit : « Monsieur Gagné ? ».",
+      "pt": "Estou. O casaco vermelho também. Ela acabou de abrir a porta e disse: “Senhor Gagné?”.",
+      "say": "[whispers] Oui. Le manteau rouge aussi. Elle vient d'ouvrir la porte et elle a dit : « Monsieur Gagné ? ».",
+      "times": [
+        [96.14, 96.86],
+        [96.9, 96.94],
+        [97.02, 97.34],
+        [97.42, 97.58],
+        [97.66, 98.62],
+        [98.66, 98.74],
+        [98.78, 98.94],
+        [98.96, 99.26],
+        [99.34, 99.42],
+        [99.58, 99.74],
+        [99.9, 99.98],
+        [100.02, 100.06],
+        [100.14, 100.22],
+        [100.3, 100.88],
+        [100.89, 101.18],
+        [101.26, 101.9]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quel conseil Camille donne-t-elle ?",
+      "options": [
+        "Arriver en retard",
+        "Être plus sincère, mais pas trop",
+        "Parler anglais"
+      ],
+      "answer": "Être plus sincère, mais pas trop",
+      "why": "Ela pede sinceridade, mas acha a segunda resposta sincera demais.",
+      "lineId": "l13"
+    },
+    {
+      "text": "Quelle qualité Lucas veut-il montrer ?",
+      "options": [
+        "Son calme",
+        "Sa rapidité",
+        "Son humour"
+      ],
+      "answer": "Son calme",
+      "why": "Je suis capable de garder mon calme.",
+      "lineId": "l16"
+    },
+    {
+      "text": "Pourquoi son exemple est-il mauvais ?",
+      "options": [
+        "Il montre le contraire de sa qualité.",
+        "Il est trop long.",
+        "Il n'est pas vrai."
+      ],
+      "answer": "Il montre le contraire de sa qualité.",
+      "why": "Ele diz que é calmo e conta que foi grosseiro.",
+      "lineId": "l18"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas tem dez segundos antes de entrar. O que ele deveria dizer primeiro?",
+    "caller": "Lucas",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-49-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Je pourrais faire semblant de ne pas la reconnaître.",
+        "pt": "Eu poderia fingir que não a reconheço.",
+        "times": [
+          [0.3, 0.46],
+          [0.5, 0.7],
+          [0.74, 0.86],
+          [1.02, 1.26],
+          [1.34, 1.38],
+          [1.42, 1.58],
+          [1.62, 1.66],
+          [1.7, 1.74],
+          [1.82, 2.68]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Elle t'a reconnu, elle ! Il vaudrait mieux être honnête, et poli.",
+        "pt": "Ela te reconheceu! Seria melhor ser honesto, e educado.",
+        "times": [
+          [2.95, 3.11],
+          [3.19, 3.35],
+          [3.43, 3.91],
+          [3.99, 4.68],
+          [4.74, 4.79],
+          [4.83, 5.11],
+          [5.16, 5.27],
+          [5.35, 5.43],
+          [5.47, 6.03],
+          [6.15, 6.31],
+          [6.39, 7.01]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Et avec un peu d'humour ?",
+        "pt": "E com um pouco de humor?",
+        "times": [
+          [7.28, 7.6],
+          [7.72, 7.84],
+          [7.88, 7.92],
+          [8, 8.08],
+          [8.12, 8.72]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Camille",
+        "text": "Un tout petit peu. Et surtout, pas de dinosaures !",
+        "pt": "Um pouquinho. E, principalmente, nada de dinossauros!",
+        "times": [
+          [9.05, 9.29],
+          [9.37, 9.45],
+          [9.53, 9.69],
+          [9.77, 10.33],
+          [10.41, 10.49],
+          [10.57, 11.13],
+          [11.21, 11.29],
+          [11.33, 11.37],
+          [11.49, 12.25]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Vous devriez me rendre ma place, maintenant.",
+        "pt": "Agora a senhora deveria me devolver o meu lugar.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Dans le métro ou dans l'entreprise ? Lucas, tu n'auras ni l'une ni l'autre !",
+            "pt": "No metrô ou na empresa? Lucas, você não vai ter nem um nem outro!",
+            "say": "[surprised] Dans le métro ou dans l'entreprise ? Lucas, tu n'auras ni l'une ni l'autre !",
+            "times": [
+              [13.41, 13.49],
+              [13.53, 13.57],
+              [13.65, 13.97],
+              [14.05, 14.13],
+              [14.21, 14.29],
+              [14.32, 15.37],
+              [15.41, 15.97],
+              [16.01, 16.05],
+              [16.13, 16.45],
+              [16.53, 16.61],
+              [16.65, 16.85],
+              [16.93, 17.01],
+              [17.05, 17.81]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Je voudrais m'excuser pour ce matin. J'aurais besoin d'un café avant de parler.",
+        "pt": "Eu gostaria de pedir desculpas por hoje de manhã. Eu precisaria de um café antes de falar.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Elle a ri ! Elle a dit : « Voilà enfin un candidat sincère ».",
+            "pt": "Ela riu! Disse: “Finalmente um candidato sincero”.",
+            "say": "[excited] Elle a ri ! Elle a dit : « Voilà enfin un candidat sincère ».",
+            "times": [
+              [18.89, 19.01],
+              [19.05, 19.13],
+              [19.21, 19.8],
+              [19.82, 19.93],
+              [19.97, 20.01],
+              [20.09, 20.59],
+              [20.6, 20.97],
+              [21.13, 21.45],
+              [21.53, 21.61],
+              [21.65, 22.09],
+              [22.17, 22.99]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Camille",
+            "text": "Et le poste ?",
+            "pt": "E a vaga?",
+            "times": [
+              [23.38, 23.46],
+              [23.54, 23.62],
+              [23.78, 24.12]
+            ]
+          },
+          {
+            "id": "f2-3",
+            "speaker": "Lucas",
+            "text": "Je commence lundi. À neuf heures… et demie !",
+            "pt": "Começo na segunda. Às nove... e meia!",
+            "times": [
+              [24.51, 24.67],
+              [24.75, 24.99],
+              [25.03, 25.47],
+              [25.79, 25.87],
+              [25.95, 26.03],
+              [26.11, 26.75],
+              [26.79, 26.83],
+              [26.91, 27.47]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Bonjour, madame. On ne s'est jamais vus, n'est-ce pas ?",
+        "pt": "Bom dia, senhora. Nunca nos vimos, não é?",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Elle a répondu : « Si. Je sors du musée ».",
+            "pt": "Ela respondeu: “Já, sim. Acabei de sair do museu”.",
+            "say": "[sighs] Elle a répondu : « Si. Je sors du musée ».",
+            "times": [
+              [29.51, 29.63],
+              [29.67, 29.71],
+              [29.75, 30.89],
+              [30.91, 31.43],
+              [31.67, 31.75],
+              [31.83, 31.99],
+              [32.07, 32.15],
+              [32.23, 32.87]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,967 @@
+{
+  "id": "fr-que-pense-mon-chat",
+  "language": "fr",
+  "themeLessonId": "fr-c1-v5-391",
+  "title": "Que pense mon chat ?",
+  "titlePt": "O que o meu gato pensa?",
+  "goal": "Descubra o que o Croissant pensa, segundo um aplicativo.",
+  "image": {
+    "src": "/images/lessons/musica-tema-78.webp",
+    "alt": "Camille toca guitarra num laboratório e Lucas toca bateria"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-78.mp3",
+  "duration": 145.59,
+  "words": [
+    {
+      "word": "traduire",
+      "pt": "traduzir"
+    },
+    {
+      "word": "la vie privée",
+      "pt": "a privacidade"
+    },
+    {
+      "word": "le consentement",
+      "pt": "o consentimento"
+    },
+    {
+      "word": "un miaulement",
+      "pt": "um miado"
+    }
+  ],
+  "question": {
+    "text": "Quel dilemme se pose ?",
+    "options": [
+      "Faut-il vendre le chat ?",
+      "Le chat est-il malade ?",
+      "A-t-on le droit de lire les pensées d'un chat ?"
+    ],
+    "answer": "A-t-on le droit de lire les pensées d'un chat ?",
+    "why": "Camille levanta a questão do consentimento de Croissant."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille, grâce à cette application, nous saurons enfin ce que pense Croissant.",
+      "pt": "Camille, graças a este aplicativo, finalmente saberemos o que Croissant pensa.",
+      "say": "[excited] Camille, grâce à cette application, nous saurons enfin ce que pense Croissant.",
+      "times": [
+        [5.53, 6.17],
+        [6.25, 6.49],
+        [6.52, 6.54],
+        [6.57, 6.73],
+        [7.01, 7.53],
+        [7.61, 7.77],
+        [7.82, 8.17],
+        [8.33, 8.65],
+        [8.73, 8.81],
+        [8.89, 8.97],
+        [9.05, 9.21],
+        [9.29, 9.93]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Peut-être préférerait-il que nous l'ignorions.",
+      "pt": "Talvez ele preferisse que não soubéssemos.",
+      "say": "[skeptical] Peut-être préférerait-il que nous l'ignorions.",
+      "times": [
+        [10.33, 10.74],
+        [10.82, 11.7],
+        [11.74, 11.78],
+        [11.86, 11.94],
+        [11.98, 12.74]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Qu'aurait-il donc à cacher ?",
+      "pt": "O que ele teria a esconder?",
+      "times": [
+        [13.07, 13.47],
+        [13.55, 13.71],
+        [13.75, 13.79],
+        [13.83, 14.44]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Trois camemberts, pour commencer. Mais la question est sérieuse : a-t-il donné son consentement ?",
+      "pt": "Três camemberts, para começar. Mas a questão é séria: ele deu o consentimento?",
+      "say": "[seriously] Trois camemberts, pour commencer. Mais la question est sérieuse : a-t-il donné son consentement ?",
+      "times": [
+        [14.76, 14.92],
+        [15, 15.72],
+        [15.76, 15.8],
+        [15.88, 16.76],
+        [16.8, 16.84],
+        [16.92, 17],
+        [17.16, 17.32],
+        [17.4, 17.48],
+        [17.59, 18.31],
+        [18.33, 18.6],
+        [18.68, 18.92],
+        [19, 19.08],
+        [19.2, 19.82]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "On ne va tout de même pas lui faire signer un formulaire !",
+      "pt": "Também não vamos fazer ele assinar um formulário!",
+      "times": [
+        [20.21, 20.29],
+        [20.33, 20.37],
+        [20.45, 20.53],
+        [20.57, 20.61],
+        [20.65, 20.69],
+        [20.77, 20.85],
+        [20.89, 20.93],
+        [21.01, 21.09],
+        [21.17, 21.33],
+        [21.41, 21.57],
+        [21.61, 21.65],
+        [21.73, 22.45]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Il signe très bien les canapés. Pourquoi pas un contrat ?",
+      "pt": "Ele assina muito bem os sofás. Por que não um contrato?",
+      "times": [
+        [22.86, 22.94],
+        [23.02, 23.34],
+        [23.38, 23.58],
+        [23.63, 23.74],
+        [23.82, 23.9],
+        [23.98, 24.62],
+        [24.7, 24.94],
+        [25.02, 25.06],
+        [25.1, 25.18],
+        [25.3, 25.7]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "C'est un chat. Il s'est assis sur le téléphone. Sans doute était-ce un oui.",
+      "pt": "É um gato. Ele se sentou no telefone. Sem dúvida era um sim.",
+      "times": [
+        [26.15, 26.31],
+        [26.39, 26.47],
+        [26.63, 27.27],
+        [27.35, 27.43],
+        [27.47, 27.59],
+        [27.75, 27.91],
+        [27.95, 27.99],
+        [28.07, 28.15],
+        [28.23, 29.11],
+        [29.23, 29.35],
+        [29.4, 29.51],
+        [29.63, 29.83],
+        [29.87, 29.91],
+        [29.99, 30.27]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Ou un non. Si intelligente que soit ta machine, elle interprète, elle ne traduit pas.",
+      "pt": "Ou um não. Por mais inteligente que seja a sua máquina, ela interpreta, não traduz.",
+      "say": "[skeptical] Ou un non. Si intelligente que soit ta machine, elle interprète, elle ne traduit pas.",
+      "times": [
+        [30.8, 30.88],
+        [30.96, 31.04],
+        [31.12, 31.76],
+        [31.84, 31.92],
+        [32, 32.56],
+        [32.6, 32.64],
+        [32.72, 32.88],
+        [32.92, 32.96],
+        [33.04, 33.6],
+        [33.68, 33.76],
+        [33.84, 34.64],
+        [34.72, 34.8],
+        [34.88, 34.96],
+        [35.08, 35.44],
+        [35.52, 35.82]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Toi aussi, tu interprètes. Hier, il a fermé un œil, et tu as affirmé qu'il me jugeait.",
+      "pt": "Você também interpreta. Ontem ele fechou um olho, e você afirmou que ele estava me julgando.",
+      "times": [
+        [36.09, 36.29],
+        [36.33, 36.62],
+        [36.68, 36.73],
+        [36.85, 37.69],
+        [37.89, 38.25],
+        [38.29, 38.33],
+        [38.37, 38.41],
+        [38.49, 38.73],
+        [38.81, 38.89],
+        [38.97, 39.37],
+        [39.41, 39.45],
+        [39.53, 39.61],
+        [39.69, 39.77],
+        [39.89, 40.25],
+        [40.33, 40.49],
+        [40.53, 40.57],
+        [40.73, 41.15]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Il te jugeait. Cela ne demande aucune technologie.",
+      "pt": "Estava mesmo. Isso não exige tecnologia nenhuma.",
+      "times": [
+        [41.54, 41.7],
+        [41.94, 42.18],
+        [42.26, 42.98],
+        [43.03, 43.14],
+        [43.22, 43.3],
+        [43.38, 43.7],
+        [43.82, 44.1],
+        [44.22, 44.94]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Il semblerait pourtant qu'elle soit fiable à quatre-vingt-dix-neuf pour cent.",
+      "pt": "No entanto, parece que ela é noventa e nove por cento confiável.",
+      "times": [
+        [45.23, 45.31],
+        [45.39, 45.79],
+        [45.87, 46.11],
+        [46.15, 46.35],
+        [46.39, 46.59],
+        [46.7, 46.91],
+        [46.99, 47.07],
+        [47.11, 47.79],
+        [47.87, 47.95],
+        [48.03, 48.33]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Selon qui ?",
+      "pt": "Segundo quem?",
+      "say": "[suspicious] Selon qui ?",
+      "times": [
+        [48.84, 49.08],
+        [49.16, 49.62]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Selon elle.",
+      "pt": "Segundo ela.",
+      "say": "[hesitates] Selon elle.",
+      "times": [
+        [50.56, 50.69],
+        [50.85, 51.45]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Autrement dit, la machine se donne elle-même une excellente note.",
+      "pt": "Em outras palavras, a máquina dá a si mesma uma ótima nota.",
+      "times": [
+        [51.74, 52.14],
+        [52.22, 52.54],
+        [52.62, 52.7],
+        [52.78, 53.1],
+        [53.18, 53.26],
+        [53.3, 53.58],
+        [53.66, 53.98],
+        [54.06, 54.22],
+        [54.3, 54.7],
+        [54.78, 55.32]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Avoue que c'est plus simple qu'un jury.",
+      "pt": "Admita que é mais simples do que um júri.",
+      "times": [
+        [55.59, 55.86],
+        [55.88, 55.91],
+        [55.99, 56.15],
+        [56.23, 56.31],
+        [56.43, 56.55],
+        [56.63, 56.79],
+        [56.95, 57.29]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Et que deviennent ses paroles, une fois enregistrées ?",
+      "pt": "E o que acontece com as palavras dele, depois de gravadas?",
+      "times": [
+        [57.68, 57.76],
+        [57.84, 57.92],
+        [58, 58.32],
+        [58.4, 58.48],
+        [58.56, 58.96],
+        [59.04, 59.12],
+        [59.2, 59.28],
+        [59.32, 60.18]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Elles seraient conservées quelque part. Dans un nuage, paraît-il.",
+      "pt": "Parece que ficam guardadas em algum lugar. Numa nuvem, dizem.",
+      "times": [
+        [60.49, 60.65],
+        [60.73, 60.89],
+        [61.01, 61.37],
+        [61.45, 61.69],
+        [61.85, 62.09],
+        [62.41, 62.57],
+        [62.65, 62.69],
+        [62.73, 63.18],
+        [63.24, 63.77]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Un nuage rempli de miaulements. L'humanité avance.",
+      "pt": "Uma nuvem cheia de miados. A humanidade avança.",
+      "times": [
+        [64.26, 64.34],
+        [64.42, 64.74],
+        [64.82, 65.22],
+        [65.26, 65.3],
+        [65.38, 66.18],
+        [66.22, 66.74],
+        [66.82, 67.46]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Moque-toi ! Sans doute s'est-on moqué du téléphone aussi.",
+      "pt": "Pode zombar! Com certeza também zombaram do telefone.",
+      "times": [
+        [67.79, 68.79],
+        [68.83, 68.99],
+        [69.04, 69.15],
+        [69.2, 69.39],
+        [69.43, 69.63],
+        [69.67, 69.71],
+        [69.79, 70.19],
+        [70.27, 70.59]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Voilà qui est rassurant. Et si elle nous révélait qu'il est malheureux, que ferions-nous ?",
+      "pt": "Isso é tranquilizador. E se ela nos revelasse que ele é infeliz, o que faríamos?",
+      "say": "[sarcastic] Voilà qui est rassurant. Et si elle nous révélait qu'il est malheureux, que ferions-nous ?",
+      "times": [
+        [71.08, 71.4],
+        [71.48, 71.56],
+        [71.6, 71.64],
+        [71.68, 72.52],
+        [72.6, 72.68],
+        [72.72, 72.76],
+        [72.84, 72.92],
+        [72.95, 73],
+        [73.08, 73.4],
+        [73.44, 73.56],
+        [73.64, 73.72],
+        [73.8, 74.36],
+        [74.44, 74.52],
+        [74.6, 75.28]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Où que nous allions, il a déjà le meilleur coussin.",
+      "pt": "Aonde quer que a gente vá, ele já tem a melhor almofada.",
+      "times": [
+        [75.61, 75.69],
+        [75.73, 75.81],
+        [75.85, 76.05],
+        [76.13, 76.61],
+        [76.65, 76.69],
+        [76.77, 76.93],
+        [77.05, 77.25],
+        [77.33, 77.41],
+        [77.57, 77.89],
+        [77.97, 78.59]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Admettons. Et s'il nous avouait qu'il préfère quelqu'un d'autre ?",
+      "pt": "Digamos que sim. E se ele confessasse que prefere outra pessoa?",
+      "times": [
+        [78.86, 79.82],
+        [79.86, 79.9],
+        [79.98, 80.14],
+        [80.19, 80.3],
+        [80.38, 80.62],
+        [80.66, 80.86],
+        [80.94, 81.26],
+        [81.34, 81.58],
+        [81.66, 82.14]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Quelqu'un d'autre ? Qui donc ?",
+      "pt": "Outra pessoa? Mas quem?",
+      "say": "[worried] Quelqu'un d'autre ? Qui donc ?",
+      "times": [
+        [82.47, 82.79],
+        [82.87, 83.72],
+        [83.78, 83.83],
+        [83.95, 84.35]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Monsieur Martin. Il sent toujours un peu la sardine.",
+      "pt": "O senhor Martin. Ele sempre cheira um pouco a sardinha.",
+      "times": [
+        [84.8, 85.04],
+        [85.12, 85.92],
+        [86, 86.08],
+        [86.16, 86.4],
+        [86.44, 86.8],
+        [86.88, 86.96],
+        [87, 87.09],
+        [87.15, 87.2],
+        [87.24, 87.92]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Je refuse d'envisager cette hypothèse.",
+      "pt": "Eu me recuso a considerar essa hipótese.",
+      "say": "[hurt] Je refuse d'envisager cette hypothèse.",
+      "times": [
+        [88.97, 89.13],
+        [89.21, 89.61],
+        [89.65, 90.17],
+        [90.22, 90.33],
+        [90.37, 91.03]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Je crains, dans une certaine mesure, qu'on ne puisse plus oublier la réponse.",
+      "pt": "Receio, em certa medida, que não se possa mais esquecer a resposta.",
+      "times": [
+        [91.46, 91.62],
+        [91.7, 92.26],
+        [92.31, 92.42],
+        [92.5, 92.58],
+        [92.66, 92.9],
+        [93.02, 93.54],
+        [93.58, 93.7],
+        [93.78, 93.86],
+        [93.9, 94.18],
+        [94.3, 94.42],
+        [94.5, 94.74],
+        [94.78, 94.82],
+        [94.9, 95.58]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Quoi qu'il en soit, il miaule. J'appuie ?",
+      "pt": "Seja como for, ele está miando. Aperto?",
+      "say": "[whispers] Quoi qu'il en soit, il miaule. J'appuie ?",
+      "times": [
+        [96.02, 96.11],
+        [96.19, 96.27],
+        [96.35, 96.51],
+        [96.55, 97.07],
+        [97.15, 97.23],
+        [97.31, 98.19],
+        [98.27, 98.84]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "Attends ! Une société qui lit les pensées de ses chats lira un jour celles de ses citoyens.",
+      "pt": "Espera! Uma sociedade que lê os pensamentos dos seus gatos um dia lerá os dos seus cidadãos.",
+      "say": "[firmly] Attends ! Une société qui lit les pensées de ses chats lira un jour celles de ses citoyens.",
+      "times": [
+        [99.16, 100.01],
+        [100.07, 100.12],
+        [100.16, 100.6],
+        [100.68, 100.76],
+        [100.84, 100.92],
+        [101, 101.08],
+        [101.16, 101.4],
+        [101.48, 101.56],
+        [101.68, 101.8],
+        [101.84, 102.12],
+        [102.2, 102.52],
+        [102.56, 102.6],
+        [102.68, 102.92],
+        [102.96, 103.08],
+        [103.16, 103.24],
+        [103.28, 103.32],
+        [103.4, 104]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "Les miennes, ça irait vite.",
+      "pt": "Os meus, seria rápido.",
+      "say": "[laughs] Les miennes, ça irait vite.",
+      "times": [
+        [105.25, 105.33],
+        [105.41, 105.89],
+        [105.97, 106.05],
+        [106.13, 106.37],
+        [106.48, 106.75]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Camille",
+      "text": "Je suis sérieuse. Aimerais-tu que l'on sache tout ce qui te traverse l'esprit ?",
+      "pt": "Estou falando sério. Você gostaria que soubessem tudo o que passa pela sua cabeça?",
+      "times": [
+        [107.18, 107.26],
+        [107.34, 107.5],
+        [107.61, 108.46],
+        [108.5, 108.9],
+        [108.94, 109.02],
+        [109.06, 109.18],
+        [109.26, 109.5],
+        [109.58, 109.66],
+        [109.74, 109.82],
+        [109.9, 109.98],
+        [110.02, 110.06],
+        [110.14, 110.46],
+        [110.5, 111.12]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Lucas",
+      "text": "Au bureau, peut-être le sait-on déjà. Je pense à voix haute.",
+      "pt": "No escritório, talvez já saibam. Eu penso em voz alta.",
+      "times": [
+        [111.43, 111.51],
+        [111.59, 112.31],
+        [112.35, 112.79],
+        [112.83, 112.87],
+        [112.95, 113.19],
+        [113.31, 113.87],
+        [114.15, 114.31],
+        [114.39, 114.55],
+        [114.59, 114.63],
+        [114.67, 114.79],
+        [114.83, 115.19]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Camille",
+      "text": "Le silence est un droit, Lucas. Si petit que soit le cerveau qu'il protège.",
+      "pt": "O silêncio é um direito, Lucas. Por menor que seja o cérebro que ele protege.",
+      "times": [
+        [115.68, 115.76],
+        [115.84, 116.16],
+        [116.24, 116.32],
+        [116.4, 116.48],
+        [116.6, 116.84],
+        [116.88, 117.6],
+        [117.64, 117.68],
+        [117.84, 118.16],
+        [118.24, 118.32],
+        [118.36, 118.48],
+        [118.56, 118.64],
+        [118.72, 118.96],
+        [119, 119.2],
+        [119.32, 119.78]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Lucas",
+      "text": "Tu parles du chat, j'espère.",
+      "pt": "Você está falando do gato, espero.",
+      "say": "[suspicious] Tu parles du chat, j'espère.",
+      "times": [
+        [120.25, 120.41],
+        [120.49, 120.65],
+        [120.73, 120.81],
+        [120.97, 121.21],
+        [121.24, 122.05]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Camille",
+      "text": "Bon. Une seule fois, et nous effaçons tout ensuite.",
+      "pt": "Tá bom. Uma vez só, e depois apagamos tudo.",
+      "say": "[sighs] Bon. Une seule fois, et nous effaçons tout ensuite.",
+      "times": [
+        [123.18, 123.54],
+        [123.78, 123.94],
+        [123.98, 124.1],
+        [124.18, 124.66],
+        [124.7, 124.74],
+        [124.78, 124.9],
+        [124.98, 125.38],
+        [125.46, 125.54],
+        [125.62, 126.3]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Lucas",
+      "text": "C'est fait. Traduction en cours… C'est la quatrième fois que j'essaie, en vérité.",
+      "pt": "Pronto. Traduzindo... Na verdade, é a quarta vez que eu tento.",
+      "say": "[embarrassed] C'est fait. Traduction en cours… C'est la quatrième fois que j'essaie, en vérité.",
+      "times": [
+        [126.82, 126.99],
+        [127.11, 127.31],
+        [127.79, 128.27],
+        [128.35, 128.43],
+        [128.51, 129.07],
+        [129.71, 129.79],
+        [129.87, 130.03],
+        [130.07, 130.51],
+        [130.59, 130.67],
+        [130.71, 130.75],
+        [130.78, 131.1],
+        [131.12, 131.15],
+        [131.23, 131.73]
+      ]
+    },
+    {
+      "id": "l38",
+      "speaker": "Camille",
+      "text": "Lucas ! Et qu'a-t-il dit, les trois premières ?",
+      "pt": "Lucas! E o que ele disse nas três primeiras?",
+      "say": "[shocked] Lucas ! Et qu'a-t-il dit, les trois premières ?",
+      "times": [
+        [132.12, 132.95],
+        [132.97, 133],
+        [133.04, 133.4],
+        [133.48, 133.61],
+        [133.67, 133.72],
+        [133.76, 133.88],
+        [133.96, 134.55]
+      ]
+    },
+    {
+      "id": "l39",
+      "speaker": "Lucas",
+      "text": "Toujours la même chose. J'ai d'abord cru à une panne.",
+      "pt": "Sempre a mesma coisa. De início, achei que fosse um defeito.",
+      "times": [
+        [134.9, 135.09],
+        [135.17, 135.25],
+        [135.33, 135.41],
+        [135.49, 136.01],
+        [136.21, 136.29],
+        [136.37, 136.61],
+        [136.69, 136.85],
+        [136.89, 136.93],
+        [137.01, 137.09],
+        [137.17, 137.55]
+      ]
+    },
+    {
+      "id": "l40",
+      "speaker": "Camille",
+      "text": "Une conviction profonde, peut-être ?",
+      "pt": "Uma convicção profunda, talvez?",
+      "times": [
+        [137.98, 138.14],
+        [138.22, 138.62],
+        [138.7, 139.21],
+        [139.23, 139.91]
+      ]
+    },
+    {
+      "id": "l41",
+      "speaker": "Lucas",
+      "text": "Profonde, je ne saurais le dire. Mais constante, assurément.",
+      "pt": "Profunda, eu não saberia dizer. Mas constante, sem dúvida.",
+      "say": "[hesitates] Profonde, je ne saurais le dire. Mais constante, assurément.",
+      "times": [
+        [140.23, 141.35],
+        [141.39, 141.43],
+        [141.51, 141.59],
+        [141.67, 141.83],
+        [141.87, 141.91],
+        [141.99, 142.71],
+        [142.79, 142.87],
+        [143.03, 143.59],
+        [143.67, 144.39]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quelle est la principale objection de Camille ?",
+      "options": [
+        "L'application coûte cher.",
+        "Le téléphone est cassé.",
+        "Le chat n'a pas donné son consentement."
+      ],
+      "answer": "Le chat n'a pas donné son consentement.",
+      "why": "A-t-il donné son consentement ?",
+      "lineId": "l6"
+    },
+    {
+      "text": "Pourquoi le chiffre de 99 % n'est-il pas fiable ?",
+      "options": [
+        "Il est trop bas.",
+        "Il vient d'un concurrent.",
+        "C'est la machine elle-même qui l'affirme."
+      ],
+      "answer": "C'est la machine elle-même qui l'affirme.",
+      "why": "Selon elle: a máquina avalia a si mesma.",
+      "lineId": "l15"
+    },
+    {
+      "text": "Quel risque Camille voit-elle pour la société ?",
+      "options": [
+        "Que les chats disparaissent",
+        "Que les machines tombent en panne",
+        "Qu'on lise un jour les pensées des citoyens"
+      ],
+      "answer": "Qu'on lise un jour les pensées des citoyens",
+      "why": "Une société qui lit les pensées de ses chats lira un jour celles de ses citoyens.",
+      "lineId": "l30"
+    }
+  ],
+  "choice": {
+    "prompt": "Aposte: o que Croissant disse nas quatro vezes?",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-78-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "La première fois, il était sept heures. La deuxième, midi. La troisième, dix-neuf heures.",
+        "pt": "Na primeira vez, eram sete horas. Na segunda, meio-dia. Na terceira, sete da noite.",
+        "times": [
+          [0.3, 0.42],
+          [0.46, 0.73],
+          [0.78, 1.02],
+          [1.18, 1.3],
+          [1.34, 1.58],
+          [1.66, 1.82],
+          [1.9, 2.54],
+          [2.58, 2.62],
+          [2.7, 3.42],
+          [3.5, 4.3],
+          [4.34, 4.38],
+          [4.46, 5.26],
+          [5.3, 5.62],
+          [5.66, 6.12]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Et à chaque fois, tu étais dans la cuisine, je suppose ?",
+        "pt": "E, em todas elas, você estava na cozinha, suponho?",
+        "times": [
+          [6.47, 6.55],
+          [6.63, 6.71],
+          [6.75, 6.87],
+          [6.95, 7.27],
+          [7.35, 7.51],
+          [7.63, 7.75],
+          [7.78, 7.83],
+          [7.87, 7.91],
+          [7.99, 8.43],
+          [8.47, 8.55],
+          [8.63, 9.21]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Comment le sais-tu ?",
+        "pt": "Como você sabe?",
+        "times": [
+          [9.68, 9.92],
+          [9.96, 10],
+          [10.05, 10.64]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "« J'ai faim. »",
+        "pt": "“Estou com fome.”",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Quatre fois la même phrase ! Une pensée d'une grande cohérence.",
+            "pt": "Quatro vezes a mesma frase! Um pensamento de grande coerência.",
+            "say": "[warmly] Quatre fois la même phrase ! Une pensée d'une grande cohérence.",
+            "times": [
+              [11.8, 12.2],
+              [12.28, 12.44],
+              [12.52, 12.6],
+              [12.72, 12.84],
+              [13.08, 13.8],
+              [13.88, 13.96],
+              [14.04, 14.36],
+              [14.44, 14.6],
+              [14.68, 15],
+              [15.04, 15.94]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Lucas",
+            "text": "Peut-être n'avait-on pas besoin de la machine.",
+            "pt": "Talvez não precisássemos da máquina.",
+            "times": [
+              [16.21, 16.53],
+              [16.61, 17.09],
+              [17.17, 17.25],
+              [17.33, 17.57],
+              [17.6, 17.62],
+              [17.65, 17.69],
+              [17.73, 18.51]
+            ]
+          },
+          {
+            "id": "f1-3",
+            "speaker": "Camille",
+            "text": "Supprime-la. Et remplis sa gamelle.",
+            "pt": "Apague-a. E encha a tigela dele.",
+            "times": [
+              [18.86, 19.74],
+              [19.86, 19.98],
+              [20.06, 20.3],
+              [20.38, 20.46],
+              [20.54, 21.18]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "« Rendez-moi ma liberté. »",
+        "pt": "“Devolvam a minha liberdade.”",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Il a une chatière et trois adresses. Écoute encore !",
+            "pt": "Ele tem uma portinhola e três endereços. Ouça de novo!",
+            "say": "[laughs] Il a une chatière et trois adresses. Écoute encore !",
+            "times": [
+              [22.98, 23.06],
+              [23.14, 23.18],
+              [23.22, 23.38],
+              [23.42, 23.94],
+              [24.02, 24.18],
+              [24.26, 24.42],
+              [24.5, 25.14],
+              [25.3, 25.54],
+              [25.62, 26.18]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "« Je vous aime. »",
+        "pt": "“Eu amo vocês.”",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "À sept heures, à midi et à dix-neuf heures ? C'est touchant, mais non. Écoute encore !",
+            "pt": "Às sete, ao meio-dia e às sete da noite? É comovente, mas não. Ouça de novo!",
+            "say": "[laughs] À sept heures, à midi et à dix-neuf heures ? C'est touchant, mais non. Écoute encore !",
+            "times": [
+              [27.98, 28.06],
+              [28.14, 28.3],
+              [28.38, 28.86],
+              [28.9, 28.94],
+              [29.02, 29.42],
+              [29.5, 29.58],
+              [29.62, 29.66],
+              [29.74, 30.02],
+              [30.06, 30.82],
+              [30.86, 31.02],
+              [31.14, 31.74],
+              [31.78, 31.98],
+              [32.06, 32.5],
+              [32.7, 32.94],
+              [33.02, 33.5]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

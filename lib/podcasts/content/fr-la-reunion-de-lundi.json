@@ -1,0 +1,647 @@
+{
+  "id": "fr-la-reunion-de-lundi",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-199",
+  "title": "La réunion de lundi",
+  "titlePt": "A reunião de segunda",
+  "goal": "Descubra quem ouviu o ensaio do Lucas sem ele saber.",
+  "image": {
+    "src": "/images/lessons/musica-tema-44.webp",
+    "alt": "Camille sonha acordada em cima da mesa do escritório cheia de papéis"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-44.mp3",
+  "duration": 78.41,
+  "words": [
+    {
+      "word": "une réunion",
+      "pt": "uma reunião"
+    },
+    {
+      "word": "un micro",
+      "pt": "um microfone"
+    },
+    {
+      "word": "une promesse",
+      "pt": "uma promessa"
+    },
+    {
+      "word": "l'équipe",
+      "pt": "a equipe"
+    }
+  ],
+  "question": {
+    "text": "O que Lucas não percebeu durante o ensaio?",
+    "options": [
+      "A reunião era outro dia.",
+      "O microfone dele estava ligado.",
+      "A apresentação estava errada."
+    ],
+    "answer": "O microfone dele estava ligado.",
+    "why": "A equipe inteira ouviu tudo."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille, écoute ma présentation pour la réunion.",
+      "pt": "Camille, ouça a minha apresentação para a reunião.",
+      "times": [
+        [5.45, 6.17],
+        [6.33, 6.49],
+        [6.53, 6.57],
+        [6.73, 7.21],
+        [7.29, 7.37],
+        [7.41, 7.45],
+        [7.53, 8.15]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Vas-y, je t'écoute.",
+      "pt": "Vai, estou ouvindo.",
+      "say": "[encouraging] Vas-y, je t'écoute.",
+      "times": [
+        [8.5, 8.98],
+        [9.02, 9.06],
+        [9.1, 9.78]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "« Chers collègues, à partir de lundi, tout changera ! ».",
+      "pt": "“Caros colegas, a partir de segunda, tudo vai mudar!”.",
+      "say": "[solemn] « Chers collègues, à partir de lundi, tout changera ! ».",
+      "times": [
+        [10.16, 10.43],
+        [10.55, 11.31],
+        [11.39, 11.47],
+        [11.59, 11.79],
+        [11.83, 11.87],
+        [11.95, 12.75],
+        [12.83, 12.91],
+        [12.99, 13.71]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Ah bon ? Qu'est-ce qui changera ?",
+      "pt": "Ah, é? O que vai mudar?",
+      "times": [
+        [14.12, 14.2],
+        [14.28, 14.87],
+        [14.89, 15.08],
+        [15.12, 15.16],
+        [15.24, 15.86]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "« J'arriverai à huit heures. Je serai toujours calme. »",
+      "pt": "“Eu chegarei às oito. Estarei sempre calmo.”",
+      "say": "[solemn] « J'arriverai à huit heures. Je serai toujours calme. »",
+      "times": [
+        [16.19, 16.69],
+        [16.85, 16.93],
+        [17.01, 17.17],
+        [17.25, 17.97],
+        [18.01, 18.05],
+        [18.13, 18.37],
+        [18.41, 18.77],
+        [18.89, 19.35]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Toi, à huit heures ?",
+      "pt": "Você, às oito?",
+      "say": "[laughs] Toi, à huit heures ?",
+      "times": [
+        [20.06, 20.54],
+        [20.58, 20.62],
+        [20.78, 20.94],
+        [21.02, 21.56]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Oui ! Je me coucherai plus tôt. Demain.",
+      "pt": "Sim! Vou dormir mais cedo. Amanhã.",
+      "times": [
+        [21.91, 22.5],
+        [22.52, 22.55],
+        [22.63, 22.71],
+        [22.79, 23.03],
+        [23.11, 23.19],
+        [23.27, 23.83],
+        [23.91, 24.35]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Bon. Continue !",
+      "pt": "Bom. Continue!",
+      "times": [
+        [24.72, 25.28],
+        [25.52, 26.04]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "« Nous aurons moins de réunions. Elles finiront à l'heure. »",
+      "pt": "“Teremos menos reuniões. Elas terminarão na hora.”",
+      "say": "[solemn] « Nous aurons moins de réunions. Elles finiront à l'heure. »",
+      "times": [
+        [26.43, 26.49],
+        [26.57, 26.81],
+        [26.89, 27.05],
+        [27.09, 27.13],
+        [27.21, 28.01],
+        [28.05, 28.25],
+        [28.33, 28.81],
+        [28.85, 28.89],
+        [28.93, 29.5]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Ça, c'est bien ! Tes collègues seront contents.",
+      "pt": "Isso é bom! Os seus colegas vão ficar contentes.",
+      "times": [
+        [29.91, 30.18],
+        [30.22, 30.42],
+        [30.46, 31.03],
+        [31.09, 31.14],
+        [31.22, 31.46],
+        [31.54, 31.7],
+        [31.78, 32.34]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Sauf Julien. Il parlera pendant une heure, comme toujours.",
+      "pt": "Menos o Julien. Ele vai falar durante uma hora, como sempre.",
+      "say": "[sighs] Sauf Julien. Il parlera pendant une heure, comme toujours.",
+      "times": [
+        [33.35, 33.55],
+        [33.63, 34.35],
+        [34.43, 34.51],
+        [34.59, 34.91],
+        [34.99, 35.39],
+        [35.47, 35.55],
+        [35.63, 36.03],
+        [36.07, 36.19],
+        [36.27, 36.97]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Et Karima ?",
+      "pt": "E a Karima?",
+      "times": [
+        [37.24, 37.32],
+        [37.44, 37.94]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Elle dessinera des chats dans son cahier.",
+      "pt": "Ela vai desenhar gatos no caderno.",
+      "times": [
+        [38.33, 38.45],
+        [38.53, 38.93],
+        [39.01, 39.09],
+        [39.17, 39.33],
+        [39.41, 39.49],
+        [39.57, 39.65],
+        [39.73, 40.27]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Et ton directeur ?",
+      "pt": "E o seu diretor?",
+      "times": [
+        [40.54, 40.62],
+        [40.7, 40.78],
+        [40.94, 41.64]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Monsieur Dubois ? Il dormira, comme d'habitude !",
+      "pt": "O senhor Dubois? Vai dormir, como sempre!",
+      "say": "[laughs] Monsieur Dubois ? Il dormira, comme d'habitude !",
+      "times": [
+        [42.36, 42.55],
+        [42.63, 43.48],
+        [43.54, 43.59],
+        [43.67, 44.39],
+        [44.43, 44.55],
+        [44.63, 45.43]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Il dort en réunion ?",
+      "pt": "Ele dorme em reunião?",
+      "times": [
+        [45.76, 45.84],
+        [46, 46.24],
+        [46.32, 46.4],
+        [46.48, 47.08]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Oui ! Et il ronfle. Rrr… Rrr…",
+      "pt": "Dorme! E ronca. Rrr... Rrr...",
+      "times": [
+        [47.53, 48.12],
+        [48.14, 48.17],
+        [48.25, 48.41],
+        [48.57, 49.29],
+        [49.37, 50.49],
+        [50.61, 51.51]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Lucas… pourquoi il y a des visages sur ton écran ?",
+      "pt": "Lucas... por que tem rostos na sua tela?",
+      "say": "[worried] Lucas… pourquoi il y a des visages sur ton écran ?",
+      "times": [
+        [51.86, 52.66],
+        [52.74, 52.9],
+        [52.98, 53.06],
+        [53.08, 53.1],
+        [53.12, 53.14],
+        [53.22, 53.3],
+        [53.42, 53.7],
+        [53.78, 53.86],
+        [53.94, 54.02],
+        [54.18, 54.56]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "C'est la salle de réunion. J'ai ouvert le lien pour essayer.",
+      "pt": "É a sala de reunião. Abri o link para testar.",
+      "times": [
+        [54.91, 54.99],
+        [55.03, 55.07],
+        [55.15, 55.31],
+        [55.35, 55.39],
+        [55.47, 56.19],
+        [56.27, 56.35],
+        [56.43, 56.67],
+        [56.71, 56.75],
+        [56.83, 56.99],
+        [57.07, 57.15],
+        [57.23, 57.75]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Et ils rient, les visages.",
+      "pt": "E os rostos estão rindo.",
+      "times": [
+        [58.12, 58.2],
+        [58.32, 58.44],
+        [58.56, 58.73],
+        [58.79, 58.84],
+        [58.92, 59.44]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Quels visages ? Il y a Julien, Karima, Sofia…",
+      "pt": "Que rostos? O Julien, a Karima, a Sofia...",
+      "times": [
+        [59.89, 60.05],
+        [60.13, 61.06],
+        [61.12, 61.17],
+        [61.21, 61.25],
+        [61.33, 61.41],
+        [61.57, 62.29],
+        [62.41, 63.17],
+        [63.25, 64.11]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Et un monsieur avec une cravate. Il ne rit pas, lui.",
+      "pt": "E um senhor de gravata. Ele não está rindo.",
+      "times": [
+        [64.38, 64.46],
+        [64.54, 64.62],
+        [64.74, 64.94],
+        [65.02, 65.18],
+        [65.26, 65.34],
+        [65.42, 66.3],
+        [66.34, 66.38],
+        [66.46, 66.54],
+        [66.62, 66.78],
+        [66.86, 66.97],
+        [66.99, 67.42]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Quoi ? Mais la réunion va commencer dans dix minutes !",
+      "pt": "O quê? Mas a reunião vai começar daqui a dez minutos!",
+      "say": "[shocked] Quoi ? Mais la réunion va commencer dans dix minutes !",
+      "times": [
+        [67.75, 68.52],
+        [68.58, 68.63],
+        [68.67, 68.71],
+        [68.79, 69.03],
+        [69.11, 69.19],
+        [69.23, 69.51],
+        [69.55, 69.75],
+        [69.78, 69.83],
+        [69.91, 70.55]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Ils sont en avance. Et ton micro est ouvert.",
+      "pt": "Eles chegaram antes. E o seu microfone está ligado.",
+      "times": [
+        [70.84, 70.96],
+        [71, 71.12],
+        [71.2, 71.28],
+        [71.36, 72.24],
+        [72.28, 72.32],
+        [72.4, 72.48],
+        [72.56, 72.8],
+        [72.88, 72.96],
+        [73, 73.6]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Bonjour, monsieur Dubois. Vous… avez bien dormi ?",
+      "pt": "Bom dia, senhor Dubois. O senhor... dormiu bem?",
+      "say": "[nervous] Bonjour, monsieur Dubois. Vous… avez bien dormi ?",
+      "times": [
+        [74.01, 74.37],
+        [74.41, 74.65],
+        [74.73, 75.45],
+        [75.65, 76.25],
+        [76.37, 76.49],
+        [76.54, 76.65],
+        [76.69, 77.21]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "O que Lucas promete?",
+      "options": [
+        "Falar mais",
+        "Chegar às oito",
+        "Trabalhar aos sábados"
+      ],
+      "answer": "Chegar às oito",
+      "why": "J'arriverai à huit heures.",
+      "lineId": "l7"
+    },
+    {
+      "text": "O que ele diz sobre o diretor?",
+      "options": [
+        "Que ele fala demais",
+        "Que ele chega atrasado",
+        "Que ele dorme nas reuniões"
+      ],
+      "answer": "Que ele dorme nas reuniões",
+      "why": "Il dormira, comme d'habitude.",
+      "lineId": "l17"
+    },
+    {
+      "text": "Por que os colegas já estavam lá?",
+      "options": [
+        "Lucas chamou todos.",
+        "Chegaram antes da hora.",
+        "A reunião era às oito."
+      ],
+      "answer": "Chegaram antes da hora.",
+      "why": "Ils sont en avance.",
+      "lineId": "l26"
+    }
+  ],
+  "choice": {
+    "prompt": "Segunda-feira chegou. Lucas pergunta o que fazer primeiro. Ouça e escolha.",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-44-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "À huit heures, je serai au bureau. À neuf heures, il y aura la réunion.",
+        "pt": "Às oito, estarei no escritório. Às nove, vai ter a reunião.",
+        "times": [
+          [0.3, 0.46],
+          [0.51, 0.62],
+          [0.7, 1.1],
+          [1.18, 1.26],
+          [1.34, 1.5],
+          [1.54, 1.58],
+          [1.66, 2.38],
+          [2.42, 2.46],
+          [2.54, 2.7],
+          [2.74, 3.18],
+          [3.22, 3.26],
+          [3.34, 3.39],
+          [3.45, 3.5],
+          [3.54, 3.58],
+          [3.66, 4.52]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Monsieur Dubois arrivera à huit heures et quart. Il voudra me parler.",
+        "pt": "O senhor Dubois vai chegar às oito e quinze. Ele vai querer falar comigo.",
+        "times": [
+          [4.79, 5.03],
+          [5.15, 5.43],
+          [5.51, 5.83],
+          [5.91, 5.99],
+          [6.03, 6.15],
+          [6.23, 6.39],
+          [6.43, 6.47],
+          [6.51, 7.11],
+          [7.19, 7.27],
+          [7.32, 7.51],
+          [7.59, 7.67],
+          [7.71, 8.17]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Je veux faire la paix avant la réunion !",
+        "pt": "Quero fazer as pazes antes da reunião!",
+        "times": [
+          [8.64, 8.72],
+          [8.8, 8.96],
+          [9, 9.12],
+          [9.2, 9.36],
+          [9.4, 9.68],
+          [9.8, 10],
+          [10.08, 10.16],
+          [10.24, 10.8]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Tu arriveras à neuf heures.",
+        "pt": "Você vai chegar às nove.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "« Je serai toujours à l'heure »… et j'ai raté ma promesse le premier jour.",
+            "pt": "“Estarei sempre na hora”... e quebrei a promessa no primeiro dia.",
+            "say": "[sighs] « Je serai toujours à l'heure »… et j'ai raté ma promesse le premier jour.",
+            "times": [
+              [12.64, 12.76],
+              [12.84, 13.08],
+              [13.16, 13.64],
+              [13.68, 13.72],
+              [13.76, 14.88],
+              [14.94, 15],
+              [15.24, 15.4],
+              [15.48, 15.72],
+              [15.76, 15.8],
+              [15.88, 16.2],
+              [16.28, 16.36],
+              [16.44, 16.68],
+              [16.76, 17.24]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Tu lui parleras pendant la réunion.",
+        "pt": "Você vai falar com ele durante a reunião.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Devant tout le monde ? Et avec le micro ? Oh, Lucas !",
+            "pt": "Na frente de todo mundo? E com o microfone? Ah, Lucas!",
+            "say": "[surprised] Devant tout le monde ? Et avec le micro ? Oh, Lucas !",
+            "times": [
+              [18.4, 18.72],
+              [18.8, 18.88],
+              [18.91, 18.93],
+              [18.96, 19.71],
+              [19.73, 19.76],
+              [19.88, 20],
+              [20.04, 20.08],
+              [20.16, 21.07],
+              [21.17, 21.32],
+              [21.36, 22.32]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Tu lui feras un café à huit heures et quart.",
+        "pt": "Você vai fazer um café para ele às oito e quinze.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Il a ri ! Il a dit : « Je dormirai moins si vous parlez moins ! ».",
+            "pt": "Ele riu! Disse: “Vou dormir menos se o senhor falar menos!”.",
+            "say": "[excited] Il a ri ! Il a dit : « Je dormirai moins si vous parlez moins ! ».",
+            "times": [
+              [23.4, 23.48],
+              [23.56, 23.64],
+              [23.72, 24.31],
+              [24.33, 24.36],
+              [24.44, 24.52],
+              [24.6, 25.11],
+              [25.14, 25.24],
+              [25.28, 25.72],
+              [25.76, 26.04],
+              [26.08, 26.12],
+              [26.24, 26.36],
+              [26.44, 26.68],
+              [26.72, 27.28]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Camille",
+            "text": "C'est une belle promesse !",
+            "pt": "É uma bela promessa!",
+            "times": [
+              [27.57, 27.81],
+              [27.93, 28.05],
+              [28.1, 28.21],
+              [28.29, 29.09]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

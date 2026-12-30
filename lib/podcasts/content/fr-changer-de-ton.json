@@ -1,0 +1,743 @@
+{
+  "id": "fr-changer-de-ton",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-379",
+  "title": "Changer de ton",
+  "titlePt": "Mudar de tom",
+  "goal": "Ajude o Lucas a falar no tom certo, ao vivo, no rádio.",
+  "image": {
+    "src": "/images/lessons/musica-tema-76.webp",
+    "alt": "Camille e Lucas jantam com muitos convidados numa mesa redonda"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-76.mp3",
+  "duration": 91.44,
+  "words": [
+    {
+      "word": "une table ronde",
+      "pt": "uma mesa-redonda"
+    },
+    {
+      "word": "en direct",
+      "pt": "ao vivo"
+    },
+    {
+      "word": "soutenu",
+      "pt": "formal"
+    },
+    {
+      "word": "un auditeur",
+      "pt": "um ouvinte"
+    }
+  ],
+  "question": {
+    "text": "Quel est le problème de Lucas pendant l'émission ?",
+    "options": [
+      "Il a oublié le sujet.",
+      "Il parle trop bas.",
+      "Il mélange les registres."
+    ],
+    "answer": "Il mélange les registres.",
+    "why": "Ele oscila entre gíria demais e formalidade demais."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Lucas, tu m'entends dans l'oreillette ? Tu passes à l'antenne dans dix secondes.",
+      "pt": "Lucas, está me ouvindo no fone? Você entra no ar em dez segundos.",
+      "say": "[whispers] Lucas, tu m'entends dans l'oreillette ? Tu passes à l'antenne dans dix secondes.",
+      "times": [
+        [5.53, 6.17],
+        [6.25, 6.33],
+        [6.37, 6.65],
+        [6.69, 6.77],
+        [6.81, 7.74],
+        [7.8, 7.85],
+        [7.97, 8.09],
+        [8.12, 8.14],
+        [8.17, 8.49],
+        [8.57, 8.73],
+        [8.77, 8.89],
+        [9.09, 9.61]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "J'ai la trouille !",
+      "pt": "Estou morrendo de medo, cara!",
+      "say": "[panicked] J'ai la trouille !",
+      "times": [
+        [10.02, 10.1],
+        [10.18, 10.26],
+        [10.34, 11.03]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "À la radio, on dit : « Je suis un peu ému ».",
+      "pt": "No rádio, se diz: “Estou um pouco emocionado”.",
+      "say": "[whispers] À la radio, on dit : « Je suis un peu ému ».",
+      "times": [
+        [11.46, 11.48],
+        [11.55, 11.63],
+        [11.83, 12.19],
+        [12.27, 12.35],
+        [12.43, 12.85],
+        [12.87, 12.99],
+        [13.03, 13.23],
+        [13.31, 13.39],
+        [13.43, 13.51],
+        [13.55, 14.17]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "« Bonsoir à toutes et à tous. Je suis un peu ému. »",
+      "pt": "“Boa noite a todas e a todos. Estou um pouco emocionado.”",
+      "say": "[solemn] « Bonsoir à toutes et à tous. Je suis un peu ému. »",
+      "times": [
+        [14.51, 14.84],
+        [14.92, 15],
+        [15.08, 15.24],
+        [15.28, 15.32],
+        [15.36, 15.4],
+        [15.48, 15.88],
+        [16.44, 16.6],
+        [16.64, 16.84],
+        [16.92, 17],
+        [17.04, 17.12],
+        [17.16, 17.69]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Parfait. Le sujet : « Comment avez-vous appris à vivre ici ? ».",
+      "pt": "Perfeito. O tema: “Como o senhor aprendeu a viver aqui?”.",
+      "say": "[whispers] Parfait. Le sujet : « Comment avez-vous appris à vivre ici ? ».",
+      "times": [
+        [18.26, 18.85],
+        [18.89, 18.93],
+        [19.01, 19.79],
+        [19.86, 20.05],
+        [20.17, 20.45],
+        [20.53, 20.77],
+        [20.81, 20.85],
+        [20.93, 21.09],
+        [21.17, 21.77]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "J'ai appris ?",
+      "pt": "Eu aprendi?",
+      "say": "[whispers] J'ai appris ?",
+      "times": [
+        [22.2, 22.3],
+        [22.38, 22.95]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Fais semblant !",
+      "pt": "Finja!",
+      "say": "[whispers] Fais semblant !",
+      "times": [
+        [23.35, 23.51],
+        [23.67, 24.29]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "« Au début, j'étais complètement paumé. »",
+      "pt": "“No começo, eu estava completamente perdidão.”",
+      "say": "[relaxed] « Au début, j'étais complètement paumé. »",
+      "times": [
+        [24.67, 24.72],
+        [24.8, 25.36],
+        [25.4, 25.84],
+        [25.96, 26.4],
+        [26.48, 26.99]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Non ! « Désorienté » !",
+      "pt": "Não! “Desorientado”!",
+      "say": "[whispers] Non ! « Désorienté » !",
+      "times": [
+        [27.63, 28.03],
+        [28.04, 29.11]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "C'est pareil !",
+      "pt": "Dá na mesma!",
+      "say": "[whispers] C'est pareil !",
+      "times": [
+        [29.57, 29.62],
+        [29.78, 30.33]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Pas à vingt heures !",
+      "pt": "Às oito da noite, não!",
+      "say": "[whispers] Pas à vingt heures !",
+      "times": [
+        [30.67, 30.75],
+        [30.83, 30.91],
+        [30.99, 31.15],
+        [31.23, 31.74]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "« Je veux dire : désorienté. Si l'on ne m'avait pas aidé, je serais reparti. »",
+      "pt": "“Quero dizer: desorientado. Se não tivessem me ajudado, eu teria ido embora.”",
+      "say": "[solemn] « Je veux dire : désorienté. Si l'on ne m'avait pas aidé, je serais reparti. »",
+      "times": [
+        [32.1, 32.16],
+        [32.2, 32.28],
+        [32.44, 33.03],
+        [33.05, 33.8],
+        [34.28, 34.36],
+        [34.44, 34.52],
+        [34.55, 34.57],
+        [34.6, 34.84],
+        [34.88, 34.92],
+        [35, 35.64],
+        [35.68, 35.72],
+        [35.8, 35.96],
+        [36, 36.63]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Très beau ! Continue !",
+      "pt": "Muito bonito! Continue!",
+      "say": "[excited] Très beau ! Continue !",
+      "times": [
+        [37.01, 37.17],
+        [37.33, 37.97],
+        [38.13, 38.48]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "« Bien que j'aie fait des erreurs, j'ai rencontré des gens formidables. »",
+      "pt": "“Embora eu tenha cometido erros, conheci pessoas formidáveis.”",
+      "say": "[solemn] « Bien que j'aie fait des erreurs, j'ai rencontré des gens formidables. »",
+      "times": [
+        [38.84, 38.94],
+        [39.02, 39.05],
+        [39.07, 39.18],
+        [39.26, 39.34],
+        [39.42, 39.5],
+        [39.58, 40.3],
+        [40.34, 40.46],
+        [40.54, 40.94],
+        [40.98, 41.02],
+        [41.1, 41.34],
+        [41.42, 42.2]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Magnifique. Tu parles comme un ministre.",
+      "pt": "Magnífico. Você fala como um ministro.",
+      "say": "[impressed] Magnifique. Tu parles comme un ministre.",
+      "times": [
+        [42.63, 43.51],
+        [43.59, 43.67],
+        [43.75, 44.07],
+        [44.11, 44.23],
+        [44.27, 44.31],
+        [44.39, 45.15]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Je peux boire de l'eau ?",
+      "pt": "Posso beber água?",
+      "say": "[whispers] Je peux boire de l'eau ?",
+      "times": [
+        [45.57, 45.6],
+        [45.68, 45.76],
+        [45.84, 46.08],
+        [46.12, 46.16],
+        [46.24, 46.55]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Oui, mais loin du micro !",
+      "pt": "Pode, mas longe do microfone!",
+      "say": "[whispers] Oui, mais loin du micro !",
+      "times": [
+        [46.97, 47.37],
+        [47.41, 47.53],
+        [47.61, 47.77],
+        [47.85, 47.93],
+        [48.01, 48.66]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "« Quand j'aurai quitté ce studio, je ne regretterai rien. »",
+      "pt": "“Quando eu tiver saído deste estúdio, não vou me arrepender de nada.”",
+      "say": "[dramatic] « Quand j'aurai quitté ce studio, je ne regretterai rien. »",
+      "times": [
+        [48.95, 49.06],
+        [49.1, 49.38],
+        [49.42, 49.7],
+        [49.74, 49.78],
+        [49.86, 50.66],
+        [50.7, 50.74],
+        [50.82, 50.9],
+        [50.98, 51.46],
+        [51.62, 52.39]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Attention, trop solennel. On dirait que tu meurs.",
+      "pt": "Cuidado, solene demais. Parece que você está morrendo.",
+      "times": [
+        [52.94, 53.07],
+        [53.11, 53.31],
+        [53.39, 54.03],
+        [54.07, 54.11],
+        [54.19, 54.35],
+        [54.39, 54.43],
+        [54.51, 54.59],
+        [54.67, 55.21]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "J'ai fait du théâtre.",
+      "pt": "Eu fiz teatro.",
+      "say": "[whispers] J'ai fait du théâtre.",
+      "times": [
+        [55.56, 55.72],
+        [55.8, 55.88],
+        [55.96, 56.04],
+        [56.12, 56.7]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Une fois. Tu jouais un arbre !",
+      "pt": "Uma vez. Você fazia uma árvore!",
+      "say": "[whispers] Une fois. Tu jouais un arbre !",
+      "times": [
+        [57.29, 57.33],
+        [57.41, 57.97],
+        [58.05, 58.13],
+        [58.21, 58.45],
+        [58.53, 58.61],
+        [58.69, 59.37]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "« Je veux dire que… je regretterai un peu le café. »",
+      "pt": "“Quer dizer que... vou sentir um pouco de falta do café.”",
+      "times": [
+        [59.68, 59.74],
+        [59.78, 59.9],
+        [60.02, 60.14],
+        [60.26, 61.02],
+        [61.1, 61.18],
+        [61.26, 61.66],
+        [61.74, 61.82],
+        [61.86, 61.94],
+        [61.98, 62.06],
+        [62.14, 62.57]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Mieux !",
+      "pt": "Melhor!",
+      "say": "[laughs] Mieux !",
+      "times": [
+        [63.55, 64.15]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "« On m'a demandé si je m'étais senti seul. »",
+      "pt": "“Me perguntaram se eu tinha me sentido sozinho.”",
+      "times": [
+        [64.42, 64.48],
+        [64.52, 64.64],
+        [64.76, 64.96],
+        [65.04, 65.12],
+        [65.16, 65.2],
+        [65.24, 65.44],
+        [65.48, 65.84],
+        [65.88, 66.32]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Et alors ? Réponds !",
+      "pt": "E então? Responda!",
+      "say": "[whispers] Et alors ? Réponds !",
+      "times": [
+        [66.72, 66.74],
+        [66.81, 67.53],
+        [67.61, 68.12]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "« Parfois. Mais mon amie avait un chat, et le chat avait toujours faim. »",
+      "pt": "“Às vezes. Mas a minha amiga tinha um gato, e o gato estava sempre com fome.”",
+      "say": "[warmly] « Parfois. Mais mon amie avait un chat, et le chat avait toujours faim. »",
+      "times": [
+        [68.58, 69.38],
+        [69.5, 69.62],
+        [69.7, 69.78],
+        [69.86, 70.02],
+        [70.1, 70.26],
+        [70.34, 70.42],
+        [70.54, 70.98],
+        [71.02, 71.06],
+        [71.14, 71.22],
+        [71.3, 71.46],
+        [71.5, 71.78],
+        [71.83, 72.18],
+        [72.23, 72.53]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Oh… C'est joli, ça.",
+      "pt": "Ah... Que bonito.",
+      "say": "[moved] Oh… C'est joli, ça.",
+      "times": [
+        [72.99, 73.71],
+        [73.76, 73.87],
+        [73.91, 74.27],
+        [74.35, 74.81]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "« Bref, c'est super chouette, les amis ! »",
+      "pt": "“Enfim, é superlegal, galera!”",
+      "say": "[cheerfully] « Bref, c'est super chouette, les amis ! »",
+      "times": [
+        [75.13, 75.72],
+        [75.8, 75.96],
+        [76.12, 76.28],
+        [76.36, 76.6],
+        [76.64, 76.68],
+        [76.76, 77.17]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Trop familier ! Entre les deux, Lucas ! Entre les deux !",
+      "pt": "Informal demais! No meio-termo, Lucas! No meio-termo!",
+      "say": "[whispers] Trop familier ! Entre les deux, Lucas ! Entre les deux !",
+      "times": [
+        [77.56, 77.73],
+        [77.77, 78.69],
+        [78.77, 78.85],
+        [78.93, 79.09],
+        [79.13, 79.29],
+        [79.33, 79.97],
+        [80.05, 80.13],
+        [80.21, 80.29],
+        [80.37, 80.78]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "« Une auditrice me demande qui me parle dans l'oreille. »",
+      "pt": "“Uma ouvinte me pergunta quem está falando no meu ouvido.”",
+      "say": "[confused] « Une auditrice me demande qui me parle dans l'oreille. »",
+      "times": [
+        [81.08, 81.18],
+        [81.26, 81.66],
+        [81.74, 81.82],
+        [81.98, 82.22],
+        [82.3, 82.46],
+        [82.54, 82.62],
+        [82.7, 82.86],
+        [82.9, 82.98],
+        [83.02, 83.56]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Comment le sait-elle ?",
+      "pt": "Como ela sabe?",
+      "say": "[worried] Comment le sait-elle ?",
+      "times": [
+        [84.18, 84.23],
+        [84.27, 84.31],
+        [84.35, 85.01]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "« Elle t'entend, Camille. Toute la France t'entend. C'est ton micro qui est branché. »",
+      "pt": "“Ela está te ouvindo, Camille. A França inteira está te ouvindo. O microfone ligado é o seu.”",
+      "say": "[laughs] « Elle t'entend, Camille. Toute la France t'entend. C'est ton micro qui est branché. »",
+      "times": [
+        [85.92, 86.08],
+        [86.16, 86.56],
+        [86.68, 87.28],
+        [87.36, 87.52],
+        [87.56, 87.6],
+        [87.68, 88],
+        [88.08, 88.8],
+        [88.83, 88.88],
+        [88.96, 89.04],
+        [89.2, 89.36],
+        [89.4, 89.44],
+        [89.48, 89.52],
+        [89.68, 90.24]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Que veut dire « avoir la trouille » ?",
+      "options": [
+        "Avoir froid",
+        "Avoir peur",
+        "Avoir faim"
+      ],
+      "answer": "Avoir peur",
+      "why": "É informal. No rádio, Camille sugere “je suis un peu ému”.",
+      "lineId": "l4"
+    },
+    {
+      "text": "Pourquoi Lucas est-il resté, d'après lui ?",
+      "options": [
+        "Il aimait la radio.",
+        "On l'a aidé.",
+        "Il avait un bon salaire."
+      ],
+      "answer": "On l'a aidé.",
+      "why": "Si l'on ne m'avait pas aidé, je serais reparti.",
+      "lineId": "l14"
+    },
+    {
+      "text": "Quelle est la surprise finale ?",
+      "options": [
+        "Les auditeurs entendent aussi Camille.",
+        "L'émission est annulée.",
+        "Lucas a perdu sa voix."
+      ],
+      "answer": "Les auditeurs entendent aussi Camille.",
+      "why": "O microfone dela estava ligado o tempo todo.",
+      "lineId": "l34"
+    }
+  ],
+  "choice": {
+    "prompt": "Última pergunta ao vivo: que conselho dar a quem chega? Ouça e ajude Lucas a achar o tom.",
+    "caller": "Camille",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-76-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Il faut un ton courant : ni un discours officiel, ni une conversation au bar.",
+        "pt": "É preciso um tom neutro: nem discurso oficial, nem conversa de bar.",
+        "times": [
+          [0.3, 0.46],
+          [0.54, 0.62],
+          [0.66, 0.7],
+          [0.78, 0.94],
+          [1.02, 1.78],
+          [1.82, 1.98],
+          [2.02, 2.06],
+          [2.18, 2.38],
+          [2.46, 3.26],
+          [3.42, 3.5],
+          [3.58, 3.66],
+          [3.74, 4.22],
+          [4.3, 4.38],
+          [4.54, 4.96]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Je veux leur dire de ne pas avoir peur des erreurs.",
+        "pt": "Quero dizer a eles para não terem medo de errar.",
+        "times": [
+          [5.43, 5.51],
+          [5.55, 5.63],
+          [5.67, 5.83],
+          [5.91, 6.15],
+          [6.19, 6.23],
+          [6.31, 6.47],
+          [6.55, 6.63],
+          [6.71, 6.95],
+          [6.99, 7.11],
+          [7.19, 7.35],
+          [7.47, 7.99]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Flippez pas, les gars, on se plante tous !",
+        "pt": "Não pirem, galera, todo mundo quebra a cara!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "C'est sympa, mais la directrice de la radio vient d'avaler son café de travers.",
+            "pt": "É simpático, mas a diretora da rádio acaba de engasgar com o café.",
+            "say": "[laughs] C'est sympa, mais la directrice de la radio vient d'avaler son café de travers.",
+            "times": [
+              [9.87, 10.03],
+              [10.11, 10.59],
+              [10.67, 10.91],
+              [10.99, 11.07],
+              [11.15, 11.63],
+              [11.67, 11.71],
+              [11.75, 11.79],
+              [11.87, 12.19],
+              [12.23, 12.43],
+              [12.48, 12.75],
+              [12.83, 12.91],
+              [12.99, 13.23],
+              [13.27, 13.31],
+              [13.35, 14.03]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Je vous saurais gré de bien vouloir ne point redouter l'erreur.",
+        "pt": "Eu lhes ficaria grato se tivessem a bondade de não temer o erro.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Un auditeur demande de quel siècle je viens.",
+            "pt": "Um ouvinte pergunta de que século eu venho.",
+            "say": "[sighs] Un auditeur demande de quel siècle je viens.",
+            "times": [
+              [16.07, 16.15],
+              [16.23, 16.63],
+              [16.71, 17.11],
+              [17.19, 17.27],
+              [17.39, 17.51],
+              [17.67, 17.99],
+              [18.07, 18.15],
+              [18.23, 18.71]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "N'ayez pas peur de vous tromper : c'est comme cela qu'on apprend.",
+        "pt": "Não tenham medo de errar: é assim que se aprende.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Parfait. J'ai la larme à l'œil.",
+            "pt": "Perfeito. Estou com lágrimas nos olhos.",
+            "say": "[excited] Parfait. J'ai la larme à l'œil.",
+            "times": [
+              [19.98, 20.51],
+              [20.83, 20.99],
+              [21.07, 21.15],
+              [21.23, 21.47],
+              [21.55, 21.58],
+              [21.6, 22.17]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Lucas",
+            "text": "Toute la France aussi, Camille. Ton micro !",
+            "pt": "A França inteira também, Camille. O microfone!",
+            "times": [
+              [22.52, 22.68],
+              [22.76, 22.84],
+              [22.96, 23.08],
+              [23.2, 23.44],
+              [23.48, 24.04],
+              [24.2, 24.36],
+              [24.56, 25]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

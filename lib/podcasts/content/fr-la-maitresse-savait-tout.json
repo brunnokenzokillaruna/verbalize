@@ -1,0 +1,641 @@
+{
+  "id": "fr-la-maitresse-savait-tout",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-139",
+  "title": "La maîtresse savait tout",
+  "titlePt": "A professora sabia de tudo",
+  "goal": "Descubra como a professora do Lucas sabia tudo sobre ele.",
+  "image": {
+    "src": "/images/lessons/musica-tema-34.webp",
+    "alt": "Lucas ouve música na janela e lembra de quando era menino"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-34.mp3",
+  "duration": 77.6,
+  "words": [
+    {
+      "word": "la maîtresse",
+      "pt": "a professora"
+    },
+    {
+      "word": "la récré",
+      "pt": "o recreio"
+    },
+    {
+      "word": "sévère",
+      "pt": "rigoroso, rigorosa"
+    },
+    {
+      "word": "un secret",
+      "pt": "um segredo"
+    }
+  ],
+  "question": {
+    "text": "O que intrigava o pequeno Lucas?",
+    "options": [
+      "Os amigos mudavam de escola.",
+      "A professora sabia tudo da vida dele.",
+      "A escola não tinha recreio."
+    ],
+    "answer": "A professora sabia tudo da vida dele.",
+    "why": "Ela sabia o que ele comia, quando dormia, tudo."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Tu étais comment, quand tu étais petit ?",
+      "pt": "Como você era quando era pequeno?",
+      "times": [
+        [5.45, 5.61],
+        [5.73, 5.85],
+        [6.01, 6.33],
+        [6.37, 6.49],
+        [6.53, 6.57],
+        [6.65, 6.81],
+        [6.89, 7.37]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "J'étais petit, avec de grandes oreilles. Et je détestais l'école.",
+      "pt": "Eu era pequeno, com orelhas grandes. E detestava a escola.",
+      "say": "[laughs] J'étais petit, avec de grandes oreilles. Et je détestais l'école.",
+      "times": [
+        [8.42, 8.74],
+        [8.86, 9.38],
+        [9.5, 9.62],
+        [9.7, 9.86],
+        [10.02, 10.26],
+        [10.34, 10.94],
+        [11.14, 11.22],
+        [11.3, 11.38],
+        [11.54, 12.1],
+        [12.15, 12.8]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Moi, j'adorais la récré ! On jouait, on courait, on criait.",
+      "pt": "Eu adorava o recreio! A gente brincava, corria, gritava.",
+      "say": "[excited] Moi, j'adorais la récré ! On jouait, on courait, on criait.",
+      "times": [
+        [13.23, 13.55],
+        [13.71, 14.43],
+        [14.47, 14.51],
+        [14.59, 15.36],
+        [15.42, 15.47],
+        [15.63, 16.11],
+        [16.23, 16.35],
+        [16.47, 16.91],
+        [16.99, 17.07],
+        [17.15, 17.85]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Tu étais une bonne élève ?",
+      "pt": "Você era boa aluna?",
+      "times": [
+        [18.2, 18.28],
+        [18.36, 18.6],
+        [18.68, 18.76],
+        [18.8, 18.88],
+        [18.92, 19.46]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Euh… je parlais beaucoup. Surtout pendant les dictées.",
+      "pt": "É... eu falava muito. Principalmente nos ditados.",
+      "say": "[hesitates] Euh… je parlais beaucoup. Surtout pendant les dictées.",
+      "times": [
+        [19.81, 20.61],
+        [20.85, 21.01],
+        [21.17, 21.57],
+        [21.61, 22.05],
+        [22.45, 22.77],
+        [22.85, 23.01],
+        [23.05, 23.09],
+        [23.17, 23.79]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Moi aussi, j'aimais la récré. Mais ma maîtresse était très sévère.",
+      "pt": "Eu também gostava do recreio. Mas a minha professora era muito rigorosa.",
+      "times": [
+        [24.14, 24.22],
+        [24.34, 24.57],
+        [24.59, 24.82],
+        [24.86, 24.94],
+        [25.02, 25.74],
+        [25.82, 25.9],
+        [25.94, 25.98],
+        [26.06, 26.46],
+        [26.54, 26.86],
+        [26.94, 27.18],
+        [27.22, 27.9]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Qu'est-ce qu'elle faisait ?",
+      "pt": "O que ela fazia?",
+      "times": [
+        [28.23, 28.39],
+        [28.44, 28.55],
+        [28.63, 29.03]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Elle savait tout ! Tous les matins, elle disait : « Lucas, tu n'as pas fini ton lait ».",
+      "pt": "Ela sabia de tudo! Toda manhã, ela dizia: “Lucas, você não terminou o seu leite”.",
+      "say": "[mysterious] Elle savait tout ! Tous les matins, elle disait : « Lucas, tu n'as pas fini ton lait ».",
+      "times": [
+        [29.52, 29.68],
+        [29.76, 30.16],
+        [30.28, 31.07],
+        [31.09, 31.2],
+        [31.24, 31.28],
+        [31.36, 31.76],
+        [31.84, 31.92],
+        [32.04, 32.85],
+        [32.9, 33.52],
+        [33.6, 33.68],
+        [33.71, 33.92],
+        [33.96, 34],
+        [34.08, 34.32],
+        [34.4, 34.48],
+        [34.52, 34.96]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "C'était vrai ?",
+      "pt": "Era verdade?",
+      "say": "[curious] C'était vrai ?",
+      "times": [
+        [35.37, 35.61],
+        [35.69, 36.18]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Oui ! Et le lundi, elle disait : « Tu regardais encore la télé à dix heures ! ».",
+      "pt": "Sim! E às segundas ela dizia: “Você ainda estava vendo televisão às dez!”.",
+      "say": "[imitating a stern teacher] Oui ! Et le lundi, elle disait : « Tu regardais encore la télé à dix heures ! ».",
+      "times": [
+        [36.58, 37.25],
+        [37.27, 37.3],
+        [37.38, 37.46],
+        [37.5, 37.94],
+        [38.02, 38.1],
+        [38.18, 39.01],
+        [39.04, 39.14],
+        [39.22, 39.62],
+        [39.7, 40.02],
+        [40.06, 40.1],
+        [40.18, 40.42],
+        [40.5, 40.58],
+        [40.62, 40.74],
+        [40.82, 41.36]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Elle avait une caméra chez toi ?",
+      "pt": "Ela tinha uma câmera na sua casa?",
+      "times": [
+        [41.85, 41.91],
+        [41.95, 42.11],
+        [42.23, 42.35],
+        [42.43, 42.83],
+        [42.91, 43.07],
+        [43.15, 43.53]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Je la cherchais tous les soirs, sous mon lit !",
+      "pt": "Eu procurava todas as noites, embaixo da cama!",
+      "times": [
+        [43.88, 43.96],
+        [44.04, 44.12],
+        [44.2, 44.6],
+        [44.65, 44.76],
+        [44.84, 44.92],
+        [45, 45.56],
+        [45.64, 45.72],
+        [45.8, 45.96],
+        [46.04, 46.26]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "C'était une sorcière !",
+      "pt": "Era uma bruxa!",
+      "say": "[gasps] C'était une sorcière !",
+      "times": [
+        [47.2, 47.41],
+        [47.49, 47.57],
+        [47.61, 48.47]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Je le croyais ! Mes amis avaient peur pour moi.",
+      "pt": "Eu acreditava nisso! Os meus amigos tinham medo por mim.",
+      "times": [
+        [48.86, 48.94],
+        [48.98, 49.02],
+        [49.1, 49.98],
+        [50.06, 50.14],
+        [50.22, 50.38],
+        [50.42, 50.7],
+        [50.74, 51.02],
+        [51.1, 51.18],
+        [51.22, 51.68]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Et elle était comment ?",
+      "pt": "E como ela era?",
+      "times": [
+        [51.99, 52.31],
+        [52.39, 52.47],
+        [52.59, 52.71],
+        [52.87, 53.21]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Grande, avec des lunettes. Et elle connaissait ma pizza préférée !",
+      "pt": "Alta, de óculos. E sabia qual era a minha pizza preferida!",
+      "times": [
+        [53.6, 54.32],
+        [54.44, 54.56],
+        [54.6, 54.64],
+        [54.72, 55.6],
+        [55.64, 55.68],
+        [55.8, 55.92],
+        [56, 56.4],
+        [56.48, 56.56],
+        [56.64, 56.96],
+        [57.04, 57.74]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Et tes devoirs ?",
+      "pt": "E as suas lições?",
+      "times": [
+        [58.09, 58.17],
+        [58.25, 58.33],
+        [58.41, 58.97]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Je ne pouvais pas mentir. Un jour, j'ai dit : « Le chien a mangé mon cahier ».",
+      "pt": "Eu não podia mentir. Um dia, eu disse: “O cachorro comeu o meu caderno”.",
+      "say": "[embarrassed] Je ne pouvais pas mentir. Un jour, j'ai dit : « Le chien a mangé mon cahier ».",
+      "times": [
+        [59.46, 59.54],
+        [59.62, 59.7],
+        [59.74, 60.02],
+        [60.06, 60.1],
+        [60.18, 61.14],
+        [61.22, 61.3],
+        [61.38, 61.86],
+        [61.9, 62.1],
+        [62.22, 62.84],
+        [62.86, 62.98],
+        [63.06, 63.3],
+        [63.34, 63.38],
+        [63.42, 63.7],
+        [63.78, 63.86],
+        [63.9, 64.36]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Et alors ?",
+      "pt": "E aí?",
+      "times": [
+        [64.75, 64.83],
+        [64.91, 65.41]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Elle a posé son stylo. Elle m'a regardé…",
+      "pt": "Ela pousou a caneta. Olhou para mim...",
+      "times": [
+        [65.76, 65.88],
+        [65.96, 66.04],
+        [66.2, 66.36],
+        [66.44, 66.52],
+        [66.64, 67.48],
+        [67.51, 67.56],
+        [67.64, 67.72],
+        [67.8, 68.56]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Oh là là…",
+      "pt": "Ai, ai, ai...",
+      "say": "[nervous] Oh là là…",
+      "times": [
+        [69.06, 69.09],
+        [69.17, 69.25],
+        [69.41, 69.83]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Elle a dit : « Nous n'avons pas de chien, Lucas ».",
+      "pt": "Ela disse: “Nós não temos cachorro, Lucas”.",
+      "times": [
+        [70.14, 70.26],
+        [70.3, 70.38],
+        [70.46, 71.29],
+        [71.32, 71.42],
+        [71.47, 71.82],
+        [71.86, 71.9],
+        [71.98, 72.14],
+        [72.22, 72.5],
+        [72.54, 73.04]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Nous ?",
+      "pt": "Nós?",
+      "say": "[confused] Nous ?",
+      "times": [
+        [73.78, 74.05]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Oui. « Nous ».",
+      "pt": "Sim. “Nós”.",
+      "say": "[laughs] Oui. « Nous ».",
+      "times": [
+        [74.96, 75.52],
+        [75.76, 76.4]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Do que Camille gostava na escola?",
+      "options": [
+        "Do recreio",
+        "Das lições",
+        "Da professora"
+      ],
+      "answer": "Do recreio",
+      "why": "J'adorais la récré.",
+      "lineId": "l5"
+    },
+    {
+      "text": "O que a professora dizia toda manhã?",
+      "options": [
+        "Que ele era o melhor aluno",
+        "Que ele não tinha terminado o leite",
+        "Que ele estava atrasado"
+      ],
+      "answer": "Que ele não tinha terminado o leite",
+      "why": "Tu n'as pas fini ton lait.",
+      "lineId": "l10"
+    },
+    {
+      "text": "O que os amigos sentiam?",
+      "options": [
+        "Raiva dela",
+        "Medo por ele",
+        "Inveja dele"
+      ],
+      "answer": "Medo por ele",
+      "why": "Mes amis avaient peur pour moi.",
+      "lineId": "l16"
+    }
+  ],
+  "choice": {
+    "prompt": "“Nós não temos cachorro.” Aposte: como a professora sabia de tudo?",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-34-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Le soir, je rentrais à la maison en voiture… avec la maîtresse.",
+        "pt": "No fim da tarde, eu voltava para casa de carro... com a professora.",
+        "times": [
+          [0.3, 0.46],
+          [0.54, 1.1],
+          [1.18, 1.26],
+          [1.34, 1.61],
+          [1.63, 1.66],
+          [1.7, 1.74],
+          [1.82, 2.14],
+          [2.18, 2.22],
+          [2.26, 3.26],
+          [3.38, 3.5],
+          [3.54, 3.58],
+          [3.62, 4.34]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Et elle préparait mon dîner.",
+        "pt": "E ela preparava o meu jantar.",
+        "times": [
+          [4.79, 4.87],
+          [4.95, 5.03],
+          [5.11, 5.51],
+          [5.59, 5.67],
+          [5.71, 6.17]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Je crois que je comprends !",
+        "pt": "Acho que entendi!",
+        "times": [
+          [6.48, 6.72],
+          [6.8, 6.96],
+          [7, 7.04],
+          [7.12, 7.2],
+          [7.32, 7.92]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "C'était sa voisine !",
+        "pt": "Era a vizinha dele!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Une voisine qui préparait son dîner tous les soirs ? Écoute encore !",
+            "pt": "Uma vizinha que preparava o jantar dele todas as noites? Ouça de novo!",
+            "say": "[laughs] Une voisine qui préparait son dîner tous les soirs ? Écoute encore !",
+            "times": [
+              [9.72, 9.88],
+              [9.92, 10.28],
+              [10.36, 10.44],
+              [10.52, 10.84],
+              [10.92, 11],
+              [11.04, 11.32],
+              [11.35, 11.4],
+              [11.48, 11.56],
+              [11.64, 12.41],
+              [12.47, 12.68],
+              [12.8, 13.32]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "C'était sa mère !",
+        "pt": "Era a mãe dele!",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Oui ! À l'école, je devais dire « madame ». À la maison, « maman ».",
+            "pt": "Sim! Na escola eu tinha que dizer “senhora”. Em casa, “mamãe”.",
+            "say": "[excited] Oui ! À l'école, je devais dire « madame ». À la maison, « maman ».",
+            "times": [
+              [14.4, 15.07],
+              [15.09, 15.12],
+              [15.16, 15.68],
+              [15.72, 15.76],
+              [15.84, 16],
+              [16.12, 16.24],
+              [16.4, 17.23],
+              [17.25, 17.28],
+              [17.32, 17.36],
+              [17.44, 18],
+              [18.08, 18.68]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Camille",
+            "text": "Et maintenant ?",
+            "pt": "E agora?",
+            "times": [
+              [18.97, 19.13],
+              [19.21, 19.85]
+            ]
+          },
+          {
+            "id": "f2-3",
+            "speaker": "Lucas",
+            "text": "Maintenant, au téléphone, elle me demande encore si j'ai fini mon lait !",
+            "pt": "Agora, no telefone, ela ainda me pergunta se terminei o leite!",
+            "times": [
+              [20.12, 20.82],
+              [20.86, 20.9],
+              [20.98, 21.7],
+              [21.74, 21.78],
+              [21.86, 21.94],
+              [22.06, 22.26],
+              [22.38, 22.74],
+              [22.82, 22.9],
+              [22.95, 23.06],
+              [23.14, 23.26],
+              [23.3, 23.46],
+              [23.51, 23.86]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "C'était une sorcière !",
+        "pt": "Era uma bruxa!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Je le croyais à six ans ! Écoute encore !",
+            "pt": "Eu acreditava nisso aos seis anos! Ouça de novo!",
+            "say": "[laughs] Je le croyais à six ans ! Écoute encore !",
+            "times": [
+              [25.58, 25.66],
+              [25.74, 25.82],
+              [25.9, 26.22],
+              [26.3, 26.38],
+              [26.46, 26.7],
+              [26.78, 27.31],
+              [27.37, 27.58],
+              [27.66, 28.22]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

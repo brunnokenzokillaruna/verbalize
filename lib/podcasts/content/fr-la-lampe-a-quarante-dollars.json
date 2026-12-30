@@ -1,0 +1,618 @@
+{
+  "id": "fr-la-lampe-a-quarante-dollars",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v6-031",
+  "title": "La lampe à quarante dollars",
+  "titlePt": "O abajur de quarenta dólares",
+  "goal": "Ouça a pior pechincha da história do mercado de pulgas.",
+  "image": {
+    "src": "/images/lessons/musica-tema-16.webp",
+    "alt": "Lucas se espanta com o preço de uma luminária no mercado de pulgas"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-16.mp3",
+  "duration": 74.1,
+  "words": [
+    {
+      "word": "discuter le prix",
+      "pt": "pechinchar"
+    },
+    {
+      "word": "le vendeur",
+      "pt": "o vendedor"
+    },
+    {
+      "word": "une poubelle",
+      "pt": "uma lata de lixo"
+    },
+    {
+      "word": "cassé",
+      "pt": "quebrado"
+    },
+    {
+      "word": "lourd, lourde",
+      "pt": "pesado, pesada"
+    }
+  ],
+  "question": {
+    "text": "Qual foi o problema da pechincha do Lucas?",
+    "options": [
+      "O vendedor foi embora.",
+      "Ele ofereceu mais do que o preço pedido.",
+      "Ele não tinha dinheiro."
+    ],
+    "answer": "Ele ofereceu mais do que o preço pedido.",
+    "why": "O preço era 40, e ele insistiu em pagar 80."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille, regarde ma lampe !",
+      "pt": "Camille, olha o meu abajur!",
+      "say": "[excited] Camille, regarde ma lampe !",
+      "times": [
+        [5.66, 6.17],
+        [6.25, 6.57],
+        [6.61, 6.65],
+        [6.73, 7.37]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Comme c'est… grand !",
+      "pt": "Como é... grande!",
+      "say": "[hesitates] Comme c'est… grand !",
+      "times": [
+        [7.94, 8.18],
+        [8.26, 8.82],
+        [8.9, 9.64]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Elle est magnifique, non ? Elle est un peu lourde…",
+      "pt": "É magnífica, não? É um pouco pesada...",
+      "times": [
+        [9.95, 10.03],
+        [10.11, 10.27],
+        [10.31, 10.91],
+        [11.03, 11.58],
+        [11.6, 11.67],
+        [11.71, 11.79],
+        [11.87, 11.91],
+        [11.95, 12.07],
+        [12.11, 12.71]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Elle a trois bras et une tête de cheval !",
+      "pt": "Tem três braços e uma cabeça de cavalo!",
+      "times": [
+        [13.08, 13.2],
+        [13.24, 13.4],
+        [13.48, 13.64],
+        [13.72, 14.04],
+        [14.2, 14.28],
+        [14.4, 14.52],
+        [14.56, 14.76],
+        [14.84, 14.92],
+        [15, 15.66]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Oui ! Quel style !",
+      "pt": "Sim! Que estilo!",
+      "say": "[proud] Oui ! Quel style !",
+      "times": [
+        [16.05, 16.72],
+        [16.74, 16.93],
+        [17.01, 17.73]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Et tu payes combien ?",
+      "pt": "E você vai pagar quanto?",
+      "times": [
+        [18.18, 18.3],
+        [18.38, 18.46],
+        [18.54, 18.7],
+        [18.82, 19.32]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Quatre-vingts dollars.",
+      "pt": "Oitenta dólares.",
+      "times": [
+        [19.59, 19.95],
+        [19.99, 20.49]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Quatre-vingts ? C'est trop cher !",
+      "pt": "Oitenta? É caro demais!",
+      "say": "[gasps] Quatre-vingts ? C'est trop cher !",
+      "times": [
+        [21.4, 22.44],
+        [22.48, 22.56],
+        [22.6, 22.88],
+        [23.08, 23.48]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Mais non ! Je discute beaucoup !",
+      "pt": "Nada disso! Eu pechincho muito!",
+      "say": "[proud] Mais non ! Je discute beaucoup !",
+      "times": [
+        [23.85, 24.01],
+        [24.17, 24.68],
+        [24.7, 24.73],
+        [24.81, 25.21],
+        [25.29, 25.95]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Toi ? Tu discutes ?",
+      "pt": "Você? Você pechincha?",
+      "times": [
+        [26.26, 26.95],
+        [27.01, 27.06],
+        [27.22, 27.8]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Oui ! Je suis très fort. Au Québec, je discute toujours.",
+      "pt": "Sim! Sou muito bom. No Quebec, eu sempre pechincho.",
+      "times": [
+        [28.19, 28.78],
+        [28.8, 28.83],
+        [28.88, 28.99],
+        [29.03, 29.23],
+        [29.31, 29.95],
+        [29.99, 30.03],
+        [30.11, 30.59],
+        [30.63, 30.67],
+        [30.75, 31.23],
+        [31.27, 31.87]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Ah oui ? Et le vendeur, il dit quoi ?",
+      "pt": "Ah, é? E o vendedor, o que ele diz?",
+      "times": [
+        [32.2, 32.36],
+        [32.44, 32.95],
+        [32.97, 33],
+        [33.04, 33.08],
+        [33.12, 33.72],
+        [33.8, 33.88],
+        [33.96, 34.04],
+        [34.12, 34.44]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Il dit « quarante ». Et moi, je dis « non, quatre-vingts ! ».",
+      "pt": "Ele diz “quarenta”. E eu digo “não, oitenta!”.",
+      "times": [
+        [34.77, 34.85],
+        [34.93, 35.17],
+        [35.41, 36.24],
+        [36.26, 36.29],
+        [36.37, 36.69],
+        [36.77, 36.85],
+        [36.93, 37.09],
+        [37.33, 37.89],
+        [37.93, 38.57]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Lucas… quarante, c'est moins !",
+      "pt": "Lucas... quarenta é menos!",
+      "say": "[laughs] Lucas… quarante, c'est moins !",
+      "times": [
+        [39.5, 40.22],
+        [40.3, 40.86],
+        [40.94, 41.1],
+        [41.18, 41.64]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Moins ? Mais non… quarante, quatre-vingts…",
+      "pt": "Menos? Mas não... quarenta, oitenta...",
+      "times": [
+        [42.07, 42.76],
+        [42.82, 42.87],
+        [43.03, 43.51],
+        [43.59, 44.39],
+        [44.43, 45.19]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Quarante plus quarante, ça fait quatre-vingts !",
+      "pt": "Quarenta mais quarenta dá oitenta!",
+      "times": [
+        [45.6, 46],
+        [46.16, 46.4],
+        [46.44, 47.12],
+        [47.2, 47.28],
+        [47.36, 47.6],
+        [47.68, 48.44]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Oh. Il est très gentil, ce vendeur.",
+      "pt": "Ah. Ele é muito gentil, esse vendedor.",
+      "say": "[hesitates] Oh. Il est très gentil, ce vendeur.",
+      "times": [
+        [48.81, 49.21],
+        [49.61, 49.69],
+        [49.77, 50.01],
+        [50.05, 50.17],
+        [50.25, 50.62],
+        [50.68, 50.73],
+        [50.81, 51.25]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Et très content ! Et la lampe marche ?",
+      "pt": "E está muito contente! E o abajur funciona?",
+      "times": [
+        [51.62, 51.78],
+        [51.86, 52.02],
+        [52.1, 53.06],
+        [53.14, 53.22],
+        [53.3, 53.38],
+        [53.46, 53.62],
+        [53.7, 54.24]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Oui ! Il danse derrière la table !",
+      "pt": "Sim! Ele está dançando atrás da mesa!",
+      "times": [
+        [54.55, 55.12],
+        [55.18, 55.23],
+        [55.31, 55.55],
+        [55.63, 55.87],
+        [55.91, 55.95],
+        [56.03, 56.47]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Tu m'étonnes !",
+      "pt": "Não me surpreende!",
+      "say": "[laughs] Tu m'étonnes !",
+      "times": [
+        [57.32, 57.4],
+        [57.48, 58.19]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Un peu. Le matin.",
+      "pt": "Um pouco. De manhã.",
+      "say": "[hesitates] Un peu. Le matin.",
+      "times": [
+        [58.85, 58.93],
+        [59.01, 59.45],
+        [59.65, 59.73],
+        [59.81, 60.39]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Attends… Je connais cette lampe !",
+      "pt": "Espera... Eu conheço este abajur!",
+      "times": [
+        [60.7, 61.58],
+        [61.66, 61.74],
+        [61.9, 62.14],
+        [62.22, 62.38],
+        [62.46, 63.04]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "C'est une lampe de château ?",
+      "pt": "É um abajur de castelo?",
+      "times": [
+        [63.35, 63.59],
+        [63.67, 63.75],
+        [63.83, 63.99],
+        [64.03, 64.07],
+        [64.11, 64.63]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Non ! C'est la vieille lampe de monsieur Martin !",
+      "pt": "Não! É o abajur velho do senhor Martin!",
+      "say": "[laughs] Non ! C'est la vieille lampe de monsieur Martin !",
+      "times": [
+        [65.6, 66.18],
+        [66.2, 66.24],
+        [66.32, 66.4],
+        [66.48, 66.72],
+        [66.8, 67.04],
+        [67.08, 67.12],
+        [67.24, 67.44],
+        [67.64, 68.06]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Et elle est au marché pourquoi ?",
+      "pt": "E por que ele está na feira?",
+      "times": [
+        [68.49, 68.65],
+        [68.73, 68.81],
+        [68.89, 68.97],
+        [69.01, 69.05],
+        [69.13, 69.37],
+        [69.45, 69.99]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Le jeudi, elle est dans sa poubelle !",
+      "pt": "Às quintas, ele está na lata de lixo dele!",
+      "say": "[laughs] Le jeudi, elle est dans sa poubelle !",
+      "times": [
+        [71.02, 71.06],
+        [71.14, 71.7],
+        [71.78, 71.86],
+        [71.9, 71.94],
+        [71.99, 72.1],
+        [72.18, 72.26],
+        [72.3, 72.9]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quanto o vendedor pediu?",
+      "options": [
+        "80 dólares",
+        "14 dólares",
+        "40 dólares"
+      ],
+      "answer": "40 dólares",
+      "why": "Il dit « quarante ».",
+      "lineId": "l15"
+    },
+    {
+      "text": "Como o abajur funciona?",
+      "options": [
+        "Um pouco, de manhã",
+        "Muito bem",
+        "Só à noite"
+      ],
+      "answer": "Um pouco, de manhã",
+      "why": "Un peu. Le matin.",
+      "lineId": "l23"
+    },
+    {
+      "text": "De quem era o abajur?",
+      "options": [
+        "Da avó do Lucas",
+        "Do senhor Martin",
+        "De um castelo"
+      ],
+      "answer": "Do senhor Martin",
+      "why": "La vieille lampe de monsieur Martin.",
+      "lineId": "l26"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas quer comprar uma cadeira, e desta vez pagar menos. Ouça o conselho e escolha a frase.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-16-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Écoute bien. La chaise coûte trente dollars.",
+        "pt": "Ouça bem. A cadeira custa trinta dólares.",
+        "times": [
+          [0.3, 0.62],
+          [0.7, 0.94],
+          [1.42, 1.58],
+          [1.66, 1.98],
+          [2.06, 2.38],
+          [2.46, 2.7],
+          [2.78, 3.26]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Tu ne dis pas « comme c'est beau ».",
+        "pt": "Você não diz “como é bonito”.",
+        "times": [
+          [3.79, 3.87],
+          [3.91, 4.07],
+          [4.15, 4.23],
+          [4.31, 4.47],
+          [4.79, 5.03],
+          [5.11, 5.27],
+          [5.35, 5.75]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Tu dis un petit prix, et tu es un peu triste.",
+        "pt": "Você diz um preço baixo, e fica um pouco triste.",
+        "times": [
+          [6.1, 6.56],
+          [6.64, 6.72],
+          [6.88, 7.04],
+          [7.12, 7.36],
+          [7.44, 8],
+          [8.04, 8.08],
+          [8.16, 8.24],
+          [8.32, 8.4],
+          [8.44, 8.48],
+          [8.56, 8.64],
+          [8.72, 9.36]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "C'est un peu cher… Vingt dollars ?",
+        "pt": "É um pouco caro... Vinte dólares?",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Vingt dollars ! Et il dit oui ! Quel talent !",
+            "pt": "Vinte dólares! E ele aceita! Que talento!",
+            "say": "[excited] Vingt dollars ! Et il dit oui ! Quel talent !",
+            "times": [
+              [10.62, 10.68],
+              [10.76, 11.51],
+              [11.53, 11.56],
+              [11.64, 11.72],
+              [11.8, 11.96],
+              [12.04, 12.64],
+              [12.68, 12.92],
+              [13.08, 13.78]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Camille",
+            "text": "Bravo ! Et la chaise n'est pas cassée ? Quel miracle !",
+            "pt": "Parabéns! E a cadeira não está quebrada? Que milagre!",
+            "times": [
+              [14.13, 15.12],
+              [15.14, 15.17],
+              [15.21, 15.25],
+              [15.33, 15.57],
+              [15.6, 15.65],
+              [15.73, 15.81],
+              [15.85, 16.56],
+              [16.58, 16.77],
+              [16.85, 17.73]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Qu'est-ce que c'est beau ! Je paye !",
+        "pt": "Que lindo! Eu pago!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Trente dollars. Et une photo avec le vendeur.",
+            "pt": "Trinta dólares. E uma foto com o vendedor.",
+            "say": "[sighs] Trente dollars. Et une photo avec le vendeur.",
+            "times": [
+              [19.53, 19.85],
+              [19.93, 20.77],
+              [21.05, 21.13],
+              [21.21, 21.29],
+              [21.37, 21.61],
+              [21.73, 21.85],
+              [21.89, 21.93],
+              [21.97, 22.73]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "C'est trop cher ! Quarante dollars ?",
+        "pt": "É caro demais! Quarenta dólares?",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Lucas ! Quarante, c'est plus ! Encore !",
+            "pt": "Lucas! Quarenta é mais! De novo!",
+            "say": "[laughs] Lucas ! Quarante, c'est plus ! Encore !",
+            "times": [
+              [24.37, 25.36],
+              [25.38, 26.05],
+              [26.1, 26.21],
+              [26.29, 27.09],
+              [27.17, 27.81]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

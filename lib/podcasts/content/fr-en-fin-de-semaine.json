@@ -1,0 +1,668 @@
+{
+  "id": "fr-en-fin-de-semaine",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-091",
+  "title": "En fin de semaine",
+  "titlePt": "No fim de semana",
+  "goal": "Entenda por que o Lucas está de pantufas na hora do show.",
+  "image": {
+    "src": "/images/lessons/musica-tema-22.webp",
+    "alt": "Camille e Lucas saem correndo para dançar na sexta à noite"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-22.mp3",
+  "duration": 77.79,
+  "words": [
+    {
+      "word": "prêt, prête",
+      "pt": "pronto, pronta"
+    },
+    {
+      "word": "des chaussons",
+      "pt": "pantufas"
+    },
+    {
+      "word": "ensemble",
+      "pt": "juntos"
+    },
+    {
+      "word": "un billet",
+      "pt": "um ingresso"
+    },
+    {
+      "word": "un lapin",
+      "pt": "um coelho"
+    }
+  ],
+  "question": {
+    "text": "Por que Lucas não está pronto?",
+    "options": [
+      "Ele achou que iam sair no sábado ou no domingo.",
+      "Ele está doente.",
+      "Ele esqueceu o endereço."
+    ],
+    "answer": "Ele achou que iam sair no sábado ou no domingo.",
+    "why": "No Quebec, la fin de semaine é o sábado e o domingo."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Bonsoir, Lucas ! On y va ?",
+      "pt": "Boa noite, Lucas! Vamos?",
+      "say": "[excited] Bonsoir, Lucas ! On y va ?",
+      "times": [
+        [5.53, 6.05],
+        [6.09, 6.78],
+        [6.84, 6.89],
+        [6.93, 6.97],
+        [7.05, 7.45]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "On va où ?",
+      "pt": "Vamos aonde?",
+      "say": "[confused] On va où ?",
+      "times": [
+        [7.91, 7.94],
+        [8.02, 8.1],
+        [8.26, 8.72]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Au concert ! Mais… tu es en chaussons ?",
+      "pt": "Ao show! Mas... você está de pantufas?",
+      "say": "[surprised] Au concert ! Mais… tu es en chaussons ?",
+      "times": [
+        [9.13, 9.15],
+        [9.47, 10.16],
+        [10.22, 10.59],
+        [10.67, 10.75],
+        [10.79, 10.83],
+        [10.91, 10.99],
+        [11.03, 11.65]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Oui ! Ils sont neufs. Tu aimes ?",
+      "pt": "Sim! São novos. Gostou?",
+      "times": [
+        [12, 12.63],
+        [12.65, 12.76],
+        [12.8, 13],
+        [13.04, 13.64],
+        [13.72, 13.8],
+        [13.84, 14.3]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Ce sont des lapins, Lucas. Des lapins roses !",
+      "pt": "São coelhos, Lucas. Coelhos rosa!",
+      "times": [
+        [14.69, 14.77],
+        [14.85, 15.01],
+        [15.05, 15.09],
+        [15.17, 15.61],
+        [15.65, 16.21],
+        [16.25, 16.29],
+        [16.37, 16.69],
+        [16.85, 17.55]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Oui, je vais dormir.",
+      "pt": "Sim, vou dormir.",
+      "times": [
+        [17.98, 18.62],
+        [18.7, 18.78],
+        [18.86, 18.94],
+        [18.98, 19.64]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Dormir ? On va sortir ensemble !",
+      "pt": "Dormir? Nós vamos sair juntos!",
+      "say": "[shouts] Dormir ? On va sortir ensemble !",
+      "times": [
+        [20.05, 20.98],
+        [21, 21.03],
+        [21.11, 21.19],
+        [21.27, 21.67],
+        [21.95, 22.45]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Oui, mais pas ce soir !",
+      "pt": "Sim, mas não hoje à noite!",
+      "times": [
+        [22.84, 23.28],
+        [23.36, 23.52],
+        [23.6, 23.68],
+        [23.76, 23.92],
+        [23.96, 24.56]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "J'ai deux billets ! Et une belle robe !",
+      "pt": "Tenho dois ingressos! E um vestido lindo!",
+      "times": [
+        [24.89, 25.13],
+        [25.21, 25.37],
+        [25.45, 26.05],
+        [26.07, 26.09],
+        [26.17, 26.33],
+        [26.37, 26.49],
+        [26.57, 27.05]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Et moi, j'ai un bon film et un bon lit.",
+      "pt": "E eu tenho um bom filme e uma boa cama.",
+      "say": "[yawns] Et moi, j'ai un bon film et un bon lit.",
+      "times": [
+        [28.45, 28.5],
+        [28.54, 29.06],
+        [29.1, 29.22],
+        [29.34, 29.46],
+        [29.54, 29.62],
+        [29.78, 30.26],
+        [30.3, 30.34],
+        [30.42, 30.66],
+        [30.74, 30.82],
+        [30.9, 31.36]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Regarde ton message : « On va sortir en fin de semaine ! ».",
+      "pt": "Olha a sua mensagem: “Vamos sair en fin de semaine!”.",
+      "times": [
+        [31.71, 32.03],
+        [32.11, 32.19],
+        [32.43, 33.09],
+        [33.1, 33.15],
+        [33.23, 33.39],
+        [33.55, 33.87],
+        [33.95, 34.03],
+        [34.11, 34.19],
+        [34.23, 34.27],
+        [34.35, 35.05]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Voilà. En fin de semaine.",
+      "pt": "Isso. En fin de semaine.",
+      "times": [
+        [35.4, 36.12],
+        [36.2, 36.28],
+        [36.36, 36.44],
+        [36.48, 36.52],
+        [36.6, 37.16]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Alors, mets tes chaussures !",
+      "pt": "Então calce os sapatos!",
+      "times": [
+        [37.41, 37.89],
+        [37.94, 38.05],
+        [38.09, 38.13],
+        [38.17, 38.9]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Pourquoi ?",
+      "pt": "Por quê?",
+      "say": "[confused] Pourquoi ?",
+      "times": [
+        [39.39, 39.92]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "On est vendredi. C'est la fin de la semaine !",
+      "pt": "Hoje é sexta. É o fim da semana!",
+      "say": "[annoyed] On est vendredi. C'est la fin de la semaine !",
+      "times": [
+        [40.37, 40.39],
+        [40.47, 40.55],
+        [40.63, 41.59],
+        [41.62, 41.67],
+        [41.75, 41.91],
+        [41.99, 42.07],
+        [42.11, 42.15],
+        [42.19, 42.23],
+        [42.31, 42.91]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Non, la fin de semaine, c'est samedi et dimanche !",
+      "pt": "Não, a fin de semaine é sábado e domingo!",
+      "times": [
+        [43.44, 43.84],
+        [43.92, 44],
+        [44.08, 44.16],
+        [44.24, 44.28],
+        [44.32, 44.88],
+        [44.96, 45.12],
+        [45.16, 45.6],
+        [45.68, 45.76],
+        [45.84, 46.62]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Et le vendredi soir, c'est quoi, alors ?",
+      "pt": "E sexta à noite é o quê, então?",
+      "times": [
+        [46.93, 46.97],
+        [47.01, 47.05],
+        [47.09, 47.45],
+        [47.53, 48.01],
+        [48.05, 48.17],
+        [48.25, 48.46],
+        [48.52, 48.93]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Le vendredi soir, c'est la pizza !",
+      "pt": "Sexta à noite é pizza!",
+      "times": [
+        [49.26, 49.3],
+        [49.38, 49.7],
+        [49.78, 50.42],
+        [50.47, 50.58],
+        [50.62, 50.66],
+        [50.82, 51.36]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Ça, c'est le week-end !",
+      "pt": "Isso é o week-end!",
+      "say": "[laughs] Ça, c'est le week-end !",
+      "times": [
+        [52.27, 52.59],
+        [52.64, 52.75],
+        [52.79, 52.83],
+        [52.91, 53.65]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Week-end ? Camille, tu parles anglais !",
+      "pt": "Week-end? Camille, você está falando inglês!",
+      "say": "[laughs] Week-end ? Camille, tu parles anglais !",
+      "times": [
+        [54.64, 55.56],
+        [55.64, 56.04],
+        [56.12, 56.2],
+        [56.28, 56.44],
+        [56.52, 57.04]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Non, je parle français, moi !",
+      "pt": "Não, eu falo francês!",
+      "times": [
+        [57.49, 57.89],
+        [57.97, 58.05],
+        [58.13, 58.37],
+        [58.41, 58.85],
+        [58.93, 59.31]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Moi aussi !",
+      "pt": "Eu também!",
+      "say": "[offended] Moi aussi !",
+      "times": [
+        [59.77, 59.82],
+        [59.94, 60.48]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "On parle la même langue, et on ne se comprend pas !",
+      "pt": "A gente fala a mesma língua e não se entende!",
+      "say": "[sighs] On parle la même langue, et on ne se comprend pas !",
+      "times": [
+        [61.59, 61.67],
+        [61.75, 61.91],
+        [61.99, 62.07],
+        [62.15, 62.31],
+        [62.39, 62.87],
+        [62.91, 62.95],
+        [62.99, 63.03],
+        [63.07, 63.11],
+        [63.19, 63.27],
+        [63.35, 63.75],
+        [63.83, 64.17]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "C'est beau, non ? On va écrire une chanson !",
+      "pt": "É lindo, não? Vamos escrever uma música!",
+      "times": [
+        [64.56, 64.72],
+        [64.76, 64.96],
+        [65.04, 65.55],
+        [65.57, 65.6],
+        [65.68, 65.76],
+        [65.8, 66],
+        [66.08, 66.16],
+        [66.2, 66.82]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Le concert est à huit heures. Tu vas venir, oui ou non ?",
+      "pt": "O show é às oito. Você vem, sim ou não?",
+      "times": [
+        [67.13, 67.29],
+        [67.45, 67.61],
+        [67.69, 67.77],
+        [67.81, 67.85],
+        [67.93, 68.09],
+        [68.17, 68.65],
+        [68.69, 68.73],
+        [68.81, 68.89],
+        [69.05, 69.37],
+        [69.45, 69.53],
+        [69.61, 69.69],
+        [69.77, 70.03]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Je peux venir en chaussons ?",
+      "pt": "Posso ir de pantufas?",
+      "say": "[hesitates] Je peux venir en chaussons ?",
+      "times": [
+        [70.98, 71.14],
+        [71.18, 71.3],
+        [71.38, 71.7],
+        [71.78, 71.86],
+        [71.94, 72.6]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Avec les lapins ? D'accord, mais tu vas danser !",
+      "pt": "Com os coelhos? Está bem, mas você vai dançar!",
+      "say": "[laughs] Avec les lapins ? D'accord, mais tu vas danser !",
+      "times": [
+        [73.47, 73.71],
+        [73.75, 73.79],
+        [73.87, 74.81],
+        [74.87, 75.39],
+        [75.47, 75.55],
+        [75.63, 75.71],
+        [75.79, 75.95],
+        [76.03, 76.59]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Que dia é hoje na história?",
+      "options": [
+        "Sábado",
+        "Domingo",
+        "Sexta-feira"
+      ],
+      "answer": "Sexta-feira",
+      "why": "On est vendredi.",
+      "lineId": "l17"
+    },
+    {
+      "text": "O que Lucas ia fazer?",
+      "options": [
+        "Jantar",
+        "Trabalhar",
+        "Dormir"
+      ],
+      "answer": "Dormir",
+      "why": "Je vais dormir.",
+      "lineId": "l8"
+    },
+    {
+      "text": "Por que Lucas diz que Camille fala inglês?",
+      "options": [
+        "Porque ela diz week-end.",
+        "Porque ela canta em inglês.",
+        "Porque o show é em inglês."
+      ],
+      "answer": "Porque ela diz week-end.",
+      "why": "Na França se diz le week-end. No Quebec, la fin de semaine.",
+      "lineId": "l22"
+    }
+  ],
+  "choice": {
+    "prompt": "O show está lotado! Ouça as opções e escolha o programa.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-22-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "L'exposition ferme à six heures. Et il est sept heures et demie.",
+        "pt": "A exposição fecha às seis. E são sete e meia.",
+        "times": [
+          [0.3, 1.02],
+          [1.1, 1.34],
+          [1.38, 1.42],
+          [1.5, 1.66],
+          [1.74, 2.38],
+          [2.46, 2.54],
+          [2.62, 2.7],
+          [2.78, 2.86],
+          [2.9, 3.02],
+          [3.06, 3.18],
+          [3.21, 3.23],
+          [3.26, 3.78]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Le film commence à minuit.",
+        "pt": "O filme começa à meia-noite.",
+        "times": [
+          [4.19, 4.23],
+          [4.31, 4.55],
+          [4.63, 4.95],
+          [4.99, 5.03],
+          [5.11, 5.77]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "À minuit, je vais dormir dans le cinéma !",
+        "pt": "À meia-noite, vou dormir no cinema!",
+        "times": [
+          [6.08, 6.16],
+          [6.24, 6.8],
+          [6.84, 6.88],
+          [7, 7.12],
+          [7.16, 7.6],
+          [7.63, 7.68],
+          [7.72, 7.76],
+          [7.84, 8.46]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Camille",
+        "text": "Et il y a un bal dans la rue, à huit heures.",
+        "pt": "E tem um baile na rua, às oito.",
+        "times": [
+          [8.73, 8.81],
+          [8.89, 8.97],
+          [9, 9.02],
+          [9.05, 9.13],
+          [9.21, 9.29],
+          [9.41, 9.53],
+          [9.56, 9.61],
+          [9.69, 9.77],
+          [9.85, 10.17],
+          [10.21, 10.25],
+          [10.33, 10.49],
+          [10.57, 11.05]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "On va à l'exposition !",
+        "pt": "Vamos à exposição!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "C'est une belle porte. Fermée, mais belle.",
+            "pt": "É uma bela porta. Fechada, mas bela.",
+            "say": "[sighs] C'est une belle porte. Fermée, mais belle.",
+            "times": [
+              [12.85, 13.01],
+              [13.09, 13.25],
+              [13.29, 13.49],
+              [13.57, 14.21],
+              [14.45, 15.25],
+              [15.29, 15.41],
+              [15.45, 15.97]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "On va au bal !",
+        "pt": "Vamos ao baile!",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Vite ! On va danser !",
+            "pt": "Rápido! Vamos dançar!",
+            "say": "[excited] Vite ! On va danser !",
+            "times": [
+              [17.11, 17.64],
+              [17.66, 17.69],
+              [17.77, 17.85],
+              [17.93, 18.49]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Camille",
+            "text": "Lucas, tes chaussons ! Oh, tant pis !",
+            "pt": "Lucas, as suas pantufas! Ah, deixa pra lá!",
+            "times": [
+              [19.02, 19.46],
+              [19.54, 19.62],
+              [19.66, 20.61],
+              [20.71, 20.98],
+              [21.1, 21.22],
+              [21.34, 21.78]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "On va au cinéma !",
+        "pt": "Vamos ao cinema!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Lucas ? Le film commence. Lucas ? Il dort.",
+            "pt": "Lucas? O filme vai começar. Lucas? Ele está dormindo.",
+            "say": "[surprised] Lucas ? Le film commence. Lucas ? Il dort.",
+            "times": [
+              [22.94, 23.85],
+              [23.87, 23.9],
+              [23.98, 24.22],
+              [24.3, 24.98],
+              [25.18, 26.02],
+              [26.06, 26.14],
+              [26.22, 26.78]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

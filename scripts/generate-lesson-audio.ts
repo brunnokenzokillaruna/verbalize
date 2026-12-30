@@ -44,6 +44,12 @@ const SAY_AS: Record<string, string> = {
   ces: 'ces.',
   'roux, rousse': 'roux. rousse.',
   "Il n'y a pas d'œufs.": "Il n'y a pas d'eux.",
+  'une baignoire': 'une baignoire.',
+  caler: 'caler.',
+  'un seau': 'un seau.',
+  'un vol': '« un vol »',
+  'une tuque': 'une tuque.',
+  'un bulletin': 'un bulletin.',
   // Names of the letters.
   G: 'gé',
   J: 'ji',

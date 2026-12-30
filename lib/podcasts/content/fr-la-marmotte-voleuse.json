@@ -1,0 +1,663 @@
+{
+  "id": "fr-la-marmotte-voleuse",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-211",
+  "title": "La marmotte voleuse",
+  "titlePt": "A marmota ladra",
+  "goal": "Descubra quem assobia na trilha e o que aconteceu com o sanduíche.",
+  "image": {
+    "src": "/images/lessons/musica-tema-46.webp",
+    "alt": "Camille e Lucas ouvem uma marmota cantar diante de um lago na montanha"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-46.mp3",
+  "duration": 76.17,
+  "words": [
+    {
+      "word": "une marmotte",
+      "pt": "uma marmota"
+    },
+    {
+      "word": "siffler",
+      "pt": "assobiar"
+    },
+    {
+      "word": "un sentier",
+      "pt": "uma trilha"
+    },
+    {
+      "word": "voler",
+      "pt": "roubar"
+    }
+  ],
+  "question": {
+    "text": "Quem estava assobiando?",
+    "options": [
+      "Um guia",
+      "Uma marmota",
+      "Lucas"
+    ],
+    "answer": "Uma marmota",
+    "why": "É o grito de alerta da marmota, que depois rouba o sanduíche."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Regarde cette montagne ! C'est magnifique !",
+      "pt": "Olha esta montanha! É magnífica!",
+      "say": "[amazed] Regarde cette montagne ! C'est magnifique !",
+      "times": [
+        [5.69, 6.17],
+        [6.21, 6.41],
+        [6.57, 7.57],
+        [7.61, 7.93],
+        [7.97, 9.01]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Oui. Et le sentier qui monte, il est long ?",
+      "pt": "Sim. E a trilha que sobe, é longa?",
+      "say": "[breathless] Oui. Et le sentier qui monte, il est long ?",
+      "times": [
+        [9.37, 9.7],
+        [10.26, 10.34],
+        [10.38, 10.42],
+        [10.5, 10.82],
+        [10.86, 10.9],
+        [10.98, 11.62],
+        [11.66, 11.7],
+        [11.78, 11.86],
+        [11.98, 12.38]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Il fait douze kilomètres.",
+      "pt": "Tem doze quilômetros.",
+      "times": [
+        [12.75, 12.83],
+        [12.91, 13.07],
+        [13.15, 13.31],
+        [13.47, 14.19]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Douze ? Tu as dit : « une petite promenade » !",
+      "pt": "Doze? Você disse: “um passeiozinho”!",
+      "say": "[groans] Douze ? Tu as dit : « une petite promenade » !",
+      "times": [
+        [15.56, 16.49],
+        [16.55, 16.6],
+        [16.68, 16.76],
+        [16.84, 17.13],
+        [17.18, 17.32],
+        [17.4, 17.8],
+        [17.92, 18.74]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "On verra le lac dans une heure. Arrête de siffler !",
+      "pt": "Vamos ver o lago daqui a uma hora. Para de assobiar!",
+      "say": "[annoyed] On verra le lac dans une heure. Arrête de siffler !",
+      "times": [
+        [19.15, 19.17],
+        [19.25, 19.41],
+        [19.45, 19.49],
+        [19.57, 19.73],
+        [19.81, 19.97],
+        [20.05, 20.13],
+        [20.21, 20.69],
+        [20.77, 20.93],
+        [21.01, 21.09],
+        [21.13, 21.79]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Je ne siffle pas !",
+      "pt": "Eu não estou assobiando!",
+      "say": "[offended] Je ne siffle pas !",
+      "times": [
+        [22.22, 22.3],
+        [22.38, 22.46],
+        [22.5, 22.86],
+        [22.98, 23.32]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Alors, qui est-ce qui siffle ?",
+      "pt": "Então quem está assobiando?",
+      "times": [
+        [23.75, 24.39],
+        [24.47, 24.55],
+        [24.59, 24.71],
+        [24.79, 24.87],
+        [24.91, 25.51]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Quelqu'un qui est derrière nous ?",
+      "pt": "Alguém que está atrás de nós?",
+      "times": [
+        [25.8, 26.16],
+        [26.24, 26.28],
+        [26.32, 26.4],
+        [26.44, 26.72],
+        [26.76, 27.07]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Il n'y a personne. Lucas, j'ai un peu peur.",
+      "pt": "Não tem ninguém. Lucas, estou com um pouco de medo.",
+      "say": "[whispers] Il n'y a personne. Lucas, j'ai un peu peur.",
+      "times": [
+        [27.53, 27.61],
+        [27.64, 27.69],
+        [27.77, 27.85],
+        [28.05, 28.89],
+        [29.01, 29.61],
+        [29.69, 29.77],
+        [29.85, 29.93],
+        [29.97, 30.09],
+        [30.17, 30.71]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Au Québec, quand il y a un ours, on parle fort. BONJOUR !",
+      "pt": "No Quebec, quando tem urso, a gente fala alto. BOM DIA!",
+      "say": "[shouts] Au Québec, quand il y a un ours, on parle fort. BONJOUR !",
+      "times": [
+        [31.11, 31.14],
+        [31.22, 31.78],
+        [31.83, 31.94],
+        [32.02, 32.1],
+        [32.13, 32.15],
+        [32.18, 32.22],
+        [32.26, 32.34],
+        [32.42, 32.82],
+        [32.9, 32.98],
+        [33.06, 33.22],
+        [33.3, 34.02],
+        [34.06, 34.96]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Tu lui as dit bonjour !",
+      "pt": "Você disse bom dia para ele!",
+      "say": "[annoyed] Tu lui as dit bonjour !",
+      "times": [
+        [35.45, 35.47],
+        [35.51, 35.59],
+        [35.63, 35.71],
+        [35.79, 35.87],
+        [35.95, 36.91]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "C'est la règle qui sauve la vie !",
+      "pt": "É a regra que salva a vida!",
+      "times": [
+        [37.24, 37.32],
+        [37.4, 37.48],
+        [37.56, 37.88],
+        [37.96, 38.04],
+        [38.08, 38.28],
+        [38.36, 38.44],
+        [38.52, 38.9]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Un ours qui siffle ?",
+      "pt": "Um urso que assobia?",
+      "times": [
+        [39.33, 39.41],
+        [39.49, 39.73],
+        [39.85, 39.97],
+        [40.01, 40.67]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "C'est peut-être un ours content.",
+      "pt": "Talvez seja um urso contente.",
+      "say": "[whispers] C'est peut-être un ours content.",
+      "times": [
+        [41.13, 41.18],
+        [41.22, 41.58],
+        [41.66, 41.74],
+        [41.82, 42.06],
+        [42.34, 42.9]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Bon, mangeons. Où est le sandwich que j'ai préparé ?",
+      "pt": "Bom, vamos comer. Cadê o sanduíche que eu preparei?",
+      "times": [
+        [43.27, 43.75],
+        [43.79, 44.55],
+        [44.59, 44.66],
+        [44.68, 44.71],
+        [44.75, 44.79],
+        [44.91, 45.19],
+        [45.23, 45.27],
+        [45.31, 45.43],
+        [45.51, 46.07]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Celui qui sent si bon ? Il est là, sur la pierre.",
+      "pt": "Aquele que cheira tão bem? Está ali, na pedra.",
+      "say": "[cheerfully] Celui qui sent si bon ? Il est là, sur la pierre.",
+      "times": [
+        [46.54, 46.64],
+        [46.72, 46.8],
+        [46.92, 47.04],
+        [47.08, 47.12],
+        [47.2, 47.81],
+        [47.87, 47.92],
+        [47.96, 48],
+        [48.08, 48.32],
+        [48.36, 48.4],
+        [48.48, 48.56],
+        [48.6, 49.08]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Quelle pierre ? La pierre qui marche ?",
+      "pt": "Que pedra? A pedra que anda?",
+      "say": "[confused] Quelle pierre ? La pierre qui marche ?",
+      "times": [
+        [49.52, 49.69],
+        [49.77, 50.52],
+        [50.54, 50.57],
+        [50.65, 50.89],
+        [50.97, 51.05],
+        [51.16, 51.61]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Ce n'est pas une pierre ! C'est un animal ! Il est gros, il est brun…",
+      "pt": "Não é uma pedra! É um animal! É gordo, é marrom...",
+      "say": "[gasps] Ce n'est pas une pierre ! C'est un animal ! Il est gros, il est brun…",
+      "times": [
+        [52.54, 52.58],
+        [52.63, 52.74],
+        [52.78, 52.82],
+        [52.9, 52.98],
+        [53.06, 53.82],
+        [53.86, 53.94],
+        [54.02, 54.1],
+        [54.38, 55.09],
+        [55.11, 55.14],
+        [55.22, 55.3],
+        [55.38, 55.94],
+        [55.98, 56.02],
+        [56.1, 56.18],
+        [56.26, 56.8]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "C'est une marmotte ! C'est elle qui sifflait !",
+      "pt": "É uma marmota! Era ela que estava assobiando!",
+      "say": "[excited] C'est une marmotte ! C'est elle qui sifflait !",
+      "times": [
+        [57.26, 57.31],
+        [57.39, 57.47],
+        [57.55, 58.41],
+        [58.47, 58.59],
+        [58.67, 58.83],
+        [58.91, 58.99],
+        [59.03, 59.65]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Et c'est elle qui mange notre sandwich !",
+      "pt": "E é ela que está comendo o nosso sanduíche!",
+      "times": [
+        [60.04, 60.12],
+        [60.2, 60.36],
+        [60.44, 60.6],
+        [60.68, 60.76],
+        [60.84, 61],
+        [61.04, 61.24],
+        [61.36, 61.98]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Attrape-la !",
+      "pt": "Pegue-a!",
+      "times": [
+        [62.41, 63.05]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Elle court plus vite que moi, et elle a déjà mangé le fromage !",
+      "pt": "Ela corre mais do que eu e já comeu o queijo!",
+      "times": [
+        [63.38, 63.5],
+        [63.58, 63.74],
+        [63.82, 63.9],
+        [63.95, 64.06],
+        [64.14, 64.22],
+        [64.26, 64.7],
+        [64.74, 64.78],
+        [64.82, 64.86],
+        [64.94, 65.1],
+        [65.18, 65.34],
+        [65.42, 65.66],
+        [65.7, 65.74],
+        [65.86, 66.36]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Elle siffle pour appeler ses amis !",
+      "pt": "Ela assobia para chamar os amigos!",
+      "say": "[laughs] Elle siffle pour appeler ses amis !",
+      "times": [
+        [67.71, 67.83],
+        [67.91, 68.23],
+        [68.31, 68.39],
+        [68.47, 68.71],
+        [68.79, 68.87],
+        [68.95, 69.41]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Il en reste combien, des sandwichs ?",
+      "pt": "Quantos sanduíches ainda temos?",
+      "say": "[sighs] Il en reste combien, des sandwichs ?",
+      "times": [
+        [70.6, 70.64],
+        [70.72, 70.76],
+        [70.8, 70.96],
+        [71.08, 71.36],
+        [71.4, 71.44],
+        [71.52, 72.1]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "C'était le seul. Tu mangeras de l'herbe !",
+      "pt": "Era o único. Você vai comer grama!",
+      "times": [
+        [72.61, 72.89],
+        [72.97, 73.05],
+        [73.13, 73.77],
+        [73.85, 73.93],
+        [74.01, 74.25],
+        [74.29, 74.33],
+        [74.36, 74.97]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "O que Lucas aconselha contra ursos?",
+      "options": [
+        "Correr",
+        "Subir numa árvore",
+        "Falar alto"
+      ],
+      "answer": "Falar alto",
+      "why": "On parle fort.",
+      "lineId": "l12"
+    },
+    {
+      "text": "O que Camille achou que era a marmota?",
+      "options": [
+        "Um cachorro",
+        "Um urso",
+        "Uma pedra"
+      ],
+      "answer": "Uma pedra",
+      "why": "La pierre qui marche ?",
+      "lineId": "l19"
+    },
+    {
+      "text": "Onde estava o sanduíche?",
+      "options": [
+        "Em cima de uma pedra",
+        "Na mochila",
+        "Perto do lago"
+      ],
+      "answer": "Em cima de uma pedra",
+      "why": "Il est sur la pierre.",
+      "lineId": "l18"
+    }
+  ],
+  "choice": {
+    "prompt": "No caminho de volta, a neblina desce, e algo se aproxima. Ouça e diga o que é.",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-46-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Je vois quelque chose qui bouge. C'est très grand !",
+        "pt": "Estou vendo alguma coisa que se mexe. É muito grande!",
+        "times": [
+          [0.3, 0.46],
+          [0.54, 0.7],
+          [0.78, 0.94],
+          [1.02, 1.18],
+          [1.26, 1.34],
+          [1.42, 2.02],
+          [2.22, 2.46],
+          [2.54, 2.78],
+          [2.86, 3.48]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "C'est un animal qui mange de l'herbe.",
+        "pt": "É um animal que come capim.",
+        "times": [
+          [3.83, 3.99],
+          [4.07, 4.15],
+          [4.35, 4.55],
+          [4.71, 4.79],
+          [4.87, 5.11],
+          [5.19, 5.27],
+          [5.31, 6.03]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Il porte une chose qui sonne. Ding, dong !",
+        "pt": "Está usando uma coisa que toca. Dim, dom!",
+        "times": [
+          [6.32, 6.48],
+          [6.56, 6.72],
+          [6.8, 6.88],
+          [6.96, 7.2],
+          [7.28, 7.36],
+          [7.44, 8.04],
+          [8.24, 8.64],
+          [8.92, 9.46]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Camille",
+        "text": "Et il donne le lait qu'on boit le matin !",
+        "pt": "E dá o leite que a gente bebe de manhã!",
+        "times": [
+          [9.77, 9.85],
+          [9.93, 10.01],
+          [10.09, 10.25],
+          [10.33, 10.41],
+          [10.45, 10.65],
+          [10.69, 10.81],
+          [10.85, 10.97],
+          [11.01, 11.05],
+          [11.13, 11.69]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "C'est une vache !",
+        "pt": "É uma vaca!",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Bonjour, madame ! Vous connaissez le chemin ?",
+            "pt": "Bom dia, senhora! A senhora conhece o caminho?",
+            "say": "[excited] Bonjour, madame ! Vous connaissez le chemin ?",
+            "times": [
+              [12.77, 13.09],
+              [13.17, 13.86],
+              [13.92, 13.97],
+              [14.01, 14.29],
+              [14.33, 14.37],
+              [14.45, 14.89]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Camille",
+            "text": "Suis-la ! Elle rentre au village, elle !",
+            "pt": "Vá atrás dela! Ela, sim, está voltando para o vilarejo!",
+            "times": [
+              [15.34, 16.09],
+              [16.11, 16.22],
+              [16.3, 16.46],
+              [16.5, 16.54],
+              [16.67, 17.02],
+              [17.14, 17.66]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "C'est un ours !",
+        "pt": "É um urso!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Un ours avec une cloche ? C'est un ours très poli. Écoute encore !",
+            "pt": "Um urso com sino? É um urso muito educado. Ouça de novo!",
+            "say": "[laughs] Un ours avec une cloche ? C'est un ours très poli. Écoute encore !",
+            "times": [
+              [19.46, 19.62],
+              [19.7, 19.94],
+              [20.06, 20.18],
+              [20.26, 20.34],
+              [20.42, 21.19],
+              [21.38, 21.54],
+              [21.58, 21.62],
+              [21.7, 21.94],
+              [22.02, 22.18],
+              [22.26, 22.66],
+              [22.98, 23.3],
+              [23.38, 23.86]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "C'est une marmotte !",
+        "pt": "É uma marmota!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Très grande, une marmotte ? Elle a mangé combien de sandwichs ?",
+            "pt": "Muito grande, uma marmota? Quantos sanduíches ela comeu?",
+            "say": "[surprised] Très grande, une marmotte ? Elle a mangé combien de sandwichs ?",
+            "times": [
+              [24.94, 25.1],
+              [25.18, 25.66],
+              [25.78, 25.9],
+              [25.98, 26.81],
+              [26.83, 26.94],
+              [26.98, 27.02],
+              [27.07, 27.34],
+              [27.46, 27.66],
+              [27.7, 27.74],
+              [27.86, 28.46]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

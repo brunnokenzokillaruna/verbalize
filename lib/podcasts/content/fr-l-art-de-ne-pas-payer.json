@@ -1,0 +1,948 @@
+{
+  "id": "fr-l-art-de-ne-pas-payer",
+  "language": "fr",
+  "themeLessonId": "fr-c2-v5-427",
+  "title": "L'art de ne pas payer",
+  "titlePt": "A arte de não pagar",
+  "goal": "Ouça como o Lucas discute uma multa até perder para si mesmo.",
+  "image": {
+    "src": "/images/lessons/musica-tema-84.webp",
+    "alt": "Camille e Lucas de mãos dadas num penhasco diante do mar agitado"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-84.mp3",
+  "duration": 156.72,
+  "words": [
+    {
+      "word": "une amende",
+      "pt": "uma multa"
+    },
+    {
+      "word": "valider",
+      "pt": "validar"
+    },
+    {
+      "word": "un voyageur",
+      "pt": "um passageiro"
+    },
+    {
+      "word": "la bonne foi",
+      "pt": "a boa-fé"
+    }
+  ],
+  "question": {
+    "text": "Quel est le résultat de la plaidoirie de Lucas ?",
+    "options": [
+      "Il part sans payer.",
+      "Il est arrêté.",
+      "Il se convainc lui-même de payer."
+    ],
+    "answer": "Il se convainc lui-même de payer.",
+    "why": "A síntese é tão boa que ele acaba pedindo a multa."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Agente",
+      "text": "Monsieur, votre billet n'est pas validé. L'amende est de soixante-quinze dollars.",
+      "pt": "Senhor, o seu bilhete não está validado. A multa é de setenta e cinco dólares.",
+      "say": "[firmly] Monsieur, votre billet n'est pas validé. L'amende est de soixante-quinze dollars.",
+      "times": [
+        [5.53, 6.09],
+        [6.17, 6.33],
+        [6.41, 6.65],
+        [6.69, 6.89],
+        [6.93, 6.97],
+        [7.05, 7.77],
+        [7.81, 8.17],
+        [8.25, 8.33],
+        [8.41, 8.49],
+        [8.53, 9.01],
+        [9.05, 9.48]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Cette amende, madame, je la comprends. Mais permettez-moi de la discuter.",
+      "pt": "Esta multa, senhora, eu a compreendo. Mas permita-me discuti-la.",
+      "say": "[solemn] Cette amende, madame, je la comprends. Mais permettez-moi de la discuter.",
+      "times": [
+        [10.22, 10.34],
+        [10.42, 10.9],
+        [10.98, 11.62],
+        [11.7, 11.78],
+        [11.82, 11.86],
+        [11.94, 12.74],
+        [12.82, 12.9],
+        [12.98, 13.46],
+        [13.49, 13.51],
+        [13.54, 13.62],
+        [13.74, 14.32]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Oh non. Il a lu un manuel de rhétorique.",
+      "pt": "Ah, não. Ele leu um manual de retórica.",
+      "say": "[groans] Oh non. Il a lu un manuel de rhétorique.",
+      "times": [
+        [15.31, 15.47],
+        [15.63, 16.15],
+        [16.35, 16.43],
+        [16.51, 16.55],
+        [16.59, 16.67],
+        [16.75, 16.83],
+        [17.03, 17.23],
+        [17.27, 17.31],
+        [17.35, 18.11]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Thèse : la règle est la règle. Sans elle, le métro ne serait qu'un couloir où l'on court.",
+      "pt": "Tese: regra é regra. Sem ela, o metrô não passaria de um corredor onde se corre.",
+      "say": "[solemn] Thèse : la règle est la règle. Sans elle, le métro ne serait qu'un couloir où l'on court.",
+      "times": [
+        [18.65, 19.52],
+        [19.56, 19.64],
+        [19.72, 20.12],
+        [20.16, 20.2],
+        [20.24, 20.28],
+        [20.36, 21],
+        [21.24, 21.48],
+        [21.56, 22.04],
+        [22.08, 22.12],
+        [22.2, 22.44],
+        [22.52, 22.6],
+        [22.68, 22.84],
+        [22.88, 23],
+        [23.08, 23.48],
+        [23.51, 23.56],
+        [23.61, 23.72],
+        [23.8, 24.36]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Agente",
+      "text": "Nous sommes d'accord. Soixante-quinze dollars.",
+      "pt": "Estamos de acordo. Setenta e cinco dólares.",
+      "say": "[dryly] Nous sommes d'accord. Soixante-quinze dollars.",
+      "times": [
+        [24.85, 24.93],
+        [25.01, 25.17],
+        [25.25, 26.05],
+        [26.09, 26.61],
+        [26.69, 27.21]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Paie, Lucas. On nous regarde.",
+      "pt": "Pague, Lucas. Estão olhando para nós.",
+      "say": "[whispers] Paie, Lucas. On nous regarde.",
+      "times": [
+        [27.66, 27.9],
+        [28.02, 28.62],
+        [28.66, 28.7],
+        [28.78, 28.86],
+        [28.94, 29.74]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "On nous écoute, Camille. C'est tout autre chose.",
+      "pt": "Estão nos escutando, Camille. É bem diferente.",
+      "times": [
+        [29.99, 30.15],
+        [30.2, 30.31],
+        [30.39, 30.87],
+        [30.95, 31.51],
+        [31.67, 31.83],
+        [31.91, 31.99],
+        [32.07, 32.23],
+        [32.31, 32.93]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Agente",
+      "text": "Monsieur, il me reste trois wagons à contrôler.",
+      "pt": "Senhor, ainda tenho três vagões para fiscalizar.",
+      "times": [
+        [33.2, 33.84],
+        [33.88, 33.92],
+        [34, 34.08],
+        [34.24, 34.4],
+        [34.48, 34.72],
+        [34.8, 35.04],
+        [35.12, 35.2],
+        [35.32, 35.88]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Je serai bref. Cicéron, lui, parlait pendant des heures.",
+      "pt": "Serei breve. Já Cícero falava durante horas.",
+      "times": [
+        [36.17, 36.25],
+        [36.33, 36.49],
+        [36.6, 36.89],
+        [37.29, 37.88],
+        [37.9, 38.25],
+        [38.33, 38.57],
+        [38.65, 38.81],
+        [38.89, 39.05],
+        [39.13, 39.75]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Agente",
+      "text": "Et Cicéron, il avait validé son billet ?",
+      "pt": "E Cícero tinha validado o bilhete?",
+      "times": [
+        [40.02, 40.26],
+        [40.34, 41.14],
+        [41.22, 41.3],
+        [41.38, 41.54],
+        [41.66, 41.86],
+        [41.94, 42.02],
+        [42.1, 42.5]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Antithèse ! Une règle qui ignore la bonne foi cesse d'être juste. Or, ma bonne foi, la voici : un billet acheté, payé, et même un peu mâché.",
+      "pt": "Antítese! Uma regra que ignora a boa-fé deixa de ser justa. Ora, a minha boa-fé, aqui está: um bilhete comprado, pago e até um pouco mastigado.",
+      "say": "[triumphant] Antithèse ! Une règle qui ignore la bonne foi cesse d'être juste. Or, ma bonne foi, la voici : un billet acheté, payé, et même un peu mâché.",
+      "times": [
+        [42.91, 44.07],
+        [44.11, 44.27],
+        [44.31, 44.59],
+        [44.67, 44.75],
+        [44.83, 45.15],
+        [45.23, 45.31],
+        [45.35, 45.55],
+        [45.63, 45.79],
+        [46.03, 46.27],
+        [46.31, 46.59],
+        [46.67, 47.19],
+        [47.39, 47.87],
+        [47.95, 48.03],
+        [48.11, 48.27],
+        [48.35, 48.83],
+        [48.91, 48.99],
+        [49.03, 49.9],
+        [49.92, 49.95],
+        [50.03, 50.35],
+        [50.47, 51.15],
+        [51.27, 51.87],
+        [51.95, 52.03],
+        [52.11, 52.19],
+        [52.27, 52.35],
+        [52.39, 52.47],
+        [52.51, 53.07]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Agente",
+      "text": "Mâché ?",
+      "pt": "Mastigado?",
+      "say": "[confused] Mâché ?",
+      "times": [
+        [53.62, 54.3]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Il a un chat.",
+      "pt": "Ele tem um gato.",
+      "times": [
+        [54.77, 54.85],
+        [54.89, 54.93],
+        [55.01, 55.17],
+        [55.25, 55.77]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Agente",
+      "text": "Un chat qui mange les billets ? On ne me l'avait jamais faite, celle-là.",
+      "pt": "Um gato que come bilhetes? Essa desculpa eu nunca tinha ouvido.",
+      "times": [
+        [56.06, 56.22],
+        [56.38, 56.54],
+        [56.62, 56.7],
+        [56.78, 57.02],
+        [57.06, 57.1],
+        [57.18, 58.03],
+        [58.09, 58.14],
+        [58.17, 58.19],
+        [58.22, 58.26],
+        [58.3, 58.54],
+        [58.62, 58.86],
+        [58.9, 59.1],
+        [59.14, 59.7]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Autrefois, le chien mangeait les devoirs. Le progrès, madame, c'est de changer d'animal.",
+      "pt": "Antigamente, o cachorro comia o dever de casa. O progresso, senhora, é mudar de animal.",
+      "times": [
+        [59.99, 60.79],
+        [60.83, 60.87],
+        [61.03, 61.19],
+        [61.27, 61.51],
+        [61.55, 61.59],
+        [61.67, 62.55],
+        [62.63, 62.71],
+        [62.79, 63.16],
+        [63.22, 63.83],
+        [63.87, 63.99],
+        [64.07, 64.15],
+        [64.31, 64.47],
+        [64.5, 65.23]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Agente",
+      "text": "Continuez. Je prends des notes.",
+      "pt": "Continue. Estou tomando nota.",
+      "say": "[laughs] Continuez. Je prends des notes.",
+      "times": [
+        [66.56, 67.2],
+        [67.24, 67.28],
+        [67.36, 67.52],
+        [67.56, 67.6],
+        [67.68, 68.14]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Punir l'étourdi comme le tricheur, n'est-ce pas récompenser le tricheur ?",
+      "pt": "Punir o distraído como o trapaceiro não é recompensar o trapaceiro?",
+      "times": [
+        [68.49, 68.81],
+        [68.86, 69.29],
+        [69.33, 69.45],
+        [69.49, 69.53],
+        [69.57, 70.41],
+        [70.45, 70.65],
+        [70.73, 70.81],
+        [70.89, 71.53],
+        [71.57, 71.61],
+        [71.69, 72.17]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Agente",
+      "text": "C'est bien dit. Vingt personnes vous écoutent, maintenant.",
+      "pt": "Muito bem dito. Vinte pessoas estão ouvindo o senhor agora.",
+      "say": "[impressed] C'est bien dit. Vingt personnes vous écoutent, maintenant.",
+      "times": [
+        [72.82, 72.98],
+        [73.02, 73.22],
+        [73.3, 74.02],
+        [74.1, 74.18],
+        [74.34, 74.74],
+        [74.82, 74.98],
+        [75.06, 75.46],
+        [75.54, 76.02]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Le monsieur du fond a même retiré ses écouteurs.",
+      "pt": "O senhor lá do fundo até tirou os fones de ouvido.",
+      "say": "[whispers] Le monsieur du fond a même retiré ses écouteurs.",
+      "times": [
+        [76.48, 76.51],
+        [76.63, 76.83],
+        [76.91, 76.99],
+        [77.07, 77.23],
+        [77.31, 77.39],
+        [77.51, 77.63],
+        [77.75, 78.11],
+        [78.19, 78.27],
+        [78.47, 79.13]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Ces vingt personnes, elles ont validé, elles ! Pourquoi l'ont-elles fait ? Par peur ? Non. Par respect.",
+      "pt": "Essas vinte pessoas, elas validaram! Por que fizeram isso? Por medo? Não. Por respeito.",
+      "say": "[passionate] Ces vingt personnes, elles ont validé, elles ! Pourquoi l'ont-elles fait ? Par peur ? Non. Par respect.",
+      "times": [
+        [79.48, 79.64],
+        [79.72, 79.84],
+        [79.88, 80.6],
+        [80.68, 80.76],
+        [80.84, 81],
+        [81.16, 81.64],
+        [81.8, 82.41],
+        [82.47, 82.68],
+        [82.72, 83],
+        [83.08, 83.69],
+        [83.75, 83.8],
+        [83.88, 84.64],
+        [84.68, 85.12],
+        [85.32, 85.48],
+        [85.56, 86.24]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Tu ne vas pas les interroger, tout de même !",
+      "pt": "Você não vai interrogar essas pessoas, vai?",
+      "times": [
+        [86.53, 86.69],
+        [86.72, 86.74],
+        [86.77, 86.85],
+        [86.93, 86.97],
+        [87.01, 87.09],
+        [87.17, 87.7],
+        [87.76, 87.81],
+        [87.85, 87.89],
+        [88.01, 88.39]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Je les contemple, Camille. Elles sont l'image même de la civilisation.",
+      "pt": "Eu as contemplo, Camille. Elas são a própria imagem da civilização.",
+      "times": [
+        [88.74, 88.78],
+        [88.86, 89.02],
+        [89.14, 89.62],
+        [89.66, 90.46],
+        [90.54, 90.7],
+        [90.74, 90.86],
+        [90.99, 91.26],
+        [91.34, 91.58],
+        [91.62, 91.66],
+        [91.74, 91.82],
+        [91.9, 92.8]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Lucas, attention, tu changes de camp.",
+      "pt": "Lucas, cuidado, você está mudando de lado.",
+      "say": "[worried] Lucas, attention, tu changes de camp.",
+      "times": [
+        [93.19, 93.83],
+        [94.11, 94.63],
+        [94.71, 94.79],
+        [94.91, 95.03],
+        [95.11, 95.19],
+        [95.31, 95.65]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Je les regarde, et je me demande : au nom de quoi serais-je l'exception ?",
+      "pt": "Eu olho para elas e me pergunto: em nome de que eu seria a exceção?",
+      "times": [
+        [96, 96.08],
+        [96.16, 96.24],
+        [96.44, 97.04],
+        [97.12, 97.16],
+        [97.2, 97.28],
+        [97.32, 97.36],
+        [97.44, 98.27],
+        [98.29, 98.32],
+        [98.4, 98.56],
+        [98.64, 98.72],
+        [98.84, 98.96],
+        [99.04, 99.4],
+        [99.44, 100.21]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Arrête-toi là !",
+      "pt": "Pare por aí!",
+      "say": "[shouts] Arrête-toi là !",
+      "times": [
+        [100.57, 101.05],
+        [101.13, 101.6]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Laisse-moi finir : je sens venir la synthèse.",
+      "pt": "Deixe-me terminar: sinto a síntese chegando.",
+      "times": [
+        [101.99, 102.26],
+        [102.34, 103.27],
+        [103.33, 103.38],
+        [103.46, 103.7],
+        [103.9, 104.1],
+        [104.18, 104.26],
+        [104.34, 105.1]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "C'est justement ce qui m'inquiète !",
+      "pt": "É justamente isso que me preocupa!",
+      "say": "[panicked] C'est justement ce qui m'inquiète !",
+      "times": [
+        [105.47, 105.63],
+        [105.71, 106.19],
+        [106.23, 106.27],
+        [106.31, 106.35],
+        [106.43, 107.15]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Agente",
+      "text": "Laissez-le parler, madame. C'est le plus beau trajet de ma carrière.",
+      "pt": "Deixe-o falar, senhora. É a viagem mais bonita da minha carreira.",
+      "times": [
+        [107.56, 107.96],
+        [108.04, 108.32],
+        [108.36, 109.08],
+        [109.12, 109.24],
+        [109.32, 109.4],
+        [109.52, 109.64],
+        [109.68, 109.8],
+        [109.88, 110.2],
+        [110.24, 110.28],
+        [110.32, 110.36],
+        [110.44, 111.14]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "D'où ma synthèse : la justice n'est pas l'absence de règle, c'est la règle acceptée.",
+      "pt": "Daí a minha síntese: a justiça não é a ausência de regra, é a regra aceita.",
+      "say": "[solemn] D'où ma synthèse : la justice n'est pas l'absence de règle, c'est la règle acceptée.",
+      "times": [
+        [111.57, 111.69],
+        [111.73, 111.81],
+        [111.89, 113.04],
+        [113.06, 113.09],
+        [113.17, 113.73],
+        [113.78, 113.89],
+        [113.97, 114.05],
+        [114.08, 114.45],
+        [114.53, 114.57],
+        [114.61, 115.41],
+        [115.45, 115.57],
+        [115.61, 115.65],
+        [115.73, 116.13],
+        [116.37, 117.07]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Agente",
+      "text": "Et concrètement ?",
+      "pt": "E concretamente?",
+      "times": [
+        [117.42, 117.66],
+        [117.74, 118.47]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Lucas",
+      "text": "Concrètement… cette amende, je l'exige !",
+      "pt": "Concretamente... esta multa, eu a exijo!",
+      "say": "[passionate] Concrètement… cette amende, je l'exige !",
+      "times": [
+        [118.79, 119.43],
+        [119.91, 120.07],
+        [120.15, 120.79],
+        [120.87, 120.95],
+        [121.03, 121.91]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Agente",
+      "text": "Vous l'exigez ? En quatorze ans, personne ne m'a jamais réclamé une amende.",
+      "pt": "O senhor exige? Em quatorze anos, ninguém nunca me pediu uma multa.",
+      "say": "[surprised] Vous l'exigez ? En quatorze ans, personne ne m'a jamais réclamé une amende.",
+      "times": [
+        [122.32, 122.4],
+        [122.48, 123.68],
+        [123.76, 123.84],
+        [123.92, 124.32],
+        [124.4, 124.72],
+        [124.92, 125.2],
+        [125.24, 125.28],
+        [125.36, 125.44],
+        [125.52, 125.76],
+        [125.84, 126.16],
+        [126.24, 126.32],
+        [126.4, 126.92]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Lucas",
+      "text": "Je la réclame entière, sans remise, et avec un reçu !",
+      "pt": "Eu a exijo inteira, sem desconto e com recibo!",
+      "times": [
+        [127.29, 127.37],
+        [127.41, 127.45],
+        [127.53, 127.93],
+        [128.05, 128.73],
+        [128.81, 128.97],
+        [129.05, 129.61],
+        [129.65, 129.69],
+        [129.77, 129.93],
+        [130.01, 130.09],
+        [130.17, 130.69]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Camille",
+      "text": "Il s'est convaincu lui-même.",
+      "pt": "Ele convenceu a si mesmo.",
+      "say": "[sighs] Il s'est convaincu lui-même.",
+      "times": [
+        [131.86, 131.94],
+        [132.02, 132.18],
+        [132.26, 132.66],
+        [132.7, 133.5]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Agente",
+      "text": "C'est que… moi aussi, vous m'avez convaincue. Mais par l'antithèse.",
+      "pt": "É que... o senhor me convenceu também. Mas pela antítese.",
+      "say": "[hesitates] C'est que… moi aussi, vous m'avez convaincue. Mais par l'antithèse.",
+      "times": [
+        [134.03, 134.19],
+        [134.27, 135.07],
+        [135.23, 135.39],
+        [135.51, 135.95],
+        [136.03, 136.11],
+        [136.14, 136.35],
+        [136.43, 137.47],
+        [137.63, 137.79],
+        [138.03, 138.19],
+        [138.22, 139.09]
+      ]
+    },
+    {
+      "id": "l38",
+      "speaker": "Lucas",
+      "text": "Par l'antithèse ? Je l'ai dépassée depuis longtemps !",
+      "pt": "Pela antítese? Eu já a superei faz tempo!",
+      "say": "[confused] Par l'antithèse ? Je l'ai dépassée depuis longtemps !",
+      "times": [
+        [139.53, 139.56],
+        [139.64, 140.89],
+        [140.95, 141],
+        [141.04, 141.16],
+        [141.24, 141.56],
+        [141.64, 141.84],
+        [141.88, 142.46]
+      ]
+    },
+    {
+      "id": "l39",
+      "speaker": "Camille",
+      "text": "Reviens-y, Lucas. Elle coûte moins cher.",
+      "pt": "Volte para ela, Lucas. Sai mais barato.",
+      "times": [
+        [142.85, 143.29],
+        [143.33, 143.89],
+        [143.93, 144.01],
+        [144.05, 144.21],
+        [144.25, 144.37],
+        [144.45, 144.89]
+      ]
+    },
+    {
+      "id": "l40",
+      "speaker": "Lucas",
+      "text": "Un orateur ne recule jamais.",
+      "pt": "Um orador nunca recua.",
+      "say": "[dignified] Un orateur ne recule jamais.",
+      "times": [
+        [145.31, 145.34],
+        [145.42, 145.9],
+        [145.98, 146.06],
+        [146.18, 146.54],
+        [146.62, 147.12]
+      ]
+    },
+    {
+      "id": "l41",
+      "speaker": "Camille",
+      "text": "Un orateur qui a faim, si. Soixante-quinze dollars, c'est dix camemberts !",
+      "pt": "Um orador com fome, sim. Setenta e cinco dólares são dez camemberts!",
+      "times": [
+        [147.51, 147.59],
+        [147.67, 147.99],
+        [148.07, 148.15],
+        [148.23, 148.39],
+        [148.43, 148.79],
+        [148.91, 149.51],
+        [149.55, 150.07],
+        [150.15, 150.55],
+        [150.63, 150.79],
+        [150.83, 150.95],
+        [151.03, 151.81]
+      ]
+    },
+    {
+      "id": "l42",
+      "speaker": "Lucas",
+      "text": "Voilà un argument que les Grecs n'avaient pas prévu.",
+      "pt": "Eis um argumento que os gregos não tinham previsto.",
+      "say": "[gasps] Voilà un argument que les Grecs n'avaient pas prévu.",
+      "times": [
+        [153.04, 153.28],
+        [153.32, 153.36],
+        [153.44, 153.76],
+        [153.84, 153.92],
+        [154, 154.08],
+        [154.16, 154.4],
+        [154.48, 154.72],
+        [154.8, 154.88],
+        [154.96, 155.52]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quel est l'argument de l'antithèse ?",
+      "options": [
+        "Les règles sont inutiles.",
+        "Une règle doit tenir compte de la bonne foi.",
+        "Le métro est trop cher."
+      ],
+      "answer": "Une règle doit tenir compte de la bonne foi.",
+      "why": "Une règle qui ignore la bonne foi cesse d'être juste.",
+      "lineId": "l13"
+    },
+    {
+      "text": "Quel effet produit « cette amende, je l'exige » ?",
+      "options": [
+        "Une insistance sur le mot « amende »",
+        "Un doute",
+        "Une question"
+      ],
+      "answer": "Une insistance sur le mot « amende »",
+      "why": "O objeto vai para o começo e é retomado por l': é o deslocamento à esquerda.",
+      "lineId": "l33"
+    },
+    {
+      "text": "À quel moment Lucas change-t-il de camp ?",
+      "options": [
+        "Quand Camille arrive",
+        "Quand il parle des voyageurs qui ont validé",
+        "Quand la dame parle du chat"
+      ],
+      "answer": "Quand il parle des voyageurs qui ont validé",
+      "why": "Ele começa a elogiar quem respeitou a regra.",
+      "lineId": "l22"
+    }
+  ],
+  "choice": {
+    "prompt": "A agente está comovida, mas precisa de um argumento de verdade. Ouça e ajude Lucas.",
+    "caller": "Agente",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-84-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Agente",
+        "text": "Je peux annuler l'amende dans un seul cas : si le billet a été acheté aujourd'hui et si le voyageur le valide devant moi.",
+        "pt": "Posso anular a multa em um único caso: se o bilhete foi comprado hoje e se o passageiro o validar na minha frente.",
+        "times": [
+          [0.3, 0.46],
+          [0.54, 0.62],
+          [0.7, 0.94],
+          [0.98, 1.5],
+          [1.54, 1.74],
+          [1.82, 1.9],
+          [1.98, 2.14],
+          [2.22, 2.9],
+          [2.94, 3.02],
+          [3.06, 3.1],
+          [3.18, 3.5],
+          [3.54, 3.58],
+          [3.66, 3.82],
+          [3.9, 4.22],
+          [4.3, 4.86],
+          [5.1, 5.18],
+          [5.26, 5.34],
+          [5.38, 5.42],
+          [5.5, 5.9],
+          [5.98, 6.06],
+          [6.14, 6.54],
+          [6.62, 6.86],
+          [6.9, 7.28]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Laisse la philosophie, Lucas. Des faits, puis une proposition !",
+        "pt": "Deixe a filosofia, Lucas. Fatos, e depois uma proposta!",
+        "times": [
+          [7.59, 7.87],
+          [7.91, 7.99],
+          [8.07, 8.67],
+          [8.71, 9.35],
+          [9.47, 9.59],
+          [9.63, 10.07],
+          [10.11, 10.31],
+          [10.39, 10.55],
+          [10.63, 11.51]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Ce billet, je l'ai acheté ce matin, voici le reçu ; je propose donc de le valider devant vous.",
+        "pt": "Este bilhete, eu o comprei hoje de manhã, aqui está o recibo; proponho, portanto, validá-lo na sua frente.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Agente",
+            "text": "Voilà un argument ! Bon voyage, monsieur Gagné. Vous avez gagné, cette fois.",
+            "pt": "Isso sim é um argumento! Boa viagem, senhor Gagné. Desta vez, o senhor ganhou.",
+            "say": "[warmly] Voilà un argument ! Bon voyage, monsieur Gagné. Vous avez gagné, cette fois.",
+            "times": [
+              [12.73, 12.95],
+              [12.99, 13.07],
+              [13.15, 14.07],
+              [14.11, 14.27],
+              [14.39, 14.71],
+              [14.75, 14.99],
+              [15.03, 15.71],
+              [15.79, 15.87],
+              [15.99, 16.11],
+              [16.19, 16.67],
+              [16.72, 16.83],
+              [16.91, 17.41]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Lucas",
+            "text": "Elle se souvient de moi !",
+            "pt": "Ela se lembra de mim!",
+            "times": [
+              [17.72, 17.88],
+              [17.96, 18.12],
+              [18.16, 18.44],
+              [18.48, 18.52],
+              [18.6, 19.24]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "La liberté de circuler, madame, est antérieure à tout billet !",
+        "pt": "A liberdade de circular, senhora, é anterior a qualquer bilhete!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Agente",
+            "text": "L'amende aussi, monsieur. Soixante-quinze dollars.",
+            "pt": "A multa também, senhor. Setenta e cinco dólares.",
+            "say": "[laughs] L'amende aussi, monsieur. Soixante-quinze dollars.",
+            "times": [
+              [21.28, 21.68],
+              [21.76, 22],
+              [22.08, 22.72],
+              [22.76, 23.28],
+              [23.36, 24.08]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Si vous m'aimiez un peu, vous fermeriez les yeux.",
+        "pt": "Se a senhora gostasse um pouco de mim, fecharia os olhos.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Tu viens de passer de Descartes à la chanson d'amour. Paie.",
+            "pt": "Você acabou de passar de Descartes para a música de amor. Pague.",
+            "say": "[laughs] Tu viens de passer de Descartes à la chanson d'amour. Paie.",
+            "times": [
+              [25.96, 26.04],
+              [26.12, 26.28],
+              [26.32, 26.36],
+              [26.48, 26.68],
+              [26.76, 26.84],
+              [26.92, 27.48],
+              [27.52, 27.56],
+              [27.6, 27.64],
+              [27.8, 28.12],
+              [28.16, 28.84],
+              [29.08, 29.56]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

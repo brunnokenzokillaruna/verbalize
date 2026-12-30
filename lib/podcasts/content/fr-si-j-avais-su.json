@@ -1,0 +1,767 @@
+{
+  "id": "fr-si-j-avais-su",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-325",
+  "title": "Si j'avais su",
+  "titlePt": "Se eu soubesse",
+  "goal": "Ouça os arrependimentos da noite e descubra onde está a carta.",
+  "image": {
+    "src": "/images/lessons/musica-tema-67.webp",
+    "alt": "Camille escreve num caderno, sozinha, num banco da estação"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-67.mp3",
+  "duration": 96.03,
+  "words": [
+    {
+      "word": "regretter",
+      "pt": "lamentar, arrepender-se"
+    },
+    {
+      "word": "oser",
+      "pt": "ousar"
+    },
+    {
+      "word": "un regret",
+      "pt": "um arrependimento"
+    },
+    {
+      "word": "déchirer",
+      "pt": "rasgar"
+    }
+  ],
+  "question": {
+    "text": "Quel est le regret de monsieur Martin ?",
+    "options": [
+      "Il n'avait pas demandé l'adresse de Rose.",
+      "Il avait quitté la France.",
+      "Il n'avait pas appris la guitare."
+    ],
+    "answer": "Il n'avait pas demandé l'adresse de Rose.",
+    "why": "No navio, ele não ousou pedir o endereço dela."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "C'est quoi, ton plus grand regret ?",
+      "pt": "Qual é o seu maior arrependimento?",
+      "say": "[thoughtful] C'est quoi, ton plus grand regret ?",
+      "times": [
+        [5.61, 5.77],
+        [5.85, 6.25],
+        [6.41, 6.57],
+        [6.65, 6.73],
+        [6.85, 6.97],
+        [7.05, 7.5]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "J'aurais aimé être chanteuse. J'aurais dû aller à cette audition, à vingt ans.",
+      "pt": "Eu gostaria de ter sido cantora. Deveria ter ido àquela audição, aos vinte anos.",
+      "say": "[sighs] J'aurais aimé être chanteuse. J'aurais dû aller à cette audition, à vingt ans.",
+      "times": [
+        [8.62, 8.9],
+        [8.94, 9.14],
+        [9.26, 9.38],
+        [9.46, 10.38],
+        [10.66, 10.98],
+        [11.06, 11.14],
+        [11.22, 11.38],
+        [11.42, 11.46],
+        [11.5, 11.7],
+        [11.78, 12.5],
+        [12.58, 12.66],
+        [12.74, 12.9],
+        [12.98, 13.38]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Pourquoi tu n'y es pas allée ?",
+      "pt": "Por que você não foi?",
+      "times": [
+        [13.93, 13.95],
+        [14.03, 14.11],
+        [14.15, 14.24],
+        [14.3, 14.35],
+        [14.43, 14.51],
+        [14.55, 14.96]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Je m'étais réveillée à midi. Si j'avais entendu mon réveil, je serais peut-être célèbre.",
+      "pt": "Eu tinha acordado ao meio-dia. Se tivesse ouvido o despertador, talvez eu fosse famosa.",
+      "say": "[embarrassed] Je m'étais réveillée à midi. Si j'avais entendu mon réveil, je serais peut-être célèbre.",
+      "times": [
+        [15.64, 15.68],
+        [15.72, 15.96],
+        [16, 16.28],
+        [16.36, 16.44],
+        [16.64, 17.32],
+        [17.4, 17.48],
+        [17.52, 17.72],
+        [17.8, 18.12],
+        [18.16, 18.2],
+        [18.28, 18.92],
+        [19, 19.08],
+        [19.16, 19.4],
+        [19.44, 19.8],
+        [19.84, 20.52]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Toi qui te lèves toujours à six heures !",
+      "pt": "Você, que sempre se levanta às seis!",
+      "say": "[laughs] Toi qui te lèves toujours à six heures !",
+      "times": [
+        [21.65, 21.81],
+        [21.89, 21.97],
+        [22.01, 22.05],
+        [22.09, 22.37],
+        [22.42, 22.77],
+        [22.85, 22.93],
+        [23.01, 23.09],
+        [23.17, 23.67]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Tais-toi. Et toi ?",
+      "pt": "Cala a boca. E você?",
+      "say": "[annoyed] Tais-toi. Et toi ?",
+      "times": [
+        [24.22, 24.78],
+        [24.86, 24.94],
+        [25.06, 25.15]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Moi, je n'aurais pas dû acheter douze kilos de citrons.",
+      "pt": "Eu não deveria ter comprado doze quilos de limão.",
+      "say": "[sighs] Moi, je n'aurais pas dû acheter douze kilos de citrons.",
+      "times": [
+        [26.44, 27.03],
+        [27.11, 27.15],
+        [27.19, 27.43],
+        [27.51, 27.67],
+        [27.7, 27.75],
+        [27.83, 28.15],
+        [28.23, 28.47],
+        [28.55, 28.79],
+        [28.83, 28.87],
+        [28.95, 29.59]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Si tu avais lu la liste, tu en aurais acheté deux !",
+      "pt": "Se você tivesse lido a lista, teria comprado dois!",
+      "times": [
+        [30.06, 30.08],
+        [30.06, 30.08],
+        [30.12, 30.32],
+        [30.36, 30.4],
+        [30.48, 30.56],
+        [30.64, 31.12],
+        [31.16, 31.2],
+        [31.28, 31.36],
+        [31.4, 31.52],
+        [31.6, 32],
+        [32.04, 32.45]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Mais Gérard, du marché, aurait été si triste !",
+      "pt": "Mas o Gérard, da feira, teria ficado tão triste!",
+      "say": "[laughs] Mais Gérard, du marché, aurait été si triste !",
+      "times": [
+        [33.37, 33.45],
+        [33.53, 33.89],
+        [33.93, 33.97],
+        [34.01, 34.41],
+        [34.49, 34.65],
+        [34.81, 34.97],
+        [35.09, 35.21],
+        [35.29, 36.01]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Et qu'est-ce que tu en as fait, de tous ces citrons ?",
+      "pt": "E o que você fez com todos aqueles limões?",
+      "times": [
+        [36.48, 36.5],
+        [36.48, 36.5],
+        [36.54, 36.58],
+        [36.66, 36.74],
+        [36.78, 36.82],
+        [36.9, 37.06],
+        [37.14, 37.27],
+        [37.33, 37.38],
+        [37.41, 37.46],
+        [37.54, 37.62],
+        [37.7, 38.34]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "De la confiture. Si j'avais mis du sucre, elle aurait été bonne.",
+      "pt": "Geleia. Se eu tivesse posto açúcar, teria ficado boa.",
+      "times": [
+        [38.85, 38.87],
+        [38.85, 38.87],
+        [38.85, 39.79],
+        [39.83, 39.87],
+        [39.91, 40.11],
+        [40.19, 40.27],
+        [40.35, 40.43],
+        [40.51, 40.99],
+        [41.03, 41.07],
+        [41.11, 41.23],
+        [41.31, 41.47],
+        [41.55, 42.03]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "C'est tout ? Tu as de la chance. Tu connais le regret de monsieur Martin ?",
+      "pt": "Só isso? Você tem sorte. Conhece o arrependimento do senhor Martin?",
+      "times": [
+        [42.52, 42.54],
+        [42.6, 43.21],
+        [43.27, 43.32],
+        [43.36, 43.4],
+        [43.43, 43.45],
+        [43.48, 43.56],
+        [43.64, 44.52],
+        [44.56, 44.6],
+        [44.68, 44.84],
+        [44.88, 44.92],
+        [45, 45.32],
+        [45.36, 45.4],
+        [45.48, 45.64],
+        [45.72, 46.12]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Le bateau ?",
+      "pt": "O navio?",
+      "say": "[softly] Le bateau ?",
+      "times": [
+        [46.82, 46.85],
+        [46.97, 47.58]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Oui. S'il avait osé demander l'adresse de Rose, ils se seraient écrit pendant des années.",
+      "pt": "Sim. Se ele tivesse ousado pedir o endereço da Rose, teriam se escrito por anos.",
+      "say": "[softly] Oui. S'il avait osé demander l'adresse de Rose, ils se seraient écrit pendant des années.",
+      "times": [
+        [48.13, 48.42],
+        [48.7, 48.86],
+        [48.9, 49.18],
+        [49.3, 49.5],
+        [49.58, 49.9],
+        [49.94, 50.3],
+        [50.38, 50.46],
+        [50.62, 51.18],
+        [51.26, 51.34],
+        [51.38, 51.42],
+        [51.5, 51.74],
+        [51.82, 52.06],
+        [52.14, 52.38],
+        [52.46, 52.62],
+        [52.7, 53.18]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Et s'ils s'étaient mariés, je ne serais pas né !",
+      "pt": "E, se eles tivessem se casado, eu não teria nascido!",
+      "say": "[surprised] Et s'ils s'étaient mariés, je ne serais pas né !",
+      "times": [
+        [53.73, 53.75],
+        [53.73, 53.83],
+        [53.91, 54.15],
+        [54.23, 54.87],
+        [54.91, 54.95],
+        [55.03, 55.11],
+        [55.15, 55.35],
+        [55.39, 55.43],
+        [55.51, 56.07]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "C'est vrai. Il y a des regrets qui rendent service.",
+      "pt": "É verdade. Há arrependimentos que são úteis.",
+      "times": [
+        [56.58, 56.6],
+        [56.58, 57.04],
+        [57.12, 57.2],
+        [57.23, 57.25],
+        [57.28, 57.36],
+        [57.4, 57.44],
+        [57.56, 57.84],
+        [57.92, 58],
+        [58.08, 58.24],
+        [58.48, 59.04]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Donc, je suis né grâce à un homme trop timide ?",
+      "pt": "Então eu nasci graças a um homem tímido demais?",
+      "times": [
+        [59.47, 59.93],
+        [60.01, 60.09],
+        [60.17, 60.33],
+        [60.45, 60.57],
+        [60.65, 60.89],
+        [60.93, 60.97],
+        [61.05, 61.13],
+        [61.25, 61.37],
+        [61.41, 61.61],
+        [61.73, 62.41]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Tu aurais pu le remercier plus tôt !",
+      "pt": "Você poderia ter agradecido antes!",
+      "say": "[laughs] Tu aurais pu le remercier plus tôt !",
+      "times": [
+        [63.38, 63.46],
+        [63.54, 63.7],
+        [63.78, 63.86],
+        [63.9, 63.94],
+        [64.02, 64.42],
+        [64.5, 64.58],
+        [64.66, 65.18]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Mais il avait écrit une lettre, tu sais. Il ne la lui avait jamais donnée.",
+      "pt": "Mas ele tinha escrito uma carta, sabia? Nunca entregou a ela.",
+      "times": [
+        [65.69, 65.71],
+        [65.79, 65.87],
+        [65.91, 66.03],
+        [66.11, 66.27],
+        [66.35, 66.43],
+        [66.51, 66.79],
+        [66.83, 66.91],
+        [66.99, 67.55],
+        [67.63, 67.71],
+        [67.75, 67.79],
+        [67.87, 67.95],
+        [67.99, 68.11],
+        [68.15, 68.43],
+        [68.51, 68.67],
+        [68.75, 69.31]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Si seulement il l'avait gardée !",
+      "pt": "Se pelo menos ele a tivesse guardado!",
+      "say": "[sighs] Si seulement il l'avait gardée !",
+      "times": [
+        [70.2, 70.28],
+        [70.44, 70.84],
+        [70.92, 71],
+        [71.04, 71.32],
+        [71.48, 72.12]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Il m'a dit : « J'aurais dû la déchirer, mais je n'ai pas pu ».",
+      "pt": "Ele me disse: “Eu deveria tê-la rasgado, mas não consegui”.",
+      "times": [
+        [72.61, 72.63],
+        [72.61, 72.63],
+        [72.69, 73.35],
+        [73.37, 73.65],
+        [73.69, 73.77],
+        [73.81, 73.89],
+        [73.97, 74.77],
+        [74.81, 74.89],
+        [74.93, 74.97],
+        [75.01, 75.09],
+        [75.17, 75.25],
+        [75.33, 75.73]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Et qu'est-ce qu'elle disait, cette lettre ?",
+      "pt": "E o que dizia essa carta?",
+      "times": [
+        [76.28, 76.3],
+        [76.28, 76.3],
+        [76.34, 76.54],
+        [76.62, 76.86],
+        [76.9, 77.02],
+        [77.1, 77.66]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Qu'il aurait traversé l'océan pour elle, s'il avait su nager.",
+      "pt": "Que ele teria atravessado o oceano por ela, se soubesse nadar.",
+      "times": [
+        [78.19, 78.21],
+        [78.19, 78.23],
+        [78.27, 78.71],
+        [78.75, 79.19],
+        [79.27, 79.43],
+        [79.55, 79.99],
+        [80.07, 80.15],
+        [80.23, 80.39],
+        [80.47, 80.55],
+        [80.66, 81.11]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Donc, elle existe encore ? Après cinquante ans ?",
+      "pt": "Então ela ainda existe? Depois de cinquenta anos?",
+      "say": "[excited] Donc, elle existe encore ? Après cinquante ans ?",
+      "times": [
+        [81.66, 81.84],
+        [81.92, 82],
+        [82.08, 82.32],
+        [82.4, 83.2],
+        [83.28, 83.52],
+        [83.6, 84],
+        [84.08, 84.41]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Il l'a cherchée partout. Sans le ménage que quelqu'un a fait chez lui, il l'aurait trouvée.",
+      "pt": "Ele a procurou por toda parte. Sem a faxina que alguém fez na casa dele, teria encontrado.",
+      "say": "[embarrassed] Il l'a cherchée partout. Sans le ménage que quelqu'un a fait chez lui, il l'aurait trouvée.",
+      "times": [
+        [84.9, 84.92],
+        [84.9, 84.97],
+        [85.05, 85.53],
+        [85.69, 86.49],
+        [86.57, 86.65],
+        [86.73, 86.77],
+        [86.81, 87.13],
+        [87.21, 87.29],
+        [87.37, 87.53],
+        [87.61, 87.69],
+        [87.77, 87.85],
+        [87.93, 88.01],
+        [88.09, 88.49],
+        [88.57, 88.65],
+        [88.68, 88.89],
+        [88.93, 89.53]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Quelqu'un ? Qui ça ?",
+      "pt": "Alguém? Quem?",
+      "say": "[suspicious] Quelqu'un ? Qui ça ?",
+      "times": [
+        [89.96, 90.7],
+        [90.74, 90.82],
+        [90.9, 91.09]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Quelqu'un qui aurait mieux fait de rester au lit.",
+      "pt": "Alguém que teria feito melhor se tivesse ficado na cama.",
+      "say": "[embarrassed] Quelqu'un qui aurait mieux fait de rester au lit.",
+      "times": [
+        [91.7, 92.19],
+        [92.51, 92.59],
+        [92.67, 92.99],
+        [93.07, 93.23],
+        [93.31, 93.39],
+        [93.43, 93.47],
+        [93.55, 93.79],
+        [93.87, 93.91],
+        [93.95, 94.51]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Pourquoi Camille n'est-elle pas devenue chanteuse ?",
+      "options": [
+        "Elle chantait mal.",
+        "Elle a raté une audition.",
+        "Elle avait peur."
+      ],
+      "answer": "Elle a raté une audition.",
+      "why": "Ela acordou ao meio-dia no dia da audição.",
+      "lineId": "l6"
+    },
+    {
+      "text": "Que se serait-il passé si Rose et Martin s'étaient mariés ?",
+      "options": [
+        "Camille serait partie.",
+        "Lucas ne serait pas né.",
+        "Lucas serait parisien."
+      ],
+      "answer": "Lucas ne serait pas né.",
+      "why": "Je ne serais pas né !",
+      "lineId": "l17"
+    },
+    {
+      "text": "Pourquoi la lettre est-elle introuvable ?",
+      "options": [
+        "À cause du ménage de Lucas",
+        "À cause d'un voleur",
+        "Parce qu'elle a été déchirée"
+      ],
+      "answer": "À cause du ménage de Lucas",
+      "why": "“Alguém” é o próprio Lucas, no episódio do tema 29.",
+      "lineId": "l27"
+    }
+  ],
+  "choice": {
+    "prompt": "Aposte: onde está a carta?",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-67-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Lucas, quand tu as rangé son appartement, où as-tu mis les papiers ?",
+        "pt": "Lucas, quando você arrumou o apartamento dele, onde pôs os papéis?",
+        "times": [
+          [0.3, 0.94],
+          [0.98, 1.1],
+          [1.14, 1.18],
+          [1.26, 1.34],
+          [1.42, 1.58],
+          [1.66, 1.74],
+          [1.82, 2.62],
+          [2.66, 2.75],
+          [2.81, 2.98],
+          [3.02, 3.1],
+          [3.18, 3.26],
+          [3.34, 3.9]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Je n'aurais jamais jeté une lettre ! J'ai tout mis avec les photos de bateaux.",
+        "pt": "Eu nunca teria jogado fora uma carta! Pus tudo junto com as fotos de navios.",
+        "times": [
+          [4.17, 4.31],
+          [4.35, 4.71],
+          [4.79, 5.11],
+          [5.19, 5.43],
+          [5.51, 5.59],
+          [5.67, 6.27],
+          [6.31, 6.55],
+          [6.63, 6.71],
+          [6.79, 6.87],
+          [6.99, 7.11],
+          [7.15, 7.19],
+          [7.31, 7.43],
+          [7.47, 7.51],
+          [7.63, 8.11]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Et les photos ?",
+        "pt": "E as fotos?",
+        "times": [
+          [8.4, 8.48],
+          [8.56, 8.64],
+          [8.8, 9.2]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Lucas",
+        "text": "Je les ai glissées dans le vieil album gris, sous ses chapeaux.",
+        "pt": "Coloquei no velho álbum cinza, embaixo dos chapéus dele.",
+        "times": [
+          [9.57, 9.61],
+          [9.69, 9.77],
+          [9.81, 9.85],
+          [9.93, 10.25],
+          [10.28, 10.33],
+          [10.37, 10.41],
+          [10.49, 10.73],
+          [10.89, 11.05],
+          [11.13, 11.53],
+          [11.57, 11.69],
+          [11.77, 11.85],
+          [11.89, 12.41]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "À la poubelle, avec le pyjama vert",
+        "pt": "No lixo, com o pijama verde",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Le pyjama, oui. La lettre, jamais ! Écoute encore !",
+            "pt": "O pijama, sim. A carta, nunca! Ouça de novo!",
+            "say": "[laughs] Le pyjama, oui. La lettre, jamais ! Écoute encore !",
+            "times": [
+              [14.21, 14.29],
+              [14.45, 15.09],
+              [15.17, 15.49],
+              [15.89, 15.97],
+              [16.05, 16.61],
+              [16.69, 17.54],
+              [17.6, 17.81],
+              [17.89, 18.45]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Dans l'armoire de Croissant",
+        "pt": "No armário do Croissant",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Pour une fois, il n'y est pour rien. Écoute encore !",
+            "pt": "Desta vez, ele não tem nada a ver com isso. Ouça de novo!",
+            "say": "[laughs] Pour une fois, il n'y est pour rien. Écoute encore !",
+            "times": [
+              [20.25, 20.41],
+              [20.49, 20.57],
+              [20.65, 20.97],
+              [21.05, 21.13],
+              [21.16, 21.21],
+              [21.29, 21.37],
+              [21.45, 21.53],
+              [21.65, 22.09],
+              [22.17, 22.41],
+              [22.49, 23.13]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Dans l'album gris",
+        "pt": "No álbum cinza",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Elle est là ! « Chère Rose, si j'avais eu du courage… »",
+            "pt": "Está aqui! “Querida Rose, se eu tivesse tido coragem...”",
+            "say": "[excited] Elle est là ! « Chère Rose, si j'avais eu du courage… »",
+            "times": [
+              [24.2, 24.29],
+              [24.33, 24.37],
+              [24.49, 25.13],
+              [25.17, 25.41],
+              [25.49, 26.13],
+              [26.17, 26.21],
+              [26.29, 26.53],
+              [26.61, 26.69],
+              [26.77, 26.85],
+              [26.89, 27.63]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Lucas",
+            "text": "Il faut la lui envoyer ! Et cette fois, je vérifierai l'adresse.",
+            "pt": "Precisamos mandar para ela! E, desta vez, vou conferir o endereço.",
+            "times": [
+              [28.06, 28.14],
+              [28.3, 28.38],
+              [28.46, 28.54],
+              [28.58, 28.7],
+              [28.78, 29.63],
+              [29.69, 29.74],
+              [29.82, 29.98],
+              [30.1, 30.38],
+              [30.46, 30.62],
+              [30.7, 31.18],
+              [31.21, 31.9]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

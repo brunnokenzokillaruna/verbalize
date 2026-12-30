@@ -1,0 +1,782 @@
+{
+  "id": "fr-vue-sur-la-tour-eiffel",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-235",
+  "title": "Vue sur la tour Eiffel",
+  "titlePt": "Vista para a Torre Eiffel",
+  "goal": "Visite com o Lucas um apartamento bom demais para ser verdade.",
+  "image": {
+    "src": "/images/lessons/musica-tema-50.webp",
+    "alt": "Camille segura uma chave num apartamento vazio, ao lado de Lucas"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-50.mp3",
+  "duration": 93.5,
+  "words": [
+    {
+      "word": "une annonce",
+      "pt": "um anúncio"
+    },
+    {
+      "word": "le propriétaire",
+      "pt": "o proprietário"
+    },
+    {
+      "word": "une baignoire",
+      "pt": "uma banheira"
+    },
+    {
+      "word": "une affiche",
+      "pt": "um cartaz, um pôster"
+    }
+  ],
+  "question": {
+    "text": "Quel est le mensonge de l'annonce ?",
+    "options": [
+      "La vue sur la tour Eiffel est une affiche.",
+      "Le loyer est plus cher.",
+      "L'appartement n'existe pas."
+    ],
+    "answer": "La vue sur la tour Eiffel est une affiche.",
+    "why": "A “vista” é um pôster colado na parede."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Alors, cet appartement dont tu m'as parlé toute la semaine ?",
+      "pt": "E aí, esse apartamento de que você me falou a semana toda?",
+      "say": "[curious] Alors, cet appartement dont tu m'as parlé toute la semaine ?",
+      "times": [
+        [5.53, 6.01],
+        [6.17, 6.33],
+        [6.41, 6.89],
+        [6.97, 7.05],
+        [7.09, 7.13],
+        [7.17, 7.29],
+        [7.37, 7.61],
+        [7.66, 7.77],
+        [7.81, 7.85],
+        [7.93, 8.5]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Je suis dedans ! L'annonce dit : « Un lieu où tout est possible ».",
+      "pt": "Estou nele! O anúncio diz: “Um lugar onde tudo é possível”.",
+      "say": "[excited] Je suis dedans ! L'annonce dit : « Un lieu où tout est possible ».",
+      "times": [
+        [8.82, 8.86],
+        [8.9, 9.06],
+        [9.14, 9.81],
+        [9.83, 10.18],
+        [10.26, 10.69],
+        [10.72, 10.82],
+        [10.9, 11.14],
+        [11.22, 11.38],
+        [11.46, 11.62],
+        [11.66, 11.7],
+        [11.78, 12.42]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "C'est bon signe !",
+      "pt": "Bom sinal!",
+      "times": [
+        [12.83, 12.99],
+        [13.07, 13.15],
+        [13.23, 13.81]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Oui. Par exemple, la cuisine, où je suis, est aussi la salle de bains.",
+      "pt": "Sim. Por exemplo, a cozinha, onde estou, também é o banheiro.",
+      "times": [
+        [14.12, 14.68],
+        [14.72, 14.76],
+        [14.84, 15.4],
+        [15.48, 15.56],
+        [15.64, 16.2],
+        [16.23, 16.28],
+        [16.36, 16.44],
+        [16.49, 16.92],
+        [17.04, 17.16],
+        [17.24, 17.4],
+        [17.44, 17.48],
+        [17.56, 17.72],
+        [17.76, 17.8],
+        [17.84, 18.12]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Pardon ?",
+      "pt": "Como?",
+      "say": "[surprised] Pardon ?",
+      "times": [
+        [18.6, 19.33]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Il y a une baignoire à côté du four. On peut se laver en surveillant les pâtes.",
+      "pt": "Tem uma banheira ao lado do forno. Dá para tomar banho vigiando o macarrão.",
+      "times": [
+        [19.62, 19.66],
+        [19.7, 19.74],
+        [19.77, 19.79],
+        [19.82, 19.9],
+        [19.98, 20.3],
+        [20.34, 20.38],
+        [20.42, 20.62],
+        [20.7, 20.86],
+        [21.02, 21.5],
+        [21.58, 21.66],
+        [21.69, 21.74],
+        [21.82, 21.9],
+        [22.01, 22.22],
+        [22.3, 22.46],
+        [22.54, 22.94],
+        [23.02, 23.1],
+        [23.14, 23.52]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Et les invités, ils se mettent où ?",
+      "pt": "E os convidados, ficam onde?",
+      "times": [
+        [23.99, 24.07],
+        [24.15, 24.23],
+        [24.31, 24.95],
+        [25.03, 25.11],
+        [25.15, 25.19],
+        [25.27, 25.51],
+        [25.55, 25.91]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Dans la baignoire. Il y a de la place pour deux.",
+      "pt": "Na banheira. Tem lugar para dois.",
+      "times": [
+        [26.24, 26.4],
+        [26.44, 26.48],
+        [26.53, 27.28],
+        [27.32, 27.36],
+        [27.38, 27.4],
+        [27.42, 27.44],
+        [27.47, 27.49],
+        [27.52, 27.6],
+        [27.72, 27.84],
+        [27.92, 28],
+        [28.04, 28.42]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "C'est… pratique. Et la chambre ?",
+      "pt": "É... prático. E o quarto?",
+      "say": "[hesitates] C'est… pratique. Et la chambre ?",
+      "times": [
+        [28.81, 29.61],
+        [29.69, 30.89],
+        [30.97, 31.05],
+        [31.13, 31.21],
+        [31.29, 31.87]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "On y entre par une petite porte dont la clé est perdue.",
+      "pt": "A gente entra por uma portinha cuja chave se perdeu.",
+      "times": [
+        [32.22, 32.26],
+        [32.34, 32.42],
+        [32.54, 32.66],
+        [32.74, 32.82],
+        [32.9, 32.98],
+        [33.06, 33.38],
+        [33.54, 33.7],
+        [33.74, 33.78],
+        [33.86, 33.94],
+        [34.02, 34.18],
+        [34.26, 34.34],
+        [34.46, 34.98]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Et tu entres comment ?",
+      "pt": "E como você entra?",
+      "times": [
+        [35.31, 35.47],
+        [35.55, 35.71],
+        [35.79, 36.03],
+        [36.19, 36.59]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "C'est une pièce dont le plafond est très bas. Je suis à genoux.",
+      "pt": "É um cômodo cujo teto é muito baixo. Estou de joelhos.",
+      "times": [
+        [36.92, 37.08],
+        [37.16, 37.24],
+        [37.28, 37.48],
+        [37.56, 37.64],
+        [37.68, 37.72],
+        [37.76, 38.12],
+        [38.2, 38.28],
+        [38.36, 38.6],
+        [38.68, 39.24],
+        [39.28, 39.32],
+        [39.36, 39.48],
+        [39.52, 39.56],
+        [39.64, 40.08]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "À genoux ? Et le propriétaire, qu'est-ce qu'il dit ?",
+      "pt": "De joelhos? E o proprietário, o que ele diz?",
+      "say": "[surprised] À genoux ? Et le propriétaire, qu'est-ce qu'il dit ?",
+      "times": [
+        [40.51, 40.53],
+        [40.61, 41.52],
+        [41.54, 41.57],
+        [41.65, 41.73],
+        [41.81, 42.61],
+        [42.64, 42.77],
+        [42.81, 43.01],
+        [43.09, 43.49]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Il dit que c'est idéal pour quelqu'un qui aime dormir.",
+      "pt": "Diz que é ideal para alguém que gosta de dormir.",
+      "times": [
+        [43.82, 43.9],
+        [43.98, 44.06],
+        [44.1, 44.14],
+        [44.22, 44.38],
+        [44.5, 44.86],
+        [44.94, 45.02],
+        [45.14, 45.42],
+        [45.5, 45.58],
+        [45.63, 45.74],
+        [45.82, 46.46]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Et le loyer, il est idéal aussi ?",
+      "pt": "E o aluguel também é ideal?",
+      "say": "[sarcastic] Et le loyer, il est idéal aussi ?",
+      "times": [
+        [46.79, 46.87],
+        [46.91, 46.95],
+        [47.07, 47.59],
+        [47.67, 47.75],
+        [47.79, 47.83],
+        [47.91, 48.23],
+        [48.35, 48.81]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Mille cent dollars. C'est le prix d'un quartier où tout le monde veut habiter.",
+      "pt": "Mil e cem dólares. É o preço de um bairro onde todo mundo quer morar.",
+      "times": [
+        [49.2, 49.44],
+        [49.6, 49.68],
+        [49.76, 50.56],
+        [50.59, 50.64],
+        [50.72, 50.8],
+        [50.88, 50.96],
+        [51.01, 51.12],
+        [51.2, 51.44],
+        [51.52, 51.68],
+        [51.72, 51.76],
+        [51.84, 51.88],
+        [51.92, 52.08],
+        [52.12, 52.24],
+        [52.32, 52.9]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Pas à genoux, Lucas !",
+      "pt": "De joelhos, não, Lucas!",
+      "times": [
+        [53.21, 53.29],
+        [53.37, 53.45],
+        [53.53, 53.93],
+        [54.01, 54.49]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "J'y ai déjà visité la baignoire. L'eau est verte.",
+      "pt": "Já visitei a banheira. A água é verde.",
+      "times": [
+        [54.98, 55.1],
+        [55.14, 55.22],
+        [55.3, 55.46],
+        [55.54, 55.86],
+        [55.9, 55.94],
+        [56.02, 56.82],
+        [56.86, 56.98],
+        [57.06, 57.22],
+        [57.42, 57.72]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Et les voisins, ils sont comment ?",
+      "pt": "E os vizinhos, como são?",
+      "times": [
+        [58.19, 58.27],
+        [58.31, 58.35],
+        [58.43, 58.99],
+        [59.07, 59.15],
+        [59.19, 59.31],
+        [59.39, 59.77]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Je les entends très bien. Il y en a un qui éternue souvent.",
+      "pt": "Eu ouço todos muito bem. Tem um que espirra bastante.",
+      "times": [
+        [60.2, 60.24],
+        [60.28, 60.36],
+        [60.44, 60.76],
+        [60.8, 61],
+        [61.08, 61.64],
+        [61.68, 61.72],
+        [61.75, 61.77],
+        [61.8, 61.84],
+        [61.88, 61.92],
+        [61.96, 62.04],
+        [62.12, 62.2],
+        [62.24, 62.68],
+        [62.72, 63.18]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Tu lui as dit « à vos souhaits » ?",
+      "pt": "Você disse “saúde” para ele?",
+      "say": "[laughs] Tu lui as dit « à vos souhaits » ?",
+      "times": [
+        [63.97, 64.05],
+        [64.09, 64.17],
+        [64.21, 64.29],
+        [64.37, 64.53],
+        [64.69, 64.77],
+        [64.85, 65.01],
+        [65.04, 65.35]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Oui. À travers le mur. Il m'a répondu : « Merci ! ».",
+      "pt": "Disse. Pela parede. Ele respondeu: “Obrigado!”.",
+      "times": [
+        [65.78, 66.06],
+        [66.3, 66.34],
+        [66.38, 66.7],
+        [66.74, 66.78],
+        [66.86, 67.34],
+        [67.5, 67.58],
+        [67.61, 67.66],
+        [67.74, 68.6],
+        [68.67, 69.34]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Et les charges sont comprises ?",
+      "pt": "E as taxas estão incluídas?",
+      "say": "[suspicious] Et les charges sont comprises ?",
+      "times": [
+        [69.67, 69.71],
+        [69.75, 69.83],
+        [69.99, 70.31],
+        [70.35, 70.47],
+        [70.55, 71.17]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "L'eau, oui. La lumière, il ne la conseille pas.",
+      "pt": "A água, sim. A luz, ele não recomenda.",
+      "times": [
+        [71.68, 72.16],
+        [72.28, 72.48],
+        [72.88, 72.96],
+        [73, 73.76],
+        [73.8, 73.84],
+        [73.92, 74],
+        [74.04, 74.08],
+        [74.16, 74.56],
+        [74.64, 74.92]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Lucas, pars tout de suite !",
+      "pt": "Lucas, vai embora já!",
+      "say": "[shouts] Lucas, pars tout de suite !",
+      "times": [
+        [75.29, 75.93],
+        [76.05, 76.17],
+        [76.25, 76.33],
+        [76.37, 76.41],
+        [76.49, 77]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Attends ! Il y a la vue sur la tour Eiffel dont l'annonce parlait !",
+      "pt": "Espera! Tem a vista para a Torre Eiffel de que o anúncio falava!",
+      "say": "[excited] Attends ! Il y a la vue sur la tour Eiffel dont l'annonce parlait !",
+      "times": [
+        [77.51, 78.13],
+        [78.15, 78.18],
+        [78.2, 78.22],
+        [78.24, 78.26],
+        [78.34, 78.42],
+        [78.5, 78.58],
+        [78.66, 78.74],
+        [78.78, 78.82],
+        [78.9, 78.98],
+        [79.06, 79.38],
+        [79.42, 79.46],
+        [79.5, 79.86],
+        [79.94, 80.48]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Elle est belle, au moins ?",
+      "pt": "Pelo menos é bonita?",
+      "times": [
+        [80.79, 80.91],
+        [80.95, 80.99],
+        [81.07, 81.26],
+        [81.28, 81.31],
+        [81.39, 81.73]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Magnifique. Mais elle ne brille pas, la nuit… et elle a un coin qui se décolle.",
+      "pt": "Magnífica. Mas não brilha à noite... e tem uma ponta descolando.",
+      "times": [
+        [82.2, 83.32],
+        [83.48, 83.64],
+        [83.8, 83.88],
+        [83.92, 83.96],
+        [84.04, 84.28],
+        [84.36, 84.47],
+        [84.49, 84.52],
+        [84.6, 85.32],
+        [85.44, 85.56],
+        [85.64, 85.72],
+        [85.76, 85.8],
+        [85.88, 85.96],
+        [86.04, 86.28],
+        [86.32, 86.36],
+        [86.44, 86.52],
+        [86.6, 87.12]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "C'est une affiche !",
+      "pt": "É um pôster!",
+      "say": "[shouts] C'est une affiche !",
+      "times": [
+        [87.66, 87.73],
+        [87.77, 87.81],
+        [87.89, 88.7]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Je me disais bien qu'elle était petite, pour une tour.",
+      "pt": "Bem que eu achei que ela era pequena, para uma torre.",
+      "say": "[disappointed] Je me disais bien qu'elle était petite, pour une tour.",
+      "times": [
+        [89.34, 89.38],
+        [89.42, 89.5],
+        [89.58, 89.9],
+        [89.94, 90.06],
+        [90.14, 90.3],
+        [90.42, 90.54],
+        [90.66, 91.26],
+        [91.34, 91.42],
+        [91.54, 91.66],
+        [91.86, 92.3]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Où se trouve la baignoire ?",
+      "options": [
+        "Dans la cuisine",
+        "Dans la chambre",
+        "Sur le palier"
+      ],
+      "answer": "Dans la cuisine",
+      "why": "La cuisine est aussi la salle de bains.",
+      "lineId": "l6"
+    },
+    {
+      "text": "Pourquoi Lucas est-il à genoux ?",
+      "options": [
+        "Il cherche ses clés.",
+        "Il supplie le propriétaire.",
+        "Le plafond est trop bas."
+      ],
+      "answer": "Le plafond est trop bas.",
+      "why": "Une pièce dont le plafond est très bas.",
+      "lineId": "l14"
+    },
+    {
+      "text": "Que dit le propriétaire de la lumière ?",
+      "options": [
+        "Elle est gratuite.",
+        "Elle est neuve.",
+        "Il ne la conseille pas."
+      ],
+      "answer": "Il ne la conseille pas.",
+      "why": "É um jeito irônico de dizer que a eletricidade é duvidosa.",
+      "lineId": "l26"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas tem três anúncios. Ouça o que ele precisa e escolha um.",
+    "caller": "Lucas",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-50-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Je cherche un endroit où je peux me tenir debout.",
+        "pt": "Procuro um lugar onde eu possa ficar em pé.",
+        "times": [
+          [0.3, 0.46],
+          [0.54, 0.7],
+          [0.74, 0.78],
+          [0.86, 1.18],
+          [1.22, 1.3],
+          [1.34, 1.42],
+          [1.46, 1.54],
+          [1.58, 1.66],
+          [1.74, 1.98],
+          [2.1, 2.68]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "J'ai mille cinq cents dollars par mois, charges comprises.",
+        "pt": "Tenho mil e quinhentos dólares por mês, com as taxas incluídas.",
+        "times": [
+          [3.11, 3.35],
+          [3.39, 3.59],
+          [3.63, 3.75],
+          [3.83, 3.91],
+          [3.99, 4.23],
+          [4.31, 4.39],
+          [4.47, 4.79],
+          [4.95, 5.11],
+          [5.19, 5.85]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Et il me faut une vraie salle de bains, dont la porte ferme !",
+        "pt": "E preciso de um banheiro de verdade, com uma porta que feche!",
+        "times": [
+          [6.36, 6.4],
+          [6.44, 6.48],
+          [6.56, 6.64],
+          [6.72, 6.88],
+          [7, 7.12],
+          [7.2, 7.44],
+          [7.52, 7.68],
+          [7.76, 7.84],
+          [7.89, 8.24],
+          [8.32, 8.4],
+          [8.48, 8.56],
+          [8.68, 8.8],
+          [8.88, 9.44]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Deux pièces, plafond haut, salle de bains séparée, 1 450 $ charges comprises",
+        "pt": "Dois cômodos, teto alto, banheiro separado, 1.450 $ com taxas",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Je suis debout ! Camille, je suis debout !",
+            "pt": "Estou em pé! Camille, estou em pé!",
+            "say": "[excited] Je suis debout ! Camille, je suis debout !",
+            "times": [
+              [10.52, 10.6],
+              [10.64, 10.76],
+              [10.88, 11.64],
+              [11.72, 12.2],
+              [12.24, 12.28],
+              [12.33, 12.44],
+              [12.52, 13.12]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Camille",
+            "text": "Et la vue ?",
+            "pt": "E a vista?",
+            "times": [
+              [13.49, 13.57],
+              [13.65, 13.73],
+              [13.81, 14.41]
+            ]
+          },
+          {
+            "id": "f1-3",
+            "speaker": "Lucas",
+            "text": "Une boulangerie. C'est encore mieux que la tour Eiffel !",
+            "pt": "Uma padaria. Melhor ainda que a Torre Eiffel!",
+            "times": [
+              [14.74, 14.86],
+              [14.91, 15.82],
+              [15.87, 15.98],
+              [16.06, 16.38],
+              [16.42, 16.62],
+              [16.66, 16.7],
+              [16.78, 16.86],
+              [16.94, 17.02],
+              [17.1, 17.74]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Studio sous les toits, « idéal pour dormir », 900 $",
+        "pt": "Estúdio no sótão, “ideal para dormir”, 900 $",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Aïe. Ma tête a trouvé le plafond.",
+            "pt": "Ai. A minha cabeça encontrou o teto.",
+            "say": "[groans] Aïe. Ma tête a trouvé le plafond.",
+            "times": [
+              [19.7, 20.42],
+              [20.66, 20.74],
+              [20.9, 21.06],
+              [21.14, 21.22],
+              [21.26, 21.54],
+              [21.58, 21.62],
+              [21.66, 22.42]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Trois pièces avec terrasse, 1 450 $ plus 400 $ de charges",
+        "pt": "Três cômodos com terraço, 1.450 $ mais 400 $ de taxas",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Mille huit cent cinquante ! Tu mangeras la terrasse ?",
+            "pt": "Mil oitocentos e cinquenta! Você vai comer o terraço?",
+            "say": "[surprised] Mille huit cent cinquante ! Tu mangeras la terrasse ?",
+            "times": [
+              [23.58, 23.74],
+              [23.82, 23.9],
+              [23.98, 24.06],
+              [24.22, 25.22],
+              [25.26, 25.34],
+              [25.38, 25.66],
+              [25.74, 25.82],
+              [25.86, 26.46]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
