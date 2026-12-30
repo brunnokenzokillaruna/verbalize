@@ -29,7 +29,6 @@ export function useVocabReview(
 ) {
   const [showPicker, setShowPicker] = useState(false);
   const [sessionItems, setSessionItems] = useState<UserVocabularyDocument[]>([]);
-  const [sessionSeed, setSessionSeed] = useState(0);
   const [flashcardPhase, setFlashcardPhase] = useState<ReviewPhase>(null);
   const [visualPhase, setVisualPhase] = useState<ReviewPhase>(null);
   const [contextPhase, setContextPhase] = useState<'running' | 'done' | null>(null);
@@ -49,8 +48,8 @@ export function useVocabReview(
   );
 
   const sessionPreview = useMemo(
-    () => pickReviewSession(rawDueToday, undefined, sessionSeed),
-    [rawDueToday, sessionSeed],
+    () => pickReviewSession(rawDueToday),
+    [rawDueToday],
   );
 
   const wordImageMap = useMemo(
@@ -92,12 +91,8 @@ export function useVocabReview(
     setSavingResults(false);
   }, []);
 
-  const reshuffleSession = useCallback(() => {
-    setSessionSeed((s) => s + 1);
-  }, []);
-
   const prepareSession = useCallback(() => {
-    const session = pickReviewSession(rawDueToday, undefined, sessionSeed);
+    const session = pickReviewSession(rawDueToday);
     setSessionItems(session);
     setResults([]);
     setCardIdx(0);
@@ -105,7 +100,7 @@ export function useVocabReview(
     setLastCorrect(null);
     streakRef.current = 0;
     return session;
-  }, [rawDueToday, sessionSeed]);
+  }, [rawDueToday]);
 
   const openReviewPicker = useCallback(() => {
     if (!user || rawDueToday.length === 0) return;
@@ -402,7 +397,6 @@ export function useVocabReview(
     savingResults,
     openReviewPicker,
     closeAllReview,
-    reshuffleSession,
     startReview,
     startFlashcardMode,
     beginFlashcardSession,

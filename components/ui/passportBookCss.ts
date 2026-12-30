@@ -39,34 +39,17 @@ ${paintedThemeCss('.vb-desk')}
 .vb-today { display: flex; flex-direction: column; padding: 6px 16px 14px; }
 .vb-title { font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 24px; font-weight: 700; line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
 .vb-sub { margin-top: 4px; font-size: 14.5px; line-height: 1.38; color: var(--pp-ink-soft); text-wrap: pretty; }
-.vb-progress { display: flex; align-items: center; gap: 11px; margin-top: 9px; font-size: 13.5px; font-weight: 700; color: var(--pp-ink-soft); }
-.vb-progress-track { flex: 1; height: 8px; overflow: hidden; border-radius: 9999px; background: var(--color-surface-raised); }
-.vb-progress-track span { display: block; height: 100%; border-radius: 9999px; background: var(--color-success); transform-origin: left; transition: transform 600ms cubic-bezier(0.23, 1, 0.32, 1); }
-
-.vb-round { display: flex; align-items: flex-start; gap: 6px; margin-top: 11px; }
-.vb-round ul { display: flex; flex: 1; min-width: 0; gap: 6px; margin-left: -16px; padding-left: 16px; overflow-x: auto; scrollbar-width: none; -webkit-mask: linear-gradient(90deg, transparent, var(--color-preto) 16px calc(100% - 22px), transparent); mask: linear-gradient(90deg, transparent, var(--color-preto) 16px calc(100% - 22px), transparent); }
-.vb-round ul::-webkit-scrollbar { display: none; }
-.vb-round li { display: inline-flex; flex-shrink: 0; align-items: center; gap: 7px; height: 34px; padding: 0 11px; border-radius: 10px; background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-border); font-size: 14.5px; font-weight: 600; white-space: nowrap; }
-.vb-round li span { width: 7px; height: 7px; border-radius: 9999px; }
-.vb-shuffle { display: grid; place-items: center; width: 40px; height: 34px; flex-shrink: 0; border-radius: 10px; cursor: pointer; background: var(--pp-tint); transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1); }
-.vb-shuffle:active { transform: scale(0.93); }
 
 .vb-cta { display: inline-flex; flex: none; align-items: center; justify-content: center; gap: 9px; margin-top: 13px; }
-.vb-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
-.vb-mode { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 7px 9px 7px 7px; border-radius: 15px; cursor: pointer; text-align: left; box-shadow: inset 0 0 0 2px var(--pp-line); transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1), background-color 150ms ease; }
+.vb-modes-title { margin-top: 16px; text-align: center; font-size: 14px; font-weight: 600; color: var(--pp-ink-soft); }
+.vb-modes { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; margin-top: 4px; }
+.vb-mode { display: flex; min-width: 0; flex-direction: column; align-items: center; gap: 5px; padding: 6px 4px 8px; border-radius: 15px; cursor: pointer; transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1), background-color 150ms ease; }
 .vb-mode:active { transform: scale(0.97); }
-.vb-mode:disabled, .vb-shuffle:disabled { opacity: 0.6; cursor: wait; }
+.vb-mode:disabled { opacity: 0.6; cursor: wait; }
 /* A cream card, the paper these objects were painted on */
 .vb-object { display: grid; place-items: center; width: 48px; height: 48px; flex-shrink: 0; border-radius: 11px; background: var(--color-creme-100); color: var(--color-tinta-900); }
 .vb-object img { width: 84%; height: 84%; object-fit: contain; }
 .vb-mode-title { display: block; font-size: 15px; font-weight: 700; line-height: 1.2; }
-/* The verb drill: a row of its own, with the record */
-.vb-mode.is-drill { grid-column: 1 / -1; }
-.vb-mode.is-drill .vb-mode-note { display: block; }
-.vb-mode-note { display: none; margin-top: 2px; font-size: 13.5px; line-height: 1.28; color: var(--pp-ink-soft); }
-.vb-mistakes { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 40px; margin-top: 8px; padding: 0 4px; border-radius: 10px; cursor: pointer; text-align: left; font-size: 14px; font-weight: 700; }
-.vb-mistakes span span { font-weight: 500; color: var(--pp-ink-soft); }
-.vb-mistakes svg { flex-shrink: 0; color: var(--pp-ink-soft); }
 
 /* The words */
 .vb-right { padding: 72px 0 0; }
@@ -107,7 +90,7 @@ ${paintedThemeCss('.vb-desk')}
 .vb-stage > span { display: block; margin-top: 5px; }
 .vb-rows { display: flex; flex-direction: column; gap: 7px; }
 
-.vb-desk :is(.vb-tabs, .vb-seg, .vb-filters) button:focus-visible, .vb-mode:focus-visible, .vb-shuffle:focus-visible, .vb-mistakes:focus-visible, .vb-cta:focus-visible { outline: 3px solid var(--color-ocre-400); outline-offset: 2px; }
+.vb-desk :is(.vb-tabs, .vb-seg, .vb-filters) button:focus-visible, .vb-mode:focus-visible, .vb-cta:focus-visible { outline: 3px solid var(--color-ocre-400); outline-offset: 2px; }
 
 /* Verbs: cards that open a verb */
 .vb-verb { cursor: pointer; text-align: left; transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1); contain-intrinsic-size: auto 172px; }
@@ -156,17 +139,13 @@ ${paintedThemeCss('.vb-desk')}
   @container (max-width: 759px) {
     .vb-title { font-size: 21px; }
     .vb-scene .pp-bubble { display: none; }
-    .vb-round { margin-top: 8px; }
     .vb-cta { margin-top: 10px; min-height: 46px; }
-    .vb-modes { gap: 8px; margin-top: 11px; }
+    .vb-modes-title { margin-top: 10px; }
     .vb-modes .vb-object { width: 38px; height: 38px; }
-    .vb-mode.is-drill .vb-mode-note, .vb-mistakes span span { display: none; }
-    .vb-mistakes { margin-top: 4px; }
     .vb-today { padding-bottom: 9px; }
   }
 }
 @container (max-width: 359px) {
-  .vb-mode { gap: 8px; }
   .vb-object { width: 40px; height: 40px; }
   .vb-mode-title { font-size: 14px; }
 }
@@ -183,9 +162,6 @@ ${paintedThemeCss('.vb-desk')}
   .vb-today { padding: 8px 28px 24px; }
   .vb-title { font-size: 29px; }
   .vb-sub { font-size: 16px; }
-  .vb-round ul { flex-wrap: wrap; max-height: 114px; margin: 0; padding: 0; overflow: hidden; -webkit-mask: none; mask: none; }
-  .vb-mode-note { display: block; }
-  .vb-mode { padding: 9px 11px 9px 9px; }
   .vb-object { width: 54px; height: 54px; }
 
   /* The fold between the pages */
@@ -216,24 +192,13 @@ ${paintedThemeCss('.vb-desk')}
   .vb-forms.is-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 26px; }
   .vb-form { grid-template-columns: 3.75rem minmax(0, 1fr) auto; }
 }
-@container (min-width: 760px) and (max-width: 939px) {
-  .vb-modes { grid-template-columns: 1fr; gap: 8px; }
-  /* The verb drill: a row of its own, with the record */
-.vb-mode.is-drill { grid-column: 1 / -1; }
-.vb-mode.is-drill .vb-mode-note { display: block; }
-.vb-mode-note { display: none; }
-}
 @media (hover: hover) and (pointer: fine) {
-  .vb-mode:hover:not(:disabled), .vb-shuffle:hover:not(:disabled), .vb-mistakes:hover { background: var(--pp-tint); }
+  .vb-mode:hover:not(:disabled) { background: var(--pp-tint); }
   .vb-tabs button:hover, .vb-seg button:hover, .vb-filters button:hover { color: var(--pp-ink); }
   .vb-tabs button[aria-current]:hover, .vb-filters button[aria-pressed='true']:hover { color: var(--color-tinta-900); }
 }
-@media (max-height: 860px) {
-  @container (min-width: 760px) { .vb-round ul { max-height: 74px; } }
-}
 @media (max-height: 760px) {
   @container (min-width: 760px) {
-    .vb-round ul { max-height: 34px; }
     .vb-today { padding-bottom: 18px; }
     .vb-title { font-size: 26px; }
   }
@@ -241,6 +206,5 @@ ${paintedThemeCss('.vb-desk')}
 @media (prefers-reduced-motion: reduce) {
   .vb-verb { transition: none; }
   .vb-left, .vb-right { animation-name: fade-in; }
-  .vb-progress-track span { transition: none; }
 }
 `;

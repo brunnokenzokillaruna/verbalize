@@ -2,26 +2,20 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { ChevronRight, Layers, Loader2, Shuffle, Timer } from 'lucide-react';
+import { Layers, Loader2, Timer } from 'lucide-react';
 import { TucaScene } from '@/components/dashboard/TucaScene';
 import { useTucaTips } from '@/components/dashboard/useTucaTips';
 import { VERB_LINES, VOCABULARY_DONE_LINES, VOCABULARY_DUE_LINES, VOCABULARY_EMPTY_LINES } from '@/lib/tucaFalas';
-import { SRS_BAR_COLOR } from '@/components/vocabulary/SrsBar';
 import { SCENES } from '@/lib/passportScenes';
-import { isPassiveOnlyVocabulary } from '@/lib/vocabKnowledgeMode';
 import type { ReviewMode } from '@/hooks/useVocabReview';
-import type { UserVocabularyDocument } from '@/types';
 
 type VocabularyReviewPageProps = {
   dueCount: number;
   reviewedTodayCount: number;
-  /** The words of this round. */
-  sessionPreview: UserVocabularyDocument[];
+  /** How many words this round has. */
+  sessionCount: number;
   contextLoading: boolean;
-  mistakeCount: number;
   onStartReview: (mode: ReviewMode) => void | Promise<void>;
-  onReshuffle: () => void;
-  onOpenMistakes: () => void;
   /** No words, verbs or expressions yet. */
   empty: boolean;
   verbCount: number;
@@ -34,25 +28,22 @@ type VocabularyReviewPageProps = {
 const DUE_LINES = [...VOCABULARY_DUE_LINES, ...VERB_LINES];
 const DONE_LINES = [...VOCABULARY_DONE_LINES, ...VERB_LINES];
 
-const OTHER_MODES: { mode: ReviewMode; title: string; description: string; object: string }[] = [
-  { mode: 'context', title: 'Em frases', description: 'Complete frases do dia a dia', object: 'contexto' },
-  { mode: 'visual', title: 'Com imagens', description: 'Ligue a palavra à imagem', object: 'imagens' },
+const OTHER_MODES: { mode: ReviewMode; title: string; image: string }[] = [
+  { mode: 'context', title: 'Frases', image: '/vocabulary/contexto.webp' },
+  { mode: 'visual', title: 'Imagens', image: '/vocabulary/imagens.webp' },
 ];
 
 /**
- * Left page: what to review today (words, verbs and expressions together), two
- * other ways to do it, and the one-minute verb drill. With nothing to review,
- * the drill becomes the main button.
+ * Left page: one main action, the round of the day (words, verbs and
+ * expressions together), and a quiet row with the other ways to practise.
+ * With nothing to review, the verb drill becomes the main button.
  */
 export function VocabularyReviewPage({
   dueCount,
   reviewedTodayCount,
-  sessionPreview,
+  sessionCount,
   contextLoading,
-  mistakeCount,
   onStartReview,
-  onReshuffle,
-  onOpenMistakes,
   empty,
   verbCount,
   bestScore,
@@ -70,10 +61,6 @@ export function VocabularyReviewPage({
         : canDrill ? DONE_LINES : VOCABULARY_DONE_LINES,
   );
 
-  const sessionCount = sessionPreview.length;
-  const remaining = Math.max(0, dueCount - sessionCount);
-  const totalToday = dueCount + reviewedTodayCount;
-  const pct = totalToday > 0 ? Math.round((reviewedTodayCount / totalToday) * 100) : 0;
   const busy = startingMode !== null || contextLoading || drillLoading;
   const isLoading = (mode: ReviewMode) => startingMode === mode || (mode === 'context' && contextLoading);
 
@@ -115,101 +102,50 @@ export function VocabularyReviewPage({
         <h2 id="review-heading" className="vb-title">
           {dueCount === 0
             ? 'Tudo em dia'
-            : `${dueCount} ${dueCount === 1 ? 'palavra para revisar' : 'palavras para revisar'}`}
+            : `${reviewedTodayCount > 0 ? 'Mais ' : ''}${sessionCount} ${sessionCount === 1 ? 'palavra' : 'palavras'} para hoje`}
         </h2>
         <p className="vb-sub">
           {dueCount === 0
             ? reviewedTodayCount > 0
               ? `Você revisou ${reviewedTodayCount} ${reviewedTodayCount === 1 ? 'palavra' : 'palavras'} hoje. As próximas aparecem aqui quando chegar a hora.`
               : 'Nenhuma palavra para revisar agora. As próximas aparecem aqui quando chegar a hora.'
-            : remaining > 0
-              ? `Esta rodada tem ${sessionCount}. As outras ${remaining} ficam para a próxima.`
-              : 'Tudo cabe em uma rodada.'}
+            : [
+                reviewedTodayCount > 0 && `Você já revisou ${reviewedTodayCount} hoje.`,
+                dueCount > sessionCount ? `${dueCount} no total, um pouco por dia.` : 'Tudo cabe em uma rodada.',
+              ].filter(Boolean).join(' ')}
         </p>
-
-        {dueCount > 0 && reviewedTodayCount > 0 && (
-          <div className="vb-progress">
-            <div
-              className="vb-progress-track"
-              role="progressbar"
-              aria-valuenow={pct}
-              aria-valuemin={0}
-              aria-valuemax={100}
-              aria-label="Revisão de hoje"
-            >
-              <span style={{ transform: `scaleX(${pct / 100})` }} />
-            </div>
-            <span className="tabular-nums">
-              {reviewedTodayCount} de {totalToday} feitas
-            </span>
-          </div>
-        )}
 
         {dueCount > 0 && (
           <>
-            <div className="vb-round">
-              <ul aria-label="Palavras desta rodada">
-                {sessionPreview.map((item) => {
-                  const level = Math.min(Math.max(item.srsLevel ?? 0, 0), 5);
-                  return (
-                    <li
-                      key={item.id}
-                      title={isPassiveOnlyVocabulary(item) ? 'Você ainda não usou esta palavra numa resposta' : undefined}
-                    >
-                      <span style={{ backgroundColor: SRS_BAR_COLOR[level] }} aria-hidden="true" />
-                      {item.word}
-                    </li>
-                  );
-                })}
-              </ul>
-              <button type="button" onClick={onReshuffle} disabled={busy} className="vb-shuffle" aria-label="Trocar palavras" title="Trocar palavras">
-                <Shuffle size={17} aria-hidden="true" />
-              </button>
-            </div>
-
             <button type="button" disabled={busy} onClick={() => void handleStart('flashcard')} className="pp-cta vb-cta">
               {isLoading('flashcard') ? (
                 <Loader2 size={19} className="animate-spin" aria-hidden="true" />
               ) : (
                 <Layers size={19} strokeWidth={2.4} aria-hidden="true" />
               )}
-              Revisar com cartões
+              Começar revisão
             </button>
 
+            <h3 className="vb-modes-title">Outros treinos</h3>
             <div className="vb-modes">
-              {OTHER_MODES.map(({ mode, title, description, object }) => (
-                <button key={mode} type="button" disabled={busy} onClick={() => void handleStart(mode)} className="vb-mode">
-                  <span className="vb-object">
-                    {isLoading(mode) ? (
-                      <Loader2 size={20} className="animate-spin" aria-hidden="true" />
-                    ) : (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img src={`/vocabulary/${object}.webp`} alt="" draggable={false} />
-                    )}
-                  </span>
-                  <span className="min-w-0">
-                    <span className="vb-mode-title">{title}</span>
-                    <span className="vb-mode-note">{description}</span>
-                  </span>
-                </button>
+              {OTHER_MODES.map(({ mode, title, image }) => (
+                <PracticeButton
+                  key={mode}
+                  title={title}
+                  image={image}
+                  loading={isLoading(mode)}
+                  disabled={busy}
+                  onClick={() => void handleStart(mode)}
+                />
               ))}
               {canDrill && (
-                <button type="button" disabled={busy} onClick={onStartDrill} className="vb-mode is-drill">
-                  <span className="vb-object">
-                    {drillLoading ? (
-                      <Loader2 size={20} className="animate-spin" aria-hidden="true" />
-                    ) : (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img src="/verbs/cronometro.webp" alt="" draggable={false} />
-                    )}
-                  </span>
-                  <span className="min-w-0">
-                    <span className="vb-mode-title">Um minuto de conjugação</span>
-                    <span className="vb-mode-note">
-                      {drillLoading ? 'Preparando os verbos…' : bestScore ? `Seu recorde: ${bestScore} pontos` : 'Escolha a forma certa dos seus verbos'}
-                    </span>
-                  </span>
-                </button>
+                <PracticeButton
+                  title="Conjugação"
+                  image="/verbs/cronometro.webp"
+                  loading={drillLoading}
+                  disabled={busy}
+                  onClick={onStartDrill}
+                />
               )}
             </div>
           </>
@@ -243,17 +179,31 @@ export function VocabularyReviewPage({
             {drillError}
           </p>
         )}
-
-        {mistakeCount > 0 && (
-          <button type="button" onClick={onOpenMistakes} className="vb-mistakes">
-            <span>
-              {mistakeCount === 1 ? '1 erro de gramática para rever' : `${mistakeCount} erros de gramática para rever`}
-              <span> no perfil</span>
-            </span>
-            <ChevronRight size={17} aria-hidden="true" />
-          </button>
-        )}
       </div>
     </section>
+  );
+}
+
+type PracticeButtonProps = {
+  title: string;
+  image: string;
+  loading: boolean;
+  disabled: boolean;
+  onClick: () => void;
+};
+
+function PracticeButton({ title, image, loading, disabled, onClick }: PracticeButtonProps) {
+  return (
+    <button type="button" disabled={disabled} aria-busy={loading} onClick={onClick} className="vb-mode">
+      <span className="vb-object">
+        {loading ? (
+          <Loader2 size={20} className="animate-spin" aria-hidden="true" />
+        ) : (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={image} alt="" draggable={false} />
+        )}
+      </span>
+      <span className="vb-mode-title">{title}</span>
+    </button>
   );
 }
