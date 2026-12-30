@@ -38,4 +38,4 @@ A lição mostra a regra em poucos minutos. A página de gramática explica com 
 
 ## Menu
 
-Enquanto há poucos assuntos, “Gramática” só aparece no menu para a conta de administração, e os alunos chegam à página pelo botão do fim da lição. Quando os Temas 1 a 15 estiverem completos, tire `adminOnly` da linha dela em `components/ui/navConfig.ts`.
+Enquanto há poucos assuntos, “Gramática” só aparece no menu para a conta de administração, e os alunos chegam à página pelo botão do fim da lição. Para vê-la no menu com outra conta, abra `/grammar?menu=sim` uma vez em cada navegador (`?menu=nao` desfaz). Quando os Temas 1 a 15 estiverem completos, tire `adminOnly` da linha dela em `components/ui/navConfig.ts`.
