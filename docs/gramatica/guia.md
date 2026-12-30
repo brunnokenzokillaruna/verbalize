@@ -36,4 +36,4 @@ A lição mostra a regra em poucos minutos. A página de gramática explica com 
 
 ## Menu
 
-Enquanto há poucos assuntos, “Gramática” só aparece no menu para a conta de administração, e os alunos chegam à página pelo botão do fim da lição. Quando os Temas 1 a 15 estiverem completos, tire `adminOnly` da linha em `components/ui/navConfig.ts` e ponha-a depois de `/vocabulary`.
+Enquanto há poucos assuntos, “Gramática” só aparece no menu para a conta de administração, e os alunos chegam à página pelo botão do fim da lição. Quando os Temas 1 a 15 estiverem completos, tire `adminOnly` da linha dela em `components/ui/navConfig.ts`.

@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react';
-import { Beaker, BookMarked, BookOpen, BookText, Headphones, Home, User, type LucideIcon } from 'lucide-react';
+import { Beaker, BookOpen, BookText, Headphones, Home, User, type LucideIcon } from 'lucide-react';
 import { PASSPORT_COVERS } from '@/components/dashboard/passportCovers';
 import type { SupportedLanguage } from '@/types';
 
@@ -8,11 +8,10 @@ export type NavItem = { href: string; label: string; Icon: LucideIcon; /** Paint
 export const NAV_ITEMS: NavItem[] = [
   { href: '/dashboard', label: 'Início', Icon: Home, paint: 'miss' },
   { href: '/roleplay', label: 'Conversar', Icon: Headphones, paint: 'dial' },
-  { href: '/vocabulary', label: 'Vocabulário', Icon: BookOpen, paint: 'voc' },
-  { href: '/verbs', label: 'Verbos', Icon: BookMarked, paint: 'verb' },
-  { href: '/profile', label: 'Perfil', Icon: User, paint: 'tuca' },
-  // Only for the admin until the guide has enough subjects; then it goes after /vocabulary for everyone.
+  { href: '/vocabulary', label: 'Palavras', Icon: BookOpen, paint: 'voc' },
+  // Only for the admin until the guide has enough subjects.
   { href: '/grammar', label: 'Gramática', Icon: BookText, paint: 'gram', adminOnly: true },
+  { href: '/profile', label: 'Perfil', Icon: User, paint: 'tuca' },
   { href: '/test-ui', label: 'Lab UI', Icon: Beaker, adminOnly: true },
 ];
 

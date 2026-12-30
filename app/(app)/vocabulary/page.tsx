@@ -1,7 +1,7 @@
 'use client';
 
-import { useEffect, useState, useCallback } from 'react';
-import { useRouter } from 'next/navigation';
+import { useEffect, useRef, useState, useCallback } from 'react';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { useAuthStore } from '@/store/authStore';
 import { getUserVocabulary, getUserMistakes } from '@/services/firestore';
 import type { UserVocabularyDocument, SupportedLanguage } from '@/types';
@@ -10,12 +10,18 @@ import { PassportBook, type PassportBookPage } from '@/components/ui/PassportBoo
 import { VocabularyReviewPage } from '@/components/vocabulary/VocabularyReviewPage';
 import { VocabularyLibrarySection } from '@/components/vocabulary/VocabularyLibrarySection';
 import { VocabularyLoadingState } from '@/components/vocabulary/VocabularyLoadingState';
-import { VocabularyEmptyState } from '@/components/vocabulary/VocabularyEmptyState';
+import { LIBRARY_KINDS, type LibraryKind } from '@/components/vocabulary/LibraryHead';
+import { LearnedVerbsSection } from '@/components/verbs/LearnedVerbsSection';
+import { VerbDrillSession } from '@/components/verbs/VerbDrillSession';
+import { VerbPages } from '@/components/verbs/VerbPages';
+import { PassportLoader } from '@/components/ui/PassportLoader';
 import { FlashcardReviewSession } from '@/components/vocabulary/FlashcardReviewSession';
 import { ContextReviewSession } from '@/components/vocabulary/ContextReviewSession';
 import { ContextReviewLoading } from '@/components/vocabulary/ContextReviewLoading';
 import { VisualReviewSession } from '@/components/vocabulary/VisualReviewSession';
 
+import { LANG_META } from '@/lib/verbs/tenseGroups';
+import { useVerbLibrary } from '@/hooks/useVerbLibrary';
 import { useVocabEnrich } from '@/hooks/useVocabEnrich';
 import { useVocabWordClasses } from '@/hooks/useVocabWordClasses';
 import { useVocabArticles } from '@/hooks/useVocabArticles';
@@ -28,14 +34,21 @@ import {
   type SrsFilter,
 } from '@/utils/vocabPageHelpers';
 
+/** Links into one part of the page: /vocabulary?ver=verbos */
+const KIND_PARAMS: Record<string, LibraryKind> = { palavras: 'word', verbos: 'verb', expressoes: 'expression' };
+
+/** Palavras: the learner's words, verbs and expressions, with everything to practise them. */
 export default function VocabularyPage() {
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const linkedVerb = searchParams.get('verbo')?.trim() ?? '';
+  const linkedKind = linkedVerb ? 'verb' : KIND_PARAMS[searchParams.get('ver') ?? ''];
   const { user, profile } = useAuthStore();
   const [items, setItems] = useState<UserVocabularyDocument[]>([]);
   const [loading, setLoading] = useState(true);
   const [layoutMode, setLayoutMode] = useState<'grid' | 'list'>('grid');
-  const [libraryTab, setLibraryTab] = useState<'word' | 'expression'>('word');
-  const [page, setPage] = useState<PassportBookPage>('left');
+  const [libraryTab, setLibraryTab] = useState<LibraryKind>(linkedKind ?? 'word');
+  const [page, setPage] = useState<PassportBookPage>(linkedKind ? 'right' : 'left');
   const [searchQuery, setSearchQuery] = useState('');
   const [srsFilter, setSrsFilter] = useState<SrsFilter>('all');
   const [mistakeCount, setMistakeCount] = useState(0);
@@ -82,6 +95,39 @@ export default function VocabularyPage() {
   const { enrichingWords, handleEnrichItem } = useVocabEnrich(user, items, language, setItems);
   useVocabWordClasses(user?.uid, items, language, setItems);
   useVocabArticles(user?.uid, items, language, setItems);
+
+  const verbs = useVerbLibrary({
+    uid: user?.uid,
+    items,
+    language,
+    setItems,
+    fillCards: libraryTab === 'verb',
+  });
+  const { openVerb, closeVerb } = verbs;
+
+  function showVerb(word: string) {
+    setLibraryTab('verb');
+    setPage('right');
+    setSearchQuery(word);
+    void openVerb(word);
+  }
+
+  // A link to one verb (/vocabulary?verbo=aller) opens it once the bank is here.
+  const openedLink = useRef('');
+  useEffect(() => {
+    if (loading || !linkedVerb || openedLink.current === linkedVerb) return;
+    openedLink.current = linkedVerb;
+    setLibraryTab('verb');
+    setPage('right');
+    setSearchQuery(linkedVerb);
+    void openVerb(linkedVerb);
+  }, [loading, linkedVerb, openVerb]);
+
+  // Switching language starts over.
+  useEffect(() => {
+    setSearchQuery('');
+    setSrsFilter('all');
+  }, [language]);
 
   const {
     isReviewActive,
@@ -133,72 +179,133 @@ export default function VocabularyPage() {
   }, [isReviewActive, closeAllReview]);
 
   if (loading) return <VocabularyLoadingState />;
-  if (items.length === 0) return <VocabularyEmptyState />;
+  if (verbs.conjugating) {
+    return (
+      <PassportLoader title={`Conjugando ${verbs.conjugating}…`} detail="Isso leva alguns segundos na primeira vez." />
+    );
+  }
 
-  // Verbs live on the Verbos page; the review below still covers them.
-  const wordItems = items.filter((item) => wordClassOf(item) === 'word');
-  const expressionItems = items.filter((item) => wordClassOf(item) === 'expression');
-  const libraryItems = libraryTab === 'expression' ? expressionItems : wordItems;
+  const byKind: Record<LibraryKind, UserVocabularyDocument[]> = { word: [], verb: [], expression: [] };
+  for (const item of items) byKind[wordClassOf(item)].push(item);
+  // One search for the three lists: their counts show where the matches are.
+  const kindCounts = Object.fromEntries(
+    LIBRARY_KINDS.map((kind) => [kind, filterVocabulary(byKind[kind], searchQuery, 'all').length]),
+  ) as Record<LibraryKind, number>;
+  const libraryItems = byKind[libraryTab];
   const counts = computeVocabCounts(libraryItems);
   const filteredItems = filterVocabulary(libraryItems, searchQuery, srsFilter);
+
+  function handleKindChange(kind: LibraryKind) {
+    setLibraryTab(kind);
+    setSrsFilter('all');
+    verbs.clearError();
+  }
+
+  function handleSearchChange(query: string) {
+    setSearchQuery(query);
+    verbs.clearError();
+  }
+
   const hasMoreDue = rawDueToday.length > sessionItems.length;
 
   return (
     <>
-      <PassportBook title="Vocabulário" language={language} page={page}>
-        <nav className="vb-tabs" aria-label="Páginas do vocabulário">
-          {([
-            { key: 'left', label: 'Revisar', count: rawDueToday.length },
-            { key: 'right', label: 'Minhas palavras', count: wordItems.length + expressionItems.length },
-          ] as const).map((tab) => (
-            <button
-              key={tab.key}
-              type="button"
-              aria-current={page === tab.key ? 'page' : undefined}
-              onClick={() => setPage(tab.key)}
-            >
-              {tab.label}
-              <span>{tab.count}</span>
-            </button>
-          ))}
-        </nav>
+      {verbs.verb ? (
+        <PassportBook title="Palavras" language={language} className="is-verb">
+          <VerbPages
+            verb={verbs.verb}
+            language={language}
+            imageUrl={verbs.heroImage}
+            selectedTense={verbs.selectedTense}
+            onSelectTense={verbs.setSelectedTense}
+            onBack={() => {
+              closeVerb();
+              setSearchQuery('');
+            }}
+          />
+        </PassportBook>
+      ) : (
+        <PassportBook title="Palavras" language={language} page={page}>
+          <nav className="vb-tabs" aria-label="Partes da página">
+            {([
+              { key: 'left', label: 'Praticar', count: rawDueToday.length },
+              { key: 'right', label: 'Minha coleção', count: items.length },
+            ] as const).map((tab) => (
+              <button
+                key={tab.key}
+                type="button"
+                aria-current={page === tab.key ? 'page' : undefined}
+                onClick={() => setPage(tab.key)}
+              >
+                {tab.label}
+                <span>{tab.count}</span>
+              </button>
+            ))}
+          </nav>
 
-        <VocabularyReviewPage
-          dueCount={rawDueToday.length}
-          reviewedTodayCount={reviewedTodayCount}
-          sessionPreview={sessionPreview}
-          contextLoading={contextLoading}
-          mistakeCount={mistakeCount}
-          onStartReview={startReview}
-          onReshuffle={reshuffleSession}
-          onOpenMistakes={() => router.push('/profile')}
-        />
+          <VocabularyReviewPage
+            empty={items.length === 0}
+            dueCount={rawDueToday.length}
+            reviewedTodayCount={reviewedTodayCount}
+            sessionPreview={sessionPreview}
+            contextLoading={contextLoading}
+            mistakeCount={mistakeCount}
+            onStartReview={startReview}
+            onReshuffle={reshuffleSession}
+            onOpenMistakes={() => router.push('/profile')}
+            verbCount={verbs.learnedVerbs.length}
+            bestScore={verbs.bestScore}
+            drillLoading={verbs.drillState === 'loading'}
+            drillError={verbs.sprintError}
+            onStartDrill={verbs.startDrill}
+          />
 
-        <VocabularyLibrarySection
-          items={filteredItems}
+          {libraryTab === 'verb' ? (
+            <LearnedVerbsSection
+              verbs={verbs.learnedVerbs}
+              query={searchQuery}
+              placeholder={LANG_META[language].placeholder}
+              error={verbs.error}
+              language={language}
+              kindCounts={kindCounts}
+              onKindChange={handleKindChange}
+              onQueryChange={handleSearchChange}
+              onOpen={showVerb}
+            />
+          ) : (
+            <VocabularyLibrarySection
+              items={filteredItems}
+              language={language}
+              searchQuery={searchQuery}
+              srsFilter={srsFilter}
+              layoutMode={layoutMode}
+              newCount={counts.newCount}
+              learningCount={counts.learningCount}
+              masteredCount={counts.masteredCount}
+              totalCount={counts.totalCount}
+              enrichingWords={enrichingWords}
+              onSearchChange={handleSearchChange}
+              onSrsFilterChange={setSrsFilter}
+              onLayoutChange={setLayoutMode}
+              onEnrich={handleEnrichItem}
+              kind={libraryTab}
+              kindCounts={kindCounts}
+              onKindChange={handleKindChange}
+              onConjugate={showVerb}
+            />
+          )}
+        </PassportBook>
+      )}
+
+      {verbs.drillState === 'running' && user && (
+        <VerbDrillSession
+          verbs={verbs.drillVerbs}
           language={language}
-          searchQuery={searchQuery}
-          srsFilter={srsFilter}
-          layoutMode={layoutMode}
-          newCount={counts.newCount}
-          learningCount={counts.learningCount}
-          masteredCount={counts.masteredCount}
-          totalCount={counts.totalCount}
-          enrichingWords={enrichingWords}
-          onSearchChange={setSearchQuery}
-          onSrsFilterChange={setSrsFilter}
-          onLayoutChange={setLayoutMode}
-          onEnrich={handleEnrichItem}
-          kind={libraryTab}
-          wordCount={wordItems.length}
-          expressionCount={expressionItems.length}
-          onKindChange={(kind) => {
-            setLibraryTab(kind);
-            setSrsFilter('all');
-          }}
+          uid={user.uid}
+          onClose={verbs.closeDrill}
+          onReviewVerb={showVerb}
         />
-      </PassportBook>
-
+      )}
       {contextLoading && (
         <ContextReviewLoading
           wordCount={sessionPreview.length}

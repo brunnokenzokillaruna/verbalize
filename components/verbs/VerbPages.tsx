@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { ArrowLeft, ChevronDown, ChevronLeft, ChevronRight, Loader2 } from 'lucide-react';
-import { TENSE_GROUPS, TENSE_LABELS } from '@/app/(app)/verbs/data';
+import { TENSE_GROUPS, TENSE_LABELS } from '@/lib/verbs/tenseGroups';
 import { AudioPlayerButton } from '@/components/lesson/AudioPlayerButton';
 import {
   VANDERTRAMP_ACRONYM,

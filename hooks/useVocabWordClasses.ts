@@ -7,7 +7,7 @@ import type { SupportedLanguage, UserVocabularyDocument, VocabWordClass } from '
 /**
  * Classifies, once, saved items that have no verb / word / expression class
  * yet (older learners' banks), saves the answer and updates the list, so
- * verbs leave Vocabulário for Verbos and phrases move to Expressões.
+ * verbs and phrases move to their own tabs in Palavras.
  */
 export function useVocabWordClasses(
   uid: string | undefined,
