@@ -1,0 +1,479 @@
+{
+  "id": "sons-das-vogais",
+  "summary": "Em francês, duas ou três vogais juntas costumam fazer um som só: {ou} soa como o nosso “u”, {ai} como “é” e {au} e {eau} como “ô”. O {u} sozinho é um som novo.",
+  "sections": [
+    {
+      "id": "ideia",
+      "label": "A ideia",
+      "title": "Letras juntas, um som só",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Em português, a gente lê “au” como dois sons: “a” e “u”. Em francês, o grupo inteiro vale **um som só**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Letras",
+            "Som",
+            "Exemplo"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "**u**",
+                "“i” com bico",
+                "{sal[u]t}"
+              ],
+              "say": "salut"
+            },
+            {
+              "cells": [
+                "**ou**",
+                "o nosso “u”",
+                "{bonj[ou]r}"
+              ],
+              "say": "bonjour"
+            },
+            {
+              "cells": [
+                "**ai**",
+                "“é”, como em pé",
+                "{franç[ai]s}"
+              ],
+              "say": "français"
+            },
+            {
+              "cells": [
+                "**au**, **eau**",
+                "“ô”, como em avô",
+                "{c'est ch[au]d}, {[eau]}"
+              ],
+              "say": "C'est chaud."
+            },
+            {
+              "cells": [
+                "**oi**",
+                "“uá”",
+                "{t[oi]}, {au rev[oi]r}"
+              ],
+              "say": "toi, au revoir"
+            },
+            {
+              "cells": [
+                "**eu**",
+                "“ê” com bico",
+                "{d[eu]x}"
+              ],
+              "say": "deux"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Viu vogais juntas? Não leia uma por uma. Procure o grupo na tabela!"
+        }
+      ]
+    },
+    {
+      "id": "u-ou",
+      "label": "U ou ou?",
+      "title": "O par mais importante",
+      "blocks": [
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "U: língua na frente",
+              "fr": "la rue",
+              "pt": "a rua",
+              "why": "Diga “i” e, sem mexer a língua, faça bico."
+            },
+            {
+              "head": "Ou: língua atrás",
+              "fr": "la roue",
+              "pt": "a roda",
+              "why": "É o nosso “u” de sempre."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trocar um pelo outro muda a palavra:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Com u",
+            "Com ou"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{t[u]} (você)",
+                "{t[ou]t} (tudo)"
+              ],
+              "say": "tu, tout"
+            },
+            {
+              "cells": [
+                "{v[u]} (visto)",
+                "{v[ou]s} (vocês)"
+              ],
+              "say": "vu, vous"
+            },
+            {
+              "cells": [
+                "{dess[u]s} (em cima)",
+                "{dess[ou]s} (embaixo)"
+              ],
+              "say": "dessus, dessous"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Tu es où ?",
+              "pt": "Onde você está?",
+              "note": "Os dois sons juntos: {tu} na frente, {où} atrás."
+            },
+            {
+              "fr": "Salut ! Vous êtes à Toulouse ?",
+              "pt": "Oi! Vocês estão em Toulouse?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e-o",
+      "label": "Ai, au, eau",
+      "title": "O “é” e o “ô”",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "{Au} e {eau} têm o mesmo som. O {e} de {eau} não se ouve."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Som",
+            "Francês",
+            "Português"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "“é”",
+                "{m[ai]s oui !}",
+                "claro!"
+              ],
+              "say": "Mais oui !"
+            },
+            {
+              "cells": [
+                "“é”",
+                "{le l[ai]t}",
+                "o leite"
+              ],
+              "say": "le lait"
+            },
+            {
+              "cells": [
+                "“ô”",
+                "{[au]ssi}",
+                "também"
+              ],
+              "say": "aussi"
+            },
+            {
+              "cells": [
+                "“ô”",
+                "{le b[eau] bat[eau]}",
+                "o belo barco"
+              ],
+              "say": "le beau bateau"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Repare em {mais}, sozinho: parece o nosso “mais”, mas se lê “mé” e quer dizer “mas”."
+        }
+      ]
+    },
+    {
+      "id": "oi-eu",
+      "label": "Oi, eu",
+      "title": "Dois sons que faltavam",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Você já usa estes dois sem perceber. {Oi} está em {toi}, {au revoir} e {bonsoir}. Ele soa “uá”, nunca “ói”."
+        },
+        {
+          "type": "text",
+          "text": "{Eu} pede bico, como o {u}. Diga “ê” e, sem mexer a língua, arredonde os lábios."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Et toi ?",
+              "pt": "E você?"
+            },
+            {
+              "fr": "Bonsoir, monsieur !",
+              "pt": "Boa noite, senhor!",
+              "note": "{Oi} em {bonsoir}."
+            },
+            {
+              "fr": "Un peu, merci.",
+              "pt": "Um pouco, obrigado.",
+              "note": "{Eu} em {peu}."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "excecoes",
+      "label": "Exceções",
+      "title": "Quando o grupo se separa ou muda",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**1. Os dois pontinhos separam.** O {ï} e o {ë} avisam que cada vogal tem o seu som: {maïs} (milho) se lê “ma-ís”, diferente de {mais} (mas). {Noël} (Natal) se lê “no-él”."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "le maïs",
+              "pt": "o milho"
+            },
+            {
+              "fr": "Joyeux Noël !",
+              "pt": "Feliz Natal!"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**2. Depois de q, o u é quase sempre mudo.** {Qui} (quem) se lê “ki”. Depois de {g}, ele também some antes de {e} e {i}: {la guitare} (o violão). Há exceções, como {l'aiguille} (a agulha), em que o {u} se ouve."
+        },
+        {
+          "type": "text",
+          "text": "**3. Com n ou m depois, o som vai para o nariz.** {Pain} (pão) não tem som de “é”. Se vem outra vogal em seguida, volta ao normal: {la semaine} (a semana)."
+        },
+        {
+          "type": "text",
+          "text": "**4. Poucas palavras não seguem nada.** Em {monsieur}, o {on} não soa como {on}. Em {août} (agosto), o {a} é mudo: a palavra soa “u” ou “ut”."
+        },
+        {
+          "type": "tip",
+          "text": "Exceção se aprende de ouvido. Escute os exemplos e repita duas vezes!"
+        }
+      ]
+    },
+    {
+      "id": "erros",
+      "label": "Erros comuns",
+      "title": "As armadilhas do brasileiro",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Aqui o erro é de leitura. Leia, ouça e compare:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Palavra",
+            "Não é",
+            "É"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{c'est chaud} (está quente)",
+                "“sé xaud”",
+                "“sé xô”"
+              ],
+              "say": "C'est chaud."
+            },
+            {
+              "cells": [
+                "{mais oui} (claro!)",
+                "“mais uí”",
+                "“mé uí”"
+              ],
+              "say": "Mais oui !"
+            },
+            {
+              "cells": [
+                "{toi} (você)",
+                "“tói”",
+                "“tuá”"
+              ],
+              "say": "toi"
+            },
+            {
+              "cells": [
+                "{vous} (vocês)",
+                "“vôus”",
+                "“vu”"
+              ],
+              "say": "vous"
+            },
+            {
+              "cells": [
+                "{c'est beau} (é bonito)",
+                "“sé bêau”",
+                "“sé bô”"
+              ],
+              "say": "C'est beau."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lembre também que a consoante do fim costuma ser muda: o {d} de {chaud}, o {s} de {mais} e de {vous}."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "sentence": "Sal___, Camille !",
+      "pt": "Oi, Camille!",
+      "options": [
+        "ut",
+        "out"
+      ],
+      "answer": "ut",
+      "hint": "É o som do “i” com bico.",
+      "right": "Isso! {Salut} tem o {u} de {tu}."
+    },
+    {
+      "id": "p2",
+      "sentence": "Bonj___r, madame !",
+      "pt": "Bom dia, senhora!",
+      "options": [
+        "u",
+        "ou",
+        "eu"
+      ],
+      "answer": "ou",
+      "hint": "É o nosso “u” de sempre.",
+      "right": "Boa! {Ou} é o nosso “u”."
+    },
+    {
+      "id": "p3",
+      "sentence": "La r___ est là.",
+      "pt": "A rua é ali.",
+      "options": [
+        "ue",
+        "oue"
+      ],
+      "answer": "ue",
+      "hint": "A outra opção forma a palavra “roda”.",
+      "right": "Na mosca! {La rue} é a rua, e {la roue} é a roda."
+    },
+    {
+      "id": "p4",
+      "sentence": "C'est ch___d !",
+      "pt": "Está quente!",
+      "options": [
+        "au",
+        "ou",
+        "ai"
+      ],
+      "answer": "au",
+      "hint": "O som é “ô”.",
+      "right": "Isso! {Au} soa “ô”: {chaud}."
+    },
+    {
+      "id": "p5",
+      "sentence": "Je suis franç___s.",
+      "pt": "Eu sou francês.",
+      "options": [
+        "ei",
+        "ai",
+        "é"
+      ],
+      "answer": "ai",
+      "hint": "O som é “é”, mas pense nas letras de {mais}.",
+      "right": "Perfeito! {Ai} soa “é”: {français}."
+    },
+    {
+      "id": "p6",
+      "sentence": "Ça va, et t___ ?",
+      "pt": "Tudo bem, e você?",
+      "options": [
+        "oi",
+        "ou",
+        "u"
+      ],
+      "answer": "oi",
+      "hint": "O som é “uá”, como em {au revoir}.",
+      "right": "Isso! {Oi} soa “uá”: {toi}."
+    },
+    {
+      "id": "p7",
+      "sentence": "L'___ est chaude.",
+      "pt": "A água está quente.",
+      "options": [
+        "eau",
+        "ou",
+        "eu"
+      ],
+      "answer": "eau",
+      "hint": "São três letras para um som só: “ô”.",
+      "right": "Boa! {Eau} inteiro soa “ô”."
+    },
+    {
+      "id": "p8",
+      "sentence": "J'aime le m___s.",
+      "pt": "Eu gosto de milho.",
+      "options": [
+        "aï",
+        "ai"
+      ],
+      "answer": "aï",
+      "hint": "Aqui as duas vogais se ouvem: “ma-ís”.",
+      "right": "Que atenção! Os dois pontinhos separam os sons."
+    }
+  ],
+  "sources": [
+    {
+      "name": "LibreTexts, Combinaisons de voyelles",
+      "url": "https://human.libretexts.org/Courses/Chabot_College/French/FRNC_1B%3A_Elementary_French/05%3A_Lenseignement_les_carrires_et_lavenir/5.12%3A_Structure_-_Combinaisons_de_voyelles",
+      "checks": "Ai, au, eau, eu, ou, oi e as vogais nasais"
+    },
+    {
+      "name": "Lawless French, Vowels for Beginners",
+      "url": "https://www.lawlessfrench.com/pronunciation/vowels-for-beginners/",
+      "checks": "O som de cada grupo"
+    },
+    {
+      "name": "Office québécois de la langue française, tréma",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23713/lorthographe/accents-trema-et-cedille/cedille-et-trema/trema-sur-les-voyelles-i-u-et-e",
+      "checks": "Maïs, Noël"
+    },
+    {
+      "name": "Office québécois de la langue française, as letras gu",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/index.php?id=23647",
+      "checks": "O u mudo de guitare e o u de aiguille"
+    },
+    {
+      "name": "Office québécois de la langue française, août",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22394/la-prononciation/prononciation-de-mots-particuliers/prononciation-de-aout-et-de-ses-derives",
+      "checks": "Août soa “u” ou “ut”"
+    }
+  ],
+  "checkedAt": "2026-12-30",
+  "secondReadingAt": "2026-12-30"
+}

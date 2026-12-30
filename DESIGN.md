@@ -169,6 +169,12 @@ A lesson is one page of the same passport (`LessonDesk`, also used by the music 
 - Reviews and the drill open in `ReviewDesk`: one page on the painted table, with the leather strip on top and one ochre button at the bottom. Answers never sit on top of the card. The drill shows the time as the bar on the strap, and its options never move when the answer appears.
 - In "Em frases", the word is hidden until the learner answers when the word itself is the answer.
 
+### The grammar guide
+
+- Same spread (`PassportBook`, plus `components/grammar/grammarCss.ts`). Index: the study, Tuca and the newest subject on the left; every subject by chapter on the right, as rows, with the lesson that opens each one.
+- An open subject (`.is-topic`): title, summary and parts on the left; one part at a time on the right, with the next one pinned at the bottom. Phones drop the painting, and only the text scrolls.
+- Every French sentence has its sound button. The highlight marks only the word being taught. Compared pairs use denim and ochre grounds, always in that order.
+
 ### The profile page
 
 - Same spread (`PassportBook`, plus `components/profile/profileCss.ts`). Left page: the stamping desk, Tuca, the holder of the passport, three numbers and "Continuar o curso". Right page: Progresso, Gostos or Conta. Phones show the four as tabs.

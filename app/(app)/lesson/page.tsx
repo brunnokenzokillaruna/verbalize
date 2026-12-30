@@ -112,6 +112,7 @@ export default function LessonPage() {
     advanceFromDebrief,
     finishLesson,
     exitLesson,
+    openGrammarTopic,
   } = useLessonFlow({
     exitingRef,
     grammarBridgePrefetchRef,
@@ -295,7 +296,7 @@ export default function LessonPage() {
   if (phase === 'complete') {
     return (
       <LessonDesk language={store.lesson?.language}>
-        <LessonCompleteViews onExit={exitLesson} />
+        <LessonCompleteViews onExit={exitLesson} onOpenGrammar={openGrammarTopic} />
       </LessonDesk>
     );
   }
