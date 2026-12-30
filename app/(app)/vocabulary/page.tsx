@@ -1,9 +1,9 @@
 'use client';
 
 import { useEffect, useRef, useState, useCallback } from 'react';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { useSearchParams } from 'next/navigation';
 import { useAuthStore } from '@/store/authStore';
-import { getUserVocabulary, getUserMistakes } from '@/services/firestore';
+import { getUserVocabulary } from '@/services/firestore';
 import type { UserVocabularyDocument, SupportedLanguage } from '@/types';
 
 import { PassportBook, type PassportBookPage } from '@/components/ui/PassportBook';
@@ -39,7 +39,6 @@ const KIND_PARAMS: Record<string, LibraryKind> = { palavras: 'word', verbos: 've
 
 /** Palavras: the learner's words, verbs and expressions, with everything to practise them. */
 export default function VocabularyPage() {
-  const router = useRouter();
   const searchParams = useSearchParams();
   const linkedVerb = searchParams.get('verbo')?.trim() ?? '';
   const linkedKind = linkedVerb ? 'verb' : KIND_PARAMS[searchParams.get('ver') ?? ''];
@@ -51,7 +50,6 @@ export default function VocabularyPage() {
   const [page, setPage] = useState<PassportBookPage>(linkedKind ? 'right' : 'left');
   const [searchQuery, setSearchQuery] = useState('');
   const [srsFilter, setSrsFilter] = useState<SrsFilter>('all');
-  const [mistakeCount, setMistakeCount] = useState(0);
 
   const language = (profile?.currentTargetLanguage ?? 'fr') as SupportedLanguage;
 
@@ -67,24 +65,6 @@ export default function VocabularyPage() {
     } finally {
       if (!silent) setLoading(false);
     }
-  }, [user, language]);
-
-  useEffect(() => {
-    if (!user) {
-      setMistakeCount(0);
-      return;
-    }
-    let cancelled = false;
-    getUserMistakes(user.uid, language)
-      .then((list) => {
-        if (!cancelled) setMistakeCount(list.length);
-      })
-      .catch(() => {
-        if (!cancelled) setMistakeCount(0);
-      });
-    return () => {
-      cancelled = true;
-    };
   }, [user, language]);
 
   const refreshVocabulary = useCallback(
@@ -147,7 +127,6 @@ export default function VocabularyPage() {
     savingResults,
     wordImageMap,
     visualImagePool,
-    reshuffleSession,
     startReview,
     beginFlashcardSession,
     handleFlashcardAnswer,
@@ -228,7 +207,7 @@ export default function VocabularyPage() {
         <PassportBook title="Palavras" language={language} page={page}>
           <nav className="vb-tabs" aria-label="Partes da página">
             {([
-              { key: 'left', label: 'Praticar', count: rawDueToday.length },
+              { key: 'left', label: 'Praticar', count: sessionPreview.length },
               { key: 'right', label: 'Minha coleção', count: items.length },
             ] as const).map((tab) => (
               <button
@@ -247,12 +226,9 @@ export default function VocabularyPage() {
             empty={items.length === 0}
             dueCount={rawDueToday.length}
             reviewedTodayCount={reviewedTodayCount}
-            sessionPreview={sessionPreview}
+            sessionCount={sessionPreview.length}
             contextLoading={contextLoading}
-            mistakeCount={mistakeCount}
             onStartReview={startReview}
-            onReshuffle={reshuffleSession}
-            onOpenMistakes={() => router.push('/profile')}
             verbCount={verbs.learnedVerbs.length}
             bestScore={verbs.bestScore}
             drillLoading={verbs.drillState === 'loading'}
