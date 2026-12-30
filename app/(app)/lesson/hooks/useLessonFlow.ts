@@ -471,11 +471,13 @@ export function useLessonFlow({
     }
   }, [user, profile, store, setProfile, exitingRef, router]);
 
-  const exitLesson = useCallback(() => {
+  const leaveTo = useCallback((path: string) => {
     exitingRef.current = true;
     store.reset();
-    router.replace('/dashboard');
+    router.replace(path);
   }, [exitingRef, store, router]);
+  const exitLesson = useCallback(() => leaveTo('/dashboard'), [leaveTo]);
+  const openGrammarTopic = useCallback((id: string) => leaveTo(`/grammar/${id}`), [leaveTo]);
 
   return {
     fetchAiExercises,
@@ -492,5 +494,6 @@ export function useLessonFlow({
     finishLesson,
     skipLesson,
     exitLesson,
+    openGrammarTopic,
   };
 }

@@ -166,6 +166,14 @@ export const VERB_EMPTY_LINES: readonly TucaLine[] = [
   { text: 'A oficina está quietinha… Faça uma lição e ela enche de verbos!', expression: 'piscadinha' },
 ];
 
+// ── Gramática ────────────────────────────────────────────────────────────────
+
+export const GRAMMAR_LINES: readonly TucaLine[] = [
+  { text: 'A lição mostrou o caminho. Aqui a gente olha o mapa com calma.', expression: 'feliz' },
+  { text: 'Regra boa é regra que você usa. Leia uma parte e já treine!', expression: 'animado' },
+  { text: 'Duas palavras parecidas? Eu também já troquei. Vem comparar!', expression: 'piscadinha' },
+];
+
 // ── Conversa ─────────────────────────────────────────────────────────────────
 
 export const ROLEPLAY_LINES: readonly TucaLine[] = [

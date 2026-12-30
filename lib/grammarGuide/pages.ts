@@ -1,0 +1,21 @@
+import type { GrammarPage } from './schema';
+import { GRAMMAR_TOPICS, type GrammarTopic } from './map';
+
+/** The pages already written. Each one is only downloaded when it is opened. */
+const PAGES: Record<string, () => Promise<{ default: unknown }>> = {
+  'a-ou-de': () => import('./content/a-ou-de.json'),
+  genero: () => import('./content/genero.json'),
+};
+
+export const WRITTEN_TOPIC_IDS: ReadonlySet<string> = new Set(Object.keys(PAGES));
+
+/** The content is validated by test-grammar-guide.ts, not again in the browser. */
+export async function loadGrammarPage(id: string): Promise<GrammarPage | null> {
+  const load = Object.hasOwn(PAGES, id) ? PAGES[id] : undefined;
+  return load ? ((await load()).default as GrammarPage) : null;
+}
+
+/** Written pages that a lesson opens: the "Aprofundar" of its last screen. */
+export function topicsOfLesson(lessonId: string): GrammarTopic[] {
+  return GRAMMAR_TOPICS.filter((t) => t.lessonId === lessonId && WRITTEN_TOPIC_IDS.has(t.id));
+}

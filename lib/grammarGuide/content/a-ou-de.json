@@ -1,0 +1,503 @@
+{
+  "id": "a-ou-de",
+  "summary": "{À} aponta para onde alguém está ou vai. {De} mostra de onde vem ou a quem se liga. No português, o {à} faz o papel de “em”, “para” e “a”.",
+  "sections": [
+    {
+      "id": "ideia",
+      "label": "A ideia",
+      "title": "Uma palavra muda tudo",
+      "blocks": [
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "À: o lugar",
+              "fr": "Je suis [à] Paris.",
+              "pt": "Eu estou em Paris.",
+              "why": "É onde você está agora."
+            },
+            {
+              "head": "De: a origem",
+              "fr": "Je suis [de] Paris.",
+              "pt": "Eu sou de Paris.",
+              "why": "É o lugar de onde você vem."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Pense em duas setas. {À} **aponta para** alguma coisa: um lugar, uma hora, um uso. {De} **sai de** alguma coisa ou **liga** duas coisas: origem, dono, conteúdo."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "",
+            "À",
+            "De"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Lugar",
+                "onde está, para onde vai",
+                "de onde vem"
+              ]
+            },
+            {
+              "cells": [
+                "Dono",
+                "depois de {être}",
+                "entre duas coisas"
+              ]
+            },
+            {
+              "cells": [
+                "Tempo",
+                "a hora marcada",
+                "o começo"
+              ]
+            },
+            {
+              "cells": [
+                "Copo, xícara",
+                "para que serve",
+                "o que tem dentro"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "De é quase sempre o nosso “de”. Quem dá trabalho é o à, porque ele vale por “em”, “para” e “a”."
+        }
+      ]
+    },
+    {
+      "id": "lugar",
+      "label": "Lugar",
+      "title": "Onde, para onde, de onde",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "",
+            "Francês",
+            "Português"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "estar **em**",
+                "{Je suis [à] Lyon.}",
+                "Estou em Lyon."
+              ],
+              "say": "Je suis à Lyon."
+            },
+            {
+              "cells": [
+                "ir **para**",
+                "{Je vais [à] Lyon.}",
+                "Vou para Lyon."
+              ],
+              "say": "Je vais à Lyon."
+            },
+            {
+              "cells": [
+                "chegar **a**",
+                "{Le train arrive [à] Lyon.}",
+                "O trem chega a Lyon."
+              ],
+              "say": "Le train arrive à Lyon."
+            },
+            {
+              "cells": [
+                "chegar **de**",
+                "{Le train arrive [de] Lyon.}",
+                "O trem chega de Lyon."
+              ],
+              "say": "Le train arrive de Lyon."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Para estar, ir e chegar, o francês usa o mesmo {à}. Não procure uma palavra para “em” e outra para “para”: com cidades, é tudo {à}."
+        },
+        {
+          "type": "text",
+          "text": "Os dois juntos marcam o caminho ou a distância:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Le train va [de] Paris [à] Lyon.",
+              "pt": "O trem vai de Paris a Lyon."
+            },
+            {
+              "fr": "La gare est [à] dix minutes [de] l'hôtel.",
+              "pt": "A estação fica a dez minutos do hotel.",
+              "note": "{À} marca a distância e {de} marca o ponto de partida."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Isto vale para cidades. Países seguem outra regra ({en France}, {au Brésil}), que tem uma página só dela."
+        }
+      ]
+    },
+    {
+      "id": "dono",
+      "label": "De quem é",
+      "title": "De quem é isto?",
+      "blocks": [
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "Entre duas coisas: de",
+              "fr": "C'est le sac [de] Lucas.",
+              "pt": "É a mochila do Lucas.",
+              "why": "{De} liga o objeto ao dono."
+            },
+            {
+              "head": "Depois de être: à",
+              "fr": "Le sac est [à] Lucas.",
+              "pt": "A mochila é do Lucas.",
+              "why": "{Être à} quer dizer “pertencer a”."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Em português, as duas frases usam “do”. Em francês, veja o que vem antes. Se é o objeto, use {de}. Se é o verbo {être}, use {à}."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "C'est la clé [de] Camille.",
+              "pt": "É a chave da Camille."
+            },
+            {
+              "fr": "La clé est [à] Camille.",
+              "pt": "A chave é da Camille."
+            },
+            {
+              "fr": "Le billet est [à] Julie.",
+              "pt": "O bilhete é da Julie."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Você pode ouvir {le sac à Lucas} em conversas bem informais. Para falar e escrever certo, diga {le sac de Lucas}."
+        }
+      ]
+    },
+    {
+      "id": "uso",
+      "label": "Uso e conteúdo",
+      "title": "Copo de vinho ou copo para vinho?",
+      "blocks": [
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "À: para que serve",
+              "fr": "un verre [à] vin",
+              "pt": "uma taça de vinho (o tipo de taça)",
+              "why": "Pode estar vazia. O que importa é a taça."
+            },
+            {
+              "head": "De: o que tem dentro",
+              "fr": "un verre [de] vin",
+              "pt": "uma taça de vinho (cheia)",
+              "why": "O que importa é o vinho."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Vazio ou cheio?",
+            "À: o objeto",
+            "De: o conteúdo"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "café",
+                "{une tasse [à] café}",
+                "{une tasse [de] café}"
+              ],
+              "say": "une tasse à café, une tasse de café"
+            },
+            {
+              "cells": [
+                "chá",
+                "{une tasse [à] thé}",
+                "{une tasse [de] thé}"
+              ],
+              "say": "une tasse à thé, une tasse de thé"
+            },
+            {
+              "cells": [
+                "água",
+                "{un verre [à] eau}",
+                "{un verre [d']eau}"
+              ],
+              "say": "un verre à eau, un verre d'eau"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Com comida, {à} também mostra o ingrediente que dá o sabor: {un gâteau au chocolat}, {une glace à la vanille}. Já o suco é feito só da fruta, então é {de}: {un jus d'orange}."
+        },
+        {
+          "type": "tip",
+          "text": "No café, peça sempre com de: “un verre de vin”. Com à, você pede a taça e fica com sede!"
+        }
+      ]
+    },
+    {
+      "id": "juntar",
+      "label": "Au, du…",
+      "title": "Quando eles se juntam",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Antes de {le} e {les}, as duas palavras se juntam. É obrigatório, como “de” e “o” viram “do”."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Antes de",
+            "À",
+            "De"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{le} centre",
+                "{[au] centre}",
+                "{[du] centre}"
+              ],
+              "say": "au centre, du centre"
+            },
+            {
+              "cells": [
+                "{la} gare",
+                "{[à la] gare}",
+                "{[de la] gare}"
+              ],
+              "say": "à la gare, de la gare"
+            },
+            {
+              "cells": [
+                "{l'}hôtel",
+                "{[à l']hôtel}",
+                "{[de l']hôtel}"
+              ],
+              "say": "à l'hôtel, de l'hôtel"
+            },
+            {
+              "cells": [
+                "{les} toilettes",
+                "{[aux] toilettes}",
+                "{[des] toilettes}"
+              ],
+              "say": "aux toilettes, des toilettes"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nome de pessoa não leva {le} nem {la}, e quase nenhuma cidade leva. Então nada se junta: {à Paris}, {de Lucas}."
+        },
+        {
+          "type": "text",
+          "text": "Antes de vogal, {de} perde o “e”: {le sac [d']Anna}. O {à} nunca muda: {à Orléans}."
+        }
+      ]
+    },
+    {
+      "id": "erros",
+      "label": "Erros comuns",
+      "title": "As armadilhas do brasileiro",
+      "blocks": [
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "pt": "Eu vou para Paris.",
+              "wrong": "Je vais en Paris.",
+              "right": "Je vais à Paris.",
+              "why": "Com cidade, “em” e “para” são {à}."
+            },
+            {
+              "pt": "Eu estou em Lyon.",
+              "wrong": "Je suis de Lyon.",
+              "right": "Je suis à Lyon.",
+              "why": "{Je suis de Lyon} existe, mas quer dizer “eu sou de Lyon”."
+            },
+            {
+              "pt": "É o passaporte do Lucas.",
+              "wrong": "C'est le passeport du Lucas.",
+              "right": "C'est le passeport de Lucas.",
+              "why": "Em francês, nome de pessoa não leva {le}. Então é só {de}."
+            },
+            {
+              "pt": "a saída do metrô",
+              "wrong": "la sortie de le métro",
+              "right": "la sortie du métro",
+              "why": "{De} e {le} viram sempre {du}."
+            },
+            {
+              "pt": "Um copo d'água, por favor.",
+              "wrong": "Un verre à eau, s'il vous plaît.",
+              "right": "Un verre d'eau, s'il vous plaît.",
+              "why": "Você quer a água, não o copo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "sentence": "Je vais ___ Montréal.",
+      "pt": "Eu vou para Montreal.",
+      "options": [
+        "à",
+        "de",
+        "en"
+      ],
+      "answer": "à",
+      "hint": "Montreal é uma cidade, e você está indo para lá.",
+      "right": "Isso! Com cidade, “para” é {à}."
+    },
+    {
+      "id": "p2",
+      "sentence": "C'est la clé ___ Camille.",
+      "pt": "É a chave da Camille.",
+      "options": [
+        "à",
+        "de",
+        "de la"
+      ],
+      "answer": "de",
+      "hint": "O que liga o objeto ao dono? E nome de pessoa leva {la}?",
+      "right": "Boa! Entre a coisa e o dono, {de}."
+    },
+    {
+      "id": "p3",
+      "sentence": "Le train arrive ___ Lyon.",
+      "pt": "O trem chega de Lyon.",
+      "options": [
+        "à",
+        "de",
+        "en"
+      ],
+      "answer": "de",
+      "hint": "Leia o português com calma: Lyon é a chegada ou a origem?",
+      "right": "Que atenção! Ele vem de lá: {de Lyon}."
+    },
+    {
+      "id": "p4",
+      "sentence": "Le sac est ___ Lucas.",
+      "pt": "A mochila é do Lucas.",
+      "options": [
+        "à",
+        "du",
+        "au"
+      ],
+      "answer": "à",
+      "hint": "Desta vez, o que vem antes é o verbo {être}.",
+      "right": "Na mosca! {Être à} diz de quem a coisa é."
+    },
+    {
+      "id": "p5",
+      "sentence": "Où est la sortie ___ aéroport ?",
+      "pt": "Onde fica a saída do aeroporto?",
+      "options": [
+        "de l'",
+        "du",
+        "à l'"
+      ],
+      "answer": "de l'",
+      "hint": "A saída se liga ao aeroporto, e {aéroport} começa com vogal.",
+      "right": "Boa! Antes de vogal, {de l'}: {de l'aéroport}."
+    },
+    {
+      "id": "p6",
+      "sentence": "Un verre ___ eau, s'il vous plaît.",
+      "pt": "Um copo d'água, por favor.",
+      "options": [
+        "à",
+        "d'",
+        "du"
+      ],
+      "answer": "d'",
+      "hint": "Você quer beber a água. E {eau} começa com vogal.",
+      "right": "Saúde! O conteúdo pede {de}, que vira {d'} antes de vogal."
+    },
+    {
+      "id": "p7",
+      "sentence": "Nous allons ___ gare.",
+      "pt": "Nós vamos para a estação.",
+      "options": [
+        "à la",
+        "au",
+        "de la"
+      ],
+      "answer": "à la",
+      "hint": "Vocês estão indo para lá. A palavra é {la gare}.",
+      "right": "Isso! Com {la} nada se junta: {à la gare}."
+    },
+    {
+      "id": "p8",
+      "sentence": "C'est une tasse ___ café. Elle est vide.",
+      "pt": "É uma xícara de café. Ela está vazia.",
+      "options": [
+        "à",
+        "de",
+        "du"
+      ],
+      "answer": "à",
+      "hint": "A xícara está vazia. O que importa é para que ela serve.",
+      "right": "Você pegou a ideia! Vazia ou cheia, {une tasse à café} é o tipo de xícara."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Dictionnaire de l'Académie française, à",
+      "url": "https://dictionnaire-academie.fr/article/A9A0004",
+      "checks": "Lugar, hora, être à, uso (tasse à thé) e ingrediente (gâteau au chocolat)"
+    },
+    {
+      "name": "Académie française, Questions de langue",
+      "url": "https://dictionnaire-academie.fr/article/QDL001",
+      "checks": "À depois do verbo × de entre dois nomes para dizer de quem é"
+    },
+    {
+      "name": "Office québécois de la langue française, nomes de recipientes",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23880/la-syntaxe/les-prepositions/preposition-devant-un-nom/les-prepositions-pour-lier-un-nom-de-contenant-a-son-contenu",
+      "checks": "Un verre à vin × un verre de vin"
+    },
+    {
+      "name": "Lawless French, À vs De",
+      "url": "https://www.lawlessfrench.com/grammar/a-vs-de/",
+      "checks": "Lugar, distância, uso, ingrediente e posse"
+    },
+    {
+      "name": "Lawless French, Contractions",
+      "url": "https://www.lawlessfrench.com/grammar/contractions/",
+      "checks": "Au, aux, du, des e o que não se junta"
+    }
+  ],
+  "checkedAt": "2026-12-30"
+}

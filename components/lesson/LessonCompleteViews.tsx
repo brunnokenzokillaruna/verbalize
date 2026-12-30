@@ -11,13 +11,16 @@ import { fetchUserProfile } from '@/services/firestore';
 import { getWeeklyProductionBreakdown } from '@/lib/productionStatsHelpers';
 import { lessonNewItems } from '@/lib/lessonScripts/savedItems';
 import { getPassportLessonNumber } from '@/lib/curriculum/passportThemes';
+import { topicsOfLesson } from '@/lib/grammarGuide/pages';
 import { JUST_STAMPED_KEY } from '@/components/dashboard/lessonStampConfig';
 
 type LessonCompleteViewsProps = {
   onExit: () => void;
+  /** Opens a page of the grammar guide. */
+  onOpenGrammar: (topicId: string) => void;
 };
 
-export function LessonCompleteViews({ onExit }: LessonCompleteViewsProps) {
+export function LessonCompleteViews({ onExit, onOpenGrammar }: LessonCompleteViewsProps) {
   const store = useLessonStore();
   const { user, profile, setProfile } = useAuthStore();
   const [weeklyProduction, setWeeklyProduction] = useState(() =>
@@ -102,6 +105,8 @@ export function LessonCompleteViews({ onExit }: LessonCompleteViewsProps) {
       lessonTag={store.lesson?.tag}
       lessonId={store.lesson?.id}
       lessonNumber={store.lesson ? getPassportLessonNumber(store.lesson) : undefined}
+      grammarTopics={store.lesson ? topicsOfLesson(store.lesson.id) : undefined}
+      onOpenGrammar={onOpenGrammar}
       onExit={onExit}
     />
   );
