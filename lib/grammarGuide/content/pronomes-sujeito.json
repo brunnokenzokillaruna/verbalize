@@ -1,0 +1,443 @@
+{
+  "id": "pronomes-sujeito",
+  "summary": "Em francês, a frase precisa dizer quem faz a ação. São nove palavras: {je}, {tu}, {il}, {elle}, {on}, {nous}, {vous}, {ils}, {elles}.",
+  "sections": [
+    {
+      "id": "ideia",
+      "label": "A ideia",
+      "title": "O “eu” não pode sumir",
+      "blocks": [
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "Eu: je",
+              "fr": "J'arrive !",
+              "pt": "Já estou chegando!",
+              "why": "Em português, dá para esconder o “eu”. Em francês, não."
+            },
+            {
+              "head": "Nós: nous",
+              "fr": "Nous arrivons !",
+              "pt": "Estamos chegando!",
+              "why": "{Nous} aparece mesmo quando é óbvio quem está chegando."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "O motivo está no som: {tu arrives}, {il arrive} e {ils arrivent} têm o **verbo** com o mesmo som. É a palavrinha da frente que diz quem é."
+        },
+        {
+          "type": "text",
+          "text": "Se o nome da pessoa já está na frase, ele basta: {Lucas arrive}. Não precisa de {il}."
+        }
+      ]
+    },
+    {
+      "id": "tabela",
+      "label": "Os nove",
+      "title": "Quem é quem",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Francês",
+            "Português",
+            "Com arriver"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{je}, {j'}",
+                "eu",
+                "{[J']arrive.}"
+              ],
+              "say": "J'arrive."
+            },
+            {
+              "cells": [
+                "{tu}",
+                "você (íntimo)",
+                "{[Tu] arrives.}"
+              ],
+              "say": "Tu arrives."
+            },
+            {
+              "cells": [
+                "{il}",
+                "ele",
+                "{[Il] arrive.}"
+              ],
+              "say": "Il arrive."
+            },
+            {
+              "cells": [
+                "{elle}",
+                "ela",
+                "{[Elle] arrive.}"
+              ],
+              "say": "Elle arrive."
+            },
+            {
+              "cells": [
+                "{on}",
+                "a gente",
+                "{[On] arrive.}"
+              ],
+              "say": "On arrive."
+            },
+            {
+              "cells": [
+                "{nous}",
+                "nós",
+                "{[Nous] arrivons.}"
+              ],
+              "say": "Nous arrivons."
+            },
+            {
+              "cells": [
+                "{vous}",
+                "vocês, o senhor, a senhora",
+                "{[Vous] arrivez.}"
+              ],
+              "say": "Vous arrivez."
+            },
+            {
+              "cells": [
+                "{ils}",
+                "eles",
+                "{[Ils] arrivent.}"
+              ],
+              "say": "Ils arrivent."
+            },
+            {
+              "cells": [
+                "{elles}",
+                "elas",
+                "{[Elles] arrivent.}"
+              ],
+              "say": "Elles arrivent."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Antes de vogal, o {n} de {on} e o {s} de {nous}, {vous}, {ils} e {elles} se ligam ao verbo. Esse {s} soa como “z”."
+        }
+      ]
+    },
+    {
+      "id": "voce",
+      "label": "Tu e vous",
+      "title": "Os dois “você”",
+      "blocks": [
+        {
+          "type": "versus",
+          "sides": [
+            {
+              "head": "Tu: uma pessoa próxima",
+              "fr": "Tu arrives, Camille ?",
+              "pt": "Você está chegando, Camille?",
+              "why": "Amigos, família, crianças."
+            },
+            {
+              "head": "Vous: respeito",
+              "fr": "Vous arrivez, madame ?",
+              "pt": "A senhora está chegando?",
+              "why": "Desconhecidos, atendentes, chefes."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "{Vous} também é “vocês”: para duas pessoas ou mais, é sempre {vous}, até com amigos."
+        },
+        {
+          "type": "tip",
+          "text": "Não sabe qual usar? Comece com vous. Quem quiser menos formalidade vai avisar!"
+        }
+      ]
+    },
+    {
+      "id": "coisas",
+      "label": "Coisas também",
+      "title": "Il e elle não são só gente",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Em português, a gente pergunta “cadê a mala?” e responde “está ali”. Em francês, a mala também precisa da sua palavrinha. Ela segue o gênero do nome:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Coisa",
+            "No lugar dela"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{la sortie} (a saída)",
+                "{[Elle] est là.}"
+              ],
+              "say": "Elle est là."
+            },
+            {
+              "cells": [
+                "{le café} (o café)",
+                "{[Il] est là.}"
+              ],
+              "say": "Il est là."
+            },
+            {
+              "cells": [
+                "{les bagages} (as malas)",
+                "{[Ils] sont là.}"
+              ],
+              "say": "Ils sont là."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "{Bagages} é masculino em francês. Por isso é {ils}, mesmo que “as malas” seja feminino para nós."
+        }
+      ]
+    },
+    {
+      "id": "on",
+      "label": "On",
+      "title": "O nosso “a gente”",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "{On} quer dizer “a gente” e aparece o tempo todo na conversa. {Nous} é mais comum na escrita e em situações formais."
+        },
+        {
+          "type": "text",
+          "text": "O verbo de {on} é igual ao de {il}: {on arrive}, {on est là}. Também é assim em português: “a gente chega”."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "On arrive !",
+              "pt": "A gente está chegando!"
+            },
+            {
+              "fr": "On est là !",
+              "pt": "A gente está aqui!"
+            },
+            {
+              "fr": "Ici, on parle français.",
+              "pt": "Aqui se fala francês.",
+              "note": "{On} também pode ser “as pessoas”, sem dizer quem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "excecoes",
+      "label": "Exceções",
+      "title": "Quando a regra escapa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**1. Je encolhe.** Antes de vogal e de quase todo “h”, vira {j'}: {[j']arrive}, {[j']habite} (eu moro). {Tu} e {elle} não encolhem na escrita."
+        },
+        {
+          "type": "text",
+          "text": "**2. Um homem já muda o grupo.** {Elles} é só para grupos todos femininos. Com pelo menos um homem ou uma coisa masculina, é {ils}."
+        },
+        {
+          "type": "text",
+          "text": "**3. Às vezes, il não é ninguém.** Com o tempo e as horas, ele só ocupa o lugar vazio:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Il pleut.",
+              "pt": "Está chovendo."
+            },
+            {
+              "fr": "Il est dix heures.",
+              "pt": "São dez horas."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**4. Nas ordens e nos convites, a palavrinha some.** {Entrez !} quer dizer “entre!”. Por isso {Arrive !}, sozinho, não é “estou chegando”."
+        }
+      ]
+    },
+    {
+      "id": "erros",
+      "label": "Erros comuns",
+      "title": "As armadilhas do brasileiro",
+      "blocks": [
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "pt": "Estou chegando!",
+              "wrong": "Arrive !",
+              "right": "J'arrive !",
+              "why": "Sem {je}, a frase fica sem dono."
+            },
+            {
+              "pt": "A gente está chegando.",
+              "wrong": "On arrivons.",
+              "right": "On arrive.",
+              "why": "{On} usa o verbo de {il}, não o de {nous}."
+            },
+            {
+              "pt": "Camille e Lucas? Eles estão chegando.",
+              "wrong": "Elles arrivent.",
+              "right": "Ils arrivent.",
+              "why": "O Lucas está no grupo: {ils}."
+            },
+            {
+              "pt": "Está chovendo.",
+              "wrong": "Pleut.",
+              "right": "Il pleut.",
+              "why": "Até a chuva precisa de {il}."
+            },
+            {
+              "pt": "Onde estão as malas? Estão ali.",
+              "wrong": "Elles sont là.",
+              "right": "Ils sont là.",
+              "why": "{Les bagages} é masculino em francês."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "sentence": "___ arrive !",
+      "pt": "Já estou chegando!",
+      "options": [
+        "Je",
+        "J'",
+        "Il"
+      ],
+      "answer": "J'",
+      "hint": "Quem fala é “eu”, e o verbo começa com vogal.",
+      "right": "Isso! Antes de vogal, {je} vira {j'}."
+    },
+    {
+      "id": "p2",
+      "sentence": "Camille ? ___ arrive.",
+      "pt": "Camille? Ela está chegando.",
+      "options": [
+        "Elle",
+        "Il",
+        "Elles"
+      ],
+      "answer": "Elle",
+      "hint": "É uma mulher só.",
+      "right": "Boa! Uma mulher: {elle}."
+    },
+    {
+      "id": "p3",
+      "sentence": "Julie et Marc ? ___ arrivent.",
+      "pt": "Julie e Marc? Eles estão chegando.",
+      "options": [
+        "Elles",
+        "Ils",
+        "Il"
+      ],
+      "answer": "Ils",
+      "hint": "Há um homem no grupo, e são duas pessoas.",
+      "right": "Isso! Grupo misto é {ils}."
+    },
+    {
+      "id": "p4",
+      "sentence": "___ arrivez, monsieur ?",
+      "pt": "O senhor está chegando?",
+      "options": [
+        "Tu",
+        "Vous",
+        "Il"
+      ],
+      "answer": "Vous",
+      "hint": "“O senhor” pede respeito.",
+      "right": "Que elegância! {Vous} serve para uma pessoa só também."
+    },
+    {
+      "id": "p5",
+      "sentence": "___ arrive !",
+      "pt": "A gente está chegando!",
+      "options": [
+        "On",
+        "Nous",
+        "Elle"
+      ],
+      "answer": "On",
+      "hint": "O verbo é {arrive}. Com {nous}, seria {arrivons}.",
+      "right": "Na mosca! “A gente” é {on}."
+    },
+    {
+      "id": "p6",
+      "sentence": "Où est la sortie ? ___ est là.",
+      "pt": "Onde fica a saída? Está ali.",
+      "options": [
+        "Elle",
+        "Il",
+        "On"
+      ],
+      "answer": "Elle",
+      "hint": "{La sortie} é feminina, e o francês não deixa o lugar vazio.",
+      "right": "Isso! Coisa feminina também é {elle}."
+    },
+    {
+      "id": "p7",
+      "sentence": "Où sont les bagages ? ___ sont là.",
+      "pt": "Onde estão as malas? Estão ali.",
+      "options": [
+        "Elles",
+        "Ils",
+        "On"
+      ],
+      "answer": "Ils",
+      "hint": "Lembre do gênero de {bagages} em francês.",
+      "right": "Escapou da armadilha! {Les bagages} é masculino: {ils}."
+    },
+    {
+      "id": "p8",
+      "sentence": "___ pleut.",
+      "pt": "Está chovendo.",
+      "options": [
+        "On",
+        "Il",
+        "Elle"
+      ],
+      "answer": "Il",
+      "hint": "Ninguém faz a chuva, mas o lugar não fica vazio.",
+      "right": "Perfeito! Para o tempo, é sempre {il}."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Lawless French, Subject Pronouns",
+      "url": "https://www.lawlessfrench.com/grammar/subject-pronouns/",
+      "checks": "Os nove, a elisão de je, on, ils e elles"
+    },
+    {
+      "name": "Tex's French Grammar, Subject pronouns",
+      "url": "https://www.laits.utexas.edu/tex/pr/pro2.html",
+      "checks": "Pronome obrigatório, tu e vous, il e elle para coisas, grupos mistos"
+    },
+    {
+      "name": "Tex's French Grammar, Impersonal verbs",
+      "url": "https://www.laits.utexas.edu/tex/gr/vim1.html",
+      "checks": "Il pleut, il est dix heures"
+    }
+  ],
+  "checkedAt": "2026-12-30"
+}

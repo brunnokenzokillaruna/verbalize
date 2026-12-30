@@ -95,6 +95,10 @@ for (const page of pages) {
     assert.ok(!/euro|€/i.test(value), `${page.id}: euros in "${value}"`);
     assert.equal(value.split('{').length, value.split('}').length, `${page.id}: open brace in "${value}"`);
     assert.equal(value.split('**').length % 2, 1, `${page.id}: open ** in "${value}"`);
+    assert.ok(
+      !textPieces(value).some((piece) => piece.kind === 'strong' && piece.text.includes('{')),
+      `${page.id}: French inside ** in "${value}"`,
+    );
     const french = ['fr', 'wrong', 'sentence', 'say'].includes(key)
       ? value
       : [...value.matchAll(/\{([^}]+)\}/g)].map((m) => m[1]).join(' ');

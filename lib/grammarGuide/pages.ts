@@ -4,7 +4,11 @@ import { GRAMMAR_TOPICS, type GrammarTopic } from './map';
 /** The pages already written. Each one is only downloaded when it is opened. */
 const PAGES: Record<string, () => Promise<{ default: unknown }>> = {
   'a-ou-de': () => import('./content/a-ou-de.json'),
+  'bonjour-e-despedidas': () => import('./content/bonjour-e-despedidas.json'),
+  etre: () => import('./content/etre.json'),
   genero: () => import('./content/genero.json'),
+  'pronomes-sujeito': () => import('./content/pronomes-sujeito.json'),
+  'sons-das-vogais': () => import('./content/sons-das-vogais.json'),
 };
 
 export const WRITTEN_TOPIC_IDS: ReadonlySet<string> = new Set(Object.keys(PAGES));

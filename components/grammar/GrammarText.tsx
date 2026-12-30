@@ -24,9 +24,12 @@ export function GrammarText({ children }: { children: string }) {
 export function FrenchText({ children, className }: { children: string; className?: string }) {
   return (
     <span lang="fr" className={className}>
-      {frenchPieces(children).map((piece, i) =>
+      {frenchPieces(children).map((piece, i, pieces) =>
         piece.mark ? (
-          <mark key={i} className="gr-mark">
+          <mark
+            key={i}
+            className={`gr-mark ${/\p{L}$/u.test(pieces[i - 1]?.text ?? '') || /^\p{L}/u.test(pieces[i + 1]?.text ?? '') ? 'is-inside' : ''}`}
+          >
             {piece.text}
           </mark>
         ) : (

@@ -135,7 +135,8 @@ export const GRAMMAR_TOPICS: readonly GrammarTopic[] = [
   topic('preposicoes', 'par', 'entre-ou-parmi', 'Entre ou parmi?', 'Entre dois × no meio de vários', 'fr-b1-v5-303'),
 
   // tempos
-  topic('tempos', 'guia', 'etre-e-avoir', 'Être e avoir no presente', 'Os dois verbos de tudo: ser, estar e ter', 'fr-a1-v5-008'),
+  topic('tempos', 'guia', 'etre', 'O verbo être', 'Ser e estar num verbo só: as seis formas, os usos e quando o francês usa outro verbo', 'fr-a1-v5-004'),
+  topic('tempos', 'guia', 'avoir', 'O verbo avoir', 'Ter, a idade e as expressões em que o português usa estar', 'fr-a1-v5-008'),
   topic('tempos', 'guia', 'presente-er', 'O presente dos verbos em -er', 'As terminações, o som e o presente para o que está acontecendo', 'fr-a1-v5-033'),
   topic('tempos', 'guia', 'er-especiais', 'Verbos em -er que mudam', 'Acheter, préférer, appeler, manger, commencer, payer', 'fr-a1-v6-034'),
   topic('tempos', 'guia', 'verbos-pronominais', "Se lever, s'appeler", 'Verbos com me, te, se', 'fr-a1-v5-039'),
@@ -232,6 +233,7 @@ export const GRAMMAR_TOPICS: readonly GrammarTopic[] = [
   topic('ligar', 'guia', 'inversao-estilistica', 'Peut-être viendra-t-il', 'A inversão fora das perguntas', 'fr-c1-v5-392'),
 
   // expressoes
+  topic('expressoes', 'guia', 'bonjour-e-despedidas', 'Bonjour, salut, bonne soirée', 'A hora certa de cada saudação e de cada despedida', 'fr-a1-v5-001'),
   topic('expressoes', 'guia', 'pedir-com-educacao', "Je voudrais, s'il vous plaît", 'Pedir com gentileza no dia a dia', 'fr-a1-v5-046'),
   topic('expressoes', 'guia', 'expressoes-com-faire', 'Il fait beau, faire les courses', 'Expressões com faire e o tempo que faz', 'fr-a1-v5-069'),
   topic('expressoes', 'guia', 'datas-e-horas', 'Datas e horas', 'Le 14 juillet, il est huit heures, en 2026', 'fr-a1-v5-063'),
@@ -244,6 +246,9 @@ export const GRAMMAR_TOPICS: readonly GrammarTopic[] = [
   topic('expressoes', 'guia', 'expressoes-comida', 'Les carottes sont cuites', 'Expressões idiomáticas com comida', 'fr-b2-v5-375'),
   topic('expressoes', 'par', 'registros', 'Familier, courant ou soutenu?', 'A mesma ideia em três tons', 'fr-c1-v5-398'),
   topic('expressoes', 'guia', 'formulas-formais', 'Veuillez agréer', 'Cartas e e-mails formais', 'fr-c1-v5-400'),
+
+  // escrita
+  topic('escrita', 'guia', 'sons-das-vogais', 'Ou, u, ai, au, eau', 'Vogais que se juntam num som só, o u francês e as que se separam', 'fr-a1-v5-005'),
 
   // ── Beyond the lessons ──
   // nomes
@@ -329,7 +334,6 @@ export const GRAMMAR_TOPICS: readonly GrammarTopic[] = [
   extra('expressoes', 'par', 'gens-ou-personnes', 'Gens, personnes, monde ou peuple?', 'As pessoas em geral × pessoas que se contam × gente × povo', 'fr-a1-v6-043'),
   extra('expressoes', 'par', 'argent-ou-monnaie', 'Argent, monnaie ou liquide?', 'Dinheiro × troco × dinheiro vivo', 'fr-a2-v5-184'),
   extra('expressoes', 'par', 'franca-ou-quebec', 'França ou Québec?', 'Déjeuner, blonde, magasiner e outras palavras que mudam de um lugar para o outro', 'fr-a1-v5-119'),
-  extra('expressoes', 'guia', 'bonjour-e-despedidas', 'Bonjour, salut, bonne soirée', 'A hora certa de cada saudação e de cada despedida', 'fr-a1-v6-023'),
   extra('expressoes', 'guia', 'palavrinhas-da-conversa', 'Bon, ben, du coup, voilà', 'As palavrinhas que ligam a conversa e o que cada uma faz', 'fr-a2-v5-149'),
   extra('expressoes', 'guia', 'ca-va-ca-marche', 'Ça va, ça marche, ça dépend', 'As respostas prontas com ça', 'fr-a2-v5-149'),
   extra('expressoes', 'guia', 'emails', 'Bonjour Madame: e-mails do dia a dia', 'Abrir e fechar um e-mail para a escola, o proprietário ou o chefe', 'fr-a2-v5-218'),

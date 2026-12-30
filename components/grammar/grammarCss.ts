@@ -57,6 +57,8 @@ export const GRAMMAR_CSS = `
 .gr-table .gr-table-audio { width: 40px; padding: 4px 2px 4px 0; }
 .gr-table .gr-speak { margin: 0; width: 40px; }
 @container (max-width: 759px) { .gr-table th, .gr-table td { padding-left: 9px; padding-right: 4px; } .gr-table table { font-size: 15px; } .gr-table .gr-mark { padding-inline: 3px; } }
+/* Some letters of a word: no gap may split it. */
+.gr-fr .gr-mark.is-inside, .gr-table .gr-mark.is-inside, .gr-mark.is-inside { padding-inline: 0; border-radius: 3px; }
 
 .gr-examples li { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding: 11px 0; }
 .gr-examples li + li, .gr-mistakes li + li { border-top: 1px solid var(--pp-line); }
