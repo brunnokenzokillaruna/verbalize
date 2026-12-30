@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { ChevronRight, LogOut } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
 import { useSignOut } from '@/hooks/useSignOut';
+import { ADMIN_EMAIL } from '@/components/profile/constants';
 import { Logo } from '@/components/ui/Logo';
 import { NavIcon } from '@/components/ui/NavIcon';
 import { NAV_CSS, NAV_ITEMS, isNavItemActive, navCoverVars } from '@/components/ui/navConfig';
@@ -22,7 +23,7 @@ export function SidebarNav() {
   const pathname = usePathname();
   const { user, profile } = useAuthStore();
   const { signOut, signingOut } = useSignOut();
-  const isAdmin = user?.email === 'admin@gmail.com';
+  const isAdmin = user?.email === ADMIN_EMAIL;
 
   if (HIDDEN_ON.some((p) => pathname.startsWith(p))) return null;
 
