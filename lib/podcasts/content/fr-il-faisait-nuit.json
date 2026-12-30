@@ -1,0 +1,667 @@
+{
+  "id": "fr-il-faisait-nuit",
+  "language": "fr",
+  "themeLessonId": "fr-a2-v5-145",
+  "title": "Il faisait nuit",
+  "titlePt": "Era noite",
+  "goal": "Descubra quem toca piano no escuro na casa dos pais da Camille.",
+  "image": {
+    "src": "/images/lessons/musica-tema-35.webp",
+    "alt": "Lucas devolve um guarda-chuva velho a Camille numa noite de chuva"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-35.mp3",
+  "duration": 87.54,
+  "words": [
+    {
+      "word": "un fantôme",
+      "pt": "um fantasma"
+    },
+    {
+      "word": "un piano",
+      "pt": "um piano"
+    },
+    {
+      "word": "allumer",
+      "pt": "acender"
+    },
+    {
+      "word": "le noir",
+      "pt": "o escuro"
+    }
+  ],
+  "question": {
+    "text": "Do que Camille teve medo?",
+    "options": [
+      "De um barulho no meio da noite",
+      "De uma tempestade",
+      "De um ladrão que ela viu"
+    ],
+    "answer": "De um barulho no meio da noite",
+    "why": "Ela ouviu um piano tocar sozinho no escuro."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Écoute, j'ai une histoire. Il faisait nuit. Je dormais chez mes parents, à la campagne.",
+      "pt": "Escuta, tenho uma história. Era noite. Eu estava dormindo na casa dos meus pais, no campo.",
+      "say": "[whispers] Écoute, j'ai une histoire. Il faisait nuit. Je dormais chez mes parents, à la campagne.",
+      "times": [
+        [5.66, 6.25],
+        [6.33, 6.49],
+        [6.53, 6.57],
+        [6.65, 7.77],
+        [7.85, 7.93],
+        [8.01, 8.33],
+        [8.37, 9.13],
+        [9.17, 9.21],
+        [9.29, 9.61],
+        [9.69, 9.77],
+        [9.85, 9.93],
+        [10.09, 10.49],
+        [10.53, 10.57],
+        [10.61, 10.65],
+        [10.73, 11.45]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "J'ai déjà peur.",
+      "pt": "Já estou com medo.",
+      "say": "[nervous] J'ai déjà peur.",
+      "times": [
+        [12.22, 12.42],
+        [12.5, 12.66],
+        [12.74, 13.28]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Tout le monde dormait. Dehors, il y avait du vent.",
+      "pt": "Todo mundo dormia. Lá fora, ventava.",
+      "times": [
+        [13.71, 13.79],
+        [13.87, 13.95],
+        [13.99, 14.19],
+        [14.23, 14.99],
+        [15.07, 15.71],
+        [15.79, 15.87],
+        [15.91, 15.95],
+        [15.99, 16.19],
+        [16.27, 16.35],
+        [16.43, 16.83]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Du vent… Bien sûr, il y avait du vent.",
+      "pt": "Vento... Claro que tinha vento.",
+      "say": "[nervous] Du vent… Bien sûr, il y avait du vent.",
+      "times": [
+        [17.32, 17.4],
+        [17.48, 18.28],
+        [18.36, 18.44],
+        [18.52, 18.92],
+        [18.96, 19],
+        [19.08, 19.11],
+        [19.13, 19.24],
+        [19.32, 19.4],
+        [19.52, 19.8]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Et la vieille horloge faisait : tic, tac, tic, tac…",
+      "pt": "E o relógio velho fazia: tique-taque, tique-taque...",
+      "times": [
+        [20.21, 20.29],
+        [20.33, 20.37],
+        [20.45, 20.61],
+        [20.69, 21.09],
+        [21.17, 22.1],
+        [22.24, 22.69],
+        [22.73, 23.57],
+        [23.77, 24.29],
+        [24.33, 25.07]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Et tu étais seule dans la chambre ?",
+      "pt": "E você estava sozinha no quarto?",
+      "times": [
+        [25.34, 25.58],
+        [25.74, 25.82],
+        [25.98, 26.14],
+        [26.18, 26.38],
+        [26.41, 26.46],
+        [26.54, 26.58],
+        [26.62, 27.16]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Oui. Soudain, j'ai entendu une note de piano.",
+      "pt": "Sim. De repente, ouvi uma nota de piano.",
+      "say": "[dramatic] Oui. Soudain, j'ai entendu une note de piano.",
+      "times": [
+        [27.59, 27.91],
+        [28.47, 29.19],
+        [29.23, 29.35],
+        [29.43, 29.75],
+        [29.87, 29.99],
+        [30.11, 30.23],
+        [30.31, 30.39],
+        [30.52, 31.09]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Une note ? Quelle note ?",
+      "pt": "Uma nota? Que nota?",
+      "times": [
+        [31.36, 31.52],
+        [31.6, 32.35],
+        [32.37, 32.56],
+        [32.64, 33.04]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Une note très grave. Dooong…",
+      "pt": "Uma nota muito grave. Dooong...",
+      "times": [
+        [33.57, 33.69],
+        [33.85, 34.01],
+        [34.09, 34.33],
+        [34.57, 35.29],
+        [35.33, 36.65]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Ton père jouait ?",
+      "pt": "Era o seu pai tocando?",
+      "times": [
+        [36.94, 37.14],
+        [37.19, 37.3],
+        [37.38, 37.84]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Mon père dormait ! Il ronflait !",
+      "pt": "O meu pai estava dormindo! Ele roncava!",
+      "say": "[laughs] Mon père dormait ! Il ronflait !",
+      "times": [
+        [39.03, 39.15],
+        [39.23, 39.39],
+        [39.47, 40.32],
+        [40.38, 40.43],
+        [40.51, 41.28]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "J'veux pas savoir la suite.",
+      "pt": "Não quero saber o resto.",
+      "say": "[scared] J'veux pas savoir la suite.",
+      "times": [
+        [41.72, 42.04],
+        [42.08, 42.12],
+        [42.2, 42.44],
+        [42.52, 42.6],
+        [42.76, 43.04]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Si, si ! Je me suis levée. J'étais très inquiète.",
+      "pt": "Quer, sim! Eu me levantei. Estava muito preocupada.",
+      "times": [
+        [43.49, 43.69],
+        [43.73, 44.4],
+        [44.42, 44.45],
+        [44.53, 44.57],
+        [44.61, 44.77],
+        [44.89, 45.41],
+        [45.46, 45.81],
+        [45.89, 46.13],
+        [46.21, 46.91]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Moi, je restais sous la couverture !",
+      "pt": "Eu ficava embaixo da coberta!",
+      "times": [
+        [47.18, 47.74],
+        [47.82, 47.9],
+        [47.98, 48.3],
+        [48.34, 48.46],
+        [48.5, 48.54],
+        [48.58, 49.28]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "L'escalier était froid. Et une marche a crié !",
+      "pt": "A escada estava fria. E um degrau rangeu!",
+      "times": [
+        [49.67, 50.15],
+        [50.23, 50.47],
+        [50.51, 51.19],
+        [51.27, 51.35],
+        [51.43, 51.51],
+        [51.59, 51.83],
+        [51.91, 51.99],
+        [52.15, 52.67]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Arrête, Camille !",
+      "pt": "Pare, Camille!",
+      "say": "[scared] Arrête, Camille !",
+      "times": [
+        [53.16, 53.4],
+        [53.44, 54]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Non, non, écoute !",
+      "pt": "Não, não, escute!",
+      "times": [
+        [54.41, 54.65],
+        [54.73, 54.97],
+        [55.25, 55.79]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "T'as allumé la lumière ?",
+      "pt": "Você acendeu a luz?",
+      "times": [
+        [56.06, 56.18],
+        [56.22, 56.42],
+        [56.46, 56.5],
+        [56.58, 57.1]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Il n'y avait pas de lumière ! Pendant que je descendais, le piano a joué encore. Trois notes !",
+      "pt": "Não tinha luz! Enquanto eu descia, o piano tocou de novo. Três notas!",
+      "say": "[dramatic] Il n'y avait pas de lumière ! Pendant que je descendais, le piano a joué encore. Trois notes !",
+      "times": [
+        [57.6, 57.63],
+        [57.66, 57.71],
+        [57.79, 58.11],
+        [58.19, 58.27],
+        [58.35, 58.43],
+        [58.47, 59.5],
+        [59.52, 59.79],
+        [59.83, 59.87],
+        [59.95, 60.03],
+        [60.15, 60.83],
+        [60.91, 60.99],
+        [61.07, 61.39],
+        [61.43, 61.47],
+        [61.55, 61.71],
+        [61.83, 62.51],
+        [62.59, 62.83],
+        [62.91, 63.55]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "C'était joli ?",
+      "pt": "Era bonito?",
+      "times": [
+        [63.88, 64.2],
+        [64.24, 64.64]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "C'était horrible ! J'ai pris un parapluie et j'ai ouvert la porte du salon.",
+      "pt": "Era horrível! Peguei um guarda-chuva e abri a porta da sala.",
+      "times": [
+        [65.09, 65.49],
+        [65.57, 66.64],
+        [66.66, 66.77],
+        [66.85, 66.93],
+        [67.01, 67.09],
+        [67.17, 67.73],
+        [67.77, 67.81],
+        [67.89, 67.97],
+        [68.05, 68.29],
+        [68.37, 68.45],
+        [68.57, 68.69],
+        [68.77, 68.85],
+        [68.93, 69.39]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Avec un parapluie ? Contre un fantôme ?",
+      "pt": "Com um guarda-chuva? Contra um fantasma?",
+      "say": "[laughs] Avec un parapluie ? Contre un fantôme ?",
+      "times": [
+        [70.06, 70.3],
+        [70.38, 70.46],
+        [70.54, 71.58],
+        [71.66, 71.82],
+        [71.86, 71.9],
+        [71.98, 72.65]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "J'étais surprise, je n'ai pas réfléchi ! Et là, dans le noir, j'ai vu deux yeux verts.",
+      "pt": "Eu estava assustada, não pensei! E ali, no escuro, vi dois olhos verdes.",
+      "say": "[whispers] J'étais surprise, je n'ai pas réfléchi ! Et là, dans le noir, j'ai vu deux yeux verts.",
+      "times": [
+        [73.11, 73.43],
+        [73.55, 74.23],
+        [74.27, 74.31],
+        [74.35, 74.55],
+        [74.59, 74.63],
+        [74.71, 75.78],
+        [75.8, 75.83],
+        [75.91, 76.47],
+        [76.51, 76.63],
+        [76.67, 76.71],
+        [76.79, 77.59],
+        [77.67, 77.91],
+        [78.07, 78.23],
+        [78.31, 78.55],
+        [78.63, 78.79],
+        [78.87, 79.53]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Deux yeux… sur le piano ?",
+      "pt": "Dois olhos... em cima do piano?",
+      "say": "[scared] Deux yeux… sur le piano ?",
+      "times": [
+        [79.92, 80.16],
+        [80.24, 80.96],
+        [81.04, 81.12],
+        [81.16, 81.2],
+        [81.28, 81.83]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Oui. Et ils me regardaient.",
+      "pt": "Sim. E olhavam para mim.",
+      "say": "[whispers] Oui. Et ils me regardaient.",
+      "times": [
+        [82.25, 82.89],
+        [82.93, 82.97],
+        [83.05, 83.21],
+        [83.25, 83.29],
+        [83.45, 84.31]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Allume la lumière ! Maintenant !",
+      "pt": "Acenda a luz! Agora!",
+      "say": "[shouts] Allume la lumière ! Maintenant !",
+      "times": [
+        [84.71, 84.82],
+        [84.9, 84.94],
+        [84.98, 85.7],
+        [85.78, 86.34]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Onde estava Camille?",
+      "options": [
+        "Num hotel",
+        "Na casa dela",
+        "Na casa dos pais, no campo"
+      ],
+      "answer": "Na casa dos pais, no campo",
+      "why": "Chez mes parents, à la campagne.",
+      "lineId": "l3"
+    },
+    {
+      "text": "O que o pai fazia enquanto o piano tocava?",
+      "options": [
+        "Tocava",
+        "Descia a escada",
+        "Dormia e roncava"
+      ],
+      "answer": "Dormia e roncava",
+      "why": "Mon père dormait ! Il ronflait !",
+      "lineId": "l13"
+    },
+    {
+      "text": "Que “arma” Camille pegou?",
+      "options": [
+        "Uma lâmpada",
+        "Um guarda-chuva",
+        "Uma vassoura"
+      ],
+      "answer": "Um guarda-chuva",
+      "why": "J'ai pris un parapluie.",
+      "lineId": "l23"
+    }
+  ],
+  "choice": {
+    "prompt": "Dois olhos verdes no escuro. Aposte: quem tocava piano?",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-35-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Il marchait sur le piano, tranquillement.",
+        "pt": "Ele andava em cima do piano, tranquilamente.",
+        "times": [
+          [0.3, 0.46],
+          [0.54, 0.78],
+          [0.86, 0.94],
+          [0.98, 1.02],
+          [1.1, 1.74],
+          [1.86, 2.78]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Une patte, une note. Une autre patte, une autre note.",
+        "pt": "Uma pata, uma nota. Outra pata, outra nota.",
+        "times": [
+          [3.07, 3.22],
+          [3.27, 3.67],
+          [3.91, 4.07],
+          [4.15, 4.87],
+          [4.95, 5.03],
+          [5.11, 5.27],
+          [5.35, 5.99],
+          [6.03, 6.07],
+          [6.15, 6.31],
+          [6.39, 6.89]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Attends, tu voyages toujours avec lui !",
+        "pt": "Espera, você sempre viaja com ele!",
+        "times": [
+          [7.28, 8],
+          [8.08, 8.16],
+          [8.24, 8.56],
+          [8.61, 8.88],
+          [9, 9.12],
+          [9.2, 9.68]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "C'était son père !",
+        "pt": "Era o pai dela!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Mon père ne marche pas sur le piano ! Écoute encore !",
+            "pt": "O meu pai não anda em cima do piano! Ouça de novo!",
+            "say": "[laughs] Mon père ne marche pas sur le piano ! Écoute encore !",
+            "times": [
+              [11.56, 11.72],
+              [11.8, 12.04],
+              [12.12, 12.2],
+              [12.28, 12.6],
+              [12.68, 12.84],
+              [12.92, 13],
+              [13.04, 13.08],
+              [13.16, 13.93],
+              [13.99, 14.2],
+              [14.28, 15]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "C'était Croissant !",
+        "pt": "Era o Croissant!",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Oui ! J'étais soulagée, et mon père s'est réveillé.",
+            "pt": "Sim! Fiquei aliviada, e o meu pai acordou.",
+            "say": "[excited] Oui ! J'étais soulagée, et mon père s'est réveillé.",
+            "times": [
+              [16.14, 16.91],
+              [16.93, 17.36],
+              [17.44, 18.16],
+              [18.2, 18.24],
+              [18.36, 18.48],
+              [18.53, 18.64],
+              [18.72, 18.8],
+              [18.88, 19.46]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Lucas",
+            "text": "Il était content ?",
+            "pt": "Ele ficou contente?",
+            "times": [
+              [19.85, 19.93],
+              [20.01, 20.17],
+              [20.33, 20.79]
+            ]
+          },
+          {
+            "id": "f2-3",
+            "speaker": "Camille",
+            "text": "Il a dit : « Il joue mieux que toi ! ».",
+            "pt": "Ele disse: “Ele toca melhor que você!”.",
+            "times": [
+              [21.06, 21.14],
+              [21.22, 21.3],
+              [21.42, 21.97],
+              [22, 22.1],
+              [22.18, 22.34],
+              [22.39, 22.5],
+              [22.54, 22.58],
+              [22.66, 23.3]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "C'était un fantôme !",
+        "pt": "Era um fantasma!",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Un fantôme avec des pattes ? T'es sûr ? Écoute encore !",
+            "pt": "Um fantasma com patas? Tem certeza? Ouça de novo!",
+            "say": "[laughs] Un fantôme avec des pattes ? T'es sûr ? Écoute encore !",
+            "times": [
+              [25.02, 25.18],
+              [25.26, 25.66],
+              [25.74, 25.9],
+              [25.98, 26.06],
+              [26.22, 26.92],
+              [26.98, 27.1],
+              [27.14, 27.95],
+              [28.01, 28.22],
+              [28.3, 28.86]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

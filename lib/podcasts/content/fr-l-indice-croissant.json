@@ -1,0 +1,997 @@
+{
+  "id": "fr-l-indice-croissant",
+  "language": "fr",
+  "themeLessonId": "fr-c1-v5-385",
+  "title": "L'indice croissant",
+  "titlePt": "O índice croissant",
+  "goal": "Descubra o erro no gráfico que revoltou a padaria.",
+  "image": {
+    "src": "/images/lessons/musica-tema-77.webp",
+    "alt": "Lucas paga a padaria tocando gaita e o padeiro ri"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-77.mp3",
+  "duration": 159.66,
+  "words": [
+    {
+      "word": "le pouvoir d'achat",
+      "pt": "o poder de compra"
+    },
+    {
+      "word": "une courbe",
+      "pt": "uma curva"
+    },
+    {
+      "word": "s'effondrer",
+      "pt": "desabar"
+    },
+    {
+      "word": "la hausse",
+      "pt": "a alta"
+    }
+  ],
+  "question": {
+    "text": "D'où vient la confusion ?",
+    "options": [
+      "Camille ne comprend pas l'économie.",
+      "Lucas tient le graphique à l'envers.",
+      "Les chiffres sont faux."
+    ],
+    "answer": "Lucas tient le graphique à l'envers.",
+    "why": "A curva não desaba: ela sobe. O papel estava de cabeça para baixo."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Bonsoir et bienvenue dans notre chronique économique. Lucas, vous avez une nouvelle alarmante.",
+      "pt": "Boa noite e bem-vindos à nossa crônica econômica. Lucas, você tem uma notícia alarmante.",
+      "say": "[news anchor voice] Bonsoir et bienvenue dans notre chronique économique. Lucas, vous avez une nouvelle alarmante.",
+      "times": [
+        [5.53, 6.09],
+        [6.25, 6.41],
+        [6.45, 6.81],
+        [6.85, 6.97],
+        [7.01, 7.21],
+        [7.29, 7.53],
+        [7.61, 8.57],
+        [8.69, 9.29],
+        [9.37, 9.45],
+        [9.57, 9.69],
+        [9.73, 9.77],
+        [9.85, 10.09],
+        [10.25, 11.09]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "En effet, Camille. J'ai créé un indice inédit : le prix du croissant dans notre rue, depuis janvier.",
+      "pt": "De fato, Camille. Criei um índice inédito: o preço do croissant na nossa rua, desde janeiro.",
+      "say": "[solemn] En effet, Camille. J'ai créé un indice inédit : le prix du croissant dans notre rue, depuis janvier.",
+      "times": [
+        [11.6, 11.62],
+        [11.7, 11.98],
+        [12.02, 12.5],
+        [12.98, 13.06],
+        [13.14, 13.38],
+        [13.46, 13.54],
+        [13.78, 14.02],
+        [14.1, 15.02],
+        [15.06, 15.14],
+        [15.22, 15.46],
+        [15.54, 15.62],
+        [15.7, 16.1],
+        [16.13, 16.18],
+        [16.26, 16.42],
+        [16.5, 16.98],
+        [17.06, 17.3],
+        [17.38, 17.88]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Je regrette que personne n'y ait pensé plus tôt.",
+      "pt": "Lamento que ninguém tenha pensado nisso antes.",
+      "times": [
+        [18.35, 18.51],
+        [18.59, 18.91],
+        [19.03, 19.15],
+        [19.31, 19.55],
+        [19.59, 19.67],
+        [19.71, 19.79],
+        [19.84, 20.11],
+        [20.19, 20.27],
+        [20.31, 20.75]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Or, la courbe est formelle : le prix s'effondre ! Il est passé de quatre dollars à presque rien.",
+      "pt": "Ora, a curva é categórica: o preço está desabando! Passou de quatro dólares a quase nada.",
+      "say": "[dramatic] Or, la courbe est formelle : le prix s'effondre ! Il est passé de quatre dollars à presque rien.",
+      "times": [
+        [21.08, 21.64],
+        [21.72, 21.8],
+        [21.88, 22.12],
+        [22.2, 22.28],
+        [22.4, 23.29],
+        [23.35, 23.4],
+        [23.48, 23.72],
+        [23.76, 24.87],
+        [24.89, 24.92],
+        [25, 25.08],
+        [25.2, 25.4],
+        [25.52, 25.64],
+        [25.68, 25.8],
+        [25.96, 26.44],
+        [26.52, 26.6],
+        [26.72, 27],
+        [27.16, 27.4]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "C'est étonnant. En raison de la hausse du beurre, on s'attendrait plutôt au contraire.",
+      "pt": "É surpreendente. Em razão da alta da manteiga, seria de esperar o contrário.",
+      "say": "[surprised] C'est étonnant. En raison de la hausse du beurre, on s'attendrait plutôt au contraire.",
+      "times": [
+        [27.89, 28.05],
+        [28.13, 28.93],
+        [29.01, 29.09],
+        [29.21, 29.33],
+        [29.37, 29.41],
+        [29.45, 29.49],
+        [29.57, 29.73],
+        [29.81, 29.89],
+        [29.97, 30.37],
+        [30.41, 30.45],
+        [30.49, 30.93],
+        [30.97, 31.17],
+        [31.21, 31.25],
+        [31.33, 32.07]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "C'est précisément ce qui rend ma découverte si précieuse. Les experts n'avaient rien vu venir.",
+      "pt": "É justamente o que torna a minha descoberta tão preciosa. Os especialistas não tinham previsto nada.",
+      "times": [
+        [32.38, 32.62],
+        [32.7, 33.26],
+        [33.3, 33.34],
+        [33.42, 33.5],
+        [33.58, 33.66],
+        [33.74, 33.82],
+        [33.87, 34.38],
+        [34.46, 34.54],
+        [34.58, 35.58],
+        [35.66, 35.74],
+        [35.9, 36.22],
+        [36.26, 36.54],
+        [36.62, 36.86],
+        [36.94, 37.02],
+        [37.26, 37.58]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Et comment expliques-tu que personne d'autre ne l'ait remarqué ?",
+      "pt": "E como você explica que ninguém mais tenha notado?",
+      "times": [
+        [37.91, 38.07],
+        [38.23, 38.47],
+        [38.59, 39.03],
+        [39.15, 39.27],
+        [39.43, 39.67],
+        [39.75, 39.99],
+        [40.03, 40.07],
+        [40.15, 40.23],
+        [40.31, 40.99]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Faute de courage, Camille. Dire la vérité a un coût. Le mien s'élève à deux croissants par jour.",
+      "pt": "Por falta de coragem, Camille. Dizer a verdade tem um custo. O meu chega a dois croissants por dia.",
+      "times": [
+        [41.36, 41.52],
+        [41.6, 41.64],
+        [41.68, 42.13],
+        [42.19, 42.56],
+        [42.96, 43.12],
+        [43.16, 43.2],
+        [43.28, 43.68],
+        [43.76, 43.84],
+        [43.92, 44.08],
+        [44.12, 44.8],
+        [44.88, 44.96],
+        [45, 45.2],
+        [45.24, 45.6],
+        [45.72, 45.84],
+        [45.88, 45.96],
+        [46, 46.4],
+        [46.48, 46.56],
+        [46.64, 47.1]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Tu as donc financé l'étude avec ton petit déjeuner.",
+      "pt": "Então você financiou o estudo com o seu café da manhã.",
+      "say": "[laughs] Tu as donc financé l'étude avec ton petit déjeuner.",
+      "times": [
+        [47.81, 47.85],
+        [47.93, 48.01],
+        [48.09, 48.25],
+        [48.33, 48.65],
+        [48.69, 49.05],
+        [49.13, 49.21],
+        [49.29, 49.37],
+        [49.45, 49.57],
+        [49.61, 50.27]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Les faits sont têtus. J'ai donc conseillé à la boulangère d'augmenter ses prix.",
+      "pt": "Os fatos são teimosos. Por isso aconselhei a padeira a aumentar os preços.",
+      "times": [
+        [50.58, 50.74],
+        [50.78, 50.98],
+        [51.02, 51.22],
+        [51.26, 52.1],
+        [52.14, 52.26],
+        [52.3, 52.5],
+        [52.58, 52.9],
+        [52.94, 52.98],
+        [53.02, 53.06],
+        [53.09, 53.62],
+        [53.7, 54.1],
+        [54.18, 54.34],
+        [54.42, 54.62]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Tu as fait quoi ?",
+      "pt": "Você fez o quê?",
+      "say": "[shocked] Tu as fait quoi ?",
+      "times": [
+        [55.07, 55.15],
+        [55.23, 55.31],
+        [55.43, 55.55],
+        [55.71, 56.17]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Faute de clients, elle risquait la faillite ! Elle m'a écouté, si bien que le croissant coûte désormais cinq dollars.",
+      "pt": "Por falta de clientes, ela corria o risco de falir! Ela me ouviu, de modo que o croissant agora custa cinco dólares.",
+      "times": [
+        [56.56, 56.76],
+        [56.8, 56.84],
+        [56.92, 57.4],
+        [57.48, 57.56],
+        [57.64, 57.88],
+        [57.92, 57.96],
+        [58.12, 59.03],
+        [59.05, 59.16],
+        [59.19, 59.24],
+        [59.32, 59.96],
+        [60.04, 60.12],
+        [60.2, 60.36],
+        [60.4, 60.44],
+        [60.48, 60.52],
+        [60.6, 61],
+        [61.04, 61.16],
+        [61.24, 61.8],
+        [61.88, 62.04],
+        [62.12, 62.62]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Cinq dollars ! D'où la manifestation devant la boulangerie ce matin ?",
+      "pt": "Cinco dólares! Daí a manifestação na frente da padaria hoje de manhã?",
+      "say": "[gasps] Cinq dollars ! D'où la manifestation devant la boulangerie ce matin ?",
+      "times": [
+        [63.69, 63.89],
+        [63.97, 65.04],
+        [65.06, 65.21],
+        [65.25, 65.33],
+        [65.57, 66.05],
+        [66.13, 66.29],
+        [66.33, 66.37],
+        [66.45, 66.85],
+        [66.89, 66.93],
+        [67.01, 67.51]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Une manifestation, c'est vite dit. Douze personnes et un chien.",
+      "pt": "Manifestação é modo de dizer. Doze pessoas e um cachorro.",
+      "times": [
+        [67.9, 67.98],
+        [68.22, 68.94],
+        [68.99, 69.1],
+        [69.15, 69.26],
+        [69.34, 69.98],
+        [70.06, 70.22],
+        [70.3, 70.86],
+        [70.94, 71.02],
+        [71.06, 71.1],
+        [71.26, 71.52]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Le chien portait une pancarte, Lucas.",
+      "pt": "O cachorro carregava um cartaz, Lucas.",
+      "times": [
+        [71.99, 72.07],
+        [72.23, 72.47],
+        [72.55, 72.71],
+        [72.79, 72.87],
+        [72.95, 73.47],
+        [73.51, 74.01]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Je n'ai pas eu le temps de la lire. On me lançait du pain.",
+      "pt": "Não tive tempo de ler. Estavam jogando pão em mim.",
+      "times": [
+        [74.32, 74.4],
+        [74.45, 74.56],
+        [74.6, 74.64],
+        [74.67, 74.69],
+        [74.72, 74.76],
+        [74.8, 74.88],
+        [74.92, 74.96],
+        [75, 75.04],
+        [75.12, 75.6],
+        [75.64, 75.68],
+        [75.72, 75.76],
+        [75.84, 76.08],
+        [76.16, 76.24],
+        [76.32, 76.66]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Au prix où il est, c'est le signe d'une colère profonde !",
+      "pt": "Pelo preço que está, é sinal de uma raiva profunda!",
+      "times": [
+        [76.97, 77.05],
+        [77.13, 77.29],
+        [77.33, 77.42],
+        [77.48, 77.53],
+        [77.61, 77.93],
+        [77.96, 78.01],
+        [78.09, 78.17],
+        [78.25, 78.41],
+        [78.46, 78.57],
+        [78.65, 78.97],
+        [79.13, 79.87]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Je déplore que certains n'aient pas compris mon analyse.",
+      "pt": "Lamento que alguns não tenham compreendido a minha análise.",
+      "say": "[dignified] Je déplore que certains n'aient pas compris mon analyse.",
+      "times": [
+        [80.31, 80.34],
+        [80.42, 80.9],
+        [80.98, 81.06],
+        [81.14, 81.46],
+        [81.49, 81.7],
+        [81.78, 81.86],
+        [81.94, 82.18],
+        [82.22, 82.26],
+        [82.34, 82.98]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Qu'est-ce qu'ils n'ont pas compris, au juste ?",
+      "pt": "O que eles não entenderam, exatamente?",
+      "times": [
+        [83.39, 83.55],
+        [83.59, 83.71],
+        [83.75, 83.87],
+        [83.95, 84.03],
+        [84.11, 84.43],
+        [84.47, 84.51],
+        [84.59, 84.83]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Qu'une hausse des prix profite à tous, à commencer par ceux qui n'achètent rien.",
+      "pt": "Que um aumento de preços beneficia todo mundo, a começar por quem não compra nada.",
+      "times": [
+        [85.36, 85.64],
+        [85.72, 85.88],
+        [85.96, 86.12],
+        [86.24, 86.36],
+        [86.48, 86.68],
+        [86.84, 86.87],
+        [86.89, 87.48],
+        [87.56, 87.64],
+        [87.72, 88.12],
+        [88.2, 88.28],
+        [88.36, 88.52],
+        [88.56, 88.6],
+        [88.64, 89],
+        [89.12, 89.34]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Et monsieur Martin, qui en achète un chaque matin depuis quarante ans ?",
+      "pt": "E o senhor Martin, que compra um toda manhã há quarenta anos?",
+      "times": [
+        [89.73, 89.97],
+        [90.09, 90.29],
+        [90.49, 90.85],
+        [90.89, 90.93],
+        [91.01, 91.09],
+        [91.17, 91.49],
+        [91.61, 91.73],
+        [91.77, 91.97],
+        [92.05, 92.29],
+        [92.37, 92.61],
+        [92.65, 92.93],
+        [93.01, 93.31]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Il est passé à la demi-baguette. C'est ce qu'on appelle un ajustement structurel.",
+      "pt": "Passou para a meia baguete. É o que se chama de ajuste estrutural.",
+      "times": [
+        [93.62, 93.66],
+        [93.74, 93.82],
+        [93.94, 94.14],
+        [94.17, 94.19],
+        [94.22, 94.3],
+        [94.38, 95.42],
+        [95.45, 95.5],
+        [95.58, 95.62],
+        [95.66, 95.74],
+        [95.82, 96.14],
+        [96.22, 96.38],
+        [96.46, 96.94],
+        [97.02, 97.8]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Moi, je m'étonne surtout que la boulangère t'ait cru. Montre-moi ce graphique.",
+      "pt": "O que me espanta é que a padeira tenha acreditado em você. Mostre esse gráfico.",
+      "times": [
+        [98.23, 98.71],
+        [98.75, 98.79],
+        [98.83, 99.19],
+        [99.27, 99.51],
+        [99.55, 99.59],
+        [99.63, 99.67],
+        [99.75, 100.15],
+        [100.19, 100.31],
+        [100.35, 101.11],
+        [101.19, 101.51],
+        [101.55, 101.59],
+        [101.71, 102.29]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Le voici. Le pouvoir d'achat est représenté en rouge.",
+      "pt": "Aqui está. O poder de compra está representado em vermelho.",
+      "times": [
+        [102.56, 102.64],
+        [102.72, 103.52],
+        [103.6, 103.68],
+        [103.76, 104],
+        [104.03, 104.4],
+        [104.48, 104.56],
+        [104.68, 105.12],
+        [105.2, 105.28],
+        [105.4, 105.76]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "C'est curieux. Pourquoi le titre est-il écrit en bas ? Et à l'envers ?",
+      "pt": "Curioso. Por que o título está escrito embaixo? E de cabeça para baixo?",
+      "say": "[suspicious] C'est curieux. Pourquoi le titre est-il écrit en bas ? Et à l'envers ?",
+      "times": [
+        [106.29, 106.49],
+        [106.57, 107.61],
+        [107.73, 107.93],
+        [108.01, 108.09],
+        [108.17, 108.33],
+        [108.41, 108.65],
+        [108.73, 108.97],
+        [109.05, 109.13],
+        [109.21, 109.8],
+        [109.82, 109.85],
+        [109.89, 109.93],
+        [109.97, 110.74]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Un choix esthétique, je suppose.",
+      "pt": "Uma escolha estética, suponho.",
+      "say": "[dignified] Un choix esthétique, je suppose.",
+      "times": [
+        [111.06, 111.14],
+        [111.22, 111.54],
+        [111.62, 112.26],
+        [112.34, 112.42],
+        [112.5, 112.96]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Et cette tache, tout en haut ?",
+      "pt": "E essa mancha, lá em cima?",
+      "times": [
+        [113.47, 113.71],
+        [113.79, 114.11],
+        [114.15, 114.51],
+        [114.59, 114.67],
+        [114.75, 114.83],
+        [114.88, 115.21]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Un pic de confiture. Il date du mois de mars.",
+      "pt": "Um pico de geleia. É do mês de março.",
+      "times": [
+        [115.56, 115.64],
+        [115.72, 115.88],
+        [115.92, 115.96],
+        [116.04, 116.84],
+        [117, 117.08],
+        [117.2, 117.32],
+        [117.36, 117.4],
+        [117.44, 117.56],
+        [117.59, 117.61],
+        [117.64, 118.06]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Même les chiffres sont curieux. Ce six ressemble étrangement à un neuf.",
+      "pt": "Até os números são curiosos. Esse seis se parece estranhamente com um nove.",
+      "times": [
+        [118.53, 118.69],
+        [118.77, 118.93],
+        [119.01, 119.33],
+        [119.37, 119.49],
+        [119.57, 120.45],
+        [120.53, 120.61],
+        [120.77, 121.09],
+        [121.17, 121.57],
+        [121.65, 122.29],
+        [122.33, 122.37],
+        [122.45, 122.53],
+        [122.69, 123.31]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Un chiffre a toujours plusieurs lectures. C'est toute la beauté de l'économie.",
+      "pt": "Um número sempre tem várias leituras. É essa a beleza da economia.",
+      "times": [
+        [123.58, 123.74],
+        [123.82, 124.06],
+        [124.14, 124.22],
+        [124.27, 124.62],
+        [124.7, 124.94],
+        [125.06, 125.82],
+        [125.86, 126.06],
+        [126.14, 126.3],
+        [126.38, 126.46],
+        [126.5, 126.78],
+        [126.81, 126.83],
+        [126.86, 127.44]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Lucas, que s'était-il passé avec la clé de ton hôtel ?",
+      "pt": "Lucas, o que tinha acontecido com a chave do seu hotel?",
+      "say": "[slowly] Lucas, que s'était-il passé avec la clé de ton hôtel ?",
+      "times": [
+        [128.07, 129.19],
+        [129.27, 129.35],
+        [129.43, 130.07],
+        [130.23, 130.55],
+        [130.71, 130.87],
+        [130.95, 131.03],
+        [131.11, 131.27],
+        [131.35, 131.43],
+        [131.51, 131.59],
+        [131.87, 132.54]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "Quel rapport avec… oh.",
+      "pt": "O que isso tem a ver com... ah.",
+      "say": "[hesitates] Quel rapport avec… oh.",
+      "times": [
+        [133.12, 133.28],
+        [133.36, 133.68],
+        [133.76, 134.56],
+        [134.64, 135.32]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Camille",
+      "text": "Tourne la feuille.",
+      "pt": "Vire a folha.",
+      "say": "[firmly] Tourne la feuille.",
+      "times": [
+        [135.74, 135.85],
+        [135.93, 136.01],
+        [136.05, 136.57]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Lucas",
+      "text": "Le prix montait. Il montait depuis janvier, et moi, je l'ai fait monter encore !",
+      "pt": "O preço estava subindo. Subia desde janeiro, e eu o fiz subir ainda mais!",
+      "say": "[groans] Le prix montait. Il montait depuis janvier, et moi, je l'ai fait monter encore !",
+      "times": [
+        [137.9, 137.94],
+        [138.1, 138.26],
+        [138.34, 139.3],
+        [139.34, 139.38],
+        [139.46, 139.78],
+        [139.86, 140.02],
+        [140.1, 140.9],
+        [140.98, 141.06],
+        [141.1, 141.46],
+        [141.54, 141.62],
+        [141.66, 141.78],
+        [141.86, 141.94],
+        [142.02, 142.34],
+        [142.46, 142.94]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Camille",
+      "text": "Il ne nous reste plus qu'à présenter nos excuses à tout le quartier.",
+      "pt": "Só nos resta pedir desculpas ao bairro inteiro.",
+      "say": "[sighs] Il ne nous reste plus qu'à présenter nos excuses à tout le quartier.",
+      "times": [
+        [144.23, 144.27],
+        [144.35, 144.39],
+        [144.43, 144.51],
+        [144.67, 144.83],
+        [144.91, 144.99],
+        [145.07, 145.23],
+        [145.31, 145.63],
+        [145.71, 145.87],
+        [146.03, 146.35],
+        [146.43, 146.59],
+        [146.67, 146.75],
+        [146.79, 146.83],
+        [146.91, 147.47]
+      ]
+    },
+    {
+      "id": "l38",
+      "speaker": "Lucas",
+      "text": "J'avais préparé un communiqué. La boulangère l'a lu devant tout le monde.",
+      "pt": "Eu tinha preparado um comunicado. A padeira leu na frente de todos.",
+      "times": [
+        [147.88, 148.12],
+        [148.2, 148.52],
+        [148.56, 148.6],
+        [148.68, 149.64],
+        [149.68, 149.72],
+        [149.8, 150.28],
+        [150.31, 150.36],
+        [150.44, 150.6],
+        [150.68, 151],
+        [151.04, 151.08],
+        [151.16, 151.2],
+        [151.24, 151.86]
+      ]
+    },
+    {
+      "id": "l39",
+      "speaker": "Camille",
+      "text": "Et qu'en a-t-elle pensé ?",
+      "pt": "E o que ela achou?",
+      "times": [
+        [152.13, 152.29],
+        [152.33, 152.45],
+        [152.53, 152.77],
+        [152.81, 153.45]
+      ]
+    },
+    {
+      "id": "l40",
+      "speaker": "Lucas",
+      "text": "Que je ne remettrais plus jamais les pieds chez elle. Ni à l'endroit, ni à l'envers.",
+      "pt": "Que eu nunca mais poria os pés na padaria dela. Nem do lado certo, nem de cabeça para baixo.",
+      "times": [
+        [153.82, 153.9],
+        [153.98, 154.06],
+        [154.1, 154.14],
+        [154.22, 154.62],
+        [154.74, 154.86],
+        [154.94, 155.26],
+        [155.34, 155.42],
+        [155.46, 155.62],
+        [155.66, 155.82],
+        [155.9, 156.54],
+        [156.62, 156.7],
+        [156.74, 156.78],
+        [156.81, 157.58],
+        [157.66, 157.74],
+        [157.78, 157.82],
+        [157.86, 158.46]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quelle a été la conséquence du conseil de Lucas ?",
+      "options": [
+        "Une hausse de prix et une manifestation",
+        "La faillite de la boulangerie",
+        "Une baisse des ventes de beurre"
+      ],
+      "answer": "Une hausse de prix et une manifestation",
+      "why": "Si bien que le croissant coûte désormais cinq dollars, d'où la manifestation.",
+      "lineId": "l14"
+    },
+    {
+      "text": "Pourquoi Camille était-elle étonnée dès le début ?",
+      "options": [
+        "La boulangerie était fermée.",
+        "Le beurre avait augmenté.",
+        "Lucas n'aime pas les croissants."
+      ],
+      "answer": "Le beurre avait augmenté.",
+      "why": "Com a manteiga mais cara, o normal seria o preço subir.",
+      "lineId": "l7"
+    },
+    {
+      "text": "Que rappelle la clé de l'hôtel ?",
+      "options": [
+        "Un prix trop élevé",
+        "Une autre lecture à l'envers",
+        "Un vol"
+      ],
+      "answer": "Une autre lecture à l'envers",
+      "why": "No tema 4, ele leu a chave 61 como 19.",
+      "lineId": "l33"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas precisa publicar uma correção. Ouça os números e escolha a manchete correta.",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-77-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Reprenons. En janvier, un croissant coûtait trois dollars. En juin, avant mon intervention, quatre.",
+        "pt": "Recapitulando. Em janeiro, um croissant custava três dólares. Em junho, antes da minha intervenção, quatro.",
+        "times": [
+          [0.3, 0.86],
+          [1.26, 1.34],
+          [1.42, 2.14],
+          [2.18, 2.22],
+          [2.3, 2.7],
+          [2.74, 3.1],
+          [3.18, 3.3],
+          [3.34, 4.02],
+          [4.22, 4.3],
+          [4.46, 4.94],
+          [5.02, 5.18],
+          [5.26, 5.34],
+          [5.42, 6.38],
+          [6.42, 6.86]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Et depuis que tu t'en es mêlé, cinq.",
+        "pt": "E, desde que você se meteu, cinco.",
+        "times": [
+          [7.27, 7.43],
+          [7.51, 7.67],
+          [7.71, 7.75],
+          [7.83, 7.87],
+          [7.91, 8.07],
+          [8.11, 8.15],
+          [8.19, 8.95],
+          [9.03, 9.73]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Quant aux salaires, ils n'ont pas bougé.",
+        "pt": "Quanto aos salários, não se mexeram.",
+        "times": [
+          [10, 10.24],
+          [10.28, 10.32],
+          [10.4, 11.12],
+          [11.2, 11.28],
+          [11.31, 11.44],
+          [11.48, 11.52],
+          [11.6, 12.08]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Le croissant s'effondre : bonne nouvelle pour les ménages.",
+        "pt": "O croissant desaba: boa notícia para as famílias.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "La feuille, Lucas ! La feuille !",
+            "pt": "A folha, Lucas! A folha!",
+            "say": "[laughs] La feuille, Lucas ! La feuille !",
+            "times": [
+              [13.96, 14.04],
+              [14.28, 14.64],
+              [14.68, 15.35],
+              [15.37, 15.4],
+              [15.64, 16.36]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Les salaires augmentent plus vite que le croissant.",
+        "pt": "Os salários sobem mais rápido que o croissant.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "J'ai demandé à monsieur Dubois. Il a ri pendant vingt minutes.",
+            "pt": "Perguntei ao senhor Dubois. Ele riu por vinte minutos.",
+            "say": "[sighs] J'ai demandé à monsieur Dubois. Il a ri pendant vingt minutes.",
+            "times": [
+              [18.28, 18.4],
+              [18.48, 18.8],
+              [18.84, 18.88],
+              [18.96, 19.12],
+              [19.2, 19.68],
+              [20.08, 20.16],
+              [20.24, 20.32],
+              [20.4, 20.64],
+              [20.76, 21.12],
+              [21.2, 21.4],
+              [21.44, 22.16]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le croissant augmente, les salaires stagnent : le pouvoir d'achat recule.",
+        "pt": "O croissant sobe, os salários estagnam: o poder de compra recua.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Une analyse rigoureuse ! Je suis ravie que tu aies retourné la feuille.",
+            "pt": "Uma análise rigorosa! Fico encantada que você tenha virado a folha.",
+            "say": "[warmly] Une analyse rigoureuse ! Je suis ravie que tu aies retourné la feuille.",
+            "times": [
+              [23.37, 23.4],
+              [23.56, 23.96],
+              [24.04, 25.21],
+              [25.27, 25.32],
+              [25.4, 25.64],
+              [25.72, 25.96],
+              [26.04, 26.12],
+              [26.2, 26.28],
+              [26.31, 26.36],
+              [26.44, 26.76],
+              [26.84, 26.92],
+              [27, 27.58]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Lucas",
+            "text": "La boulangère aussi. Elle m'a pardonné, faute de preuves.",
+            "pt": "A padeira também. Ela me perdoou, por falta de provas.",
+            "times": [
+              [27.89, 27.97],
+              [28.05, 28.45],
+              [28.57, 29.25],
+              [29.29, 29.37],
+              [29.41, 29.49],
+              [29.57, 30.21],
+              [30.25, 30.37],
+              [30.45, 30.53],
+              [30.61, 31.09]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

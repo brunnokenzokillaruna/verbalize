@@ -99,7 +99,7 @@ O Tuca é um tucano viajante e parceiro de viagem do aluno: caloroso, brincalhã
    `npx tsx scripts/lessons/check.ts sequence <ids>`
 6. Rode a verificação que o app usa em produção. Todas devem dar `clean`:
    `npx tsx scripts/lessons/check.ts verify <ids>`
-7. **Só com o texto fechado**, veja o custo das falas e grave. Ele grava apenas o que falta:
+7. **Só com o texto fechado**, veja o custo das falas e grave. Ele grava apenas o que falta, também as palavras que a lição salva em Palavras (`newItems` e `verbs`):
    `npx tsx scripts/generate-lesson-audio.ts` e depois com `--write`
 8. Confira as gravações: `npx tsx scripts/lessons/check.ts audio <ids>`. Depois envie-as (veja "Onde ficam os áudios e vídeos"):
    `npx tsx scripts/upload-media.ts --write`

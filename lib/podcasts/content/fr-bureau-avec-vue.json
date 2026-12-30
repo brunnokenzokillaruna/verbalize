@@ -1,0 +1,785 @@
+{
+  "id": "fr-bureau-avec-vue",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-331",
+  "title": "Bureau avec vue",
+  "titlePt": "Escritório com vista",
+  "goal": "Descubra de onde o Lucas está trabalhando de verdade.",
+  "image": {
+    "src": "/images/lessons/musica-tema-68.webp",
+    "alt": "Lucas fecha o computador e dança sob um globo de espelhos"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-68.mp3",
+  "duration": 99.11,
+  "words": [
+    {
+      "word": "le télétravail",
+      "pt": "o trabalho remoto"
+    },
+    {
+      "word": "une mouette",
+      "pt": "uma gaivota"
+    },
+    {
+      "word": "l'embauche",
+      "pt": "a contratação"
+    },
+    {
+      "word": "un fond d'écran",
+      "pt": "um fundo de tela"
+    }
+  ],
+  "question": {
+    "text": "Qu'est-ce qui rend Camille méfiante ?",
+    "options": [
+      "La voix de Julien",
+      "L'heure de l'appel",
+      "Des bruits qui ne vont pas avec un bureau"
+    ],
+    "answer": "Des bruits qui ne vont pas avec un bureau",
+    "why": "Gaivotas, ondas e uma sandália não combinam com um escritório."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Tu travailles encore ? Il est dix-huit heures.",
+      "pt": "Ainda está trabalhando? São seis da tarde.",
+      "say": "[surprised] Tu travailles encore ? Il est dix-huit heures.",
+      "times": [
+        [5.53, 5.61],
+        [5.69, 6.01],
+        [6.09, 6.92],
+        [6.94, 6.97],
+        [7.05, 7.13],
+        [7.17, 7.45],
+        [7.53, 8.09]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Oui. Quand j'aurai fini ce rapport sur l'embauche, je me reposerai.",
+      "pt": "Sim. Quando tiver terminado este relatório sobre contratações, vou descansar.",
+      "times": [
+        [8.42, 8.66],
+        [9.06, 9.14],
+        [9.18, 9.38],
+        [9.46, 9.62],
+        [9.66, 9.7],
+        [9.78, 10.02],
+        [10.1, 10.18],
+        [10.23, 10.82],
+        [10.86, 10.9],
+        [10.94, 10.98],
+        [11.06, 11.7]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Tu es au bureau ?",
+      "pt": "Você está no escritório?",
+      "times": [
+        [12.03, 12.19],
+        [12.23, 12.27],
+        [12.31, 12.35],
+        [12.43, 12.95]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Évidemment ! Tu vois bien les étagères derrière moi.",
+      "pt": "Evidentemente! Dá para ver as estantes atrás de mim.",
+      "say": "[nervous] Évidemment ! Tu vois bien les étagères derrière moi.",
+      "times": [
+        [13.4, 14.41],
+        [14.47, 14.52],
+        [14.56, 14.68],
+        [14.73, 14.84],
+        [14.92, 15],
+        [15.04, 15.4],
+        [15.48, 15.72],
+        [15.76, 16.2]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Ta tête disparaît quand tu bouges.",
+      "pt": "A sua cabeça desaparece quando você se mexe.",
+      "say": "[suspicious] Ta tête disparaît quand tu bouges.",
+      "times": [
+        [16.59, 16.61],
+        [16.77, 17.01],
+        [17.09, 17.65],
+        [17.69, 17.81],
+        [17.89, 17.97],
+        [18.05, 18.63]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "C'est la connexion. Dès que le technicien l'aura réparée, tout ira mieux.",
+      "pt": "É a conexão. Assim que o técnico a tiver consertado, tudo vai melhorar.",
+      "times": [
+        [18.94, 19.1],
+        [19.14, 19.18],
+        [19.26, 20.14],
+        [20.18, 20.3],
+        [20.34, 20.38],
+        [20.42, 20.46],
+        [20.58, 20.94],
+        [20.98, 21.18],
+        [21.26, 21.9],
+        [21.98, 22.06],
+        [22.14, 22.3],
+        [22.34, 22.68]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Et il l'aura réparée quand ?",
+      "pt": "E quando ele vai ter consertado?",
+      "times": [
+        [23.03, 23.11],
+        [23.19, 23.27],
+        [23.31, 23.59],
+        [23.67, 24.07],
+        [24.11, 24.47]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Dès qu'il aura mangé sa glace. Enfin… son sandwich.",
+      "pt": "Assim que ele tiver comido o sorvete. Quer dizer... o sanduíche.",
+      "times": [
+        [24.88, 24.96],
+        [25.04, 25.12],
+        [25.2, 25.28],
+        [25.32, 25.6],
+        [25.64, 25.68],
+        [25.76, 26.4],
+        [26.48, 27.2],
+        [27.28, 27.36],
+        [27.44, 27.96]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Et pourquoi portes-tu des lunettes de soleil ?",
+      "pt": "E por que você está de óculos escuros?",
+      "times": [
+        [28.41, 28.65],
+        [28.73, 28.97],
+        [29.05, 29.45],
+        [29.53, 29.61],
+        [29.65, 29.93],
+        [29.97, 30.01],
+        [30.09, 30.73]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Les néons, Camille. Ils sont terribles.",
+      "pt": "As luzes do escritório, Camille. São terríveis.",
+      "times": [
+        [31.06, 31.22],
+        [31.3, 31.7],
+        [31.82, 32.42],
+        [32.47, 32.58],
+        [32.66, 32.82],
+        [32.94, 33.6]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Et ce petit parapluie, dans ton verre ?",
+      "pt": "E essa sombrinha no seu copo?",
+      "times": [
+        [33.95, 34.11],
+        [34.27, 34.35],
+        [34.43, 34.67],
+        [34.75, 35.23],
+        [35.27, 35.39],
+        [35.47, 35.55],
+        [35.67, 36.13]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Il pleut dans le bureau. C'est un vieux bâtiment.",
+      "pt": "Está chovendo no escritório. O prédio é velho.",
+      "say": "[nervous] Il pleut dans le bureau. C'est un vieux bâtiment.",
+      "times": [
+        [36.84, 37],
+        [37.08, 37.32],
+        [37.35, 37.4],
+        [37.44, 37.48],
+        [37.56, 38.28],
+        [38.33, 38.44],
+        [38.48, 38.52],
+        [38.6, 38.76],
+        [38.81, 39.46]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Et ce cri ? On dirait une mouette.",
+      "pt": "E esse grito? Parece uma gaivota.",
+      "say": "[confused] Et ce cri ? On dirait une mouette.",
+      "times": [
+        [39.94, 39.97],
+        [40.05, 40.13],
+        [40.21, 40.9],
+        [40.96, 41.01],
+        [41.09, 41.25],
+        [41.33, 41.41],
+        [41.44, 41.99]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "C'est Julien. Il est enrhumé.",
+      "pt": "É o Julien. Ele está resfriado.",
+      "say": "[nervous] C'est Julien. Il est enrhumé.",
+      "times": [
+        [42.62, 42.7],
+        [42.78, 43.5],
+        [43.54, 43.58],
+        [43.66, 43.74],
+        [43.82, 44.34]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Et il vole au-dessus du bureau ?",
+      "pt": "E ele voa por cima do escritório?",
+      "times": [
+        [44.79, 44.87],
+        [44.95, 45.11],
+        [45.19, 45.35],
+        [45.39, 45.75],
+        [45.79, 45.83],
+        [45.91, 46.45]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "C'est une façon de parler.",
+      "pt": "É um modo de dizer.",
+      "times": [
+        [46.88, 47.12],
+        [47.2, 47.28],
+        [47.36, 47.6],
+        [47.64, 47.68],
+        [47.76, 48.18]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Et il mange du poisson ?",
+      "pt": "E ele está comendo peixe?",
+      "say": "[laughs] Et il mange du poisson ?",
+      "times": [
+        [49.33, 49.37],
+        [49.45, 49.53],
+        [49.61, 49.77],
+        [49.85, 49.93],
+        [50.01, 50.58]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Quand il aura fini, il ira mieux.",
+      "pt": "Quando ele terminar, vai melhorar.",
+      "times": [
+        [50.95, 51.06],
+        [51.1, 51.14],
+        [51.22, 51.38],
+        [51.46, 52.02],
+        [52.1, 52.18],
+        [52.3, 52.42],
+        [52.5, 52.84]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Je vois. Et que dira ton patron après avoir lu ce rapport ?",
+      "pt": "Entendi. E o que o seu chefe vai dizer depois de ler esse relatório?",
+      "times": [
+        [53.23, 53.31],
+        [53.39, 54.19],
+        [54.31, 54.43],
+        [54.51, 54.59],
+        [54.67, 54.91],
+        [54.99, 55.07],
+        [55.15, 55.47],
+        [55.59, 55.71],
+        [55.79, 55.95],
+        [56.03, 56.11],
+        [56.15, 56.19],
+        [56.27, 56.9]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Que le télétravail augmente la productivité. J'en suis la preuve !",
+      "pt": "Que o trabalho remoto aumenta a produtividade. Eu sou a prova!",
+      "say": "[proud] Que le télétravail augmente la productivité. J'en suis la preuve !",
+      "times": [
+        [57.23, 57.25],
+        [57.32, 57.4],
+        [57.48, 58.2],
+        [58.32, 58.68],
+        [58.76, 58.84],
+        [59.04, 59.96],
+        [60, 60.2],
+        [60.23, 60.28],
+        [60.36, 60.44],
+        [60.52, 60.98]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Tu n'es donc pas au bureau ?",
+      "pt": "Então você não está no escritório?",
+      "times": [
+        [61.45, 61.49],
+        [61.57, 61.65],
+        [61.73, 61.97],
+        [62.05, 62.13],
+        [62.17, 62.21],
+        [62.29, 62.73]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Si ! Enfin… après être arrivé, j'ai travaillé, et après avoir travaillé, je me suis installé ailleurs.",
+      "pt": "Estou! Bom... depois de chegar, trabalhei e, depois de trabalhar, me instalei em outro lugar.",
+      "say": "[hesitates] Si ! Enfin… après être arrivé, j'ai travaillé, et après avoir travaillé, je me suis installé ailleurs.",
+      "times": [
+        [63.42, 64.11],
+        [64.17, 64.86],
+        [65.02, 65.18],
+        [65.26, 65.34],
+        [65.5, 65.9],
+        [65.94, 66.06],
+        [66.14, 67.02],
+        [67.1, 67.18],
+        [67.3, 67.42],
+        [67.46, 67.66],
+        [67.7, 68.38],
+        [68.42, 68.46],
+        [68.54, 68.58],
+        [68.62, 68.78],
+        [68.94, 69.18],
+        [69.3, 69.76]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Ailleurs ? Il y a du sable sur ton clavier !",
+      "pt": "Em outro lugar? Tem areia no seu teclado!",
+      "say": "[suspicious] Ailleurs ? Il y a du sable sur ton clavier !",
+      "times": [
+        [70.14, 71.14],
+        [71.16, 71.19],
+        [71.27, 71.3],
+        [71.32, 71.35],
+        [71.43, 71.59],
+        [71.63, 71.91],
+        [71.99, 72.07],
+        [72.15, 72.23],
+        [72.27, 72.85]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "C'est du sucre.",
+      "pt": "É açúcar.",
+      "say": "[nervous] C'est du sucre.",
+      "times": [
+        [73.39, 73.44],
+        [73.52, 73.6],
+        [73.68, 74.38]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Et ce monsieur qui vient de passer en maillot de bain ?",
+      "pt": "E esse senhor que acabou de passar de roupa de banho?",
+      "times": [
+        [74.73, 74.89],
+        [74.97, 75.05],
+        [75.13, 75.45],
+        [75.53, 75.61],
+        [75.65, 75.77],
+        [75.81, 75.85],
+        [75.97, 76.17],
+        [76.21, 76.25],
+        [76.29, 76.49],
+        [76.52, 76.54],
+        [76.57, 76.91]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "C'est le directeur financier. Après avoir fini le budget, il se détend toujours.",
+      "pt": "É o diretor financeiro. Depois de terminar o orçamento, ele sempre relaxa.",
+      "times": [
+        [77.3, 77.38],
+        [77.42, 77.46],
+        [77.54, 77.86],
+        [77.94, 78.82],
+        [78.94, 79.11],
+        [79.17, 79.38],
+        [79.42, 79.54],
+        [79.58, 79.62],
+        [79.7, 80.26],
+        [80.34, 80.42],
+        [80.5, 80.58],
+        [80.62, 80.9],
+        [80.95, 81.52]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Lucas, quand j'aurai compté jusqu'à trois, tu enlèveras ce fond d'écran.",
+      "pt": "Lucas, quando eu tiver contado até três, você vai tirar esse fundo de tela.",
+      "say": "[firmly] Lucas, quand j'aurai compté jusqu'à trois, tu enlèveras ce fond d'écran.",
+      "times": [
+        [82.07, 82.51],
+        [82.55, 82.63],
+        [82.67, 82.91],
+        [82.95, 83.23],
+        [83.27, 83.55],
+        [83.63, 84.03],
+        [84.11, 84.19],
+        [84.27, 84.67],
+        [84.75, 84.83],
+        [84.91, 84.99],
+        [85.07, 85.57]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Dans dix ans, tout le monde aura oublié ce que « bureau » veut dire !",
+      "pt": "Daqui a dez anos, todo mundo terá esquecido o que “escritório” quer dizer!",
+      "times": [
+        [85.96, 86.2],
+        [86.24, 86.44],
+        [86.52, 86.84],
+        [86.92, 87],
+        [87.04, 87.08],
+        [87.16, 87.32],
+        [87.4, 87.48],
+        [87.56, 87.88],
+        [87.96, 88.04],
+        [88.12, 88.2],
+        [88.36, 88.81],
+        [88.84, 89],
+        [89.2, 89.58]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Toi, tu l'as déjà oublié !",
+      "pt": "Você já esqueceu!",
+      "say": "[sighs] Toi, tu l'as déjà oublié !",
+      "times": [
+        [90.57, 91.01],
+        [91.05, 91.09],
+        [91.17, 91.41],
+        [91.53, 91.73],
+        [91.81, 92.35]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Après avoir lu mon rapport, tu me comprendras.",
+      "pt": "Depois de ler o meu relatório, você vai me entender.",
+      "times": [
+        [92.82, 92.98],
+        [93.02, 93.26],
+        [93.3, 93.34],
+        [93.42, 93.5],
+        [93.58, 94.22],
+        [94.26, 94.3],
+        [94.38, 94.42],
+        [94.46, 95.24]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Un… deux…",
+      "pt": "Um... dois...",
+      "say": "[slowly] Un… deux…",
+      "times": [
+        [95.67, 97.03],
+        [97.11, 97.91]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Sur quoi porte le rapport de Lucas ?",
+      "options": [
+        "Les vacances",
+        "L'embauche",
+        "Le chômage"
+      ],
+      "answer": "L'embauche",
+      "why": "Ce rapport sur l'embauche.",
+      "lineId": "l4"
+    },
+    {
+      "text": "Comment Lucas explique-t-il le cri ?",
+      "options": [
+        "Julien est enrhumé.",
+        "C'est une alarme.",
+        "C'est un enfant."
+      ],
+      "answer": "Julien est enrhumé.",
+      "why": "C'est Julien. Il est enrhumé.",
+      "lineId": "l16"
+    },
+    {
+      "text": "Quelle contradiction Camille remarque-t-elle ?",
+      "options": [
+        "Il dit avoir fini et travaille encore.",
+        "Il dit être seul avec Julien.",
+        "Il dit être au bureau et parle de télétravail."
+      ],
+      "answer": "Il dit être au bureau et parle de télétravail.",
+      "why": "Se ele é a prova do trabalho remoto, não está no escritório.",
+      "lineId": "l22"
+    }
+  ],
+  "choice": {
+    "prompt": "Aposte: o que aparece quando Lucas tira o fundo de tela?",
+    "caller": "Lucas",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-68-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Attends que la vague… que la vidéo soit passée !",
+        "pt": "Espera a onda... o vídeo passar!",
+        "times": [
+          [0.3, 0.62],
+          [0.66, 0.7],
+          [0.78, 0.86],
+          [0.9, 1.74],
+          [1.78, 1.82],
+          [1.9, 1.98],
+          [2.06, 2.3],
+          [2.34, 2.54],
+          [2.7, 3.32]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Et cette chose orange autour de ton ventre ?",
+        "pt": "E essa coisa laranja na sua cintura?",
+        "times": [
+          [3.59, 3.75],
+          [3.8, 3.91],
+          [3.99, 4.15],
+          [4.31, 4.47],
+          [4.55, 4.71],
+          [4.75, 4.79],
+          [4.87, 4.95],
+          [5.03, 5.57]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "C'est… une ceinture. Gonflable.",
+        "pt": "É... um cinto. Inflável.",
+        "times": [
+          [5.92, 6.8],
+          [6.88, 6.96],
+          [7.04, 7.6],
+          [7.92, 8.64]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Camille",
+        "text": "Trois !",
+        "pt": "Três!",
+        "times": [
+          [8.97, 9.61]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Sa chambre",
+        "pt": "O quarto dele",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Avec des mouettes ? Même Croissant ne le permettrait pas ! Écoute encore !",
+            "pt": "Com gaivotas? Nem o Croissant permitiria! Ouça de novo!",
+            "say": "[laughs] Avec des mouettes ? Même Croissant ne le permettrait pas ! Écoute encore !",
+            "times": [
+              [11.09, 11.41],
+              [11.49, 11.57],
+              [11.65, 12.56],
+              [12.58, 12.77],
+              [12.85, 13.33],
+              [13.37, 13.41],
+              [13.45, 13.49],
+              [13.57, 13.97],
+              [14.05, 14.66],
+              [14.72, 14.93],
+              [15.01, 15.65]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "La salle de réunion",
+        "pt": "A sala de reunião",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Avec du sable et une ceinture gonflable ? Écoute encore !",
+            "pt": "Com areia e um cinto inflável? Ouça de novo!",
+            "say": "[laughs] Avec du sable et une ceinture gonflable ? Écoute encore !",
+            "times": [
+              [17.45, 17.69],
+              [17.77, 17.85],
+              [17.93, 18.17],
+              [18.21, 18.25],
+              [18.29, 18.33],
+              [18.37, 18.65],
+              [18.73, 19.66],
+              [19.72, 19.93],
+              [20.05, 20.73]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Une plage",
+        "pt": "Uma praia",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "La mer ! Et Julien avec une glace !",
+            "pt": "O mar! E o Julien com um sorvete!",
+            "say": "[excited] La mer ! Et Julien avec une glace !",
+            "times": [
+              [21.94, 21.97],
+              [22.05, 22.88],
+              [22.9, 22.93],
+              [23.01, 23.41],
+              [23.53, 23.65],
+              [23.73, 23.81],
+              [23.89, 24.57]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Lucas",
+            "text": "Quand tu auras vu la qualité du travail, tu nous rejoindras !",
+            "pt": "Quando você tiver visto a qualidade do trabalho, vai se juntar a nós!",
+            "times": [
+              [24.98, 25.1],
+              [25.14, 25.18],
+              [25.26, 25.42],
+              [25.5, 25.58],
+              [25.66, 25.74],
+              [25.82, 26.14],
+              [26.22, 26.3],
+              [26.38, 27.02],
+              [27.06, 27.1],
+              [27.14, 27.26],
+              [27.3, 28]
+            ]
+          },
+          {
+            "id": "f3-3",
+            "speaker": "Camille",
+            "text": "J'aurai fait ma valise dans dix minutes !",
+            "pt": "Em dez minutos já terei feito a mala!",
+            "times": [
+              [28.35, 28.63],
+              [28.71, 28.79],
+              [28.83, 28.87],
+              [28.95, 29.27],
+              [29.31, 29.59],
+              [29.62, 29.67],
+              [29.75, 30.47]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

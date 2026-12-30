@@ -1,0 +1,801 @@
+{
+  "id": "fr-la-liste-de-janvier",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-241",
+  "title": "La liste de janvier",
+  "titlePt": "A lista de janeiro",
+  "goal": "Ouça as metas do Lucas para o ano e descubra o segredo da lista.",
+  "image": {
+    "src": "/images/lessons/musica-tema-51.webp",
+    "alt": "Lucas corre de braços abertos e Camille pedala ao lado dele no campo"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-51.mp3",
+  "duration": 98.99,
+  "words": [
+    {
+      "word": "un objectif",
+      "pt": "uma meta"
+    },
+    {
+      "word": "une salle de sport",
+      "pt": "uma academia"
+    },
+    {
+      "word": "épargner",
+      "pt": "economizar dinheiro"
+    },
+    {
+      "word": "plié",
+      "pt": "dobrado"
+    }
+  ],
+  "question": {
+    "text": "De quoi parlent Lucas et Camille ?",
+    "options": [
+      "D'un voyage à Montréal",
+      "De la fête de Nadia",
+      "Des objectifs de Lucas pour l'année"
+    ],
+    "answer": "Des objectifs de Lucas pour l'année",
+    "why": "Ele lê, uma por uma, as metas do ano."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Cette année, Camille, tu verras un nouveau Lucas !",
+      "pt": "Este ano, Camille, você vai ver um novo Lucas!",
+      "say": "[proud] Cette année, Camille, tu verras un nouveau Lucas !",
+      "times": [
+        [5.65, 5.69],
+        [5.77, 6.09],
+        [6.17, 6.73],
+        [6.81, 6.89],
+        [7.01, 7.37],
+        [7.49, 7.61],
+        [7.69, 8.01],
+        [8.13, 8.57]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "J'ai hâte. Lis-moi ta liste !",
+      "pt": "Mal posso esperar. Leia a sua lista!",
+      "say": "[excited] J'ai hâte. Lis-moi ta liste !",
+      "times": [
+        [9.05, 9.3],
+        [9.38, 10.02],
+        [10.06, 10.34],
+        [10.38, 10.42],
+        [10.5, 10.97]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Un : « Dès que j'aurai le temps, j'irai à la salle de sport ».",
+      "pt": "Um: “Assim que eu tiver tempo, vou à academia”.",
+      "say": "[solemn] Un : « Dès que j'aurai le temps, j'irai à la salle de sport ».",
+      "times": [
+        [11.47, 12.21],
+        [12.23, 12.35],
+        [12.39, 12.43],
+        [12.51, 12.75],
+        [12.79, 12.83],
+        [12.91, 13.39],
+        [13.47, 13.79],
+        [13.83, 13.87],
+        [13.91, 13.95],
+        [14.03, 14.19],
+        [14.23, 14.27],
+        [14.35, 14.81]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Quelle salle de sport ?",
+      "pt": "Que academia?",
+      "say": "[laughs] Quelle salle de sport ?",
+      "times": [
+        [15.76, 15.96],
+        [16.04, 16.28],
+        [16.32, 16.36],
+        [16.44, 16.96]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Celle qui est au-dessus de la pâtisserie. Dès que je serai en bas, je monterai !",
+      "pt": "Aquela que fica em cima da confeitaria. Assim que eu estiver embaixo, eu subo!",
+      "times": [
+        [17.41, 17.57],
+        [17.61, 17.65],
+        [17.69, 17.73],
+        [17.77, 18],
+        [18.02, 18.05],
+        [18.09, 18.13],
+        [18.21, 19.09],
+        [19.13, 19.21],
+        [19.25, 19.33],
+        [19.37, 19.41],
+        [19.45, 19.57],
+        [19.65, 19.73],
+        [19.81, 20.13],
+        [20.17, 20.21],
+        [20.29, 20.73]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Et quand auras-tu le temps ?",
+      "pt": "E quando você vai ter tempo?",
+      "times": [
+        [21.22, 21.34],
+        [21.5, 21.66],
+        [21.74, 22.06],
+        [22.1, 22.14],
+        [22.22, 22.58]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Quand j'irai moins au café.",
+      "pt": "Quando eu for menos ao café.",
+      "times": [
+        [22.91, 23.03],
+        [23.11, 23.35],
+        [23.39, 23.51],
+        [23.59, 23.67],
+        [23.75, 24.19]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "On est au café, Lucas.",
+      "pt": "Estamos no café, Lucas.",
+      "say": "[laughs] On est au café, Lucas.",
+      "times": [
+        [25.04, 25.12],
+        [25.28, 25.44],
+        [25.48, 25.52],
+        [25.6, 26],
+        [26.12, 26.56]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Justement, c'est mon bureau de sportif !",
+      "pt": "Exatamente, é o meu escritório de atleta!",
+      "times": [
+        [26.97, 27.77],
+        [27.81, 27.93],
+        [28.01, 28.09],
+        [28.17, 28.41],
+        [28.45, 28.49],
+        [28.65, 29.21]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Continue.",
+      "pt": "Continue.",
+      "say": "[sighs] Continue.",
+      "times": [
+        [30.62, 31.32]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Deux : « Si je travaille bien, j'épargnerai cent dollars par mois ».",
+      "pt": "Dois: “Se eu trabalhar bem, vou economizar cem dólares por mês”.",
+      "say": "[solemn] Deux : « Si je travaille bien, j'épargnerai cent dollars par mois ».",
+      "times": [
+        [31.71, 32.39],
+        [32.43, 32.51],
+        [32.55, 32.59],
+        [32.67, 32.99],
+        [33.07, 33.55],
+        [33.59, 34.19],
+        [34.35, 34.51],
+        [34.59, 34.83],
+        [34.91, 34.99],
+        [35.07, 35.49]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Excellent ! Tu comptes commencer quand ?",
+      "pt": "Excelente! Quando você pretende começar?",
+      "say": "[encouraging] Excellent ! Tu comptes commencer quand ?",
+      "times": [
+        [36.35, 36.81],
+        [36.87, 36.92],
+        [36.96, 37.12],
+        [37.16, 37.48],
+        [37.56, 37.94]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Dès que j'aurai payé ce gâteau.",
+      "pt": "Assim que eu pagar este bolo.",
+      "say": "[hesitates] Dès que j'aurai payé ce gâteau.",
+      "times": [
+        [38.69, 38.85],
+        [38.93, 39.09],
+        [39.17, 39.49],
+        [39.57, 39.73],
+        [39.81, 39.89],
+        [39.97, 40.49]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Il coûte combien, ce gâteau ?",
+      "pt": "Quanto custa esse bolo?",
+      "times": [
+        [40.86, 41.02],
+        [41.06, 41.18],
+        [41.26, 41.61],
+        [41.63, 41.66],
+        [41.74, 42.18]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Neuf dollars. Si je n'en prends qu'un.",
+      "pt": "Nove dólares. Se eu pegar só um.",
+      "times": [
+        [42.59, 42.71],
+        [42.79, 43.51],
+        [43.55, 43.59],
+        [43.63, 43.67],
+        [43.72, 43.83],
+        [43.91, 44.02],
+        [44.04, 44.31]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Et tu en prendras combien ?",
+      "pt": "E quantos você vai pegar?",
+      "say": "[laughs] Et tu en prendras combien ?",
+      "times": [
+        [45.07, 45.12],
+        [45.16, 45.2],
+        [45.28, 45.36],
+        [45.48, 45.76],
+        [45.84, 46.4]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Ça dépendra de la crème.",
+      "pt": "Vai depender do creme.",
+      "times": [
+        [46.77, 46.85],
+        [46.89, 47.29],
+        [47.33, 47.37],
+        [47.41, 47.45],
+        [47.53, 47.97]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Et trois ?",
+      "pt": "E três?",
+      "times": [
+        [48.42, 48.66],
+        [48.74, 49.27]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "« J'ai l'intention d'apprendre à nager. »",
+      "pt": "“Tenho a intenção de aprender a nadar.”",
+      "say": "[solemn] « J'ai l'intention d'apprendre à nager. »",
+      "times": [
+        [49.61, 49.79],
+        [49.87, 50.43],
+        [50.51, 50.99],
+        [51.03, 51.07],
+        [51.15, 51.7]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "À nager ? Tu as peur de la pluie !",
+      "pt": "A nadar? Você tem medo de chuva!",
+      "times": [
+        [52.15, 52.2],
+        [52.28, 53.11],
+        [53.13, 53.16],
+        [53.24, 53.4],
+        [53.44, 53.56],
+        [53.64, 53.68],
+        [53.72, 53.88],
+        [53.92, 54.44]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Si l'eau est chaude, j'irai. Sinon, je regarderai les autres.",
+      "pt": "Se a água estiver quente, eu vou. Senão, fico olhando os outros.",
+      "times": [
+        [54.85, 54.93],
+        [55.01, 55.17],
+        [55.25, 55.33],
+        [55.37, 55.89],
+        [55.93, 56.69],
+        [56.81, 57.33],
+        [57.37, 57.41],
+        [57.49, 57.81],
+        [57.89, 57.97],
+        [58.05, 58.45]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Et qui te sauvera, si tu as un problème ?",
+      "pt": "E quem vai salvar você, se tiver um problema?",
+      "times": [
+        [58.78, 59.02],
+        [59.1, 59.18],
+        [59.26, 59.34],
+        [59.42, 59.9],
+        [59.94, 59.98],
+        [60.06, 60.14],
+        [60.18, 60.22],
+        [60.26, 60.3],
+        [60.38, 60.94]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Le maître-nageur. Dès qu'il aura fini de rire.",
+      "pt": "O salva-vidas. Assim que ele parar de rir.",
+      "times": [
+        [61.27, 61.35],
+        [61.39, 62.47],
+        [62.5, 62.55],
+        [62.63, 62.71],
+        [62.79, 62.95],
+        [63.03, 63.19],
+        [63.23, 63.27],
+        [63.43, 63.63]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "C'est drôle, j'ai l'impression d'avoir déjà entendu ça.",
+      "pt": "Engraçado, tenho a impressão de já ter ouvido isso.",
+      "say": "[suspicious] C'est drôle, j'ai l'impression d'avoir déjà entendu ça.",
+      "times": [
+        [64.16, 64.32],
+        [64.44, 65.12],
+        [65.16, 65.28],
+        [65.33, 65.76],
+        [65.81, 66.08],
+        [66.16, 66.4],
+        [66.48, 66.8],
+        [66.88, 67.4]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Et quatre : « Si Croissant est d'accord, je dormirai dans mon lit ».",
+      "pt": "E quatro: “Se o Croissant concordar, vou dormir na minha cama”.",
+      "times": [
+        [67.69, 67.85],
+        [67.93, 68.75],
+        [68.77, 68.89],
+        [68.97, 69.29],
+        [69.37, 69.41],
+        [69.45, 70.17],
+        [70.25, 70.33],
+        [70.41, 70.89],
+        [70.92, 70.97],
+        [71.05, 71.21],
+        [71.29, 71.57]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Il ne sera jamais d'accord !",
+      "pt": "Ele nunca vai concordar!",
+      "say": "[laughs] Il ne sera jamais d'accord !",
+      "times": [
+        [72.26, 72.34],
+        [72.42, 72.5],
+        [72.58, 72.9],
+        [73.06, 73.38],
+        [73.46, 74.04]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Je lui offrirai du saumon. J'ai tout prévu !",
+      "pt": "Vou dar salmão para ele. Já pensei em tudo!",
+      "times": [
+        [74.47, 74.51],
+        [74.55, 74.63],
+        [74.67, 74.99],
+        [75.07, 75.15],
+        [75.19, 75.71],
+        [75.75, 75.95],
+        [76.03, 76.11],
+        [76.23, 76.67]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "Et s'il refuse le saumon ?",
+      "pt": "E se ele recusar o salmão?",
+      "times": [
+        [77, 77.24],
+        [77.32, 77.48],
+        [77.56, 77.88],
+        [77.96, 78.04],
+        [78.08, 78.54]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "Alors, je dormirai sur le canapé. Comme d'habitude.",
+      "pt": "Aí eu durmo no sofá. Como sempre.",
+      "times": [
+        [78.93, 79.37],
+        [79.41, 79.57],
+        [79.65, 80.05],
+        [80.13, 80.21],
+        [80.25, 80.29],
+        [80.37, 81.09],
+        [81.13, 81.21],
+        [81.25, 81.97]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Camille",
+      "text": "Il y a un cinq ?",
+      "pt": "Tem o número cinco?",
+      "times": [
+        [82.3, 82.38],
+        [82.46, 82.49],
+        [82.51, 82.54],
+        [82.62, 82.7],
+        [82.78, 83.31]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Lucas",
+      "text": "« Quand je serai riche, j'achèterai un deuxième lit. » Pour moi.",
+      "pt": "“Quando eu for rico, vou comprar uma segunda cama.” Para mim.",
+      "say": "[proud] « Quand je serai riche, j'achèterai un deuxième lit. » Pour moi.",
+      "times": [
+        [83.64, 83.75],
+        [83.83, 83.91],
+        [83.95, 84.15],
+        [84.23, 84.71],
+        [84.79, 85.35],
+        [85.47, 85.59],
+        [85.63, 85.99],
+        [86.07, 86.71],
+        [86.75, 86.79],
+        [86.87, 87.15]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Camille",
+      "text": "Lucas, ta feuille est toute jaune. Et elle est pliée en huit.",
+      "pt": "Lucas, a sua folha está toda amarelada. E dobrada em oito.",
+      "times": [
+        [87.68, 88.32],
+        [88.4, 88.48],
+        [88.56, 88.72],
+        [88.84, 88.96],
+        [89.04, 89.2],
+        [89.28, 90],
+        [90.04, 90.08],
+        [90.16, 90.24],
+        [90.32, 90.4],
+        [90.44, 90.64],
+        [90.72, 90.8],
+        [90.88, 91.28]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Lucas",
+      "text": "C'est… du papier recyclé.",
+      "pt": "É... papel reciclado.",
+      "say": "[nervous] C'est… du papier recyclé.",
+      "times": [
+        [91.99, 92.81],
+        [92.89, 92.97],
+        [93.13, 93.37],
+        [93.45, 94.09]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Camille",
+      "text": "Montre-moi la date, en haut.",
+      "pt": "Me mostra a data, lá em cima.",
+      "times": [
+        [94.5, 94.9],
+        [94.98, 95.06],
+        [95.18, 95.54],
+        [95.58, 95.62],
+        [95.7, 96]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Lucas",
+      "text": "Non ! Pas la date !",
+      "pt": "Não! A data, não!",
+      "say": "[panicked] Non ! Pas la date !",
+      "times": [
+        [96.43, 97.02],
+        [97.04, 97.07],
+        [97.15, 97.23],
+        [97.39, 97.79]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Que fera Lucas dès qu'il aura le temps ?",
+      "options": [
+        "Du sport",
+        "Un voyage",
+        "Un gâteau"
+      ],
+      "answer": "Du sport",
+      "why": "J'irai à la salle de sport.",
+      "lineId": "l5"
+    },
+    {
+      "text": "De qui dépend le quatrième objectif ?",
+      "options": [
+        "Du chat",
+        "De Camille",
+        "Du médecin"
+      ],
+      "answer": "Du chat",
+      "why": "Si Croissant est d'accord.",
+      "lineId": "l27"
+    },
+    {
+      "text": "Pourquoi la réponse « quand j'irai moins au café » est-elle drôle ?",
+      "options": [
+        "Lucas n'aime pas le café.",
+        "Ils sont justement au café.",
+        "Le café est fermé."
+      ],
+      "answer": "Ils sont justement au café.",
+      "why": "On est au café, Lucas.",
+      "lineId": "l10"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas esconde a data da folha. Aposte: por quê?",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-51-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Je connais cette tache de chocolat. C'était à mon anniversaire… avant ta grippe !",
+        "pt": "Eu conheço esta mancha de chocolate. Foi no meu aniversário... antes da sua gripe!",
+        "times": [
+          [0.3, 0.46],
+          [0.54, 0.86],
+          [0.9, 1.1],
+          [1.14, 1.34],
+          [1.38, 1.42],
+          [1.5, 1.98],
+          [2.3, 2.62],
+          [2.66, 2.7],
+          [2.78, 2.86],
+          [2.94, 4.06],
+          [4.14, 4.46],
+          [4.54, 4.62],
+          [4.66, 5.36]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Une liste, c'est comme un bon fromage. Il faut attendre.",
+        "pt": "Uma lista é como um bom queijo. É preciso esperar.",
+        "times": [
+          [5.75, 5.91],
+          [6.11, 6.55],
+          [6.6, 6.71],
+          [6.75, 6.87],
+          [6.91, 6.95],
+          [7.03, 7.19],
+          [7.27, 7.99],
+          [8.15, 8.31],
+          [8.39, 8.55],
+          [8.79, 9.35]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "C'est la liste de l'année dernière.",
+        "pt": "É a lista do ano passado.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Tu n'as rien fait !",
+            "pt": "Você não fez nada!",
+            "say": "[laughs] Tu n'as rien fait !",
+            "times": [
+              [10.83, 10.91],
+              [10.99, 11.15],
+              [11.31, 11.47],
+              [11.55, 12.09]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Lucas",
+            "text": "Au contraire ! J'ai atteint un objectif : garder ma liste toute l'année !",
+            "pt": "Pelo contrário! Alcancei uma meta: guardar a lista o ano inteiro!",
+            "times": [
+              [12.36, 12.44],
+              [12.52, 13.52],
+              [13.56, 13.72],
+              [13.84, 14.04],
+              [14.12, 14.2],
+              [14.4, 15.32],
+              [15.4, 15.56],
+              [15.64, 15.72],
+              [15.88, 16.04],
+              [16.2, 16.36],
+              [16.4, 16.86]
+            ]
+          },
+          {
+            "id": "f1-3",
+            "speaker": "Camille",
+            "text": "Bon. On ira nager samedi. Et si tu ne viens pas, tu paieras le gâteau !",
+            "pt": "Tá bom. Vamos nadar no sábado. E, se você não vier, vai pagar o bolo!",
+            "times": [
+              [17.25, 17.57],
+              [17.89, 17.97],
+              [18.05, 18.21],
+              [18.25, 18.53],
+              [18.57, 19.01],
+              [19.33, 19.41],
+              [19.49, 19.57],
+              [19.61, 19.65],
+              [19.73, 19.77],
+              [19.81, 20.05],
+              [20.13, 20.45],
+              [20.49, 20.53],
+              [20.69, 20.93],
+              [20.97, 21.01],
+              [21.05, 21.57]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "C'est la liste de Camille.",
+        "pt": "É a lista da Camille.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "La mienne est dans mon téléphone, et elle est finie ! Écoute encore !",
+            "pt": "A minha está no celular, e está cumprida! Ouça de novo!",
+            "say": "[laughs] La mienne est dans mon téléphone, et elle est finie ! Écoute encore !",
+            "times": [
+              [23.45, 23.53],
+              [23.61, 23.77],
+              [23.85, 23.89],
+              [23.93, 24.01],
+              [24.09, 24.17],
+              [24.21, 24.97],
+              [25.01, 25.05],
+              [25.09, 25.13],
+              [25.21, 25.29],
+              [25.41, 26.06],
+              [26.12, 26.33],
+              [26.41, 27.13]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "La date est dans le futur.",
+        "pt": "A data está no futuro.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Un papier jaune qui vient du futur ? Écoute encore !",
+            "pt": "Um papel amarelado que veio do futuro? Ouça de novo!",
+            "say": "[laughs] Un papier jaune qui vient du futur ? Écoute encore !",
+            "times": [
+              [28.93, 29.01],
+              [29.17, 29.49],
+              [29.57, 29.81],
+              [29.89, 29.97],
+              [30.01, 30.21],
+              [30.25, 30.29],
+              [30.37, 31.29],
+              [31.33, 31.57],
+              [31.65, 32.29]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

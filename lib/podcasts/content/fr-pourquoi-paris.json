@@ -1,0 +1,710 @@
+{
+  "id": "fr-pourquoi-paris",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v6-043",
+  "title": "Pourquoi Paris ?",
+  "titlePt": "Por que Paris?",
+  "goal": "Ouça a pergunta que o Lucas não quer responder.",
+  "image": {
+    "src": "/images/lessons/musica-tema-26.webp",
+    "alt": "Camille e Lucas olham o Sena à noite debaixo de um guarda-chuva"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-26.mp3",
+  "duration": 84.86,
+  "words": [
+    {
+      "word": "une erreur",
+      "pt": "um erro"
+    },
+    {
+      "word": "cliquer",
+      "pt": "clicar"
+    },
+    {
+      "word": "pas cher",
+      "pt": "barato"
+    },
+    {
+      "word": "étrange",
+      "pt": "estranho"
+    }
+  ],
+  "question": {
+    "text": "Qual é a pergunta que Lucas evita?",
+    "options": [
+      "Onde ele trabalha",
+      "Por que ele veio para Paris",
+      "Quantos anos ele tem"
+    ],
+    "answer": "Por que ele veio para Paris",
+    "why": "Todos perguntam pourquoi Paris, e ele muda de assunto."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Lucas, pourquoi es-tu à Paris ?",
+      "pt": "Lucas, por que você está em Paris?",
+      "times": [
+        [5.45, 6.17],
+        [6.29, 6.49],
+        [6.53, 6.73],
+        [6.81, 6.89],
+        [7.05, 7.29]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Euh… Parce que j'aime le fromage !",
+      "pt": "É... Porque eu gosto de queijo!",
+      "say": "[hesitates] Euh… Parce que j'aime le fromage !",
+      "times": [
+        [7.78, 8.74],
+        [8.86, 9.06],
+        [9.18, 9.3],
+        [9.62, 9.78],
+        [9.82, 9.86],
+        [9.98, 10.66]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Il y a du fromage au Québec, je crois.",
+      "pt": "Tem queijo no Quebec, eu acho.",
+      "say": "[suspicious] Il y a du fromage au Québec, je crois.",
+      "times": [
+        [11.11, 11.13],
+        [11.13, 11.15],
+        [11.15, 11.23],
+        [11.31, 11.39],
+        [11.55, 11.79],
+        [11.87, 11.95],
+        [12.03, 12.48],
+        [12.54, 12.59],
+        [12.67, 13.23]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Oui, mais… il est plus loin de Paris !",
+      "pt": "Sim, mas... é mais longe de Paris!",
+      "times": [
+        [13.68, 13.88],
+        [13.96, 14.6],
+        [14.64, 14.68],
+        [14.76, 14.92],
+        [15, 15.08],
+        [15.16, 15.32],
+        [15.36, 15.4],
+        [15.48, 15.96]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Ce n'est pas une réponse, ça !",
+      "pt": "Isso não é resposta!",
+      "say": "[laughs] Ce n'est pas une réponse, ça !",
+      "times": [
+        [16.61, 16.69],
+        [16.74, 16.85],
+        [16.93, 17.01],
+        [17.09, 17.17],
+        [17.25, 17.73],
+        [17.85, 18.37]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Bon. Je suis là pour visiter les musées.",
+      "pt": "Bom. Estou aqui para visitar os museus.",
+      "times": [
+        [18.8, 18.94],
+        [19.34, 19.42],
+        [19.5, 19.58],
+        [19.66, 19.74],
+        [19.82, 19.9],
+        [19.98, 20.38],
+        [20.42, 20.46],
+        [20.54, 21.1]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Quel est ton musée préféré ?",
+      "pt": "Qual é o seu museu preferido?",
+      "times": [
+        [21.59, 21.61],
+        [21.61, 21.63],
+        [21.67, 21.75],
+        [21.83, 22.07],
+        [22.15, 22.63]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Le… le grand. Avec la porte.",
+      "pt": "O... o grande. Aquele com a porta.",
+      "say": "[hesitates] Le… le grand. Avec la porte.",
+      "times": [
+        [23.2, 23.92],
+        [23.96, 24],
+        [24.08, 24.6],
+        [24.8, 24.96],
+        [25.04, 25.12],
+        [25.2, 25.84]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Et tu vois quoi, dans ce musée ?",
+      "pt": "E o que você vê nesse museu?",
+      "times": [
+        [26.25, 26.33],
+        [26.41, 26.49],
+        [26.57, 26.73],
+        [26.81, 27.05],
+        [27.08, 27.13],
+        [27.21, 27.29],
+        [27.37, 27.93]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Des… des choses anciennes. Et un gardien.",
+      "pt": "Umas... umas coisas antigas. E um guarda.",
+      "times": [
+        [28.44, 28.98],
+        [29.02, 29.06],
+        [29.14, 29.3],
+        [29.38, 29.94],
+        [30.34, 30.42],
+        [30.46, 30.5],
+        [30.58, 31.22]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Lucas ! Je ne te crois pas.",
+      "pt": "Lucas! Eu não acredito em você.",
+      "say": "[laughs] Lucas ! Je ne te crois pas.",
+      "times": [
+        [32.11, 32.86],
+        [32.88, 32.91],
+        [32.99, 33.03],
+        [33.07, 33.15],
+        [33.23, 33.47],
+        [33.55, 33.95]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "D'accord. C'est une histoire étrange.",
+      "pt": "Tá bom. É uma história estranha.",
+      "say": "[sighs] D'accord. C'est une histoire étrange.",
+      "times": [
+        [34.84, 35.52],
+        [35.72, 35.88],
+        [35.92, 35.96],
+        [36.16, 36.36],
+        [36.48, 37.32]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Nous t'écoutons !",
+      "pt": "Estamos ouvindo!",
+      "times": [
+        [37.79, 37.81],
+        [37.81, 38.29]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Mais tu ne dois pas rire.",
+      "pt": "Mas você não pode rir.",
+      "say": "[whispers] Mais tu ne dois pas rire.",
+      "times": [
+        [38.84, 38.86],
+        [38.94, 39.02],
+        [39.06, 39.1],
+        [39.14, 39.34],
+        [39.42, 39.5],
+        [39.58, 40.3]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Je ne ris jamais !",
+      "pt": "Eu nunca rio!",
+      "times": [
+        [40.79, 40.81],
+        [40.81, 40.83],
+        [40.87, 41.11],
+        [41.19, 41.91]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Tu ris déjà !",
+      "pt": "Você já está rindo!",
+      "times": [
+        [42.36, 42.38],
+        [42.44, 42.56],
+        [42.68, 43.36]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Non, non ! Continue !",
+      "pt": "Não, não! Continue!",
+      "say": "[laughs] Non, non ! Continue !",
+      "times": [
+        [44.21, 44.41],
+        [44.53, 45.21],
+        [45.37, 45.93]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Je suis chez moi, à Montréal. Je veux partir deux jours, pas loin.",
+      "pt": "Estou na minha casa, em Montreal. Quero viajar por dois dias, para perto.",
+      "times": [
+        [46.36, 46.38],
+        [46.38, 46.5],
+        [46.58, 46.66],
+        [46.74, 47.14],
+        [47.18, 47.22],
+        [47.3, 48.18],
+        [48.26, 48.3],
+        [48.34, 48.42],
+        [48.5, 48.98],
+        [49.02, 49.14],
+        [49.3, 49.7],
+        [49.74, 49.78],
+        [49.86, 50.26]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Pas loin ? Paris, c'est très loin !",
+      "pt": "Perto? Paris é muito longe!",
+      "say": "[surprised] Pas loin ? Paris, c'est très loin !",
+      "times": [
+        [50.75, 50.77],
+        [50.77, 51.58],
+        [51.68, 51.83],
+        [51.87, 52.03],
+        [52.11, 52.35],
+        [52.43, 52.99]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Attends ! Il est tard, j'ai sommeil, et je suis sur mon téléphone.",
+      "pt": "Espere! É tarde, estou com sono, no telefone.",
+      "times": [
+        [53.52, 54.07],
+        [54.09, 54.12],
+        [54.2, 54.28],
+        [54.32, 54.84],
+        [54.92, 55.08],
+        [55.2, 55.8],
+        [55.84, 55.88],
+        [55.92, 55.96],
+        [56.04, 56.2],
+        [56.24, 56.28],
+        [56.36, 56.44],
+        [56.48, 57.24]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Oh, je crois que je comprends…",
+      "pt": "Ah, acho que estou entendendo...",
+      "times": [
+        [57.69, 58.05],
+        [58.13, 58.21],
+        [58.37, 58.53],
+        [58.61, 58.69],
+        [58.77, 58.85],
+        [58.97, 59.81]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Je vois un billet sur Internet. Une ville tranquille, au Canada…",
+      "pt": "Vejo uma passagem na internet. Uma cidade tranquila, no Canadá...",
+      "times": [
+        [60.32, 60.34],
+        [60.34, 60.38],
+        [60.46, 60.54],
+        [60.58, 60.86],
+        [60.94, 61.02],
+        [61.3, 61.9],
+        [61.98, 62.06],
+        [62.14, 62.38],
+        [62.54, 63.26],
+        [63.34, 63.42],
+        [63.5, 64.14]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Au Canada ? Et alors ?",
+      "pt": "No Canadá? E aí?",
+      "say": "[excited] Au Canada ? Et alors ?",
+      "times": [
+        [64.69, 64.71],
+        [64.71, 65.62],
+        [65.64, 65.67],
+        [65.75, 66.39]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Le billet n'est pas cher. Il y a une photo d'une jolie rivière.",
+      "pt": "A passagem não é cara. Tem uma foto de um rio bonito.",
+      "times": [
+        [66.86, 66.88],
+        [66.88, 66.96],
+        [67.01, 67.12],
+        [67.2, 67.28],
+        [67.44, 68],
+        [68.04, 68.08],
+        [68.16, 68.19],
+        [68.21, 68.24],
+        [68.32, 68.4],
+        [68.56, 68.72],
+        [68.8, 69.04],
+        [69.12, 69.36],
+        [69.44, 70.16]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Et tu lis bien le nom de la ville ?",
+      "pt": "E você lê direito o nome da cidade?",
+      "times": [
+        [70.69, 70.71],
+        [70.81, 70.89],
+        [70.97, 71.05],
+        [71.13, 71.29],
+        [71.33, 71.37],
+        [71.45, 71.53],
+        [71.57, 71.61],
+        [71.65, 71.69],
+        [71.77, 72.33]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Oui ! Enfin… presque.",
+      "pt": "Sim! Quer dizer... quase.",
+      "times": [
+        [72.78, 73.19],
+        [73.25, 73.86],
+        [73.94, 74.58]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Presque ?",
+      "pt": "Quase?",
+      "say": "[worried] Presque ?",
+      "times": [
+        [75.05, 75.8]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Et je clique !",
+      "pt": "E eu clico!",
+      "say": "[dramatic] Et je clique !",
+      "times": [
+        [76.27, 76.29],
+        [76.29, 76.36],
+        [76.44, 77.28]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Lucas… non !",
+      "pt": "Lucas... não!",
+      "say": "[gasps] Lucas… non !",
+      "times": [
+        [78.26, 78.85],
+        [79.01, 79.65]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Si ! Et une semaine après, je vois la tour Eiffel !",
+      "pt": "Sim! E uma semana depois, vejo a torre Eiffel!",
+      "times": [
+        [80.02, 80.57],
+        [80.59, 80.62],
+        [80.78, 80.94],
+        [81.02, 81.22],
+        [81.26, 81.82],
+        [81.9, 81.98],
+        [82.06, 82.22],
+        [82.26, 82.3],
+        [82.46, 82.62],
+        [82.66, 83.42]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "O que há de estranho na resposta sobre o museu?",
+      "options": [
+        "O museu está fechado.",
+        "Ele não sabe o nome.",
+        "Ele detesta museus."
+      ],
+      "answer": "Ele não sabe o nome.",
+      "why": "« Le grand. Avec la porte. » Ele não conhece nenhum.",
+      "lineId": "l10"
+    },
+    {
+      "text": "Quanto tempo ele queria viajar?",
+      "options": [
+        "Dois dias",
+        "Um mês",
+        "Um ano"
+      ],
+      "answer": "Dois dias",
+      "why": "Je veux partir deux jours.",
+      "lineId": "l20"
+    },
+    {
+      "text": "Para onde ele queria ir?",
+      "options": [
+        "Para longe",
+        "Para um lugar perto, no Canadá",
+        "Para a Itália"
+      ],
+      "answer": "Para um lugar perto, no Canadá",
+      "why": "Pas loin, une ville tranquille, au Canada.",
+      "lineId": "l24"
+    }
+  ],
+  "choice": {
+    "prompt": "A história para aqui. Aposte: por que Lucas veio parar em Paris?",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-26-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Attends ! Une ville au Canada… et tu es en France ?",
+        "pt": "Espera! Uma cidade no Canadá... e você está na França?",
+        "times": [
+          [0.3, 1.18],
+          [1.26, 1.34],
+          [1.42, 1.58],
+          [1.66, 1.74],
+          [1.82, 2.7],
+          [2.78, 2.86],
+          [2.94, 3.02],
+          [3.06, 3.1],
+          [3.18, 3.26],
+          [3.5, 3.92]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Oui. Il y a une ville, en Ontario. Elle a un nom… très célèbre.",
+        "pt": "Sim. Tem uma cidade, em Ontário. Ela tem um nome... muito famoso.",
+        "times": [
+          [4.23, 4.95],
+          [4.99, 5.03],
+          [5.11, 5.14],
+          [5.16, 5.19],
+          [5.27, 5.35],
+          [5.43, 5.83],
+          [5.87, 5.91],
+          [5.99, 6.95],
+          [6.99, 7.11],
+          [7.15, 7.19],
+          [7.27, 7.35],
+          [7.43, 8.15],
+          [8.23, 8.39],
+          [8.47, 9.19]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Par erreur : il y a deux Paris !",
+        "pt": "Por engano: existem duas Paris!",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Oui ! Paris, en Ontario ! Je clique sur Paris, mais pas le bon !",
+            "pt": "Sim! Paris, em Ontário! Eu clico em Paris, mas não na certa!",
+            "say": "[excited] Oui ! Paris, en Ontario ! Je clique sur Paris, mais pas le bon !",
+            "times": [
+              [10.33, 11.04],
+              [11.18, 11.47],
+              [11.55, 11.63],
+              [11.75, 12.64],
+              [12.7, 12.75],
+              [12.79, 12.91],
+              [12.99, 13.15],
+              [13.31, 13.79],
+              [13.83, 14.03],
+              [14.07, 14.11],
+              [14.15, 14.19],
+              [14.27, 14.69]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Camille",
+            "text": "Ah ! Et tu m'appelles : « Salut, Camille ! J'arrive à Paris demain ! ».",
+            "pt": "Ah! E você me liga: “Oi, Camille! Chego a Paris amanhã!”.",
+            "times": [
+              [15.16, 15.77],
+              [15.83, 15.88],
+              [15.92, 15.96],
+              [16.04, 16.87],
+              [16.9, 17.16],
+              [17.24, 17.74],
+              [17.76, 18.04],
+              [18.08, 18.12],
+              [18.24, 18.36],
+              [18.44, 18.98]
+            ]
+          },
+          {
+            "id": "f1-3",
+            "speaker": "Lucas",
+            "text": "Voilà. Et je reste… parce que j'aime vraiment cette erreur.",
+            "pt": "Isso. E fico... porque gosto muito deste erro.",
+            "times": [
+              [19.41, 20.1],
+              [20.16, 20.21],
+              [20.25, 20.29],
+              [20.37, 21.25],
+              [21.33, 21.44],
+              [21.46, 21.49],
+              [21.57, 21.89],
+              [21.97, 22.37],
+              [22.41, 22.53],
+              [22.61, 23.17]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Pour travailler dans un musée",
+        "pt": "Para trabalhar num museu",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Dans le grand ? Avec la porte ? Non ! Écoute encore !",
+            "pt": "No grande? Com a porta? Não! Ouça de novo!",
+            "say": "[laughs] Dans le grand ? Avec la porte ? Non ! Écoute encore !",
+            "times": [
+              [24.81, 24.97],
+              [25.01, 25.05],
+              [25.13, 25.8],
+              [25.82, 26.01],
+              [26.05, 26.09],
+              [26.17, 26.94],
+              [27.08, 27.58],
+              [27.64, 27.85],
+              [27.93, 28.73]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Pour manger du fromage",
+        "pt": "Para comer queijo",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Avec Lucas, c'est possible… mais non ! Écoute encore !",
+            "pt": "Com o Lucas, é possível... mas não! Ouça de novo!",
+            "say": "[laughs] Avec Lucas, c'est possible… mais non ! Écoute encore !",
+            "times": [
+              [30.61, 30.85],
+              [30.93, 31.49],
+              [31.57, 31.73],
+              [32.01, 32.61],
+              [32.69, 32.85],
+              [32.97, 33.54],
+              [33.6, 33.81],
+              [33.89, 34.45]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

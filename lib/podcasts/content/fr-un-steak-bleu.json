@@ -1,0 +1,648 @@
+{
+  "id": "fr-un-steak-bleu",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-109",
+  "title": "Un steak bleu",
+  "titlePt": "Um bife azul",
+  "goal": "Descubra o que chega à mesa quando se pede um bife azul.",
+  "image": {
+    "src": "/images/lessons/musica-tema-27.webp",
+    "alt": "Camille e Lucas dividem uma sobremesa à luz de velas"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-27.mp3",
+  "duration": 81.02,
+  "words": [
+    {
+      "word": "bleu",
+      "pt": "azul (para carne: quase crua)"
+    },
+    {
+      "word": "saignant",
+      "pt": "malpassado"
+    },
+    {
+      "word": "à point",
+      "pt": "ao ponto"
+    },
+    {
+      "word": "bien cuit",
+      "pt": "bem passado"
+    },
+    {
+      "word": "le sang",
+      "pt": "o sangue"
+    }
+  ],
+  "question": {
+    "text": "Por que o bife surpreende Lucas?",
+    "options": [
+      "Ele esperava uma carne azul.",
+      "Ele pediu peixe.",
+      "Ele é vegetariano."
+    ],
+    "answer": "Ele esperava uma carne azul.",
+    "why": "Num restaurante, bleu quer dizer quase crua."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Serveur",
+      "text": "Bonsoir. Avez-vous une réservation ?",
+      "pt": "Boa noite. Os senhores têm reserva?",
+      "times": [
+        [5.45, 6.29],
+        [6.49, 6.89],
+        [6.93, 6.97],
+        [7.05, 7.85]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Oui, une table pour deux, au nom de Camille.",
+      "pt": "Sim, uma mesa para dois, em nome de Camille.",
+      "times": [
+        [8.18, 8.66],
+        [8.74, 8.82],
+        [8.9, 9.14],
+        [9.22, 9.3],
+        [9.38, 9.78],
+        [9.82, 9.86],
+        [9.94, 10.02],
+        [10.1, 10.18],
+        [10.26, 10.96]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Serveur",
+      "text": "Très bien. Voici la carte.",
+      "pt": "Muito bem. Aqui está o cardápio.",
+      "times": [
+        [11.23, 11.39],
+        [11.43, 11.95],
+        [11.99, 12.27],
+        [12.35, 12.43],
+        [12.55, 12.95]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Merci. Je prends le poisson, moi.",
+      "pt": "Obrigada. Eu vou querer o peixe.",
+      "times": [
+        [13.32, 14.04],
+        [14.12, 14.2],
+        [14.28, 14.39],
+        [14.41, 14.44],
+        [14.52, 14.88],
+        [14.92, 15.32]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Il est très sérieux, ce serveur.",
+      "pt": "Este garçom é muito sério.",
+      "say": "[whispers] Il est très sérieux, ce serveur.",
+      "times": [
+        [15.65, 15.73],
+        [15.81, 15.89],
+        [15.97, 16.21],
+        [16.25, 16.65],
+        [16.69, 16.77],
+        [16.85, 17.55]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Alors, sois gentil avec lui.",
+      "pt": "Então, seja simpático com ele.",
+      "times": [
+        [17.98, 18.46],
+        [18.54, 18.7],
+        [18.82, 19.1],
+        [19.22, 19.34],
+        [19.42, 19.84]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Salut ! Tu vas bien ?",
+      "pt": "Oi! Tudo bem com você?",
+      "say": "[cheerfully] Salut ! Tu vas bien ?",
+      "times": [
+        [20.31, 21.06],
+        [21.08, 21.11],
+        [21.19, 21.27],
+        [21.35, 21.7]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Lucas ! Au serveur, on dit « vous » !",
+      "pt": "Lucas! Com o garçom, a gente diz “vous”!",
+      "say": "[whispers] Lucas ! Au serveur, on dit « vous » !",
+      "times": [
+        [22.16, 22.91],
+        [22.93, 22.96],
+        [23.12, 23.68],
+        [23.76, 23.84],
+        [23.92, 24],
+        [24.16, 24.9]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Oh, pardon. Vous allez bien ?",
+      "pt": "Ah, desculpe. O senhor vai bem?",
+      "times": [
+        [25.37, 25.39],
+        [25.48, 25.77],
+        [26.17, 26.33],
+        [26.37, 26.49],
+        [26.54, 26.97]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Serveur",
+      "text": "Très bien, monsieur. Que prenez-vous ?",
+      "pt": "Muito bem, senhor. O que vai querer?",
+      "times": [
+        [27.22, 27.42],
+        [27.46, 27.66],
+        [27.7, 28.1],
+        [28.42, 28.58],
+        [28.7, 29.28]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Vous avez de la poutine ?",
+      "pt": "Vocês têm “poutine”?",
+      "times": [
+        [29.63, 29.71],
+        [29.79, 29.87],
+        [29.91, 29.95],
+        [29.99, 30.03],
+        [30.07, 30.73]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Serveur",
+      "text": "De la… pardon, monsieur ?",
+      "pt": "Têm... como, senhor?",
+      "times": [
+        [31.16, 31.32],
+        [31.4, 32.2],
+        [32.31, 32.6],
+        [32.68, 33.09]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "C'est québécois, Lucas. Pas ici !",
+      "pt": "É do Quebec, Lucas. Aqui, não!",
+      "say": "[whispers] C'est québécois, Lucas. Pas ici !",
+      "times": [
+        [33.49, 33.65],
+        [33.73, 34.25],
+        [34.29, 34.93],
+        [35.01, 35.09],
+        [35.29, 35.81]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Un steak, s'il vous plaît.",
+      "pt": "Um bife, por favor.",
+      "times": [
+        [36.14, 36.22],
+        [36.3, 36.66],
+        [36.7, 36.78],
+        [36.86, 36.94],
+        [36.98, 37.28]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Serveur",
+      "text": "Quelle cuisson ? Bleu, saignant, à point ?",
+      "pt": "Qual o ponto? Bleu, malpassado, ao ponto?",
+      "times": [
+        [37.67, 37.83],
+        [37.87, 38.66],
+        [38.68, 39.19],
+        [39.23, 39.91],
+        [39.99, 40.07],
+        [40.19, 40.54]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Camille, c'est quoi, « saignant » ?",
+      "pt": "Camille, o que é “saignant”?",
+      "say": "[whispers] Camille, c'est quoi, « saignant » ?",
+      "times": [
+        [40.88, 41.52],
+        [41.6, 41.76],
+        [41.88, 42.08],
+        [42.11, 42.77]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "C'est rouge, avec du sang.",
+      "pt": "É vermelho, com sangue.",
+      "say": "[whispers] C'est rouge, avec du sang.",
+      "times": [
+        [43.21, 43.29],
+        [43.45, 44.01],
+        [44.13, 44.25],
+        [44.33, 44.41],
+        [44.57, 44.93]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Beurk ! Je déteste le sang !",
+      "pt": "Eca! Eu odeio sangue!",
+      "times": [
+        [45.3, 46.07],
+        [46.13, 46.18],
+        [46.34, 46.9],
+        [46.94, 46.98],
+        [47.06, 47.45]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Serveur",
+      "text": "Alors, monsieur ?",
+      "pt": "E então, senhor?",
+      "say": "[clears throat] Alors, monsieur ?",
+      "times": [
+        [48.75, 49.11],
+        [49.15, 49.68]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Bleu ? C'est possible ? Oui ! Bleu !",
+      "pt": "Azul? Dá para fazer? Sim! Azul!",
+      "say": "[excited] Bleu ? C'est possible ? Oui ! Bleu !",
+      "times": [
+        [50.11, 50.8],
+        [50.84, 50.92],
+        [51.16, 51.76],
+        [51.8, 52.4],
+        [52.44, 52.9]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Lucas, tu es sûr ?",
+      "pt": "Lucas, tem certeza?",
+      "say": "[worried] Lucas, tu es sûr ?",
+      "times": [
+        [53.44, 53.89],
+        [53.97, 54.05],
+        [54.13, 54.21],
+        [54.29, 54.82]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Bien sûr ! C'est ma couleur préférée !",
+      "pt": "Claro! É a minha cor preferida!",
+      "say": "[confident] Bien sûr ! C'est ma couleur préférée !",
+      "times": [
+        [55.18, 55.26],
+        [55.42, 56],
+        [56.02, 56.06],
+        [56.14, 56.22],
+        [56.3, 56.54],
+        [56.62, 57.26]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Serveur",
+      "text": "Monsieur est sûr ? Vraiment sûr ?",
+      "pt": "O senhor tem certeza? Certeza mesmo?",
+      "say": "[clears throat] Monsieur est sûr ? Vraiment sûr ?",
+      "times": [
+        [58.63, 58.95],
+        [59.03, 59.11],
+        [59.19, 59.94],
+        [59.96, 60.31],
+        [60.39, 60.85]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Oui, oui ! Très bleu, s'il vous plaît !",
+      "pt": "Sim, sim! Bem “bleu”, por favor!",
+      "times": [
+        [61.16, 61.32],
+        [61.36, 61.89],
+        [61.95, 62.08],
+        [62.16, 62.4],
+        [62.44, 62.56],
+        [62.64, 62.72],
+        [62.76, 63.1]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Serveur",
+      "text": "Voilà, monsieur. Votre steak bleu.",
+      "pt": "Aqui está, senhor. O seu bife bleu.",
+      "times": [
+        [63.49, 63.85],
+        [63.93, 64.49],
+        [64.65, 64.81],
+        [64.89, 65.13],
+        [65.21, 65.61]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Mais… il est rouge ! Et il est froid !",
+      "pt": "Mas... ele é vermelho! E está frio!",
+      "say": "[gasps] Mais… il est rouge ! Et il est froid !",
+      "times": [
+        [66.58, 66.98],
+        [67.06, 67.14],
+        [67.22, 67.3],
+        [67.42, 68.13],
+        [68.15, 68.18],
+        [68.22, 68.26],
+        [68.34, 68.42],
+        [68.5, 69.06]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Serveur",
+      "text": "Oui, monsieur. Très bleu.",
+      "pt": "Sim, senhor. Bem “bleu”.",
+      "times": [
+        [69.43, 69.59],
+        [69.63, 70.35],
+        [70.43, 70.59],
+        [70.67, 71.03]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Camille, je crois qu'il respire !",
+      "pt": "Camille, acho que ele está respirando!",
+      "say": "[whispers] Camille, je crois qu'il respire !",
+      "times": [
+        [71.6, 72.12],
+        [72.2, 72.28],
+        [72.36, 72.48],
+        [72.52, 72.68],
+        [72.84, 73.46]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Bleu, ça veut dire presque cru !",
+      "pt": "Bleu quer dizer quase cru!",
+      "say": "[laughs] Bleu, ça veut dire presque cru !",
+      "times": [
+        [74.81, 75.25],
+        [75.33, 75.41],
+        [75.45, 75.57],
+        [75.65, 75.81],
+        [75.97, 76.45],
+        [76.53, 77.12]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Je comprends. Il manque dix minutes.",
+      "pt": "Entendi. Faltam dez minutos.",
+      "say": "[deadpan] Je comprends. Il manque dix minutes.",
+      "times": [
+        [77.5, 77.58],
+        [77.66, 78.54],
+        [78.62, 78.7],
+        [78.78, 79.02],
+        [79.06, 79.14],
+        [79.18, 79.82]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Que erro Lucas comete ao cumprimentar?",
+      "options": [
+        "Esquece o bonsoir",
+        "Fala inglês",
+        "Usa tu com o garçom"
+      ],
+      "answer": "Usa tu com o garçom",
+      "why": "Com um garçom, use vous.",
+      "lineId": "l9"
+    },
+    {
+      "text": "Por que ele escolhe bleu?",
+      "options": [
+        "Porque é a cor preferida dele.",
+        "Porque é o mais barato.",
+        "Porque Camille aconselhou."
+      ],
+      "answer": "Porque é a cor preferida dele.",
+      "why": "C'est ma couleur préférée.",
+      "lineId": "l24"
+    },
+    {
+      "text": "O que quer dizer “il manque dix minutes”?",
+      "options": [
+        "Que Camille está atrasada.",
+        "Que a carne precisa cozinhar mais.",
+        "Que o restaurante vai fechar."
+      ],
+      "answer": "Que a carne precisa cozinhar mais.",
+      "why": "É uma forma bem-humorada de dizer que está crua.",
+      "lineId": "l32"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas quer trocar o bife sem ser mal-educado. Ajude-o a falar com o garçom.",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-27-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Je voudrais un steak bien cuit. Mais je dois être poli.",
+        "pt": "Eu queria um bife bem passado. Mas preciso ser educado.",
+        "times": [
+          [0.3, 0.46],
+          [0.51, 0.78],
+          [0.86, 0.94],
+          [1.06, 1.34],
+          [1.5, 1.74],
+          [1.78, 2.46],
+          [2.54, 2.78],
+          [3.02, 3.1],
+          [3.14, 3.34],
+          [3.46, 3.58],
+          [3.66, 4.24]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Oui. « Vous », « s'il vous plaît », et la bonne cuisson !",
+        "pt": "Sim. “Vous”, “s'il vous plaît” e o ponto certo!",
+        "times": [
+          [4.55, 5.03],
+          [5.27, 5.59],
+          [5.99, 6.15],
+          [6.23, 6.39],
+          [6.47, 6.95],
+          [7.03, 7.19],
+          [7.43, 7.51],
+          [7.59, 7.75],
+          [7.79, 8.39]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Pouvez-vous le faire saignant, s'il vous plaît ?",
+        "pt": "O senhor pode fazê-lo malpassado, por favor?",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Saignant… Oh ! Il est encore rouge !",
+            "pt": "Malpassado... Ah! Ainda está vermelho!",
+            "say": "[sighs] Saignant… Oh ! Il est encore rouge !",
+            "times": [
+              [10.19, 11.23],
+              [11.31, 11.98],
+              [12, 12.03],
+              [12.11, 12.27],
+              [12.35, 12.59],
+              [12.67, 13.55]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Pouvez-vous le faire bien cuit, s'il vous plaît ?",
+        "pt": "O senhor pode fazê-lo bem passado, por favor?",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Serveur",
+            "text": "Bien sûr, monsieur. Et le dessert est pour moi !",
+            "pt": "Claro, senhor. E a sobremesa é por minha conta!",
+            "say": "[excited] Bien sûr, monsieur. Et le dessert est pour moi !",
+            "times": [
+              [14.63, 14.79],
+              [14.95, 15.15],
+              [15.19, 15.75],
+              [15.91, 15.99],
+              [16.07, 16.15],
+              [16.27, 16.55],
+              [16.63, 16.71],
+              [16.79, 16.87],
+              [16.95, 17.37]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Camille",
+            "text": "Deux cuillères, s'il vous plaît !",
+            "pt": "Duas colheres, por favor!",
+            "times": [
+              [17.76, 17.88],
+              [17.92, 18.36],
+              [18.4, 18.48],
+              [18.56, 18.64],
+              [18.72, 19.12]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Tu peux le faire bien cuit ?",
+        "pt": "Você pode fazer bem passado?",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Serveur",
+            "text": "« Tu » ? Nous sommes amis, monsieur ?",
+            "pt": "“Tu”? Nós somos amigos, senhor?",
+            "say": "[surprised] « Tu » ? Nous sommes amis, monsieur ?",
+            "times": [
+              [20.35, 21.04],
+              [21.08, 21.24],
+              [21.32, 21.48],
+              [21.56, 21.8],
+              [21.88, 22.52]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

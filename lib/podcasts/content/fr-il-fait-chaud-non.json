@@ -1,0 +1,661 @@
+{
+  "id": "fr-il-fait-chaud-non",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-067",
+  "title": "Il fait chaud, non ?",
+  "titlePt": "Está calor, não?",
+  "goal": "Descubra do que um canadense tem medo no outono de Paris.",
+  "image": {
+    "src": "/images/lessons/musica-tema-18.webp",
+    "alt": "Lucas e Camille dançam na chuva com um guarda-chuva vermelho e um arco-íris"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-18.mp3",
+  "duration": 83.38,
+  "words": [
+    {
+      "word": "un degré",
+      "pt": "um grau"
+    },
+    {
+      "word": "un manteau",
+      "pt": "um casaco"
+    },
+    {
+      "word": "les gants",
+      "pt": "as luvas"
+    },
+    {
+      "word": "mouillé",
+      "pt": "molhado"
+    }
+  ],
+  "question": {
+    "text": "O que muda a opinião do Lucas sobre o tempo?",
+    "options": [
+      "O vento",
+      "A chuva",
+      "A neve"
+    ],
+    "answer": "A chuva",
+    "why": "Dez graus não o incomodam. Mas a chuva, sim."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Brr ! Il fait froid !",
+      "pt": "Brr! Que frio!",
+      "say": "[shivers] Brr ! Il fait froid !",
+      "times": [
+        [5.53, 6.3],
+        [6.36, 6.41],
+        [6.49, 6.65],
+        [6.73, 7.35]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Froid ? Il fait dix degrés ! Il fait beau !",
+      "pt": "Frio? Está fazendo dez graus! O tempo está bom!",
+      "say": "[laughs] Froid ? Il fait dix degrés ! Il fait beau !",
+      "times": [
+        [8.58, 9.35],
+        [9.41, 9.46],
+        [9.54, 9.7],
+        [9.78, 10.02],
+        [10.1, 10.79],
+        [10.85, 10.9],
+        [10.98, 11.14],
+        [11.18, 11.56]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Lucas, est-ce que tu es en tee-shirt ?",
+      "pt": "Lucas, você está de camiseta?",
+      "times": [
+        [12.11, 12.83],
+        [12.87, 12.99],
+        [13.03, 13.07],
+        [13.15, 13.23],
+        [13.31, 13.39],
+        [13.47, 13.55],
+        [13.63, 14.31]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Bien sûr ! Et toi, tu as un manteau, un pull et des gants !",
+      "pt": "Claro! E você está de casaco, blusa e luvas!",
+      "times": [
+        [14.76, 15],
+        [15.05, 15.61],
+        [15.67, 15.72],
+        [15.84, 16.2],
+        [16.24, 16.28],
+        [16.36, 16.44],
+        [16.48, 16.52],
+        [16.56, 17.16],
+        [17.2, 17.24],
+        [17.4, 17.72],
+        [17.8, 17.88],
+        [17.96, 18.04],
+        [18.08, 18.38]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "On est en automne !",
+      "pt": "Estamos no outono!",
+      "times": [
+        [18.85, 18.93],
+        [19.01, 19.17],
+        [19.25, 19.33],
+        [19.53, 20.15]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "L'automne ? C'est l'été !",
+      "pt": "Outono? É verão!",
+      "times": [
+        [20.54, 21.46],
+        [21.5, 21.66],
+        [21.7, 22.26]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Le soleil dort, Lucas. Il y a des nuages partout !",
+      "pt": "O sol está dormindo, Lucas. Tem nuvens em todo lugar!",
+      "say": "[laughs] Le soleil dort, Lucas. Il y a des nuages partout !",
+      "times": [
+        [23.55, 23.59],
+        [23.67, 23.99],
+        [24.15, 24.55],
+        [24.63, 25.11],
+        [25.15, 25.19],
+        [25.22, 25.24],
+        [25.27, 25.35],
+        [25.39, 25.43],
+        [25.51, 25.91],
+        [26.07, 26.63]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Au Québec, en hiver, il fait moins vingt !",
+      "pt": "No Quebec, no inverno, faz vinte graus negativos!",
+      "times": [
+        [26.96, 27.04],
+        [27.12, 27.6],
+        [27.68, 27.76],
+        [27.8, 28.4],
+        [28.48, 28.56],
+        [28.64, 28.88],
+        [28.96, 29.28],
+        [29.36, 29.6]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Moins vingt ? Et qu'est-ce que vous faites ?",
+      "pt": "Vinte negativos? E o que vocês fazem?",
+      "say": "[gasps] Moins vingt ? Et qu'est-ce que vous faites ?",
+      "times": [
+        [30.73, 30.97],
+        [31.13, 31.74],
+        [31.8, 31.85],
+        [31.93, 32.09],
+        [32.13, 32.17],
+        [32.25, 32.41],
+        [32.49, 32.99]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "On fait du sport. On fait les courses. On mange une glace !",
+      "pt": "A gente faz esporte. Faz compras. Toma sorvete!",
+      "times": [
+        [33.34, 33.38],
+        [33.46, 33.54],
+        [33.58, 33.62],
+        [33.7, 34.34],
+        [34.38, 34.42],
+        [34.5, 34.58],
+        [34.66, 34.74],
+        [34.94, 35.38],
+        [35.42, 35.46],
+        [35.62, 35.86],
+        [35.94, 36.02],
+        [36.1, 36.6]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Et vos voitures ?",
+      "pt": "E os carros de vocês?",
+      "times": [
+        [37.03, 37.07],
+        [37.15, 37.23],
+        [37.27, 37.98]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Elles sont sous la neige. On cherche, on cherche…",
+      "pt": "Estão embaixo da neve. A gente procura, procura...",
+      "times": [
+        [38.33, 38.44],
+        [38.48, 38.68],
+        [38.71, 38.76],
+        [38.84, 38.92],
+        [39, 39.56],
+        [39.68, 39.8],
+        [40.08, 40.52],
+        [40.64, 40.76],
+        [41.04, 41.4]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Une glace ? En hiver ?",
+      "pt": "Sorvete? No inverno?",
+      "say": "[surprised] Une glace ? En hiver ?",
+      "times": [
+        [42.1, 42.13],
+        [42.25, 42.98],
+        [43.04, 43.09],
+        [43.17, 43.87]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Oui ! Dehors, elle est toujours froide !",
+      "pt": "Sim! Lá fora, ele está sempre gelado!",
+      "times": [
+        [44.26, 44.91],
+        [44.97, 45.5],
+        [45.54, 45.58],
+        [45.66, 45.82],
+        [45.86, 46.22],
+        [46.26, 46.76]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Tu es bizarre. Oh… est-ce qu'il pleut ?",
+      "pt": "Você é estranho. Ah... está chovendo?",
+      "say": "[laughs] Tu es bizarre. Oh… est-ce qu'il pleut ?",
+      "times": [
+        [47.99, 48.07],
+        [48.15, 48.23],
+        [48.27, 49.35],
+        [49.43, 50.07],
+        [50.11, 50.23],
+        [50.27, 50.47],
+        [50.55, 50.96]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Il pleut ? Non ! Pas la pluie !",
+      "pt": "Chovendo? Não! Chuva, não!",
+      "say": "[worried] Il pleut ? Non ! Pas la pluie !",
+      "times": [
+        [51.49, 51.52],
+        [51.6, 52.28],
+        [52.32, 53.01],
+        [53.07, 53.12],
+        [53.2, 53.28],
+        [53.36, 53.8]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Quoi, un grand Canadien a peur de la pluie ?",
+      "pt": "O quê, um grande canadense com medo de chuva?",
+      "say": "[laughs] Quoi, un grand Canadien a peur de la pluie ?",
+      "times": [
+        [55.09, 55.45],
+        [55.53, 55.61],
+        [55.69, 55.93],
+        [56.01, 56.49],
+        [56.57, 56.73],
+        [56.77, 56.89],
+        [56.97, 57.01],
+        [57.05, 57.13],
+        [57.21, 57.53]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "La neige, d'accord. Mais la pluie, ça mouille !",
+      "pt": "Neve, tudo bem. Mas chuva molha!",
+      "times": [
+        [58.02, 58.1],
+        [58.18, 58.66],
+        [58.7, 59.46],
+        [59.54, 59.62],
+        [59.7, 59.78],
+        [59.82, 60.34],
+        [60.42, 60.5],
+        [60.58, 61.06]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Il y a un parapluie, tu sais !",
+      "pt": "Existe guarda-chuva, sabia?",
+      "say": "[laughs] Il y a un parapluie, tu sais !",
+      "times": [
+        [62.39, 62.43],
+        [62.51, 62.55],
+        [62.59, 62.63],
+        [62.67, 62.83],
+        [62.91, 63.55],
+        [63.63, 63.71],
+        [63.79, 64.15]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Un parapluie ? Au Québec, on a une pelle !",
+      "pt": "Guarda-chuva? No Quebec a gente tem uma pá!",
+      "times": [
+        [64.56, 64.68],
+        [64.76, 65.75],
+        [65.77, 65.8],
+        [65.88, 66.44],
+        [66.48, 66.52],
+        [66.6, 66.64],
+        [66.68, 66.92],
+        [66.96, 67.46]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Et moi, j'ai un manteau. C'est toi qui as froid ?",
+      "pt": "E eu tenho um casaco. É você que está com frio?",
+      "times": [
+        [67.89, 67.97],
+        [68.01, 68.33],
+        [68.37, 68.45],
+        [68.53, 68.61],
+        [68.69, 69.29],
+        [69.33, 69.49],
+        [69.57, 69.65],
+        [69.69, 69.73],
+        [69.81, 69.89],
+        [69.97, 70.29]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Moi ? Froid ? Jamais !",
+      "pt": "Eu? Frio? Nunca!",
+      "say": "[nervous] Moi ? Froid ? Jamais !",
+      "times": [
+        [70.77, 71.37],
+        [71.39, 72.18],
+        [72.22, 72.84]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Tes lèvres sont bleues, Lucas.",
+      "pt": "Seus lábios estão azuis, Lucas.",
+      "times": [
+        [73.27, 73.35],
+        [73.43, 73.75],
+        [73.79, 73.99],
+        [74.07, 74.39],
+        [74.47, 74.89]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "C'est… c'est ma couleur préférée !",
+      "pt": "É... é a minha cor preferida!",
+      "times": [
+        [75.28, 76.16],
+        [76.24, 76.32],
+        [76.4, 76.48],
+        [76.52, 76.72],
+        [76.8, 77.46]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Est-ce que tu veux mon manteau ?",
+      "pt": "Você quer o meu casaco?",
+      "times": [
+        [77.77, 77.93],
+        [77.97, 78.01],
+        [78.09, 78.17],
+        [78.25, 78.33],
+        [78.41, 78.49],
+        [78.57, 78.95]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Oui ! Un petit gant, s'il te plaît !",
+      "pt": "Sim! Uma luvinha, por favor!",
+      "say": "[shivers] Oui ! Un petit gant, s'il te plaît !",
+      "times": [
+        [80.15, 80.86],
+        [80.9, 80.94],
+        [80.98, 81.18],
+        [81.22, 81.41],
+        [81.43, 81.54],
+        [81.62, 81.7],
+        [81.74, 82.18]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quantos graus está fazendo em Paris?",
+      "options": [
+        "2",
+        "10",
+        "20"
+      ],
+      "answer": "10",
+      "why": "Il fait dix degrés.",
+      "lineId": "l4"
+    },
+    {
+      "text": "O que Lucas diz que se faz no inverno do Quebec?",
+      "options": [
+        "Ir à praia",
+        "Tomar sorvete",
+        "Ficar em casa"
+      ],
+      "answer": "Tomar sorvete",
+      "why": "On mange une glace.",
+      "lineId": "l12"
+    },
+    {
+      "text": "Por que ele aceita a neve, mas não a chuva?",
+      "options": [
+        "Porque a chuva é fria.",
+        "Porque a neve é rara.",
+        "Porque a chuva molha."
+      ],
+      "answer": "Porque a chuva molha.",
+      "why": "La pluie, ça mouille.",
+      "lineId": "l20"
+    }
+  ],
+  "choice": {
+    "prompt": "Eles vão sair amanhã. Ouça a previsão e diga o que levar.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-18-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Demain matin, il fait froid, mais on est au musée.",
+        "pt": "Amanhã de manhã faz frio, mas estaremos no museu.",
+        "times": [
+          [0.3, 0.62],
+          [0.74, 1.18],
+          [1.26, 1.34],
+          [1.46, 1.58],
+          [1.62, 2.14],
+          [2.18, 2.46],
+          [2.54, 2.62],
+          [2.7, 2.78],
+          [2.82, 2.86],
+          [2.94, 3.66]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "À midi, il fait beau.",
+        "pt": "Ao meio-dia, o tempo fica bom.",
+        "times": [
+          [3.93, 3.99],
+          [4.07, 4.55],
+          [4.63, 4.71],
+          [4.79, 4.87],
+          [4.91, 5.37]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Et l'après-midi, on fait du vélo, et il pleut !",
+        "pt": "E à tarde andamos de bicicleta, e chove!",
+        "times": [
+          [5.76, 5.84],
+          [5.87, 6.64],
+          [6.68, 6.72],
+          [6.8, 6.88],
+          [6.92, 6.96],
+          [7.04, 7.52],
+          [7.56, 7.6],
+          [7.68, 7.84],
+          [7.92, 8.54]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Lucas",
+        "text": "Je prends une seule chose. Quoi ?",
+        "pt": "Eu levo uma coisa só. O quê?",
+        "times": [
+          [8.89, 9.05],
+          [9.17, 9.45],
+          [9.53, 9.61],
+          [9.69, 9.85],
+          [9.93, 10.53],
+          [10.73, 11.21]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Les lunettes de soleil",
+        "pt": "Os óculos de sol",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Je suis mouillé. Mais je suis très beau.",
+            "pt": "Estou molhado. Mas estou muito bonito.",
+            "say": "[sighs] Je suis mouillé. Mais je suis très beau.",
+            "times": [
+              [13.01, 13.17],
+              [13.25, 13.41],
+              [13.57, 14.05],
+              [14.61, 14.77],
+              [15.01, 15.09],
+              [15.17, 15.41],
+              [15.49, 15.65],
+              [15.73, 16.21]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Une glace",
+        "pt": "Um sorvete",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Une glace sous la pluie. C'est de la soupe, Lucas !",
+            "pt": "Sorvete na chuva. Isso é sopa, Lucas!",
+            "say": "[laughs] Une glace sous la pluie. C'est de la soupe, Lucas !",
+            "times": [
+              [18.09, 18.25],
+              [18.33, 18.73],
+              [18.77, 18.89],
+              [18.93, 18.97],
+              [19.13, 19.45],
+              [19.85, 19.93],
+              [19.97, 20.01],
+              [20.09, 20.17],
+              [20.33, 20.61],
+              [20.65, 21.45]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le parapluie rouge",
+        "pt": "O guarda-chuva vermelho",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Il pleut ! Et regarde, un arc-en-ciel ! On danse ?",
+            "pt": "Está chovendo! E olha, um arco-íris! Vamos dançar?",
+            "say": "[excited] Il pleut ! Et regarde, un arc-en-ciel ! On danse ?",
+            "times": [
+              [22.66, 22.69],
+              [22.81, 23.44],
+              [23.46, 23.49],
+              [23.57, 24.13],
+              [24.17, 24.21],
+              [24.29, 25.3],
+              [25.36, 25.41],
+              [25.49, 26.03]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Lucas",
+            "text": "Sous le parapluie, d'accord !",
+            "pt": "Embaixo do guarda-chuva, tudo bem!",
+            "times": [
+              [26.38, 26.54],
+              [26.58, 26.62],
+              [26.7, 27.42],
+              [27.46, 28.22]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

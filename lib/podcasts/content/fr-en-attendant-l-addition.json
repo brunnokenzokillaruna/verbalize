@@ -1,0 +1,962 @@
+{
+  "id": "fr-en-attendant-l-addition",
+  "language": "fr",
+  "themeLessonId": "fr-c2-v5-421",
+  "title": "En attendant l'addition",
+  "titlePt": "Esperando a conta",
+  "goal": "Descubra por que a conta não chega há quarenta minutos.",
+  "image": {
+    "src": "/images/lessons/musica-tema-83.webp",
+    "alt": "Lucas olha as estrelas em espiral, sentado num café à noite"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-83.mp3",
+  "duration": 150,
+  "words": [
+    {
+      "word": "l'absurde",
+      "pt": "o absurdo"
+    },
+    {
+      "word": "le libre arbitre",
+      "pt": "o livre-arbítrio"
+    },
+    {
+      "word": "une fatalité",
+      "pt": "uma fatalidade"
+    },
+    {
+      "word": "un rocher",
+      "pt": "uma rocha"
+    }
+  ],
+  "question": {
+    "text": "Pourquoi l'addition n'arrive-t-elle pas ?",
+    "options": [
+      "Le café est en grève.",
+      "Personne ne l'a demandée.",
+      "Le serveur est parti."
+    ],
+    "answer": "Personne ne l'a demandée.",
+    "why": "Todos filosofam sobre a espera, e ninguém fez o pedido."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Voilà quarante minutes que nous attendons l'addition.",
+      "pt": "Faz quarenta minutos que esperamos a conta.",
+      "say": "[sighs] Voilà quarante minutes que nous attendons l'addition.",
+      "times": [
+        [6.17, 6.49],
+        [6.57, 6.89],
+        [6.97, 7.29],
+        [7.37, 7.45],
+        [7.5, 7.61],
+        [7.77, 8.01],
+        [8.04, 8.65]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Quarante minutes, ou l'éternité ? L'attente abolit le temps, Camille.",
+      "pt": "Quarenta minutos, ou a eternidade? A espera abole o tempo, Camille.",
+      "say": "[solemn] Quarante minutes, ou l'éternité ? L'attente abolit le temps, Camille.",
+      "times": [
+        [9.22, 9.54],
+        [9.62, 10.5],
+        [10.54, 10.58],
+        [10.62, 11.62],
+        [11.94, 12.42],
+        [12.5, 12.82],
+        [12.86, 12.9],
+        [13.06, 13.3],
+        [13.42, 14.04]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Je sens que tu as lu Camus.",
+      "pt": "Sinto que você andou lendo Camus.",
+      "times": [
+        [14.35, 14.51],
+        [14.59, 14.75],
+        [14.83, 14.91],
+        [14.99, 15.07],
+        [15.11, 15.15],
+        [15.23, 15.31],
+        [15.43, 15.95]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Je l'ai lu dans le métro. Debout, donc avec courage.",
+      "pt": "Li no metrô. Em pé, portanto com coragem.",
+      "times": [
+        [16.28, 16.36],
+        [16.4, 16.52],
+        [16.56, 16.6],
+        [16.68, 16.76],
+        [16.79, 16.81],
+        [16.84, 17.24],
+        [17.64, 18.2],
+        [18.28, 18.52],
+        [18.68, 18.92],
+        [18.96, 19.66]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Tout entier ?",
+      "pt": "Inteiro?",
+      "times": [
+        [19.97, 20.13],
+        [20.25, 20.67]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Les trente premières pages. Sisyphe pousse son rocher ; nous, nous levons la main. Et le serveur passe.",
+      "pt": "As trinta primeiras páginas. Sísifo empurra a sua rocha; nós levantamos a mão. E o garçom passa.",
+      "say": "[dramatic] Les trente premières pages. Sisyphe pousse son rocher ; nous, nous levons la main. Et le serveur passe.",
+      "times": [
+        [21.1, 21.26],
+        [21.3, 21.58],
+        [21.66, 21.98],
+        [22.06, 22.54],
+        [23.18, 23.66],
+        [23.7, 23.9],
+        [23.98, 24.06],
+        [24.14, 25.06],
+        [25.1, 25.74],
+        [25.78, 25.9],
+        [26.02, 26.22],
+        [26.3, 26.38],
+        [26.5, 26.7],
+        [27.26, 27.34],
+        [27.38, 27.42],
+        [27.5, 27.82],
+        [27.9, 28.6]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Il faudrait donc imaginer Sisyphe au café.",
+      "pt": "Seria preciso, então, imaginar Sísifo no café.",
+      "times": [
+        [28.87, 29.03],
+        [29.07, 29.35],
+        [29.39, 29.51],
+        [29.59, 29.99],
+        [30.07, 30.51],
+        [30.55, 30.59],
+        [30.63, 31.23]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Heureux, mais sans monnaie.",
+      "pt": "Feliz, mas sem trocado.",
+      "say": "[laughs] Heureux, mais sans monnaie.",
+      "times": [
+        [32.4, 32.96],
+        [33.04, 33.28],
+        [33.36, 33.52],
+        [33.6, 34.1]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Et son rocher, il le laisserait au vestiaire ?",
+      "pt": "E a pedra dele, ele deixaria na chapelaria?",
+      "times": [
+        [34.41, 34.49],
+        [34.57, 34.65],
+        [34.73, 35.37],
+        [35.45, 35.53],
+        [35.57, 35.61],
+        [35.69, 36.01],
+        [36.05, 36.09],
+        [36.21, 36.75]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Il le laisserait en pourboire. Personne ne l'avait compris avant moi.",
+      "pt": "Deixaria de gorjeta. Ninguém tinha entendido isso antes de mim.",
+      "times": [
+        [37.14, 37.22],
+        [37.26, 37.3],
+        [37.34, 37.62],
+        [37.7, 37.78],
+        [37.86, 38.54],
+        [38.74, 39.14],
+        [39.18, 39.22],
+        [39.26, 39.46],
+        [39.58, 39.86],
+        [39.9, 40.1],
+        [40.14, 40.56]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Camus aurait sans doute apprécié ta modestie.",
+      "pt": "Camus certamente teria apreciado a sua modéstia.",
+      "say": "[laughs] Camus aurait sans doute apprécié ta modestie.",
+      "times": [
+        [41.71, 42.03],
+        [42.11, 42.35],
+        [42.43, 42.51],
+        [42.59, 42.75],
+        [42.79, 43.15],
+        [43.23, 43.31],
+        [43.39, 44.05]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Il serait resté dîner.",
+      "pt": "Ele teria ficado para jantar.",
+      "times": [
+        [44.44, 44.6],
+        [44.68, 44.92],
+        [45.04, 45.24],
+        [45.28, 45.86]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Je t'opposerai Sartre : nous ne sommes pas condamnés à attendre, nous sommes condamnés à être libres.",
+      "pt": "Vou contrapor Sartre: não estamos condenados a esperar, estamos condenados a ser livres.",
+      "say": "[solemn] Je t'opposerai Sartre : nous ne sommes pas condamnés à attendre, nous sommes condamnés à être libres.",
+      "times": [
+        [46.21, 46.29],
+        [46.37, 46.85],
+        [46.93, 47.83],
+        [47.85, 47.89],
+        [47.97, 48.05],
+        [48.13, 48.37],
+        [48.45, 48.53],
+        [48.61, 48.93],
+        [49.01, 49.05],
+        [49.09, 49.89],
+        [49.93, 50.05],
+        [50.09, 50.29],
+        [50.41, 50.85],
+        [50.93, 51.01],
+        [51.17, 51.33],
+        [51.41, 52.01]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Libres de partir sans payer ?",
+      "pt": "Livres para sair sem pagar?",
+      "say": "[hopeful] Libres de partir sans payer ?",
+      "times": [
+        [52.46, 52.7],
+        [52.78, 52.86],
+        [52.98, 53.18],
+        [53.26, 53.42],
+        [53.58, 53.96]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Libres, et responsables. C'est là toute la difficulté.",
+      "pt": "Livres, e responsáveis. Aí está toda a dificuldade.",
+      "times": [
+        [54.47, 55.03],
+        [55.07, 55.11],
+        [55.19, 56.31],
+        [56.35, 56.47],
+        [56.55, 56.71],
+        [56.79, 56.95],
+        [56.99, 57.03],
+        [57.15, 57.89]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "La liberté coûte donc neuf dollars cinquante, tartine comprise.",
+      "pt": "Então a liberdade custa nove dólares e cinquenta, com a torrada incluída.",
+      "times": [
+        [58.24, 58.32],
+        [58.4, 58.8],
+        [58.84, 59.04],
+        [59.12, 59.36],
+        [59.52, 59.68],
+        [59.76, 60],
+        [60.08, 60.72],
+        [60.8, 61.12],
+        [61.2, 61.78]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "La liberté n'a pas de prix. La tartine, si.",
+      "pt": "A liberdade não tem preço. A torrada tem.",
+      "times": [
+        [62.17, 62.25],
+        [62.33, 62.65],
+        [62.69, 62.89],
+        [62.93, 62.97],
+        [63.05, 63.13],
+        [63.29, 63.85],
+        [63.89, 63.93],
+        [64.01, 64.81],
+        [64.93, 65.29]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Regarde-le. Il joue à être garçon de café, le geste un peu trop vif, le plateau un peu trop haut.",
+      "pt": "Olhe para ele. Ele representa ser garçom, o gesto um pouco vivo demais, a bandeja um pouco alta demais.",
+      "say": "[whispers] Regarde-le. Il joue à être garçon de café, le geste un peu trop vif, le plateau un peu trop haut.",
+      "times": [
+        [65.62, 66.34],
+        [66.74, 66.9],
+        [66.98, 67.14],
+        [67.18, 67.22],
+        [67.34, 67.46],
+        [67.54, 67.78],
+        [67.82, 67.86],
+        [67.94, 68.66],
+        [68.74, 68.82],
+        [68.9, 69.14],
+        [69.18, 69.22],
+        [69.26, 69.34],
+        [69.38, 69.54],
+        [69.62, 70.18],
+        [70.22, 70.26],
+        [70.34, 70.82],
+        [70.9, 70.98],
+        [71.02, 71.1],
+        [71.14, 71.3],
+        [71.38, 71.74]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "L'exemple est de Sartre, Lucas.",
+      "pt": "O exemplo é de Sartre, Lucas.",
+      "say": "[dryly] L'exemple est de Sartre, Lucas.",
+      "times": [
+        [72.27, 72.59],
+        [72.63, 72.67],
+        [72.71, 72.75],
+        [72.91, 73.39],
+        [73.47, 73.95]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "De Sartre ? Dans quel café ?",
+      "pt": "De Sartre? Em que café?",
+      "say": "[surprised] De Sartre ? Dans quel café ?",
+      "times": [
+        [74.28, 74.36],
+        [74.44, 75.29],
+        [75.35, 75.4],
+        [75.48, 75.56],
+        [75.64, 76.22]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Dans « L'Être et le Néant ». Ce n'est pas un café.",
+      "pt": "Em “O Ser e o Nada”. Não é um café.",
+      "times": [
+        [76.61, 76.85],
+        [77.09, 77.33],
+        [77.41, 77.45],
+        [77.49, 77.57],
+        [77.65, 78.37],
+        [78.41, 78.45],
+        [78.53, 78.61],
+        [78.69, 78.77],
+        [78.85, 78.89],
+        [78.93, 79.37]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Ah ? J'ai cru que la pensée était mienne. Peut-être toute pensée n'est-elle qu'un emprunt.",
+      "pt": "Ah? Pensei que o pensamento fosse meu. Talvez todo pensamento não passe de um empréstimo.",
+      "times": [
+        [79.74, 80.41],
+        [80.43, 80.54],
+        [80.62, 80.7],
+        [80.74, 80.78],
+        [80.86, 80.94],
+        [81.02, 81.26],
+        [81.38, 81.5],
+        [81.61, 81.9],
+        [82.38, 82.78],
+        [82.94, 83.1],
+        [83.18, 83.5],
+        [83.58, 83.9],
+        [83.94, 84.06],
+        [84.14, 84.66]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "« Encore eût-il fallu que nous le sussions », dirait un auteur classique.",
+      "pt": "“Ainda teria sido preciso que o soubéssemos”, diria um autor clássico.",
+      "times": [
+        [85.05, 85.51],
+        [85.56, 85.83],
+        [85.91, 86.07],
+        [86.15, 86.23],
+        [86.27, 86.39],
+        [86.47, 86.55],
+        [86.59, 87.31],
+        [87.35, 87.67],
+        [87.71, 87.75],
+        [87.83, 88.07],
+        [88.15, 88.71]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "À tes souhaits.",
+      "pt": "Saúde.",
+      "say": "[politely] À tes souhaits.",
+      "times": [
+        [89.26, 89.28],
+        [89.36, 89.44],
+        [89.48, 90.1]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "C'était un subjonctif imparfait.",
+      "pt": "Era um subjuntivo imperfeito.",
+      "say": "[sighs] C'était un subjonctif imparfait.",
+      "times": [
+        [91.05, 91.37],
+        [91.45, 91.53],
+        [91.61, 92.09],
+        [92.17, 92.95]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "On dirait plutôt un rhume.",
+      "pt": "Parece mais um resfriado.",
+      "times": [
+        [93.22, 93.38],
+        [93.46, 93.62],
+        [93.66, 93.94],
+        [94.02, 94.1],
+        [94.18, 94.7]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "C'est sans doute la seule fois de ma vie que je pourrai le placer.",
+      "pt": "Deve ser a única vez na vida em que vou poder usar isso.",
+      "times": [
+        [95.07, 95.23],
+        [95.31, 95.39],
+        [95.44, 95.55],
+        [95.67, 95.79],
+        [95.83, 96.03],
+        [96.11, 96.19],
+        [96.23, 96.27],
+        [96.31, 96.35],
+        [96.43, 96.59],
+        [96.63, 96.67],
+        [96.75, 96.83],
+        [96.91, 97.07],
+        [97.11, 97.15],
+        [97.35, 97.73]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Savoure-le, alors. L'instant est absurde, donc précieux.",
+      "pt": "Então saboreie. O instante é absurdo, logo, precioso.",
+      "times": [
+        [98.12, 98.73],
+        [98.79, 99.48],
+        [99.52, 99.88],
+        [99.96, 100.04],
+        [100.16, 100.84],
+        [100.92, 101.16],
+        [101.4, 102.06]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Ce qui est précieux, c'est mon métro. Le dernier passe dans vingt minutes.",
+      "pt": "Precioso é o meu metrô. O último passa em vinte minutos.",
+      "times": [
+        [102.37, 102.53],
+        [102.57, 102.61],
+        [102.69, 102.77],
+        [102.85, 103.49],
+        [103.54, 103.65],
+        [103.73, 103.81],
+        [103.85, 104.61],
+        [104.65, 104.69],
+        [104.77, 105.09],
+        [105.14, 105.25],
+        [105.29, 105.41],
+        [105.49, 105.61],
+        [105.65, 106.23]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "L'urgence est une invention de ceux qui ont un métro.",
+      "pt": "A urgência é uma invenção de quem tem metrô para pegar.",
+      "times": [
+        [106.54, 107.02],
+        [107.06, 107.1],
+        [107.18, 107.26],
+        [107.3, 107.74],
+        [107.86, 107.98],
+        [108.02, 108.14],
+        [108.18, 108.22],
+        [108.3, 108.38],
+        [108.46, 108.54],
+        [108.59, 109.08]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Et la patience, une invention de ceux qui ont gardé leur manteau. J'ai froid. Agis !",
+      "pt": "E a paciência, uma invenção de quem ficou de casaco. Estou com frio. Faça alguma coisa!",
+      "times": [
+        [109.35, 109.43],
+        [109.51, 109.59],
+        [109.71, 110.39],
+        [110.47, 110.55],
+        [110.59, 111.03],
+        [111.11, 111.19],
+        [111.23, 111.35],
+        [111.39, 111.43],
+        [111.51, 111.59],
+        [111.67, 111.91],
+        [111.99, 112.07],
+        [112.15, 112.95],
+        [112.99, 113.19],
+        [113.23, 113.83],
+        [113.95, 114.51]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "Monsieur ! Une question : votre indifférence est-elle un choix ou une fatalité ?",
+      "pt": "Senhor! Uma pergunta: a sua indiferença é uma escolha ou uma fatalidade?",
+      "say": "[solemn] Monsieur ! Une question : votre indifférence est-elle un choix ou une fatalité ?",
+      "times": [
+        [114.87, 115.65],
+        [115.71, 115.76],
+        [115.96, 116.75],
+        [116.77, 116.96],
+        [117.04, 117.52],
+        [117.6, 117.76],
+        [117.84, 117.92],
+        [118, 118.24],
+        [118.56, 118.64],
+        [118.72, 118.8],
+        [118.96, 119.44]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Serveur",
+      "text": "Ni l'un ni l'autre, monsieur. J'attends.",
+      "pt": "Nem uma coisa nem outra, senhor. Estou esperando.",
+      "say": "[calmly] Ni l'un ni l'autre, monsieur. J'attends.",
+      "times": [
+        [120.14, 120.17],
+        [120.22, 120.33],
+        [120.37, 120.41],
+        [120.49, 120.81],
+        [120.89, 121.77],
+        [121.85, 122.45]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Lucas",
+      "text": "Vous aussi ! Vous attendez quoi ?",
+      "pt": "O senhor também! O que está esperando?",
+      "say": "[surprised] Vous aussi ! Vous attendez quoi ?",
+      "times": [
+        [122.9, 123.06],
+        [123.18, 123.9],
+        [123.94, 124.02],
+        [124.18, 124.42],
+        [124.54, 124.95]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Serveur",
+      "text": "Que vous demandiez l'addition. Depuis quarante minutes, vous levez la main pour parler de Sisyphe.",
+      "pt": "Que os senhores peçam a conta. Há quarenta minutos, o senhor levanta a mão para falar de Sísifo.",
+      "say": "[dryly] Que vous demandiez l'addition. Depuis quarante minutes, vous levez la main pour parler de Sisyphe.",
+      "times": [
+        [125.3, 125.32],
+        [125.39, 125.47],
+        [125.55, 125.87],
+        [125.95, 126.99],
+        [127.07, 127.31],
+        [127.39, 127.71],
+        [127.79, 128.35],
+        [128.39, 128.43],
+        [128.51, 128.75],
+        [128.79, 128.83],
+        [128.91, 129.07],
+        [129.15, 129.31],
+        [129.39, 129.55],
+        [129.63, 129.71],
+        [129.79, 130.43]
+      ]
+    },
+    {
+      "id": "l38",
+      "speaker": "Camille",
+      "text": "Nous attendions celui qui nous attendait.",
+      "pt": "Estávamos esperando quem esperava por nós.",
+      "say": "[groans] Nous attendions celui qui nous attendait.",
+      "times": [
+        [131.72, 131.8],
+        [131.96, 132.36],
+        [132.48, 132.76],
+        [132.84, 132.92],
+        [132.96, 133.08],
+        [133.16, 133.8]
+      ]
+    },
+    {
+      "id": "l39",
+      "speaker": "Lucas",
+      "text": "C'est vertigineux. L'enfer, ce n'est donc pas les autres : c'est de ne rien leur demander.",
+      "pt": "É vertiginoso. Então o inferno não são os outros: é não lhes pedir nada.",
+      "say": "[solemn] C'est vertigineux. L'enfer, ce n'est donc pas les autres : c'est de ne rien leur demander.",
+      "times": [
+        [134.29, 134.45],
+        [134.61, 135.89],
+        [135.93, 136.69],
+        [136.73, 136.77],
+        [136.85, 136.93],
+        [137.01, 137.17],
+        [137.21, 137.25],
+        [137.33, 137.49],
+        [137.61, 138.32],
+        [138.34, 138.45],
+        [138.49, 138.53],
+        [138.61, 138.69],
+        [138.77, 139.01],
+        [139.09, 139.17],
+        [139.25, 139.91]
+      ]
+    },
+    {
+      "id": "l40",
+      "speaker": "Serveur",
+      "text": "Monsieur, je travaille ici depuis trente ans. Des philosophes, j'en ai vu passer.",
+      "pt": "Senhor, trabalho aqui há trinta anos. Já vi passar muito filósofo.",
+      "times": [
+        [140.22, 140.94],
+        [141.02, 141.1],
+        [141.18, 141.5],
+        [141.62, 141.74],
+        [141.82, 142.06],
+        [142.14, 142.38],
+        [142.46, 143.1],
+        [143.14, 143.18],
+        [143.26, 144.06],
+        [144.11, 144.22],
+        [144.26, 144.3],
+        [144.38, 144.46],
+        [144.58, 145.08]
+      ]
+    },
+    {
+      "id": "l41",
+      "speaker": "Lucas",
+      "text": "Et que vous ont-ils appris ?",
+      "pt": "E o que eles lhe ensinaram?",
+      "times": [
+        [145.35, 145.51],
+        [145.55, 145.59],
+        [145.67, 145.75],
+        [145.83, 146.07],
+        [146.11, 146.5]
+      ]
+    },
+    {
+      "id": "l42",
+      "speaker": "Serveur",
+      "text": "Qu'ils oublient toujours le pourboire.",
+      "pt": "Que eles sempre esquecem a gorjeta.",
+      "say": "[dryly] Qu'ils oublient toujours le pourboire.",
+      "times": [
+        [146.95, 147.12],
+        [147.2, 147.52],
+        [147.57, 147.84],
+        [147.88, 147.92],
+        [148.08, 148.8]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quelle idée Camille emprunte-t-elle à Sartre ?",
+      "options": [
+        "Le temps n'existe pas.",
+        "L'homme est condamné à être libre.",
+        "La vie est un rocher."
+      ],
+      "answer": "L'homme est condamné à être libre.",
+      "why": "Nous sommes condamnés à être libres.",
+      "lineId": "l15"
+    },
+    {
+      "text": "De qui vient l'exemple du garçon de café ?",
+      "options": [
+        "De Lucas",
+        "De Camus",
+        "De Sartre"
+      ],
+      "answer": "De Sartre",
+      "why": "O exemplo está em L'Être et le Néant, de Sartre.",
+      "lineId": "l21"
+    },
+    {
+      "text": "Quelle est l'ironie de la situation ?",
+      "options": [
+        "Le serveur est philosophe à la Sorbonne.",
+        "L'addition était déjà payée.",
+        "Les clients attendaient le serveur, qui les attendait."
+      ],
+      "answer": "Les clients attendaient le serveur, qui les attendait.",
+      "why": "J'attends que vous demandiez l'addition.",
+      "lineId": "l37"
+    }
+  ],
+  "choice": {
+    "prompt": "O garçom pergunta qual é, afinal, a tese da noite. Ouça e escolha.",
+    "caller": "Serveur",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-83-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Serveur",
+        "text": "Résumez, monsieur. En une phrase. Je ferme dans dix minutes.",
+        "pt": "Resuma, senhor. Em uma frase. Vou fechar em dez minutos.",
+        "times": [
+          [0.3, 0.82],
+          [0.86, 1.26],
+          [1.58, 1.66],
+          [1.74, 1.82],
+          [1.9, 2.5],
+          [2.7, 2.78],
+          [2.86, 3.1],
+          [3.14, 3.26],
+          [3.34, 3.42],
+          [3.62, 4.2]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Notre attente n'était pas une fatalité : nous en étions les auteurs.",
+        "pt": "A nossa espera não era uma fatalidade: éramos os autores dela.",
+        "times": [
+          [4.63, 4.83],
+          [4.87, 5.19],
+          [5.27, 5.51],
+          [5.59, 5.67],
+          [5.75, 5.83],
+          [5.91, 6.91],
+          [6.95, 7.03],
+          [7.11, 7.19],
+          [7.27, 7.51],
+          [7.59, 7.67],
+          [7.71, 8.51]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Et aucune révolte ne fut nécessaire. Il suffisait d'une phrase.",
+        "pt": "E nenhuma revolta foi necessária. Bastava uma frase.",
+        "times": [
+          [8.8, 8.96],
+          [9.08, 9.36],
+          [9.44, 9.84],
+          [9.92, 10],
+          [10.04, 10.16],
+          [10.24, 10.88],
+          [11.28, 11.36],
+          [11.44, 11.92],
+          [11.96, 12.16],
+          [12.4, 12.88]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Nous appelons souvent destin ce que nous avons simplement omis de demander.",
+        "pt": "Muitas vezes chamamos de destino o que simplesmente deixamos de pedir.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Serveur",
+            "text": "C'est juste. Je l'écrirai au-dessus du bar. Quarante-deux dollars, s'il vous plaît.",
+            "pt": "Exato. Vou escrever isso em cima do balcão. Quarenta e dois dólares, por favor.",
+            "say": "[warmly] C'est juste. Je l'écrirai au-dessus du bar. Quarante-deux dollars, s'il vous plaît.",
+            "times": [
+              [14.04, 14.2],
+              [14.28, 14.68],
+              [15.08, 15.16],
+              [15.2, 15.64],
+              [15.68, 15.92],
+              [15.96, 16.04],
+              [16.12, 16.44],
+              [16.84, 17.2],
+              [17.24, 17.6],
+              [17.64, 17.72],
+              [17.8, 17.88],
+              [17.92, 18.34]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Lucas",
+            "text": "Le prix de la liberté !",
+            "pt": "O preço da liberdade!",
+            "times": [
+              [18.61, 18.85],
+              [18.93, 19.17],
+              [19.21, 19.25],
+              [19.33, 19.41],
+              [19.57, 20.45]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "L'homme est le jouet d'un destin contre lequel il ne peut rien.",
+        "pt": "O homem é o brinquedo de um destino contra o qual nada pode.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Serveur",
+            "text": "Le destin, monsieur, avait un stylo et un carnet. Il attendait un signe.",
+            "pt": "O destino, senhor, tinha uma caneta e um bloquinho. Estava esperando um sinal.",
+            "say": "[laughs] Le destin, monsieur, avait un stylo et un carnet. Il attendait un signe.",
+            "times": [
+              [22.33, 22.49],
+              [22.57, 22.97],
+              [23.09, 23.61],
+              [23.69, 23.85],
+              [23.93, 24.01],
+              [24.09, 24.49],
+              [24.57, 24.65],
+              [24.69, 24.73],
+              [24.81, 25.69],
+              [25.73, 25.77],
+              [25.85, 26.25],
+              [26.33, 26.41],
+              [26.53, 26.97]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Seule la révolte permet d'obtenir l'addition.",
+        "pt": "Só a revolta permite obter a conta.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "La révolte ? Il nous a offert les cafés, Lucas. Assieds-toi.",
+            "pt": "A revolta? Ele nos ofereceu os cafés, Lucas. Sente-se.",
+            "say": "[surprised] La révolte ? Il nous a offert les cafés, Lucas. Assieds-toi.",
+            "times": [
+              [28.13, 28.21],
+              [28.29, 29.22],
+              [29.28, 29.33],
+              [29.38, 29.49],
+              [29.53, 29.57],
+              [29.65, 29.81],
+              [29.89, 29.97],
+              [30.09, 30.33],
+              [30.37, 31.09],
+              [31.17, 31.97]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

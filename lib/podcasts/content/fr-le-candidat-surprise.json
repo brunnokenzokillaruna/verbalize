@@ -1,0 +1,739 @@
+{
+  "id": "fr-le-candidat-surprise",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-361",
+  "title": "Le candidat surprise",
+  "titlePt": "O candidato surpresa",
+  "goal": "Descubra quem venceu a eleição do prédio.",
+  "image": {
+    "src": "/images/lessons/musica-tema-73.webp",
+    "alt": "Lucas deposita um voto na urna e a praça comemora"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-73.mp3",
+  "duration": 102.37,
+  "words": [
+    {
+      "word": "élire",
+      "pt": "eleger"
+    },
+    {
+      "word": "un bulletin",
+      "pt": "uma cédula de voto"
+    },
+    {
+      "word": "une promesse",
+      "pt": "uma promessa"
+    },
+    {
+      "word": "une majorité",
+      "pt": "uma maioria"
+    }
+  ],
+  "question": {
+    "text": "Pourquoi cette élection est-elle surprenante ?",
+    "options": [
+      "Lucas a triché.",
+      "Un inconnu a obtenu la majorité.",
+      "Personne n'a voté."
+    ],
+    "answer": "Un inconnu a obtenu la majorité.",
+    "why": "Um nome que não estava na lista recebeu mais votos que todos."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Bonsoir ! Soirée électorale dans notre immeuble. Lucas, votre candidature ?",
+      "pt": "Boa noite! Noite eleitoral no nosso prédio. Lucas, a sua candidatura?",
+      "say": "[news anchor voice] Bonsoir ! Soirée électorale dans notre immeuble. Lucas, votre candidature ?",
+      "times": [
+        [5.74, 6.46],
+        [6.52, 6.81],
+        [6.89, 7.45],
+        [7.49, 7.61],
+        [7.69, 7.81],
+        [7.85, 8.57],
+        [8.65, 9.13],
+        [9.17, 9.37],
+        [9.45, 10.17]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Citoyens de l'escalier B ! Si j'avais été élu l'an dernier, l'ascenseur marcherait aujourd'hui !",
+      "pt": "Cidadãos da escada B! Se eu tivesse sido eleito no ano passado, o elevador funcionaria hoje!",
+      "say": "[shouts] Citoyens de l'escalier B ! Si j'avais été élu l'an dernier, l'ascenseur marcherait aujourd'hui !",
+      "times": [
+        [10.74, 11.22],
+        [11.26, 11.3],
+        [11.34, 11.78],
+        [11.86, 12.58],
+        [12.62, 12.66],
+        [12.74, 12.98],
+        [13.1, 13.22],
+        [13.26, 13.46],
+        [13.5, 13.62],
+        [13.7, 14.26],
+        [14.3, 14.9],
+        [14.98, 15.38],
+        [15.46, 16.1]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Tu n'habites plus ici depuis ton déménagement !",
+      "pt": "Você não mora mais aqui desde a sua mudança!",
+      "say": "[laughs] Tu n'habites plus ici depuis ton déménagement !",
+      "times": [
+        [16.79, 16.83],
+        [16.91, 17.23],
+        [17.31, 17.39],
+        [17.51, 17.63],
+        [17.71, 17.87],
+        [17.95, 18.03],
+        [18.07, 18.75]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Cependant, j'y mange tous les soirs. J'ai des droits !",
+      "pt": "No entanto, eu janto aqui todas as noites. Tenho direitos!",
+      "say": "[solemn] Cependant, j'y mange tous les soirs. J'ai des droits !",
+      "times": [
+        [19.32, 20.28],
+        [20.36, 20.52],
+        [20.6, 20.76],
+        [20.8, 20.92],
+        [21, 21.08],
+        [21.12, 21.72],
+        [21.96, 22.12],
+        [22.16, 22.2],
+        [22.28, 22.82]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Et votre programme ?",
+      "pt": "E o seu programa?",
+      "times": [
+        [23.29, 23.41],
+        [23.49, 23.73],
+        [23.81, 24.51]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "D'une part, du fromage gratuit. D'autre part, le silence après vingt-deux heures.",
+      "pt": "Por um lado, queijo grátis. Por outro, silêncio depois das dez.",
+      "times": [
+        [24.78, 25.02],
+        [25.18, 25.58],
+        [25.62, 25.66],
+        [25.74, 26.14],
+        [26.22, 27.02],
+        [27.06, 27.34],
+        [27.5, 27.9],
+        [27.94, 27.98],
+        [28.14, 28.54],
+        [28.66, 28.78],
+        [28.86, 29.18],
+        [29.26, 29.68]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Et qui paiera ce fromage ?",
+      "pt": "E quem vai pagar esse queijo?",
+      "times": [
+        [30.07, 30.31],
+        [30.47, 30.55],
+        [30.63, 30.87],
+        [30.95, 31.03],
+        [31.15, 31.77]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Ceux qui ne l'aiment pas. C'est la solidarité.",
+      "pt": "Os que não gostam. É a solidariedade.",
+      "times": [
+        [32.16, 32.28],
+        [32.32, 32.4],
+        [32.44, 32.48],
+        [32.52, 32.72],
+        [32.8, 32.96],
+        [33.36, 33.44],
+        [33.48, 33.52],
+        [33.68, 34.44]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Monsieur Martin, en revanche, promet de la guitare jusqu'à minuit.",
+      "pt": "O senhor Martin, em compensação, promete violão até a meia-noite.",
+      "times": [
+        [34.89, 35.13],
+        [35.33, 35.61],
+        [35.65, 35.69],
+        [35.77, 36.33],
+        [36.45, 36.65],
+        [36.69, 36.73],
+        [36.81, 36.89],
+        [36.97, 37.37],
+        [37.45, 37.77],
+        [37.89, 38.39]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Voilà un homme dangereux !",
+      "pt": "Eis um homem perigoso!",
+      "say": "[indignant] Voilà un homme dangereux !",
+      "times": [
+        [38.82, 39.14],
+        [39.22, 39.3],
+        [39.38, 39.46],
+        [39.54, 40.2]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Vous l'avez pourtant applaudi dimanche dernier.",
+      "pt": "Mas o senhor aplaudiu no domingo passado.",
+      "say": "[laughs] Vous l'avez pourtant applaudi dimanche dernier.",
+      "times": [
+        [40.99, 41.07],
+        [41.11, 41.39],
+        [41.44, 41.71],
+        [41.83, 42.19],
+        [42.27, 42.51],
+        [42.55, 43.07]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "J'avais froid aux mains.",
+      "pt": "Eu estava com frio nas mãos.",
+      "times": [
+        [43.4, 43.64],
+        [43.72, 43.96],
+        [44.04, 44.12],
+        [44.2, 44.58]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Quant à Nadia, elle veut une piscine sur le toit.",
+      "pt": "Quanto à Nadia, ela quer uma piscina no telhado.",
+      "times": [
+        [44.93, 45.09],
+        [45.13, 45.17],
+        [45.21, 45.81],
+        [45.89, 45.97],
+        [46.01, 46.13],
+        [46.21, 46.29],
+        [46.33, 46.69],
+        [46.77, 46.85],
+        [46.93, 47.01],
+        [47.09, 47.45]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Avec quel budget ?",
+      "pt": "Com que orçamento?",
+      "say": "[sarcastic] Avec quel budget ?",
+      "times": [
+        [47.88, 48.06],
+        [48.14, 48.38],
+        [48.46, 49.06]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Elle propose de vendre l'ascenseur.",
+      "pt": "Ela propõe vender o elevador.",
+      "times": [
+        [49.47, 49.59],
+        [49.67, 49.99],
+        [50.07, 50.15],
+        [50.19, 50.47],
+        [50.5, 51.27]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Il ne marche pas ! Qui l'achèterait ?",
+      "pt": "Ele não funciona! Quem compraria?",
+      "say": "[laughs] Il ne marche pas ! Qui l'achèterait ?",
+      "times": [
+        [52.16, 52.24],
+        [52.32, 52.4],
+        [52.48, 52.8],
+        [52.88, 53.41],
+        [53.47, 53.52],
+        [53.55, 54.3]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Avec le vôtre : celui du fromage.",
+      "pt": "Com o seu: o do queijo.",
+      "times": [
+        [54.69, 54.89],
+        [54.93, 54.97],
+        [55.05, 55.74],
+        [55.8, 55.93],
+        [56.01, 56.09],
+        [56.17, 56.81]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Jamais !",
+      "pt": "Nunca!",
+      "say": "[shouts] Jamais !",
+      "times": [
+        [57.22, 57.84]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Quelle ambiance ! Un dernier mot pour les indécis ?",
+      "pt": "Que clima! Uma última palavra para os indecisos?",
+      "times": [
+        [58.23, 58.43],
+        [58.51, 59.6],
+        [59.66, 59.71],
+        [59.75, 60.03],
+        [60.11, 60.19],
+        [60.23, 60.27],
+        [60.35, 60.43],
+        [60.51, 61.09]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Votez avec le cœur. Ou, du moins, avec l'estomac !",
+      "pt": "Votem com o coração. Ou, pelo menos, com o estômago!",
+      "say": "[solemn] Votez avec le cœur. Ou, du moins, avec l'estomac !",
+      "times": [
+        [61.48, 61.8],
+        [61.92, 62.04],
+        [62.08, 62.12],
+        [62.2, 63.08],
+        [63.12, 63.4],
+        [63.64, 63.72],
+        [63.8, 64.24],
+        [64.44, 64.68],
+        [64.72, 65.52]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Le vote est terminé. J'ouvre les bulletins !",
+      "pt": "A votação está encerrada. Vou abrir as cédulas!",
+      "times": [
+        [65.89, 65.97],
+        [66.05, 66.21],
+        [66.29, 66.37],
+        [66.53, 67.17],
+        [67.21, 67.49],
+        [67.57, 67.65],
+        [67.77, 68.26]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Je suis serein.",
+      "pt": "Estou sereno.",
+      "say": "[confident] Je suis serein.",
+      "times": [
+        [68.62, 68.7],
+        [68.78, 69.02],
+        [69.06, 69.56]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Nadia, deux voix. Monsieur Martin, trois voix. Lucas… une voix.",
+      "pt": "Nadia, dois votos. Senhor Martin, três votos. Lucas... um voto.",
+      "say": "[solemn] Nadia, deux voix. Monsieur Martin, trois voix. Lucas… une voix.",
+      "times": [
+        [70.07, 70.95],
+        [70.99, 71.11],
+        [71.19, 71.91],
+        [71.95, 72.23],
+        [72.47, 73.03],
+        [73.11, 73.27],
+        [73.35, 74.23],
+        [74.35, 75.35],
+        [75.43, 75.51],
+        [75.59, 76.07]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Une seule ? Et la tienne ?",
+      "pt": "Um só? E o seu?",
+      "say": "[shocked] Une seule ? Et la tienne ?",
+      "times": [
+        [76.4, 76.56],
+        [76.64, 77.47],
+        [77.49, 77.52],
+        [77.6, 77.68],
+        [77.72, 78.24]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Le vote est secret. Néanmoins, il reste neuf bulletins, avec le même nom.",
+      "pt": "O voto é secreto. Todavia, restam nove cédulas, com o mesmo nome.",
+      "times": [
+        [78.73, 78.81],
+        [78.89, 79.05],
+        [79.09, 79.13],
+        [79.21, 80.01],
+        [80.05, 80.73],
+        [80.81, 80.89],
+        [81.09, 81.29],
+        [81.37, 81.53],
+        [81.61, 82.33],
+        [82.45, 82.57],
+        [82.65, 82.73],
+        [82.81, 82.89],
+        [82.97, 83.33]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Neuf ! Un candidat qui n'était pas sur la liste ?",
+      "pt": "Nove! Um candidato que não estava na lista?",
+      "say": "[confused] Neuf ! Un candidat qui n'était pas sur la liste ?",
+      "times": [
+        [83.7, 84.61],
+        [84.63, 84.66],
+        [84.74, 85.14],
+        [85.18, 85.22],
+        [85.26, 85.54],
+        [85.62, 85.7],
+        [85.78, 85.86],
+        [85.9, 85.94],
+        [86.1, 86.48]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Si les gens avaient écouté vos discours, ils voteraient peut-être pour vous. Mais ils ont choisi quelqu'un qui ne parle jamais.",
+      "pt": "Se as pessoas tivessem ouvido os discursos de vocês, talvez votassem em vocês. Mas escolheram alguém que nunca fala.",
+      "say": "[laughs] Si les gens avaient écouté vos discours, ils voteraient peut-être pour vous. Mais ils ont choisi quelqu'un qui ne parle jamais.",
+      "times": [
+        [87.31, 87.39],
+        [87.47, 87.55],
+        [87.63, 87.71],
+        [87.79, 87.95],
+        [88.03, 88.27],
+        [88.35, 88.43],
+        [88.51, 89.31],
+        [89.35, 89.39],
+        [89.47, 89.79],
+        [89.83, 90.19],
+        [90.27, 90.43],
+        [90.55, 91.07],
+        [91.19, 91.31],
+        [91.39, 91.47],
+        [91.55, 91.63],
+        [91.67, 91.87],
+        [91.95, 92.27],
+        [92.35, 92.43],
+        [92.51, 92.59],
+        [92.67, 92.91],
+        [92.99, 93.45]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Donc, si je m'étais tu, je serais élu aujourd'hui ?",
+      "pt": "Então, se eu tivesse ficado quieto, eu estaria eleito hoje?",
+      "say": "[sighs] Donc, si je m'étais tu, je serais élu aujourd'hui ?",
+      "times": [
+        [94.96, 95.48],
+        [95.56, 95.64],
+        [95.72, 95.76],
+        [95.8, 96.04],
+        [96.12, 96.68],
+        [96.76, 96.84],
+        [96.88, 97.08],
+        [97.12, 97.32],
+        [97.4, 97.88]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Nous ne le saurons jamais. Vous n'avez jamais essayé.",
+      "pt": "Nunca vamos saber. O senhor nunca tentou.",
+      "times": [
+        [98.37, 98.45],
+        [98.49, 98.53],
+        [98.61, 98.65],
+        [98.69, 99.01],
+        [99.09, 99.73],
+        [99.77, 99.81],
+        [99.89, 100.21],
+        [100.29, 100.45],
+        [100.53, 101.17]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quelle objection Camille fait-elle à Lucas ?",
+      "options": [
+        "Il parle trop.",
+        "Il n'a pas de programme.",
+        "Il n'habite plus dans l'immeuble."
+      ],
+      "answer": "Il n'habite plus dans l'immeuble.",
+      "why": "Tu n'habites plus ici depuis ton déménagement.",
+      "lineId": "l5"
+    },
+    {
+      "text": "Que promet monsieur Martin ?",
+      "options": [
+        "Du fromage gratuit",
+        "Une piscine",
+        "De la guitare jusqu'à minuit"
+      ],
+      "answer": "De la guitare jusqu'à minuit",
+      "why": "O oposto do silêncio que Lucas promete.",
+      "lineId": "l11"
+    },
+    {
+      "text": "Combien de voix Lucas a-t-il obtenues ?",
+      "options": [
+        "Deux",
+        "Trois",
+        "Une"
+      ],
+      "answer": "Une",
+      "why": "E tudo indica que foi a dele mesmo.",
+      "lineId": "l25"
+    }
+  ],
+  "choice": {
+    "prompt": "Aposte: quem ganhou a eleição?",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-73-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Quelqu'un qui ne parle jamais ? Quel est son programme ?",
+        "pt": "Alguém que nunca fala? Qual é o programa dele?",
+        "times": [
+          [0.3, 0.62],
+          [0.66, 0.7],
+          [0.78, 0.86],
+          [0.94, 1.1],
+          [1.18, 1.78],
+          [1.98, 2.06],
+          [2.14, 2.22],
+          [2.26, 2.3],
+          [2.38, 3.11]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Aucun. Il dort dans le hall, il écoute tout le monde et il ne promet rien.",
+        "pt": "Nenhum. Ele dorme no hall, ouve todo mundo e não promete nada.",
+        "times": [
+          [3.48, 3.91],
+          [4.23, 4.39],
+          [4.47, 4.63],
+          [4.67, 4.79],
+          [4.83, 4.87],
+          [4.95, 5.43],
+          [5.51, 5.59],
+          [5.75, 5.91],
+          [5.99, 6.07],
+          [6.11, 6.15],
+          [6.23, 6.55],
+          [6.63, 6.71],
+          [6.75, 6.79],
+          [6.87, 6.95],
+          [7.03, 7.35],
+          [7.51, 8.03]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "En revanche, il a déjà été arrêté pour vol.",
+        "pt": "Em compensação, já foi preso por roubo.",
+        "times": [
+          [8.4, 8.46],
+          [8.56, 9.2],
+          [9.24, 9.28],
+          [9.36, 9.44],
+          [9.52, 9.68],
+          [9.8, 9.92],
+          [10.04, 10.32],
+          [10.4, 10.48],
+          [10.64, 11.04]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Croissant",
+        "pt": "O Croissant",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Battu par un chat ! Si j'avais dormi dans le hall, je serais président !",
+            "pt": "Derrotado por um gato! Se eu tivesse dormido no hall, seria presidente!",
+            "say": "[shocked] Battu par un chat ! Si j'avais dormi dans le hall, je serais président !",
+            "times": [
+              [12.2, 12.52],
+              [12.6, 12.76],
+              [12.8, 12.84],
+              [13, 13.76],
+              [13.8, 13.88],
+              [13.92, 14.12],
+              [14.16, 14.36],
+              [14.4, 14.48],
+              [14.52, 14.6],
+              [14.68, 15.08],
+              [15.16, 15.24],
+              [15.28, 15.48],
+              [15.6, 16.24]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Camille",
+            "text": "Il prend la parole… Non. Il bâille. Quel homme d'État !",
+            "pt": "Ele vai tomar a palavra... Não. Está bocejando. Que estadista!",
+            "times": [
+              [16.61, 16.77],
+              [16.85, 17.01],
+              [17.05, 17.09],
+              [17.17, 17.73],
+              [18.21, 18.53],
+              [18.93, 19.01],
+              [19.09, 19.69],
+              [19.89, 20.13],
+              [20.21, 20.37],
+              [20.41, 21.01]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le gardien",
+        "pt": "O zelador",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Le gardien parle du matin au soir ! Écoute encore !",
+            "pt": "O zelador fala de manhã à noite! Ouça de novo!",
+            "say": "[laughs] Le gardien parle du matin au soir ! Écoute encore !",
+            "times": [
+              [22.81, 22.89],
+              [22.97, 23.37],
+              [23.45, 23.69],
+              [23.77, 23.85],
+              [24.01, 24.33],
+              [24.41, 24.49],
+              [24.57, 25.34],
+              [25.4, 25.61],
+              [25.69, 26.41]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le facteur",
+        "pt": "O carteiro",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Le facteur, voleur ? Jamais ! Écoute encore !",
+            "pt": "O carteiro, ladrão? Nunca! Ouça de novo!",
+            "say": "[laughs] Le facteur, voleur ? Jamais ! Écoute encore !",
+            "times": [
+              [28.13, 28.21],
+              [28.37, 29.09],
+              [29.13, 30.05],
+              [30.13, 30.82],
+              [30.88, 31.09],
+              [31.21, 31.89]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -31,7 +31,7 @@ export function VocabListRow({ item, language, urgent = false, onEnrich, enrichi
         boxShadow: urgent ? '0 0 0 2px var(--color-error-bg)' : undefined,
       }}
     >
-      <AudioPlayerButton text={item.word} language={language} size="sm" />
+      <AudioPlayerButton text={item.word} language={language} size="sm" savedWord />
 
       <div className="min-w-0 flex-1">
         <div className="flex min-w-0 items-center gap-2">

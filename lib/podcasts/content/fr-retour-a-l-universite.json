@@ -1,0 +1,769 @@
+{
+  "id": "fr-retour-a-l-universite",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-295",
+  "title": "Retour à l'université",
+  "titlePt": "De volta à universidade",
+  "goal": "Descubra que curso o Lucas anda fazendo há um mês.",
+  "image": {
+    "src": "/images/lessons/musica-tema-60.webp",
+    "alt": "Lucas chega correndo ao auditório onde Camille está com um caderno"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-60.mp3",
+  "duration": 99.84,
+  "words": [
+    {
+      "word": "s'inscrire",
+      "pt": "inscrever-se"
+    },
+    {
+      "word": "un amphi",
+      "pt": "um anfiteatro"
+    },
+    {
+      "word": "un examen",
+      "pt": "uma prova"
+    },
+    {
+      "word": "un étudiant",
+      "pt": "um estudante"
+    }
+  ],
+  "question": {
+    "text": "Que découvre Lucas dans l'amphi ?",
+    "options": [
+      "Il a suivi le mauvais cours pendant un mois.",
+      "Il a raté l'examen.",
+      "Le professeur est malade."
+    ],
+    "answer": "Il a suivi le mauvais cours pendant un mois.",
+    "why": "Ele queria informática e estudou a história do queijo."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Alors, ton cours d'informatique ? Je pense que c'est une bonne idée.",
+      "pt": "E o seu curso de informática? Acho uma boa ideia.",
+      "say": "[cheerfully] Alors, ton cours d'informatique ? Je pense que c'est une bonne idée.",
+      "times": [
+        [5.53, 5.97],
+        [6.09, 6.25],
+        [6.3, 6.41],
+        [6.46, 7.5],
+        [7.56, 7.61],
+        [7.69, 7.85],
+        [7.89, 7.93],
+        [7.98, 8.09],
+        [8.17, 8.25],
+        [8.29, 8.41],
+        [8.57, 8.99]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Oui, mais je ne pense pas que ce soit facile.",
+      "pt": "Sim, mas não acho que seja fácil.",
+      "say": "[hesitates] Oui, mais je ne pense pas que ce soit facile.",
+      "times": [
+        [9.46, 10.1],
+        [10.18, 10.5],
+        [10.82, 10.9],
+        [10.98, 11.06],
+        [11.17, 11.38],
+        [11.42, 11.46],
+        [11.5, 11.54],
+        [11.62, 11.7],
+        [11.74, 11.94],
+        [12.06, 12.64]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Pourquoi ?",
+      "pt": "Por quê?",
+      "times": [
+        [12.99, 13.69]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "On n'a pas encore parlé d'ordinateurs.",
+      "pt": "Ainda não falamos de computadores.",
+      "times": [
+        [13.96, 14.04],
+        [14.09, 14.2],
+        [14.24, 14.28],
+        [14.36, 14.6],
+        [14.68, 14.84],
+        [14.88, 15.8]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "En un mois ?",
+      "pt": "Em um mês?",
+      "say": "[surprised] En un mois ?",
+      "times": [
+        [16.34, 16.37],
+        [16.45, 16.61],
+        [16.69, 17.45]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Non. Le professeur commence par l'histoire, pour que nous comprenions les bases.",
+      "pt": "Não. O professor começa pela história, para que a gente entenda as bases.",
+      "times": [
+        [18, 18.22],
+        [18.26, 18.3],
+        [18.38, 18.78],
+        [18.86, 19.18],
+        [19.22, 19.26],
+        [19.34, 20.14],
+        [20.18, 20.22],
+        [20.26, 20.3],
+        [20.38, 20.46],
+        [20.58, 20.94],
+        [21.02, 21.1],
+        [21.3, 21.62]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "L'histoire de quoi ?",
+      "pt": "A história de quê?",
+      "times": [
+        [21.99, 22.47],
+        [22.55, 22.63],
+        [22.71, 23.16]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Du Moyen Âge. Les moines, les vaches, les caves…",
+      "pt": "Da Idade Média. Os monges, as vacas, as adegas...",
+      "say": "[dreamy] Du Moyen Âge. Les moines, les vaches, les caves…",
+      "times": [
+        [23.65, 23.68],
+        [23.76, 24.08],
+        [24.16, 25.04],
+        [25.12, 25.2],
+        [25.28, 26],
+        [26.08, 26.16],
+        [26.32, 27.12],
+        [27.24, 27.36],
+        [27.4, 28.12]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Les vaches ? Dans un cours d'informatique ?",
+      "pt": "Vacas? Num curso de informática?",
+      "say": "[confused] Les vaches ? Dans un cours d'informatique ?",
+      "times": [
+        [28.57, 28.73],
+        [28.81, 29.69],
+        [29.77, 29.85],
+        [29.93, 30.01],
+        [30.05, 30.17],
+        [30.25, 31.22]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Je crois que c'est une métaphore.",
+      "pt": "Acho que é uma metáfora.",
+      "say": "[confident] Je crois que c'est une métaphore.",
+      "times": [
+        [31.62, 31.7],
+        [31.78, 31.94],
+        [31.98, 32.02],
+        [32.07, 32.18],
+        [32.26, 32.34],
+        [32.39, 33.08]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Et les autres étudiants, qu'est-ce qu'ils en pensent ?",
+      "pt": "E os outros alunos, o que acham?",
+      "times": [
+        [33.55, 33.63],
+        [33.71, 33.79],
+        [33.87, 34.03],
+        [34.11, 34.83],
+        [34.86, 34.99],
+        [35.04, 35.15],
+        [35.23, 35.31],
+        [35.39, 36.01]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Ils portent tous des bottes. Je crois que c'est la mode.",
+      "pt": "Todos usam botas. Acho que está na moda.",
+      "times": [
+        [36.28, 36.44],
+        [36.52, 36.76],
+        [36.8, 37],
+        [37.08, 37.16],
+        [37.24, 37.8],
+        [37.88, 37.96],
+        [38, 38.12],
+        [38.16, 38.2],
+        [38.23, 38.28],
+        [38.36, 38.4],
+        [38.44, 38.84]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Des bottes ? En classe ?",
+      "pt": "Botas? Na aula?",
+      "times": [
+        [39.33, 39.57],
+        [39.65, 40.42],
+        [40.48, 40.53],
+        [40.61, 41.33]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Et des tabliers blancs. Les informaticiens sont très propres.",
+      "pt": "E aventais brancos. O pessoal da informática é muito limpo.",
+      "times": [
+        [41.66, 41.74],
+        [41.82, 41.9],
+        [41.98, 42.38],
+        [42.42, 43.02],
+        [43.1, 43.18],
+        [43.26, 43.9],
+        [43.94, 44.14],
+        [44.18, 44.38],
+        [44.5, 44.86]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Et tu prends des notes ?",
+      "pt": "E você toma notas?",
+      "times": [
+        [45.27, 45.51],
+        [45.59, 45.67],
+        [45.75, 45.91],
+        [45.95, 45.99],
+        [46.07, 46.53]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Bien sûr ! « Les données doivent vieillir six mois dans un endroit frais ».",
+      "pt": "Claro! “Os dados devem envelhecer seis meses num lugar fresco”.",
+      "say": "[proud] Bien sûr ! « Les données doivent vieillir six mois dans un endroit frais ».",
+      "times": [
+        [46.88, 47.04],
+        [47.12, 47.94],
+        [47.96, 48.16],
+        [48.24, 48.48],
+        [48.56, 48.8],
+        [48.88, 49.28],
+        [49.36, 49.52],
+        [49.56, 49.76],
+        [49.8, 49.92],
+        [50, 50.08],
+        [50.16, 50.48],
+        [50.56, 50.94]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Lucas, je ne crois pas qu'il parle de données !",
+      "pt": "Lucas, não acho que ele esteja falando de dados!",
+      "say": "[laughs] Lucas, je ne crois pas qu'il parle de données !",
+      "times": [
+        [51.85, 52.41],
+        [52.49, 52.57],
+        [52.61, 52.65],
+        [52.73, 52.97],
+        [53.01, 53.05],
+        [53.13, 53.37],
+        [53.45, 53.61],
+        [53.65, 53.69],
+        [53.77, 54.39]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Il dit qu'il faut les retourner tous les jours, pour qu'elles respirent.",
+      "pt": "Ele diz que é preciso virá-los todos os dias, para que respirem.",
+      "times": [
+        [54.74, 54.82],
+        [54.9, 54.98],
+        [55.02, 55.14],
+        [55.22, 55.3],
+        [55.34, 55.38],
+        [55.46, 55.94],
+        [55.97, 56.02],
+        [56.1, 56.18],
+        [56.26, 56.74],
+        [56.78, 56.82],
+        [56.86, 57.06],
+        [57.22, 57.8]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Retourner des données ?",
+      "pt": "Virar os dados?",
+      "times": [
+        [58.27, 58.83],
+        [58.91, 59.07],
+        [59.19, 59.71]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "C'est de la programmation avancée !",
+      "pt": "É programação avançada!",
+      "say": "[proud] C'est de la programmation avancée !",
+      "times": [
+        [60.04, 60.12],
+        [60.2, 60.23],
+        [60.25, 60.28],
+        [60.36, 61],
+        [61.16, 61.81]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Et ces données, on les sale aussi ?",
+      "pt": "E esses dados, também se põe sal neles?",
+      "say": "[laughs] Et ces données, on les sale aussi ?",
+      "times": [
+        [62.93, 63.01],
+        [63.09, 63.17],
+        [63.25, 63.73],
+        [63.77, 63.81],
+        [63.89, 63.97],
+        [64.05, 64.21],
+        [64.29, 64.81]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Comment tu le sais ? C'était le cours de mardi !",
+      "pt": "Como você sabe? Foi a aula de terça!",
+      "times": [
+        [65.1, 65.26],
+        [65.34, 65.42],
+        [65.46, 65.5],
+        [65.58, 66.09],
+        [66.11, 66.3],
+        [66.34, 66.38],
+        [66.46, 66.54],
+        [66.62, 66.7],
+        [66.83, 67.32]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Et ton ordinateur, il est où, pendant ce temps ?",
+      "pt": "E o seu computador, onde fica enquanto isso?",
+      "times": [
+        [67.75, 67.83],
+        [67.91, 67.99],
+        [68.23, 68.95],
+        [69.03, 69.11],
+        [69.15, 69.19],
+        [69.23, 69.4],
+        [69.46, 69.59],
+        [69.67, 69.75],
+        [69.83, 70.09]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Dans mon sac. Il commence à sentir.",
+      "pt": "Na mochila. Está começando a cheirar.",
+      "times": [
+        [70.48, 70.56],
+        [70.64, 70.72],
+        [70.8, 71.44],
+        [71.52, 71.6],
+        [71.64, 71.92],
+        [71.96, 72],
+        [72.16, 72.66]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Continue, je t'écoute.",
+      "pt": "Continue, estou ouvindo.",
+      "say": "[sighs] Continue, je t'écoute.",
+      "times": [
+        [74.05, 74.57],
+        [74.65, 74.73],
+        [74.76, 75.53]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Hier, on a fait des travaux pratiques. J'ai eu dix-huit sur vingt !",
+      "pt": "Ontem tivemos aula prática. Tirei dezoito de vinte!",
+      "say": "[excited] Hier, on a fait des travaux pratiques. J'ai eu dix-huit sur vingt !",
+      "times": [
+        [75.86, 76.42],
+        [76.5, 76.58],
+        [76.62, 76.66],
+        [76.74, 76.82],
+        [76.9, 76.98],
+        [77.02, 77.3],
+        [77.34, 78.1],
+        [78.14, 78.26],
+        [78.34, 78.58],
+        [78.66, 79.06],
+        [79.22, 79.38],
+        [79.46, 79.79]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "En faisant quoi ?",
+      "pt": "Fazendo o quê?",
+      "say": "[suspicious] En faisant quoi ?",
+      "times": [
+        [80.27, 80.43],
+        [80.47, 80.91],
+        [81.07, 81.56]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "En goûtant.",
+      "pt": "Provando.",
+      "say": "[embarrassed] En goûtant.",
+      "times": [
+        [81.88, 82.04],
+        [82.12, 82.92]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "En goûtant ! Sors de cet amphi avant que l'examen commence !",
+      "pt": "Provando! Saia desse anfiteatro antes que a prova comece!",
+      "say": "[shouts] En goûtant ! Sors de cet amphi avant que l'examen commence !",
+      "times": [
+        [83.25, 83.41],
+        [83.49, 84.56],
+        [84.58, 84.77],
+        [84.85, 84.93],
+        [84.97, 85.09],
+        [85.17, 85.41],
+        [85.45, 85.57],
+        [85.65, 85.69],
+        [85.73, 86.13],
+        [86.21, 86.86]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Attends… C'est écrit sur la porte : « Histoire du fromage ».",
+      "pt": "Espera... Está escrito na porta: “História do queijo”.",
+      "say": "[slowly] Attends… C'est écrit sur la porte : « Histoire du fromage ».",
+      "times": [
+        [87.18, 88.3],
+        [88.38, 88.54],
+        [88.62, 88.86],
+        [88.94, 89.02],
+        [89.1, 89.18],
+        [89.26, 90.08],
+        [90.1, 90.7],
+        [90.86, 90.94],
+        [91.1, 92.04]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Je ne crois pas que ça t'aide avec ton ordinateur !",
+      "pt": "Acho que isso não ajuda com o seu computador!",
+      "say": "[laughs] Je ne crois pas que ça t'aide avec ton ordinateur !",
+      "times": [
+        [92.99, 93.03],
+        [93.11, 93.15],
+        [93.19, 93.43],
+        [93.51, 93.59],
+        [93.67, 93.75],
+        [93.79, 93.83],
+        [93.91, 94.15],
+        [94.23, 94.39],
+        [94.47, 94.55],
+        [94.79, 95.41]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "Non, mais mon frigo sera très bien programmé !",
+      "pt": "Não, mas a minha geladeira vai ficar muito bem programada!",
+      "say": "[proud] Non, mais mon frigo sera très bien programmé !",
+      "times": [
+        [96.03, 96.4],
+        [96.44, 96.52],
+        [96.56, 96.72],
+        [96.76, 97.04],
+        [97.12, 97.44],
+        [97.52, 97.76],
+        [97.81, 97.92],
+        [98.08, 98.64]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Quelle note Lucas a-t-il eue ?",
+      "options": [
+        "Dix sur vingt",
+        "Dix-huit sur vingt",
+        "Huit sur vingt"
+      ],
+      "answer": "Dix-huit sur vingt",
+      "why": "Na França, as notas vão até vinte.",
+      "lineId": "l28"
+    },
+    {
+      "text": "Pourquoi Lucas trouvait-il les vaches normales ?",
+      "options": [
+        "Il pensait que c'était une métaphore.",
+        "Il aime les animaux.",
+        "Le livre en parlait."
+      ],
+      "answer": "Il pensait que c'était une métaphore.",
+      "why": "Je crois que c'est une métaphore.",
+      "lineId": "l12"
+    },
+    {
+      "text": "Que veut Camille ?",
+      "options": [
+        "Qu'il parte avant l'examen",
+        "Qu'il goûte tout",
+        "Qu'il change d'université"
+      ],
+      "answer": "Qu'il parte avant l'examen",
+      "why": "Sors avant que l'examen commence.",
+      "lineId": "l31"
+    }
+  ],
+  "choice": {
+    "prompt": "Lucas precisa decidir o que fazer. Ouça e escolha a frase que diz o que ele quer.",
+    "caller": "Lucas",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-60-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Je pourrais changer de cours, mais il faudrait payer encore deux cents dollars.",
+        "pt": "Eu poderia mudar de curso, mas teria que pagar mais duzentos dólares.",
+        "times": [
+          [0.3, 0.46],
+          [0.5, 0.7],
+          [0.86, 1.02],
+          [1.06, 1.1],
+          [1.14, 1.74],
+          [1.78, 1.86],
+          [1.9, 1.98],
+          [2.02, 2.3],
+          [2.42, 2.54],
+          [2.62, 2.94],
+          [2.98, 3.1],
+          [3.18, 3.34],
+          [3.46, 4.16]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Et puis, je suis le premier de la classe, pour la première fois de ma vie !",
+        "pt": "E, além disso, sou o melhor da turma, pela primeira vez na vida!",
+        "times": [
+          [4.47, 4.55],
+          [4.63, 5.11],
+          [5.15, 5.19],
+          [5.22, 5.27],
+          [5.31, 5.35],
+          [5.43, 5.75],
+          [5.78, 5.8],
+          [5.83, 5.91],
+          [5.95, 6.55],
+          [6.63, 6.71],
+          [6.79, 6.87],
+          [6.95, 7.35],
+          [7.43, 7.51],
+          [7.55, 7.59],
+          [7.63, 7.67],
+          [7.75, 8.32]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "L'informatique, Julien peut me l'expliquer.",
+        "pt": "A informática, o Julien pode me explicar.",
+        "times": [
+          [8.77, 9.84],
+          [9.92, 10.24],
+          [10.28, 10.36],
+          [10.4, 10.43],
+          [10.45, 11.2]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Je change de cours avant qu'il soit trop tard.",
+        "pt": "Vou mudar de curso antes que seja tarde demais.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Deux cents dollars ! C'est quarante fromages, Camille !",
+            "pt": "Duzentos dólares! São quarenta queijos, Camille!",
+            "say": "[sighs] Deux cents dollars ! C'est quarante fromages, Camille !",
+            "times": [
+              [13, 13.16],
+              [13.32, 13.48],
+              [13.56, 14.55],
+              [14.57, 14.76],
+              [14.84, 15.24],
+              [15.32, 15.88],
+              [15.96, 16.52]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "J'arrête tout, pour que Croissant soit content.",
+        "pt": "Vou largar tudo, para que o Croissant fique contente.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Croissant ? Il préfère que tu rapportes des devoirs à la maison !",
+            "pt": "Croissant? Ele prefere que você traga lição para casa!",
+            "say": "[surprised] Croissant ? Il préfère que tu rapportes des devoirs à la maison !",
+            "times": [
+              [17.6, 18.61],
+              [18.67, 18.72],
+              [18.8, 19.04],
+              [19.08, 19.12],
+              [19.2, 19.28],
+              [19.36, 19.68],
+              [19.76, 19.84],
+              [19.92, 20.16],
+              [20.24, 20.29],
+              [20.35, 20.4],
+              [20.44, 21.12]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Je reste, à condition que Julien m'aide en informatique.",
+        "pt": "Eu fico, desde que o Julien me ajude com informática.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "J'ai réussi l'examen ! Je suis diplômé en fromage !",
+            "pt": "Passei na prova! Sou formado em queijo!",
+            "say": "[excited] J'ai réussi l'examen ! Je suis diplômé en fromage !",
+            "times": [
+              [22.2, 22.36],
+              [22.44, 22.72],
+              [22.76, 23.59],
+              [23.61, 23.64],
+              [23.68, 23.88],
+              [23.96, 24.36],
+              [24.44, 24.52],
+              [24.68, 25.4]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Camille",
+            "text": "Enfin un diplôme qui te ressemble !",
+            "pt": "Finalmente um diploma que tem a sua cara!",
+            "times": [
+              [25.73, 26.29],
+              [26.37, 26.45],
+              [26.53, 26.85],
+              [26.89, 26.93],
+              [27.01, 27.09],
+              [27.17, 28.05]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

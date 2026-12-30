@@ -1,0 +1,787 @@
+{
+  "id": "fr-la-poubelle-la-plus-propre",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-259",
+  "title": "La poubelle la plus propre",
+  "titlePt": "A lixeira mais limpa",
+  "goal": "Descubra por que o prédio ganhou o concurso de reciclagem.",
+  "image": {
+    "src": "/images/lessons/musica-tema-54.webp",
+    "alt": "Camille, Lucas e três crianças plantam uma árvore num telhado"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-54.mp3",
+  "duration": 103.1,
+  "words": [
+    {
+      "word": "un concours",
+      "pt": "um concurso"
+    },
+    {
+      "word": "trier",
+      "pt": "separar o lixo"
+    },
+    {
+      "word": "un camion",
+      "pt": "um caminhão"
+    },
+    {
+      "word": "une grève",
+      "pt": "uma greve"
+    },
+    {
+      "word": "le verre",
+      "pt": "o vidro"
+    }
+  ],
+  "question": {
+    "text": "Pourquoi les poubelles des autres immeubles étaient-elles pleines ?",
+    "options": [
+      "Personne ne triait.",
+      "Il y avait eu une fête.",
+      "Le camion n'était pas passé."
+    ],
+    "answer": "Le camion n'était pas passé.",
+    "why": "Havia greve, e o caminhão só passou na rua deles."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Lucas ! Notre immeuble a été choisi ! On a gagné !",
+      "pt": "Lucas! O nosso prédio foi escolhido! Ganhamos!",
+      "say": "[excited] Lucas ! Notre immeuble a été choisi ! On a gagné !",
+      "times": [
+        [5.53, 6.3],
+        [6.36, 6.49],
+        [6.53, 6.73],
+        [6.81, 6.89],
+        [6.97, 7.05],
+        [7.13, 7.82],
+        [7.88, 7.93],
+        [8.01, 8.09],
+        [8.17, 8.81]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Gagné quoi ?",
+      "pt": "Ganhamos o quê?",
+      "times": [
+        [9.22, 9.54],
+        [9.62, 10.12]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Le concours du quartier le plus vert ! Nos poubelles sont presque vides !",
+      "pt": "O concurso do bairro mais verde! As nossas lixeiras estão quase vazias!",
+      "times": [
+        [10.51, 10.59],
+        [10.67, 10.99],
+        [11.07, 11.15],
+        [11.23, 11.47],
+        [11.55, 11.63],
+        [11.71, 11.79],
+        [11.87, 12.56],
+        [12.62, 12.67],
+        [12.72, 12.99],
+        [13.04, 13.15],
+        [13.23, 13.63],
+        [13.79, 14.17]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Grâce à moi ! Je trie tout depuis un mois !",
+      "pt": "Graças a mim! Separo tudo há um mês!",
+      "say": "[proud] Grâce à moi ! Je trie tout depuis un mois !",
+      "times": [
+        [14.64, 14.84],
+        [14.88, 14.92],
+        [15, 15.53],
+        [15.59, 15.64],
+        [15.72, 15.96],
+        [16.04, 16.2],
+        [16.28, 16.6],
+        [16.68, 16.76],
+        [16.84, 17.31]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Grâce à toi ? À cause de toi, une guitare a été jetée avec les cartons !",
+      "pt": "Graças a você? Por sua causa, um violão foi jogado fora com os papelões!",
+      "say": "[annoyed] Grâce à toi ? À cause de toi, une guitare a été jetée avec les cartons !",
+      "times": [
+        [17.86, 18.05],
+        [18.13, 18.21],
+        [18.33, 19.01],
+        [19.09, 19.17],
+        [19.33, 19.49],
+        [19.57, 19.65],
+        [19.77, 19.97],
+        [20.05, 20.13],
+        [20.17, 20.45],
+        [20.49, 20.53],
+        [20.65, 20.77],
+        [20.89, 21.09],
+        [21.21, 21.33],
+        [21.37, 21.41],
+        [21.49, 22.11]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Elle était en bois. Et monsieur Martin l'a retrouvée.",
+      "pt": "Era de madeira. E o senhor Martin o recuperou.",
+      "times": [
+        [22.42, 22.5],
+        [22.54, 22.78],
+        [22.86, 22.94],
+        [23.02, 23.66],
+        [23.7, 23.74],
+        [23.82, 23.98],
+        [24.14, 24.3],
+        [24.34, 24.46],
+        [24.5, 25.14]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Heureusement ! Elle joue mieux, depuis ?",
+      "pt": "Ainda bem! Ela toca melhor agora?",
+      "times": [
+        [25.43, 26.5],
+        [26.52, 26.63],
+        [26.71, 26.79],
+        [26.83, 27.19],
+        [27.27, 27.75]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Non. Mais elle est très propre.",
+      "pt": "Não. Mas está bem limpa.",
+      "times": [
+        [28.16, 28.8],
+        [28.88, 29.12],
+        [29.2, 29.28],
+        [29.36, 29.44],
+        [29.48, 29.6],
+        [29.68, 30.26]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Et ma vieille robe, elle a été recyclée aussi ?",
+      "pt": "E o meu vestido velho, também foi reciclado?",
+      "times": [
+        [30.57, 30.65],
+        [30.69, 30.73],
+        [30.81, 30.97],
+        [31.05, 31.53],
+        [31.61, 31.69],
+        [31.72, 31.74],
+        [31.77, 31.93],
+        [32.01, 32.33],
+        [32.41, 32.91]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Elle a été transformée en rideau. Par Croissant.",
+      "pt": "Foi transformado em cortina. Pelo Croissant.",
+      "times": [
+        [33.22, 33.3],
+        [33.34, 33.38],
+        [33.46, 33.54],
+        [33.78, 34.1],
+        [34.18, 34.26],
+        [34.38, 34.98],
+        [35.06, 35.14],
+        [35.22, 35.82]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Mon rideau est plein de trous !",
+      "pt": "A minha cortina está cheia de buracos!",
+      "say": "[gasps] Mon rideau est plein de trous !",
+      "times": [
+        [36.75, 36.83],
+        [36.95, 37.15],
+        [37.27, 37.39],
+        [37.47, 37.63],
+        [37.71, 37.79],
+        [37.87, 38.45]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "C'est pour laisser passer la lumière. C'est écologique !",
+      "pt": "É para deixar a luz passar. É ecológico!",
+      "times": [
+        [38.8, 38.92],
+        [39, 39.08],
+        [39.13, 39.4],
+        [39.48, 39.64],
+        [39.72, 39.8],
+        [39.85, 40.6],
+        [40.65, 40.76],
+        [40.84, 41.62]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Bon. Le prix sera donné ce soir, devant tout le monde.",
+      "pt": "Bom. O prêmio vai ser entregue hoje à noite, na frente de todo mundo.",
+      "say": "[excited] Bon. Le prix sera donné ce soir, devant tout le monde.",
+      "times": [
+        [42.05, 42.69],
+        [42.73, 42.77],
+        [42.85, 43.01],
+        [43.09, 43.25],
+        [43.33, 43.57],
+        [43.65, 43.73],
+        [43.81, 44.29],
+        [44.37, 44.69],
+        [44.73, 44.77],
+        [44.85, 44.89],
+        [44.93, 45.41]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Je prépare un discours : « Un déchet, c'est une ressource qui s'est perdue ».",
+      "pt": "Vou preparar um discurso: “O lixo é um recurso que se perdeu”.",
+      "say": "[solemn] Je prépare un discours : « Un déchet, c'est une ressource qui s'est perdue ».",
+      "times": [
+        [45.95, 45.98],
+        [46.06, 46.38],
+        [46.42, 46.46],
+        [46.62, 47.68],
+        [47.7, 47.82],
+        [47.9, 48.7],
+        [48.75, 48.86],
+        [48.94, 49.02],
+        [49.1, 49.58],
+        [49.62, 49.66],
+        [49.74, 49.9],
+        [49.98, 50.62]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Et cette phrase, elle a été écrite par qui ?",
+      "pt": "E essa frase, foi escrita por quem?",
+      "say": "[laughs] Et cette phrase, elle a été écrite par qui ?",
+      "times": [
+        [51.71, 51.75],
+        [51.83, 51.99],
+        [52.07, 52.55],
+        [52.63, 52.71],
+        [52.75, 52.79],
+        [52.87, 52.95],
+        [53.03, 53.27],
+        [53.35, 53.43],
+        [53.51, 53.91]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Par moi ! Grâce à une affiche de la mairie.",
+      "pt": "Por mim! Graças a um cartaz da prefeitura.",
+      "times": [
+        [54.32, 54.4],
+        [54.48, 55.09],
+        [55.15, 55.36],
+        [55.39, 55.41],
+        [55.44, 55.52],
+        [55.6, 55.84],
+        [55.88, 55.92],
+        [55.96, 56],
+        [56.08, 56.58]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "C'est beau ! Mais c'est bizarre. Dans l'immeuble d'à côté, les poubelles sont pleines.",
+      "pt": "Bonito! Mas é estranho. No prédio ao lado, as lixeiras estão cheias.",
+      "say": "[confused] C'est beau ! Mais c'est bizarre. Dans l'immeuble d'à côté, les poubelles sont pleines.",
+      "times": [
+        [57.05, 57.21],
+        [57.29, 58.14],
+        [58.2, 58.25],
+        [58.29, 58.41],
+        [58.49, 59.37],
+        [59.41, 59.45],
+        [59.49, 59.77],
+        [59.81, 59.93],
+        [59.97, 60.41],
+        [60.49, 60.57],
+        [60.61, 60.89],
+        [60.93, 61.13],
+        [61.21, 61.73]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Ils ne recyclent rien, les pauvres.",
+      "pt": "Eles não reciclam nada, coitados.",
+      "say": "[sympathetic] Ils ne recyclent rien, les pauvres.",
+      "times": [
+        [62.09, 62.18],
+        [62.22, 62.26],
+        [62.34, 62.82],
+        [62.98, 63.22],
+        [63.3, 63.38],
+        [63.46, 64.02]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Et dans toute la rue de la gare aussi.",
+      "pt": "E em toda a rua da estação também.",
+      "times": [
+        [64.43, 64.51],
+        [64.59, 64.75],
+        [64.8, 64.91],
+        [64.99, 65.03],
+        [65.07, 65.15],
+        [65.19, 65.23],
+        [65.27, 65.31],
+        [65.39, 65.63],
+        [65.75, 66.25]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "On devrait leur donner des cours !",
+      "pt": "Deveríamos dar aulas para eles!",
+      "say": "[proud] On devrait leur donner des cours !",
+      "times": [
+        [66.65, 66.68],
+        [66.76, 66.92],
+        [67, 67.08],
+        [67.12, 67.32],
+        [67.44, 67.56],
+        [67.69, 68.14]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Toi, professeur de poubelle ?",
+      "pt": "Você, professor de lixo?",
+      "say": "[laughs] Toi, professeur de poubelle ?",
+      "times": [
+        [69.25, 69.65],
+        [69.77, 70.13],
+        [70.21, 70.29],
+        [70.33, 70.9]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "« Leçon numéro un : le yaourt se mange avant d'être jeté. »",
+      "pt": "“Lição número um: o iogurte se come antes de ser jogado fora.”",
+      "say": "[solemn] « Leçon numéro un : le yaourt se mange avant d'être jeté. »",
+      "times": [
+        [71.32, 71.66],
+        [71.74, 72.06],
+        [72.14, 72.82],
+        [72.86, 72.94],
+        [73.02, 73.42],
+        [73.5, 73.58],
+        [73.66, 74.06],
+        [74.14, 74.46],
+        [74.54, 74.78],
+        [74.86, 75.41]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Qui jette un yaourt plein ?",
+      "pt": "Quem joga fora um iogurte cheio?",
+      "times": [
+        [75.86, 75.91],
+        [75.99, 76.23],
+        [76.27, 76.31],
+        [76.39, 76.71],
+        [76.87, 77.37]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Moi, la semaine dernière. Il bougeait.",
+      "pt": "Eu, na semana passada. Ele estava se mexendo.",
+      "times": [
+        [77.76, 78.16],
+        [78.2, 78.24],
+        [78.32, 78.52],
+        [78.56, 79.36],
+        [79.4, 79.44],
+        [79.52, 80.14]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Attends, je lis le journal. « À cause d'une grève, les déchets n'ont pas été ramassés cette semaine. »",
+      "pt": "Espera, estou lendo o jornal. “Por causa de uma greve, o lixo não foi recolhido esta semana.”",
+      "say": "[worried] Attends, je lis le journal. « À cause d'une grève, les déchets n'ont pas été ramassés cette semaine. »",
+      "times": [
+        [80.49, 81.05],
+        [81.13, 81.21],
+        [81.29, 81.37],
+        [81.4, 81.42],
+        [81.45, 82.57],
+        [82.61, 82.73],
+        [82.81, 83.05],
+        [83.09, 83.29],
+        [83.37, 84.09],
+        [84.17, 84.25],
+        [84.33, 84.65],
+        [84.69, 84.89],
+        [84.97, 85.05],
+        [85.13, 85.29],
+        [85.37, 85.77],
+        [85.81, 86.01],
+        [86.09, 86.68]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Nulle part ?",
+      "pt": "Em lugar nenhum?",
+      "say": "[surprised] Nulle part ?",
+      "times": [
+        [87.13, 87.3],
+        [87.38, 87.91]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "« Sauf dans une rue, à cause d'une erreur. » C'est la nôtre.",
+      "pt": "“Exceto numa rua, por causa de um erro.” É a nossa.",
+      "times": [
+        [88.38, 88.67],
+        [88.75, 88.91],
+        [88.99, 89.15],
+        [89.23, 89.63],
+        [89.71, 89.79],
+        [89.87, 90.11],
+        [90.16, 90.27],
+        [90.51, 91.35],
+        [91.37, 91.47],
+        [91.51, 91.55],
+        [91.63, 92.19]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "On a été choisis grâce à un camion perdu !",
+      "pt": "Fomos escolhidos graças a um caminhão perdido!",
+      "say": "[groans] On a été choisis grâce à un camion perdu !",
+      "times": [
+        [93.44, 93.48],
+        [93.56, 93.6],
+        [93.64, 93.8],
+        [93.88, 94.28],
+        [94.36, 94.52],
+        [94.6, 94.65],
+        [94.71, 94.76],
+        [94.84, 95.16],
+        [95.24, 95.94]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Et le discours ?",
+      "pt": "E o discurso?",
+      "say": "[sighs] Et le discours ?",
+      "times": [
+        [97.05, 97.09],
+        [97.13, 97.17],
+        [97.25, 97.99]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Je le recycle ! « Merci au chauffeur qui s'est trompé de rue… »",
+      "pt": "Vou reciclar! “Obrigado ao motorista que errou de rua...”",
+      "times": [
+        [98.42, 98.46],
+        [98.5, 98.54],
+        [98.66, 99.66],
+        [99.72, 99.98],
+        [100.06, 100.1],
+        [100.14, 100.62],
+        [100.7, 100.78],
+        [100.82, 101.02],
+        [101.07, 101.34],
+        [101.38, 101.42],
+        [101.5, 101.9]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Qu'est-ce qui a été jeté par erreur ?",
+      "options": [
+        "Un vélo",
+        "Une plante",
+        "Une guitare"
+      ],
+      "answer": "Une guitare",
+      "why": "Une guitare a été jetée avec les cartons.",
+      "lineId": "l7"
+    },
+    {
+      "text": "Que dit Lucas sur les voisins d'à côté ?",
+      "options": [
+        "Qu'ils ne recyclent rien",
+        "Qu'ils ont gagné",
+        "Qu'ils sont en vacances"
+      ],
+      "answer": "Qu'ils ne recyclent rien",
+      "why": "Ele os julga antes de saber da greve.",
+      "lineId": "l20"
+    },
+    {
+      "text": "Pourquoi leur rue était-elle propre ?",
+      "options": [
+        "Personne n'y habite.",
+        "Le camion est passé par erreur.",
+        "Lucas a tout nettoyé."
+      ],
+      "answer": "Le camion est passé par erreur.",
+      "why": "Sauf dans une rue, à cause d'une erreur.",
+      "lineId": "l29"
+    }
+  ],
+  "choice": {
+    "prompt": "Para merecer o prêmio, Lucas quer separar tudo direito. Ouça e diga onde vai o objeto.",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-54-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "J'ai une bouteille. Dans l'immeuble, il y a trois bacs.",
+        "pt": "Tenho uma garrafa. No prédio, há três lixeiras.",
+        "times": [
+          [0.3, 0.49],
+          [0.5, 0.59],
+          [0.62, 1.18],
+          [1.58, 1.66],
+          [1.74, 2.3],
+          [2.38, 2.46],
+          [2.49, 2.51],
+          [2.54, 2.62],
+          [2.7, 2.86],
+          [2.94, 3.64]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Lucas",
+        "text": "Le jaune, c'est pour les emballages et le papier. Le marron, c'est pour les restes de repas.",
+        "pt": "A amarela é para embalagens e papel. A marrom é para restos de comida.",
+        "times": [
+          [3.91, 3.99],
+          [4.07, 4.63],
+          [4.68, 4.79],
+          [4.83, 4.87],
+          [4.95, 5.03],
+          [5.11, 5.67],
+          [5.71, 5.75],
+          [5.79, 5.83],
+          [5.91, 6.71],
+          [6.75, 6.79],
+          [6.87, 7.43],
+          [7.48, 7.59],
+          [7.63, 7.67],
+          [7.75, 7.83],
+          [7.91, 8.15],
+          [8.23, 8.31],
+          [8.43, 9.01]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Le blanc, c'est pour le verre. Et ma bouteille n'est pas en plastique !",
+        "pt": "A branca é para vidro. E a minha garrafa não é de plástico!",
+        "times": [
+          [9.36, 9.44],
+          [9.52, 10.08],
+          [10.13, 10.24],
+          [10.28, 10.32],
+          [10.4, 10.48],
+          [10.6, 11.2],
+          [11.28, 11.36],
+          [11.4, 11.44],
+          [11.52, 11.92],
+          [11.96, 12.24],
+          [12.32, 12.4],
+          [12.48, 12.56],
+          [12.6, 13.36]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Dans le bac blanc",
+        "pt": "Na lixeira branca",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Bravo ! Le prix est mérité, maintenant.",
+            "pt": "Parabéns! Agora o prêmio é merecido.",
+            "say": "[excited] Bravo ! Le prix est mérité, maintenant.",
+            "times": [
+              [14.57, 15.45],
+              [15.51, 15.56],
+              [15.64, 15.8],
+              [15.92, 16.04],
+              [16.12, 16.68],
+              [16.76, 17.38]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Lucas",
+            "text": "On le garde ?",
+            "pt": "Ficamos com ele?",
+            "times": [
+              [17.65, 17.73],
+              [17.77, 17.81],
+              [17.93, 18.47]
+            ]
+          },
+          {
+            "id": "f1-3",
+            "speaker": "Camille",
+            "text": "Non. On l'offre au chauffeur du camion !",
+            "pt": "Não. Vamos dar ao motorista do caminhão!",
+            "times": [
+              [18.86, 19.42],
+              [19.5, 19.58],
+              [19.66, 19.98],
+              [20.06, 20.14],
+              [20.18, 20.54],
+              [20.58, 20.62],
+              [20.7, 21.26]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Dans le bac jaune",
+        "pt": "Na lixeira amarela",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Du verre avec le papier ? Monsieur Martin m'a regardé comme un criminel.",
+            "pt": "Vidro com papel? O senhor Martin me olhou como se eu fosse um criminoso.",
+            "say": "[surprised] Du verre avec le papier ? Monsieur Martin m'a regardé comme un criminel.",
+            "times": [
+              [22.42, 22.5],
+              [22.58, 22.74],
+              [22.82, 22.98],
+              [23.02, 23.06],
+              [23.14, 24.05],
+              [24.07, 24.34],
+              [24.5, 24.66],
+              [24.71, 24.82],
+              [24.9, 25.3],
+              [25.34, 25.42],
+              [25.46, 25.62],
+              [25.7, 26.58]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Dans le bac marron",
+        "pt": "Na lixeira marrom",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Tu manges des bouteilles, toi ?",
+            "pt": "Você come garrafas?",
+            "say": "[surprised] Tu manges des bouteilles, toi ?",
+            "times": [
+              [27.66, 27.74],
+              [27.78, 27.98],
+              [28.06, 28.14],
+              [28.18, 28.66],
+              [28.7, 29.34]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

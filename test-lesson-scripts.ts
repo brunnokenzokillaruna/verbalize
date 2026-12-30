@@ -51,6 +51,13 @@ for (const id of ids) {
     assert.ok(voice, `${id}: ${speaker} has a voice`);
     recordings.set(recordedLinePath(voice, text), `${id}: "${text}" (${speaker})`);
   }
+  for (const { word } of saved) {
+    const shown = vocabDisplayWord(word);
+    recordings.set(
+      recordedLinePath(getCharacterVoice('fr', 'Camille')!, shown),
+      `${id}: "${shown}" (bank)`,
+    );
+  }
   for (const [path] of raw.matchAll(/\/images\/[\w-]+\/[\w-]+\.webp/g)) {
     assert.ok(existsSync(`public${path}`), `${path} exists`);
   }

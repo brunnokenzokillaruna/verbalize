@@ -1,0 +1,793 @@
+{
+  "id": "fr-demain-sans-faute",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-367",
+  "title": "Demain, sans faute",
+  "titlePt": "Amanhã, sem falta",
+  "goal": "Descubra por que este episódio demorou tanto para sair.",
+  "image": {
+    "src": "/images/lessons/musica-tema-74.webp",
+    "alt": "Camille anda sozinha num corredor escuro e a sombra dela pede silêncio"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-74.mp3",
+  "duration": 97.89,
+  "words": [
+    {
+      "word": "procrastiner",
+      "pt": "procrastinar"
+    },
+    {
+      "word": "repousser",
+      "pt": "adiar"
+    },
+    {
+      "word": "la peur de l'échec",
+      "pt": "o medo de fracassar"
+    },
+    {
+      "word": "une échéance",
+      "pt": "um prazo"
+    }
+  ],
+  "question": {
+    "text": "Quel est le sujet de l'épisode ?",
+    "options": [
+      "Pourquoi on remet tout à demain",
+      "Pourquoi on rêve",
+      "Comment mieux dormir"
+    ],
+    "answer": "Pourquoi on remet tout à demain",
+    "why": "O tema é a procrastinação."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Aujourd'hui, nous parlons de ce qui nous empêche d'agir : la procrastination.",
+      "pt": "Hoje falamos do que nos impede de agir: a procrastinação.",
+      "times": [
+        [5.45, 6.17],
+        [6.21, 6.33],
+        [6.41, 6.65],
+        [6.69, 6.73],
+        [6.81, 6.89],
+        [6.97, 7.05],
+        [7.1, 7.21],
+        [7.29, 7.69],
+        [7.72, 8.61],
+        [8.65, 8.73],
+        [8.89, 10.17]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Un sujet passionnant. On commence après le café ?",
+      "pt": "Um tema apaixonante. Começamos depois do café?",
+      "say": "[yawns] Un sujet passionnant. On commence après le café ?",
+      "times": [
+        [11.54, 11.62],
+        [11.78, 12.1],
+        [12.26, 13.38],
+        [13.46, 13.54],
+        [13.62, 13.86],
+        [13.94, 14.02],
+        [14.06, 14.1],
+        [14.18, 14.72]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "C'est déjà ton troisième.",
+      "pt": "Já é o seu terceiro.",
+      "say": "[sighs] C'est déjà ton troisième.",
+      "times": [
+        [15.6, 15.71],
+        [15.79, 15.95],
+        [16.07, 16.19],
+        [16.27, 17.13]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Ce dont j'ai besoin, c'est de concentration.",
+      "pt": "O que me falta é concentração.",
+      "say": "[confident] Ce dont j'ai besoin, c'est de concentration.",
+      "times": [
+        [17.48, 17.56],
+        [17.64, 17.72],
+        [17.76, 17.88],
+        [18, 18.52],
+        [18.55, 18.6],
+        [18.68, 18.84],
+        [18.92, 19.86]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Ce que tu appelles concentration, moi, je l'appelle sucre.",
+      "pt": "O que você chama de concentração, eu chamo de açúcar.",
+      "times": [
+        [20.29, 20.37],
+        [20.45, 20.53],
+        [20.57, 20.61],
+        [20.69, 21.01],
+        [21.09, 22.13],
+        [22.17, 22.61],
+        [22.65, 22.69],
+        [22.73, 23.09],
+        [23.17, 23.73]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Ce qui compte, c'est le résultat !",
+      "pt": "O que conta é o resultado!",
+      "times": [
+        [23.98, 24.14],
+        [24.22, 24.3],
+        [24.38, 24.86],
+        [24.89, 24.94],
+        [25.02, 25.1],
+        [25.18, 26.06]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Selon les psychologues, ce n'est pas la paresse qui nous bloque, c'est l'émotion.",
+      "pt": "Segundo os psicólogos, não é a preguiça que nos bloqueia, é a emoção.",
+      "times": [
+        [26.39, 26.63],
+        [26.71, 26.79],
+        [26.91, 27.67],
+        [27.71, 27.75],
+        [27.83, 27.99],
+        [28.03, 28.07],
+        [28.19, 28.31],
+        [28.42, 28.71],
+        [28.79, 28.87],
+        [28.92, 29.03],
+        [29.11, 29.67],
+        [29.72, 29.83],
+        [29.91, 30.69]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "C'est exactement ce que je dis à mon patron !",
+      "pt": "É exatamente o que digo ao meu chefe!",
+      "say": "[excited] C'est exactement ce que je dis à mon patron !",
+      "times": [
+        [31.04, 31.28],
+        [31.36, 32],
+        [32.08, 32.16],
+        [32.2, 32.24],
+        [32.28, 32.32],
+        [32.4, 32.48],
+        [32.51, 32.53],
+        [32.56, 32.64],
+        [32.72, 33.36]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Et qu'est-ce qu'il te répond ?",
+      "pt": "E o que ele responde?",
+      "times": [
+        [33.63, 33.85],
+        [33.93, 34.09],
+        [34.14, 34.25],
+        [34.29, 34.33],
+        [34.41, 34.97]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Que ce qui le bloque, lui, c'est mon salaire.",
+      "pt": "Que o que trava ele é o meu salário.",
+      "times": [
+        [35.26, 35.3],
+        [35.38, 35.43],
+        [35.49, 35.54],
+        [35.58, 35.62],
+        [35.7, 35.94],
+        [35.99, 36.42],
+        [36.47, 36.58],
+        [36.66, 36.74],
+        [36.82, 37.3]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "On repousse une tâche de peur qu'elle ne soit trop difficile.",
+      "pt": "Adiamos uma tarefa por medo de que ela seja difícil demais.",
+      "times": [
+        [37.71, 37.87],
+        [37.99, 38.27],
+        [38.35, 38.43],
+        [38.47, 38.83],
+        [38.91, 38.99],
+        [39.03, 39.15],
+        [39.23, 39.39],
+        [39.43, 39.47],
+        [39.55, 39.71],
+        [39.75, 39.95],
+        [40.03, 40.87]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Ou de peur qu'elle ne soit trop facile, et que le patron n'en donne une autre.",
+      "pt": "Ou por medo de que seja fácil demais, e de que o chefe dê outra.",
+      "times": [
+        [41.16, 41.32],
+        [41.4, 41.56],
+        [41.6, 41.72],
+        [41.8, 41.96],
+        [42, 42.04],
+        [42.12, 42.36],
+        [42.44, 42.6],
+        [42.72, 43.32],
+        [43.36, 43.4],
+        [43.44, 43.48],
+        [43.52, 43.56],
+        [43.64, 43.88],
+        [43.92, 44.04],
+        [44.08, 44.2],
+        [44.24, 44.28],
+        [44.36, 44.88]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Ce qui aide, c'est de commencer par cinq minutes.",
+      "pt": "O que ajuda é começar por cinco minutos.",
+      "times": [
+        [45.25, 45.41],
+        [45.49, 45.57],
+        [45.65, 46.13],
+        [46.18, 46.29],
+        [46.33, 46.37],
+        [46.45, 46.85],
+        [46.93, 47.01],
+        [47.17, 47.33],
+        [47.49, 48.13]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "J'ai essayé. Pendant ces cinq minutes, j'ai rangé mes stylos par taille.",
+      "pt": "Eu tentei. Nesses cinco minutos, organizei as minhas canetas por tamanho.",
+      "say": "[proud] J'ai essayé. Pendant ces cinq minutes, j'ai rangé mes stylos par taille.",
+      "times": [
+        [48.46, 48.62],
+        [48.78, 49.42],
+        [49.5, 49.66],
+        [49.78, 49.9],
+        [49.95, 50.06],
+        [50.14, 50.62],
+        [50.67, 50.78],
+        [50.9, 51.1],
+        [51.18, 51.26],
+        [51.34, 51.58],
+        [51.66, 51.74],
+        [51.82, 52.32]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Et après ?",
+      "pt": "E depois?",
+      "times": [
+        [52.71, 52.79],
+        [52.87, 53.47]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Après, j'avais besoin d'une pause. C'est ce que j'ai fait de mieux.",
+      "pt": "Depois, eu precisava de uma pausa. Foi o que eu fiz de melhor.",
+      "times": [
+        [53.76, 54.4],
+        [54.48, 54.72],
+        [54.8, 54.96],
+        [55.04, 55.2],
+        [55.36, 55.92],
+        [55.95, 56],
+        [56.08, 56.11],
+        [56.13, 56.16],
+        [56.24, 56.32],
+        [56.4, 56.48],
+        [56.52, 56.56],
+        [56.61, 57.02]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "C'est ce qu'on appelle une tâche refuge : on travaille pour ne pas travailler.",
+      "pt": "É o que chamamos de tarefa refúgio: trabalhamos para não trabalhar.",
+      "say": "[professional] C'est ce qu'on appelle une tâche refuge : on travaille pour ne pas travailler.",
+      "times": [
+        [57.37, 57.45],
+        [57.49, 57.53],
+        [57.58, 57.69],
+        [57.77, 58.01],
+        [58.05, 58.09],
+        [58.25, 58.49],
+        [58.57, 59.58],
+        [59.64, 59.69],
+        [59.73, 60.25],
+        [60.33, 60.41],
+        [60.45, 60.49],
+        [60.65, 60.73],
+        [60.81, 61.53]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "C'est toi qui as repeint ta cuisine la veille de ta déclaration d'impôts ?",
+      "pt": "Foi você que pintou a cozinha na véspera da declaração de imposto?",
+      "say": "[mischievously] C'est toi qui as repeint ta cuisine la veille de ta déclaration d'impôts ?",
+      "times": [
+        [61.94, 62.1],
+        [62.18, 62.34],
+        [62.42, 62.5],
+        [62.54, 62.58],
+        [62.66, 62.9],
+        [62.98, 63.06],
+        [63.19, 63.46],
+        [63.54, 63.62],
+        [63.78, 63.94],
+        [64.02, 64.1],
+        [64.14, 64.18],
+        [64.26, 64.74],
+        [64.78, 65.25]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Nous parlons de toi, là.",
+      "pt": "Agora estamos falando de você.",
+      "say": "[embarrassed] Nous parlons de toi, là.",
+      "times": [
+        [65.95, 66.11],
+        [66.19, 66.43],
+        [66.51, 66.59],
+        [66.71, 66.91],
+        [67.03, 67.37]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Elle est très jolie, ta cuisine, d'ailleurs.",
+      "pt": "Aliás, a sua cozinha ficou muito bonita.",
+      "say": "[laughs] Elle est très jolie, ta cuisine, d'ailleurs.",
+      "times": [
+        [68.48, 68.56],
+        [68.6, 68.68],
+        [68.72, 68.84],
+        [68.92, 69.12],
+        [69.16, 69.24],
+        [69.28, 69.64],
+        [69.67, 70.12]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Merci. J'ai repeint le plafond aussi.",
+      "pt": "Obrigada. Pintei o teto também.",
+      "say": "[embarrassed] Merci. J'ai repeint le plafond aussi.",
+      "times": [
+        [70.93, 71.73],
+        [71.77, 71.89],
+        [71.97, 72.13],
+        [72.17, 72.21],
+        [72.29, 72.61],
+        [72.73, 73.11]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Tu avais donc deux déclarations à faire ?",
+      "pt": "Então você tinha duas declarações para fazer?",
+      "times": [
+        [73.5, 73.58],
+        [73.66, 73.82],
+        [73.9, 74.22],
+        [74.26, 74.38],
+        [74.46, 74.94],
+        [75.02, 75.1],
+        [75.14, 75.5]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Ce qui m'intéresse, c'est notre sujet !",
+      "pt": "O que me interessa é o nosso assunto!",
+      "say": "[annoyed] Ce qui m'intéresse, c'est notre sujet !",
+      "times": [
+        [75.99, 76.07],
+        [76.15, 76.23],
+        [76.31, 76.95],
+        [77.03, 77.11],
+        [77.19, 77.35],
+        [77.51, 78.15]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Et ce plan de l'épisode, sur la table, il est de quand ?",
+      "pt": "E este roteiro do episódio, em cima da mesa, é de quando?",
+      "say": "[curious] Et ce plan de l'épisode, sur la table, il est de quand ?",
+      "times": [
+        [78.6, 78.64],
+        [78.8, 78.96],
+        [79.04, 79.12],
+        [79.16, 79.2],
+        [79.25, 80],
+        [80.04, 80.08],
+        [80.16, 80.24],
+        [80.32, 80.8],
+        [80.84, 80.88],
+        [80.96, 81.01],
+        [81.07, 81.12],
+        [81.17, 81.56]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Euh… il est tout récent.",
+      "pt": "É... é bem recente.",
+      "say": "[nervous] Euh… il est tout récent.",
+      "times": [
+        [81.99, 82.81],
+        [82.89, 82.97],
+        [83.05, 83.13],
+        [83.17, 83.21],
+        [83.29, 83.93]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Il y a une trace de tasse, et la date a été corrigée trois fois.",
+      "pt": "Tem uma marca de xícara, e a data foi corrigida três vezes.",
+      "times": [
+        [84.2, 84.26],
+        [84.28, 84.3],
+        [84.32, 84.34],
+        [84.42, 84.5],
+        [84.62, 84.74],
+        [84.82, 84.98],
+        [85.14, 85.7],
+        [85.74, 85.78],
+        [85.86, 85.94],
+        [86.02, 86.26],
+        [86.3, 86.34],
+        [86.42, 86.5],
+        [86.58, 87.06],
+        [87.14, 87.46],
+        [87.58, 87.84]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Ce sont des détails.",
+      "pt": "São detalhes.",
+      "times": [
+        [88.27, 88.43],
+        [88.51, 88.59],
+        [88.67, 88.75],
+        [88.86, 89.55]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Et au dos, c'est écrit : « À finir lundi ». Quel lundi ?",
+      "pt": "E atrás está escrito: “Terminar na segunda”. Que segunda?",
+      "times": [
+        [89.82, 89.96],
+        [90.04, 90.12],
+        [90.24, 90.6],
+        [90.65, 90.76],
+        [90.84, 91.5],
+        [91.51, 91.56],
+        [91.72, 92.12],
+        [92.2, 93.24],
+        [93.28, 93.48],
+        [93.52, 94.01]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Finissons vite, avant qu'il ne soit trop tard.",
+      "pt": "Vamos terminar logo, antes que seja tarde demais.",
+      "say": "[hurried] Finissons vite, avant qu'il ne soit trop tard.",
+      "times": [
+        [94.53, 94.93],
+        [94.97, 95.33],
+        [95.37, 95.49],
+        [95.57, 95.65],
+        [95.73, 95.77],
+        [95.81, 95.97],
+        [96.02, 96.13],
+        [96.17, 96.69]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Selon les psychologues, qu'est-ce qui nous bloque ?",
+      "options": [
+        "La paresse",
+        "La fatigue",
+        "L'émotion"
+      ],
+      "answer": "L'émotion",
+      "why": "Ce n'est pas la paresse, c'est l'émotion.",
+      "lineId": "l9"
+    },
+    {
+      "text": "Qu'est-ce qu'une « tâche refuge » ?",
+      "options": [
+        "Un travail payé",
+        "Un travail qu'on fait pour en éviter un autre",
+        "Un travail très urgent"
+      ],
+      "answer": "Un travail qu'on fait pour en éviter un autre",
+      "why": "On travaille pour ne pas travailler.",
+      "lineId": "l19"
+    },
+    {
+      "text": "Quelle tâche refuge Camille a-t-elle choisie ?",
+      "options": [
+        "Faire du café",
+        "Repeindre sa cuisine",
+        "Ranger ses stylos"
+      ],
+      "answer": "Repeindre sa cuisine",
+      "why": "Lucas revela isso: na véspera do imposto, ela pintou a cozinha.",
+      "lineId": "l20"
+    }
+  ],
+  "choice": {
+    "prompt": "Aposte: qual é o segredo deste episódio?",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-74-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Camille, c'était quoi, le message du producteur, ce matin ?",
+        "pt": "Camille, qual era a mensagem do produtor hoje de manhã?",
+        "times": [
+          [0.3, 1.02],
+          [1.1, 1.34],
+          [1.42, 1.53],
+          [1.55, 1.58],
+          [1.66, 1.98],
+          [2.02, 2.06],
+          [2.14, 2.62],
+          [2.66, 2.7],
+          [2.78, 3.28]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Rien d'important. Il voulait savoir « ce dont tout le monde parle ».",
+        "pt": "Nada importante. Queria saber “do que todo mundo está falando”.",
+        "times": [
+          [3.59, 3.83],
+          [3.86, 4.71],
+          [4.79, 4.87],
+          [4.9, 5.11],
+          [5.23, 5.59],
+          [5.83, 5.99],
+          [6.11, 6.23],
+          [6.31, 6.39],
+          [6.43, 6.47],
+          [6.51, 6.71],
+          [6.83, 7.43]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Il a écrit : « Ce que j'attends depuis trois semaines, c'est l'épisode sur la procrastination ».",
+        "pt": "Ele escreveu: “O que espero há três semanas é o episódio sobre procrastinação”.",
+        "times": [
+          [7.68, 7.76],
+          [7.84, 7.88],
+          [7.92, 8.74],
+          [8.76, 8.88],
+          [8.92, 8.96],
+          [9.04, 9.36],
+          [9.44, 9.68],
+          [9.76, 9.92],
+          [10, 10.56],
+          [10.61, 10.72],
+          [10.76, 11.28],
+          [11.32, 11.36],
+          [11.44, 11.52],
+          [11.6, 12.72]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Il est en retard de trois semaines.",
+        "pt": "Ele está três semanas atrasado.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Bon, c'est moi qui l'ai repoussé ! De peur qu'il ne soit pas parfait !",
+            "pt": "Tá bom, fui eu que adiei! Por medo de que não ficasse perfeito!",
+            "say": "[embarrassed] Bon, c'est moi qui l'ai repoussé ! De peur qu'il ne soit pas parfait !",
+            "times": [
+              [14.04, 14.52],
+              [14.6, 14.76],
+              [14.8, 14.92],
+              [14.96, 15],
+              [15.08, 15.16],
+              [15.24, 16.17],
+              [16.23, 16.28],
+              [16.32, 16.44],
+              [16.52, 16.6],
+              [16.64, 16.68],
+              [16.76, 16.92],
+              [16.96, 17],
+              [17.08, 17.76]
+            ]
+          },
+          {
+            "id": "f1-2",
+            "speaker": "Lucas",
+            "text": "Il est parfait. C'est notre première leçon pratique.",
+            "pt": "Está perfeito. É a nossa primeira aula prática.",
+            "times": [
+              [18.05, 18.21],
+              [18.29, 18.45],
+              [18.57, 19.25],
+              [19.28, 19.33],
+              [19.41, 19.65],
+              [19.73, 20.05],
+              [20.13, 20.37],
+              [20.41, 20.99]
+            ]
+          },
+          {
+            "id": "f1-3",
+            "speaker": "Camille",
+            "text": "On enregistre la suite quand ?",
+            "pt": "Quando gravamos a continuação?",
+            "times": [
+              [21.42, 21.58],
+              [21.66, 22.14],
+              [22.18, 22.22],
+              [22.3, 22.54],
+              [22.58, 23.06]
+            ]
+          },
+          {
+            "id": "f1-4",
+            "speaker": "Lucas",
+            "text": "Demain, sans faute.",
+            "pt": "Amanhã, sem falta.",
+            "times": [
+              [23.43, 23.99],
+              [24.07, 24.15],
+              [24.23, 24.71]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Il a été écrit par un psychologue.",
+        "pt": "Ele foi escrito por um psicólogo.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Un psychologue aurait rendu son texte à l'heure. Écoute encore !",
+            "pt": "Um psicólogo teria entregado o texto no prazo. Ouça de novo!",
+            "say": "[laughs] Un psychologue aurait rendu son texte à l'heure. Écoute encore !",
+            "times": [
+              [26.59, 26.67],
+              [26.75, 27.31],
+              [27.35, 27.47],
+              [27.55, 27.79],
+              [27.87, 27.95],
+              [28.03, 28.27],
+              [28.31, 28.35],
+              [28.39, 28.83],
+              [28.99, 29.23],
+              [29.31, 30.03]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Il ne sera jamais diffusé.",
+        "pt": "Ele nunca será transmitido.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Pourtant, tu es en train de l'écouter ! Écoute encore !",
+            "pt": "No entanto, você está ouvindo! Ouça de novo!",
+            "say": "[laughs] Pourtant, tu es en train de l'écouter ! Écoute encore !",
+            "times": [
+              [31.75, 32.31],
+              [32.35, 32.39],
+              [32.47, 32.55],
+              [32.63, 32.71],
+              [32.79, 32.87],
+              [32.91, 32.95],
+              [32.98, 33.88],
+              [33.94, 34.15],
+              [34.23, 35.03]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

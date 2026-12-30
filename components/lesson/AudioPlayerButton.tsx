@@ -2,13 +2,15 @@
 
 import { Volume2, Square, Loader2 } from 'lucide-react';
 import { useAudio } from '@/hooks/useAudio';
-import { getStudioVoiceName } from '@/lib/voiceConfig';
+import { getStudioVoiceName, getWordVoice } from '@/lib/voiceConfig';
 import type { SupportedLanguage } from '@/types';
 
 interface AudioPlayerButtonProps {
   text: string;
   language: SupportedLanguage;
   size?: 'sm' | 'md' | 'lg';
+  /** A word of the learner's bank: plays the recording from its lesson when there is one. */
+  savedWord?: boolean;
 }
 
 const SIZE = {
@@ -21,8 +23,11 @@ export function AudioPlayerButton({
   text,
   language,
   size = 'md',
+  savedWord = false,
 }: AudioPlayerButtonProps) {
-  const { toggle, isPlaying, isLoading } = useAudio(getStudioVoiceName(language));
+  const { toggle, isPlaying, isLoading } = useAudio(
+    savedWord ? getWordVoice(language) : getStudioVoiceName(language),
+  );
   const s = SIZE[size];
   const busy = isPlaying || isLoading;
 

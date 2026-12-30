@@ -1,0 +1,688 @@
+{
+  "id": "fr-le-treize-juillet",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v5-061",
+  "title": "Le treize juillet",
+  "titlePt": "Treze de julho",
+  "goal": "Descubra por que o Lucas janta sozinho com um pato.",
+  "image": {
+    "src": "/images/lessons/musica-tema-17.webp",
+    "alt": "Lucas e Camille caminham de mãos dadas à beira do Sena"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-17.mp3",
+  "duration": 80.87,
+  "words": [
+    {
+      "word": "un pique-nique",
+      "pt": "um piquenique"
+    },
+    {
+      "word": "un rendez-vous",
+      "pt": "um encontro marcado"
+    },
+    {
+      "word": "en avance",
+      "pt": "adiantado"
+    },
+    {
+      "word": "attendre",
+      "pt": "esperar"
+    }
+  ],
+  "question": {
+    "text": "Por que Camille não aparece?",
+    "options": [
+      "Lucas chegou um mês antes.",
+      "Camille esqueceu o encontro.",
+      "Lucas foi ao lugar errado."
+    ],
+    "answer": "Lucas chegou um mês antes.",
+    "why": "O encontro é em julho, e ele foi em junho."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Allô, Camille ? Je t'attends !",
+      "pt": "Alô, Camille? Estou te esperando!",
+      "say": "[excited] Allô, Camille ? Je t'attends !",
+      "times": [
+        [5.53, 5.93],
+        [6.05, 6.68],
+        [6.7, 6.73],
+        [6.81, 7.47]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Tu m'attends ? Où ?",
+      "pt": "Me esperando? Onde?",
+      "say": "[surprised] Tu m'attends ? Où ?",
+      "times": [
+        [7.86, 7.9],
+        [7.94, 8.77],
+        [8.79, 9.3]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Devant la Seine, avec le pique-nique !",
+      "pt": "Na frente do Sena, com o piquenique!",
+      "times": [
+        [9.67, 9.87],
+        [9.91, 9.95],
+        [10.03, 10.59],
+        [10.71, 10.83],
+        [10.87, 10.91],
+        [10.99, 11.61]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Tu es tout seul ?",
+      "pt": "Você está sozinho?",
+      "times": [
+        [12.04, 12.12],
+        [12.16, 12.2],
+        [12.28, 12.36],
+        [12.44, 12.96]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Non, il y a un canard. Il mange notre pain !",
+      "pt": "Não, tem um pato. Ele está comendo o nosso pão!",
+      "times": [
+        [13.33, 13.73],
+        [13.81, 13.89],
+        [13.92, 13.94],
+        [13.97, 14.01],
+        [14.05, 14.13],
+        [14.21, 14.85],
+        [14.93, 15.01],
+        [15.09, 15.33],
+        [15.41, 15.57],
+        [15.65, 15.99]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Quel pique-nique ?",
+      "pt": "Que piquenique?",
+      "say": "[confused] Quel pique-nique ?",
+      "times": [
+        [16.52, 16.62],
+        [16.7, 17.44]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Notre rendez-vous ! Le treize, à sept heures !",
+      "pt": "O nosso encontro! Dia treze, às sete!",
+      "times": [
+        [17.83, 18.07],
+        [18.19, 18.98],
+        [19, 19.03],
+        [19.11, 19.75],
+        [19.83, 19.91],
+        [19.95, 20.07],
+        [20.15, 20.57]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Et tu attends depuis quelle heure ?",
+      "pt": "E você está esperando desde que horas?",
+      "times": [
+        [21.08, 21.2],
+        [21.36, 21.44],
+        [21.52, 21.68],
+        [21.76, 22],
+        [22.08, 22.16],
+        [22.28, 22.64]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Depuis six heures. Je suis toujours en avance !",
+      "pt": "Desde as seis. Estou sempre adiantado!",
+      "times": [
+        [23.05, 23.29],
+        [23.37, 23.53],
+        [23.61, 24.17],
+        [24.21, 24.25],
+        [24.33, 24.57],
+        [24.61, 24.97],
+        [25.01, 25.05],
+        [25.13, 25.75]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Toi ? Quelle surprise !",
+      "pt": "Você? Que surpresa!",
+      "say": "[laughs] Toi ? Quelle surprise !",
+      "times": [
+        [26.66, 27.33],
+        [27.35, 27.54],
+        [27.62, 28.58]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Le treize, à sept heures ! C'est ce soir !",
+      "pt": "Dia treze, às sete horas! É hoje à noite!",
+      "times": [
+        [28.91, 28.99],
+        [29.07, 29.71],
+        [29.79, 29.87],
+        [29.91, 30.03],
+        [30.11, 30.71],
+        [30.75, 30.83],
+        [30.87, 30.91],
+        [30.99, 31.61]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Ah, le treize… Lucas, quel mois ?",
+      "pt": "Ah, dia treze... Lucas, que mês?",
+      "times": [
+        [32.16, 32.44],
+        [32.52, 32.68],
+        [32.76, 33.96],
+        [34.04, 34.68],
+        [34.8, 34.92],
+        [34.96, 35.4]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Juin ! Nous sommes en juin, non ?",
+      "pt": "Junho! Estamos em junho, não?",
+      "say": "[confident] Juin ! Nous sommes en juin, non ?",
+      "times": [
+        [35.81, 36.5],
+        [36.56, 36.61],
+        [36.65, 36.77],
+        [36.85, 36.93],
+        [37.01, 37.25],
+        [37.37, 37.71]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Oui. Aujourd'hui, c'est le treize juin.",
+      "pt": "Sim. Hoje é treze de junho.",
+      "times": [
+        [38.06, 38.62],
+        [38.66, 39.26],
+        [39.29, 39.34],
+        [39.42, 39.5],
+        [39.58, 39.9],
+        [40.06, 40.42]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Voilà !",
+      "pt": "Então!",
+      "times": [
+        [40.79, 41.43]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "C'est écrit dans ton agenda ?",
+      "pt": "Está escrito na sua agenda?",
+      "times": [
+        [41.8, 42],
+        [42.04, 42.24],
+        [42.28, 42.4],
+        [42.44, 42.48],
+        [42.56, 43.16]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Oui ! Le treize !",
+      "pt": "Sim! Dia treze!",
+      "times": [
+        [43.49, 44.04],
+        [44.06, 44.09],
+        [44.17, 44.81]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Lis la page, s'il te plaît.",
+      "pt": "Leia a página, por favor.",
+      "times": [
+        [45.26, 45.38],
+        [45.46, 45.54],
+        [45.62, 45.86],
+        [45.91, 46.02],
+        [46.1, 46.18],
+        [46.22, 46.64]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "« Treize… juil… »",
+      "pt": "“Treze... de jul...”",
+      "times": [
+        [46.91, 48.03],
+        [48.11, 49.12]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Et après « juil » ?",
+      "pt": "E depois de “jul”?",
+      "times": [
+        [49.51, 49.56],
+        [49.64, 49.96],
+        [49.99, 50.66]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Il y a de la confiture sur la page.",
+      "pt": "Tem geleia na página.",
+      "say": "[hesitates] Il y a de la confiture sur la page.",
+      "times": [
+        [51.41, 51.49],
+        [51.57, 51.61],
+        [51.65, 51.69],
+        [51.73, 51.76],
+        [51.78, 51.81],
+        [51.89, 52.37],
+        [52.45, 52.53],
+        [52.57, 52.61],
+        [52.69, 53.23]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Et notre rendez-vous, c'est le treize juillet !",
+      "pt": "E o nosso encontro é treze de julho!",
+      "say": "[laughs] Et notre rendez-vous, c'est le treize juillet !",
+      "times": [
+        [54.18, 54.22],
+        [54.3, 54.54],
+        [54.66, 55.18],
+        [55.21, 55.26],
+        [55.34, 55.42],
+        [55.5, 55.9],
+        [56.06, 56.7]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Juin, juillet… C'est presque le même mot !",
+      "pt": "Junho, julho... É quase a mesma palavra!",
+      "times": [
+        [57.11, 57.75],
+        [57.91, 58.87],
+        [58.91, 59.11],
+        [59.19, 59.43],
+        [59.47, 59.51],
+        [59.59, 59.75],
+        [59.87, 60.11]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Presque ! Tu es en avance.",
+      "pt": "Quase! Você está adiantado.",
+      "times": [
+        [60.64, 61.25],
+        [61.31, 61.36],
+        [61.4, 61.44],
+        [61.48, 61.52],
+        [61.6, 62.28]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "En avance de combien ?",
+      "pt": "Adiantado quanto?",
+      "times": [
+        [62.57, 62.65],
+        [62.73, 62.97],
+        [63.01, 63.05],
+        [63.13, 63.71]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Quel mois vient après juin ?",
+      "pt": "Que mês vem depois de junho?",
+      "times": [
+        [64.02, 64.18],
+        [64.26, 64.42],
+        [64.5, 64.66],
+        [64.82, 64.98],
+        [65.06, 65.48]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Juillet. Oh !",
+      "pt": "Julho. Ah!",
+      "times": [
+        [65.95, 66.83],
+        [67.03, 67.45]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "De trente jours !",
+      "pt": "Trinta dias!",
+      "say": "[laughs] De trente jours !",
+      "times": [
+        [68.56, 68.6],
+        [68.76, 69.08],
+        [69.24, 69.8]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "Bon. J'ai du fromage. Je t'attends.",
+      "pt": "Bom. Eu tenho queijo. Fico te esperando.",
+      "say": "[sighs] Bon. J'ai du fromage. Je t'attends.",
+      "times": [
+        [71.05, 71.25],
+        [71.65, 71.73],
+        [71.81, 71.89],
+        [72.01, 72.69],
+        [72.73, 72.77],
+        [72.81, 73.27]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Camille",
+      "text": "Lucas ! Trente jours avec un canard ?",
+      "pt": "Lucas! Trinta dias com um pato?",
+      "say": "[laughs] Lucas ! Trente jours avec un canard ?",
+      "times": [
+        [74.26, 75.05],
+        [75.07, 75.34],
+        [75.42, 75.58],
+        [75.66, 75.82],
+        [75.9, 75.98],
+        [76.06, 76.72]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Lucas",
+      "text": "Il est très gentil. Il s'appelle Juillet.",
+      "pt": "Ele é muito simpático. Ele se chama Julho.",
+      "times": [
+        [77.07, 77.11],
+        [77.19, 77.27],
+        [77.35, 77.51],
+        [77.59, 78.31],
+        [78.35, 78.39],
+        [78.47, 78.87],
+        [79.03, 79.67]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Onde Lucas está?",
+      "options": [
+        "Num restaurante",
+        "Na beira do Sena",
+        "Na casa da Camille"
+      ],
+      "answer": "Na beira do Sena",
+      "why": "Devant la Seine, avec le pique-nique.",
+      "lineId": "l5"
+    },
+    {
+      "text": "Qual é a data certa?",
+      "options": [
+        "13 de julho",
+        "13 de junho",
+        "3 de julho"
+      ],
+      "answer": "13 de julho",
+      "why": "Le treize juillet.",
+      "lineId": "l24"
+    },
+    {
+      "text": "Quanto tempo Lucas chegou antes?",
+      "options": [
+        "Uma semana",
+        "Trinta dias",
+        "Três dias"
+      ],
+      "answer": "Trinta dias",
+      "why": "De trente jours.",
+      "lineId": "l30"
+    }
+  ],
+  "choice": {
+    "prompt": "Eles resolvem não esperar tanto. Ouça a agenda e marque um dia.",
+    "caller": "Camille",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-17-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Cette semaine… Lundi, je travaille.",
+        "pt": "Nesta semana... Segunda, eu trabalho.",
+        "times": [
+          [0.3, 0.54],
+          [0.62, 1.26],
+          [1.66, 2.14],
+          [2.22, 2.38],
+          [2.42, 3.14]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Mardi soir, je dîne chez mes parents.",
+        "pt": "Terça à noite, janto na casa dos meus pais.",
+        "times": [
+          [3.49, 3.8],
+          [3.91, 4.31],
+          [4.39, 4.47],
+          [4.55, 4.79],
+          [4.83, 4.87],
+          [4.95, 5.03],
+          [5.11, 5.57]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Et moi, le mercredi, j'ai basket.",
+        "pt": "E eu, às quartas, tenho basquete.",
+        "times": [
+          [5.84, 5.92],
+          [6, 6.4],
+          [6.44, 6.48],
+          [6.56, 7.28],
+          [7.32, 7.44],
+          [7.52, 8.22]
+        ]
+      },
+      {
+        "id": "c4",
+        "speaker": "Camille",
+        "text": "Et jeudi, à sept heures ?",
+        "pt": "E quinta, às sete?",
+        "times": [
+          [8.57, 8.81],
+          [8.89, 9.45],
+          [9.49, 9.53],
+          [9.61, 9.77],
+          [9.85, 10.37]
+        ]
+      },
+      {
+        "id": "c5",
+        "speaker": "Lucas",
+        "text": "Jeudi, je suis libre !",
+        "pt": "Quinta, estou livre!",
+        "times": [
+          [10.74, 11.38],
+          [11.46, 11.54],
+          [11.58, 11.7],
+          [11.78, 12.34]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Mercredi, à sept heures",
+        "pt": "Quarta, às sete",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Lucas ? Pourquoi tu as un ballon ?",
+            "pt": "Lucas? Por que você está com uma bola?",
+            "say": "[surprised] Lucas ? Pourquoi tu as un ballon ?",
+            "times": [
+              [13.62, 14.27],
+              [14.33, 14.46],
+              [14.54, 14.62],
+              [14.66, 14.7],
+              [14.78, 14.86],
+              [14.94, 15.42]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Jeudi, à sept heures",
+        "pt": "Quinta, às sete",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Bonsoir, Lucas ! Quelle belle soirée !",
+            "pt": "Boa noite, Lucas! Que noite bonita!",
+            "say": "[excited] Bonsoir, Lucas ! Quelle belle soirée !",
+            "times": [
+              [16.66, 17.18],
+              [17.22, 18.02],
+              [18.1, 18.26],
+              [18.34, 18.58],
+              [18.66, 19.4]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Lucas",
+            "text": "Et quelle belle date : le bon jour et le bon mois !",
+            "pt": "E que data bonita: o dia certo e o mês certo!",
+            "times": [
+              [19.71, 19.79],
+              [19.87, 20.11],
+              [20.15, 20.35],
+              [20.55, 21.1],
+              [21.12, 21.15],
+              [21.31, 21.47],
+              [21.55, 21.87],
+              [21.95, 22.03],
+              [22.11, 22.19],
+              [22.27, 22.35],
+              [22.43, 22.99]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Mardi, à sept heures",
+        "pt": "Terça, às sete",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Bonsoir, madame. Bonsoir, monsieur. Euh… Camille, ce sont tes parents ?",
+            "pt": "Boa noite, senhora. Boa noite, senhor. É... Camille, são os seus pais?",
+            "say": "[surprised] Bonsoir, madame. Bonsoir, monsieur. Euh… Camille, ce sont tes parents ?",
+            "times": [
+              [24.2, 24.43],
+              [24.47, 25.03],
+              [25.19, 25.47],
+              [25.51, 26.11],
+              [26.39, 26.91],
+              [27.11, 27.75],
+              [27.83, 27.91],
+              [27.99, 28.07],
+              [28.15, 28.23],
+              [28.39, 28.87]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

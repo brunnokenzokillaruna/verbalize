@@ -15,6 +15,19 @@ Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 | C1 | 0 | 33 | 3 |
 | C2 | 0 | 27 | 3 |
 
+## O que falta, em ordem de prioridade
+
+A ordem vale para as gravações com o ElevenLabs. Os créditos são estimativas de 30/12/2026.
+
+| Ordem | O que fazer | Falta | Créditos | Por que nesta ordem |
+|---|---|---|---|---|
+| ✅ | Podcasts dos temas | Nada: 87 de 87 gravados | 0 | |
+| 1 | Lições, na ordem do curso, com as palavras novas | 394 lições: escrever o roteiro e gravar | 70 mil | São o centro do curso. Sem roteiro, o aluno recebe conteúdo criado na hora, com vozes que mudam. |
+| 2 | Conjugação dos verbos já ensinados | Página dos verbos, ainda com a voz do Google | 16 mil | Deixa a página dos verbos com a voz da Camille. |
+| 3 | Gramática | Ver o [progresso da gramática](../gramatica/progresso.md) | 70 mil | Complementa as lições e pode avançar aos poucos. |
+
+**Regra para a voz não mudar:** todo texto novo é gravado com as vozes dos personagens antes de ir ao ar, inclusive as palavras do vocabulário. Assim, nada depende da assinatura depois de gravado.
+
 ## Tema 1: Chegada ao aeroporto (A1)
 
 | Nº | Situação | Tipo | Lição | Id |

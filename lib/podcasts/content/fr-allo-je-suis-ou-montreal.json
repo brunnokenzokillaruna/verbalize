@@ -1,0 +1,1006 @@
+{
+  "id": "fr-allo-je-suis-ou-montreal",
+  "language": "fr",
+  "themeLessonId": "fr-c2-v5-445",
+  "title": "Allô, je suis où ?",
+  "titlePt": "Alô, onde eu estou?",
+  "goal": "Volte ao começo: agora é a Camille quem está perdida no aeroporto.",
+  "image": {
+    "src": "/images/lessons/musica-tema-87.webp",
+    "alt": "Camille e Lucas se abraçam no aeroporto enquanto os amigos festejam"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-87.mp3",
+  "duration": 154.1,
+  "words": [
+    {
+      "word": "boucler la boucle",
+      "pt": "fechar o ciclo"
+    },
+    {
+      "word": "en l'occurrence",
+      "pt": "neste caso"
+    },
+    {
+      "word": "s'égarer",
+      "pt": "perder-se"
+    },
+    {
+      "word": "une tuque",
+      "pt": "um gorro (Quebec)"
+    }
+  ],
+  "question": {
+    "text": "En quoi cet épisode répond-il au premier ?",
+    "options": [
+      "Lucas repart vivre au Canada.",
+      "Ils se disputent.",
+      "C'est Camille, cette fois, qui est perdue à l'aéroport."
+    ],
+    "answer": "C'est Camille, cette fois, qui est perdue à l'aéroport.",
+    "why": "No tema 1, Lucas estava perdido em Paris. Agora os papéis se inverteram."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Allô ? Camille ?",
+      "pt": "Alô? Camille?",
+      "say": "[excited] Allô ? Camille ?",
+      "times": [
+        [5.53, 6.17],
+        [6.25, 6.73]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Salut, Lucas ! Je suis à Montréal !",
+      "pt": "Oi, Lucas! Estou em Montreal!",
+      "say": "[excited] Salut, Lucas ! Je suis à Montréal !",
+      "times": [
+        [7.14, 7.5],
+        [7.54, 8.21],
+        [8.23, 8.26],
+        [8.34, 8.5],
+        [8.54, 8.58],
+        [8.66, 9.38]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Bienvenue ! Et tu es où, exactement ?",
+      "pt": "Bem-vinda! E onde você está, exatamente?",
+      "times": [
+        [9.71, 10.8],
+        [10.86, 10.91],
+        [11.07, 11.15],
+        [11.23, 11.31],
+        [11.35, 11.58],
+        [11.68, 12.23]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Permets-moi de préciser : je suis ici.",
+      "pt": "Permita-me esclarecer: estou aqui.",
+      "say": "[hesitates] Permets-moi de préciser : je suis ici.",
+      "times": [
+        [13.08, 13.48],
+        [13.52, 13.56],
+        [13.64, 14.63],
+        [14.65, 14.68],
+        [14.84, 15.16],
+        [15.36, 15.84]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Pourrais-tu reformuler ? « Ici » manque un peu de rigueur.",
+      "pt": "Você poderia reformular? “Aqui” carece um pouco de rigor.",
+      "say": "[laughs] Pourrais-tu reformuler ? « Ici » manque un peu de rigueur.",
+      "times": [
+        [17.01, 17.37],
+        [17.41, 18.5],
+        [18.55, 19.09],
+        [19.17, 19.41],
+        [19.49, 19.57],
+        [19.61, 19.69],
+        [19.73, 19.77],
+        [19.81, 20.39]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "En d'autres termes, je suis devant une porte, avec mes bagages, et il fait un froid que la langue française n'avait pas prévu.",
+      "pt": "Em outros termos, estou diante de uma porta, com as minhas malas, e faz um frio que a língua francesa não tinha previsto.",
+      "say": "[shivers] En d'autres termes, je suis devant une porte, avec mes bagages, et il fait un froid que la langue française n'avait pas prévu.",
+      "times": [
+        [21.58, 21.66],
+        [21.7, 21.98],
+        [22.06, 22.7],
+        [22.78, 22.86],
+        [22.94, 23.1],
+        [23.18, 23.34],
+        [23.42, 23.5],
+        [23.58, 24.06],
+        [24.18, 24.3],
+        [24.38, 24.46],
+        [24.58, 25.26],
+        [25.3, 25.34],
+        [25.42, 25.5],
+        [25.58, 25.66],
+        [25.74, 25.82],
+        [25.9, 26.14],
+        [26.18, 26.22],
+        [26.3, 26.38],
+        [26.46, 26.58],
+        [26.62, 27.02],
+        [27.1, 27.34],
+        [27.42, 27.5],
+        [27.58, 28.1]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Moins vingt-deux. C'est plutôt doux, pour la saison.",
+      "pt": "Vinte e dois negativos. Até que está ameno para a época.",
+      "say": "[laughs] Moins vingt-deux. C'est plutôt doux, pour la saison.",
+      "times": [
+        [29.19, 29.35],
+        [29.51, 30.39],
+        [30.44, 30.55],
+        [30.59, 30.87],
+        [30.91, 31.16],
+        [31.22, 31.27],
+        [31.31, 31.35],
+        [31.43, 31.89]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Doux ? Mes cils viennent de geler.",
+      "pt": "Ameno? Os meus cílios acabaram de congelar.",
+      "times": [
+        [32.4, 33.12],
+        [33.2, 33.28],
+        [33.36, 33.6],
+        [33.64, 33.84],
+        [33.88, 33.92],
+        [34, 34.7]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Portes-tu le manteau que je t'avais conseillé ?",
+      "pt": "Você está com o casaco que eu tinha recomendado?",
+      "times": [
+        [34.97, 35.33],
+        [35.37, 35.41],
+        [35.45, 35.77],
+        [35.81, 35.85],
+        [35.89, 35.93],
+        [35.96, 36.09],
+        [36.17, 36.81]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "J'en porte deux. Et la couverture de l'avion, si l'on veut être rigoureux.",
+      "pt": "Estou com dois. E com o cobertor do avião, se quisermos ser rigorosos.",
+      "times": [
+        [37.14, 37.3],
+        [37.46, 37.62],
+        [37.7, 38.26],
+        [38.3, 38.34],
+        [38.38, 38.42],
+        [38.5, 38.9],
+        [38.94, 38.98],
+        [39.02, 39.46],
+        [39.5, 39.54],
+        [39.58, 39.7],
+        [39.74, 39.82],
+        [39.86, 40.02],
+        [40.1, 40.82]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Une porte, dis-tu. Et que lis-tu au-dessus ?",
+      "pt": "Uma porta, você diz. E o que está lendo em cima dela?",
+      "times": [
+        [41.07, 41.39],
+        [41.55, 41.79],
+        [41.87, 42.67],
+        [42.79, 42.91],
+        [43.07, 43.15],
+        [43.23, 43.55],
+        [43.59, 44.13]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Je lis « Départs ». Ce qui, j'en conviens, affaiblit ma position.",
+      "pt": "Leio “Départs”. O que, admito, enfraquece a minha posição.",
+      "say": "[embarrassed] Je lis « Départs ». Ce qui, j'en conviens, affaiblit ma position.",
+      "times": [
+        [44.76, 44.92],
+        [45, 45.32],
+        [45.64, 46.68],
+        [46.72, 46.76],
+        [46.84, 47.24],
+        [47.32, 47.48],
+        [47.6, 48.2],
+        [48.32, 48.68],
+        [48.76, 48.84],
+        [48.92, 49.58]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Ta position ? Elle n'est pas affaiblie, elle est à l'étage du dessus.",
+      "pt": "A sua posição? Não está enfraquecida, está no andar de cima.",
+      "times": [
+        [49.97, 50.05],
+        [50.13, 51.2],
+        [51.22, 51.29],
+        [51.33, 51.49],
+        [51.53, 51.57],
+        [51.65, 52.37],
+        [52.41, 52.45],
+        [52.53, 52.61],
+        [52.65, 52.69],
+        [52.77, 53.09],
+        [53.17, 53.25],
+        [53.37, 53.83]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Je sens venir un sourire. Même au téléphone.",
+      "pt": "Estou sentindo que vem um sorriso. Até pelo telefone.",
+      "times": [
+        [54.22, 54.38],
+        [54.54, 54.7],
+        [54.86, 55.02],
+        [55.1, 55.18],
+        [55.22, 55.9],
+        [56.06, 56.22],
+        [56.26, 56.3],
+        [56.38, 57.14]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Toi ! Aux départs ! Toi qui t'es moquée de moi pendant des années !",
+      "pt": "Você! No embarque! Você, que zombou de mim por anos!",
+      "say": "[laughs] Toi ! Aux départs ! Toi qui t'es moquée de moi pendant des années !",
+      "times": [
+        [58.23, 58.95],
+        [59.03, 59.11],
+        [59.23, 60.18],
+        [60.2, 60.31],
+        [60.39, 60.47],
+        [60.51, 60.71],
+        [60.75, 60.95],
+        [60.99, 61.03],
+        [61.07, 61.19],
+        [61.27, 61.59],
+        [61.71, 61.83],
+        [61.91, 62.33]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Je me suis moquée avec tendresse. Il convient de nuancer.",
+      "pt": "Zombei com ternura. Convém matizar.",
+      "say": "[dignified] Je me suis moquée avec tendresse. Il convient de nuancer.",
+      "times": [
+        [62.71, 62.73],
+        [62.8, 62.88],
+        [62.96, 63.04],
+        [63.12, 63.52],
+        [63.64, 63.76],
+        [63.84, 64.72],
+        [64.8, 64.88],
+        [64.96, 65.2],
+        [65.24, 65.28],
+        [65.36, 65.98]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Soit. Nuançons : tu as ri pendant combien de temps ?",
+      "pt": "Pois bem. Nuancemos: por quanto tempo você riu?",
+      "times": [
+        [66.41, 67.13],
+        [67.17, 68.13],
+        [68.17, 68.25],
+        [68.33, 68.41],
+        [68.49, 68.57],
+        [68.65, 68.89],
+        [69.01, 69.21],
+        [69.29, 69.37],
+        [69.45, 69.73]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Par intermittence… jusqu'à hier.",
+      "pt": "De vez em quando... até ontem.",
+      "times": [
+        [70.1, 70.18],
+        [70.26, 71.7],
+        [71.74, 72.1],
+        [72.14, 72.74]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Attends. J'entends une voix que je connais.",
+      "pt": "Espera. Estou ouvindo uma voz que conheço.",
+      "say": "[surprised] Attends. J'entends une voix que je connais.",
+      "times": [
+        [73.07, 73.67],
+        [73.95, 74.27],
+        [74.35, 74.43],
+        [74.47, 74.67],
+        [74.71, 74.75],
+        [74.83, 74.91],
+        [74.99, 75.45]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Agente",
+      "text": "Rebonjour, madame ! Monsieur Gagné n'est pas avec vous ?",
+      "pt": "Oi de novo, senhora! O senhor Gagné não está com a senhora?",
+      "say": "[cheerfully] Rebonjour, madame ! Monsieur Gagné n'est pas avec vous ?",
+      "times": [
+        [75.8, 76.32],
+        [76.36, 77.19],
+        [77.21, 77.4],
+        [77.48, 77.68],
+        [77.72, 77.8],
+        [77.88, 77.96],
+        [78.08, 78.2],
+        [78.28, 78.62]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Vous ? Ici ? Mais que faites-vous à Montréal ?",
+      "pt": "A senhora? Aqui? Mas o que está fazendo em Montreal?",
+      "say": "[shocked] Vous ? Ici ? Mais que faites-vous à Montréal ?",
+      "times": [
+        [79.09, 79.73],
+        [79.81, 80.58],
+        [80.64, 80.69],
+        [80.77, 80.85],
+        [80.93, 81.25],
+        [81.29, 81.33],
+        [81.41, 82.07]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Agente",
+      "text": "Je suis en vacances. Et je suis perdue.",
+      "pt": "Estou de férias. E estou perdida.",
+      "say": "[embarrassed] Je suis en vacances. Et je suis perdue.",
+      "times": [
+        [82.54, 82.62],
+        [82.7, 82.86],
+        [82.9, 82.94],
+        [83.06, 83.98],
+        [84.06, 84.14],
+        [84.22, 84.26],
+        [84.3, 84.46],
+        [84.54, 85.24]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Avez-vous consulté les panneaux ?",
+      "pt": "A senhora consultou as placas?",
+      "times": [
+        [85.51, 85.91],
+        [86.11, 86.35],
+        [86.39, 86.47],
+        [86.55, 87.01]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Agente",
+      "text": "Tous. Ils sont clairs, précis et parfaitement contradictoires.",
+      "pt": "Todas. São claras, precisas e perfeitamente contraditórias.",
+      "times": [
+        [87.32, 88.08],
+        [88.12, 88.24],
+        [88.28, 88.48],
+        [88.56, 89.2],
+        [89.28, 89.68],
+        [90.08, 90.32],
+        [90.44, 90.96],
+        [91.04, 91.98]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Vous, perdue dans un aéroport ?",
+      "pt": "A senhora, perdida num aeroporto?",
+      "say": "[laughs] Vous, perdue dans un aéroport ?",
+      "times": [
+        [93.17, 93.45],
+        [93.61, 94.01],
+        [94.05, 94.17],
+        [94.25, 94.33],
+        [94.37, 95.19]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Agente",
+      "text": "C'est fort humiliant, je vous l'accorde.",
+      "pt": "É muito humilhante, admito.",
+      "times": [
+        [95.58, 95.78],
+        [95.86, 96.02],
+        [96.1, 96.66],
+        [96.74, 96.82],
+        [96.86, 96.9],
+        [96.94, 97.68]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Rassurez-vous : moi aussi, je suis perdue.",
+      "pt": "Fique tranquila: eu também estou perdida.",
+      "say": "[warmly] Rassurez-vous : moi aussi, je suis perdue.",
+      "times": [
+        [98.03, 99.02],
+        [99.04, 99.15],
+        [99.27, 99.47],
+        [99.51, 99.55],
+        [99.63, 99.79],
+        [99.91, 100.47]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Agente",
+      "text": "D'habitude, je suis de l'autre côté du comptoir.",
+      "pt": "Normalmente, estou do outro lado do balcão.",
+      "times": [
+        [100.76, 101.64],
+        [101.68, 101.72],
+        [101.8, 101.96],
+        [102, 102.04],
+        [102.08, 102.36],
+        [102.44, 102.6],
+        [102.68, 102.76],
+        [102.8, 103.46]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Moi aussi, j'étais de l'autre côté : celui du téléphone. C'était bien plus confortable.",
+      "pt": "Eu também estava do outro lado: o do telefone. Era bem mais confortável.",
+      "times": [
+        [103.81, 103.89],
+        [103.97, 104.24],
+        [104.26, 104.49],
+        [104.53, 104.61],
+        [104.66, 104.85],
+        [104.93, 105.69],
+        [105.73, 105.97],
+        [106.01, 106.05],
+        [106.13, 106.89],
+        [107.09, 107.41],
+        [107.45, 107.65],
+        [107.73, 107.81],
+        [107.89, 108.67]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Agente",
+      "text": "Vous savez, je n'ai jamais oublié monsieur Gagné. Il épelait son nom avec un tel courage !",
+      "pt": "Sabe, eu nunca esqueci o senhor Gagné. Ele soletrava o sobrenome com tanta coragem!",
+      "times": [
+        [109.02, 109.18],
+        [109.26, 109.98],
+        [110.06, 110.14],
+        [110.18, 110.38],
+        [110.46, 110.7],
+        [110.78, 111.1],
+        [111.18, 111.34],
+        [111.42, 112.22],
+        [112.3, 112.38],
+        [112.46, 112.78],
+        [112.86, 112.94],
+        [113.02, 113.18],
+        [113.3, 113.42],
+        [113.46, 113.5],
+        [113.74, 113.98],
+        [114.02, 114.79]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Lucas",
+      "text": "Elle s'en souvient ?",
+      "pt": "Ela se lembra disso?",
+      "say": "[embarrassed] Elle s'en souvient ?",
+      "times": [
+        [115.18, 115.27],
+        [115.35, 115.51],
+        [115.59, 116.21]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Camille",
+      "text": "Tu serais même devenu une histoire que l'on raconte aux stagiaires.",
+      "pt": "Parece até que você virou uma história que contam aos estagiários.",
+      "say": "[laughs] Tu serais même devenu une histoire que l'on raconte aux stagiaires.",
+      "times": [
+        [117.32, 117.36],
+        [117.44, 117.76],
+        [117.88, 118],
+        [118.08, 118.32],
+        [118.36, 118.4],
+        [118.48, 118.8],
+        [118.84, 118.88],
+        [118.96, 119.04],
+        [119.12, 119.44],
+        [119.48, 119.52],
+        [119.64, 120.32]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Agente",
+      "text": "Avec respect, naturellement. Et avec un dessin.",
+      "pt": "Com respeito, naturalmente. E com um desenho.",
+      "times": [
+        [120.65, 120.89],
+        [121.09, 121.45],
+        [121.61, 122.49],
+        [122.53, 122.57],
+        [122.65, 122.81],
+        [122.89, 122.97],
+        [123.09, 123.47]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Lucas",
+      "text": "Dis-lui que nul n'est à l'abri, et que se perdre est encore la meilleure façon d'arriver.",
+      "pt": "Diga a ela que ninguém está a salvo, e que se perder ainda é a melhor maneira de chegar.",
+      "say": "[warmly] Dis-lui que nul n'est à l'abri, et que se perdre est encore la meilleure façon d'arriver.",
+      "times": [
+        [123.99, 124.18],
+        [124.26, 124.34],
+        [124.5, 124.74],
+        [124.79, 124.9],
+        [124.94, 124.98],
+        [125.01, 125.62],
+        [125.66, 125.7],
+        [125.78, 125.86],
+        [125.94, 126.1],
+        [126.22, 126.58],
+        [126.66, 126.74],
+        [126.86, 127.06],
+        [127.18, 127.3],
+        [127.34, 127.7],
+        [127.78, 128.02],
+        [128.05, 128.6]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Camille",
+      "text": "C'est ta thèse finale ?",
+      "pt": "Essa é a sua tese final?",
+      "times": [
+        [128.99, 129.07],
+        [129.15, 129.23],
+        [129.35, 129.47],
+        [129.59, 130.11]
+      ]
+    },
+    {
+      "id": "l38",
+      "speaker": "Lucas",
+      "text": "C'est ma vie, Camille.",
+      "pt": "É a minha vida, Camille.",
+      "say": "[softly] C'est ma vie, Camille.",
+      "times": [
+        [130.52, 130.6],
+        [130.68, 130.76],
+        [130.84, 131.24],
+        [131.36, 131.96]
+      ]
+    },
+    {
+      "id": "l39",
+      "speaker": "Camille",
+      "text": "Elle est assez convaincante, ta vie.",
+      "pt": "É bem convincente, a sua vida.",
+      "say": "[softly] Elle est assez convaincante, ta vie.",
+      "times": [
+        [132.28, 132.33],
+        [132.37, 132.45],
+        [132.57, 132.73],
+        [132.77, 133.65],
+        [133.73, 133.81],
+        [133.93, 134.35]
+      ]
+    },
+    {
+      "id": "l40",
+      "speaker": "Lucas",
+      "text": "Il lui manquait une introduction. Il a fallu que tu décroches.",
+      "pt": "Faltava uma introdução. Foi preciso que você atendesse.",
+      "times": [
+        [134.7, 134.78],
+        [134.83, 134.94],
+        [135.02, 135.18],
+        [135.22, 135.26],
+        [135.34, 136.38],
+        [136.46, 136.5],
+        [136.54, 136.62],
+        [136.7, 136.86],
+        [136.9, 136.94],
+        [137.02, 137.1],
+        [137.14, 137.8]
+      ]
+    },
+    {
+      "id": "l41",
+      "speaker": "Camille",
+      "text": "Ne me fais pas pleurer : ici, les larmes gèlent.",
+      "pt": "Não me faça chorar: aqui, as lágrimas congelam.",
+      "say": "[sniffs] Ne me fais pas pleurer : ici, les larmes gèlent.",
+      "times": [
+        [138.67, 138.71],
+        [138.79, 138.83],
+        [138.87, 139.03],
+        [139.11, 139.19],
+        [139.23, 140.12],
+        [140.26, 140.63],
+        [140.71, 140.79],
+        [140.83, 141.19],
+        [141.23, 141.79]
+      ]
+    },
+    {
+      "id": "l42",
+      "speaker": "Agente",
+      "text": "Prenez mon mouchoir, madame. Il est français.",
+      "pt": "Fique com o meu lenço, senhora. É francês.",
+      "say": "[warmly] Prenez mon mouchoir, madame. Il est français.",
+      "times": [
+        [142.21, 142.4],
+        [142.44, 142.48],
+        [142.56, 143.01],
+        [143.07, 143.76],
+        [143.8, 143.84],
+        [143.92, 144],
+        [144.04, 144.64]
+      ]
+    },
+    {
+      "id": "l43",
+      "speaker": "Camille",
+      "text": "Merci. Et maintenant, Lucas, guide-nous. Chacun son tour.",
+      "pt": "Obrigada. E agora, Lucas, guie a gente. Cada um na sua vez.",
+      "times": [
+        [144.97, 146.01],
+        [146.05, 146.09],
+        [146.17, 146.57],
+        [146.65, 147.21],
+        [147.33, 148.09],
+        [148.13, 148.33],
+        [148.41, 148.57],
+        [148.73, 149.11]
+      ]
+    },
+    {
+      "id": "l44",
+      "speaker": "Lucas",
+      "text": "Avec plaisir. Regardez autour de vous, et dites-moi tout.",
+      "pt": "Com prazer. Olhem em volta e me contem tudo.",
+      "say": "[warmly] Avec plaisir. Regardez autour de vous, et dites-moi tout.",
+      "times": [
+        [149.46, 149.62],
+        [149.7, 150.58],
+        [150.66, 150.98],
+        [151.06, 151.22],
+        [151.3, 151.38],
+        [151.46, 151.86],
+        [151.94, 152.02],
+        [152.06, 152.42],
+        [152.5, 152.9]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Pourquoi Camille dit-elle que cela « affaiblit sa position » ?",
+      "options": [
+        "Elle a trop de bagages.",
+        "Elle n'aime pas le froid.",
+        "Elle a fait la même erreur que Lucas."
+      ],
+      "answer": "Elle a fait la même erreur que Lucas.",
+      "why": "Com humor de debate, ela admite que errou como ele.",
+      "lineId": "l14"
+    },
+    {
+      "text": "Quelle est l'ironie de la situation de l'agente ?",
+      "options": [
+        "Celle qui guidait les voyageurs est perdue.",
+        "Elle a oublié son passeport.",
+        "Elle travaille à Montréal."
+      ],
+      "answer": "Celle qui guidait les voyageurs est perdue.",
+      "why": "Ela conhece o outro lado do balcão, não o dos passageiros.",
+      "lineId": "l30"
+    },
+    {
+      "text": "Quelle idée Lucas défend-il ?",
+      "options": [
+        "Se perdre peut mener au bon endroit.",
+        "Il ne faut jamais voyager.",
+        "Les aéroports sont mal conçus."
+      ],
+      "answer": "Se perdre peut mener au bon endroit.",
+      "why": "Se perdre est encore la meilleure façon d'arriver.",
+      "lineId": "l36"
+    }
+  ],
+  "choice": {
+    "prompt": "Última ligação. Agora você é o guia, em francês. Ouça e diga a Camille e à agente o que fazer.",
+    "caller": "Camille",
+    "onPhone": true,
+    "audioSrc": "/audio/podcasts/fr-tema-87-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Nous voilà deux. À gauche, une file pour Paris. Tout droit, un escalier qui descend. Et un panneau que l'on a réécrit à la main.",
+        "pt": "Agora somos duas. À esquerda, uma fila para Paris. Em frente, uma escada que desce. E uma placa que alguém reescreveu à mão.",
+        "times": [
+          [0.3, 0.46],
+          [0.5, 0.78],
+          [0.82, 1.22],
+          [1.42, 1.5],
+          [1.58, 2.14],
+          [2.22, 2.3],
+          [2.38, 2.54],
+          [2.62, 2.7],
+          [2.78, 3.18],
+          [3.58, 3.66],
+          [3.74, 4.22],
+          [4.26, 4.3],
+          [4.38, 4.78],
+          [4.86, 4.94],
+          [5.06, 5.74],
+          [5.78, 5.82],
+          [5.86, 5.9],
+          [5.98, 6.3],
+          [6.38, 6.46],
+          [6.5, 6.62],
+          [6.7, 6.78],
+          [6.86, 7.18],
+          [7.26, 7.3],
+          [7.34, 7.42],
+          [7.5, 7.96]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Agente",
+        "text": "Je lis : « Arrivées au rez-de-chaussée ». Et, ajouté au stylo : « C'est-à-dire au premier étage ! ».",
+        "pt": "Eu leio: “Arrivées no rez-de-chaussée”. E, acrescentado a caneta: “Ou seja, no premier étage!”.",
+        "times": [
+          [8.31, 8.55],
+          [8.67, 9.21],
+          [9.23, 9.83],
+          [9.87, 9.91],
+          [9.99, 11.11],
+          [11.19, 11.43],
+          [11.67, 12.03],
+          [12.07, 12.11],
+          [12.15, 12.98],
+          [13, 13.51],
+          [13.67, 13.75],
+          [13.83, 14.15],
+          [14.23, 14.97]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "J'ai voulu être clair pour tout le monde.",
+        "pt": "Eu quis ser claro para todo mundo.",
+        "times": [
+          [15.28, 15.44],
+          [15.52, 15.68],
+          [15.8, 15.92],
+          [16, 16.32],
+          [16.4, 16.48],
+          [16.56, 16.64],
+          [16.68, 16.72],
+          [16.8, 17.28]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Suivez la file de gauche, tout le monde a des valises.",
+        "pt": "Sigam a fila da esquerda, todo mundo está com mala.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Agente",
+            "text": "Mesdames, bienvenue à bord. Destination : Paris. Oh non.",
+            "pt": "Senhoras, bem-vindas a bordo. Destino: Paris. Ah, não.",
+            "say": "[laughs] Mesdames, bienvenue à bord. Destination : Paris. Oh non.",
+            "times": [
+              [19.32, 20.04],
+              [20.2, 20.6],
+              [20.64, 20.68],
+              [20.76, 21.4],
+              [21.76, 22.57],
+              [22.71, 22.92],
+              [23.32, 23.56],
+              [23.72, 24.28]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Prenez l'escalier et descendez tout en bas : que l'on dise rez-de-chaussée ou premier étage, c'est là que Lucas vous attend.",
+        "pt": "Peguem a escada e desçam até embaixo: seja rez-de-chaussée ou premier étage, é lá que Lucas espera vocês.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Lucas ! Enfin ! Bonjour, Montréal !",
+            "pt": "Lucas! Finalmente! Bom dia, Montreal!",
+            "say": "[warmly] Lucas ! Enfin ! Bonjour, Montréal !",
+            "times": [
+              [25.62, 26.2],
+              [26.24, 27.33],
+              [27.47, 27.64],
+              [27.68, 28.44]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Lucas",
+            "text": "Bonjour, Camille ! Tiens, une tuque. Et toi, qui nous écoutes depuis le premier jour : merci. Tu as toujours retrouvé le bon chemin.",
+            "pt": "Bom dia, Camille! Tome, um gorro. E você, que nos escuta desde o primeiro dia: obrigado. Você sempre reencontrou o caminho certo.",
+            "times": [
+              [28.93, 29.18],
+              [29.24, 29.96],
+              [29.98, 30.41],
+              [30.49, 30.57],
+              [30.65, 31.45],
+              [31.53, 31.61],
+              [31.73, 32.09],
+              [32.13, 32.17],
+              [32.21, 32.33],
+              [32.41, 32.65],
+              [32.69, 32.85],
+              [32.89, 32.97],
+              [33.05, 33.29],
+              [33.37, 34.09],
+              [34.17, 34.89],
+              [34.93, 34.97],
+              [35.09, 35.21],
+              [35.26, 35.53],
+              [35.61, 35.93],
+              [35.97, 36.01],
+              [36.09, 36.17],
+              [36.25, 36.71]
+            ]
+          },
+          {
+            "id": "f2-3",
+            "speaker": "Camille",
+            "text": "À bientôt !",
+            "pt": "Até breve!",
+            "times": [
+              [37.06, 37.14],
+              [37.22, 37.94]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Montez d'un étage : en France, le premier est au-dessus.",
+        "pt": "Subam um andar: na França, o primeiro fica acima.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "En France, oui ! Mais vous êtes au Québec ! Je vous vois sur le toit !",
+            "pt": "Na França, sim! Mas vocês estão no Quebec! Estou vendo vocês no telhado!",
+            "say": "[sighs] En France, oui ! Mais vous êtes au Québec ! Je vous vois sur le toit !",
+            "times": [
+              [39.82, 39.9],
+              [39.98, 40.62],
+              [40.7, 41.55],
+              [41.61, 41.66],
+              [41.74, 41.82],
+              [41.9, 41.98],
+              [42.06, 42.14],
+              [42.22, 42.98],
+              [43.02, 43.1],
+              [43.18, 43.34],
+              [43.38, 43.58],
+              [43.66, 43.74],
+              [43.82, 43.9],
+              [43.98, 44.62]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

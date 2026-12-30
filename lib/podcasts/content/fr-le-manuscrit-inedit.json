@@ -1,0 +1,979 @@
+{
+  "id": "fr-le-manuscrit-inedit",
+  "language": "fr",
+  "themeLessonId": "fr-c2-v5-433",
+  "title": "Le manuscrit inédit",
+  "titlePt": "O manuscrito inédito",
+  "goal": "Descubra quem escreveu o poema encontrado num livro velho.",
+  "image": {
+    "src": "/images/lessons/musica-tema-85.webp",
+    "alt": "Camille lê um livro num barco sob a lua, entre reflexos de estrelas"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-85.mp3",
+  "duration": 152.98,
+  "words": [
+    {
+      "word": "un manuscrit",
+      "pt": "um manuscrito"
+    },
+    {
+      "word": "un vers",
+      "pt": "um verso"
+    },
+    {
+      "word": "une litote",
+      "pt": "uma litote (dizer menos para sugerir mais)"
+    },
+    {
+      "word": "l'inédit",
+      "pt": "o inédito"
+    }
+  ],
+  "question": {
+    "text": "Quel texte Lucas commente-t-il ?",
+    "options": [
+      "Un roman de Camus",
+      "Un papier trouvé dans un vieux livre",
+      "Un poème de Rimbaud"
+    ],
+    "answer": "Un papier trouvé dans un vieux livre",
+    "why": "Ele acredita ter descoberto um poema desconhecido."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Assieds-toi, Camille. J'ai découvert un poème inédit, glissé dans tes « Fleurs du mal ».",
+      "pt": "Sente-se, Camille. Descobri um poema inédito, enfiado no seu exemplar de “As flores do mal”.",
+      "say": "[excited] Assieds-toi, Camille. J'ai découvert un poème inédit, glissé dans tes « Fleurs du mal ».",
+      "times": [
+        [5.59, 5.98],
+        [6.04, 6.53],
+        [6.73, 6.81],
+        [6.89, 7.21],
+        [7.29, 7.37],
+        [7.45, 7.77],
+        [7.85, 8.49],
+        [8.53, 8.81],
+        [8.86, 8.97],
+        [9.01, 9.05],
+        [9.08, 9.29],
+        [9.33, 9.37],
+        [9.45, 9.85]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Dans mon exemplaire ? Lis-le-moi !",
+      "pt": "No meu exemplar? Leia para mim!",
+      "say": "[excited] Dans mon exemplaire ? Lis-le-moi !",
+      "times": [
+        [10.26, 10.34],
+        [10.42, 10.5],
+        [10.58, 11.41],
+        [11.43, 12.19]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Le papier est jauni, plié en quatre. Il sent encore la bibliothèque.",
+      "pt": "O papel está amarelado, dobrado em quatro. Ainda cheira a biblioteca.",
+      "say": "[solemn] Le papier est jauni, plié en quatre. Il sent encore la bibliothèque.",
+      "times": [
+        [12.51, 12.59],
+        [12.67, 12.91],
+        [12.99, 13.07],
+        [13.15, 13.87],
+        [13.91, 14.19],
+        [14.27, 14.35],
+        [14.39, 15.23],
+        [15.27, 15.31],
+        [15.47, 15.63],
+        [15.75, 15.95],
+        [15.99, 16.03],
+        [16.11, 16.91]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "Il sent surtout la cuisine, mais vas-y.",
+      "pt": "Cheira mais a cozinha, mas vá em frente.",
+      "times": [
+        [17.32, 17.48],
+        [17.56, 17.8],
+        [17.88, 18.12],
+        [18.2, 18.28],
+        [18.44, 19],
+        [19.08, 19.2],
+        [19.24, 19.8]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Premier vers : « Citrons, deux. Beurre, un peu. Pain. »",
+      "pt": "Primeiro verso: “Limões, dois. Manteiga, um pouco. Pão.”",
+      "say": "[solemn] Premier vers : « Citrons, deux. Beurre, un peu. Pain. »",
+      "times": [
+        [20.13, 20.45],
+        [20.65, 21.51],
+        [21.53, 22.37],
+        [22.41, 23.17],
+        [23.25, 23.89],
+        [23.93, 23.97],
+        [24.13, 24.85],
+        [24.89, 25.3]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "C'est… dépouillé.",
+      "pt": "É... despojado.",
+      "say": "[hesitates] C'est… dépouillé.",
+      "times": [
+        [26.04, 26.94],
+        [27.06, 27.88]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Dépouillé ! Voilà le mot juste. Pas un adjectif, pas une larme.",
+      "pt": "Despojado! É a palavra certa. Nem um adjetivo, nem uma lágrima.",
+      "times": [
+        [28.23, 29.24],
+        [29.3, 29.51],
+        [29.55, 29.59],
+        [29.67, 29.75],
+        [29.83, 30.47],
+        [30.55, 30.63],
+        [30.67, 30.71],
+        [30.79, 31.59],
+        [31.67, 31.75],
+        [31.83, 31.91],
+        [31.95, 32.39]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Peut-être l'auteur manquait-il simplement de temps.",
+      "pt": "Talvez o autor simplesmente estivesse sem tempo.",
+      "times": [
+        [32.8, 33.28],
+        [33.52, 33.84],
+        [33.92, 34.4],
+        [34.52, 34.88],
+        [34.92, 34.96],
+        [35.12, 35.48]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Une syntaxe brisée, sans un seul verbe ! L'action a déserté le monde. On songe à la sécheresse de « L'Étranger ».",
+      "pt": "Uma sintaxe quebrada, sem um único verbo! A ação desertou do mundo. Lembra a secura de “O estrangeiro”.",
+      "times": [
+        [35.77, 35.93],
+        [36.17, 36.45],
+        [36.49, 37.13],
+        [37.25, 37.37],
+        [37.45, 37.53],
+        [37.61, 37.85],
+        [37.93, 38.76],
+        [38.78, 39.21],
+        [39.29, 39.37],
+        [39.45, 39.89],
+        [39.93, 39.97],
+        [40.01, 40.73],
+        [40.81, 40.89],
+        [41.01, 41.17],
+        [41.21, 41.24],
+        [41.26, 41.29],
+        [41.45, 41.85],
+        [41.89, 41.93],
+        [41.95, 42.75]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Et les citrons ?",
+      "pt": "E os limões?",
+      "times": [
+        [43.06, 43.14],
+        [43.18, 43.22],
+        [43.3, 43.86]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "L'acidité de l'existence. Quant au « pain », seul à la fin du vers, c'est une métonymie de la faim universelle.",
+      "pt": "A acidez da existência. Quanto ao “pão”, sozinho no fim do verso, é uma metonímia da fome universal.",
+      "say": "[solemn] L'acidité de l'existence. Quant au « pain », seul à la fin du vers, c'est une métonymie de la faim universelle.",
+      "times": [
+        [44.26, 44.91],
+        [44.95, 44.99],
+        [45.03, 46.35],
+        [46.47, 46.59],
+        [46.63, 46.67],
+        [46.75, 47.44],
+        [47.5, 47.63],
+        [47.67, 47.71],
+        [47.75, 47.79],
+        [47.87, 47.95],
+        [48.03, 48.11],
+        [48.27, 48.83],
+        [48.88, 48.99],
+        [49.07, 49.15],
+        [49.19, 49.63],
+        [49.67, 49.71],
+        [49.79, 49.87],
+        [50.03, 50.19],
+        [50.27, 51.13]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Tu n'exagères pas un peu ?",
+      "pt": "Você não está exagerando um pouco?",
+      "say": "[laughs] Tu n'exagères pas un peu ?",
+      "times": [
+        [51.8, 51.88],
+        [51.92, 52.44],
+        [52.52, 52.6],
+        [52.68, 52.76],
+        [52.8, 53.16]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "La critique exagère toujours. C'est même à cela qu'on la reconnaît.",
+      "pt": "A crítica sempre exagera. É até assim que a reconhecemos.",
+      "times": [
+        [53.49, 53.57],
+        [53.65, 53.97],
+        [54.05, 54.61],
+        [54.66, 55.41],
+        [55.44, 55.49],
+        [55.57, 55.65],
+        [55.73, 55.81],
+        [55.89, 56.01],
+        [56.05, 56.13],
+        [56.21, 56.29],
+        [56.37, 56.91]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Et le beurre ? Tu ne dis rien du beurre.",
+      "pt": "E a manteiga? Você não disse nada da manteiga.",
+      "times": [
+        [57.18, 57.26],
+        [57.34, 57.42],
+        [57.5, 58.09],
+        [58.11, 58.14],
+        [58.18, 58.22],
+        [58.3, 58.38],
+        [58.46, 58.54],
+        [58.62, 58.7],
+        [58.74, 59.1]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "« Un peu. » Quelle retenue ! Rimbaud en aurait mis des montagnes.",
+      "pt": "“Um pouco.” Que contenção! Rimbaud teria posto montanhas dela.",
+      "times": [
+        [59.51, 59.67],
+        [59.83, 60.5],
+        [60.52, 60.71],
+        [60.79, 61.63],
+        [61.67, 61.99],
+        [62.07, 62.15],
+        [62.19, 62.31],
+        [62.39, 62.47],
+        [62.51, 62.55],
+        [62.63, 63.29]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "C'était peut-être un régime.",
+      "pt": "Talvez fosse uma dieta.",
+      "say": "[laughs] C'était peut-être un régime.",
+      "times": [
+        [63.96, 64.24],
+        [64.28, 64.56],
+        [64.64, 64.72],
+        [64.77, 65.36]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Attends la suite : « Lait, si le chat revient ».",
+      "pt": "Espere a continuação: “Leite, se o gato voltar”.",
+      "say": "[mysterious] Attends la suite : « Lait, si le chat revient ».",
+      "times": [
+        [65.8, 65.93],
+        [65.97, 66.01],
+        [66.09, 67.09],
+        [67.13, 67.77],
+        [67.85, 68.01],
+        [68.05, 68.09],
+        [68.25, 68.41],
+        [68.49, 68.95]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "« Si le chat revient »…",
+      "pt": "“Se o gato voltar”...",
+      "say": "[suspicious] « Si le chat revient »…",
+      "times": [
+        [69.71, 69.78],
+        [69.86, 69.94],
+        [70.1, 70.26],
+        [70.34, 71.22]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Quelle attente ! Quelle blancheur, après l'acidité ! Et ce « si », Camille, tout le tragique tient dans ce « si » !",
+      "pt": "Que espera! Que brancura, depois da acidez! E esse “se”, Camille, todo o trágico cabe nesse “se”!",
+      "say": "[passionate] Quelle attente ! Quelle blancheur, après l'acidité ! Et ce « si », Camille, tout le tragique tient dans ce « si » !",
+      "times": [
+        [71.55, 71.71],
+        [71.83, 72.63],
+        [72.67, 72.75],
+        [72.83, 73.51],
+        [73.55, 73.71],
+        [73.75, 74.8],
+        [74.86, 74.91],
+        [74.99, 75.07],
+        [75.23, 75.63],
+        [75.71, 76.35],
+        [76.43, 76.51],
+        [76.59, 76.67],
+        [76.83, 77.15],
+        [77.31, 77.55],
+        [77.59, 77.79],
+        [77.83, 77.87],
+        [78.03, 78.42]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Il a dû être difficile à écrire, ce « si ».",
+      "pt": "Deve ter sido difícil escrever esse “se”.",
+      "say": "[softly] Il a dû être difficile à écrire, ce « si ».",
+      "times": [
+        [78.92, 79],
+        [79.04, 79.08],
+        [79.16, 79.24],
+        [79.4, 79.56],
+        [79.68, 80.12],
+        [80.16, 80.2],
+        [80.28, 80.92],
+        [81, 81.08],
+        [81.24, 81.62]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Tu le sens aussi ! Le chat est ici une allégorie : l'être aimé, libre, ingrat et couvert de poils.",
+      "pt": "Você também sente! Aqui o gato é uma alegoria: o ser amado, livre, ingrato e coberto de pelos.",
+      "times": [
+        [81.97, 82.05],
+        [82.13, 82.21],
+        [82.29, 82.45],
+        [82.61, 83.37],
+        [83.41, 83.49],
+        [83.65, 83.89],
+        [83.97, 84.05],
+        [84.21, 84.37],
+        [84.45, 84.53],
+        [84.61, 85.57],
+        [85.61, 85.89],
+        [85.97, 86.45],
+        [86.53, 87.09],
+        [87.21, 87.73],
+        [87.81, 87.97],
+        [88.05, 88.29],
+        [88.37, 88.45],
+        [88.49, 88.99]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Il y a autre chose ?",
+      "pt": "Tem mais alguma coisa?",
+      "times": [
+        [89.26, 89.42],
+        [89.45, 89.47],
+        [89.5, 89.54],
+        [89.58, 89.82],
+        [89.9, 90.3]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Le dernier vers, le plus sombre : « Ne pas oublier l'ampoule ». La lumière menacée, comme chez Baudelaire !",
+      "pt": "O último verso, o mais sombrio: “Não esquecer a lâmpada”. A luz ameaçada, como em Baudelaire!",
+      "say": "[dramatic] Le dernier vers, le plus sombre : « Ne pas oublier l'ampoule ». La lumière menacée, comme chez Baudelaire !",
+      "times": [
+        [90.76, 90.79],
+        [90.87, 91.11],
+        [91.31, 91.67],
+        [91.71, 91.75],
+        [91.83, 91.99],
+        [92.03, 93.05],
+        [93.07, 93.27],
+        [93.39, 93.51],
+        [93.59, 93.91],
+        [93.99, 95.11],
+        [95.15, 95.19],
+        [95.27, 95.67],
+        [95.75, 96.47],
+        [96.51, 96.63],
+        [96.71, 96.79],
+        [96.84, 97.49]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Elle était grillée, peut-être ?",
+      "pt": "Talvez ela estivesse queimada?",
+      "times": [
+        [97.88, 97.96],
+        [98, 98.24],
+        [98.28, 98.64],
+        [98.68, 99.23]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "Grillée, oui, comme nos illusions !",
+      "pt": "Queimada, sim, como as nossas ilusões!",
+      "say": "[passionate] Grillée, oui, comme nos illusions !",
+      "times": [
+        [99.61, 100.25],
+        [100.33, 100.89],
+        [100.93, 101.05],
+        [101.17, 101.29],
+        [101.37, 101.89]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Jolie comparaison. Et ce poète, que vaut-il ?",
+      "pt": "Bonita comparação. E esse poeta, vale alguma coisa?",
+      "times": [
+        [102.42, 102.66],
+        [102.74, 103.86],
+        [103.9, 103.94],
+        [104.02, 104.1],
+        [104.18, 104.66],
+        [104.74, 104.82],
+        [104.9, 105.44]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Ce poète, d'une pudeur extrême, n'est pas sans talent.",
+      "pt": "Este poeta, de um pudor extremo, não é desprovido de talento.",
+      "times": [
+        [105.87, 105.95],
+        [106.03, 106.59],
+        [106.63, 106.83],
+        [106.91, 107.23],
+        [107.55, 108.11],
+        [108.15, 108.35],
+        [108.43, 108.51],
+        [108.59, 108.67],
+        [108.75, 109.15]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "Ni sans appétit.",
+      "pt": "Nem sem apetite.",
+      "times": [
+        [109.48, 109.72],
+        [109.8, 109.88],
+        [109.96, 110.62]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "J'imagine déjà la préface, le colloque, la plaque sur l'immeuble !",
+      "pt": "Já imagino o prefácio, o colóquio, a placa no prédio!",
+      "times": [
+        [110.93, 111.41],
+        [111.49, 111.65],
+        [111.73, 111.81],
+        [111.93, 112.53],
+        [112.57, 112.61],
+        [112.69, 113.25],
+        [113.33, 113.49],
+        [113.53, 113.73],
+        [113.81, 113.89],
+        [113.94, 114.59]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Camille",
+      "text": "« Ici vécut une femme qui manquait de beurre. »",
+      "pt": "“Aqui viveu uma mulher a quem faltava manteiga.”",
+      "times": [
+        [114.92, 115.26],
+        [115.34, 115.66],
+        [115.78, 115.9],
+        [115.94, 116.22],
+        [116.3, 116.46],
+        [116.54, 116.86],
+        [116.94, 117.02],
+        [117.1, 117.61]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Lucas",
+      "text": "C'est exactement ce qu'il faut graver.",
+      "pt": "É exatamente isso que é preciso gravar.",
+      "say": "[moved] C'est exactement ce qu'il faut graver.",
+      "times": [
+        [117.99, 118.15],
+        [118.23, 118.95],
+        [119.03, 119.06],
+        [119.08, 119.19],
+        [119.27, 119.35],
+        [119.43, 119.99]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Camille",
+      "text": "Et l'écriture, elle est comment ?",
+      "pt": "E a letra, como é?",
+      "say": "[amused] Et l'écriture, elle est comment ?",
+      "times": [
+        [120.32, 120.4],
+        [120.44, 121.2],
+        [121.28, 121.36],
+        [121.4, 121.44],
+        [121.6, 121.94]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Lucas",
+      "text": "Ronde, pressée, avec un petit cœur sur les i. Une femme, sans doute, et qui souffrait.",
+      "pt": "Redonda, apressada, com um coraçãozinho nos is. Uma mulher, sem dúvida, e que sofria.",
+      "say": "[moved] Ronde, pressée, avec un petit cœur sur les i. Une femme, sans doute, et qui souffrait.",
+      "times": [
+        [122.39, 122.97],
+        [123.17, 123.77],
+        [123.85, 124.01],
+        [124.09, 124.17],
+        [124.25, 124.41],
+        [124.45, 124.65],
+        [124.73, 124.81],
+        [124.89, 124.97],
+        [125.05, 125.69],
+        [125.77, 125.85],
+        [125.93, 126.25],
+        [126.33, 126.41],
+        [126.45, 126.89],
+        [126.93, 126.97],
+        [127.05, 127.13],
+        [127.17, 127.63]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Camille",
+      "text": "Et la date ?",
+      "pt": "E a data?",
+      "times": [
+        [128.02, 128.1],
+        [128.14, 128.18],
+        [128.26, 128.76]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Lucas",
+      "text": "Le coin est déchiré. On devine un « m », comme « mort », « mystère » ou « mélancolie ».",
+      "pt": "O canto está rasgado. Dá para adivinhar um “m”, como em “morte”, “mistério” ou “melancolia”.",
+      "times": [
+        [129.11, 129.15],
+        [129.23, 129.39],
+        [129.47, 129.55],
+        [129.63, 130.43],
+        [130.51, 130.59],
+        [130.67, 130.91],
+        [131.03, 131.15],
+        [131.2, 131.76],
+        [131.82, 131.95],
+        [132.19, 132.87],
+        [132.91, 133.6],
+        [133.66, 133.71],
+        [133.75, 134.61]
+      ]
+    },
+    {
+      "id": "l38",
+      "speaker": "Camille",
+      "text": "Ou « mardi ».",
+      "pt": "Ou “mardi”, terça-feira.",
+      "times": [
+        [134.92, 135.16],
+        [135.24, 135.86]
+      ]
+    },
+    {
+      "id": "l39",
+      "speaker": "Lucas",
+      "text": "Tu n'as décidément pas l'oreille poétique.",
+      "pt": "Você realmente não tem ouvido poético.",
+      "say": "[sighs] Tu n'as décidément pas l'oreille poétique.",
+      "times": [
+        [136.85, 136.93],
+        [136.96, 137.17],
+        [137.21, 137.73],
+        [137.81, 137.89],
+        [137.93, 138.21],
+        [138.29, 138.91]
+      ]
+    },
+    {
+      "id": "l40",
+      "speaker": "Camille",
+      "text": "Elle était surtout en retard, Lucas.",
+      "pt": "Ela estava era atrasada, Lucas.",
+      "say": "[dryly] Elle était surtout en retard, Lucas.",
+      "times": [
+        [139.33, 139.42],
+        [139.54, 139.66],
+        [139.7, 140.06],
+        [140.1, 140.14],
+        [140.26, 140.62],
+        [140.7, 141.18]
+      ]
+    },
+    {
+      "id": "l41",
+      "speaker": "Lucas",
+      "text": "En retard ? Sur son époque, veux-tu dire ?",
+      "pt": "Atrasada? Em relação à época dela, você quer dizer?",
+      "say": "[confused] En retard ? Sur son époque, veux-tu dire ?",
+      "times": [
+        [141.56, 141.59],
+        [141.71, 142.51],
+        [142.55, 142.63],
+        [142.71, 142.87],
+        [143.03, 143.23],
+        [143.27, 143.51],
+        [143.63, 143.85]
+      ]
+    },
+    {
+      "id": "l42",
+      "speaker": "Camille",
+      "text": "Sur l'heure de fermeture.",
+      "pt": "Em relação à hora de fechar.",
+      "times": [
+        [144.36, 144.48],
+        [144.52, 144.72],
+        [144.8, 144.88],
+        [144.96, 145.8]
+      ]
+    },
+    {
+      "id": "l43",
+      "speaker": "Lucas",
+      "text": "Quelle image ! Le destin qui baisse son rideau !",
+      "pt": "Que imagem! O destino baixando as portas!",
+      "say": "[dramatic] Quelle image ! Le destin qui baisse son rideau !",
+      "times": [
+        [146.16, 146.33],
+        [146.61, 147.33],
+        [147.37, 147.45],
+        [147.61, 148.01],
+        [148.09, 148.25],
+        [148.33, 148.57],
+        [148.65, 148.73],
+        [148.81, 149.37]
+      ]
+    },
+    {
+      "id": "l44",
+      "speaker": "Camille",
+      "text": "Le destin ferme à vingt heures, Lucas.",
+      "pt": "O destino fecha às oito da noite, Lucas.",
+      "times": [
+        [149.7, 149.78],
+        [149.9, 150.18],
+        [150.26, 150.5],
+        [150.58, 150.66],
+        [150.74, 150.9],
+        [150.98, 151.22],
+        [151.3, 151.78]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Comment Lucas interprète-t-il l'absence de verbes ?",
+      "options": [
+        "L'auteur était fatigué.",
+        "Le texte est incomplet.",
+        "L'action a disparu du monde."
+      ],
+      "answer": "L'action a disparu du monde.",
+      "why": "L'action a déserté le monde.",
+      "lineId": "l11"
+    },
+    {
+      "text": "Quelle figure reconnaît-on dans « n'est pas sans talent » ?",
+      "options": [
+        "Une antithèse",
+        "Une litote",
+        "Une métaphore"
+      ],
+      "answer": "Une litote",
+      "why": "Dizer “não é sem talento” para sugerir que tem muito.",
+      "lineId": "l29"
+    },
+    {
+      "text": "Pourquoi Camille réagit-elle à « si le chat revient » ?",
+      "options": [
+        "Elle reconnaît un souvenir.",
+        "Elle n'aime pas les chats.",
+        "Elle trouve le vers mauvais."
+      ],
+      "answer": "Elle reconnaît un souvenir.",
+      "why": "Ela percebe quem escreveu aquilo, e quando.",
+      "lineId": "l19"
+    }
+  ],
+  "choice": {
+    "prompt": "Aposte: o que é, na verdade, o manuscrito?",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-85-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Croissant avait disparu trois jours, ce mois-là. J'étais très inquiète.",
+        "pt": "Croissant tinha sumido por três dias, naquele mês. Eu estava muito preocupada.",
+        "times": [
+          [0.3, 0.7],
+          [0.78, 0.94],
+          [1.02, 1.42],
+          [1.5, 1.66],
+          [1.74, 2.14],
+          [2.22, 2.3],
+          [2.34, 2.7],
+          [3.02, 3.34],
+          [3.42, 3.66],
+          [3.74, 4.3]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Et l'ampoule de la cuisine avait grillé.",
+        "pt": "E a lâmpada da cozinha tinha queimado.",
+        "times": [
+          [4.55, 5.03],
+          [5.07, 5.39],
+          [5.43, 5.51],
+          [5.55, 5.59],
+          [5.67, 5.99],
+          [6.03, 6.15],
+          [6.23, 6.85]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Comment connais-tu la biographie de l'auteur ?",
+        "pt": "Como você conhece a biografia da autora?",
+        "times": [
+          [7.28, 7.6],
+          [7.68, 8],
+          [8.08, 8.16],
+          [8.2, 8.64],
+          [8.72, 8.75],
+          [8.77, 9.44]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Un brouillon de Baudelaire",
+        "pt": "Um rascunho de Baudelaire",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Avec une ampoule électrique ? Il est mort en mille huit cent soixante-sept ! Écoute encore !",
+            "pt": "Com uma lâmpada elétrica? Ele morreu em 1867! Ouça de novo!",
+            "say": "[laughs] Avec une ampoule électrique ? Il est mort en mille huit cent soixante-sept ! Écoute encore !",
+            "times": [
+              [11.08, 11.32],
+              [11.4, 11.48],
+              [11.56, 11.8],
+              [11.84, 12.79],
+              [12.81, 12.84],
+              [12.92, 13],
+              [13.08, 13.16],
+              [13.24, 13.32],
+              [13.4, 13.48],
+              [13.56, 13.64],
+              [13.72, 13.8],
+              [13.88, 15.05],
+              [15.11, 15.32],
+              [15.4, 16.12]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Une lettre d'amour de monsieur Martin",
+        "pt": "Uma carta de amor do senhor Martin",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Il aurait mis Rose, pas des citrons. Écoute encore !",
+            "pt": "Ele teria posto Rose, não limões. Ouça de novo!",
+            "say": "[laughs] Il aurait mis Rose, pas des citrons. Écoute encore !",
+            "times": [
+              [17.84, 17.92],
+              [18, 18.16],
+              [18.24, 18.32],
+              [18.4, 19.12],
+              [19.2, 19.28],
+              [19.36, 19.44],
+              [19.52, 20],
+              [20.4, 20.64],
+              [20.72, 21.28]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Une liste de courses de Camille",
+        "pt": "Uma lista de compras da Camille",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "C'est toi, le poète !",
+            "pt": "O poeta é você!",
+            "say": "[warmly] C'est toi, le poète !",
+            "times": [
+              [22.52, 22.76],
+              [22.92, 23.2],
+              [23.32, 23.48],
+              [23.56, 24.34]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Camille",
+            "text": "Je cherchais cette liste depuis des années. J'avais oublié l'ampoule.",
+            "pt": "Eu procurava essa lista havia anos. Tinha esquecido a lâmpada.",
+            "times": [
+              [24.69, 24.85],
+              [24.93, 25.25],
+              [25.33, 25.49],
+              [25.65, 25.81],
+              [25.89, 26.21],
+              [26.33, 26.45],
+              [26.53, 27.17],
+              [27.21, 27.41],
+              [27.49, 27.73],
+              [27.77, 28.61]
+            ]
+          },
+          {
+            "id": "f3-3",
+            "speaker": "Lucas",
+            "text": "Pourtant, Croissant est revenu. C'est un poème qui finit bien.",
+            "pt": "No entanto, Croissant voltou. É um poema que termina bem.",
+            "times": [
+              [28.86, 29.58],
+              [29.66, 29.98],
+              [30.02, 30.06],
+              [30.14, 30.86],
+              [30.91, 31.02],
+              [31.1, 31.18],
+              [31.22, 31.5],
+              [31.58, 31.66],
+              [31.74, 31.9],
+              [31.94, 32.38]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

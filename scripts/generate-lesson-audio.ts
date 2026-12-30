@@ -1,10 +1,11 @@
 /**
- * Records every line of the prepared lessons, the grammar guide, and the key words of
- * the French songs and podcasts, once, in public/audio/lessons.
+ * Records every line of the prepared lessons, the words they save in the learner's bank, the
+ * grammar guide, and the key words of the French songs and podcasts, once, in public/audio/lessons.
  * Lines that already have a file, here or in R2, are skipped, so running it again costs nothing.
  * Then send the new files with scripts/upload-media.ts.
  *
  *   npx tsx scripts/generate-lesson-audio.ts            shows what is missing and its cost
+ *   npx tsx scripts/generate-lesson-audio.ts --list     also lists the missing lines
  *   npx tsx scripts/generate-lesson-audio.ts --write    records it (needs ELEVENLABS_API_KEY and ffmpeg)
  */
 import { spawnSync } from 'node:child_process';
@@ -14,14 +15,18 @@ import { getCharacterVoice, recordedLinePath, spokenText } from '../lib/characte
 import { ELEVENLABS_MODEL_ID, LEARNER_VOICE_SETTINGS } from '../lib/elevenLabsModel';
 import { listGrammarLines } from '../lib/grammarGuide/text';
 import { getSeedLessonScript, listSeedLessonIds } from '../lib/lessonScripts';
+import { lessonSavedItems } from '../lib/lessonScripts/savedItems';
 import { listPodcasts } from '../lib/podcasts';
 import { listSongs } from '../lib/songs';
 import { SONG_READER } from '../lib/songs/catalog';
 import { listSpokenLines } from '../lib/lessonScripts/spokenLines';
+import { vocabDisplayWord } from '../lib/vocabCanonical';
 import { listGrammarPages } from './grammar/pages';
 import { localFile, missingMedia } from './mediaFiles';
 
 const PARALLEL = 3;
+/** Credits per letter through the API on the Creator plan (Starter: 0.4), measured in December 2026. */
+const CREDITS_PER_LETTER = 0.44;
 /** Mean volume of every file, so the waiter is as loud as the station agent. */
 const TARGET_DB = -20;
 /** Words the voice misreads when they stand alone, spelled the way they sound. */
@@ -31,7 +36,22 @@ const SAY_AS: Record<string, string> = {
   sept: 'cette',
   vin: 'vingt',
   chaude: 'chôde',
+  'chaud, chaude': 'chaut, chaude.',
+  nous: '« nous »',
+  "s'appeler": "s'appeler.",
+  "l'eau": "l'eau.",
+  acheter: 'acheter.',
+  sans: 'sans.',
+  'un bébé': 'un bébé.',
+  ces: 'ces.',
+  'roux, rousse': 'roux. rousse.',
   "Il n'y a pas d'œufs.": "Il n'y a pas d'eux.",
+  'une baignoire': 'une baignoire.',
+  caler: 'caler.',
+  'un seau': 'un seau.',
+  'un vol': '« un vol »',
+  'une tuque': 'une tuque.',
+  'un bulletin': 'un bulletin.',
   // Names of the letters.
   G: 'gé',
   H: 'ache',
@@ -69,6 +89,7 @@ for (const id of listSeedLessonIds()) {
   const script = getSeedLessonScript(id);
   if (!script) throw new Error(`Invalid script: ${id}`);
   for (const { speaker, text } of listSpokenLines(script)) addLine(id, speaker, text);
+  for (const { word } of lessonSavedItems(script)) addLine(id, 'Camille', vocabDisplayWord(word));
 }
 for (const song of listSongs().filter((s) => s.language === 'fr')) {
   for (const { word } of song.keywords) addLine(song.id, SONG_READER, word);
@@ -124,8 +145,12 @@ async function record({ file, voiceId, who, text }: Recording) {
 
 async function main() {
   const missing = (await missingMedia(recordings.keys())).map((path) => recordings.get(path)!);
-  const credits = missing.reduce((sum, r) => sum + r.text.length, 0);
-  console.log(`${recordings.size} lines, ${missing.length} to record, about ${credits} credits`);
+  const letters = missing.reduce((sum, r) => sum + r.text.length, 0);
+  const credits = Math.ceil(letters * CREDITS_PER_LETTER);
+  console.log(
+    `${recordings.size} lines, ${missing.length} to record, ${letters} letters, about ${credits} credits`,
+  );
+  if (process.argv.includes('--list')) for (const r of missing) console.log(`${r.who}: ${r.text}`);
   if (!process.argv.includes('--write')) return;
   const queue = [...missing];
   await Promise.all(

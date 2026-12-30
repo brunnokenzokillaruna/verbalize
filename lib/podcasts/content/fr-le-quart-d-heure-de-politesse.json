@@ -1,0 +1,774 @@
+{
+  "id": "fr-le-quart-d-heure-de-politesse",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-349",
+  "title": "Le quart d'heure de politesse",
+  "titlePt": "Os quinze minutos de cortesia",
+  "goal": "Aprenda com os erros do Lucas num jantar francês.",
+  "image": {
+    "src": "/images/lessons/musica-tema-71.webp",
+    "alt": "Camille e Lucas dançam com muita gente numa ponte de pedra"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-71.mp3",
+  "duration": 99.08,
+  "words": [
+    {
+      "word": "une coutume",
+      "pt": "um costume"
+    },
+    {
+      "word": "la bise",
+      "pt": "o beijinho no rosto"
+    },
+    {
+      "word": "un hôte",
+      "pt": "um anfitrião"
+    },
+    {
+      "word": "vexer",
+      "pt": "ofender"
+    }
+  ],
+  "question": {
+    "text": "Que raconte Lucas ?",
+    "options": [
+      "Un accident de voiture",
+      "Un repas annulé",
+      "Une série de malentendus pendant un dîner"
+    ],
+    "answer": "Une série de malentendus pendant un dîner",
+    "why": "Hora, beijinhos e palavras: tudo saiu diferente do esperado."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Alors, ce dîner auquel tu tenais tant ?",
+      "pt": "E aí, esse jantar que era tão importante para você?",
+      "times": [
+        [5.45, 6.09],
+        [6.17, 6.33],
+        [6.37, 6.65],
+        [6.73, 6.97],
+        [7.05, 7.13],
+        [7.17, 7.37],
+        [7.49, 7.69]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Une catastrophe. Je suis arrivé à vingt heures précises.",
+      "pt": "Uma catástrofe. Cheguei às oito em ponto.",
+      "say": "[groans] Une catastrophe. Je suis arrivé à vingt heures précises.",
+      "times": [
+        [9.02, 9.14],
+        [9.22, 10.26],
+        [10.5, 10.58],
+        [10.61, 10.66],
+        [10.78, 10.98],
+        [11.02, 11.06],
+        [11.22, 11.38],
+        [11.46, 11.7],
+        [11.78, 12.68]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Précises ? Et le quart d'heure de politesse ?",
+      "pt": "Em ponto? E os quinze minutos de cortesia?",
+      "times": [
+        [12.99, 14.06],
+        [14.08, 14.11],
+        [14.15, 14.19],
+        [14.27, 14.43],
+        [14.47, 14.59],
+        [14.63, 14.67],
+        [14.75, 15.52]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Le quoi ?",
+      "pt": "Os o quê?",
+      "say": "[confused] Le quoi ?",
+      "times": [
+        [15.94, 15.96],
+        [16.12, 16.7]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "En France, l'heure à laquelle on t'invite n'est pas l'heure à laquelle tu arrives !",
+      "pt": "Na França, a hora para a qual te convidam não é a hora em que você chega!",
+      "times": [
+        [17.05, 17.17],
+        [17.37, 17.81],
+        [17.89, 18.05],
+        [18.13, 18.17],
+        [18.21, 18.45],
+        [18.53, 18.57],
+        [18.61, 19.09],
+        [19.13, 19.41],
+        [19.49, 19.57],
+        [19.65, 19.81],
+        [19.89, 19.93],
+        [19.97, 20.21],
+        [20.29, 20.37],
+        [20.45, 21.09]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Je l'ai compris quand l'hôte m'a ouvert en peignoir.",
+      "pt": "Entendi isso quando o anfitrião abriu a porta de roupão.",
+      "say": "[embarrassed] Je l'ai compris quand l'hôte m'a ouvert en peignoir.",
+      "times": [
+        [21.62, 21.66],
+        [21.7, 21.82],
+        [21.9, 22.14],
+        [22.22, 22.38],
+        [22.42, 22.62],
+        [22.66, 22.78],
+        [22.82, 23.02],
+        [23.1, 23.18],
+        [23.23, 23.86]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "De quelle couleur, le peignoir ?",
+      "pt": "De que cor era o roupão?",
+      "say": "[laughs] De quelle couleur, le peignoir ?",
+      "times": [
+        [24.79, 24.87],
+        [24.95, 25.11],
+        [25.19, 25.54],
+        [25.56, 25.59],
+        [25.67, 26.29]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Rose. C'est un détail auquel je pense encore.",
+      "pt": "Rosa. É um detalhe em que ainda penso.",
+      "times": [
+        [26.72, 27.6],
+        [27.65, 27.76],
+        [27.8, 27.84],
+        [27.88, 28.16],
+        [28.24, 28.48],
+        [28.56, 28.64],
+        [28.72, 28.88],
+        [29, 29.5]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Et qu'est-ce que tu lui as dit ?",
+      "pt": "E o que você disse para ele?",
+      "say": "[laughs] Et qu'est-ce que tu lui as dit ?",
+      "times": [
+        [30.61, 30.65],
+        [30.73, 30.94],
+        [31, 31.05],
+        [31.09, 31.13],
+        [31.21, 31.29],
+        [31.37, 31.45],
+        [31.53, 31.91]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "« Quelle jolie robe ! » Il ne s'est pas assis à côté de moi.",
+      "pt": "“Que vestido bonito!” Ele não se sentou do meu lado.",
+      "times": [
+        [32.2, 32.42],
+        [32.58, 32.82],
+        [32.9, 33.83],
+        [33.84, 33.86],
+        [33.94, 33.98],
+        [34.02, 34.18],
+        [34.22, 34.26],
+        [34.38, 34.5],
+        [34.54, 34.58],
+        [34.66, 34.82],
+        [34.86, 34.9],
+        [34.94, 35.38]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Aïe. Et la bise ?",
+      "pt": "Ai. E o beijinho?",
+      "say": "[worried] Aïe. Et la bise ?",
+      "times": [
+        [35.79, 36.51],
+        [36.55, 36.59],
+        [36.67, 36.75],
+        [36.83, 37.42]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "J'en ai fait deux. Il en attendait quatre. À la troisième, j'ai embrassé ses lunettes.",
+      "pt": "Dei dois. Ele esperava quatro. No terceiro, beijei os óculos dele.",
+      "say": "[embarrassed] J'en ai fait deux. Il en attendait quatre. À la troisième, j'ai embrassé ses lunettes.",
+      "times": [
+        [37.8, 37.96],
+        [38, 38.04],
+        [38.16, 38.28],
+        [38.32, 39],
+        [39.04, 39.08],
+        [39.16, 39.2],
+        [39.24, 39.64],
+        [39.68, 40.44],
+        [40.52, 40.56],
+        [40.6, 40.68],
+        [40.76, 41.48],
+        [41.56, 41.64],
+        [41.72, 42.04],
+        [42.12, 42.2],
+        [42.24, 42.9]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Le nombre de bises change selon les régions, c'est une question à laquelle personne ne sait répondre.",
+      "pt": "O número de beijinhos muda conforme a região, é uma pergunta à qual ninguém sabe responder.",
+      "times": [
+        [43.25, 43.33],
+        [43.41, 43.65],
+        [43.69, 43.73],
+        [43.81, 44.13],
+        [44.21, 44.53],
+        [44.61, 44.77],
+        [44.81, 44.85],
+        [44.93, 45.49],
+        [45.54, 45.65],
+        [45.73, 45.81],
+        [45.97, 46.13],
+        [46.17, 46.21],
+        [46.29, 46.69],
+        [46.89, 47.17],
+        [47.21, 47.25],
+        [47.33, 47.49],
+        [47.57, 48.19]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Ensuite, sa femme m'a remercié pour les fleurs. J'ai répondu : « Bienvenue ! ».",
+      "pt": "Depois, a mulher dele me agradeceu pelas flores. Respondi: “Bienvenue!”.",
+      "times": [
+        [48.46, 49.26],
+        [49.34, 49.42],
+        [49.5, 49.66],
+        [49.69, 49.74],
+        [49.82, 50.22],
+        [50.26, 50.3],
+        [50.38, 50.46],
+        [50.54, 51.26],
+        [51.34, 51.42],
+        [51.5, 52.43],
+        [52.48, 53.12]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Bienvenue ? Chez elle ?",
+      "pt": "Bem-vinda? Na casa dela?",
+      "say": "[confused] Bienvenue ? Chez elle ?",
+      "times": [
+        [53.7, 54.44],
+        [54.5, 54.63],
+        [54.71, 55.21]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Au Québec, c'est la formule avec laquelle on répond à « merci » !",
+      "pt": "No Quebec, é a fórmula com a qual se responde a “merci”!",
+      "times": [
+        [55.56, 55.6],
+        [55.68, 56.24],
+        [56.27, 56.32],
+        [56.4, 56.48],
+        [56.6, 56.8],
+        [56.92, 57.04],
+        [57.12, 57.36],
+        [57.4, 57.44],
+        [57.52, 57.84],
+        [57.92, 58],
+        [58.24, 58.9]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Elle a dû croire que tu avais acheté l'appartement !",
+      "pt": "Ela deve ter achado que você tinha comprado o apartamento!",
+      "say": "[laughs] Elle a dû croire que tu avais acheté l'appartement !",
+      "times": [
+        [59.97, 60.05],
+        [60.09, 60.17],
+        [60.2, 60.25],
+        [60.33, 60.57],
+        [60.61, 60.65],
+        [60.73, 60.81],
+        [60.85, 60.97],
+        [61.05, 61.29],
+        [61.34, 62.15]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Et le fromage, à côté duquel on m'avait assis… j'en ai mangé la moitié avant le plat.",
+      "pt": "E o queijo, ao lado do qual tinham me sentado... comi a metade antes do prato principal.",
+      "say": "[hesitates] Et le fromage, à côté duquel on m'avait assis… j'en ai mangé la moitié avant le plat.",
+      "times": [
+        [62.7, 62.74],
+        [62.82, 62.9],
+        [63.06, 63.86],
+        [63.9, 63.94],
+        [64.02, 64.26],
+        [64.34, 64.5],
+        [64.58, 64.62],
+        [64.66, 64.9],
+        [65.14, 65.86],
+        [65.94, 66.1],
+        [66.14, 66.18],
+        [66.23, 66.42],
+        [66.5, 66.58],
+        [66.62, 66.98],
+        [67.06, 67.22],
+        [67.26, 67.3],
+        [67.42, 67.72]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Avant ! Mais il se mange après !",
+      "pt": "Antes! Mas se come depois!",
+      "say": "[shocked] Avant ! Mais il se mange après !",
+      "times": [
+        [68.11, 68.96],
+        [69.02, 69.07],
+        [69.11, 69.15],
+        [69.23, 69.31],
+        [69.39, 69.63],
+        [69.87, 70.29]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Voilà pourquoi tout le monde me regardait.",
+      "pt": "Por isso todo mundo me olhava.",
+      "times": [
+        [70.68, 71.08],
+        [71.16, 71.4],
+        [71.48, 71.56],
+        [71.6, 71.64],
+        [71.68, 71.8],
+        [71.84, 71.88],
+        [71.96, 72.66]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Et la conversation ?",
+      "pt": "E a conversa?",
+      "times": [
+        [72.93, 73.01],
+        [73.05, 73.09],
+        [73.17, 74.07]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "On m'a demandé ce que je pensais de la politique. J'ai répondu que le fromage était excellent.",
+      "pt": "Perguntaram o que eu achava da política. Respondi que o queijo estava excelente.",
+      "times": [
+        [74.38, 74.46],
+        [74.49, 74.54],
+        [74.66, 74.86],
+        [74.9, 74.94],
+        [74.98, 75.02],
+        [75.06, 75.1],
+        [75.18, 75.42],
+        [75.45, 75.47],
+        [75.5, 75.58],
+        [75.74, 76.22],
+        [76.62, 76.7],
+        [76.78, 77.18],
+        [77.22, 77.26],
+        [77.3, 77.34],
+        [77.42, 77.74],
+        [77.94, 78.14],
+        [78.26, 78.84]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Et le plat, tu l'as mangé quand même ?",
+      "pt": "E o prato principal, você comeu mesmo assim?",
+      "say": "[laughs] Et le plat, tu l'as mangé quand même ?",
+      "times": [
+        [79.91, 79.99],
+        [80.03, 80.07],
+        [80.15, 80.55],
+        [80.63, 80.71],
+        [80.74, 80.83],
+        [80.87, 81.11],
+        [81.15, 81.27],
+        [81.35, 81.75]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Deux fois. La politesse est une valeur à laquelle je tiens.",
+      "pt": "Duas vezes. A educação é um valor que eu prezo.",
+      "times": [
+        [82.16, 82.32],
+        [82.4, 83.04],
+        [83.08, 83.12],
+        [83.2, 83.6],
+        [83.68, 83.76],
+        [83.8, 83.84],
+        [83.92, 84.16],
+        [84.2, 84.24],
+        [84.32, 84.56],
+        [84.6, 84.64],
+        [84.72, 85.22]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Ils étaient vexés ?",
+      "pt": "Ficaram ofendidos?",
+      "say": "[worried] Ils étaient vexés ?",
+      "times": [
+        [85.6, 85.69],
+        [85.77, 85.93],
+        [85.97, 86.59]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Pas du tout. Ils veulent que je revienne avec toi. Ils ont dit : « C'est mieux que le théâtre ».",
+      "pt": "Nem um pouco. Querem que eu volte com você. Disseram: “É melhor que o teatro”.",
+      "say": "[laughs] Pas du tout. Ils veulent que je revienne avec toi. Ils ont dit : « C'est mieux que le théâtre ».",
+      "times": [
+        [87.46, 87.54],
+        [87.62, 87.7],
+        [87.78, 88.42],
+        [88.46, 88.58],
+        [88.62, 88.74],
+        [88.78, 88.82],
+        [88.9, 88.94],
+        [88.98, 89.22],
+        [89.34, 89.46],
+        [89.58, 90.02],
+        [90.1, 90.26],
+        [90.34, 90.42],
+        [90.54, 91],
+        [91.01, 91.22],
+        [91.26, 91.38],
+        [91.46, 91.5],
+        [91.54, 91.62],
+        [91.7, 92.3]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "C'est un compliment auquel tu dois t'habituer !",
+      "pt": "É um elogio com o qual você tem que se acostumar!",
+      "say": "[laughs] C'est un compliment auquel tu dois t'habituer !",
+      "times": [
+        [93.44, 93.55],
+        [93.63, 93.71],
+        [93.79, 94.11],
+        [94.19, 94.43],
+        [94.47, 94.51],
+        [94.59, 94.71],
+        [94.75, 95.49]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Et l'hôte a promis de m'attendre habillé.",
+      "pt": "E o anfitrião prometeu me esperar vestido.",
+      "times": [
+        [95.84, 95.88],
+        [95.96, 96.28],
+        [96.36, 96.44],
+        [96.52, 96.84],
+        [96.88, 96.92],
+        [96.95, 97.32],
+        [97.4, 97.88]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Pourquoi l'hôte était-il en peignoir ?",
+      "options": [
+        "Lucas est arrivé trop à l'heure.",
+        "L'hôte était malade.",
+        "Lucas s'est trompé de jour."
+      ],
+      "answer": "Lucas est arrivé trop à l'heure.",
+      "why": "Ele não respeitou le quart d'heure de politesse.",
+      "lineId": "l8"
+    },
+    {
+      "text": "Que veut dire « bienvenue » au Québec, ici ?",
+      "options": [
+        "Entrez",
+        "Au revoir",
+        "De rien"
+      ],
+      "answer": "De rien",
+      "why": "É a resposta a “merci”.",
+      "lineId": "l18"
+    },
+    {
+      "text": "Quand mange-t-on le fromage dans un repas français traditionnel ?",
+      "options": [
+        "Avant le plat principal",
+        "Avec les fleurs",
+        "Après le plat principal"
+      ],
+      "answer": "Après le plat principal",
+      "why": "Il se mange après.",
+      "lineId": "l21"
+    }
+  ],
+  "choice": {
+    "prompt": "Novo convite, no sábado, às 20h. Ouça os conselhos e planeje a noite do Lucas.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-71-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Les personnes chez lesquelles tu vas t'aiment déjà. Respecte seulement trois règles.",
+        "pt": "As pessoas em cuja casa você vai já gostam de você. Respeite só três regras.",
+        "times": [
+          [0.3, 0.46],
+          [0.62, 0.86],
+          [0.94, 1.02],
+          [1.1, 1.34],
+          [1.42, 1.5],
+          [1.58, 1.74],
+          [1.9, 2.14],
+          [2.26, 2.62],
+          [3.02, 3.58],
+          [3.62, 3.98],
+          [4.06, 4.22],
+          [4.3, 4.86]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Un peu de retard, mais pas trop : dix ou quinze minutes.",
+        "pt": "Um pouco de atraso, mas não muito: dez ou quinze minutos.",
+        "times": [
+          [5.23, 5.43],
+          [5.51, 5.59],
+          [5.63, 5.67],
+          [5.79, 6.31],
+          [6.35, 6.47],
+          [6.51, 6.55],
+          [6.63, 7.23],
+          [7.27, 7.51],
+          [7.59, 7.75],
+          [7.79, 7.91],
+          [7.99, 8.67]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Camille",
+        "text": "Pour la bise, laisse les autres commencer. Et le fromage, tu l'attends !",
+        "pt": "No beijinho, deixe os outros começarem. E o queijo, você espera!",
+        "times": [
+          [9.04, 9.12],
+          [9.2, 9.28],
+          [9.36, 9.92],
+          [10, 10.16],
+          [10.24, 10.32],
+          [10.4, 10.56],
+          [10.64, 11.44],
+          [11.48, 11.52],
+          [11.56, 11.6],
+          [11.68, 12.4],
+          [12.48, 12.56],
+          [12.6, 13.2]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Arriver à 21 h, suivre le mouvement pour la bise, apporter le dessert",
+        "pt": "Chegar às 21h, acompanhar os outros no beijinho, levar a sobremesa",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Une heure de retard ? Ils en étaient au dessert, justement !",
+            "pt": "Uma hora de atraso? Eles já estavam justamente na sobremesa!",
+            "say": "[surprised] Une heure de retard ? Ils en étaient au dessert, justement !",
+            "times": [
+              [14.28, 14.36],
+              [14.44, 14.6],
+              [14.64, 14.68],
+              [14.8, 15.6],
+              [15.64, 15.72],
+              [15.76, 15.8],
+              [15.88, 16.04],
+              [16.12, 16.2],
+              [16.32, 16.72],
+              [16.76, 17.48]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Arriver à 20 h 10, suivre le mouvement pour la bise, attendre le fromage",
+        "pt": "Chegar às 20h10, acompanhar os outros no beijinho, esperar o queijo",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "Parfait ! Personne en peignoir, et des lunettes intactes !",
+            "pt": "Perfeito! Ninguém de roupão, e óculos intactos!",
+            "say": "[excited] Parfait ! Personne en peignoir, et des lunettes intactes !",
+            "times": [
+              [18.72, 19.71],
+              [19.81, 19.96],
+              [20, 20.08],
+              [20.12, 20.72],
+              [20.76, 20.8],
+              [20.88, 20.96],
+              [21, 21.36],
+              [21.44, 22.32]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Camille",
+            "text": "Ils étaient un peu déçus, non ?",
+            "pt": "Eles ficaram um pouco decepcionados, não?",
+            "times": [
+              [22.61, 22.81],
+              [22.85, 23.05],
+              [23.09, 23.13],
+              [23.21, 23.29],
+              [23.41, 23.77],
+              [23.85, 24.33]
+            ]
+          },
+          {
+            "id": "f2-3",
+            "speaker": "Lucas",
+            "text": "Un peu. Alors j'ai chanté.",
+            "pt": "Um pouco. Então eu cantei.",
+            "times": [
+              [24.66, 24.9],
+              [24.94, 25.62],
+              [25.7, 26.02],
+              [26.34, 26.42],
+              [26.5, 27.06]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Arriver à 19 h 45, faire quatre bises tout de suite, attendre le fromage",
+        "pt": "Chegar às 19h45, dar logo quatro beijinhos, esperar o queijo",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Lucas",
+            "text": "Cette fois, le peignoir était encore dans la salle de bains. Et l'hôte dedans.",
+            "pt": "Desta vez, o roupão ainda estava no banheiro. E o anfitrião também.",
+            "say": "[sighs] Cette fois, le peignoir était encore dans la salle de bains. Et l'hôte dedans.",
+            "times": [
+              [29.18, 29.42],
+              [29.58, 29.98],
+              [30.06, 30.14],
+              [30.18, 30.54],
+              [30.66, 30.78],
+              [30.86, 31.26],
+              [31.34, 31.42],
+              [31.46, 31.5],
+              [31.58, 31.74],
+              [31.78, 31.82],
+              [31.9, 32.54],
+              [32.62, 32.7],
+              [32.78, 33.18],
+              [33.26, 33.82]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

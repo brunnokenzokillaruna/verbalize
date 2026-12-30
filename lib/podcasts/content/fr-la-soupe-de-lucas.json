@@ -1,0 +1,721 @@
+{
+  "id": "fr-la-soupe-de-lucas",
+  "language": "fr",
+  "themeLessonId": "fr-a1-v6-013",
+  "title": "La soupe de Lucas",
+  "titlePt": "A sopa do Lucas",
+  "goal": "Descubra o que o Lucas colocou na sopa da avó.",
+  "image": {
+    "src": "/images/lessons/musica-tema-11.webp",
+    "alt": "Camille dança na cozinha diante da geladeira quase vazia"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-11.mp3",
+  "duration": 83.53,
+  "words": [
+    {
+      "word": "une soupe",
+      "pt": "uma sopa"
+    },
+    {
+      "word": "goûter",
+      "pt": "provar"
+    },
+    {
+      "word": "le sucre",
+      "pt": "o açúcar"
+    },
+    {
+      "word": "un œuf, des œufs",
+      "pt": "um ovo, ovos"
+    }
+  ],
+  "question": {
+    "text": "O que deu errado na sopa?",
+    "options": [
+      "Lucas queimou a panela.",
+      "Faltou água.",
+      "Lucas pôs açúcar no lugar do sal."
+    ],
+    "answer": "Lucas pôs açúcar no lugar do sal.",
+    "why": "Ele confundiu os dois potes: a sopa ficou doce."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Lucas, nous mangeons quoi ce soir ?",
+      "pt": "Lucas, o que vamos comer hoje à noite?",
+      "times": [
+        [5.45, 6.09],
+        [6.17, 6.25],
+        [6.3, 6.57],
+        [6.65, 6.73],
+        [6.81, 6.89],
+        [6.97, 7.45]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "Une soupe ! Je commence ?",
+      "pt": "Uma sopa! Eu começo?",
+      "say": "[excited] Une soupe ! Je commence ?",
+      "times": [
+        [7.86, 7.94],
+        [8.1, 8.79],
+        [8.85, 8.9],
+        [8.98, 9.56]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Toi ? Tu cuisines ?",
+      "pt": "Você? Você cozinha?",
+      "say": "[surprised] Toi ? Tu cuisines ?",
+      "times": [
+        [10.01, 10.48],
+        [10.54, 10.59],
+        [10.67, 11.37]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Bien sûr ! C'est la soupe de ma grand-mère.",
+      "pt": "Claro! É a sopa da minha avó.",
+      "times": [
+        [11.72, 11.96],
+        [12, 12.63],
+        [12.65, 12.76],
+        [12.8, 12.84],
+        [13, 13.16],
+        [13.2, 13.24],
+        [13.28, 13.32],
+        [13.4, 14.06]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Oui ! Il y a de l'eau dans la casserole.",
+      "pt": "Sim! Tem água na panela.",
+      "times": [
+        [14.37, 15.2],
+        [15.22, 15.25],
+        [15.33, 15.36],
+        [15.38, 15.41],
+        [15.49, 15.57],
+        [15.61, 15.73],
+        [15.77, 15.89],
+        [15.93, 15.97],
+        [16.01, 16.77]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Il y a de la viande ?",
+      "pt": "Tem carne?",
+      "times": [
+        [17.02, 17.1],
+        [17.14, 17.18],
+        [17.22, 17.26],
+        [17.29, 17.31],
+        [17.34, 17.38],
+        [17.42, 17.96]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Regarde dans le frigo.",
+      "pt": "Olhe na geladeira.",
+      "times": [
+        [18.39, 18.71],
+        [18.74, 18.79],
+        [18.82, 18.84],
+        [18.87, 19.41]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Il y a un citron… et le fromage de Croissant.",
+      "pt": "Tem um limão... e o queijo do Croissant.",
+      "times": [
+        [19.76, 19.84],
+        [19.92, 19.95],
+        [19.97, 20],
+        [20.08, 20.16],
+        [20.28, 21.2],
+        [21.36, 21.52],
+        [21.6, 21.68],
+        [21.76, 22.16],
+        [22.2, 22.24],
+        [22.32, 22.9]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Non, il n'y a pas de viande. Et il n'y a pas de pain.",
+      "pt": "Não, não tem carne. E não tem pão.",
+      "times": [
+        [23.29, 23.77],
+        [23.81, 23.85],
+        [23.93, 23.98],
+        [24.01, 24.17],
+        [24.21, 24.25],
+        [24.33, 24.41],
+        [24.49, 25.13],
+        [25.25, 25.37],
+        [25.45, 25.53],
+        [25.56, 25.61],
+        [25.69, 25.77],
+        [25.81, 25.85],
+        [25.93, 26.01],
+        [26.13, 26.41]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Pas de problème ! Il y a des carottes et des oignons.",
+      "pt": "Sem problema! Tem cenouras e cebolas.",
+      "say": "[confident] Pas de problème ! Il y a des carottes et des oignons.",
+      "times": [
+        [26.74, 26.82],
+        [26.86, 26.9],
+        [26.98, 27.65],
+        [27.67, 27.7],
+        [27.78, 27.81],
+        [27.83, 27.86],
+        [27.94, 28.02],
+        [28.14, 28.5],
+        [28.54, 28.58],
+        [28.66, 28.74],
+        [28.82, 29.32]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Je coupe les oignons.",
+      "pt": "Eu corto as cebolas.",
+      "times": [
+        [29.71, 29.79],
+        [29.87, 30.03],
+        [30.07, 30.11],
+        [30.19, 30.63]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "Et moi, je coupe les carottes.",
+      "pt": "E eu corto as cenouras.",
+      "times": [
+        [30.92, 31],
+        [31.04, 31.4],
+        [31.44, 31.48],
+        [31.64, 31.8],
+        [31.84, 31.88],
+        [32, 32.48]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Oh, les oignons…",
+      "pt": "Ai, as cebolas...",
+      "say": "[crying] Oh, les oignons…",
+      "times": [
+        [32.93, 33.41],
+        [33.53, 33.65],
+        [33.73, 34.55]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Tu pleures ? Ce n'est pas triste, c'est une soupe !",
+      "pt": "Você está chorando? Não é triste, é uma sopa!",
+      "times": [
+        [34.86, 35.02],
+        [35.1, 35.85],
+        [35.87, 35.9],
+        [35.95, 36.06],
+        [36.1, 36.14],
+        [36.22, 36.78],
+        [36.83, 36.94],
+        [37.02, 37.18],
+        [37.22, 37.76]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Et un peu de sel ?",
+      "pt": "E um pouco de sal?",
+      "times": [
+        [38.15, 38.39],
+        [38.47, 38.55],
+        [38.59, 38.67],
+        [38.71, 38.79],
+        [38.87, 39.35]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Oui, voilà. Un peu… et encore un peu.",
+      "pt": "Sim, pronto. Um pouco... e mais um pouco.",
+      "times": [
+        [39.64, 40],
+        [40.04, 40.64],
+        [40.68, 40.72],
+        [40.88, 41.68],
+        [41.8, 41.92],
+        [42.16, 42.56],
+        [42.6, 42.64],
+        [42.72, 43.06]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Encore ?",
+      "pt": "Mais?",
+      "times": [
+        [43.37, 44.17]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Nous aimons le sel, non ?",
+      "pt": "Nós gostamos de sal, não?",
+      "times": [
+        [44.54, 44.66],
+        [44.74, 44.9],
+        [44.94, 44.98],
+        [45.06, 45.34],
+        [45.38, 45.78]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Mmm, c'est chaud. Nous goûtons ?",
+      "pt": "Hum, está quente. Vamos provar?",
+      "say": "[curious] Mmm, c'est chaud. Nous goûtons ?",
+      "times": [
+        [46.19, 46.83],
+        [46.91, 47.15],
+        [47.23, 47.87],
+        [47.95, 48.03],
+        [48.07, 48.57]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Toi d'abord !",
+      "pt": "Você primeiro!",
+      "say": "[laughs] Toi d'abord !",
+      "times": [
+        [49.56, 49.72],
+        [49.76, 50.42]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Oh… C'est… c'est un dessert ?",
+      "pt": "Ah... Isso é... é uma sobremesa?",
+      "say": "[hesitates] Oh… C'est… c'est un dessert ?",
+      "times": [
+        [51.17, 51.57],
+        [51.61, 52.37],
+        [52.42, 52.53],
+        [52.61, 52.69],
+        [52.81, 53.37]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Un dessert ? Non, c'est ma soupe !",
+      "pt": "Uma sobremesa? Não, é a minha sopa!",
+      "say": "[offended] Un dessert ? Non, c'est ma soupe !",
+      "times": [
+        [53.8, 53.82],
+        [53.9, 54.97],
+        [55.07, 55.42],
+        [55.46, 55.58],
+        [55.66, 55.74],
+        [55.82, 56.36]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Avec des oignons ? Goûte !",
+      "pt": "Com cebola? Prove!",
+      "times": [
+        [56.71, 56.95],
+        [57.03, 57.11],
+        [57.19, 57.95],
+        [57.99, 58.51]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Mmm… Oh !",
+      "pt": "Hum... Ah!",
+      "say": "Mmm… [coughs] Oh !",
+      "times": [
+        [58.96, 59.84],
+        [60.56, 61.18]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Tu mets du sel de quelle boîte ?",
+      "pt": "De que caixa você tira o sal?",
+      "times": [
+        [61.53, 61.61],
+        [61.66, 61.77],
+        [61.81, 61.85],
+        [61.93, 62.09],
+        [62.17, 62.33],
+        [62.41, 62.49],
+        [62.57, 63.19]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "De la boîte blanche. Pourquoi ?",
+      "pt": "Da caixa branca. Por quê?",
+      "times": [
+        [63.54, 63.62],
+        [63.66, 63.7],
+        [63.74, 63.94],
+        [63.98, 64.58],
+        [64.66, 65.16]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Lucas, le sel est dans la boîte bleue !",
+      "pt": "Lucas, o sal está na lata azul!",
+      "times": [
+        [65.47, 66.19],
+        [66.23, 66.27],
+        [66.43, 66.59],
+        [66.63, 66.67],
+        [66.75, 66.8],
+        [66.83, 66.91],
+        [66.99, 67.15],
+        [67.23, 67.81]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Et dans la boîte blanche, il y a quoi ?",
+      "pt": "E na lata branca, tem o quê?",
+      "times": [
+        [68.12, 68.2],
+        [68.23, 68.28],
+        [68.36, 68.4],
+        [68.44, 68.68],
+        [68.72, 69.16],
+        [69.2, 69.24],
+        [69.28, 69.32],
+        [69.36, 69.4],
+        [69.48, 69.86]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Du sucre !",
+      "pt": "Açúcar!",
+      "say": "[laughs] Du sucre !",
+      "times": [
+        [71.01, 71.09],
+        [71.25, 71.91]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Ah. Tu bois de l'eau ?",
+      "pt": "Ah. Você bebe água?",
+      "say": "[hesitates] Ah. Tu bois de l'eau ?",
+      "times": [
+        [72.62, 72.78],
+        [73.34, 73.42],
+        [73.46, 73.58],
+        [73.62, 73.66],
+        [73.71, 74.04]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Oui. Beaucoup d'eau, s'il te plaît !",
+      "pt": "Sim. Muita água, por favor!",
+      "say": "[coughs] Oui. Beaucoup d'eau, s'il te plaît !",
+      "times": [
+        [75.19, 75.51],
+        [75.99, 76.31],
+        [76.35, 76.55],
+        [76.6, 76.71],
+        [76.79, 76.87],
+        [76.91, 77.33]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "Et la soupe ?",
+      "pt": "E a sopa?",
+      "times": [
+        [77.64, 77.68],
+        [77.76, 77.84],
+        [77.92, 78.34]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Camille",
+      "text": "C'est pour monsieur Martin. Il adore les desserts !",
+      "pt": "É para o senhor Martin. Ele adora sobremesa!",
+      "say": "[laughs] C'est pour monsieur Martin. Il adore les desserts !",
+      "times": [
+        [79.41, 79.53],
+        [79.61, 79.69],
+        [79.77, 80.01],
+        [80.09, 80.73],
+        [80.81, 80.89],
+        [80.97, 81.45],
+        [81.53, 81.61],
+        [81.73, 82.33]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "O que NÃO tem na cozinha?",
+      "options": [
+        "Carne e pão",
+        "Cenouras e cebolas",
+        "Água e sal"
+      ],
+      "answer": "Carne e pão",
+      "why": "Il n'y a pas de viande, il n'y a pas de pain.",
+      "lineId": "l11"
+    },
+    {
+      "text": "Onde está o sal?",
+      "options": [
+        "Na lata branca",
+        "Na geladeira",
+        "Na lata azul"
+      ],
+      "answer": "Na lata azul",
+      "why": "Le sel est dans la boîte bleue.",
+      "lineId": "l29"
+    },
+    {
+      "text": "O que Camille pede no fim?",
+      "options": [
+        "Muita água",
+        "Mais sopa",
+        "Uma sobremesa"
+      ],
+      "answer": "Muita água",
+      "why": "Beaucoup d'eau: a sopa estava doce demais.",
+      "lineId": "l33"
+    }
+  ],
+  "choice": {
+    "prompt": "Eles precisam de outro jantar. Ouça o que sobrou e sugira o prato.",
+    "caller": "Camille",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-11-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Camille",
+        "text": "Bon. Dans le frigo, il y a des œufs et du fromage.",
+        "pt": "Bom. Na geladeira tem ovos e queijo.",
+        "times": [
+          [0.3, 0.62],
+          [1.02, 1.1],
+          [1.18, 1.22],
+          [1.26, 1.82],
+          [1.9, 1.98],
+          [2.01, 2.03],
+          [2.06, 2.14],
+          [2.26, 2.38],
+          [2.42, 2.62],
+          [2.66, 2.7],
+          [2.78, 2.86],
+          [2.98, 3.52]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Il y a de l'huile. Il n'y a pas de pain, et il n'y a pas de lait.",
+        "pt": "Tem óleo. Não tem pão, e não tem leite.",
+        "times": [
+          [3.99, 4.07],
+          [4.15, 4.18],
+          [4.2, 4.23],
+          [4.27, 4.31],
+          [4.39, 5.19],
+          [5.23, 5.27],
+          [5.31, 5.39],
+          [5.43, 5.51],
+          [5.55, 5.59],
+          [5.67, 5.75],
+          [5.83, 6.31],
+          [6.43, 6.55],
+          [6.59, 6.63],
+          [6.71, 6.79],
+          [6.87, 6.95],
+          [6.99, 7.03],
+          [7.07, 7.11],
+          [7.19, 7.57]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Alors, nous mangeons quoi ?",
+        "pt": "Então, o que vamos comer?",
+        "times": [
+          [7.92, 8.64],
+          [8.72, 8.8],
+          [8.88, 9.12],
+          [9.2, 9.6]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Un sandwich au fromage",
+        "pt": "Um sanduíche de queijo",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Un sandwich sans pain. C'est… du fromage.",
+            "pt": "Um sanduíche sem pão. Isso é... queijo.",
+            "say": "[sighs] Un sandwich sans pain. C'est… du fromage.",
+            "times": [
+              [11.48, 11.56],
+              [11.72, 12.2],
+              [12.28, 12.52],
+              [12.68, 12.92],
+              [13.48, 14.44],
+              [14.48, 14.52],
+              [14.6, 15.4]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Une omelette au fromage",
+        "pt": "Uma omelete de queijo",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Mmm ! Et le sel, cette fois, c'est moi !",
+            "pt": "Hum! E o sal, desta vez, é comigo!",
+            "say": "[excited] Mmm ! Et le sel, cette fois, c'est moi !",
+            "times": [
+              [16.48, 17.31],
+              [17.33, 17.36],
+              [17.44, 17.52],
+              [17.6, 18.08],
+              [18.12, 18.32],
+              [18.4, 18.72],
+              [18.8, 18.96],
+              [19.04, 19.54]
+            ]
+          },
+          {
+            "id": "f2-2",
+            "speaker": "Lucas",
+            "text": "Bravo, chef !",
+            "pt": "Muito bem, chef!",
+            "times": [
+              [19.85, 20.41],
+              [20.49, 21.21]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Des crêpes au chocolat",
+        "pt": "Crepes de chocolate",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Sans lait ? Bonne chance, Lucas !",
+            "pt": "Sem leite? Boa sorte, Lucas!",
+            "say": "[surprised] Sans lait ? Bonne chance, Lucas !",
+            "times": [
+              [22.45, 22.61],
+              [22.69, 23.45],
+              [23.49, 23.73],
+              [23.81, 24.13],
+              [24.25, 24.77]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

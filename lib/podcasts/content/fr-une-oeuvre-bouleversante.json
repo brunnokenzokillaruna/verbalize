@@ -1,0 +1,799 @@
+{
+  "id": "fr-une-oeuvre-bouleversante",
+  "language": "fr",
+  "themeLessonId": "fr-b2-v5-355",
+  "title": "Une œuvre bouleversante",
+  "titlePt": "Uma obra comovente",
+  "goal": "Descubra o que o Lucas admira no canto do museu.",
+  "image": {
+    "src": "/images/lessons/musica-tema-72.webp",
+    "alt": "Camille diante de um quadro azul do mar num museu"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-72.mp3",
+  "duration": 100.49,
+  "words": [
+    {
+      "word": "une œuvre",
+      "pt": "uma obra"
+    },
+    {
+      "word": "bouleversant",
+      "pt": "comovente"
+    },
+    {
+      "word": "un gardien",
+      "pt": "um vigilante"
+    },
+    {
+      "word": "un seau",
+      "pt": "um balde"
+    }
+  ],
+  "question": {
+    "text": "Que fait Lucas pendant tout l'épisode ?",
+    "options": [
+      "Il achète un tableau.",
+      "Il cherche la sortie.",
+      "Il analyse un objet très ordinaire."
+    ],
+    "answer": "Il analyse un objet très ordinaire.",
+    "why": "Ele descreve com emoção algo que talvez nem seja arte."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Lucas",
+      "text": "Camille, approche. Cette œuvre est bouleversante.",
+      "pt": "Camille, chega mais perto. Esta obra é comovente.",
+      "say": "[whispers] Camille, approche. Cette œuvre est bouleversante.",
+      "times": [
+        [5.53, 6.17],
+        [6.33, 6.97],
+        [7.21, 7.45],
+        [7.57, 7.69],
+        [7.77, 7.85],
+        [7.89, 8.93]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Camille",
+      "text": "Laquelle ?",
+      "pt": "Qual?",
+      "say": "[confused] Laquelle ?",
+      "times": [
+        [9.42, 10.04]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Lucas",
+      "text": "Celle du coin. Ayant étudié le fromage, j'ai un œil d'expert.",
+      "pt": "A do canto. Tendo estudado queijo, tenho olho de especialista.",
+      "say": "[solemn] Celle du coin. Ayant étudié le fromage, j'ai un œil d'expert.",
+      "times": [
+        [10.51, 10.67],
+        [10.75, 10.83],
+        [10.91, 11.23],
+        [11.71, 11.95],
+        [12.03, 12.31],
+        [12.35, 12.43],
+        [12.55, 13.23],
+        [13.31, 13.39],
+        [13.47, 13.55],
+        [13.59, 13.71],
+        [13.74, 14.45]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Camille",
+      "text": "C'est… un seau rouge.",
+      "pt": "É... um balde vermelho.",
+      "say": "[hesitates] C'est… un seau rouge.",
+      "times": [
+        [15.08, 15.88],
+        [15.96, 16.04],
+        [16.12, 16.28],
+        [16.36, 16.96]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Lucas",
+      "text": "Un seau, oui, mais un seau absent ! Il exprime la solitude du monde moderne.",
+      "pt": "Um balde, sim, mas um balde ausente! Ele exprime a solidão do mundo moderno.",
+      "say": "[moved] Un seau, oui, mais un seau absent ! Il exprime la solitude du monde moderne.",
+      "times": [
+        [17.38, 17.41],
+        [17.57, 17.89],
+        [17.97, 18.53],
+        [18.57, 18.69],
+        [18.77, 18.85],
+        [18.93, 19.09],
+        [19.17, 20.1],
+        [20.16, 20.21],
+        [20.29, 20.61],
+        [20.73, 20.85],
+        [20.93, 21.41],
+        [21.45, 21.49],
+        [21.57, 21.73],
+        [21.81, 22.51]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Camille",
+      "text": "Il y a aussi un balai.",
+      "pt": "Tem também uma vassoura.",
+      "times": [
+        [22.78, 22.86],
+        [22.94, 22.97],
+        [22.99, 23.02],
+        [23.1, 23.26],
+        [23.3, 23.34],
+        [23.42, 23.92]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Lucas",
+      "text": "Tu l'as remarqué, toi aussi !",
+      "pt": "Você também notou a vassoura!",
+      "times": [
+        [24.23, 24.31],
+        [24.35, 24.47],
+        [24.55, 24.91],
+        [24.95, 25.03],
+        [25.15, 25.59]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Camille",
+      "text": "Il est difficile de le rater. J'ai marché dessus.",
+      "pt": "É difícil não ver. Eu pisei nela.",
+      "times": [
+        [25.92, 26],
+        [26.08, 26.16],
+        [26.24, 26.64],
+        [26.68, 26.72],
+        [26.76, 26.8],
+        [26.84, 27.52],
+        [27.56, 27.68],
+        [27.76, 28],
+        [28.08, 28.54]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Lucas",
+      "text": "Le balai, c'est l'espoir. Il attend qu'on le prenne dans ses bras.",
+      "pt": "A vassoura é a esperança. Ela espera que alguém a pegue nos braços.",
+      "say": "[solemn] Le balai, c'est l'espoir. Il attend qu'on le prenne dans ses bras.",
+      "times": [
+        [28.89, 28.97],
+        [29.05, 29.69],
+        [29.72, 29.77],
+        [29.85, 30.89],
+        [30.93, 30.97],
+        [31.05, 31.29],
+        [31.32, 31.37],
+        [31.45, 31.53],
+        [31.58, 31.77],
+        [31.82, 31.93],
+        [32.01, 32.09],
+        [32.21, 32.43]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Camille",
+      "text": "Je vais le laisser attendre.",
+      "pt": "Vou deixá-la esperar.",
+      "say": "[laughs] Je vais le laisser attendre.",
+      "times": [
+        [33.34, 33.38],
+        [33.46, 33.54],
+        [33.58, 33.62],
+        [33.66, 33.94],
+        [34.1, 34.62]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Lucas",
+      "text": "Penché, comme un homme fatigué. L'artiste, ayant beaucoup souffert, refuse la ligne droite.",
+      "pt": "Inclinada, como um homem cansado. O artista, tendo sofrido muito, recusa a linha reta.",
+      "say": "[solemn] Penché, comme un homme fatigué. L'artiste, ayant beaucoup souffert, refuse la ligne droite.",
+      "times": [
+        [34.98, 35.71],
+        [35.75, 35.87],
+        [35.91, 35.95],
+        [36.03, 36.19],
+        [36.27, 37.31],
+        [37.39, 38.11],
+        [38.15, 38.43],
+        [38.47, 38.67],
+        [38.75, 39.47],
+        [39.59, 39.95],
+        [39.99, 40.03],
+        [40.11, 40.19],
+        [40.27, 40.99]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Camille",
+      "text": "Et il a mis longtemps à créer tout ça ?",
+      "pt": "E ele levou muito tempo para criar isso tudo?",
+      "times": [
+        [41.24, 41.32],
+        [41.4, 41.48],
+        [41.52, 41.56],
+        [41.64, 41.72],
+        [41.84, 42.12],
+        [42.16, 42.2],
+        [42.28, 42.52],
+        [42.6, 42.68],
+        [42.76, 43.14]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Lucas",
+      "text": "Des années. Ou une matinée. Le génie ne compte pas.",
+      "pt": "Anos. Ou uma manhã. O gênio não conta o tempo.",
+      "say": "[solemn] Des années. Ou une matinée. Le génie ne compte pas.",
+      "times": [
+        [43.49, 43.65],
+        [43.73, 44.53],
+        [44.61, 44.77],
+        [44.85, 44.93],
+        [45.01, 45.81],
+        [45.89, 45.97],
+        [46.05, 46.29],
+        [46.33, 46.37],
+        [46.45, 46.61],
+        [46.69, 47.17]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Camille",
+      "text": "Et l'eau, au fond ?",
+      "pt": "E a água, no fundo?",
+      "times": [
+        [47.44, 47.58],
+        [47.62, 47.9],
+        [47.94, 47.98],
+        [48.06, 48.51]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Lucas",
+      "text": "Nos larmes, Camille.",
+      "pt": "As nossas lágrimas, Camille.",
+      "say": "[softly] Nos larmes, Camille.",
+      "times": [
+        [48.87, 49.03],
+        [49.07, 49.51],
+        [49.63, 50.23]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Camille",
+      "text": "Elles sentent le citron.",
+      "pt": "Elas têm cheiro de limão.",
+      "say": "[sniffs] Elles sentent le citron.",
+      "times": [
+        [51.12, 51.28],
+        [51.4, 51.56],
+        [51.6, 51.68],
+        [51.76, 52.34]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Lucas",
+      "text": "Justement ! Un parfum provocant ! On dirait que l'objet se moque de nous.",
+      "pt": "Justamente! Um perfume provocante! Parece que o objeto está rindo de nós.",
+      "say": "[excited] Justement ! Un parfum provocant ! On dirait que l'objet se moque de nous.",
+      "times": [
+        [52.73, 53.64],
+        [53.66, 53.69],
+        [53.77, 54.09],
+        [54.17, 55.1],
+        [55.16, 55.21],
+        [55.29, 55.45],
+        [55.49, 55.53],
+        [55.61, 55.93],
+        [56.01, 56.09],
+        [56.17, 56.41],
+        [56.45, 56.49],
+        [56.57, 56.93]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Camille",
+      "text": "Moi aussi, un peu.",
+      "pt": "Eu também, um pouco.",
+      "say": "[laughs] Moi aussi, un peu.",
+      "times": [
+        [57.67, 57.78],
+        [57.9, 58.13],
+        [58.15, 58.18],
+        [58.34, 58.7]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Lucas",
+      "text": "Camille, on ne rit pas devant un chef-d'œuvre !",
+      "pt": "Camille, não se ri diante de uma obra-prima!",
+      "times": [
+        [58.99, 59.55],
+        [59.59, 59.63],
+        [59.67, 59.71],
+        [59.83, 59.95],
+        [60.03, 60.11],
+        [60.19, 60.35],
+        [60.39, 60.43],
+        [60.51, 61.13]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Camille",
+      "text": "Tu ne trouves pas étrange qu'il n'y ait aucune étiquette ?",
+      "pt": "Você não acha estranho que não haja etiqueta?",
+      "times": [
+        [61.56, 61.64],
+        [61.68, 61.72],
+        [61.76, 61.96],
+        [62, 62.04],
+        [62.12, 62.52],
+        [62.6, 62.76],
+        [62.79, 62.84],
+        [62.92, 63],
+        [63.08, 63.32],
+        [63.4, 63.96]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Lucas",
+      "text": "Le silence est son titre.",
+      "pt": "O silêncio é o título.",
+      "say": "[whispers] Le silence est son titre.",
+      "times": [
+        [64.58, 64.61],
+        [64.69, 65.17],
+        [65.25, 65.33],
+        [65.41, 65.49],
+        [65.57, 66.27]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Camille",
+      "text": "Et le prix ?",
+      "pt": "E o preço?",
+      "times": [
+        [66.54, 66.62],
+        [66.66, 66.7],
+        [66.78, 67.24]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Lucas",
+      "text": "Aucun prix n'est affiché. C'est donc hors de prix.",
+      "pt": "Não tem preço à vista. Logo, custa uma fortuna.",
+      "times": [
+        [67.55, 67.83],
+        [67.91, 68.07],
+        [68.12, 68.23],
+        [68.31, 68.71],
+        [69.03, 69.19],
+        [69.27, 69.51],
+        [69.59, 69.75],
+        [69.83, 69.91],
+        [70.03, 70.39]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Camille",
+      "text": "Et ce torchon mouillé, il a un titre aussi ?",
+      "pt": "E esse pano molhado também tem título?",
+      "times": [
+        [70.68, 70.8],
+        [70.88, 70.96],
+        [71.08, 71.28],
+        [71.36, 71.92],
+        [72, 72.08],
+        [72.12, 72.16],
+        [72.2, 72.24],
+        [72.32, 72.48],
+        [72.56, 73.04]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Lucas",
+      "text": "C'est la signature ! Une signature frappante !",
+      "pt": "É a assinatura! Uma assinatura marcante!",
+      "times": [
+        [73.37, 73.45],
+        [73.53, 73.61],
+        [73.69, 74.7],
+        [74.76, 74.81],
+        [74.89, 75.37],
+        [75.45, 76.3]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Camille",
+      "text": "Regarde, d'autres visiteurs prennent des photos à cause de toi.",
+      "pt": "Olha, outros visitantes estão tirando fotos por sua causa.",
+      "say": "[whispers] Regarde, d'autres visiteurs prennent des photos à cause de toi.",
+      "times": [
+        [76.66, 77.3],
+        [77.38, 77.7],
+        [77.78, 78.18],
+        [78.22, 78.42],
+        [78.5, 78.58],
+        [78.74, 78.9],
+        [78.94, 78.98],
+        [79.06, 79.22],
+        [79.3, 79.38],
+        [79.46, 79.84]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Lucas",
+      "text": "Ils ont compris. L'émotion est contagieuse.",
+      "pt": "Eles entenderam. A emoção é contagiante.",
+      "say": "[proud] Ils ont compris. L'émotion est contagieuse.",
+      "times": [
+        [80.19, 80.35],
+        [80.43, 80.59],
+        [80.71, 81.39],
+        [81.43, 81.95],
+        [82.03, 82.19],
+        [82.31, 83.19]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Camille",
+      "text": "Une dame vient de demander le catalogue.",
+      "pt": "Uma senhora acabou de pedir o catálogo.",
+      "times": [
+        [83.48, 83.64],
+        [83.68, 83.88],
+        [83.93, 84.04],
+        [84.12, 84.2],
+        [84.24, 84.52],
+        [84.56, 84.6],
+        [84.8, 85.3]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Lucas",
+      "text": "Voilà ! Une œuvre vivante rapproche les gens.",
+      "pt": "Está vendo? Uma obra viva aproxima as pessoas.",
+      "times": [
+        [85.65, 86.42],
+        [86.48, 86.53],
+        [86.61, 86.85],
+        [86.93, 87.41],
+        [87.45, 87.89],
+        [87.97, 88.05],
+        [88.13, 88.49]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Camille",
+      "text": "Lucas, un gardien arrive. Il a l'air très surpris.",
+      "pt": "Lucas, vem vindo um vigilante. Ele parece muito surpreso.",
+      "times": [
+        [88.78, 89.42],
+        [89.46, 89.5],
+        [89.58, 89.9],
+        [90.02, 90.54],
+        [90.58, 90.62],
+        [90.66, 90.7],
+        [90.73, 90.94],
+        [90.98, 91.18],
+        [91.3, 91.82]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Lucas",
+      "text": "Il est ému, lui aussi.",
+      "pt": "Ele também está comovido.",
+      "say": "[moved] Il est ému, lui aussi.",
+      "times": [
+        [92.15, 92.23],
+        [92.35, 92.47],
+        [92.51, 92.95],
+        [93, 93.11],
+        [93.23, 93.75]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Camille",
+      "text": "Il tient une paire de gants en caoutchouc.",
+      "pt": "Ele está segurando um par de luvas de borracha.",
+      "say": "[hesitates] Il tient une paire de gants en caoutchouc.",
+      "times": [
+        [94.08, 94.16],
+        [94.32, 94.48],
+        [94.6, 94.72],
+        [94.8, 94.96],
+        [95.04, 95.12],
+        [95.2, 95.36],
+        [95.44, 95.52],
+        [95.6, 96.24]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Lucas",
+      "text": "C'est par respect. On ne touche pas l'art à mains nues !",
+      "pt": "É por respeito. Não se toca na arte com as mãos nuas!",
+      "times": [
+        [96.65, 96.81],
+        [96.89, 96.97],
+        [97.21, 97.77],
+        [97.81, 97.85],
+        [97.93, 98.01],
+        [98.04, 98.25],
+        [98.33, 98.41],
+        [98.44, 98.65],
+        [98.69, 98.73],
+        [98.78, 98.89],
+        [98.93, 99.29]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Comment Lucas interprète-t-il l'eau ?",
+      "options": [
+        "Comme la mer",
+        "Comme la pluie",
+        "Comme des larmes"
+      ],
+      "answer": "Comme des larmes",
+      "why": "Nos larmes, Camille.",
+      "lineId": "l17"
+    },
+    {
+      "text": "Quel détail aurait dû alerter Lucas ?",
+      "options": [
+        "La couleur rouge",
+        "Le prix",
+        "L'odeur de citron"
+      ],
+      "answer": "L'odeur de citron",
+      "why": "Cheiro de limão lembra produto de limpeza.",
+      "lineId": "l18"
+    },
+    {
+      "text": "Pourquoi les visiteurs prennent-ils des photos ?",
+      "options": [
+        "Lucas les a influencés.",
+        "L'œuvre est célèbre.",
+        "Le gardien le demande."
+      ],
+      "answer": "Lucas les a influencés.",
+      "why": "À cause de toi: o entusiasmo dele contagiou os outros.",
+      "lineId": "l28"
+    }
+  ],
+  "choice": {
+    "prompt": "O vigilante diz algo a Lucas. Aposte: o que é a “obra”?",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-72-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Le gardien m'a demandé si je pouvais reculer un peu.",
+        "pt": "O vigilante me perguntou se eu podia recuar um pouco.",
+        "times": [
+          [0.3, 0.46],
+          [0.58, 0.78],
+          [0.82, 0.94],
+          [1.1, 1.34],
+          [1.42, 1.5],
+          [1.58, 1.66],
+          [1.71, 1.9],
+          [2.02, 2.3],
+          [2.38, 2.46],
+          [2.54, 2.94]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Pour protéger l'œuvre ?",
+        "pt": "Para proteger a obra?",
+        "times": [
+          [3.27, 3.43],
+          [3.51, 3.91],
+          [3.95, 4.49]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Non. Parce que le sol est glissant. Il vient d'être lavé.",
+        "pt": "Não. Porque o chão está escorregadio. Acabou de ser lavado.",
+        "times": [
+          [5, 5.2],
+          [5.6, 5.76],
+          [5.8, 5.84],
+          [5.92, 6],
+          [6.08, 6.24],
+          [6.28, 6.32],
+          [6.4, 7.12],
+          [7.2, 7.28],
+          [7.32, 7.52],
+          [7.6, 7.76],
+          [7.88, 8.32]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Une sculpture célèbre",
+        "pt": "Uma escultura famosa",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Lucas",
+            "text": "Je l'ai cru pendant dix minutes, moi aussi. Écoute encore !",
+            "pt": "Eu também acreditei nisso por dez minutos. Ouça de novo!",
+            "say": "[laughs] Je l'ai cru pendant dix minutes, moi aussi. Écoute encore !",
+            "times": [
+              [10.2, 10.28],
+              [10.36, 10.52],
+              [10.57, 10.68],
+              [10.76, 11.08],
+              [11.16, 11.24],
+              [11.32, 11.67],
+              [11.69, 11.8],
+              [11.88, 12.52],
+              [12.6, 12.84],
+              [12.92, 13.56]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Une œuvre abîmée par un visiteur",
+        "pt": "Uma obra danificada por um visitante",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Camille",
+            "text": "Rien n'est abîmé… à part ta réputation. Écoute encore !",
+            "pt": "Nada está danificado... além da sua reputação. Ouça de novo!",
+            "say": "[laughs] Rien n'est abîmé… à part ta réputation. Écoute encore !",
+            "times": [
+              [15.44, 15.68],
+              [15.73, 15.84],
+              [15.92, 16.72],
+              [16.8, 16.88],
+              [16.96, 17.04],
+              [17.12, 17.2],
+              [17.24, 17.92],
+              [18.32, 18.56],
+              [18.64, 19.44]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le matériel de nettoyage du musée",
+        "pt": "O material de limpeza do museu",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "Ton artiste s'appelle Gérard, et il commence à huit heures !",
+            "pt": "O seu artista se chama Gérard, e começa às oito!",
+            "say": "[excited] Ton artiste s'appelle Gérard, et il commence à huit heures !",
+            "times": [
+              [20.52, 20.6],
+              [20.68, 21.08],
+              [21.12, 21.48],
+              [21.56, 22.16],
+              [22.28, 22.36],
+              [22.44, 22.52],
+              [22.6, 22.84],
+              [22.92, 23],
+              [23.04, 23.24],
+              [23.32, 23.86]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Lucas",
+            "text": "Gérard a du talent. Regarde comme ce sol est brillant !",
+            "pt": "O Gérard tem talento. Olha como este chão está brilhante!",
+            "times": [
+              [24.25, 24.53],
+              [24.61, 24.69],
+              [24.77, 24.85],
+              [24.97, 25.65],
+              [25.81, 26.13],
+              [26.17, 26.29],
+              [26.37, 26.53],
+              [26.61, 26.77],
+              [26.85, 26.93],
+              [27.01, 27.67]
+            ]
+          },
+          {
+            "id": "f3-3",
+            "speaker": "Camille",
+            "text": "Et maintenant, il signe des autographes.",
+            "pt": "E agora ele está dando autógrafos.",
+            "times": [
+              [27.98, 28.14],
+              [28.26, 28.78],
+              [28.9, 29.02],
+              [29.1, 29.22],
+              [29.26, 29.34],
+              [29.42, 30.14]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

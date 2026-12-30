@@ -1,0 +1,804 @@
+{
+  "id": "fr-dix-millions",
+  "language": "fr",
+  "themeLessonId": "fr-b1-v5-247",
+  "title": "Dix millions",
+  "titlePt": "Dez milhões",
+  "goal": "Ouça uma briga por um dinheiro que ninguém ganhou.",
+  "image": {
+    "src": "/images/lessons/musica-tema-52.webp",
+    "alt": "Camille voa com asas coloridas sobre as dunas, entre pianos e a lua"
+  },
+  "audioSrc": "/audio/podcasts/fr-tema-52.mp3",
+  "duration": 96.27,
+  "words": [
+    {
+      "word": "gagner au loto",
+      "pt": "ganhar na loteria"
+    },
+    {
+      "word": "partager",
+      "pt": "dividir"
+    },
+    {
+      "word": "une île",
+      "pt": "uma ilha"
+    },
+    {
+      "word": "avare",
+      "pt": "pão-duro"
+    }
+  ],
+  "question": {
+    "text": "Pourquoi se disputent-ils ?",
+    "options": [
+      "Pour payer l'addition",
+      "Pour choisir un film",
+      "Pour partager un argent imaginaire"
+    ],
+    "answer": "Pour partager un argent imaginaire",
+    "why": "Eles brigam por dez milhões que não existem."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "Lucas",
+      "text": "Allô, Paris ?",
+      "pt": "Alô, Paris?",
+      "times": [
+        [0.9, 1.3],
+        [1.5, 1.78]
+      ]
+    },
+    {
+      "id": "l2",
+      "speaker": "Camille",
+      "text": "Allô, Lucas ! On t'écoute !",
+      "pt": "Alô, Lucas! Estamos ouvindo!",
+      "say": "[laughs] Allô, Lucas ! On t'écoute !",
+      "times": [
+        [2.91, 3.15],
+        [3.23, 3.82],
+        [3.84, 3.87],
+        [3.95, 4.75]
+      ]
+    },
+    {
+      "id": "l3",
+      "speaker": "Camille",
+      "text": "Si tu gagnais dix millions au loto, qu'est-ce que tu ferais ?",
+      "pt": "Se você ganhasse dez milhões na loteria, o que faria?",
+      "say": "[dreamy] Si tu gagnais dix millions au loto, qu'est-ce que tu ferais ?",
+      "times": [
+        [5.69, 5.77],
+        [5.85, 5.93],
+        [6.01, 6.49],
+        [6.53, 6.65],
+        [6.73, 7.05],
+        [7.09, 7.13],
+        [7.21, 8.01],
+        [8.05, 8.25],
+        [8.29, 8.33],
+        [8.41, 8.49],
+        [8.57, 9.15]
+      ]
+    },
+    {
+      "id": "l4",
+      "speaker": "Lucas",
+      "text": "J'achèterais une île. Avec une fromagerie.",
+      "pt": "Compraria uma ilha. Com uma queijaria.",
+      "say": "[excited] J'achèterais une île. Avec une fromagerie.",
+      "times": [
+        [9.54, 10.02],
+        [10.1, 10.18],
+        [10.26, 10.66],
+        [10.82, 11.06],
+        [11.14, 11.22],
+        [11.34, 11.9]
+      ]
+    },
+    {
+      "id": "l5",
+      "speaker": "Camille",
+      "text": "Et qui viendrait acheter du fromage sur une île ?",
+      "pt": "E quem iria comprar queijo numa ilha?",
+      "times": [
+        [12.27, 12.51],
+        [12.59, 12.75],
+        [12.79, 13.07],
+        [13.15, 13.39],
+        [13.43, 13.47],
+        [13.55, 13.95],
+        [14.03, 14.11],
+        [14.19, 14.27],
+        [14.35, 14.73]
+      ]
+    },
+    {
+      "id": "l6",
+      "speaker": "Lucas",
+      "text": "Personne. Je mangerais tout !",
+      "pt": "Ninguém. Eu comeria tudo!",
+      "times": [
+        [15.2, 15.68],
+        [15.8, 15.88],
+        [15.96, 16.36],
+        [16.48, 16.85]
+      ]
+    },
+    {
+      "id": "l7",
+      "speaker": "Camille",
+      "text": "Et moi, je pourrais venir ?",
+      "pt": "E eu poderia ir?",
+      "say": "[hopeful] Et moi, je pourrais venir ?",
+      "times": [
+        [17.17, 17.25],
+        [17.29, 17.65],
+        [17.73, 17.81],
+        [17.85, 18.05],
+        [18.21, 18.55]
+      ]
+    },
+    {
+      "id": "l8",
+      "speaker": "Lucas",
+      "text": "Bien sûr ! Tu aurais une chambre.",
+      "pt": "Claro! Você teria um quarto.",
+      "times": [
+        [18.98, 19.1],
+        [19.14, 19.69],
+        [19.71, 19.74],
+        [19.82, 19.98],
+        [20.02, 20.06],
+        [20.14, 20.64]
+      ]
+    },
+    {
+      "id": "l9",
+      "speaker": "Camille",
+      "text": "Avec vue sur la mer ?",
+      "pt": "Com vista para o mar?",
+      "times": [
+        [20.95, 21.19],
+        [21.27, 21.35],
+        [21.43, 21.51],
+        [21.59, 21.67],
+        [21.83, 22.13]
+      ]
+    },
+    {
+      "id": "l10",
+      "speaker": "Lucas",
+      "text": "Avec vue sur la fromagerie. C'est plus joli.",
+      "pt": "Com vista para a queijaria. É mais bonito.",
+      "times": [
+        [22.52, 22.72],
+        [22.8, 22.88],
+        [22.96, 23.04],
+        [23.08, 23.12],
+        [23.2, 24],
+        [24.05, 24.16],
+        [24.2, 24.24],
+        [24.32, 24.82]
+      ]
+    },
+    {
+      "id": "l11",
+      "speaker": "Camille",
+      "text": "Et qu'est-ce que je ferais, sur ton île ?",
+      "pt": "E o que eu faria na sua ilha?",
+      "times": [
+        [25.13, 25.45],
+        [25.53, 25.69],
+        [25.73, 25.77],
+        [25.85, 25.93],
+        [26.01, 26.25],
+        [26.33, 26.41],
+        [26.49, 26.65],
+        [26.69, 27.11]
+      ]
+    },
+    {
+      "id": "l12",
+      "speaker": "Lucas",
+      "text": "Tu compterais les fromages. Et tu nourrirais les vaches.",
+      "pt": "Contaria os queijos. E daria comida para as vacas.",
+      "times": [
+        [27.46, 27.54],
+        [27.62, 27.86],
+        [27.94, 28.02],
+        [28.14, 28.82],
+        [28.94, 29.06],
+        [29.14, 29.3],
+        [29.38, 29.7],
+        [29.78, 29.86],
+        [29.9, 30.44]
+      ]
+    },
+    {
+      "id": "l13",
+      "speaker": "Camille",
+      "text": "Une chambre ? Une seule ? Si je gagnais, moi, je te donnerais la moitié !",
+      "pt": "Um quarto? Um só? Se eu ganhasse, te daria a metade!",
+      "say": "[offended] Une chambre ? Une seule ? Si je gagnais, moi, je te donnerais la moitié !",
+      "times": [
+        [30.83, 30.99],
+        [31.15, 31.91],
+        [31.95, 32.11],
+        [32.27, 33.04],
+        [33.1, 33.15],
+        [33.19, 33.23],
+        [33.31, 33.71],
+        [33.75, 34.11],
+        [34.15, 34.19],
+        [34.27, 34.35],
+        [34.39, 34.59],
+        [34.67, 34.75],
+        [34.83, 35.44]
+      ]
+    },
+    {
+      "id": "l14",
+      "speaker": "Lucas",
+      "text": "La moitié ? Cinq millions ?",
+      "pt": "A metade? Cinco milhões?",
+      "say": "[surprised] La moitié ? Cinq millions ?",
+      "times": [
+        [35.8, 35.88],
+        [35.96, 36.96],
+        [37, 37.24],
+        [37.32, 37.9]
+      ]
+    },
+    {
+      "id": "l15",
+      "speaker": "Camille",
+      "text": "Oui ! Et toi, combien tu me donnerais ?",
+      "pt": "Sim! E você, quanto me daria?",
+      "times": [
+        [38.29, 38.9],
+        [38.96, 39.01],
+        [39.13, 39.49],
+        [39.57, 39.73],
+        [39.81, 39.89],
+        [39.93, 39.97],
+        [40.01, 40.54]
+      ]
+    },
+    {
+      "id": "l16",
+      "speaker": "Lucas",
+      "text": "Euh… Si j'étais riche, je réfléchirais.",
+      "pt": "É... Se eu fosse rico, pensaria no assunto.",
+      "say": "[hesitates] Euh… Si j'étais riche, je réfléchirais.",
+      "times": [
+        [40.94, 42.06],
+        [42.14, 42.22],
+        [42.26, 42.54],
+        [42.66, 43.26],
+        [43.34, 43.38],
+        [43.42, 44.22]
+      ]
+    },
+    {
+      "id": "l17",
+      "speaker": "Camille",
+      "text": "Tu réfléchirais ? Moi qui t'ai trouvé un appartement !",
+      "pt": "Pensaria? Eu, que arranjei um apartamento para você!",
+      "say": "[offended] Tu réfléchirais ? Moi qui t'ai trouvé un appartement !",
+      "times": [
+        [44.68, 44.71],
+        [44.87, 46.18],
+        [46.2, 46.31],
+        [46.39, 46.47],
+        [46.51, 46.63],
+        [46.67, 46.87],
+        [46.95, 47.03],
+        [47.11, 47.93]
+      ]
+    },
+    {
+      "id": "l18",
+      "speaker": "Lucas",
+      "text": "Un million ! Je te donnerais un million !",
+      "pt": "Um milhão! Eu te daria um milhão!",
+      "times": [
+        [48.24, 48.32],
+        [48.4, 48.99],
+        [49.01, 49.04],
+        [49.12, 49.2],
+        [49.24, 49.6],
+        [49.68, 49.76],
+        [49.84, 50.34]
+      ]
+    },
+    {
+      "id": "l19",
+      "speaker": "Camille",
+      "text": "Un sur dix ? Quel avare !",
+      "pt": "Um em dez? Que pão-duro!",
+      "say": "[shocked] Un sur dix ? Quel avare !",
+      "times": [
+        [50.78, 50.81],
+        [50.89, 51.13],
+        [51.21, 51.96],
+        [51.98, 52.17],
+        [52.29, 52.97]
+      ]
+    },
+    {
+      "id": "l20",
+      "speaker": "Lucas",
+      "text": "Et l'île ? Ça coûte cher, une île !",
+      "pt": "E a ilha? Uma ilha é cara!",
+      "times": [
+        [53.38, 53.46],
+        [53.5, 54.13],
+        [54.15, 54.22],
+        [54.26, 54.42],
+        [54.5, 54.78],
+        [54.82, 54.9],
+        [54.98, 55.36]
+      ]
+    },
+    {
+      "id": "l21",
+      "speaker": "Camille",
+      "text": "Moi, à ta place, je prendrais une île plus petite.",
+      "pt": "Eu, no seu lugar, compraria uma ilha menor.",
+      "times": [
+        [55.75, 56.03],
+        [56.07, 56.11],
+        [56.19, 56.27],
+        [56.35, 56.75],
+        [56.79, 56.83],
+        [56.95, 57.15],
+        [57.23, 57.31],
+        [57.35, 57.47],
+        [57.55, 57.63],
+        [57.71, 58.25]
+      ]
+    },
+    {
+      "id": "l22",
+      "speaker": "Lucas",
+      "text": "Et où est-ce que je garerais mon bateau ?",
+      "pt": "E onde eu estacionaria o meu barco?",
+      "times": [
+        [58.52, 58.68],
+        [58.76, 58.84],
+        [58.88, 59],
+        [59.04, 59.08],
+        [59.16, 59.24],
+        [59.32, 59.56],
+        [59.64, 59.72],
+        [59.84, 60.22]
+      ]
+    },
+    {
+      "id": "l23",
+      "speaker": "Camille",
+      "text": "Quel bateau ?",
+      "pt": "Que barco?",
+      "times": [
+        [60.57, 60.77],
+        [60.85, 61.35]
+      ]
+    },
+    {
+      "id": "l24",
+      "speaker": "Lucas",
+      "text": "Celui que j'achèterais avec ta moitié !",
+      "pt": "O que eu compraria com a sua metade!",
+      "times": [
+        [61.74, 61.98],
+        [62.02, 62.06],
+        [62.1, 62.46],
+        [62.54, 62.62],
+        [62.7, 62.78],
+        [62.82, 63.44]
+      ]
+    },
+    {
+      "id": "l25",
+      "speaker": "Camille",
+      "text": "Et comment est-ce que j'irais au travail, depuis ton île ?",
+      "pt": "E como eu iria para o trabalho, da sua ilha?",
+      "times": [
+        [63.87, 63.99],
+        [64.07, 64.23],
+        [64.27, 64.39],
+        [64.43, 64.47],
+        [64.51, 64.71],
+        [64.79, 64.83],
+        [64.87, 65.31],
+        [65.35, 65.55],
+        [65.59, 65.75],
+        [65.83, 66.19]
+      ]
+    },
+    {
+      "id": "l26",
+      "speaker": "Lucas",
+      "text": "Si j'étais toi, j'irais à la nage.",
+      "pt": "Se eu fosse você, iria nadando.",
+      "times": [
+        [66.56, 66.64],
+        [66.72, 66.96],
+        [67.12, 67.52],
+        [67.56, 67.84],
+        [67.88, 67.92],
+        [67.96, 68],
+        [68.08, 68.58]
+      ]
+    },
+    {
+      "id": "l27",
+      "speaker": "Camille",
+      "text": "Il y aurait des requins !",
+      "pt": "Haveria tubarões!",
+      "say": "[gasps] Il y aurait des requins !",
+      "times": [
+        [69.49, 69.53],
+        [69.61, 69.65],
+        [69.69, 69.85],
+        [69.89, 69.93],
+        [70.01, 70.61]
+      ]
+    },
+    {
+      "id": "l28",
+      "speaker": "Lucas",
+      "text": "Des petits. Je leur donnerais du fromage.",
+      "pt": "Pequenos. Eu daria queijo para eles.",
+      "times": [
+        [70.98, 71.06],
+        [71.14, 71.7],
+        [71.86, 71.94],
+        [72.02, 72.1],
+        [72.14, 72.34],
+        [72.38, 72.42],
+        [72.5, 73.12]
+      ]
+    },
+    {
+      "id": "l29",
+      "speaker": "Camille",
+      "text": "Si tu m'aimais bien, tu vendrais l'île !",
+      "pt": "Se você gostasse de mim, venderia a ilha!",
+      "times": [
+        [73.47, 73.63],
+        [73.67, 73.71],
+        [73.87, 74.11],
+        [74.19, 74.59],
+        [74.63, 74.67],
+        [74.83, 75.23],
+        [75.27, 75.71]
+      ]
+    },
+    {
+      "id": "l30",
+      "speaker": "Lucas",
+      "text": "Jamais ! Où est-ce que je mettrais mes vaches ?",
+      "pt": "Nunca! Onde eu poria as minhas vacas?",
+      "say": "[shouts] Jamais ! Où est-ce que je mettrais mes vaches ?",
+      "times": [
+        [76.32, 76.95],
+        [76.97, 77.04],
+        [77.08, 77.19],
+        [77.21, 77.24],
+        [77.32, 77.37],
+        [77.43, 77.64],
+        [77.72, 77.8],
+        [77.84, 78.33]
+      ]
+    },
+    {
+      "id": "l31",
+      "speaker": "Camille",
+      "text": "Garde tes vaches ! Je ne te parle plus !",
+      "pt": "Fique com as suas vacas! Não falo mais com você!",
+      "say": "[angry] Garde tes vaches ! Je ne te parle plus !",
+      "times": [
+        [78.76, 78.93],
+        [79.01, 79.09],
+        [79.17, 79.68],
+        [79.7, 79.73],
+        [79.81, 79.85],
+        [79.89, 79.97],
+        [80.05, 80.29],
+        [80.37, 80.79]
+      ]
+    },
+    {
+      "id": "l32",
+      "speaker": "Lucas",
+      "text": "Même pas à Marguerite ? Elle serait si jolie !",
+      "pt": "Nem com a Marguerite? Ela seria tão bonita!",
+      "say": "[sad] Même pas à Marguerite ? Elle serait si jolie !",
+      "times": [
+        [81.18, 81.34],
+        [81.42, 81.5],
+        [81.58, 81.66],
+        [81.74, 82.73],
+        [82.75, 82.86],
+        [82.94, 83.18],
+        [83.26, 83.34],
+        [83.42, 83.96]
+      ]
+    },
+    {
+      "id": "l33",
+      "speaker": "Camille",
+      "text": "Qui est Marguerite ?",
+      "pt": "Quem é Marguerite?",
+      "times": [
+        [84.39, 84.47],
+        [84.55, 84.71],
+        [84.83, 85.45]
+      ]
+    },
+    {
+      "id": "l34",
+      "speaker": "Lucas",
+      "text": "Ma vache préférée.",
+      "pt": "Minha vaca preferida.",
+      "times": [
+        [85.88, 85.92],
+        [86, 86.16],
+        [86.24, 86.9]
+      ]
+    },
+    {
+      "id": "l35",
+      "speaker": "Camille",
+      "text": "Oh, Lucas !",
+      "pt": "Ai, Lucas!",
+      "say": "[groans] Oh, Lucas !",
+      "times": [
+        [87.97, 88.17],
+        [88.33, 88.99]
+      ]
+    },
+    {
+      "id": "l36",
+      "speaker": "Lucas",
+      "text": "Attends. Les numéros sortent dans une minute. Où est le billet ?",
+      "pt": "Espera. Os números saem em um minuto. Cadê o bilhete?",
+      "say": "[suddenly calm] Attends. Les numéros sortent dans une minute. Où est le billet ?",
+      "times": [
+        [89.44, 90.1],
+        [90.14, 90.18],
+        [90.26, 90.58],
+        [90.66, 90.82],
+        [90.87, 90.98],
+        [91.06, 91.14],
+        [91.3, 91.94],
+        [91.97, 92.02],
+        [92.06, 92.1],
+        [92.14, 92.18],
+        [92.22, 92.59]
+      ]
+    },
+    {
+      "id": "l37",
+      "speaker": "Camille",
+      "text": "Le billet ? C'est toi qui l'as !",
+      "pt": "O bilhete? Está com você!",
+      "say": "[confused] Le billet ? C'est toi qui l'as !",
+      "times": [
+        [93.07, 93.15],
+        [93.23, 94.07],
+        [94.11, 94.27],
+        [94.35, 94.43],
+        [94.51, 94.59],
+        [94.67, 95.07]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "text": "Qu'est-ce que Lucas achèterait ?",
+      "options": [
+        "Un restaurant",
+        "Une île",
+        "Un bateau"
+      ],
+      "answer": "Une île",
+      "why": "J'achèterais une île, avec une fromagerie.",
+      "lineId": "l4"
+    },
+    {
+      "text": "Combien Camille donnerait-elle à Lucas ?",
+      "options": [
+        "Cinq millions",
+        "Un million",
+        "Rien"
+      ],
+      "answer": "Cinq millions",
+      "why": "La moitié: metade de dez milhões.",
+      "lineId": "l13"
+    },
+    {
+      "text": "Pourquoi Lucas refuse-t-il de vendre l'île ?",
+      "options": [
+        "À cause de ses vaches",
+        "À cause de sa grand-mère",
+        "À cause du prix"
+      ],
+      "answer": "À cause de ses vaches",
+      "why": "Où est-ce que je mettrais mes vaches ?",
+      "lineId": "l30"
+    }
+  ],
+  "choice": {
+    "prompt": "Falta um minuto para o sorteio. Aposte: onde está o bilhete?",
+    "caller": "Lucas",
+    "onPhone": false,
+    "audioSrc": "/audio/podcasts/fr-tema-52-final.mp3",
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "Lucas",
+        "text": "Non, c'est toi qui devais passer au bureau de tabac !",
+        "pt": "Não, era você que devia passar na tabacaria!",
+        "times": [
+          [0.3, 0.86],
+          [0.94, 1.1],
+          [1.18, 1.34],
+          [1.42, 1.5],
+          [1.58, 1.74],
+          [1.86, 2.06],
+          [2.1, 2.14],
+          [2.18, 2.38],
+          [2.41, 2.43],
+          [2.46, 2.98]
+        ]
+      },
+      {
+        "id": "c2",
+        "speaker": "Camille",
+        "text": "Moi ? Tu m'as dit : « Si j'étais toi, je n'irais pas, il pleut » !",
+        "pt": "Eu? Você me disse: “Se eu fosse você, não iria, está chovendo”!",
+        "times": [
+          [3.35, 4.2],
+          [4.26, 4.31],
+          [4.35, 4.47],
+          [4.55, 5.06],
+          [5.09, 5.19],
+          [5.23, 5.51],
+          [5.67, 5.99],
+          [6.03, 6.07],
+          [6.15, 6.47],
+          [6.55, 6.79],
+          [6.91, 7.03],
+          [7.11, 7.57]
+        ]
+      },
+      {
+        "id": "c3",
+        "speaker": "Lucas",
+        "text": "Et tu m'as écouté ?",
+        "pt": "E você me ouviu?",
+        "times": [
+          [7.88, 7.92],
+          [8, 8.08],
+          [8.11, 8.2],
+          [8.24, 8.8]
+        ]
+      }
+    ],
+    "endings": [
+      {
+        "text": "Croissant a mangé le billet.",
+        "pt": "O Croissant comeu o bilhete.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f1-1",
+            "speaker": "Camille",
+            "text": "Pour une fois, il est innocent ! Écoute encore !",
+            "pt": "Pela primeira vez, ele é inocente! Ouça de novo!",
+            "say": "[laughs] Pour une fois, il est innocent ! Écoute encore !",
+            "times": [
+              [10.76, 10.92],
+              [11.04, 11.16],
+              [11.24, 11.48],
+              [11.52, 11.56],
+              [11.64, 11.8],
+              [11.88, 12.81],
+              [12.87, 13.08],
+              [13.16, 13.8]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Le billet est sur l'île.",
+        "pt": "O bilhete está na ilha.",
+        "right": false,
+        "image": null,
+        "lines": [
+          {
+            "id": "f2-1",
+            "speaker": "Lucas",
+            "text": "L'île n'existe pas… enfin, pas encore. Écoute encore !",
+            "pt": "A ilha não existe... bom, ainda não. Ouça de novo!",
+            "say": "[laughs] L'île n'existe pas… enfin, pas encore. Écoute encore !",
+            "times": [
+              [15.68, 15.92],
+              [16, 16.4],
+              [16.48, 17.12],
+              [17.2, 17.76],
+              [17.84, 17.92],
+              [18, 18.64],
+              [18.88, 19.12],
+              [19.2, 19.84]
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Ils n'ont jamais acheté de billet.",
+        "pt": "Eles nunca compraram um bilhete.",
+        "right": true,
+        "image": null,
+        "lines": [
+          {
+            "id": "f3-1",
+            "speaker": "Camille",
+            "text": "On s'est disputés pour des vaches qui n'existent pas !",
+            "pt": "Brigamos por vacas que não existem!",
+            "say": "[excited] On s'est disputés pour des vaches qui n'existent pas !",
+            "times": [
+              [20.98, 21],
+              [21.04, 21.24],
+              [21.36, 21.8],
+              [21.88, 21.96],
+              [22.04, 22.12],
+              [22.16, 22.44],
+              [22.48, 22.52],
+              [22.56, 23.16],
+              [23.24, 23.86]
+            ]
+          },
+          {
+            "id": "f3-2",
+            "speaker": "Lucas",
+            "text": "Tu veux un café ? Je te donne la moitié.",
+            "pt": "Quer um café? Eu te dou a metade.",
+            "times": [
+              [24.13, 24.21],
+              [24.25, 24.32],
+              [24.34, 24.37],
+              [24.45, 25.12],
+              [25.14, 25.17],
+              [25.21, 25.25],
+              [25.33, 25.41],
+              [25.45, 25.49],
+              [25.57, 26.15]
+            ]
+          },
+          {
+            "id": "f3-3",
+            "speaker": "Camille",
+            "text": "La moitié ? Tu vois, quand tu veux !",
+            "pt": "A metade? Está vendo, quando você quer!",
+            "times": [
+              [26.46, 26.62],
+              [26.7, 27.55],
+              [27.61, 27.66],
+              [27.7, 28.14],
+              [28.18, 28.3],
+              [28.38, 28.46],
+              [28.54, 29.1]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
