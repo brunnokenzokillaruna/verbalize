@@ -1,0 +1,350 @@
+{
+  "lessonId": "fr-a1-v5-061",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como marcar um encontro em francês?",
+  "goal": "Dizer em que dia você está livre e combinar a hora.",
+  "startLabel": "Abrir a agenda",
+  "newItems": [
+    {
+      "word": "lundi",
+      "pt": "segunda-feira",
+      "kind": "word"
+    },
+    {
+      "word": "mardi",
+      "pt": "terça-feira",
+      "kind": "word"
+    },
+    {
+      "word": "mercredi",
+      "pt": "quarta-feira",
+      "kind": "word"
+    },
+    {
+      "word": "jeudi",
+      "pt": "quinta-feira",
+      "kind": "word"
+    },
+    {
+      "word": "vendredi",
+      "pt": "sexta-feira",
+      "kind": "word"
+    },
+    {
+      "word": "samedi",
+      "pt": "sábado",
+      "kind": "word"
+    },
+    {
+      "word": "dimanche",
+      "pt": "domingo",
+      "kind": "word"
+    },
+    {
+      "word": "libre",
+      "pt": "livre",
+      "kind": "word"
+    },
+    {
+      "word": "l'anniversaire",
+      "pt": "o aniversário",
+      "kind": "word"
+    },
+    {
+      "word": "Bon anniversaire !",
+      "pt": "Feliz aniversário!",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "camille",
+      "text": "Lucas, tu es libre mercredi ?",
+      "pt": "Lucas, você está livre na quarta?"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Non, mercredi, je travaille. Et jeudi ?",
+      "pt": "Não, na quarta eu trabalho. E na quinta?"
+    },
+    {
+      "id": "l3",
+      "who": "camille",
+      "text": "Jeudi, je vais chez ma mère. Et vendredi ?",
+      "pt": "Na quinta eu vou à casa da minha mãe. E na sexta?"
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "Vendredi soir, d'accord ! On va où ?",
+      "pt": "Sexta à noite, combinado! Aonde a gente vai?"
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Chez moi ! C'est l'anniversaire de Croissant !",
+      "pt": "Na minha casa! É o aniversário do Croissant!"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "L'anniversaire du chat ? Super ! À quelle heure ?",
+      "pt": "O aniversário do gato? Ótimo! A que horas?"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "À sept heures. Il y a un gâteau au fromage !",
+      "pt": "Às sete. Tem um bolo de queijo!"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "J'adore ! À vendredi !",
+      "pt": "Adoro! Até sexta!"
+    },
+    {
+      "id": "l9",
+      "who": "camille",
+      "text": "À vendredi, Lucas !",
+      "pt": "Até sexta, Lucas!"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Bon anniversaire, Croissant ! Mais… où est le gâteau ?",
+      "pt": "Feliz aniversário, Croissant! Mas… onde está o bolo?",
+      "sceneBreak": "Sexta-feira, às sete da noite"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Oh, Croissant… Tu commences sans nous ?",
+      "pt": "Ah, Croissant… Você começa sem a gente?"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "A Camille quer marcar uma coisa importante, mas a semana está cheia! Só escute.",
+      "image": "/images/lessons/prendre-cafe.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "mercredi",
+        "vendredi",
+        "avion",
+        "anniversaire",
+        "gâteau",
+        "robe"
+      ],
+      "answers": [
+        "mercredi",
+        "vendredi",
+        "anniversaire",
+        "gâteau"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/prendre-cafe.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Por que o Lucas não pode na quarta?",
+          "options": [
+            "Ele viaja",
+            "Ele trabalha",
+            "Ele vai ao médico"
+          ],
+          "answer": 1,
+          "right": "Que ouvido! Mercredi, je travaille.",
+          "hint": "Ouça a primeira resposta dele. Você já conhece esse verbo!"
+        },
+        {
+          "id": "q2",
+          "question": "Que dia eles combinam?",
+          "options": [
+            "Quinta-feira",
+            "Sexta-feira",
+            "Sábado"
+          ],
+          "answer": 1,
+          "right": "Na mosca! Vendredi é sexta-feira.",
+          "hint": "É o dia que faz todo mundo sorrir no fim do trabalho."
+        },
+        {
+          "id": "q3",
+          "question": "De quem é o aniversário?",
+          "options": [
+            "Da Camille",
+            "Do Lucas",
+            "Do gato"
+          ],
+          "answer": 2,
+          "right": "É ele! E o bolo é de queijo, claro.",
+          "hint": "Que sabor tem o bolo? Isso entrega o aniversariante!"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "tu es libre",
+          "pt": "“Você está livre”. Serve para ele e para ela."
+        },
+        {
+          "line": "l1",
+          "phrase": "mercredi",
+          "pt": "“Na quarta”. Em francês, o dia vem sozinho, sem “na”."
+        },
+        {
+          "line": "l3",
+          "phrase": "jeudi",
+          "pt": "“Quinta-feira”. O eu soa “ê” com biquinho."
+        },
+        {
+          "line": "l4",
+          "phrase": "Vendredi soir",
+          "pt": "“Sexta à noite”. É só grudar soir no dia."
+        },
+        {
+          "line": "l5",
+          "phrase": "C'est l'anniversaire",
+          "pt": "“É o aniversário”. Para pessoas… e gatos!"
+        },
+        {
+          "line": "l7",
+          "phrase": "un gâteau au fromage",
+          "pt": "“Um bolo de queijo”. Adivinhe quem escolheu!"
+        },
+        {
+          "line": "l10",
+          "phrase": "Bon anniversaire",
+          "pt": "“Feliz aniversário!” Pode cantar também."
+        }
+      ],
+      "tip": "A semana: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Quase todos terminam em di!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "A Camille quer tomar um café com você. Combine o dia e a hora!",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "camille",
+          "cue": "Tu es libre mardi ?",
+          "cuePt": "Você está livre na terça?",
+          "task": "Diga que não, na terça você trabalha.",
+          "model": "Non, mardi, je travaille.",
+          "alsoOk": [
+            "Non, je travaille mardi.",
+            "Non, je travaille."
+          ],
+          "mustHave": [
+            "non",
+            "je travaille"
+          ],
+          "help": "Non, mardi…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "D'accord. Et jeudi ?",
+          "cuePt": "Tudo bem. E na quinta?",
+          "task": "Diga que sim, na quinta você está livre.",
+          "model": "Oui, jeudi, je suis libre !",
+          "alsoOk": [
+            "Oui, je suis libre jeudi.",
+            "Oui, je suis libre !"
+          ],
+          "mustHave": [
+            "oui",
+            "je suis libre"
+          ],
+          "help": "Oui, jeudi, je…"
+        },
+        {
+          "id": "t3",
+          "speaker": "camille",
+          "cue": "Super ! On va où ?",
+          "cuePt": "Ótimo! Aonde a gente vai?",
+          "task": "Sugira ir ao café.",
+          "model": "On va au café ?",
+          "alsoOk": [
+            "Au café !",
+            "On va au café !"
+          ],
+          "mustHave": [
+            "au café"
+          ],
+          "help": "On va…"
+        },
+        {
+          "id": "t4",
+          "speaker": "camille",
+          "cue": "Bonne idée ! À quelle heure ?",
+          "cuePt": "Boa ideia! A que horas?",
+          "task": "Marque às três da tarde.",
+          "model": "À trois heures.",
+          "alsoOk": [
+            "À quinze heures.",
+            "À trois heures !"
+          ],
+          "mustHave": [
+            "trois heures ou quinze heures"
+          ],
+          "help": "À…"
+        },
+        {
+          "id": "t5",
+          "speaker": "camille",
+          "cue": "Très bien ! À jeudi !",
+          "cuePt": "Muito bem! Até quinta!",
+          "task": "Despeça-se do mesmo jeito: até quinta!",
+          "model": "À jeudi !",
+          "alsoOk": [
+            "À jeudi, Camille !",
+            "Oui, à jeudi !",
+            "Salut, à jeudi !"
+          ],
+          "mustHave": [
+            "à jeudi"
+          ],
+          "help": "À…"
+        }
+      ],
+      "done": "Dia, lugar e hora: encontro marcado! Só não chegue depois do gato."
+    }
+  ]
+}

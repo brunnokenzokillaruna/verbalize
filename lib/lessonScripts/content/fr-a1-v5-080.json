@@ -1,0 +1,321 @@
+{
+  "lessonId": "fr-a1-v5-080",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Quem trabalha onde?",
+  "goal": "Dizer oito profissões, no masculino e no feminino.",
+  "startLabel": "Visitar os vizinhos no trabalho",
+  "newItems": [
+    {
+      "word": "le boulanger, la boulangère",
+      "pt": "o padeiro, a padeira",
+      "kind": "word",
+      "image": "/images/lessons/prof-boulanger.webp"
+    },
+    {
+      "word": "l'infirmier, l'infirmière",
+      "pt": "o enfermeiro, a enfermeira",
+      "kind": "word",
+      "image": "/images/lessons/prof-infirmiere.webp"
+    },
+    {
+      "word": "le médecin",
+      "pt": "o médico, a médica",
+      "kind": "word",
+      "image": "/images/lessons/prof-medecin.webp"
+    },
+    {
+      "word": "le serveur, la serveuse",
+      "pt": "o garçom, a garçonete",
+      "kind": "word",
+      "image": "/images/lessons/prof-serveuse.webp"
+    },
+    {
+      "word": "le professeur, la professeure",
+      "pt": "o professor, a professora",
+      "kind": "word",
+      "image": "/images/lessons/prof-professeur.webp"
+    },
+    {
+      "word": "le vendeur, la vendeuse",
+      "pt": "o vendedor, a vendedora",
+      "kind": "word",
+      "image": "/images/lessons/prof-vendeuse.webp"
+    },
+    {
+      "word": "le cuisinier, la cuisinière",
+      "pt": "o cozinheiro, a cozinheira",
+      "kind": "word",
+      "image": "/images/lessons/prof-cuisinier.webp"
+    },
+    {
+      "word": "le conducteur, la conductrice",
+      "pt": "o motorista, a motorista",
+      "kind": "word",
+      "image": "/images/lessons/prof-taxi.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/profissoes-parede.webp",
+    "alt": "Oito pessoas no trabalho: padeiro, enfermeira, médico, garçonete, professor, vendedora, cozinheiro e taxista.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "le boulanger",
+        "pt": "o padeiro",
+        "sentence": "Le boulanger se lève à trois heures.",
+        "sentencePt": "O padeiro se levanta às três.",
+        "note": "Ele trabalha na boulangerie. Ela é la boulangère.",
+        "image": "/images/lessons/prof-boulanger.webp",
+        "x": 12.5,
+        "y": 49.5,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "l'infirmière",
+        "pt": "a enfermeira",
+        "sentence": "L'infirmière travaille à l'hôpital.",
+        "sentencePt": "A enfermeira trabalha no hospital.",
+        "note": "Parece “enferma”, mas é quem cuida! Ele é l'infirmier.",
+        "image": "/images/lessons/prof-infirmiere.webp",
+        "x": 37.5,
+        "y": 49.5,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le médecin",
+        "pt": "o médico",
+        "sentence": "Le médecin a une barbe blanche.",
+        "sentencePt": "O médico tem barba branca.",
+        "note": "Serve para ele e para ela. O fim sai pelo nariz.",
+        "image": "/images/lessons/prof-medecin.webp",
+        "x": 62.5,
+        "y": 49.5,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "la serveuse",
+        "pt": "a garçonete",
+        "sentence": "La serveuse travaille au café.",
+        "sentencePt": "A garçonete trabalha no café.",
+        "note": "Ele é le serveur. O eur vira euse!",
+        "image": "/images/lessons/prof-serveuse.webp",
+        "x": 87.5,
+        "y": 49.5,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le professeur",
+        "pt": "o professor",
+        "sentence": "Le professeur parle beaucoup.",
+        "sentencePt": "O professor fala muito.",
+        "note": "Ela é la professeure, com o mesmo som. Os alunos dizem le prof!",
+        "image": "/images/lessons/prof-professeur.webp",
+        "x": 12.5,
+        "y": 99.0,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "la vendeuse",
+        "pt": "a vendedora",
+        "sentence": "La vendeuse cherche une robe.",
+        "sentencePt": "A vendedora procura um vestido.",
+        "note": "Ele é le vendeur. É a mesma troca de serveuse.",
+        "image": "/images/lessons/prof-vendeuse.webp",
+        "x": 37.5,
+        "y": 99.0,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "le cuisinier",
+        "pt": "o cozinheiro",
+        "sentence": "Le cuisinier prépare la viande.",
+        "sentencePt": "O cozinheiro prepara a carne.",
+        "note": "Vem de cuisine, a cozinha. Ela é la cuisinière.",
+        "image": "/images/lessons/prof-cuisinier.webp",
+        "x": 62.5,
+        "y": 99.0,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "la conductrice",
+        "pt": "a motorista",
+        "sentence": "La conductrice va à la gare.",
+        "sentencePt": "A motorista vai à estação.",
+        "note": "Ele é le conducteur. Serve para táxi, ônibus e trem!",
+        "image": "/images/lessons/prof-taxi.webp",
+        "x": 87.5,
+        "y": 99.0,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "em cima, da esquerda para a direita: padeiro com pães, enfermeira de azul, médico de barba com uma radiografia, garçonete com cafés",
+      "embaixo: professor no quadro, vendedora com um vestido, cozinheiro com a frigideira em chamas, taxista ao volante"
+    ],
+    "notInScene": [
+      "le chat",
+      "la tante",
+      "le voisin"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Oito vizinhos no trabalho"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a pessoa e a profissão",
+      "words": [
+        "le boulanger",
+        "l'infirmière",
+        "le médecin",
+        "la serveuse",
+        "la vendeuse",
+        "le cuisinier"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque na pessoa",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Bonjour ! Deux baguettes, s'il vous plaît.",
+          "pt": "Bom dia! Duas baguetes, por favor.",
+          "question": "Com quem a Camille está falando?",
+          "answer": "le boulanger"
+        },
+        {
+          "id": "e2",
+          "audio": "À la gare, s'il vous plaît !",
+          "pt": "Para a estação, por favor!",
+          "question": "A quem ela diz isso?",
+          "answer": "la conductrice"
+        },
+        {
+          "id": "e3",
+          "audio": "Je cherche une jupe bleue, taille trente-huit.",
+          "pt": "Estou procurando uma saia azul, tamanho trinta e oito.",
+          "question": "Quem vai ajudar?",
+          "answer": "la vendeuse"
+        },
+        {
+          "id": "e4",
+          "audio": "Un café et un croissant, s'il vous plaît !",
+          "pt": "Um café e um croissant, por favor!",
+          "question": "Quem traz o pedido?",
+          "answer": "la serveuse"
+        },
+        {
+          "id": "e5",
+          "audio": "Jules adore son école et son professeur !",
+          "pt": "O Jules adora a escola e o professor dele!",
+          "question": "De quem o Jules gosta?",
+          "answer": "le professeur"
+        },
+        {
+          "id": "e6",
+          "audio": "Elle travaille à l'hôpital, la nuit.",
+          "pt": "Ela trabalha no hospital, à noite.",
+          "question": "De quem a Camille fala?",
+          "answer": "l'infirmière"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Conte quem faz o quê",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Le ___ fait des baguettes.",
+          "pt": "O padeiro faz baguetes.",
+          "options": [
+            "médecin",
+            "boulanger",
+            "vendeur"
+          ],
+          "answer": "boulanger",
+          "hint": "Pense no lugar que cheira a pão: la boulangerie."
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Inès est ___ au café.",
+          "pt": "A Inès é garçonete no café.",
+          "options": [
+            "serveuse",
+            "serveur",
+            "une serveuse"
+          ],
+          "answer": "serveuse",
+          "hint": "É ela, e a profissão vem sem une. Lembra de je suis traducteur?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "L'infirmière",
+            "travaille",
+            "à",
+            "l'hôpital."
+          ],
+          "pt": "A enfermeira trabalha no hospital.",
+          "answer": "L'infirmière travaille à l'hôpital.",
+          "hint": "Quem, o que faz e onde: igual ao português."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Escolha alguém e diga onde essa pessoa trabalha.",
+          "model": [
+            "Le boulanger travaille à la boulangerie.",
+            "La serveuse travaille au café."
+          ],
+          "mustHave": [
+            "uma profissão",
+            "travaille",
+            "um lugar"
+          ],
+          "help": "Le médecin travaille…"
+        }
+      ],
+      "done": "Oito profissões na bagagem! E a sua, já sabe dizer?"
+    }
+  ]
+}

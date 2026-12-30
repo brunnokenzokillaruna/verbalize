@@ -1,0 +1,342 @@
+{
+  "lessonId": "fr-a1-v6-034",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Por que o y vira i?",
+  "goal": "Pagar, experimentar e enviar, com todo mundo.",
+  "startLabel": "Experimentar um chapéu",
+  "newItems": [
+    {
+      "word": "payer",
+      "pt": "pagar",
+      "kind": "word"
+    },
+    {
+      "word": "essayer",
+      "pt": "experimentar, tentar",
+      "kind": "word"
+    },
+    {
+      "word": "envoyer",
+      "pt": "enviar, mandar",
+      "kind": "word"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "payer",
+      "pt": "pagar"
+    },
+    {
+      "infinitive": "essayer",
+      "pt": "experimentar, tentar"
+    },
+    {
+      "infinitive": "envoyer",
+      "pt": "enviar, mandar"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Compras no mercado de pulgas",
+      "subtitle": "Experimentar, pagar e mandar a foto! Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/puces-chapeau.webp",
+          "sentence": "Lucas essaie un chapeau.",
+          "pt": "O Lucas experimenta um chapéu."
+        },
+        {
+          "image": "/images/lessons/puces-payer.webp",
+          "sentence": "Il paie le chapeau.",
+          "pt": "Ele paga o chapéu."
+        },
+        {
+          "image": "/images/lessons/puces-envoyer.webp",
+          "sentence": "Camille envoie une photo.",
+          "pt": "A Camille manda uma foto."
+        },
+        {
+          "image": "/images/lessons/visita-pull.webp",
+          "sentence": "Lucas essaie un pull.",
+          "pt": "O Lucas experimenta um suéter."
+        }
+      ],
+      "tip": "Payer, essayer, envoyer: três verbos e o mesmo truque com o y."
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte envoyer, enviar",
+      "subtitle": "Y ou i? Uma das letras só aparece com nous e vous.",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "j'",
+          "stem": "envo",
+          "ending": "ie",
+          "options": [
+            "ie",
+            "ye",
+            "ies"
+          ],
+          "audio": "j'envoie",
+          "hint": "Volte à cena da Camille com o telefone. Que letra apareceu?"
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "envo",
+          "ending": "ies",
+          "options": [
+            "yes",
+            "ie",
+            "ies"
+          ],
+          "audio": "tu envoies",
+          "hint": "Tu gosta de um s no fim, como em tu parles."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "envo",
+          "ending": "ie",
+          "options": [
+            "ient",
+            "ie",
+            "ye"
+          ],
+          "audio": "elle envoie",
+          "hint": "É a cena da foto: Camille envoie."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "envo",
+          "ending": "yons",
+          "options": [
+            "ions",
+            "yons",
+            "yez"
+          ],
+          "audio": "nous envoyons",
+          "hint": "O y de envoyer se guardou para esta hora!"
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "envo",
+          "ending": "yez",
+          "options": [
+            "yez",
+            "iez",
+            "ies"
+          ],
+          "audio": "vous envoyez",
+          "hint": "Vous acompanha nous: a mesma letra no meio."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "envo",
+          "ending": "ient",
+          "options": [
+            "yent",
+            "ie",
+            "ient"
+          ],
+          "audio": "ils envoient",
+          "hint": "São vários, como em ils parlent. E o i, fica?"
+        }
+      ],
+      "tip": "Com payer e essayer, você também vai ver je paye e j'essaye. Os dois valem!"
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "essayer",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "j'",
+          "options": [
+            "essaie",
+            "essaies",
+            "essayons"
+          ],
+          "answer": "essaie"
+        },
+        {
+          "id": "s2",
+          "subject": "vous",
+          "options": [
+            "essayez",
+            "essaient",
+            "essayons"
+          ],
+          "answer": "essayez"
+        },
+        {
+          "id": "s3",
+          "subject": "Lucas",
+          "options": [
+            "essaies",
+            "essaie",
+            "essaient"
+          ],
+          "answer": "essaie"
+        },
+        {
+          "id": "s4",
+          "subject": "nous",
+          "options": [
+            "essayez",
+            "essaie",
+            "essayons"
+          ],
+          "answer": "essayons"
+        },
+        {
+          "id": "s5",
+          "subject": "tu",
+          "options": [
+            "essaie",
+            "essaies",
+            "essayez"
+          ],
+          "answer": "essaies"
+        },
+        {
+          "id": "s6",
+          "subject": "mes amis",
+          "options": [
+            "essaient",
+            "essaie",
+            "essayons"
+          ],
+          "answer": "essaient"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "essayons",
+            "essaie",
+            "essaies"
+          ],
+          "answer": "essaie"
+        },
+        {
+          "id": "s8",
+          "subject": "Lucas et Camille",
+          "options": [
+            "essaie",
+            "essayez",
+            "essaient"
+          ],
+          "answer": "essaient"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "Um domingo de compras",
+      "subtitle": "Do chapéu até o café, complete com a forma certa!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Tu ___ ce chapeau, Lucas ?",
+          "pt": "Você experimenta este chapéu, Lucas?",
+          "options": [
+            "essaie",
+            "essaies",
+            "essayez"
+          ],
+          "answer": "essaies",
+          "hint": "A pergunta é para tu. Que letra ele pede no fim?",
+          "time": "10 h 00",
+          "image": "/images/lessons/puces-chapeau.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Lucas ___ le chapeau.",
+          "pt": "O Lucas paga o chapéu.",
+          "options": [
+            "paies",
+            "paient",
+            "paie"
+          ],
+          "answer": "paie",
+          "hint": "É um só, como em Camille envoie.",
+          "time": "10 h 15",
+          "image": "/images/lessons/puces-payer.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "J'___ une photo à Théo.",
+          "pt": "Eu mando uma foto para o Théo.",
+          "options": [
+            "envoie",
+            "envoies",
+            "envoyons"
+          ],
+          "answer": "envoie",
+          "hint": "Com je, sem s no fim.",
+          "time": "10 h 30",
+          "image": "/images/lessons/puces-envoyer.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Nous ___ par carte.",
+          "pt": "Nós pagamos no cartão.",
+          "options": [
+            "payez",
+            "payons",
+            "paient"
+          ],
+          "answer": "payons",
+          "hint": "Com nous, o y volta. E o fim é o de sempre!",
+          "time": "11 h 00",
+          "image": "/images/lessons/cafe-pedido.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você, paga no cartão? Responda com a frase inteira.",
+        "models": [
+          "Oui, je paie par carte.",
+          "Non, je ne paie pas par carte."
+        ],
+        "mustHave": [
+          "je paie ou je paye (com ne… pas, se a resposta for não)",
+          "par carte"
+        ],
+        "help": "Oui, je…"
+      },
+      "done": "Experimentou, pagou e mandou a foto. O y não assusta mais!"
+    }
+  ]
+}

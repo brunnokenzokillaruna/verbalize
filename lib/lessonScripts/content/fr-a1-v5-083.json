@@ -1,0 +1,340 @@
+{
+  "lessonId": "fr-a1-v5-083",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "De onde você vem?",
+  "goal": "Contar de onde você é e convidar alguém para vir junto.",
+  "startLabel": "Contar a sua origem",
+  "newItems": [
+    {
+      "word": "venir",
+      "pt": "vir",
+      "kind": "word"
+    },
+    {
+      "word": "je viens du Brésil",
+      "pt": "eu venho do Brasil",
+      "kind": "expression"
+    },
+    {
+      "word": "Tu viens d'où ?",
+      "pt": "De onde você é?",
+      "kind": "expression"
+    },
+    {
+      "word": "Tu viens ?",
+      "pt": "Você vem?",
+      "kind": "expression"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "venir",
+      "pt": "vir"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Quem vem lá?",
+      "subtitle": "Cada um chega de um lugar, e alguém veio escondido! Toque em cada cena.",
+      "scenes": [
+        {
+          "image": "/images/lessons/etre-lucas.webp",
+          "sentence": "Lucas vient du Canada.",
+          "pt": "O Lucas vem do Canadá."
+        },
+        {
+          "image": "/images/lessons/compras-volta.webp",
+          "sentence": "Ils viennent du marché.",
+          "pt": "Eles vêm da feira."
+        },
+        {
+          "image": "/images/lessons/visita-fleurs.webp",
+          "sentence": "Lucas vient chez Camille.",
+          "pt": "O Lucas vem à casa da Camille."
+        },
+        {
+          "image": "/images/lessons/compras-chat.webp",
+          "sentence": "Croissant vient au marché !",
+          "pt": "O Croissant vem à feira!"
+        }
+      ],
+      "tip": "Venir de mostra a origem. E para convidar, basta uma pergunta: tu viens ?"
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte venir, vir",
+      "subtitle": "O começo muda: vien, ven, vienn. Siga as cores!",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "vien",
+          "ending": "s",
+          "options": [
+            "s",
+            "t",
+            "x"
+          ],
+          "audio": "je viens",
+          "hint": "O s mais comum, como em je fais."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "vien",
+          "ending": "s",
+          "options": [
+            "t",
+            "s",
+            "es"
+          ],
+          "audio": "tu viens",
+          "hint": "Je e tu são gêmeos de novo."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "vien",
+          "ending": "t",
+          "options": [
+            "s",
+            "e",
+            "t"
+          ],
+          "audio": "il vient",
+          "hint": "Volte à cena do aeroporto: Lucas vient."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "ven",
+          "ending": "ons",
+          "options": [
+            "ons",
+            "ez",
+            "ent"
+          ],
+          "audio": "nous venons",
+          "hint": "O final preferido de nous."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "ven",
+          "ending": "ez",
+          "options": [
+            "es",
+            "ez",
+            "ons"
+          ],
+          "audio": "vous venez",
+          "hint": "Desta vez, vous volta ao normal!"
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "vienn",
+          "ending": "ent",
+          "options": [
+            "ons",
+            "ont",
+            "ent"
+          ],
+          "audio": "ils viennent",
+          "hint": "Como na cena da feira: são dois."
+        }
+      ],
+      "tip": "Vient sai pelo nariz. Viennent, não: a vogal é aberta, e o n soa bem claro."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "venir",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": [
+            "viens",
+            "vient",
+            "venez"
+          ],
+          "answer": "viens"
+        },
+        {
+          "id": "s2",
+          "subject": "nous",
+          "options": [
+            "venez",
+            "venons",
+            "viennent"
+          ],
+          "answer": "venons"
+        },
+        {
+          "id": "s3",
+          "subject": "Croissant",
+          "options": [
+            "viens",
+            "viennent",
+            "vient"
+          ],
+          "answer": "vient"
+        },
+        {
+          "id": "s4",
+          "subject": "vous",
+          "options": [
+            "venez",
+            "viens",
+            "venons"
+          ],
+          "answer": "venez"
+        },
+        {
+          "id": "s5",
+          "subject": "mes parents",
+          "options": [
+            "vient",
+            "viennent",
+            "venons"
+          ],
+          "answer": "viennent"
+        },
+        {
+          "id": "s6",
+          "subject": "tu",
+          "options": [
+            "vient",
+            "venez",
+            "viens"
+          ],
+          "answer": "viens"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "vient",
+            "venons",
+            "viens"
+          ],
+          "answer": "vient"
+        },
+        {
+          "id": "s8",
+          "subject": "Lucas et Camille",
+          "options": [
+            "venons",
+            "vient",
+            "viennent"
+          ],
+          "answer": "viennent"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "De onde vem todo mundo?",
+      "subtitle": "Complete com a forma certa, do aeroporto ao jantar!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Tu ___ d'où, Lucas ?",
+          "pt": "De onde você é, Lucas?",
+          "options": [
+            "vient",
+            "viens",
+            "venez"
+          ],
+          "answer": "viens",
+          "hint": "A pergunta é para tu, o gêmeo de je.",
+          "time": "10 h 00",
+          "image": "/images/lessons/etre-lucas.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Nous ___ du marché !",
+          "pt": "Nós estamos vindo da feira!",
+          "options": [
+            "venez",
+            "viennent",
+            "venons"
+          ],
+          "answer": "venons",
+          "hint": "Com nous, o i some do começo.",
+          "time": "12 h 00",
+          "image": "/images/lessons/compras-volta.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Lucas ___ chez Camille ce soir.",
+          "pt": "O Lucas vem à casa da Camille hoje à noite.",
+          "options": [
+            "viens",
+            "vient",
+            "viennent"
+          ],
+          "answer": "vient",
+          "hint": "É um só, como na cena do aeroporto.",
+          "time": "19 h 00",
+          "image": "/images/lessons/visita-fleurs.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Et vous, vous ___ aussi ?",
+          "pt": "E vocês, vocês vêm também?",
+          "options": [
+            "venez",
+            "venons",
+            "viens"
+          ],
+          "answer": "venez",
+          "hint": "Vous volta ao ez de sempre.",
+          "time": "21 h 00",
+          "image": "/images/lessons/cafe-noite.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você, vem de onde? Diga o seu país ou a sua cidade.",
+        "models": [
+          "Je viens du Brésil.",
+          "Je viens de São Paulo.",
+          "Je viens de Rio."
+        ],
+        "mustHave": [
+          "je viens",
+          "du Brésil, ou de e uma cidade"
+        ],
+        "help": "Je viens…"
+      },
+      "done": "Do Brasil para o mundo! E o mundo já entende de onde você vem."
+    }
+  ]
+}

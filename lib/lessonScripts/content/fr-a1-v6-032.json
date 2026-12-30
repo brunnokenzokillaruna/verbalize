@@ -1,0 +1,274 @@
+{
+  "lessonId": "fr-a1-v6-032",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Muito: très ou beaucoup?",
+  "goal": "Escolher entre très e beaucoup sem hesitar.",
+  "startLabel": "Caçar a diferença",
+  "newItems": [
+    {
+      "word": "très",
+      "pt": "muito (antes de uma qualidade)",
+      "kind": "word"
+    },
+    {
+      "word": "beaucoup",
+      "pt": "muito (depois de uma ação)",
+      "kind": "word"
+    },
+    {
+      "word": "j'ai très faim",
+      "pt": "estou com muita fome",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Um “muito” para cada hora",
+      "subtitle": "O português tem um só “muito”. O francês tem dois! Toque para ouvir.",
+      "sentences": [
+        {
+          "before": "La lampe est",
+          "mark": "très",
+          "after": "belle.",
+          "pt": "A luminária é muito bonita.",
+          "tone": "blue",
+          "base": "belle"
+        },
+        {
+          "before": "Elle est",
+          "mark": "très",
+          "after": "vieille.",
+          "pt": "Ela é muito velha.",
+          "tone": "blue",
+          "base": "vieille"
+        },
+        {
+          "before": "Lucas travaille",
+          "mark": "beaucoup",
+          "after": ".",
+          "pt": "O Lucas trabalha muito.",
+          "tone": "yellow",
+          "base": "travaille"
+        },
+        {
+          "before": "Il aime",
+          "mark": "beaucoup",
+          "after": "les puces.",
+          "pt": "Ele gosta muito do mercado de pulgas.",
+          "tone": "yellow",
+          "base": "aime"
+        }
+      ],
+      "clue": "A palavra marcada fala de quê: de uma qualidade ou de uma ação?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Ce chapeau est ___ cher.",
+          "pt": "Este chapéu é muito caro.",
+          "options": [
+            "beaucoup",
+            "très"
+          ],
+          "answer": "très",
+          "hint": "Cher é qualidade ou ação? Compare com belle.",
+          "base": "cher",
+          "right": "Boa! Cher é uma qualidade: très na frente."
+        },
+        {
+          "id": "d2",
+          "sentence": "Camille parle ___ !",
+          "pt": "A Camille fala muito!",
+          "options": [
+            "beaucoup",
+            "très"
+          ],
+          "answer": "beaucoup",
+          "hint": "Falar é algo que ela faz. Quem apareceu depois de travaille?",
+          "base": "parle",
+          "right": "Na mosca! Depois da ação, beaucoup."
+        },
+        {
+          "id": "d3",
+          "sentence": "Croissant est ___ actif.",
+          "pt": "O Croissant é muito ativo.",
+          "options": [
+            "très",
+            "beaucoup"
+          ],
+          "answer": "très",
+          "hint": "Actif conta como o gato é. Isso é uma ação?",
+          "base": "actif",
+          "right": "Que faro! Actif é qualidade, então très."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Cada um com o seu par",
+      "subtitle": "Très gruda na qualidade. Beaucoup segue a ação.",
+      "rows": [
+        {
+          "from": "qualidade",
+          "to": "très",
+          "example": "très cher",
+          "pt": "muito caro",
+          "tone": "blue"
+        },
+        {
+          "from": "ação",
+          "to": "beaucoup",
+          "example": "il mange beaucoup",
+          "pt": "ele come muito",
+          "tone": "yellow"
+        },
+        {
+          "from": "faim, froid…",
+          "to": "très",
+          "example": "j'ai très faim",
+          "pt": "estou com muita fome",
+          "tone": "pink"
+        }
+      ],
+      "note": "Merci beaucoup ! segue a mesma ideia: agradecer é uma ação.",
+      "tip": "Escolha só um dos dois: très beaucoup não existe!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O nosso “muito” serve para tudo. Aqui, pare e escolha!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “A luminária é muito cara”.",
+          "options": [
+            "La lampe est beaucoup chère.",
+            "La lampe est très chère."
+          ],
+          "answer": 1,
+          "right": "Escapou! Chère é qualidade: très.",
+          "hint": "O que é chère: uma qualidade ou uma ação?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “Eu gosto muito deste mercado”.",
+          "options": [
+            "J'aime beaucoup ce marché.",
+            "J'aime très ce marché."
+          ],
+          "answer": 0,
+          "right": "Muito bem! Gostar é ação, e beaucoup vem atrás.",
+          "hint": "Procure a ação na frase. Quem anda atrás dela?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “Estou com muita fome”.",
+          "options": [
+            "J'ai beaucoup faim.",
+            "J'ai très faim."
+          ],
+          "answer": 1,
+          "right": "Certinho! Com faim, soif, froid e chaud, é très.",
+          "hint": "Lembra da última linha da regra, a dos arrepios e da barriga vazia?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Muito fácil? Muito bem! Mostre qual “muito” você escolhe.",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Elogie o chapéu do Lucas: “Este chapéu é muito bonito!”",
+          "models": [
+            "Ce chapeau est très beau !",
+            "Il est très beau, ce chapeau !"
+          ],
+          "mustHave": [
+            "ce chapeau ou il",
+            "très beau"
+          ],
+          "help": "Ce chapeau est…",
+          "words": [
+            {
+              "word": "le chapeau",
+              "pt": "o chapéu"
+            },
+            {
+              "word": "beau",
+              "pt": "bonito"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Conte que você trabalha muito.",
+          "models": [
+            "Je travaille beaucoup.",
+            "Je travaille beaucoup !"
+          ],
+          "mustHave": [
+            "je travaille beaucoup"
+          ],
+          "help": "Je travaille…",
+          "words": [
+            {
+              "word": "travailler",
+              "pt": "trabalhar"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Você saiu sem casaco! Diga que está com muito frio.",
+          "models": [
+            "J'ai très froid !",
+            "J'ai très froid."
+          ],
+          "mustHave": [
+            "j'ai très froid"
+          ],
+          "help": "J'ai…",
+          "words": [
+            {
+              "word": "avoir froid",
+              "pt": "estar com frio"
+            }
+          ]
+        }
+      ],
+      "done": "Muito bom! Em francês, você acaba de provar que isso se diz très bien."
+    }
+  ]
+}

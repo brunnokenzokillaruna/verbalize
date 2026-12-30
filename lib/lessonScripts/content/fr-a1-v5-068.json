@@ -1,0 +1,343 @@
+{
+  "lessonId": "fr-a1-v5-068",
+  "language": "fr",
+  "tag": "VERB",
+  "question": "Um verbo que faz de tudo?",
+  "goal": "Fazer compras, esporte, bolo e a louça com um verbo só.",
+  "startLabel": "Pôr a mão na massa",
+  "newItems": [
+    {
+      "word": "faire",
+      "pt": "fazer",
+      "kind": "word"
+    },
+    {
+      "word": "faire les courses",
+      "pt": "fazer as compras",
+      "kind": "collocation"
+    },
+    {
+      "word": "faire du sport",
+      "pt": "fazer esporte",
+      "kind": "collocation"
+    },
+    {
+      "word": "faire un gâteau",
+      "pt": "fazer um bolo",
+      "kind": "collocation"
+    },
+    {
+      "word": "faire la vaisselle",
+      "pt": "lavar a louça",
+      "kind": "collocation"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "faire",
+      "pt": "fazer"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "action",
+      "label": "Em ação",
+      "cta": "Montar as formas",
+      "title": "Um sábado sem parar",
+      "subtitle": "Compras, esporte, bolo e louça! Toque em cada cena para ouvir.",
+      "scenes": [
+        {
+          "image": "/images/lessons/compras-volta.webp",
+          "sentence": "Ils font les courses.",
+          "pt": "Eles fazem as compras."
+        },
+        {
+          "image": "/images/lessons/faire-sport.webp",
+          "sentence": "Lucas fait du sport.",
+          "pt": "O Lucas faz esporte."
+        },
+        {
+          "image": "/images/lessons/faire-gateau.webp",
+          "sentence": "Camille fait un gâteau.",
+          "pt": "A Camille faz um bolo."
+        },
+        {
+          "image": "/images/lessons/faire-vaisselle.webp",
+          "sentence": "Lucas fait la vaisselle.",
+          "pt": "O Lucas lava a louça."
+        }
+      ],
+      "tip": "Este verbo já conhecia você: il fait beau, il fait froid. É o mesmo!"
+    },
+    {
+      "type": "build",
+      "label": "Montar",
+      "cta": "Ir para o sprint",
+      "title": "Monte faire, fazer",
+      "subtitle": "Este gosta de surpresas. Fique de olho em vous e ils!",
+      "rows": [
+        {
+          "id": "b1",
+          "pronoun": "je",
+          "stem": "fai",
+          "ending": "s",
+          "options": [
+            "s",
+            "t",
+            "x"
+          ],
+          "audio": "je fais",
+          "hint": "Aqui volta o s de sempre, como em je prends… e em je bois."
+        },
+        {
+          "id": "b2",
+          "pronoun": "tu",
+          "stem": "fai",
+          "ending": "s",
+          "options": [
+            "t",
+            "s",
+            "es"
+          ],
+          "audio": "tu fais",
+          "hint": "Je e tu são gêmeos."
+        },
+        {
+          "id": "b3",
+          "pronoun": "il, elle, on",
+          "stem": "fai",
+          "ending": "t",
+          "options": [
+            "t",
+            "s",
+            "e"
+          ],
+          "audio": "elle fait",
+          "hint": "Volte à cena do bolo: Camille fait."
+        },
+        {
+          "id": "b4",
+          "pronoun": "nous",
+          "stem": "fais",
+          "ending": "ons",
+          "options": [
+            "ez",
+            "ont",
+            "ons"
+          ],
+          "audio": "nous faisons",
+          "hint": "O final preferido de nous."
+        },
+        {
+          "id": "b5",
+          "pronoun": "vous",
+          "stem": "fait",
+          "ending": "es",
+          "options": [
+            "ez",
+            "es",
+            "ons"
+          ],
+          "audio": "vous faites",
+          "hint": "Nada de ez! Pense em vous êtes."
+        },
+        {
+          "id": "b6",
+          "pronoun": "ils, elles",
+          "stem": "f",
+          "ending": "ont",
+          "options": [
+            "aient",
+            "ont",
+            "ent"
+          ],
+          "audio": "ils font",
+          "hint": "Como ils ont e ils vont."
+        }
+      ],
+      "tip": "Um segredo de som: em nous faisons, o ai soa “e” bem fraquinho: “fezon”."
+    },
+    {
+      "type": "sprint",
+      "label": "Sprint",
+      "cta": "Usar em frases",
+      "title": "Corra contra o relógio",
+      "verb": "faire",
+      "seconds": 60,
+      "items": [
+        {
+          "id": "s1",
+          "subject": "je",
+          "options": [
+            "fais",
+            "fait",
+            "font"
+          ],
+          "answer": "fais"
+        },
+        {
+          "id": "s2",
+          "subject": "vous",
+          "options": [
+            "faisez",
+            "faites",
+            "faisons"
+          ],
+          "answer": "faites"
+        },
+        {
+          "id": "s3",
+          "subject": "Camille",
+          "options": [
+            "fais",
+            "font",
+            "fait"
+          ],
+          "answer": "fait"
+        },
+        {
+          "id": "s4",
+          "subject": "nous",
+          "options": [
+            "faisons",
+            "faites",
+            "font"
+          ],
+          "answer": "faisons"
+        },
+        {
+          "id": "s5",
+          "subject": "Lucas et Camille",
+          "options": [
+            "fait",
+            "font",
+            "faites"
+          ],
+          "answer": "font"
+        },
+        {
+          "id": "s6",
+          "subject": "tu",
+          "options": [
+            "faites",
+            "fais",
+            "fait"
+          ],
+          "answer": "fais"
+        },
+        {
+          "id": "s7",
+          "subject": "on",
+          "options": [
+            "faisons",
+            "font",
+            "fait"
+          ],
+          "answer": "fait"
+        },
+        {
+          "id": "s8",
+          "subject": "mes parents",
+          "options": [
+            "font",
+            "faites",
+            "fait"
+          ],
+          "answer": "font"
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "label": "Usar",
+      "cta": "Concluir a lição",
+      "title": "O sábado do Lucas e da Camille",
+      "subtitle": "Do parque até a pia, complete com a forma certa!",
+      "steps": [
+        {
+          "id": "u1",
+          "sentence": "Tu ___ du sport, Lucas ?",
+          "pt": "Você faz esporte, Lucas?",
+          "options": [
+            "fait",
+            "fais",
+            "faites"
+          ],
+          "answer": "fais",
+          "hint": "A pergunta é para tu, o gêmeo de je.",
+          "time": "9 h 00",
+          "image": "/images/lessons/faire-sport.webp"
+        },
+        {
+          "id": "u2",
+          "sentence": "Vous ___ les courses ?",
+          "pt": "Vocês fazem as compras?",
+          "options": [
+            "faites",
+            "faisez",
+            "font"
+          ],
+          "answer": "faites",
+          "hint": "Vous não quer o ez de sempre. Lembra de vous êtes?",
+          "time": "11 h 00",
+          "image": "/images/lessons/compras-volta.webp"
+        },
+        {
+          "id": "u3",
+          "sentence": "Camille ___ un gâteau !",
+          "pt": "A Camille faz um bolo!",
+          "options": [
+            "fais",
+            "fait",
+            "font"
+          ],
+          "answer": "fait",
+          "hint": "É ela, uma só.",
+          "time": "15 h 00",
+          "image": "/images/lessons/faire-gateau.webp"
+        },
+        {
+          "id": "u4",
+          "sentence": "Et nous ___ la vaisselle…",
+          "pt": "E nós lavamos a louça…",
+          "options": [
+            "faites",
+            "font",
+            "faisons"
+          ],
+          "answer": "faisons",
+          "hint": "Com nous, o fim é o de sempre.",
+          "time": "18 h 00",
+          "image": "/images/lessons/faire-vaisselle.webp"
+        }
+      ],
+      "prompt": {
+        "id": "u5",
+        "task": "E você, faz esporte? Responda com a frase inteira.",
+        "models": [
+          "Oui, je fais du sport.",
+          "Non, je ne fais pas de sport."
+        ],
+        "mustHave": [
+          "je fais du sport ou je ne fais pas de sport"
+        ],
+        "help": "Oui, je fais… ou Non, je ne fais pas…"
+      },
+      "done": "Compras, esporte, bolo e louça. Agora descanse, você fez de tudo!"
+    }
+  ]
+}

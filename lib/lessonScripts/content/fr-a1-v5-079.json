@@ -1,0 +1,342 @@
+{
+  "lessonId": "fr-a1-v5-079",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "O que você faz da vida?",
+  "goal": "Perguntar e contar a profissão de cada um.",
+  "startLabel": "Puxar conversa",
+  "newItems": [
+    {
+      "word": "Vous faites quoi dans la vie ?",
+      "pt": "O que você faz da vida?",
+      "kind": "expression"
+    },
+    {
+      "word": "le métier",
+      "pt": "a profissão",
+      "kind": "word"
+    },
+    {
+      "word": "un professeur, une professeure",
+      "pt": "um professor, uma professora",
+      "kind": "word"
+    },
+    {
+      "word": "un traducteur, une traductrice",
+      "pt": "um tradutor, uma tradutora",
+      "kind": "word"
+    },
+    {
+      "word": "un vendeur, une vendeuse",
+      "pt": "um vendedor, uma vendedora",
+      "kind": "word"
+    },
+    {
+      "word": "un cuisinier, une cuisinière",
+      "pt": "um cozinheiro, uma cozinheira",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "serveur",
+      "name": "Serveur",
+      "image": "/images/lessons/rosto-serveur.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "serveur",
+      "text": "Et vous, monsieur ? Vous faites quoi dans la vie ?",
+      "pt": "E o senhor? O que faz da vida?"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Je suis traducteur. Je travaille chez moi.",
+      "pt": "Sou tradutor. Trabalho em casa."
+    },
+    {
+      "id": "l3",
+      "who": "serveur",
+      "text": "Et vous, madame ?",
+      "pt": "E a senhora?"
+    },
+    {
+      "id": "l4",
+      "who": "camille",
+      "text": "Je suis professeure. Je travaille dans une école.",
+      "pt": "Sou professora. Trabalho numa escola."
+    },
+    {
+      "id": "l5",
+      "who": "serveur",
+      "text": "C'est un beau métier !",
+      "pt": "É uma bela profissão!"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "Et vous ? Vous êtes serveur ici, mais le lundi…",
+      "pt": "E o senhor? O senhor é garçom aqui, mas na segunda…"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Le lundi, vous travaillez dans une boutique !",
+      "pt": "Na segunda, o senhor trabalha numa loja!"
+    },
+    {
+      "id": "l8",
+      "who": "serveur",
+      "text": "Oui, je suis vendeur ! Et le dimanche, je suis aux puces.",
+      "pt": "Sim, sou vendedor! E no domingo estou no mercado de pulgas."
+    },
+    {
+      "id": "l9",
+      "who": "lucas",
+      "text": "Et le mardi, vous êtes libre ?",
+      "pt": "E na terça, o senhor está livre?"
+    },
+    {
+      "id": "l10",
+      "who": "serveur",
+      "text": "Non, le mardi, je suis cuisinier !",
+      "pt": "Não, na terça eu sou cozinheiro!"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Et vous n'avez jamais sommeil ?",
+      "pt": "E o senhor nunca tem sono?"
+    },
+    {
+      "id": "l12",
+      "who": "serveur",
+      "text": "Si, toujours ! Alors, trois cafés ?",
+      "pt": "Tenho, sempre! Então, três cafés?"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "No café, o garçom resolve puxar conversa. Mas quem tem a melhor resposta é ele! Só escute.",
+      "image": "/images/lessons/cafe-pedido.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "métier",
+        "école",
+        "avion",
+        "vendeur",
+        "robe",
+        "cuisinier"
+      ],
+      "answers": [
+        "métier",
+        "école",
+        "vendeur",
+        "cuisinier"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/cafe-pedido.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Onde o Lucas trabalha?",
+          "options": [
+            "Num escritório",
+            "Em casa",
+            "Numa escola"
+          ],
+          "answer": 1,
+          "right": "Que ouvido! Chez moi, na casa dele.",
+          "hint": "Lembra do dia normal do Lucas? Ele quase não sai de manhã!"
+        },
+        {
+          "id": "q2",
+          "question": "Qual é a profissão da Camille?",
+          "options": [
+            "Professora",
+            "Médica",
+            "Vendedora"
+          ],
+          "answer": 0,
+          "right": "Na mosca! Elle est professeure.",
+          "hint": "Ela trabalha num lugar cheio de crianças."
+        },
+        {
+          "id": "q3",
+          "question": "Quantas profissões o garçom tem?",
+          "options": [
+            "Uma",
+            "Duas",
+            "Mais de duas"
+          ],
+          "answer": 2,
+          "right": "Pois é! Só falta ele dirigir o metrô.",
+          "hint": "Conte com ele: no café, na loja, no mercado de pulgas…"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "Vous faites quoi dans la vie",
+          "pt": "“O que o senhor faz da vida?” Pode perguntar sem medo!"
+        },
+        {
+          "line": "l2",
+          "phrase": "Je suis traducteur",
+          "pt": "“Sou tradutor”. Sem un, igual ao português."
+        },
+        {
+          "line": "l4",
+          "phrase": "Je suis professeure",
+          "pt": "“Sou professora”. O e do fim não se ouve."
+        },
+        {
+          "line": "l4",
+          "phrase": "dans une école",
+          "pt": "“Numa escola”."
+        },
+        {
+          "line": "l5",
+          "phrase": "un beau métier",
+          "pt": "“Uma bela profissão”. Le métier é a profissão."
+        },
+        {
+          "line": "l8",
+          "phrase": "je suis vendeur",
+          "pt": "“Sou vendedor”. Para ela: vendeuse."
+        },
+        {
+          "line": "l10",
+          "phrase": "je suis cuisinier",
+          "pt": "“Sou cozinheiro”. Para ela: cuisinière."
+        }
+      ],
+      "tip": "Para dizer a profissão, nada de un ou une: je suis professeur, il est vendeur."
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "O garçom quer saber tudo sobre você. Entre na conversa!",
+      "speaker": "serveur",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "serveur",
+          "cue": "Et vous, vous faites quoi dans la vie ?",
+          "cuePt": "E você, o que faz da vida?",
+          "task": "Diga que você dá aula: escolha professeur ou professeure.",
+          "model": "Je suis professeur.",
+          "alsoOk": [
+            "Je suis professeure.",
+            "Moi, je suis professeur."
+          ],
+          "mustHave": [
+            "je suis",
+            "professeur ou professeure, sem un nem une"
+          ],
+          "help": "Je suis…"
+        },
+        {
+          "id": "t2",
+          "speaker": "serveur",
+          "cue": "C'est un beau métier ! Vous travaillez où ?",
+          "cuePt": "É uma bela profissão! Onde trabalha?",
+          "task": "Diga que trabalha numa escola.",
+          "model": "Je travaille dans une école.",
+          "alsoOk": [
+            "Dans une école.",
+            "À l'école."
+          ],
+          "mustHave": [
+            "une école ou l'école"
+          ],
+          "help": "Je travaille dans…"
+        },
+        {
+          "id": "t3",
+          "speaker": "serveur",
+          "cue": "Et vous aimez votre travail ?",
+          "cuePt": "E você gosta do seu trabalho?",
+          "task": "Diga que sim, que gosta muito.",
+          "model": "Oui, j'aime beaucoup mon travail.",
+          "alsoOk": [
+            "Oui, beaucoup !",
+            "Oui, j'adore mon travail !",
+            "Oui, j'aime beaucoup !"
+          ],
+          "mustHave": [
+            "oui",
+            "beaucoup ou adore"
+          ],
+          "help": "Oui, j'aime…"
+        },
+        {
+          "id": "t4",
+          "speaker": "serveur",
+          "cue": "Moi, le lundi, je suis vendeur !",
+          "cuePt": "Eu, na segunda, sou vendedor!",
+          "task": "Que surpresa! Pergunte se ele é cozinheiro também.",
+          "model": "Vous êtes cuisinier aussi ?",
+          "alsoOk": [
+            "Et vous êtes cuisinier ?",
+            "Est-ce que vous êtes cuisinier aussi ?"
+          ],
+          "mustHave": [
+            "vous êtes",
+            "cuisinier"
+          ],
+          "help": "Vous êtes…"
+        },
+        {
+          "id": "t5",
+          "speaker": "serveur",
+          "cue": "Oui, le mardi ! Et ce soir, je suis serveur.",
+          "cuePt": "Sim, na terça! E hoje à noite sou garçom.",
+          "task": "Aproveite: peça um café, por favor.",
+          "model": "Alors, un café, s'il vous plaît !",
+          "alsoOk": [
+            "Un café, s'il vous plaît.",
+            "Je voudrais un café, s'il vous plaît."
+          ],
+          "mustHave": [
+            "un café",
+            "s'il vous plaît ou je voudrais"
+          ],
+          "help": "Un café…"
+        }
+      ],
+      "done": "Você contou, perguntou e ainda fez um amigo. Belo métier!"
+    }
+  ]
+}

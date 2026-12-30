@@ -2,13 +2,13 @@
 
 Arquivo gerado por `npx tsx scripts/lessons/status.ts`. Não edite à mão.
 
-**84 prontas, 394 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
+**111 prontas, 367 faltando.** As 44 revisões são montadas pelo app com os erros de cada aluno e não precisam de roteiro.
 
-**Próxima a criar:** lição 91, C'est trop cher! (`fr-a1-v6-031`), Tema 16: Passeio no mercado de pulgas.
+**Próxima a criar:** lição 121, O que você gosta de fazer? (`fr-a1-v5-085`), Tema 21: Tempo livre e gostos.
 
 | Nível | Prontas | Faltam | Automáticas |
 |---|---|---|---|
-| A1 | 83 | 71 | 14 |
+| A1 | 110 | 44 | 14 |
 | A2 | 0 | 110 | 10 |
 | B1 | 1 | 87 | 8 |
 | B2 | 0 | 66 | 6 |
@@ -22,7 +22,7 @@ A ordem vale para as gravações com o ElevenLabs. Os créditos são estimativas
 | Ordem | O que fazer | Falta | Créditos | Por que nesta ordem |
 |---|---|---|---|---|
 | ✅ | Podcasts dos temas | Nada: 87 de 87 gravados | 0 | |
-| 1 | Lições, na ordem do curso, com as palavras novas | 394 lições: escrever o roteiro e gravar | 70 mil | São o centro do curso. Sem roteiro, o aluno recebe conteúdo criado na hora, com vozes que mudam. |
+| 1 | Lições, na ordem do curso, com as palavras novas | 367 lições: escrever o roteiro e gravar | 70 mil | São o centro do curso. Sem roteiro, o aluno recebe conteúdo criado na hora, com vozes que mudam. |
 | 2 | Conjugação dos verbos já ensinados | Página dos verbos, ainda com a voz do Google | 16 mil | Deixa a página dos verbos com a voz da Camille. |
 | 3 | Gramática | Ver o [progresso da gramática](../gramatica/progresso.md) | 70 mil | Complementa as lições e pode avançar aos poucos. |
 
@@ -197,55 +197,55 @@ A ordem vale para as gravações com o ElevenLabs. Os créditos são estimativas
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 91 | ⬜ Falta | DIAL | C'est trop cher! | `fr-a1-v6-031` |
-| 92 | ⬜ Falta | GRAM | Très ou beaucoup? | `fr-a1-v6-032` |
-| 93 | ⬜ Falta | GRAM | Trop de, assez de | `fr-a1-v6-033` |
-| 94 | ⬜ Falta | VERB | Payer, essayer | `fr-a1-v6-034` |
-| 95 | ⬜ Falta | EXPR | Comme c'est beau! | `fr-a1-v6-035` |
+| 91 | ✅ Pronta | DIAL | C'est trop cher! | `fr-a1-v6-031` |
+| 92 | ✅ Pronta | GRAM | Très ou beaucoup? | `fr-a1-v6-032` |
+| 93 | ✅ Pronta | GRAM | Trop de, assez de | `fr-a1-v6-033` |
+| 94 | ✅ Pronta | VERB | Payer, essayer | `fr-a1-v6-034` |
+| 95 | ✅ Pronta | EXPR | Comme c'est beau! | `fr-a1-v6-035` |
 | 96 | 🔁 Automática | REVIEW | Revisão dos temas 15 e 16 | `fr-a1-v6-036` |
 
 ## Tema 17: Calendário e datas (A1)
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 97 | ⬜ Falta | DIAL | Marcar um encontro | `fr-a1-v5-061` |
-| 98 | ⬜ Falta | VOC | Os meses | `fr-a1-v5-062` |
-| 99 | ⬜ Falta | GRAM | Le 14 juillet | `fr-a1-v5-063` |
-| 100 | ⬜ Falta | GRAM | Quel jour? | `fr-a1-v5-064` |
-| 101 | ⬜ Falta | VOC | Hier, aujourd'hui, demain | `fr-a1-v5-065` |
-| 102 | ⬜ Falta | MISS | Minha agenda | `fr-a1-v5-066` |
+| 97 | ✅ Pronta | DIAL | Marcar um encontro | `fr-a1-v5-061` |
+| 98 | ✅ Pronta | VOC | Os meses | `fr-a1-v5-062` |
+| 99 | ✅ Pronta | GRAM | Le 14 juillet | `fr-a1-v5-063` |
+| 100 | ✅ Pronta | GRAM | Quel jour? | `fr-a1-v5-064` |
+| 101 | ✅ Pronta | VOC | Hier, aujourd'hui, demain | `fr-a1-v5-065` |
+| 102 | ✅ Pronta | MISS | Minha agenda | `fr-a1-v5-066` |
 
 ## Tema 18: Clima e estações (A1)
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 103 | ⬜ Falta | DIAL | Que tempo faz? | `fr-a1-v5-067` |
-| 104 | ⬜ Falta | VERB | Faire | `fr-a1-v5-068` |
-| 105 | ⬜ Falta | VOC | Il fait beau | `fr-a1-v5-069` |
-| 106 | ⬜ Falta | GRAM | Est-ce que…? | `fr-a1-v5-070` |
-| 107 | ⬜ Falta | PRON | O R francês | `fr-a1-v5-071` |
+| 103 | ✅ Pronta | DIAL | Que tempo faz? | `fr-a1-v5-067` |
+| 104 | ✅ Pronta | VERB | Faire | `fr-a1-v5-068` |
+| 105 | ✅ Pronta | VOC | Il fait beau | `fr-a1-v5-069` |
+| 106 | ✅ Pronta | GRAM | Est-ce que…? | `fr-a1-v5-070` |
+| 107 | ✅ Pronta | PRON | O R francês | `fr-a1-v5-071` |
 | 108 | 🔁 Automática | REVIEW | Revisão dos temas 17 e 18 | `fr-a1-v5-072` |
 
 ## Tema 19: Cidade e direções (A1)
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 109 | ⬜ Falta | DIAL | Pedindo direções | `fr-a1-v5-073` |
-| 110 | ⬜ Falta | VOC | Lugares da cidade | `fr-a1-v5-074` |
-| 111 | ⬜ Falta | GRAM | Tournez à gauche | `fr-a1-v5-075` |
-| 112 | ⬜ Falta | GRAM | À côté de, en face de | `fr-a1-v5-076` |
-| 113 | ⬜ Falta | VOC | La deuxième rue | `fr-a1-v5-077` |
-| 114 | ⬜ Falta | MISS | Guiar um turista | `fr-a1-v5-078` |
+| 109 | ✅ Pronta | DIAL | Pedindo direções | `fr-a1-v5-073` |
+| 110 | ✅ Pronta | VOC | Lugares da cidade | `fr-a1-v5-074` |
+| 111 | ✅ Pronta | GRAM | Tournez à gauche | `fr-a1-v5-075` |
+| 112 | ✅ Pronta | GRAM | À côté de, en face de | `fr-a1-v5-076` |
+| 113 | ✅ Pronta | VOC | La deuxième rue | `fr-a1-v5-077` |
+| 114 | ✅ Pronta | MISS | Guiar um turista | `fr-a1-v5-078` |
 
 ## Tema 20: Trabalho e profissões (A1)
 
 | Nº | Situação | Tipo | Lição | Id |
 |---|---|---|---|---|
-| 115 | ⬜ Falta | DIAL | O que você faz? | `fr-a1-v5-079` |
-| 116 | ⬜ Falta | VOC | Profissões | `fr-a1-v5-080` |
-| 117 | ⬜ Falta | GRAM | Qui? Qu'est-ce que? | `fr-a1-v5-081` |
-| 118 | ⬜ Falta | GRAM | Quand? Comment? | `fr-a1-v5-082` |
-| 119 | ⬜ Falta | VERB | Je viens du Brésil | `fr-a1-v5-083` |
+| 115 | ✅ Pronta | DIAL | O que você faz? | `fr-a1-v5-079` |
+| 116 | ✅ Pronta | VOC | Profissões | `fr-a1-v5-080` |
+| 117 | ✅ Pronta | GRAM | Qui? Qu'est-ce que? | `fr-a1-v5-081` |
+| 118 | ✅ Pronta | GRAM | Quand? Comment? | `fr-a1-v5-082` |
+| 119 | ✅ Pronta | VERB | Je viens du Brésil | `fr-a1-v5-083` |
 | 120 | 🔁 Automática | REVIEW | Revisão dos temas 19 e 20 | `fr-a1-v5-084` |
 
 ## Tema 21: Tempo livre e gostos (A1)

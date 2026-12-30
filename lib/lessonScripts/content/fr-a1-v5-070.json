@@ -1,0 +1,274 @@
+{
+  "lessonId": "fr-a1-v5-070",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Como fazer uma pergunta de sim ou não?",
+  "goal": "Perguntar só com a voz ou com est-ce que.",
+  "startLabel": "Levantar a voz",
+  "newItems": [
+    {
+      "word": "est-ce que… ?",
+      "pt": "abre uma pergunta de sim ou não",
+      "kind": "expression"
+    },
+    {
+      "word": "est-ce qu'il pleut ?",
+      "pt": "está chovendo?",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "A mesma frase, três vezes",
+      "subtitle": "Livre ou não? Ouça bem o fim de cada frase.",
+      "sentences": [
+        {
+          "before": "Tu es",
+          "mark": "libre",
+          "after": ".",
+          "pt": "Você está livre.",
+          "tone": "grey",
+          "base": "a voz desce"
+        },
+        {
+          "before": "Tu es",
+          "mark": "libre",
+          "after": "?",
+          "pt": "Você está livre?",
+          "tone": "blue",
+          "base": "a voz sobe"
+        },
+        {
+          "before": "Camille,",
+          "mark": "est-ce que",
+          "after": "tu es libre ?",
+          "pt": "Camille, você está livre?",
+          "tone": "yellow",
+          "base": "entrou na frente"
+        },
+        {
+          "before": "Camille,",
+          "mark": "est-ce qu'",
+          "after": "il pleut ?",
+          "pt": "Camille, está chovendo?",
+          "tone": "pink",
+          "base": "antes de vogal"
+        }
+      ],
+      "clue": "Entre a primeira e a segunda, só a voz mudou. E na terceira, o que entrou na frente?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "___ tu as un parapluie ?",
+          "pt": "Você tem um guarda-chuva?",
+          "options": [
+            "Est-ce que",
+            "Qu'est-ce que"
+          ],
+          "answer": "Est-ce que",
+          "hint": "Dá para responder só com oui ou non? Volte à terceira frase.",
+          "base": "sim ou não",
+          "right": "Boa! Sim ou não: est-ce que abre a pergunta."
+        },
+        {
+          "id": "d2",
+          "sentence": "___ il neige ?",
+          "pt": "Está nevando?",
+          "options": [
+            "Est-ce que",
+            "Est-ce qu'"
+          ],
+          "answer": "Est-ce qu'",
+          "hint": "Il começa com vogal, como na pergunta da chuva.",
+          "base": "antes de vogal",
+          "right": "Na mosca! Que perde o e: est-ce qu'il neige ?"
+        },
+        {
+          "id": "d3",
+          "sentence": "Est-ce que ___ du sport ?",
+          "pt": "Você faz esporte?",
+          "options": [
+            "tu fais",
+            "fais-tu"
+          ],
+          "answer": "tu fais",
+          "hint": "Olhe a terceira frase: depois de est-ce que, a ordem mudou?",
+          "base": "ordem normal",
+          "right": "Que faro! Depois de est-ce que, a frase fica como estava."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Dois caminhos para perguntar",
+      "subtitle": "Suba a voz no fim ou ponha est-ce que na frente. O sentido é o mesmo!",
+      "rows": [
+        {
+          "from": "Tu es libre.",
+          "to": "a voz sobe",
+          "example": "Tu es libre ?",
+          "pt": "Você está livre?",
+          "tone": "blue"
+        },
+        {
+          "from": "Tu es libre.",
+          "to": "Est-ce que",
+          "example": "Est-ce que tu es libre ?",
+          "pt": "Você está livre?",
+          "tone": "yellow"
+        },
+        {
+          "from": "Il pleut.",
+          "to": "Est-ce qu'",
+          "example": "Est-ce qu'il pleut ?",
+          "pt": "Está chovendo?",
+          "tone": "pink"
+        }
+      ],
+      "note": "Entre amigos, a voz costuma bastar. Est-ce que serve para todo mundo.",
+      "tip": "Est-ce que não tem tradução. É só um aviso: lá vem pergunta!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Est-ce que parece complicado, mas não mexe em nada. Confie!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer perguntar “Você gosta do inverno?”.",
+          "options": [
+            "Est-ce que tu aimes l'hiver ?",
+            "Est-ce que aimes-tu l'hiver ?"
+          ],
+          "answer": 0,
+          "right": "Escapou! A frase entra inteira, sem trocar nada de lugar.",
+          "hint": "Tire est-ce que. O que sobra é uma frase normal?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer perguntar “Está frio?”.",
+          "options": [
+            "Est-ce que il fait froid ?",
+            "Est-ce qu'il fait froid ?"
+          ],
+          "answer": 1,
+          "right": "Muito bem! Que e il se abraçam: qu'il.",
+          "hint": "Duas vogais se encontram. O que acontece?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer perguntar “Você tem um gato?”.",
+          "options": [
+            "Qu'est-ce que tu as un chat ?",
+            "Est-ce que tu as un chat ?"
+          ],
+          "answer": 1,
+          "right": "Certinho! Qu'est-ce que é “o que”. Aqui a resposta é sim ou não.",
+          "hint": "Lembre de qu'est-ce que c'est ? Ela pede um sim ou um nome?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Agora, use est-ce que nas três perguntas!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Pergunte à Camille se ela está livre hoje à noite.",
+          "models": [
+            "Est-ce que tu es libre ce soir ?"
+          ],
+          "mustHave": [
+            "est-ce que",
+            "tu es libre",
+            "ce soir"
+          ],
+          "help": "Est-ce que tu…",
+          "words": [
+            {
+              "word": "libre",
+              "pt": "livre"
+            },
+            {
+              "word": "ce soir",
+              "pt": "hoje à noite"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Você está na cama, sem ver a janela. Pergunte se está chovendo.",
+          "models": [
+            "Est-ce qu'il pleut ?"
+          ],
+          "mustHave": [
+            "est-ce qu'il pleut"
+          ],
+          "help": "Est-ce…",
+          "words": [
+            {
+              "word": "il pleut",
+              "pt": "está chovendo"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Pergunte a um senhor se ele tem um guarda-chuva.",
+          "models": [
+            "Est-ce que vous avez un parapluie ?",
+            "Est-ce que vous avez un parapluie, monsieur ?"
+          ],
+          "mustHave": [
+            "est-ce que",
+            "vous avez",
+            "un parapluie"
+          ],
+          "help": "Est-ce que vous…",
+          "words": [
+            {
+              "word": "vous avez",
+              "pt": "o senhor tem"
+            },
+            {
+              "word": "le parapluie",
+              "pt": "o guarda-chuva"
+            }
+          ]
+        }
+      ],
+      "done": "Três perguntas perfeitas! Está curioso este seu francês."
+    }
+  ]
+}

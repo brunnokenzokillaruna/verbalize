@@ -1,0 +1,319 @@
+{
+  "lessonId": "fr-a1-v5-065",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Hoje, amanhã ou semana que vem?",
+  "goal": "Situar qualquer plano no tempo, de ontem até o mês que vem.",
+  "startLabel": "Olhar o calendário",
+  "newItems": [
+    {
+      "word": "hier",
+      "pt": "ontem",
+      "kind": "word",
+      "image": "/images/lessons/tempo-hier.webp"
+    },
+    {
+      "word": "aujourd'hui",
+      "pt": "hoje",
+      "kind": "word",
+      "image": "/images/lessons/tempo-aujourdhui.webp"
+    },
+    {
+      "word": "demain",
+      "pt": "amanhã",
+      "kind": "word",
+      "image": "/images/lessons/tempo-demain.webp"
+    },
+    {
+      "word": "ce matin",
+      "pt": "hoje de manhã",
+      "kind": "expression",
+      "image": "/images/lessons/tempo-matin.webp"
+    },
+    {
+      "word": "ce soir",
+      "pt": "hoje à noite",
+      "kind": "expression",
+      "image": "/images/lessons/tempo-soir.webp"
+    },
+    {
+      "word": "ce week-end",
+      "pt": "este fim de semana",
+      "kind": "expression",
+      "image": "/images/lessons/tempo-weekend.webp"
+    },
+    {
+      "word": "la semaine prochaine",
+      "pt": "a semana que vem",
+      "kind": "expression",
+      "image": "/images/lessons/tempo-semaine.webp"
+    },
+    {
+      "word": "le mois prochain",
+      "pt": "o mês que vem",
+      "kind": "expression",
+      "image": "/images/lessons/tempo-mois.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/tempo-parede.webp",
+    "alt": "Mural com oito calendários. Em todos, hoje é terça-feira, dia 14, marcado com um círculo vermelho.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "hier",
+        "pt": "ontem",
+        "sentence": "C'est le pain d'hier.",
+        "sentencePt": "É o pão de ontem.",
+        "note": "O h não se ouve, mas o r do fim sim: “iér”.",
+        "image": "/images/lessons/tempo-hier.webp",
+        "x": 15.8,
+        "y": 43.7,
+        "width": 20.8,
+        "height": 33.4,
+        "inBackground": true
+      },
+      {
+        "word": "aujourd'hui",
+        "pt": "hoje",
+        "sentence": "Aujourd'hui, c'est mardi.",
+        "sentencePt": "Hoje é terça-feira.",
+        "note": "Parece longa? Diga por partes: “ô-jur-duí”.",
+        "image": "/images/lessons/tempo-aujourdhui.webp",
+        "x": 38.6,
+        "y": 43.7,
+        "width": 20.8,
+        "height": 33.4,
+        "inBackground": true
+      },
+      {
+        "word": "demain",
+        "pt": "amanhã",
+        "sentence": "Demain, je vais au marché.",
+        "sentencePt": "Amanhã eu vou à feira.",
+        "note": "O fim sai pelo nariz, como em pain.",
+        "image": "/images/lessons/tempo-demain.webp",
+        "x": 61.4,
+        "y": 43.7,
+        "width": 20.8,
+        "height": 33.4,
+        "inBackground": true
+      },
+      {
+        "word": "ce matin",
+        "pt": "hoje de manhã",
+        "sentence": "Ce matin, j'ai sommeil.",
+        "sentencePt": "Hoje de manhã, estou com sono.",
+        "note": "Ao pé da letra, “esta manhã”. É a manhã de hoje.",
+        "image": "/images/lessons/tempo-matin.webp",
+        "x": 84.2,
+        "y": 43.7,
+        "width": 20.8,
+        "height": 33.4,
+        "inBackground": true
+      },
+      {
+        "word": "ce soir",
+        "pt": "hoje à noite",
+        "sentence": "Ce soir, on mange chez Camille.",
+        "sentencePt": "Hoje à noite, a gente come na casa da Camille.",
+        "note": "A noite de hoje, em duas palavrinhas.",
+        "image": "/images/lessons/tempo-soir.webp",
+        "x": 15.8,
+        "y": 82.3,
+        "width": 20.8,
+        "height": 33.4,
+        "inBackground": true
+      },
+      {
+        "word": "ce week-end",
+        "pt": "este fim de semana",
+        "sentence": "Ce week-end, je suis libre.",
+        "sentencePt": "Neste fim de semana, eu estou livre.",
+        "note": "Sim, é a palavra inglesa! E os franceses usam mesmo.",
+        "image": "/images/lessons/tempo-weekend.webp",
+        "x": 38.6,
+        "y": 82.3,
+        "width": 20.8,
+        "height": 33.4,
+        "inBackground": true
+      },
+      {
+        "word": "la semaine prochaine",
+        "pt": "a semana que vem",
+        "sentence": "La semaine prochaine, je vais à Lyon.",
+        "sentencePt": "Na semana que vem, eu vou a Lyon.",
+        "note": "Prochaine quer dizer próxima. Semaine é feminina, como semana.",
+        "image": "/images/lessons/tempo-semaine.webp",
+        "x": 61.4,
+        "y": 82.3,
+        "width": 20.8,
+        "height": 33.4,
+        "inBackground": true
+      },
+      {
+        "word": "le mois prochain",
+        "pt": "o mês que vem",
+        "sentence": "Le mois prochain, Lucas est en vacances.",
+        "sentencePt": "No mês que vem, o Lucas está de férias.",
+        "note": "Com le mois, é prochain, sem o e. O fim sai pelo nariz.",
+        "image": "/images/lessons/tempo-mois.webp",
+        "x": 84.2,
+        "y": 82.3,
+        "width": 20.8,
+        "height": 33.4,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "hoje é terça-feira, dia 14, marcado com um círculo vermelho",
+      "cada calendário destaca em amarelo um momento: dia 13, dia 14, dia 15, a manhã, a noite, sábado e domingo, a semana seguinte e o mês seguinte"
+    ],
+    "notInScene": [
+      "le gâteau",
+      "le train",
+      "la fête"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Hoje é terça, dia 14"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte o calendário e a palavra",
+      "words": [
+        "hier",
+        "aujourd'hui",
+        "demain",
+        "ce soir",
+        "ce week-end",
+        "la semaine prochaine"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque no calendário",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Demain, on prend le train à huit heures.",
+          "pt": "Amanhã, a gente pega o trem às oito.",
+          "question": "Quando é a viagem?",
+          "answer": "demain"
+        },
+        {
+          "id": "e2",
+          "audio": "Ce gâteau ? C'est le gâteau d'hier !",
+          "pt": "Este bolo? É o bolo de ontem!",
+          "question": "De quando é o bolo?",
+          "answer": "hier"
+        },
+        {
+          "id": "e3",
+          "audio": "Ce week-end, je me lève à midi !",
+          "pt": "Neste fim de semana, eu me levanto ao meio-dia!",
+          "question": "Quando a Camille vai dormir até tarde?",
+          "answer": "ce week-end"
+        },
+        {
+          "id": "e4",
+          "audio": "La semaine prochaine, je travaille beaucoup.",
+          "pt": "Na semana que vem, eu trabalho muito.",
+          "question": "Quando ela vai ter muito trabalho?",
+          "answer": "la semaine prochaine"
+        },
+        {
+          "id": "e5",
+          "audio": "Oh, c'est l'anniversaire de Théo, aujourd'hui !",
+          "pt": "Ah, o aniversário do Théo é hoje!",
+          "question": "Quando é o aniversário do Théo?",
+          "answer": "aujourd'hui"
+        },
+        {
+          "id": "e6",
+          "audio": "Ce soir, il y a une fête chez moi !",
+          "pt": "Hoje à noite tem uma festa na minha casa!",
+          "question": "Quando é a festa?",
+          "answer": "ce soir"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Faça os seus planos",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Hier, aujourd'hui, ___.",
+          "pt": "Ontem, hoje, amanhã.",
+          "options": [
+            "ce matin",
+            "demain",
+            "ce soir"
+          ],
+          "answer": "demain",
+          "hint": "Os três andam em fila, um dia de cada vez."
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "C'est le journal d'___.",
+          "pt": "É o jornal de ontem.",
+          "options": [
+            "hier",
+            "aujourd'hui"
+          ],
+          "answer": "hier",
+          "hint": "Este jornal já está velho. Lembra do pão?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "La semaine prochaine,",
+            "je vais",
+            "à",
+            "Montréal."
+          ],
+          "pt": "Na semana que vem, eu vou a Montreal.",
+          "answer": "La semaine prochaine, je vais à Montréal.",
+          "hint": "Comece por quando. A cidade fica no fim."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "O que você vai fazer amanhã? Conte uma coisa.",
+          "model": [
+            "Demain, je travaille.",
+            "Demain, je vais au café."
+          ],
+          "mustHave": [
+            "demain",
+            "uma ação"
+          ],
+          "help": "Demain, je…"
+        }
+      ],
+      "done": "Ontem, hoje e amanhã: o tempo agora anda do seu lado!"
+    }
+  ]
+}

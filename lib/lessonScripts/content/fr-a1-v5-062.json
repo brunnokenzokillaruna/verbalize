@@ -1,0 +1,396 @@
+{
+  "lessonId": "fr-a1-v5-062",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Que mês é este?",
+  "goal": "Dizer os doze meses e em qual deles é o seu aniversário.",
+  "startLabel": "Virar o calendário",
+  "newItems": [
+    {
+      "word": "janvier",
+      "pt": "janeiro",
+      "kind": "word",
+      "image": "/images/lessons/mes-janvier.webp"
+    },
+    {
+      "word": "février",
+      "pt": "fevereiro",
+      "kind": "word",
+      "image": "/images/lessons/mes-fevrier.webp"
+    },
+    {
+      "word": "mars",
+      "pt": "março",
+      "kind": "word",
+      "image": "/images/lessons/mes-mars.webp"
+    },
+    {
+      "word": "avril",
+      "pt": "abril",
+      "kind": "word",
+      "image": "/images/lessons/mes-avril.webp"
+    },
+    {
+      "word": "mai",
+      "pt": "maio",
+      "kind": "word",
+      "image": "/images/lessons/mes-mai.webp"
+    },
+    {
+      "word": "juin",
+      "pt": "junho",
+      "kind": "word",
+      "image": "/images/lessons/mes-juin.webp"
+    },
+    {
+      "word": "juillet",
+      "pt": "julho",
+      "kind": "word",
+      "image": "/images/lessons/mes-juillet.webp"
+    },
+    {
+      "word": "août",
+      "pt": "agosto",
+      "kind": "word",
+      "image": "/images/lessons/mes-aout.webp"
+    },
+    {
+      "word": "septembre",
+      "pt": "setembro",
+      "kind": "word",
+      "image": "/images/lessons/mes-septembre.webp"
+    },
+    {
+      "word": "octobre",
+      "pt": "outubro",
+      "kind": "word",
+      "image": "/images/lessons/mes-octobre.webp"
+    },
+    {
+      "word": "novembre",
+      "pt": "novembro",
+      "kind": "word",
+      "image": "/images/lessons/mes-novembre.webp"
+    },
+    {
+      "word": "décembre",
+      "pt": "dezembro",
+      "kind": "word",
+      "image": "/images/lessons/mes-decembre.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/meses-parede.webp",
+    "alt": "Calendário ilustrado com doze quadros numerados, um para cada mês do ano na França.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "janvier",
+        "pt": "janeiro",
+        "sentence": "En janvier, j'ai froid.",
+        "sentencePt": "Em janeiro, estou com frio.",
+        "note": "O er do fim soa “ê”: “janviê”.",
+        "image": "/images/lessons/mes-janvier.webp",
+        "x": 12.5,
+        "y": 33.2,
+        "width": 24,
+        "height": 32,
+        "inBackground": true
+      },
+      {
+        "word": "février",
+        "pt": "fevereiro",
+        "sentence": "En février, on mange des crêpes.",
+        "sentencePt": "Em fevereiro, a gente come crepes.",
+        "note": "É o mês dos crepes na França! O er soa “ê” de novo.",
+        "image": "/images/lessons/mes-fevrier.webp",
+        "x": 37.5,
+        "y": 33.2,
+        "width": 24,
+        "height": 32,
+        "inBackground": true
+      },
+      {
+        "word": "mars",
+        "pt": "março",
+        "sentence": "En mars, il y a du vent.",
+        "sentencePt": "Em março, tem vento.",
+        "note": "Aqui o s do fim se ouve bem!",
+        "image": "/images/lessons/mes-mars.webp",
+        "x": 62.5,
+        "y": 33.2,
+        "width": 24,
+        "height": 32,
+        "inBackground": true
+      },
+      {
+        "word": "avril",
+        "pt": "abril",
+        "sentence": "En avril, je prends mon parapluie.",
+        "sentencePt": "Em abril, eu pego o meu guarda-chuva.",
+        "note": "Quase igual ao nosso, com v e um l bem claro no fim.",
+        "image": "/images/lessons/mes-avril.webp",
+        "x": 87.5,
+        "y": 33.2,
+        "width": 24,
+        "height": 32,
+        "inBackground": true
+      },
+      {
+        "word": "mai",
+        "pt": "maio",
+        "sentence": "En mai, il y a des fleurs.",
+        "sentencePt": "Em maio, tem flores.",
+        "note": "Três letras e um som curtinho: “mé”.",
+        "image": "/images/lessons/mes-mai.webp",
+        "x": 12.5,
+        "y": 66.4,
+        "width": 24,
+        "height": 32,
+        "inBackground": true
+      },
+      {
+        "word": "juin",
+        "pt": "junho",
+        "sentence": "En juin, il y a des fraises.",
+        "sentencePt": "Em junho, tem morangos.",
+        "note": "O fim sai pelo nariz, como em vin.",
+        "image": "/images/lessons/mes-juin.webp",
+        "x": 37.5,
+        "y": 66.4,
+        "width": 24,
+        "height": 32,
+        "inBackground": true
+      },
+      {
+        "word": "juillet",
+        "pt": "julho",
+        "sentence": "En juillet, j'ai chaud.",
+        "sentencePt": "Em julho, estou com calor.",
+        "note": "Verão na França! O t do fim se cala: “jüiê”.",
+        "image": "/images/lessons/mes-juillet.webp",
+        "x": 62.5,
+        "y": 66.4,
+        "width": 24,
+        "height": 32,
+        "inBackground": true
+      },
+      {
+        "word": "août",
+        "pt": "agosto",
+        "sentence": "En août, Camille est en vacances.",
+        "sentencePt": "Em agosto, a Camille está de férias.",
+        "note": "O a não se ouve: soa “ut”, ou só “u”.",
+        "image": "/images/lessons/mes-aout.webp",
+        "x": 87.5,
+        "y": 66.4,
+        "width": 24,
+        "height": 32,
+        "inBackground": true
+      },
+      {
+        "word": "septembre",
+        "pt": "setembro",
+        "sentence": "En septembre, Jules va à l'école.",
+        "sentencePt": "Em setembro, o Jules vai à escola.",
+        "note": "É o mês da volta às aulas. E o p se ouve!",
+        "image": "/images/lessons/mes-septembre.webp",
+        "x": 12.5,
+        "y": 99.6,
+        "width": 24,
+        "height": 32,
+        "inBackground": true
+      },
+      {
+        "word": "octobre",
+        "pt": "outubro",
+        "sentence": "En octobre, je mets mon manteau.",
+        "sentencePt": "Em outubro, eu ponho o meu casaco.",
+        "note": "Outono chegando! O c se ouve: “oc-tobr”.",
+        "image": "/images/lessons/mes-octobre.webp",
+        "x": 37.5,
+        "y": 99.6,
+        "width": 24,
+        "height": 32,
+        "inBackground": true
+      },
+      {
+        "word": "novembre",
+        "pt": "novembro",
+        "sentence": "En novembre, je bois du thé.",
+        "sentencePt": "Em novembro, eu bebo chá.",
+        "note": "O em sai pelo nariz, como em septembre.",
+        "image": "/images/lessons/mes-novembre.webp",
+        "x": 62.5,
+        "y": 99.6,
+        "width": 24,
+        "height": 32,
+        "inBackground": true
+      },
+      {
+        "word": "décembre",
+        "pt": "dezembro",
+        "sentence": "En décembre, il y a des cadeaux.",
+        "sentencePt": "Em dezembro, tem presentes.",
+        "note": "O é é fechado: “dê”. E o c soa como s.",
+        "image": "/images/lessons/mes-decembre.webp",
+        "x": 87.5,
+        "y": 99.6,
+        "width": 24,
+        "height": 32,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "são doze quadros numerados de 1 a 12, um para cada mês",
+      "as estações são as da França: neve em janeiro, praia em agosto, folhas caindo em outubro"
+    ],
+    "notInScene": [
+      "la clé",
+      "le bus",
+      "le fromage"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "O ano da Camille"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte o mês e a palavra",
+      "words": [
+        "février",
+        "avril",
+        "juin",
+        "juillet",
+        "août",
+        "décembre"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque no mês",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Mon anniversaire ? C'est en août !",
+          "pt": "O meu aniversário? É em agosto!",
+          "question": "Quando é o aniversário da Camille?",
+          "answer": "août"
+        },
+        {
+          "id": "e2",
+          "audio": "En décembre, je vais chez mes parents, à Lyon.",
+          "pt": "Em dezembro, eu vou à casa dos meus pais, em Lyon.",
+          "question": "Em que mês ela visita os pais?",
+          "answer": "décembre"
+        },
+        {
+          "id": "e3",
+          "audio": "En février, on mange beaucoup de crêpes !",
+          "pt": "Em fevereiro, a gente come muitos crepes!",
+          "question": "Qual é o mês dos crepes?",
+          "answer": "février"
+        },
+        {
+          "id": "e4",
+          "audio": "Jules commence l'école en septembre.",
+          "pt": "O Jules começa a escola em setembro.",
+          "question": "Quando começam as aulas do Jules?",
+          "answer": "septembre"
+        },
+        {
+          "id": "e5",
+          "audio": "Paris est très belle en juillet, le soir !",
+          "pt": "Paris é muito bonita em julho, à noite!",
+          "question": "Que mês ela acha tão bonito?",
+          "answer": "juillet"
+        },
+        {
+          "id": "e6",
+          "audio": "J'adore les fraises en juin !",
+          "pt": "Eu adoro os morangos em junho!",
+          "question": "Qual é o mês dos morangos?",
+          "answer": "juin"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Ponha o ano em ordem",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Avril, mai, ___.",
+          "pt": "Abril, maio, junho.",
+          "options": [
+            "juillet",
+            "juin",
+            "janvier"
+          ],
+          "answer": "juin",
+          "hint": "Depois do mês das flores, vem o dos morangos."
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Juillet, ___, septembre.",
+          "pt": "Julho, agosto, setembro.",
+          "options": [
+            "août",
+            "avril",
+            "octobre"
+          ],
+          "answer": "août",
+          "hint": "É o mês da praia, com um acento de chapeuzinho."
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Mon anniversaire",
+            "est",
+            "en",
+            "janvier."
+          ],
+          "pt": "O meu aniversário é em janeiro.",
+          "answer": "Mon anniversaire est en janvier.",
+          "hint": "Quem abre a frase é o aniversário. O mês fica no fim, logo depois de en."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Conte em que mês é o seu aniversário.",
+          "model": [
+            "Mon anniversaire est en mai.",
+            "C'est en mars."
+          ],
+          "mustHave": [
+            "en",
+            "um mês do ano"
+          ],
+          "help": "Mon anniversaire est en…"
+        }
+      ],
+      "done": "Doze meses na ponta da língua! O ano inteiro já fala francês."
+    }
+  ]
+}

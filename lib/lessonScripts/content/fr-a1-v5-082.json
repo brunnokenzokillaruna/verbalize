@@ -1,0 +1,285 @@
+{
+  "lessonId": "fr-a1-v5-082",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Quando? Como? Onde?",
+  "goal": "Montar perguntas com quand, comment e où.",
+  "startLabel": "Fazer a entrevista",
+  "newItems": [
+    {
+      "word": "quand",
+      "pt": "quando",
+      "kind": "word"
+    },
+    {
+      "word": "comment",
+      "pt": "como",
+      "kind": "word"
+    },
+    {
+      "word": "où",
+      "pt": "onde",
+      "kind": "word"
+    },
+    {
+      "word": "quand est-ce que… ?",
+      "pt": "quando…?",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "A Camille entrevista o Lucas",
+      "subtitle": "Hoje ela quer saber de tudo! Toque para ouvir as perguntas.",
+      "sentences": [
+        {
+          "before": "Alors,",
+          "mark": "quand",
+          "after": "est-ce que tu travailles ?",
+          "pt": "E então, quando você trabalha?",
+          "tone": "blue",
+          "base": "um momento"
+        },
+        {
+          "before": "Et",
+          "mark": "comment",
+          "after": "est-ce que tu vas au café ?",
+          "pt": "E como você vai ao café?",
+          "tone": "yellow",
+          "base": "um jeito"
+        },
+        {
+          "before": "Et",
+          "mark": "où",
+          "after": "est-ce que tu habites ?",
+          "pt": "E onde você mora?",
+          "tone": "pink",
+          "base": "um lugar"
+        },
+        {
+          "before": "Et tu arrives",
+          "mark": "quand",
+          "after": "?",
+          "pt": "E você chega quando?",
+          "tone": "blue",
+          "base": "no fim, entre amigos"
+        }
+      ],
+      "clue": "O que entrou na frente de est-ce que? E na última frase, onde foi parar?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "___ est-ce que tu habites ? À Paris.",
+          "pt": "Onde você mora? Em Paris.",
+          "options": [
+            "Quand",
+            "Où",
+            "Comment"
+          ],
+          "answer": "Où",
+          "hint": "Leia a resposta: Paris é um momento, um jeito ou um lugar?",
+          "base": "um lugar",
+          "right": "Boa! Paris é um lugar: où."
+        },
+        {
+          "id": "d2",
+          "sentence": "___ est-ce que tu arrives ? Demain.",
+          "pt": "Quando você chega? Amanhã.",
+          "options": [
+            "Quand",
+            "Où",
+            "Comment"
+          ],
+          "answer": "Quand",
+          "hint": "Demain é de que família: hier, aujourd'hui…",
+          "base": "um momento",
+          "right": "Na mosca! Demain responde a quand."
+        },
+        {
+          "id": "d3",
+          "sentence": "___ est-ce que vous allez au musée ? En bus.",
+          "pt": "Como vocês vão ao museu? De ônibus.",
+          "options": [
+            "Quand",
+            "Où",
+            "Comment"
+          ],
+          "answer": "Comment",
+          "hint": "Cuidado! A resposta não é o lugar, é o transporte.",
+          "base": "um jeito",
+          "right": "Que faro! En bus é o jeito de ir: comment."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "A palavra, est-ce que e a frase",
+      "subtitle": "Três peças, sempre na mesma ordem.",
+      "rows": [
+        {
+          "from": "um momento",
+          "to": "quand",
+          "example": "quand est-ce que tu arrives ?",
+          "pt": "quando você chega?",
+          "tone": "blue"
+        },
+        {
+          "from": "um jeito",
+          "to": "comment",
+          "example": "comment est-ce que tu vas au café ?",
+          "pt": "como você vai ao café?",
+          "tone": "yellow"
+        },
+        {
+          "from": "um lugar",
+          "to": "où",
+          "example": "où est-ce que tu travailles ?",
+          "pt": "onde você trabalha?",
+          "tone": "pink"
+        }
+      ],
+      "note": "Entre amigos, dá para pôr a palavra no fim: tu habites où ?",
+      "tip": "Où com acento é “onde”. Ou sem acento é “ou”: thé ou café ?"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Est-ce que gosta do meio. E ele não aceita troca de ordem!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer perguntar “Quando você trabalha?”.",
+          "options": [
+            "Quand est-ce que tu travailles ?",
+            "Est-ce que quand tu travailles ?"
+          ],
+          "answer": 0,
+          "right": "Escapou! Quand puxa a fila.",
+          "hint": "Quem abriu as três primeiras perguntas da Camille?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer perguntar “Onde você mora?”.",
+          "options": [
+            "Où est-ce que habites-tu ?",
+            "Où est-ce que tu habites ?"
+          ],
+          "answer": 1,
+          "right": "Muito bem! Depois de est-ce que, a ordem é a normal.",
+          "hint": "Est-ce que já faz a pergunta. O resto precisa mudar?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer perguntar “Como ela vai ao café?”.",
+          "options": [
+            "Comment est-ce que elle va au café ?",
+            "Comment est-ce qu'elle va au café ?"
+          ],
+          "answer": 1,
+          "right": "Certinho! Que mais elle: qu'elle.",
+          "hint": "Duas vogais se encontram. Você já viu isso com il pleut!"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Agora o microfone é seu. Entreviste!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Pergunte à Camille onde ela trabalha.",
+          "models": [
+            "Où est-ce que tu travailles ?",
+            "Tu travailles où ?"
+          ],
+          "mustHave": [
+            "où",
+            "tu travailles"
+          ],
+          "help": "Où est-ce…",
+          "words": [
+            {
+              "word": "travailler",
+              "pt": "trabalhar"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Pergunte ao Lucas quando ele chega.",
+          "models": [
+            "Quand est-ce que tu arrives ?",
+            "Tu arrives quand ?"
+          ],
+          "mustHave": [
+            "quand",
+            "tu arrives"
+          ],
+          "help": "Quand est-ce…",
+          "words": [
+            {
+              "word": "arriver",
+              "pt": "chegar"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Pergunte a um senhor como ele vai à estação.",
+          "models": [
+            "Comment est-ce que vous allez à la gare ?",
+            "Vous allez à la gare comment ?"
+          ],
+          "mustHave": [
+            "comment",
+            "vous allez",
+            "à la gare"
+          ],
+          "help": "Comment est-ce…",
+          "words": [
+            {
+              "word": "vous allez",
+              "pt": "o senhor vai"
+            },
+            {
+              "word": "la gare",
+              "pt": "a estação"
+            }
+          ]
+        }
+      ],
+      "done": "Que entrevista! Você já pode apresentar um programa."
+    }
+  ]
+}

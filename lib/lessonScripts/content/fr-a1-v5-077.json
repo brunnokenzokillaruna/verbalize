@@ -1,0 +1,285 @@
+{
+  "lessonId": "fr-a1-v5-077",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "É na segunda ou na terceira rua?",
+  "goal": "Contar as ruas em ordem, da primeira até a última.",
+  "startLabel": "Seguir pela avenida",
+  "newItems": [
+    {
+      "word": "premier, première",
+      "pt": "primeiro, primeira",
+      "kind": "word",
+      "image": "/images/lessons/rua-premiere.webp"
+    },
+    {
+      "word": "deuxième",
+      "pt": "segundo, segunda",
+      "kind": "word",
+      "image": "/images/lessons/rua-deuxieme.webp"
+    },
+    {
+      "word": "troisième",
+      "pt": "terceiro, terceira",
+      "kind": "word",
+      "image": "/images/lessons/rua-troisieme.webp"
+    },
+    {
+      "word": "quatrième",
+      "pt": "quarto, quarta",
+      "kind": "word",
+      "image": "/images/lessons/rua-quatrieme.webp"
+    },
+    {
+      "word": "cinquième",
+      "pt": "quinto, quinta",
+      "kind": "word",
+      "image": "/images/lessons/rua-cinquieme.webp"
+    },
+    {
+      "word": "dernier, dernière",
+      "pt": "último, última",
+      "kind": "word",
+      "image": "/images/lessons/rua-derniere.webp"
+    },
+    {
+      "word": "la rue",
+      "pt": "a rua",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/ruas-mapa.webp",
+    "alt": "Mapa de uma avenida com seis ruas à esquerda. As placas mostram 1re, 2e, 3e, 4e, 5e e uma bandeira na última.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "la première rue",
+        "pt": "a primeira rua",
+        "sentence": "Prenez la première rue à gauche.",
+        "sentencePt": "Pegue a primeira rua à esquerda.",
+        "note": "Le premier, la première. O r do fim só aparece no feminino!",
+        "image": "/images/lessons/rua-premiere.webp",
+        "x": 12.0,
+        "y": 62,
+        "width": 13.5,
+        "height": 60,
+        "inBackground": true
+      },
+      {
+        "word": "la deuxième rue",
+        "pt": "a segunda rua",
+        "sentence": "J'habite dans la deuxième rue.",
+        "sentencePt": "Eu moro na segunda rua.",
+        "note": "É deux com ième. O x vira som de z: “dêziém”.",
+        "image": "/images/lessons/rua-deuxieme.webp",
+        "x": 27.2,
+        "y": 62,
+        "width": 13.5,
+        "height": 60,
+        "inBackground": true
+      },
+      {
+        "word": "la troisième rue",
+        "pt": "a terceira rua",
+        "sentence": "Le cinéma est dans la troisième rue.",
+        "sentencePt": "O cinema fica na terceira rua.",
+        "note": "Trois e ième, e o s também soa z.",
+        "image": "/images/lessons/rua-troisieme.webp",
+        "x": 42.4,
+        "y": 62,
+        "width": 13.5,
+        "height": 60,
+        "inBackground": true
+      },
+      {
+        "word": "la quatrième rue",
+        "pt": "a quarta rua",
+        "sentence": "Tournez dans la quatrième rue.",
+        "sentencePt": "Vire na quarta rua.",
+        "note": "O e de quatre cai fora: quatr… ième.",
+        "image": "/images/lessons/rua-quatrieme.webp",
+        "x": 57.6,
+        "y": 62,
+        "width": 13.5,
+        "height": 60,
+        "inBackground": true
+      },
+      {
+        "word": "la cinquième rue",
+        "pt": "a quinta rua",
+        "sentence": "Il y a un café dans la cinquième rue.",
+        "sentencePt": "Tem um café na quinta rua.",
+        "note": "Cinq ganha um u antes de ième. E o som é de k!",
+        "image": "/images/lessons/rua-cinquieme.webp",
+        "x": 72.8,
+        "y": 62,
+        "width": 13.5,
+        "height": 60,
+        "inBackground": true
+      },
+      {
+        "word": "la dernière rue",
+        "pt": "a última rua",
+        "sentence": "Théo travaille dans la dernière rue.",
+        "sentencePt": "O Théo trabalha na última rua.",
+        "note": "Le dernier, la dernière. Lembra de mon dernier prix?",
+        "image": "/images/lessons/rua-derniere.webp",
+        "x": 88.0,
+        "y": 62,
+        "width": 13.5,
+        "height": 60,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "você está na avenida, à esquerda do mapa, e anda para a direita",
+      "há seis ruas do lado esquerdo de quem anda; a última tem uma bandeira na placa"
+    ],
+    "notInScene": [
+      "la gare",
+      "le bus",
+      "l'hôtel"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Seis ruas à esquerda"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a placa e a rua",
+      "words": [
+        "la première rue",
+        "la deuxième rue",
+        "la troisième rue",
+        "la quatrième rue",
+        "la cinquième rue",
+        "la dernière rue"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque na rua",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Le musée ? C'est la deuxième rue à gauche.",
+          "pt": "O museu? É a segunda rua à esquerda.",
+          "question": "Onde fica o museu?",
+          "answer": "la deuxième rue"
+        },
+        {
+          "id": "e2",
+          "audio": "Continuez ! C'est la cinquième rue.",
+          "pt": "Continue! É a quinta rua.",
+          "question": "Em que rua você deve entrar?",
+          "answer": "la cinquième rue"
+        },
+        {
+          "id": "e3",
+          "audio": "Mon appartement est dans la première rue.",
+          "pt": "O meu apartamento fica na primeira rua.",
+          "question": "Onde a Camille mora?",
+          "answer": "la première rue"
+        },
+        {
+          "id": "e4",
+          "audio": "Allez tout droit, et tournez dans la troisième rue.",
+          "pt": "Siga em frente e vire na terceira rua.",
+          "question": "Onde você deve virar?",
+          "answer": "la troisième rue"
+        },
+        {
+          "id": "e5",
+          "audio": "C'est loin ! Le parc est dans la dernière rue.",
+          "pt": "É longe! O parque fica na última rua.",
+          "question": "Onde fica o parque?",
+          "answer": "la dernière rue"
+        },
+        {
+          "id": "e6",
+          "audio": "Prenez la quatrième rue, à côté de l'école.",
+          "pt": "Pegue a quarta rua, ao lado da escola.",
+          "question": "Que rua ela indica?",
+          "answer": "la quatrième rue"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Mostre o caminho",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "La première, la deuxième, la ___.",
+          "pt": "A primeira, a segunda, a terceira.",
+          "options": [
+            "trois",
+            "troisième",
+            "treizième"
+          ],
+          "answer": "troisième",
+          "hint": "Pegue o número três e ponha a mesma terminação de deuxième."
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "C'est la ___ rue à droite.",
+          "pt": "É a primeira rua à direita.",
+          "options": [
+            "une",
+            "premier",
+            "première"
+          ],
+          "answer": "première",
+          "hint": "Rue é feminina. Qual forma combina com ela?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Prenez",
+            "la deuxième rue",
+            "à gauche."
+          ],
+          "pt": "Pegue a segunda rua à esquerda.",
+          "answer": "Prenez la deuxième rue à gauche.",
+          "hint": "Primeiro a ordem, depois qual rua. O lado fica por último."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Um turista procura o museu. Mande pegar a terceira rua à direita.",
+          "model": [
+            "Prenez la troisième rue à droite."
+          ],
+          "mustHave": [
+            "la troisième rue (la 3e rue também vale)",
+            "à droite"
+          ],
+          "help": "Prenez la…"
+        }
+      ],
+      "done": "Da primeira à última, você não pulou nenhuma rua!"
+    }
+  ]
+}

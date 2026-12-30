@@ -1,0 +1,294 @@
+{
+  "lessonId": "fr-a1-v5-076",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Onde fica? Ao lado, em frente ou longe?",
+  "goal": "Dizer onde fica um lugar usando outro como referência.",
+  "startLabel": "Olhar em volta",
+  "newItems": [
+    {
+      "word": "à côté de",
+      "pt": "ao lado de",
+      "kind": "expression"
+    },
+    {
+      "word": "en face de",
+      "pt": "em frente a, do outro lado",
+      "kind": "expression"
+    },
+    {
+      "word": "près de",
+      "pt": "perto de",
+      "kind": "expression"
+    },
+    {
+      "word": "loin de",
+      "pt": "longe de",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "O bairro da Camille",
+      "subtitle": "Onde fica cada coisa? Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "Le musée est",
+          "mark": "à côté de",
+          "after": "la mairie.",
+          "pt": "O museu fica ao lado da prefeitura.",
+          "tone": "blue",
+          "base": "la mairie"
+        },
+        {
+          "before": "La boulangerie est",
+          "mark": "en face du",
+          "after": "musée.",
+          "pt": "A padaria fica em frente ao museu.",
+          "tone": "yellow",
+          "base": "le musée"
+        },
+        {
+          "before": "Le cinéma est",
+          "mark": "près de l'",
+          "after": "école.",
+          "pt": "O cinema fica perto da escola.",
+          "tone": "pink",
+          "base": "l'école"
+        },
+        {
+          "before": "Le parc est",
+          "mark": "loin des",
+          "after": "hôtels.",
+          "pt": "O parque fica longe dos hotéis.",
+          "tone": "grey",
+          "base": "les hôtels"
+        }
+      ],
+      "clue": "As quatro têm a mesma palavrinha no fim, às vezes disfarçada. Qual é?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "La pharmacie est à côté ___ parc.",
+          "pt": "A farmácia fica ao lado do parque.",
+          "options": [
+            "du",
+            "de le"
+          ],
+          "answer": "du",
+          "hint": "É le parc. O que virou de + le na frase do museu?",
+          "base": "le parc",
+          "right": "Boa! De e le sempre se fundem: du."
+        },
+        {
+          "id": "d2",
+          "sentence": "L'école est en face ___ mairie.",
+          "pt": "A escola fica em frente à prefeitura.",
+          "options": [
+            "à la",
+            "de la"
+          ],
+          "answer": "de la",
+          "hint": "Esqueça o “em frente a”. Que palavrinha todas têm no fim?",
+          "base": "la mairie",
+          "right": "Na mosca! Em francês, é sempre en face de."
+        },
+        {
+          "id": "d3",
+          "sentence": "La gare est loin ___ hôtel.",
+          "pt": "A estação fica longe do hotel.",
+          "options": [
+            "du",
+            "de l'"
+          ],
+          "answer": "de l'",
+          "hint": "Hôtel tem h mudo. Pense na frase da escola!",
+          "base": "l'hôtel",
+          "right": "Que faro! H mudo vale vogal: de l'."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Todas terminam em de",
+      "subtitle": "E esse de se junta com le e les, como você já viu na estação.",
+      "rows": [
+        {
+          "from": "ao lado",
+          "to": "à côté de",
+          "example": "à côté de la mairie",
+          "pt": "ao lado da prefeitura",
+          "tone": "blue"
+        },
+        {
+          "from": "em frente",
+          "to": "en face de",
+          "example": "en face du musée",
+          "pt": "em frente ao museu",
+          "tone": "yellow"
+        },
+        {
+          "from": "perto",
+          "to": "près de",
+          "example": "près de l'école",
+          "pt": "perto da escola",
+          "tone": "pink"
+        },
+        {
+          "from": "longe",
+          "to": "loin de",
+          "example": "loin de la gare",
+          "pt": "longe da estação",
+          "tone": "grey"
+        }
+      ],
+      "note": "De + le vira du, de + les vira des. De la e de l' não mudam.",
+      "tip": "En face é do outro lado da rua, cara a cara. Devant é logo na frente!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O português troca de palavrinha. O francês fica sempre com de!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “em frente ao café”.",
+          "options": [
+            "en face au café",
+            "en face du café"
+          ],
+          "answer": 1,
+          "right": "Escapou! En face de + le café: du café.",
+          "hint": "Esqueça o “ao”. Que palavrinha todas elas pedem?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “perto do parque”.",
+          "options": [
+            "près du parc",
+            "près de le parc"
+          ],
+          "answer": 0,
+          "right": "Muito bem! De e le nunca ficam separados.",
+          "hint": "Duas palavrinhas se encontram e viram uma só. Qual?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “ao lado da igreja”.",
+          "options": [
+            "à côté de la église",
+            "à côté de l'église"
+          ],
+          "answer": 1,
+          "right": "Certinho! Église começa com vogal: de l'.",
+          "hint": "Com que letra começa église?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Explique onde ficam as coisas. Capriche no de!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que o hotel fica ao lado da estação.",
+          "models": [
+            "L'hôtel est à côté de la gare."
+          ],
+          "mustHave": [
+            "l'hôtel est",
+            "à côté de la gare"
+          ],
+          "help": "L'hôtel est…",
+          "words": [
+            {
+              "word": "l'hôtel",
+              "pt": "o hotel"
+            },
+            {
+              "word": "la gare",
+              "pt": "a estação"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga que a farmácia fica em frente ao cinema.",
+          "models": [
+            "La pharmacie est en face du cinéma."
+          ],
+          "mustHave": [
+            "la pharmacie est",
+            "en face du cinéma"
+          ],
+          "help": "La pharmacie est…",
+          "words": [
+            {
+              "word": "la pharmacie",
+              "pt": "a farmácia"
+            },
+            {
+              "word": "le cinéma",
+              "pt": "o cinema"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "E você? Conte se mora perto ou longe do centro.",
+          "models": [
+            "J'habite près du centre.",
+            "J'habite loin du centre."
+          ],
+          "mustHave": [
+            "j'habite",
+            "près du centre ou loin du centre"
+          ],
+          "help": "J'habite…",
+          "words": [
+            {
+              "word": "j'habite",
+              "pt": "eu moro"
+            },
+            {
+              "word": "le centre",
+              "pt": "o centro"
+            }
+          ]
+        }
+      ],
+      "done": "Você já descreve o bairro melhor do que o meu mapa!"
+    }
+  ]
+}

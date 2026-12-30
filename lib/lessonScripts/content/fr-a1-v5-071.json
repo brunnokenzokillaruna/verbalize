@@ -1,0 +1,241 @@
+{
+  "lessonId": "fr-a1-v5-071",
+  "language": "fr",
+  "tag": "PRON",
+  "question": "De onde vem o R francês?",
+  "goal": "Fazer o R no fundo da garganta e saber quando ele se cala.",
+  "startLabel": "Aquecer a garganta",
+  "newItems": [
+    {
+      "word": "le riz",
+      "pt": "o arroz",
+      "kind": "word"
+    },
+    {
+      "word": "le bras",
+      "pt": "o braço",
+      "kind": "word"
+    },
+    {
+      "word": "gris, grise",
+      "pt": "cinza",
+      "kind": "word"
+    },
+    {
+      "word": "gros, grosse",
+      "pt": "gordo, gorda",
+      "kind": "word"
+    },
+    {
+      "word": "le rat",
+      "pt": "o rato",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "contrast",
+      "label": "Diferença",
+      "cta": "Ver a boca",
+      "title": "Qual das duas você ouviu?",
+      "subtitle": "Tem R ou não tem? Às vezes ele se esconde no meio! Ouça quantas vezes quiser.",
+      "items": [
+        {
+          "id": "o1",
+          "options": [
+            {
+              "word": "riz",
+              "pt": "arroz"
+            },
+            {
+              "word": "lit",
+              "pt": "cama"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o2",
+          "options": [
+            {
+              "word": "toi",
+              "pt": "você"
+            },
+            {
+              "word": "trois",
+              "pt": "três"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o3",
+          "options": [
+            {
+              "word": "bras",
+              "pt": "braço"
+            },
+            {
+              "word": "bas",
+              "pt": "baixo"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o4",
+          "options": [
+            {
+              "word": "lire",
+              "pt": "ler"
+            },
+            {
+              "word": "rire",
+              "pt": "rir"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "o5",
+          "options": [
+            {
+              "word": "bras",
+              "pt": "braço"
+            },
+            {
+              "word": "bas",
+              "pt": "baixo"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "o6",
+          "options": [
+            {
+              "word": "toi",
+              "pt": "você"
+            },
+            {
+              "word": "trois",
+              "pt": "três"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "hint": "O R raspa no fundo da garganta. Depois de t ou b, ele é rapidinho: procure esse arranhão!"
+    },
+    {
+      "type": "mouth",
+      "label": "Boca",
+      "cta": "Gravar a minha voz",
+      "title": "O segredo está no fundo",
+      "subtitle": "A ponta da língua descansa. Quem trabalha é lá atrás!",
+      "sounds": [
+        {
+          "word": "rue",
+          "pt": "rua",
+          "tongue": "back",
+          "caption": "R: raspa lá atrás"
+        },
+        {
+          "word": "lune",
+          "pt": "lua",
+          "tongue": "front",
+          "caption": "L: ponta da língua"
+        }
+      ],
+      "trickTitle": "Truque para achar o R",
+      "trick": [
+        "Encoste a ponta da língua nos dentes de baixo",
+        "Imite um gargarejo, sem água",
+        "Agora solte a voz: “rrr”, rue"
+      ],
+      "spellingsTitle": "Onde ele aparece?",
+      "spellingsSub": "Nada de vibrar a ponta da língua! E às vezes ele se cala.",
+      "spellings": [
+        {
+          "letters": "r-",
+          "sound": "no começo, raspa",
+          "words": [
+            "rouge",
+            "rue"
+          ]
+        },
+        {
+          "letters": "tr, fr",
+          "sound": "raspa logo depois",
+          "words": [
+            "train",
+            "froid"
+          ]
+        },
+        {
+          "letters": "-r",
+          "sound": "no fim, é um sopro",
+          "words": [
+            "bonjour",
+            "hiver"
+          ]
+        },
+        {
+          "letters": "-er",
+          "sound": "nos verbos, é mudo",
+          "words": [
+            "parler",
+            "manger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "label": "Gravar",
+      "cta": "Ir para o trava-língua",
+      "title": "Grave e compare",
+      "subtitle": "Ouça a voz nativa, grave a sua e escute as duas.",
+      "items": [
+        {
+          "id": "g1",
+          "text": "Bonjou{r}, Pa{r}is !",
+          "pt": "Bom dia, Paris!",
+          "tip": "Em Paris, nada de “caro”: raspe o R lá no fundo."
+        },
+        {
+          "id": "g2",
+          "text": "Il p{r}end le t{r}ain à t{r}ois heu{r}es.",
+          "pt": "Ele pega o trem às três horas.",
+          "tip": "Diga o p e o t, e já raspe. Sem vogal no meio!"
+        },
+        {
+          "id": "g3",
+          "text": "En hive{r}, il fait t{r}ès f{r}oid.",
+          "pt": "No inverno, faz muito frio.",
+          "tip": "Em hiver, o R é um sopro. Em très e froid, ele arranha."
+        }
+      ]
+    },
+    {
+      "type": "twister",
+      "label": "Trava-língua",
+      "cta": "Concluir a lição",
+      "title": "Os três ratos cinzas",
+      "subtitle": "Tem R para todo lado! Comece devagar.",
+      "id": "tl",
+      "text": "T{r}ois g{r}os {r}ats g{r}is dans un t{r}ou {r}ond !",
+      "pt": "Três ratos gordos e cinzas num buraco redondo!",
+      "tip": "São seis R. Raspe todos!"
+    }
+  ]
+}

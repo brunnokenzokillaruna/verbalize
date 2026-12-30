@@ -1,0 +1,272 @@
+{
+  "lessonId": "fr-a1-v5-081",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Quem? O quê? Como perguntar?",
+  "goal": "Perguntar por uma pessoa ou por uma coisa.",
+  "startLabel": "Matar a curiosidade",
+  "newItems": [
+    {
+      "word": "qui",
+      "pt": "quem",
+      "kind": "word"
+    },
+    {
+      "word": "qu'est-ce que… ?",
+      "pt": "o que…?",
+      "kind": "expression"
+    },
+    {
+      "word": "quoi",
+      "pt": "o quê",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Uma pessoa ou uma coisa?",
+      "subtitle": "A Camille quer saber tudo sobre o vizinho novo. Toque para ouvir.",
+      "sentences": [
+        {
+          "before": "Alors,",
+          "mark": "qui",
+          "after": "habite ici ?",
+          "pt": "E então, quem mora aqui?",
+          "tone": "pink",
+          "base": "uma pessoa"
+        },
+        {
+          "before": "Théo,",
+          "mark": "qu'est-ce que",
+          "after": "tu fais ?",
+          "pt": "Théo, o que você faz?",
+          "tone": "blue",
+          "base": "uma coisa, no começo"
+        },
+        {
+          "before": "Tu fais",
+          "mark": "quoi",
+          "after": "?",
+          "pt": "Você faz o quê?",
+          "tone": "yellow",
+          "base": "uma coisa, no fim"
+        },
+        {
+          "before": "Et là, c'est",
+          "mark": "qui",
+          "after": "?",
+          "pt": "E aí, quem é?",
+          "tone": "pink",
+          "base": "uma pessoa"
+        }
+      ],
+      "clue": "Uma palavra pergunta por gente. As outras duas, por coisas. Onde cada uma aparece na frase?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "___ travaille au café ?",
+          "pt": "Quem trabalha no café?",
+          "options": [
+            "Qui",
+            "Qu'est-ce que"
+          ],
+          "answer": "Qui",
+          "hint": "A resposta é uma pessoa ou uma coisa?",
+          "base": "uma pessoa",
+          "right": "Boa! A resposta é gente: qui."
+        },
+        {
+          "id": "d2",
+          "sentence": "___ tu cherches ?",
+          "pt": "O que você está procurando?",
+          "options": [
+            "Quoi",
+            "Qu'est-ce que"
+          ],
+          "answer": "Qu'est-ce que",
+          "hint": "Quoi gosta mais de ficar em qual ponta da frase?",
+          "base": "uma coisa",
+          "right": "Na mosca! No começo, qu'est-ce que."
+        },
+        {
+          "id": "d3",
+          "sentence": "Tu manges ___ ?",
+          "pt": "Você está comendo o quê?",
+          "options": [
+            "quoi",
+            "qu'est-ce que"
+          ],
+          "answer": "quoi",
+          "hint": "Lembra de on mange quoi ce soir ? É a mesma ideia.",
+          "base": "uma coisa",
+          "right": "Que faro! No fim da frase, quoi."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Gente é qui, coisa é que… ou quoi",
+      "subtitle": "Para coisas, tudo depende do lugar na frase.",
+      "rows": [
+        {
+          "from": "uma pessoa",
+          "to": "qui",
+          "example": "qui parle français ?",
+          "pt": "quem fala francês?",
+          "tone": "pink"
+        },
+        {
+          "from": "uma coisa, no começo",
+          "to": "qu'est-ce que",
+          "example": "qu'est-ce que tu fais ?",
+          "pt": "o que você faz?",
+          "tone": "blue"
+        },
+        {
+          "from": "uma coisa, no fim",
+          "to": "quoi",
+          "example": "tu fais quoi ?",
+          "pt": "você faz o quê?",
+          "tone": "yellow"
+        }
+      ],
+      "note": "Antes de vogal, que encolhe: qu'est-ce qu'il fait ?",
+      "tip": "Tu fais quoi ? é de conversa entre amigos. Qu'est-ce que serve para todos."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "“Que” e “quoi” não ficam em qualquer lugar. Olho vivo!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer perguntar “O que você prefere?”.",
+          "options": [
+            "Que tu préfères ?",
+            "Qu'est-ce que tu préfères ?"
+          ],
+          "answer": 1,
+          "right": "Escapou! Que sozinho não basta: qu'est-ce que.",
+          "hint": "Falta alguma coisa entre que e tu?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer perguntar “Quem fala inglês?”.",
+          "options": [
+            "Qui parle anglais ?",
+            "Qu'est-ce que parle anglais ?"
+          ],
+          "answer": 0,
+          "right": "Muito bem! Quem fala é gente: qui.",
+          "hint": "Quem fala: uma pessoa ou uma coisa?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer perguntar “Você bebe o quê?”.",
+          "options": [
+            "Tu bois que ?",
+            "Tu bois quoi ?"
+          ],
+          "answer": 1,
+          "right": "Certinho! No fim, que vira quoi.",
+          "hint": "A palavra está no fim da frase. Quem mora lá?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Agora a curiosidade é sua. Pergunte!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Toca a campainha! Pergunte: “Quem é?”",
+          "models": [
+            "C'est qui ?",
+            "Qui est-ce ?",
+            "Qui est là ?"
+          ],
+          "mustHave": [
+            "qui"
+          ],
+          "help": "C'est…",
+          "words": [
+            {
+              "word": "c'est",
+              "pt": "é"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Pergunte ao Lucas o que ele está procurando. Comece por qu'est-ce que.",
+          "models": [
+            "Qu'est-ce que tu cherches ?",
+            "Qu'est-ce que tu cherches, Lucas ?"
+          ],
+          "mustHave": [
+            "qu'est-ce que",
+            "tu cherches"
+          ],
+          "help": "Qu'est-ce que…",
+          "words": [
+            {
+              "word": "chercher",
+              "pt": "procurar"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Pergunte à Camille o que ela está comendo. Agora, termine com quoi.",
+          "models": [
+            "Tu manges quoi ?",
+            "Tu manges quoi, Camille ?"
+          ],
+          "mustHave": [
+            "tu manges",
+            "quoi"
+          ],
+          "help": "Tu manges…",
+          "words": [
+            {
+              "word": "manger",
+              "pt": "comer"
+            }
+          ]
+        }
+      ],
+      "done": "Três perguntas e nenhum segredo escapa de você!"
+    }
+  ]
+}
