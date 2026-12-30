@@ -1,0 +1,355 @@
+{
+  "lessonId": "fr-a1-v5-074",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "O que tem no bairro da Camille?",
+  "goal": "Dizer o nome de oito lugares da cidade.",
+  "startLabel": "Passear pelo bairro",
+  "newItems": [
+    {
+      "word": "la boulangerie",
+      "pt": "a padaria",
+      "kind": "word",
+      "image": "/images/lessons/cidade-boulangerie.webp"
+    },
+    {
+      "word": "la pharmacie",
+      "pt": "a farmácia",
+      "kind": "word",
+      "image": "/images/lessons/cidade-pharmacie.webp"
+    },
+    {
+      "word": "la mairie",
+      "pt": "a prefeitura",
+      "kind": "word",
+      "image": "/images/lessons/cidade-mairie.webp"
+    },
+    {
+      "word": "le musée",
+      "pt": "o museu",
+      "kind": "word",
+      "image": "/images/lessons/cidade-musee.webp"
+    },
+    {
+      "word": "l'école",
+      "pt": "a escola",
+      "kind": "word",
+      "image": "/images/lessons/cidade-ecole.webp"
+    },
+    {
+      "word": "le parc",
+      "pt": "o parque",
+      "kind": "word",
+      "image": "/images/lessons/cidade-parc.webp"
+    },
+    {
+      "word": "l'église",
+      "pt": "a igreja",
+      "kind": "word",
+      "image": "/images/lessons/cidade-eglise.webp"
+    },
+    {
+      "word": "le cinéma",
+      "pt": "o cinema",
+      "kind": "word",
+      "image": "/images/lessons/cidade-cinema.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/cidade-praca.webp",
+    "alt": "Bairro visto do alto: museu, prefeitura, igreja e cinema; do outro lado da rua, padaria, farmácia, parque e escola.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "la boulangerie",
+        "pt": "a padaria",
+        "sentence": "J'achète le pain à la boulangerie.",
+        "sentencePt": "Eu compro o pão na padaria.",
+        "note": "Procure a baguete gigante! O r raspa lá no fundo.",
+        "image": "/images/lessons/cidade-boulangerie.webp",
+        "x": 14.6,
+        "y": 91.5,
+        "width": 20,
+        "height": 41,
+        "inBackground": true
+      },
+      {
+        "word": "la pharmacie",
+        "pt": "a farmácia",
+        "sentence": "La pharmacie est à côté de la boulangerie.",
+        "sentencePt": "A farmácia fica ao lado da padaria.",
+        "note": "Na França, a cruz verde na fachada é a dica.",
+        "image": "/images/lessons/cidade-pharmacie.webp",
+        "x": 35,
+        "y": 91.5,
+        "width": 18.3,
+        "height": 38.5,
+        "inBackground": true
+      },
+      {
+        "word": "la mairie",
+        "pt": "a prefeitura",
+        "sentence": "La mairie est grande et très belle.",
+        "sentencePt": "A prefeitura é grande e muito bonita.",
+        "note": "É onde trabalha le maire, o prefeito. Repare na bandeira!",
+        "image": "/images/lessons/cidade-mairie.webp",
+        "x": 46.3,
+        "y": 43.5,
+        "width": 26.6,
+        "height": 41,
+        "inBackground": true
+      },
+      {
+        "word": "le musée",
+        "pt": "o museu",
+        "sentence": "Il y a beaucoup de tableaux au musée.",
+        "sentencePt": "Tem muitos quadros no museu.",
+        "note": "Termina em ée, mas é masculino: le musée!",
+        "image": "/images/lessons/cidade-musee.webp",
+        "x": 16.9,
+        "y": 43,
+        "width": 26,
+        "height": 43,
+        "inBackground": true
+      },
+      {
+        "word": "l'école",
+        "pt": "a escola",
+        "sentence": "Jules va à l'école le matin.",
+        "sentencePt": "O Jules vai à escola de manhã.",
+        "note": "É feminina: une école. O artigo perde o a.",
+        "image": "/images/lessons/cidade-ecole.webp",
+        "x": 81.3,
+        "y": 97,
+        "width": 25,
+        "height": 35,
+        "inBackground": true
+      },
+      {
+        "word": "le parc",
+        "pt": "o parque",
+        "sentence": "Il fait beau, on mange au parc !",
+        "sentencePt": "O tempo está bom, a gente come no parque!",
+        "note": "O c do fim se ouve: “park”.",
+        "image": "/images/lessons/cidade-parc.webp",
+        "x": 56,
+        "y": 91.5,
+        "width": 22.9,
+        "height": 37.9,
+        "inBackground": true
+      },
+      {
+        "word": "l'église",
+        "pt": "a igreja",
+        "sentence": "L'église est très vieille.",
+        "sentencePt": "A igreja é muito velha.",
+        "note": "Também é feminina: une église.",
+        "image": "/images/lessons/cidade-eglise.webp",
+        "x": 74.3,
+        "y": 44.6,
+        "width": 17,
+        "height": 43.5,
+        "inBackground": true
+      },
+      {
+        "word": "le cinéma",
+        "pt": "o cinema",
+        "sentence": "Ce soir, on va au cinéma !",
+        "sentencePt": "Hoje à noite, a gente vai ao cinema!",
+        "note": "Quase igual ao nosso, com força no fim: “cinemá”.",
+        "image": "/images/lessons/cidade-cinema.webp",
+        "x": 90.6,
+        "y": 60.3,
+        "width": 18,
+        "height": 31,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "em cima, da esquerda para a direita: museu, prefeitura, igreja; o cinema fica à direita, perto da igreja e da escola",
+      "embaixo, do outro lado da rua: padaria, farmácia, parque, escola"
+    ],
+    "notInScene": [
+      "l'hôtel",
+      "la gare",
+      "l'aéroport"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "O bairro da Camille"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte o lugar e a palavra",
+      "words": [
+        "la pharmacie",
+        "la mairie",
+        "le musée",
+        "l'école",
+        "l'église",
+        "le cinéma"
+      ],
+      "articles": {
+        "title": "Agora sem a imagem: le, la ou l'?",
+        "options": [
+          "le",
+          "la",
+          "l'"
+        ],
+        "items": [
+          {
+            "id": "a1",
+            "noun": "boulangerie",
+            "answer": "la"
+          },
+          {
+            "id": "a2",
+            "noun": "musée",
+            "answer": "le"
+          },
+          {
+            "id": "a3",
+            "noun": "école",
+            "answer": "l'"
+          },
+          {
+            "id": "a4",
+            "noun": "parc",
+            "answer": "le"
+          },
+          {
+            "id": "a5",
+            "noun": "mairie",
+            "answer": "la"
+          }
+        ]
+      }
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque no lugar",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Deux baguettes, s'il vous plaît !",
+          "pt": "Duas baguetes, por favor!",
+          "question": "Onde a Camille está?",
+          "answer": "la boulangerie"
+        },
+        {
+          "id": "e2",
+          "audio": "J'adore ces vieux tableaux !",
+          "pt": "Eu adoro estes quadros antigos!",
+          "question": "Que lugar ela está visitando?",
+          "answer": "le musée"
+        },
+        {
+          "id": "e3",
+          "audio": "Jules travaille bien avec son professeur.",
+          "pt": "O Jules trabalha bem com o professor dele.",
+          "question": "Onde o Jules está?",
+          "answer": "l'école"
+        },
+        {
+          "id": "e4",
+          "audio": "Le film commence à huit heures !",
+          "pt": "O filme começa às oito!",
+          "question": "Aonde ela vai hoje?",
+          "answer": "le cinéma"
+        },
+        {
+          "id": "e5",
+          "audio": "Oh, un chat sous les fleurs !",
+          "pt": "Ah, um gato embaixo das flores!",
+          "question": "Onde o Croissant está passeando?",
+          "answer": "le parc"
+        },
+        {
+          "id": "e6",
+          "audio": "Où est la pharmacie ? Lucas a très froid.",
+          "pt": "Onde fica a farmácia? O Lucas está com muito frio.",
+          "question": "Que lugar ela procura?",
+          "answer": "la pharmacie"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Conte o seu passeio",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "J'achète des croissants à la ___.",
+          "pt": "Eu compro croissants na padaria.",
+          "options": [
+            "mairie",
+            "boulangerie",
+            "pharmacie"
+          ],
+          "answer": "boulangerie",
+          "hint": "Siga o cheiro de pão quentinho!"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "Ce soir, on va ___ cinéma.",
+          "pt": "Hoje à noite, a gente vai ao cinema.",
+          "options": [
+            "à la",
+            "au",
+            "aux"
+          ],
+          "answer": "au",
+          "hint": "É le cinéma. Lembra o que à e le viram juntos?"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Ce week-end,",
+            "on va",
+            "au",
+            "musée."
+          ],
+          "pt": "Neste fim de semana, a gente vai ao museu.",
+          "answer": "Ce week-end, on va au musée.",
+          "hint": "Comece por quando, e termine pelo lugar."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Escolha um lugar do bairro e diga que você vai lá.",
+          "model": [
+            "Je vais au parc.",
+            "Je vais à la boulangerie."
+          ],
+          "mustHave": [
+            "je vais",
+            "um lugar com au, à la ou à l'"
+          ],
+          "help": "Je vais…"
+        }
+      ],
+      "done": "Oito lugares no bolso! Agora o bairro também é seu."
+    }
+  ]
+}

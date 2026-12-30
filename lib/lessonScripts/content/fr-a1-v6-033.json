@@ -1,0 +1,284 @@
+{
+  "lessonId": "fr-a1-v6-033",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Quantas luminárias são luminárias demais?",
+  "goal": "Dizer um pouco de, o bastante de, muito e demais.",
+  "startLabel": "Contar as compras",
+  "newItems": [
+    {
+      "word": "un peu de",
+      "pt": "um pouco de",
+      "kind": "expression"
+    },
+    {
+      "word": "assez de",
+      "pt": "o bastante de",
+      "kind": "expression"
+    },
+    {
+      "word": "beaucoup de",
+      "pt": "muito, muita, muitos, muitas",
+      "kind": "expression"
+    },
+    {
+      "word": "trop de",
+      "pt": "demais (quantidade)",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Do pouquinho ao exagero",
+      "subtitle": "O Lucas voltou do mercado carregado. Toque para ouvir a Camille contar tudo.",
+      "sentences": [
+        {
+          "before": "Il y a",
+          "mark": "un peu de",
+          "after": "café.",
+          "pt": "Tem um pouco de café.",
+          "tone": "grey",
+          "base": "café"
+        },
+        {
+          "before": "J'ai",
+          "mark": "assez de",
+          "after": "chaises.",
+          "pt": "Eu tenho cadeiras o bastante.",
+          "tone": "blue",
+          "base": "chaises"
+        },
+        {
+          "before": "Il y a",
+          "mark": "beaucoup de",
+          "after": "chapeaux.",
+          "pt": "Tem muitos chapéus.",
+          "tone": "yellow",
+          "base": "chapeaux"
+        },
+        {
+          "before": "Lucas a",
+          "mark": "trop de",
+          "after": "lampes !",
+          "pt": "O Lucas tem luminárias demais!",
+          "tone": "pink",
+          "base": "lampes"
+        }
+      ],
+      "clue": "Olhe o fim de cada parte marcada. Ele muda quando vem um plural?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Il y a beaucoup ___ photos.",
+          "pt": "Tem muitas fotos.",
+          "options": [
+            "des",
+            "de"
+          ],
+          "answer": "de",
+          "hint": "Volte a beaucoup de chapeaux: também eram vários.",
+          "base": "photos",
+          "right": "Boa! De fica igualzinho, mesmo com muitas fotos."
+        },
+        {
+          "id": "d2",
+          "sentence": "J'ai trop ___ sacs !",
+          "pt": "Eu tenho bolsas demais!",
+          "options": [
+            "de",
+            "des"
+          ],
+          "answer": "de",
+          "hint": "O que veio antes de lampes, na última frase?",
+          "base": "sacs",
+          "right": "Isso! Trop de, sem s nenhum."
+        },
+        {
+          "id": "d3",
+          "sentence": "Je voudrais un peu ___ eau.",
+          "pt": "Eu gostaria de um pouco de água.",
+          "options": [
+            "de l'",
+            "d'"
+          ],
+          "answer": "d'",
+          "hint": "É como pas d'eau: antes de vogal, o que acontece com de?",
+          "base": "eau",
+          "right": "Que faro! De perde o e e vira d'."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Depois da quantidade, só de",
+      "subtitle": "Un peu, assez, beaucoup e trop: todos pedem de.",
+      "rows": [
+        {
+          "from": "um pouco",
+          "to": "un peu de",
+          "example": "un peu de lait",
+          "pt": "um pouco de leite",
+          "tone": "grey"
+        },
+        {
+          "from": "o bastante",
+          "to": "assez de",
+          "example": "assez de pain",
+          "pt": "pão o bastante",
+          "tone": "blue"
+        },
+        {
+          "from": "muito",
+          "to": "beaucoup de",
+          "example": "beaucoup de fleurs",
+          "pt": "muitas flores",
+          "tone": "yellow"
+        },
+        {
+          "from": "demais",
+          "to": "trop de",
+          "example": "trop de sacs",
+          "pt": "bolsas demais",
+          "tone": "pink"
+        }
+      ],
+      "note": "Antes de vogal ou h mudo, de vira d', como em beaucoup d'amis.",
+      "tip": "Você já fazia isso na feira: un kilo de pommes. É a mesma ideia!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Aqui, du, de la e des ficam em casa. Só de sai para passear!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “muitas flores”.",
+          "options": [
+            "beaucoup des fleurs",
+            "beaucoup de fleurs"
+          ],
+          "answer": 1,
+          "right": "Escapou! Várias flores, mas um de só.",
+          "hint": "A quantidade já está em beaucoup. O que sobra para depois?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “leite demais”.",
+          "options": [
+            "trop de lait",
+            "trop du lait"
+          ],
+          "answer": 0,
+          "right": "Muito bem! Trop de, e du ficou em casa.",
+          "hint": "Du lait é “leite”. Mas aqui tem trop na frente!"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “muitos amigos”.",
+          "options": [
+            "beaucoup des amis",
+            "beaucoup d'amis"
+          ],
+          "answer": 1,
+          "right": "Certinho! Vogal na frente, então d'.",
+          "hint": "Amis começa com vogal. Quem encolhe?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Conte quanto você tem de cada coisa. Sem exagerar, hein!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "No café, peça um pouco de leite, com educação.",
+          "models": [
+            "Je voudrais un peu de lait, s'il vous plaît.",
+            "Un peu de lait, s'il vous plaît."
+          ],
+          "mustHave": [
+            "un peu de lait",
+            "je voudrais ou s'il vous plaît"
+          ],
+          "help": "Je voudrais…",
+          "words": [
+            {
+              "word": "le lait",
+              "pt": "o leite"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Conte que você tem muitas fotos.",
+          "models": [
+            "J'ai beaucoup de photos.",
+            "J'ai beaucoup de photos !"
+          ],
+          "mustHave": [
+            "j'ai",
+            "beaucoup de photos"
+          ],
+          "help": "J'ai…",
+          "words": [
+            {
+              "word": "la photo",
+              "pt": "a foto"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Na sala do Lucas: “Tem luminárias demais!”",
+          "models": [
+            "Il y a trop de lampes !",
+            "Il y a trop de lampes ici !"
+          ],
+          "mustHave": [
+            "il y a (tu as também vale)",
+            "trop de lampes"
+          ],
+          "help": "Il y a…",
+          "words": [
+            {
+              "word": "la lampe",
+              "pt": "a luminária"
+            }
+          ]
+        }
+      ],
+      "done": "Você mede tudo em francês, e com um pouco de charme!"
+    }
+  ]
+}

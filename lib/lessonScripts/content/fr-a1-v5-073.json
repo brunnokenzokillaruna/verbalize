@@ -1,0 +1,346 @@
+{
+  "lessonId": "fr-a1-v5-073",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como pedir uma informação na rua?",
+  "goal": "Perguntar o caminho e entender as direções.",
+  "startLabel": "Desdobrar o mapa",
+  "newItems": [
+    {
+      "word": "Excusez-moi",
+      "pt": "com licença, desculpe",
+      "kind": "expression"
+    },
+    {
+      "word": "le musée",
+      "pt": "o museu",
+      "kind": "word"
+    },
+    {
+      "word": "la mairie",
+      "pt": "a prefeitura",
+      "kind": "word"
+    },
+    {
+      "word": "à côté de",
+      "pt": "ao lado de",
+      "kind": "chunk"
+    },
+    {
+      "word": "loin",
+      "pt": "longe",
+      "kind": "word"
+    },
+    {
+      "word": "à pied",
+      "pt": "a pé",
+      "kind": "expression"
+    },
+    {
+      "word": "Bonne journée !",
+      "pt": "Tenha um bom dia!",
+      "kind": "expression"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "tourner",
+      "pt": "virar"
+    }
+  ],
+  "cast": [
+    {
+      "id": "agente",
+      "name": "Agente",
+      "image": "/images/lessons/rosto-agente.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "lucas",
+      "text": "Excusez-moi, madame ! Je cherche le musée.",
+      "pt": "Com licença, senhora! Estou procurando o museu."
+    },
+    {
+      "id": "l2",
+      "who": "agente",
+      "text": "Le musée ? C'est facile ! Allez tout droit.",
+      "pt": "O museu? É fácil! Siga em frente."
+    },
+    {
+      "id": "l3",
+      "who": "lucas",
+      "text": "Tout droit, d'accord. Et après ?",
+      "pt": "Em frente, certo. E depois?"
+    },
+    {
+      "id": "l4",
+      "who": "agente",
+      "text": "Après, tournez à gauche. Le musée est à côté de la mairie.",
+      "pt": "Depois, vire à esquerda. O museu fica ao lado da prefeitura."
+    },
+    {
+      "id": "l5",
+      "who": "lucas",
+      "text": "C'est loin ?",
+      "pt": "É longe?"
+    },
+    {
+      "id": "l6",
+      "who": "agente",
+      "text": "Non, cinq minutes à pied !",
+      "pt": "Não, cinco minutos a pé!"
+    },
+    {
+      "id": "l7",
+      "who": "lucas",
+      "text": "Merci beaucoup, madame !",
+      "pt": "Muito obrigado, senhora!"
+    },
+    {
+      "id": "l8",
+      "who": "camille",
+      "text": "Allô, Lucas ? Je suis devant le musée. Tu es où ?",
+      "pt": "Alô, Lucas? Estou na frente do museu. Onde você está?",
+      "sceneBreak": "Vinte minutos depois"
+    },
+    {
+      "id": "l9",
+      "who": "lucas",
+      "text": "Moi, je suis… devant la boulangerie !",
+      "pt": "Eu estou… na frente da padaria!"
+    },
+    {
+      "id": "l10",
+      "who": "camille",
+      "text": "La boulangerie ? Lucas !",
+      "pt": "A padaria? Lucas!"
+    },
+    {
+      "id": "l11",
+      "who": "lucas",
+      "text": "Les croissants sont très bons ! Tu as faim ?",
+      "pt": "Os croissants são muito bons! Está com fome?"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "O Lucas marcou com a Camille e se perdeu no caminho. Uma senhora vai ajudar! Só escute.",
+      "image": "/images/lessons/rua-direcao.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "musée",
+        "gauche",
+        "avion",
+        "mairie",
+        "minutes",
+        "métro"
+      ],
+      "answers": [
+        "musée",
+        "gauche",
+        "mairie",
+        "minutes"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/rua-direcao.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Que lugar o Lucas procura?",
+          "options": [
+            "O museu",
+            "A estação",
+            "A farmácia"
+          ],
+          "answer": 0,
+          "right": "Que ouvido! Je cherche le musée.",
+          "hint": "Ouça a primeira frase dele. A palavra parece muito com a nossa!"
+        },
+        {
+          "id": "q2",
+          "question": "Quanto tempo leva até lá?",
+          "options": [
+            "2 minutos de ônibus",
+            "5 minutos a pé",
+            "15 minutos de metrô"
+          ],
+          "answer": 1,
+          "right": "Na mosca! Cinq minutes à pied.",
+          "hint": "Ouça o número e o jeito de ir. Tem roda ou tem sapato?"
+        },
+        {
+          "id": "q3",
+          "question": "Onde o Lucas está no final?",
+          "options": [
+            "Dentro do museu",
+            "Na prefeitura",
+            "Na frente da padaria"
+          ],
+          "answer": 2,
+          "right": "Pois é! Ele se perdeu… pelo cheiro dos croissants.",
+          "hint": "O que o Lucas elogia no finzinho da conversa?"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "Excusez-moi",
+          "pt": "“Com licença”. Para chamar alguém com educação."
+        },
+        {
+          "line": "l1",
+          "phrase": "Je cherche le musée",
+          "pt": "“Estou procurando o museu”. Serve para qualquer lugar!"
+        },
+        {
+          "line": "l2",
+          "phrase": "Allez tout droit",
+          "pt": "“Siga em frente”. Aqui, droit não é direita, é reto!"
+        },
+        {
+          "line": "l4",
+          "phrase": "tournez à gauche",
+          "pt": "“Vire à esquerda”. Gauche é o lado do coração."
+        },
+        {
+          "line": "l4",
+          "phrase": "à côté de la mairie",
+          "pt": "“Ao lado da prefeitura”."
+        },
+        {
+          "line": "l5",
+          "phrase": "C'est loin",
+          "pt": "“É longe?” O oin sai pelo nariz."
+        },
+        {
+          "line": "l6",
+          "phrase": "à pied",
+          "pt": "“A pé”. O d é mudo."
+        }
+      ],
+      "tip": "Comece sempre por excusez-moi. É a chave que abre qualquer conversa na rua!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Você se perdeu em Paris e precisa chegar à estação. Peça ajuda!",
+      "speaker": "agente",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "agente",
+          "cue": "Bonjour ! Je peux vous aider ?",
+          "cuePt": "Bom dia! Posso ajudar?",
+          "task": "Peça licença e diga que está procurando a estação.",
+          "model": "Bonjour, excusez-moi ! Je cherche la gare.",
+          "alsoOk": [
+            "Excusez-moi, je cherche la gare.",
+            "Bonjour, madame ! Je cherche la gare."
+          ],
+          "mustHave": [
+            "bonjour ou excusez-moi",
+            "je cherche la gare"
+          ],
+          "help": "Excusez-moi, je…"
+        },
+        {
+          "id": "t2",
+          "speaker": "agente",
+          "cue": "C'est facile ! Allez tout droit et tournez à droite.",
+          "cuePt": "É fácil! Siga em frente e vire à direita.",
+          "task": "Repita o caminho para confirmar.",
+          "model": "Tout droit et à droite ?",
+          "alsoOk": [
+            "Tout droit et à droite, d'accord !",
+            "Tout droit, et je tourne à droite."
+          ],
+          "mustHave": [
+            "tout droit",
+            "à droite"
+          ],
+          "help": "Tout droit et…"
+        },
+        {
+          "id": "t3",
+          "speaker": "agente",
+          "cue": "Oui ! La gare est à côté du musée.",
+          "cuePt": "Isso! A estação fica ao lado do museu.",
+          "task": "Pergunte se é longe.",
+          "model": "C'est loin ?",
+          "alsoOk": [
+            "C'est loin, la gare ?",
+            "Est-ce que c'est loin ?"
+          ],
+          "mustHave": [
+            "loin, em forma de pergunta"
+          ],
+          "help": "C'est…"
+        },
+        {
+          "id": "t4",
+          "speaker": "agente",
+          "cue": "Non, dix minutes à pied !",
+          "cuePt": "Não, dez minutos a pé!",
+          "task": "Agradeça muito.",
+          "model": "Merci beaucoup !",
+          "alsoOk": [
+            "Merci beaucoup, madame !",
+            "Super, merci beaucoup !"
+          ],
+          "mustHave": [
+            "merci"
+          ],
+          "help": "Merci…"
+        },
+        {
+          "id": "t5",
+          "speaker": "agente",
+          "cue": "Je vous en prie. Bonne journée !",
+          "cuePt": "De nada. Tenha um bom dia!",
+          "task": "Despeça-se e deseje um bom dia também.",
+          "model": "Au revoir, bonne journée !",
+          "alsoOk": [
+            "Merci, bonne journée !",
+            "Bonne journée, madame !",
+            "Bonne journée !"
+          ],
+          "mustHave": [
+            "bonne journée"
+          ],
+          "help": "Au revoir…"
+        }
+      ],
+      "done": "Você pediu, entendeu e agradeceu. Nem precisou abrir o celular!"
+    }
+  ]
+}

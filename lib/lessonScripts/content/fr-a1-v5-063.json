@@ -1,0 +1,278 @@
+{
+  "lessonId": "fr-a1-v5-063",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Como dizer a data em francês?",
+  "goal": "Falar qualquer data: le quatorze juillet, le premier mai.",
+  "startLabel": "Marcar no calendário",
+  "newItems": [
+    {
+      "word": "le quatorze juillet",
+      "pt": "14 de julho, a festa nacional da França",
+      "kind": "expression"
+    },
+    {
+      "word": "le premier janvier",
+      "pt": "1º de janeiro",
+      "kind": "expression"
+    },
+    {
+      "word": "premier",
+      "pt": "primeiro",
+      "kind": "word"
+    },
+    {
+      "word": "Noël",
+      "pt": "Natal",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "As datas da Camille",
+      "subtitle": "O calendário dela está cheio de festas! Toque nas frases para ouvir.",
+      "sentences": [
+        {
+          "before": "La fête est",
+          "mark": "le quatorze",
+          "after": "juillet.",
+          "pt": "A festa é no dia 14 de julho.",
+          "tone": "blue",
+          "base": "14/7"
+        },
+        {
+          "before": "Noël est",
+          "mark": "le vingt-cinq",
+          "after": "décembre.",
+          "pt": "O Natal é no dia 25 de dezembro.",
+          "tone": "blue",
+          "base": "25/12"
+        },
+        {
+          "before": "Mon anniversaire est",
+          "mark": "le deux",
+          "after": "août.",
+          "pt": "O meu aniversário é no dia 2 de agosto.",
+          "tone": "blue",
+          "base": "2/8"
+        },
+        {
+          "before": "Il y a une fête",
+          "mark": "le premier",
+          "after": "janvier.",
+          "pt": "Tem uma festa no dia 1º de janeiro.",
+          "tone": "yellow",
+          "base": "1/1"
+        }
+      ],
+      "clue": "Cadê o nosso “de”, de “14 de julho”? E o que veio antes do número?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Je vais à Lyon ___ mai.",
+          "pt": "Eu vou a Lyon no dia 3 de maio.",
+          "options": [
+            "le trois",
+            "trois de"
+          ],
+          "answer": "le trois",
+          "hint": "Olhe a festa do dia 14: qual palavrinha vem antes do número?",
+          "base": "3/5",
+          "right": "Boa! Le, o número e o mês. Sem “de”!"
+        },
+        {
+          "id": "d2",
+          "sentence": "Ma mère arrive ___ juin.",
+          "pt": "A minha mãe chega no dia 20 de junho.",
+          "options": [
+            "vingt",
+            "le vingt"
+          ],
+          "answer": "le vingt",
+          "hint": "Dá para dizer uma data só com o número? Volte ao Natal.",
+          "base": "20/6",
+          "right": "Na mosca! O le abre todas as datas."
+        },
+        {
+          "id": "d3",
+          "sentence": "La fête est ___ août.",
+          "pt": "A festa é no dia 1º de agosto.",
+          "options": [
+            "le un",
+            "le premier"
+          ],
+          "answer": "le premier",
+          "hint": "Uma das quatro frases tinha um dia diferente dos outros.",
+          "base": "1/8",
+          "right": "Que faro! Só o dia 1 tem nome próprio: le premier."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Le, número, mês",
+      "subtitle": "Três peças e nenhum “de”. Só o primeiro dia é especial.",
+      "rows": [
+        {
+          "from": "14/7",
+          "to": "le + número",
+          "example": "le quatorze juillet",
+          "pt": "14 de julho",
+          "tone": "blue"
+        },
+        {
+          "from": "1/5",
+          "to": "le premier",
+          "example": "le premier mai",
+          "pt": "1º de maio",
+          "tone": "yellow"
+        },
+        {
+          "from": "seg., 2/3",
+          "to": "le + dia",
+          "example": "le lundi deux mars",
+          "pt": "segunda-feira, 2 de março",
+          "tone": "pink"
+        }
+      ],
+      "note": "Por escrito, usamos algarismos: le 14 juillet, le 1er mai.",
+      "tip": "O 14 de julho é a festa nacional da França. Em Paris, tem fogos na Torre Eiffel!"
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O nosso “de” quer entrar em toda data. Deixe ele de fora!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer dizer “10 de maio”.",
+          "options": [
+            "le dix de mai",
+            "le dix mai"
+          ],
+          "answer": 1,
+          "right": "Escapou! O número encosta direto no mês.",
+          "hint": "Conte as peças: le, o número, o mês. Sobrou alguma?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer dizer “1º de abril”.",
+          "options": [
+            "le premier avril",
+            "le un avril"
+          ],
+          "answer": 0,
+          "right": "Muito bem! O dia 1 é sempre premier.",
+          "hint": "É o dia que tem nome próprio, lembra?"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer dizer “Meu aniversário é no dia 8 de junho”.",
+          "options": [
+            "Mon anniversaire est en huit juin.",
+            "Mon anniversaire est le huit juin."
+          ],
+          "answer": 1,
+          "right": "Certinho! En é para o mês sozinho: en juin.",
+          "hint": "Aqui tem um dia certo, não só o mês. O que abre a data?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Hora de encher o seu calendário!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga que a festa é no dia 14 de julho.",
+          "models": [
+            "La fête est le 14 juillet.",
+            "La fête est le quatorze juillet."
+          ],
+          "mustHave": [
+            "la fête est",
+            "le 14 juillet, em palavras ou em algarismos"
+          ],
+          "help": "La fête est…",
+          "words": [
+            {
+              "word": "la fête",
+              "pt": "a festa"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Conte quando é o seu aniversário, com o dia e o mês.",
+          "models": [
+            "Mon anniversaire est le 5 mai.",
+            "Mon anniversaire est le cinq mai."
+          ],
+          "mustHave": [
+            "le",
+            "um dia (premier para o dia 1)",
+            "um mês, sem de"
+          ],
+          "help": "Mon anniversaire est…",
+          "words": [
+            {
+              "word": "l'anniversaire",
+              "pt": "o aniversário"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Diga que você vai a Paris no dia 1º de maio.",
+          "models": [
+            "Je vais à Paris le premier mai.",
+            "Je vais à Paris le 1er mai."
+          ],
+          "mustHave": [
+            "je vais à Paris",
+            "le premier mai (le 1er mai também vale)"
+          ],
+          "help": "Je vais à Paris…",
+          "words": [
+            {
+              "word": "je vais",
+              "pt": "eu vou"
+            }
+          ]
+        }
+      ],
+      "done": "Agora você pode marcar qualquer festa. Até a do Croissant!"
+    }
+  ]
+}

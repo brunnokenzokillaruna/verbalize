@@ -1,0 +1,306 @@
+{
+  "lessonId": "fr-a1-v5-075",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Como dizer “vire”, “siga” e “vamos”?",
+  "goal": "Dar uma direção a um amigo, a um senhor ou ao grupo.",
+  "startLabel": "Guiar a turma",
+  "newItems": [
+    {
+      "word": "tourner",
+      "pt": "virar",
+      "kind": "word"
+    },
+    {
+      "word": "traverser",
+      "pt": "atravessar",
+      "kind": "word"
+    },
+    {
+      "word": "continuer",
+      "pt": "continuar",
+      "kind": "word"
+    },
+    {
+      "word": "Tournez à gauche !",
+      "pt": "Vire à esquerda!",
+      "kind": "expression"
+    },
+    {
+      "word": "Allons-y !",
+      "pt": "Vamos lá!",
+      "kind": "expression"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "tourner",
+      "pt": "virar"
+    },
+    {
+      "infinitive": "traverser",
+      "pt": "atravessar"
+    },
+    {
+      "infinitive": "continuer",
+      "pt": "continuar"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Quem sumiu da frase?",
+      "subtitle": "A Camille guia todo mundo pelo bairro! Toque para ouvir.",
+      "sentences": [
+        {
+          "before": "Lucas,",
+          "mark": "tourne",
+          "after": "à gauche !",
+          "pt": "Lucas, vire à esquerda!",
+          "tone": "blue",
+          "base": "tu tournes"
+        },
+        {
+          "before": "Madame,",
+          "mark": "tournez",
+          "after": "à gauche !",
+          "pt": "Senhora, vire à esquerda!",
+          "tone": "pink",
+          "base": "vous tournez"
+        },
+        {
+          "before": "Théo,",
+          "mark": "prends",
+          "after": "le bus !",
+          "pt": "Théo, pegue o ônibus!",
+          "tone": "blue",
+          "base": "tu prends"
+        },
+        {
+          "before": "Lucas,",
+          "mark": "allons",
+          "after": "au parc !",
+          "pt": "Lucas, vamos ao parque!",
+          "tone": "yellow",
+          "base": "nous allons"
+        }
+      ],
+      "clue": "Compare a frase com a etiqueta colorida. Quem não aparece mais? E o s de tu tournes?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "Lucas, ___ la rue !",
+          "pt": "Lucas, atravesse a rua!",
+          "options": [
+            "traverses",
+            "traverse"
+          ],
+          "answer": "traverse",
+          "hint": "Traverser termina em -er, como tourner. O que houve com o s?",
+          "base": "tu traverses",
+          "right": "Boa! O s ficou na outra calçada."
+        },
+        {
+          "id": "d2",
+          "sentence": "Monsieur, ___ tout droit !",
+          "pt": "Senhor, continue em frente!",
+          "options": [
+            "continue",
+            "continuez"
+          ],
+          "answer": "continuez",
+          "hint": "É um senhor. Volte à frase da madame!",
+          "base": "vous continuez",
+          "right": "Na mosca! Com vous, o ez continua firme."
+        },
+        {
+          "id": "d3",
+          "sentence": "Camille, ___ au cinéma !",
+          "pt": "Camille, vamos ao cinema!",
+          "options": [
+            "allons",
+            "allez"
+          ],
+          "answer": "allons",
+          "hint": "O convite é para nós dois, como o do parque.",
+          "base": "nous allons",
+          "right": "Que faro! Allons é o nosso “vamos”."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Tire a pessoa e fale",
+      "subtitle": "Fica só o verbo. É assim que se dá uma direção.",
+      "rows": [
+        {
+          "from": "tu tournes",
+          "to": "tourne",
+          "example": "tourne à gauche !",
+          "pt": "vire à esquerda!",
+          "tone": "blue"
+        },
+        {
+          "from": "vous tournez",
+          "to": "tournez",
+          "example": "tournez à droite !",
+          "pt": "vire à direita!",
+          "tone": "pink"
+        },
+        {
+          "from": "nous allons",
+          "to": "allons",
+          "example": "allons au parc !",
+          "pt": "vamos ao parque!",
+          "tone": "yellow"
+        },
+        {
+          "from": "tu prends",
+          "to": "prends",
+          "example": "prends le métro !",
+          "pt": "pegue o metrô!",
+          "tone": "grey"
+        }
+      ],
+      "note": "Nos verbos em -er, tu perde o s: tourne, traverse. Aller também: va tout droit !",
+      "tip": "Para chamar a turma, diga allons-y ! É o nosso “vamos lá!”."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "Cuidado com o s que some e com quem está ouvindo!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "A um amigo: “Vire à direita!”",
+          "options": [
+            "Tournes à droite !",
+            "Tourne à droite !"
+          ],
+          "answer": 1,
+          "right": "Escapou! Tourner é um verbo em -er: adeus, s.",
+          "hint": "Que letra de tu tournes não veio para a rua?"
+        },
+        {
+          "id": "a2",
+          "question": "A uma senhora na rua: “Pegue o metrô!”",
+          "options": [
+            "Prenez le métro !",
+            "Prends le métro !"
+          ],
+          "answer": 0,
+          "right": "Muito bem! Com uma desconhecida, é vous: prenez.",
+          "hint": "Você trata essa senhora por tu ou por vous?"
+        },
+        {
+          "id": "a3",
+          "question": "Ao Lucas: “Vamos ao museu!”",
+          "options": [
+            "Allez au musée !",
+            "Allons au musée !"
+          ],
+          "answer": 1,
+          "right": "Certinho! Nós dois juntos: allons.",
+          "hint": "Você vai junto ou fica em casa?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Você é o guia da turma. Mostre o caminho!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Diga a um amigo: “Vire à esquerda!”",
+          "models": [
+            "Tourne à gauche !"
+          ],
+          "mustHave": [
+            "tourne, sem s",
+            "à gauche"
+          ],
+          "help": "Tourne…",
+          "words": [
+            {
+              "word": "à gauche",
+              "pt": "à esquerda"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Diga a um senhor: “Atravesse a rua, por favor!”",
+          "models": [
+            "Traversez la rue, s'il vous plaît !",
+            "Traversez la rue !"
+          ],
+          "mustHave": [
+            "traversez",
+            "la rue"
+          ],
+          "help": "Traversez…",
+          "words": [
+            {
+              "word": "traverser",
+              "pt": "atravessar"
+            },
+            {
+              "word": "la rue",
+              "pt": "a rua"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Convide a Camille: “Vamos ao café!”",
+          "models": [
+            "Allons au café !",
+            "Camille, allons au café !"
+          ],
+          "mustHave": [
+            "allons",
+            "au café"
+          ],
+          "help": "Allons…",
+          "words": [
+            {
+              "word": "le café",
+              "pt": "o café"
+            }
+          ]
+        }
+      ],
+      "done": "Ninguém mais se perde com você por perto. Nem o Lucas!"
+    }
+  ]
+}

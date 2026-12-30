@@ -1,0 +1,319 @@
+{
+  "lessonId": "fr-a1-v5-069",
+  "language": "fr",
+  "tag": "VOC",
+  "question": "Sol, chuva ou neve?",
+  "goal": "Contar como está o tempo em oito situações.",
+  "startLabel": "Olhar para o céu",
+  "newItems": [
+    {
+      "word": "il fait beau",
+      "pt": "o tempo está bom",
+      "kind": "expression",
+      "image": "/images/lessons/clima-beau.webp"
+    },
+    {
+      "word": "il fait chaud",
+      "pt": "está calor",
+      "kind": "expression",
+      "image": "/images/lessons/clima-chaud.webp"
+    },
+    {
+      "word": "il fait froid",
+      "pt": "está frio",
+      "kind": "expression",
+      "image": "/images/lessons/clima-froid.webp"
+    },
+    {
+      "word": "il pleut",
+      "pt": "está chovendo",
+      "kind": "expression",
+      "image": "/images/lessons/clima-pluie.webp"
+    },
+    {
+      "word": "il neige",
+      "pt": "está nevando",
+      "kind": "expression",
+      "image": "/images/lessons/clima-neige.webp"
+    },
+    {
+      "word": "il y a du vent",
+      "pt": "está ventando",
+      "kind": "expression",
+      "image": "/images/lessons/clima-vent.webp"
+    },
+    {
+      "word": "il y a des nuages",
+      "pt": "está nublado",
+      "kind": "expression",
+      "image": "/images/lessons/clima-nuages.webp"
+    },
+    {
+      "word": "il y a un orage",
+      "pt": "está caindo uma tempestade",
+      "kind": "expression",
+      "image": "/images/lessons/clima-orage.webp"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": {
+    "background": "/images/lessons/clima-parede.webp",
+    "alt": "Oito janelas com o tempo de cada uma: tempo bom, calor, frio, chuva, neve, vento, nuvens e tempestade.",
+    "figures": [],
+    "objects": [
+      {
+        "word": "il fait beau",
+        "pt": "o tempo está bom",
+        "sentence": "Il fait beau au parc.",
+        "sentencePt": "O tempo está bom no parque.",
+        "note": "Ao pé da letra, “faz bonito”. Ótimo para passear!",
+        "image": "/images/lessons/clima-beau.webp",
+        "x": 12.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "il fait chaud",
+        "pt": "está calor",
+        "sentence": "Il fait chaud à Rio !",
+        "sentencePt": "Está calor no Rio!",
+        "note": "O d do fim é mudo: “chô”. Coitado do sorvete!",
+        "image": "/images/lessons/clima-chaud.webp",
+        "x": 37.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "il fait froid",
+        "pt": "está frio",
+        "sentence": "Il fait froid, je mets mon manteau.",
+        "sentencePt": "Está frio, eu ponho o meu casaco.",
+        "note": "O tempo faz frio, você tem frio: j'ai froid.",
+        "image": "/images/lessons/clima-froid.webp",
+        "x": 62.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "il pleut",
+        "pt": "está chovendo",
+        "sentence": "Il pleut, je prends mon parapluie.",
+        "sentencePt": "Está chovendo, eu pego o meu guarda-chuva.",
+        "note": "O t é mudo. O eu soa “ê” com biquinho.",
+        "image": "/images/lessons/clima-pluie.webp",
+        "x": 87.5,
+        "y": 49.3,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "il neige",
+        "pt": "está nevando",
+        "sentence": "Il neige à Montréal.",
+        "sentencePt": "Está nevando em Montreal.",
+        "note": "O ei soa “é”, e a palavra termina em j: “néj”.",
+        "image": "/images/lessons/clima-neige.webp",
+        "x": 12.5,
+        "y": 98.6,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "il y a du vent",
+        "pt": "está ventando",
+        "sentence": "Il y a du vent, où est mon chapeau ?",
+        "sentencePt": "Está ventando, onde está o meu chapéu?",
+        "note": "Ao pé da letra, “tem vento”. Segure o chapéu!",
+        "image": "/images/lessons/clima-vent.webp",
+        "x": 37.5,
+        "y": 98.6,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "il y a des nuages",
+        "pt": "está nublado",
+        "sentence": "Il y a des nuages ce matin.",
+        "sentencePt": "Está nublado hoje de manhã.",
+        "note": "“Tem nuvens”. E nuage é masculino em francês.",
+        "image": "/images/lessons/clima-nuages.webp",
+        "x": 62.5,
+        "y": 98.6,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      },
+      {
+        "word": "il y a un orage",
+        "pt": "está caindo uma tempestade",
+        "sentence": "Il y a un orage ce soir.",
+        "sentencePt": "Tem uma tempestade hoje à noite.",
+        "note": "Un orage tem raio e trovão. Corra para casa!",
+        "image": "/images/lessons/clima-orage.webp",
+        "x": 87.5,
+        "y": 98.6,
+        "width": 23,
+        "height": 47.5,
+        "inBackground": true
+      }
+    ],
+    "facts": [
+      "em cima, da esquerda para a direita: tempo bom no parque, homem com calor, mulher com frio, chuva",
+      "embaixo: neve caindo, vento que leva o chapéu, céu nublado, tempestade com raio"
+    ],
+    "notInScene": [
+      "le métro",
+      "la clé",
+      "le pain"
+    ]
+  },
+  "stages": [
+    {
+      "type": "explore",
+      "label": "Explorar",
+      "cta": "Jogar a memória",
+      "title": "Oito janelas, oito céus"
+    },
+    {
+      "type": "memory",
+      "label": "Memória",
+      "cta": "Achar pelo som",
+      "title": "Junte a janela e a frase",
+      "words": [
+        "il fait beau",
+        "il fait chaud",
+        "il fait froid",
+        "il pleut",
+        "il neige",
+        "il y a du vent"
+      ]
+    },
+    {
+      "type": "listen-tap",
+      "label": "Escutar",
+      "cta": "Montar frases",
+      "title": "Ouça e toque na janela",
+      "items": [
+        {
+          "id": "e1",
+          "audio": "Où est mon parapluie ? Il pleut !",
+          "pt": "Onde está o meu guarda-chuva? Está chovendo!",
+          "question": "Como está o tempo?",
+          "answer": "il pleut"
+        },
+        {
+          "id": "e2",
+          "audio": "Tout est blanc ! Il neige !",
+          "pt": "Tudo está branco! Está nevando!",
+          "question": "O que a Camille vê?",
+          "answer": "il neige"
+        },
+        {
+          "id": "e3",
+          "audio": "Trente-huit ! Il fait chaud !",
+          "pt": "Trinta e oito graus! Está calor!",
+          "question": "Como está a tarde?",
+          "answer": "il fait chaud"
+        },
+        {
+          "id": "e4",
+          "audio": "Oh, mon chapeau ! Il y a du vent !",
+          "pt": "Ah, o meu chapéu! Está ventando!",
+          "question": "Quem levou o chapéu?",
+          "answer": "il y a du vent"
+        },
+        {
+          "id": "e5",
+          "audio": "Il y a un orage ! Croissant est sous le lit !",
+          "pt": "Tem uma tempestade! O Croissant está embaixo da cama!",
+          "question": "Do que o gato tem medo?",
+          "answer": "il y a un orage"
+        },
+        {
+          "id": "e6",
+          "audio": "Il fait beau, on va au parc !",
+          "pt": "O tempo está bom, a gente vai ao parque!",
+          "question": "Por que ela quer sair?",
+          "answer": "il fait beau"
+        }
+      ]
+    },
+    {
+      "type": "describe",
+      "label": "Montar",
+      "cta": "Concluir a lição",
+      "title": "Faça a previsão do tempo",
+      "steps": [
+        {
+          "kind": "complete",
+          "id": "d1",
+          "sentence": "Il ___ froid ce matin.",
+          "pt": "Está frio hoje de manhã.",
+          "options": [
+            "est",
+            "fait",
+            "a"
+          ],
+          "answer": "fait",
+          "hint": "O francês não usa “estar” para o tempo. O que o tempo faz?"
+        },
+        {
+          "kind": "complete",
+          "id": "d2",
+          "sentence": "À Montréal, en hiver, il ___.",
+          "pt": "Em Montreal, no inverno, neva.",
+          "options": [
+            "fait",
+            "pleut",
+            "neige"
+          ],
+          "answer": "neige",
+          "hint": "Pense no inverno do Lucas: tudo branco!"
+        },
+        {
+          "kind": "order",
+          "id": "d3",
+          "words": [
+            "Il y a",
+            "du vent",
+            "et",
+            "des nuages."
+          ],
+          "pt": "Está ventando e está nublado.",
+          "answer": "Il y a du vent et des nuages.",
+          "hint": "Il y a serve para os dois. Diga uma vez só, no começo."
+        },
+        {
+          "kind": "speak",
+          "id": "d4",
+          "task": "Olhe pela sua janela: como está o tempo aí?",
+          "model": [
+            "Il fait beau.",
+            "Il pleut."
+          ],
+          "mustHave": [
+            "uma frase sobre o tempo, com il fait, il pleut, il neige ou il y a"
+          ],
+          "help": "Il…"
+        }
+      ],
+      "done": "Previsão perfeita! Você já pode apresentar o tempo na televisão."
+    }
+  ]
+}

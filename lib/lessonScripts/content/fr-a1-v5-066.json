@@ -1,0 +1,213 @@
+{
+  "lessonId": "fr-a1-v5-066",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "Cabe um café na sua semana?",
+  "goal": "Olhar a agenda, recusar com jeito e marcar o melhor dia.",
+  "startLabel": "Abrir a agenda",
+  "newItems": [
+    {
+      "word": "C'est noté !",
+      "pt": "Anotado!",
+      "kind": "expression"
+    },
+    {
+      "word": "à samedi !",
+      "pt": "até sábado!",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "A sua semana está cheia!",
+      "subtitle": "A Camille está ligando para marcar um café. A sua agenda é esta aqui.",
+      "image": "/images/lessons/prendre-cafe.webp",
+      "board": [
+        {
+          "time": "Mardi",
+          "place": "Travail",
+          "info": "Ocupado",
+          "gone": true
+        },
+        {
+          "time": "Mercredi",
+          "place": "Médecin",
+          "info": "10 h 00",
+          "gone": true
+        },
+        {
+          "time": "Jeudi",
+          "place": "Soir",
+          "info": "Livre",
+          "gone": false
+        },
+        {
+          "time": "Samedi",
+          "place": "Midi",
+          "info": "Livre",
+          "gone": false
+        }
+      ],
+      "objectives": [
+        {
+          "id": "recusar",
+          "label": "Dizer quando você não pode"
+        },
+        {
+          "id": "marcar",
+          "label": "Marcar um dia livre"
+        },
+        {
+          "id": "data",
+          "label": "Confirmar uma data"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "je travaille",
+          "pt": "eu trabalho"
+        },
+        {
+          "word": "chez le médecin",
+          "pt": "no médico"
+        },
+        {
+          "word": "je suis libre",
+          "pt": "eu estou livre"
+        },
+        {
+          "word": "jeudi soir",
+          "pt": "quinta à noite"
+        },
+        {
+          "word": "samedi midi",
+          "pt": "sábado, ao meio-dia"
+        },
+        {
+          "word": "le premier juin",
+          "pt": "1º de junho"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "Ao telefone, com a Camille",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "recusar",
+          "cue": "Salut ! On prend un café mardi ?",
+          "cuePt": "Oi! Vamos tomar um café na terça?",
+          "prompt": {
+            "task": "Olhe a agenda: na terça, você trabalha. Conte para ela.",
+            "models": [
+              "Mardi, je travaille.",
+              "Non, mardi, je travaille.",
+              "Désolé, je travaille mardi."
+            ],
+            "mustHave": [
+              "je travaille"
+            ],
+            "help": "Non, mardi…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "recusar",
+          "cue": "D'accord. Et mercredi matin ?",
+          "cuePt": "Tudo bem. E na quarta de manhã?",
+          "prompt": {
+            "task": "Diga que na quarta você vai ao médico.",
+            "models": [
+              "Non, mercredi, je vais chez le médecin.",
+              "Mercredi matin, je vais chez le médecin."
+            ],
+            "mustHave": [
+              "je vais",
+              "chez le médecin"
+            ],
+            "help": "Mercredi, je vais…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "marcar",
+          "cue": "Oh là là ! Tu es libre quel jour ?",
+          "cuePt": "Minha nossa! Em que dia você está livre?",
+          "prompt": {
+            "task": "Diga um dia em que você está livre.",
+            "models": [
+              "Je suis libre samedi.",
+              "Je suis libre jeudi soir.",
+              "Samedi midi !"
+            ],
+            "mustHave": [
+              "samedi ou jeudi"
+            ],
+            "help": "Je suis libre…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "marcar",
+          "cue": "Super ! On va au café à quelle heure ?",
+          "cuePt": "Ótimo! A que horas a gente vai ao café?",
+          "prompt": {
+            "task": "Escolha uma hora que caiba na agenda.",
+            "models": [
+              "À midi.",
+              "À sept heures.",
+              "À midi et demi."
+            ],
+            "mustHave": [
+              "uma hora, com à"
+            ],
+            "help": "À…"
+          }
+        },
+        {
+          "id": "t5",
+          "objective": "data",
+          "cue": "C'est noté ! Et la fête de Théo, c'est quel jour ?",
+          "cuePt": "Anotado! E a festa do Théo, que dia é?",
+          "prompt": {
+            "task": "Confirme a data: 1º de junho.",
+            "models": [
+              "C'est le premier juin.",
+              "Le premier juin !",
+              "C'est le 1er juin."
+            ],
+            "mustHave": [
+              "le premier juin (le 1er juin também vale)"
+            ],
+            "help": "C'est…"
+          }
+        }
+      ],
+      "done": "Agenda organizada, café marcado! E ainda sobrou tempo para uma soneca."
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "Você recusou, escolheu, marcou e confirmou. Tudo em francês e sem perder a amiga!",
+      "tip": "Para se despedir, use à e o dia: à samedi ! É simpático e confirma o encontro."
+    }
+  ]
+}

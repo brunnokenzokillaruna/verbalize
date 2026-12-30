@@ -1,0 +1,341 @@
+{
+  "lessonId": "fr-a1-v6-031",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Como pechinchar numa feira de antiguidades?",
+  "goal": "Achar caro, propor outro preço e fechar negócio.",
+  "startLabel": "Entrar no mercado",
+  "newItems": [
+    {
+      "word": "les puces",
+      "pt": "o mercado de pulgas",
+      "kind": "word"
+    },
+    {
+      "word": "la lampe",
+      "pt": "a luminária",
+      "kind": "word"
+    },
+    {
+      "word": "cher, chère",
+      "pt": "caro, cara",
+      "kind": "word"
+    },
+    {
+      "word": "C'est trop cher !",
+      "pt": "É caro demais!",
+      "kind": "expression"
+    },
+    {
+      "word": "le prix",
+      "pt": "o preço",
+      "kind": "word"
+    },
+    {
+      "word": "mon dernier prix",
+      "pt": "o meu último preço",
+      "kind": "chunk"
+    }
+  ],
+  "verbs": [
+    {
+      "infinitive": "marcher",
+      "pt": "funcionar, andar"
+    }
+  ],
+  "cast": [
+    {
+      "id": "serveur",
+      "name": "Serveur",
+      "image": "/images/lessons/rosto-serveur.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "lucas",
+      "text": "Monsieur ! Vous travaillez aux puces aussi ?",
+      "pt": "O senhor! O senhor trabalha no mercado de pulgas também?"
+    },
+    {
+      "id": "l2",
+      "who": "serveur",
+      "text": "Oui, le dimanche ! Vous désirez ?",
+      "pt": "Sim, no domingo! O que deseja?"
+    },
+    {
+      "id": "l3",
+      "who": "lucas",
+      "text": "J'adore cette vieille lampe ! C'est combien ?",
+      "pt": "Eu adoro esta luminária velha! Quanto custa?"
+    },
+    {
+      "id": "l4",
+      "who": "serveur",
+      "text": "Cent dollars. Elle a cent ans !",
+      "pt": "Cem dólares. Ela tem cem anos!"
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Cent dollars ? C'est trop cher !",
+      "pt": "Cem dólares? É caro demais!"
+    },
+    {
+      "id": "l6",
+      "who": "serveur",
+      "text": "Quatre-vingts dollars ?",
+      "pt": "Oitenta dólares?"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Non… Cinquante dollars !",
+      "pt": "Não… Cinquenta dólares!"
+    },
+    {
+      "id": "l8",
+      "who": "serveur",
+      "text": "Soixante. C'est mon dernier prix !",
+      "pt": "Sessenta. É o meu último preço!"
+    },
+    {
+      "id": "l9",
+      "who": "lucas",
+      "text": "D'accord, je prends la lampe !",
+      "pt": "Combinado, vou levar a luminária!"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "Oh non ! Elle ne marche pas !",
+      "pt": "Ah, não! Ela não funciona!",
+      "sceneBreak": "Na casa do Lucas"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "C'est normal, elle a cent ans !",
+      "pt": "É normal, ela tem cem anos!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "Domingo é dia de mercado de pulgas! O Lucas se apaixona por uma velharia. Só escute.",
+      "image": "/images/lessons/puces-lampe.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "lampe",
+        "gare",
+        "dollars",
+        "puces",
+        "robe",
+        "prix"
+      ],
+      "answers": [
+        "lampe",
+        "dollars",
+        "puces",
+        "prix"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/puces-lampe.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Quantos anos tem a luminária?",
+          "options": [
+            "Dez anos",
+            "Cinquenta anos",
+            "Cem anos"
+          ],
+          "answer": 2,
+          "right": "Que ouvido! Elle a cent ans, e ainda faz sucesso.",
+          "hint": "O número da idade é o mesmo do primeiro preço!"
+        },
+        {
+          "id": "q2",
+          "question": "Quanto o Lucas paga no final?",
+          "options": [
+            "60 dólares",
+            "80 dólares",
+            "100 dólares"
+          ],
+          "answer": 0,
+          "right": "Negócio fechado! A Camille economizou quarenta dólares para ele.",
+          "hint": "O preço desce, desce… Qual é o último número do vendedor?"
+        },
+        {
+          "id": "q3",
+          "question": "Qual é a surpresa em casa?",
+          "options": [
+            "A luminária sumiu",
+            "A luminária não funciona",
+            "O gato quebrou a luminária"
+          ],
+          "answer": 1,
+          "right": "Pois é! Cem anos, e já pediu aposentadoria.",
+          "hint": "O Lucas tenta acender… Ouça o que ele diz no final."
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "aux puces",
+          "pt": "“No mercado de pulgas”. Les puces são as pulgas mesmo!"
+        },
+        {
+          "line": "l3",
+          "phrase": "cette vieille lampe",
+          "pt": "“Esta luminária velha”. Também pode ser um abajur."
+        },
+        {
+          "line": "l4",
+          "phrase": "Elle a cent ans",
+          "pt": "“Ela tem cem anos”. Coisas também “têm” idade."
+        },
+        {
+          "line": "l5",
+          "phrase": "C'est trop cher",
+          "pt": "“É caro demais!” Trop passa do limite."
+        },
+        {
+          "line": "l8",
+          "phrase": "mon dernier prix",
+          "pt": "“O meu último preço”. Daqui não baixa mais!"
+        },
+        {
+          "line": "l9",
+          "phrase": "je prends la lampe",
+          "pt": "“Vou levar a luminária”. Prendre também fecha a compra."
+        },
+        {
+          "line": "l10",
+          "phrase": "Elle ne marche pas",
+          "pt": "“Ela não funciona”. Marcher também é “andar”."
+        }
+      ],
+      "tip": "Trop cher é caro demais. Diga com um sorriso, e o preço costuma descer!"
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "Você achou um chapéu lindo no mercado. Pechinche com o vendedor!",
+      "speaker": "serveur",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "serveur",
+          "cue": "Bonjour ! Vous désirez ?",
+          "cuePt": "Bom dia! O que deseja?",
+          "task": "Cumprimente e pergunte quanto custa o chapéu.",
+          "model": "Bonjour ! C'est combien, le chapeau ?",
+          "alsoOk": [
+            "Bonjour ! Le chapeau, c'est combien ?",
+            "Bonjour, monsieur ! Combien coûte le chapeau ?"
+          ],
+          "mustHave": [
+            "um cumprimento",
+            "uma pergunta de preço, como c'est combien"
+          ],
+          "help": "Bonjour ! C'est…"
+        },
+        {
+          "id": "t2",
+          "speaker": "serveur",
+          "cue": "Quarante dollars. Il est très beau !",
+          "cuePt": "Quarenta dólares. É muito bonito!",
+          "task": "Diga que é caro demais.",
+          "model": "C'est trop cher !",
+          "alsoOk": [
+            "Oh, c'est trop cher !",
+            "Il est trop cher !"
+          ],
+          "mustHave": [
+            "trop cher"
+          ],
+          "help": "C'est trop…"
+        },
+        {
+          "id": "t3",
+          "speaker": "serveur",
+          "cue": "Trente-cinq dollars ?",
+          "cuePt": "Trinta e cinco dólares?",
+          "task": "Proponha vinte dólares.",
+          "model": "Vingt dollars ?",
+          "alsoOk": [
+            "Non, vingt dollars !",
+            "Vingt dollars, s'il vous plaît."
+          ],
+          "mustHave": [
+            "vingt, em palavras ou em algarismos"
+          ],
+          "help": "Vingt…"
+        },
+        {
+          "id": "t4",
+          "speaker": "serveur",
+          "cue": "Vingt-cinq, c'est mon dernier prix !",
+          "cuePt": "Vinte e cinco, é o meu último preço!",
+          "task": "Aceite e diga que vai levar o chapéu.",
+          "model": "D'accord, je prends le chapeau !",
+          "alsoOk": [
+            "D'accord ! Je prends le chapeau.",
+            "Oui, je le prends !",
+            "D'accord, je le prends."
+          ],
+          "mustHave": [
+            "um sinal de que aceita",
+            "je prends (ou je le prends)"
+          ],
+          "help": "D'accord, je…"
+        },
+        {
+          "id": "t5",
+          "speaker": "serveur",
+          "cue": "Très bien ! Par carte ?",
+          "cuePt": "Muito bem! No cartão?",
+          "task": "Diga que sim, no cartão, por favor.",
+          "model": "Oui, par carte, s'il vous plaît.",
+          "alsoOk": [
+            "Oui, par carte.",
+            "Oui, s'il vous plaît."
+          ],
+          "mustHave": [
+            "oui"
+          ],
+          "help": "Oui, par…"
+        }
+      ],
+      "done": "Você pechinchou como gente de Paris, e o chapéu caiu muito bem!"
+    }
+  ]
+}

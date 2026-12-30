@@ -1,0 +1,305 @@
+{
+  "lessonId": "fr-a1-v5-064",
+  "language": "fr",
+  "tag": "GRAM",
+  "question": "Que dia, que hora, que flores?",
+  "goal": "Perguntar com quel, quelle, quels e quelles.",
+  "startLabel": "Fazer perguntas",
+  "newItems": [
+    {
+      "word": "quel, quelle",
+      "pt": "que, qual",
+      "kind": "word"
+    },
+    {
+      "word": "quels, quelles",
+      "pt": "que, quais",
+      "kind": "word"
+    },
+    {
+      "word": "le jour",
+      "pt": "o dia",
+      "kind": "word"
+    },
+    {
+      "word": "le mois",
+      "pt": "o mês",
+      "kind": "word"
+    },
+    {
+      "word": "la date",
+      "pt": "a data",
+      "kind": "word"
+    },
+    {
+      "word": "On est quel jour ?",
+      "pt": "Que dia é hoje?",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "observe",
+      "label": "Observar",
+      "cta": "Achei uma pista",
+      "title": "Quatro palavras, um som só",
+      "subtitle": "A Camille faz perguntas sem parar! Toque para ouvir.",
+      "sentences": [
+        {
+          "before": "On est",
+          "mark": "quel",
+          "after": "jour ?",
+          "pt": "Que dia é hoje?",
+          "tone": "blue",
+          "base": "un jour"
+        },
+        {
+          "before": "Il est",
+          "mark": "quelle",
+          "after": "heure ?",
+          "pt": "Que horas são?",
+          "tone": "pink",
+          "base": "une heure"
+        },
+        {
+          "before": "Tu travailles",
+          "mark": "quels",
+          "after": "jours ?",
+          "pt": "Em que dias você trabalha?",
+          "tone": "blue",
+          "base": "des jours"
+        },
+        {
+          "before": "Tu préfères",
+          "mark": "quelles",
+          "after": "photos ?",
+          "pt": "Que fotos você prefere?",
+          "tone": "pink",
+          "base": "des photos"
+        }
+      ],
+      "clue": "As quatro soam iguais! Olhe a palavra seguinte: quem é um, quem é uma, quem são vários?"
+    },
+    {
+      "type": "discover",
+      "label": "Descobrir",
+      "cta": "Conferir a regra",
+      "title": "Teste a sua teoria",
+      "subtitle": "Hora de brincar de detetive! Siga o padrão das frases.",
+      "items": [
+        {
+          "id": "d1",
+          "sentence": "C'est ___ mois ?",
+          "pt": "Que mês é?",
+          "options": [
+            "quel",
+            "quelle"
+          ],
+          "answer": "quel",
+          "hint": "É un mois, como un jour.",
+          "base": "un mois",
+          "right": "Boa! Un mois, então quel mois."
+        },
+        {
+          "id": "d2",
+          "sentence": "Tu prends ___ robe ?",
+          "pt": "Que vestido você vai levar?",
+          "options": [
+            "quel",
+            "quelle"
+          ],
+          "answer": "quelle",
+          "hint": "Em francês, é une robe. Compare com une heure.",
+          "base": "une robe",
+          "right": "Na mosca! Une robe pede quelle."
+        },
+        {
+          "id": "d3",
+          "sentence": "Tu cherches ___ clés ?",
+          "pt": "Que chaves você está procurando?",
+          "options": [
+            "quels",
+            "quelles"
+          ],
+          "answer": "quelles",
+          "hint": "Uma chave é une clé. E aqui são várias, como as fotos.",
+          "base": "des clés",
+          "right": "Que faro! Feminino e plural: quelles."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "label": "Regra",
+      "cta": "Ver a armadilha",
+      "title": "Quel copia o vizinho",
+      "subtitle": "Ele imita a palavra que vem logo depois.",
+      "rows": [
+        {
+          "from": "un jour",
+          "to": "quel",
+          "example": "quel jour ?",
+          "pt": "que dia?",
+          "tone": "blue"
+        },
+        {
+          "from": "une heure",
+          "to": "quelle",
+          "example": "quelle heure ?",
+          "pt": "que hora?",
+          "tone": "pink"
+        },
+        {
+          "from": "des jours",
+          "to": "quels",
+          "example": "quels jours ?",
+          "pt": "que dias?",
+          "tone": "blue"
+        },
+        {
+          "from": "des photos",
+          "to": "quelles",
+          "example": "quelles photos ?",
+          "pt": "que fotos?",
+          "tone": "pink"
+        }
+      ],
+      "note": "As quatro têm o mesmo som. Só a escrita muda!",
+      "tip": "É o mesmo quel de quel beau chapeau ! Lá é emoção, aqui é pergunta."
+    },
+    {
+      "type": "trap",
+      "label": "Armadilha",
+      "cta": "Criar a minha frase",
+      "title": "As armadilhas do brasileiro",
+      "subtitle": "O nosso “que” nunca muda. O francês repara em tudo!",
+      "items": [
+        {
+          "id": "a1",
+          "question": "Você quer perguntar “Que horas são?”.",
+          "options": [
+            "Il est quel heure ?",
+            "Il est quelle heure ?"
+          ],
+          "answer": 1,
+          "right": "Escapou! Une heure, então quelle heure.",
+          "hint": "É un heure ou une heure?"
+        },
+        {
+          "id": "a2",
+          "question": "Você quer perguntar “Em que dias você trabalha?”.",
+          "options": [
+            "Tu travailles quels jours ?",
+            "Tu travailles quel jours ?"
+          ],
+          "answer": 0,
+          "right": "Muito bem! Vários dias, e o s nos dois lados.",
+          "hint": "Jours tem um s no fim. O vizinho copia!"
+        },
+        {
+          "id": "a3",
+          "question": "Você quer perguntar “Que cor você prefere?”.",
+          "options": [
+            "Tu préfères quel couleur ?",
+            "Tu préfères quelle couleur ?"
+          ],
+          "answer": 1,
+          "right": "Certinho! La couleur é feminina em francês também.",
+          "hint": "Lembra da pergunta do vendedor na loja de roupas?"
+        }
+      ]
+    },
+    {
+      "type": "create",
+      "label": "Criar",
+      "cta": "Concluir a lição",
+      "title": "Agora a frase é sua",
+      "subtitle": "Agora quem pergunta é você!",
+      "prompts": [
+        {
+          "id": "c1",
+          "task": "Você perdeu a noção do tempo! Pergunte que dia é hoje.",
+          "models": [
+            "On est quel jour ?",
+            "Quel jour est-on ?",
+            "C'est quel jour ?",
+            "Quel jour on est ?"
+          ],
+          "mustHave": [
+            "quel jour"
+          ],
+          "help": "On est…",
+          "words": [
+            {
+              "word": "le jour",
+              "pt": "o dia"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "task": "Pergunte à Camille que cor ela prefere.",
+          "models": [
+            "Tu préfères quelle couleur ?",
+            "Quelle couleur tu préfères ?",
+            "Quelle couleur préfères-tu ?"
+          ],
+          "mustHave": [
+            "quelle couleur",
+            "tu préfères (ou préfères-tu)"
+          ],
+          "help": "Tu préfères…",
+          "words": [
+            {
+              "word": "préférer",
+              "pt": "preferir"
+            },
+            {
+              "word": "la couleur",
+              "pt": "a cor"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "task": "Pergunte ao Lucas em que mês é o aniversário dele.",
+          "models": [
+            "Ton anniversaire est en quel mois ?",
+            "En quel mois est ton anniversaire ?",
+            "C'est quel mois, ton anniversaire ?"
+          ],
+          "mustHave": [
+            "ton anniversaire",
+            "quel mois"
+          ],
+          "help": "Ton anniversaire est en…",
+          "words": [
+            {
+              "word": "l'anniversaire",
+              "pt": "o aniversário"
+            },
+            {
+              "word": "le mois",
+              "pt": "o mês"
+            }
+          ]
+        }
+      ],
+      "done": "Com quel, você já pode perguntar quase tudo!"
+    }
+  ]
+}

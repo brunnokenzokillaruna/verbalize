@@ -1,0 +1,224 @@
+{
+  "lessonId": "fr-a1-v6-035",
+  "language": "fr",
+  "tag": "EXPR",
+  "question": "Como dizer “que lindo!” com emoção?",
+  "goal": "Soltar uma exclamação diante de uma coisa linda, boa ou cara.",
+  "startLabel": "Abrir bem os olhos",
+  "newItems": [
+    {
+      "word": "Comme c'est beau !",
+      "pt": "Que lindo!",
+      "kind": "expression"
+    },
+    {
+      "word": "Quel beau chapeau !",
+      "pt": "Que chapéu bonito!",
+      "kind": "expression"
+    },
+    {
+      "word": "Qu'est-ce que c'est cher !",
+      "pt": "Como é caro!",
+      "kind": "expression"
+    },
+    {
+      "word": "Oh là là !",
+      "pt": "Minha nossa!",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "hunch",
+      "label": "Palpite",
+      "cta": "Descobrir o segredo",
+      "title": "“Qu'est-ce que c'est beau !”",
+      "expression": "Qu'est-ce que c'est beau !",
+      "literal": "Parece pergunta. Mas olhe o sinal no fim!",
+      "image": "/images/lessons/visita-fleurs.webp",
+      "item": {
+        "id": "p1",
+        "question": "O que a Camille quer dizer?",
+        "options": [
+          "“O que é isso?”",
+          "“Que lindo!”",
+          "“Isso é bonito?”"
+        ],
+        "answer": 1,
+        "right": "Bom palpite! Com exclamação, a pergunta vira emoção.",
+        "hint": "Ela está pedindo uma informação ou soltando um suspiro?"
+      }
+    },
+    {
+      "type": "origin",
+      "label": "Segredo",
+      "cta": "Escolher a reação",
+      "title": "Quatro jeitos de se empolgar",
+      "subtitle": "Cada carta guarda um segredo. Toque para virar e ouvir!",
+      "cards": [
+        {
+          "phrase": "Comme c'est beau !",
+          "literal": "como é bonito",
+          "meaning": "que lindo!",
+          "story": "Serve para tudo: comme c'est bon !"
+        },
+        {
+          "phrase": "Quel beau chapeau !",
+          "literal": "que bonito chapéu",
+          "meaning": "que chapéu bonito!",
+          "story": "No feminino: quelle belle lampe !"
+        },
+        {
+          "phrase": "Qu'est-ce que c'est cher !",
+          "literal": "o que é que é caro",
+          "meaning": "como é caro!",
+          "story": "Começa pergunta e termina susto!"
+        },
+        {
+          "phrase": "Oh là là !",
+          "literal": "oh, lá, lá",
+          "meaning": "minha nossa!",
+          "story": "Alegria ou susto? A voz conta!"
+        }
+      ]
+    },
+    {
+      "type": "register",
+      "label": "Combina?",
+      "cta": "Responder mensagens",
+      "title": "A reação combina?",
+      "subtitle": "Leia a situação e a exclamação. As duas andam juntas?",
+      "items": [
+        {
+          "id": "r1",
+          "to": "À Camille, que mostra um vestido novo",
+          "says": "Quelle belle robe !",
+          "pt": "Que vestido bonito!",
+          "fits": true,
+          "explain": "Robe é feminina, então quelle belle. Ela vai adorar!"
+        },
+        {
+          "id": "r2",
+          "to": "Ao vendedor: a luminária custa um dólar",
+          "says": "Comme c'est cher !",
+          "pt": "Como é caro!",
+          "fits": false,
+          "explain": "Um dólar? Caro não é! Guarde esta para um preço de assustar."
+        },
+        {
+          "id": "r3",
+          "to": "Ao Lucas, que fez uma omelete deliciosa",
+          "says": "Qu'est-ce que c'est bon !",
+          "pt": "Que delícia!",
+          "fits": true,
+          "explain": "C'est bon fala do sabor. O cozinheiro agradece!"
+        },
+        {
+          "id": "r4",
+          "to": "À Camille, que perdeu a chave de casa",
+          "says": "Comme c'est beau !",
+          "pt": "Que lindo!",
+          "fits": false,
+          "explain": "Coitada! Aqui cabe um oh là là, com voz de susto."
+        }
+      ],
+      "scale": {
+        "from": "Calmo",
+        "to": "Empolgado",
+        "marks": [
+          {
+            "phrase": "C'est beau.",
+            "at": 10
+          },
+          {
+            "phrase": "Comme c'est beau !",
+            "at": 54
+          },
+          {
+            "phrase": "Oh là là, comme c'est beau !",
+            "at": 94
+          }
+        ]
+      }
+    },
+    {
+      "type": "chat",
+      "label": "Responder",
+      "cta": "Concluir a lição",
+      "title": "As compras da Camille",
+      "contact": "Camille",
+      "about": "sua amiga, no mercado",
+      "turns": [
+        {
+          "id": "m1",
+          "incoming": "Voilà ma nouvelle robe !",
+          "incomingPt": "Aqui está o meu vestido novo!",
+          "options": [
+            "Quel beau robe !",
+            "Quelle belle robe !",
+            "Quelle robe est belle ?"
+          ],
+          "answer": 1,
+          "hint": "É une robe: quel ou quelle?"
+        },
+        {
+          "id": "m2",
+          "incoming": "Et cette lampe est à neuf cents dollars !",
+          "incomingPt": "E esta luminária custa novecentos dólares!",
+          "options": [
+            "Qu'est-ce que c'est cher !",
+            "Qu'est-ce que c'est ?",
+            "Quel cher !"
+          ],
+          "answer": 0,
+          "hint": "Reaja ao preço. Você já sabe o que é, ela acabou de dizer!"
+        },
+        {
+          "id": "m3",
+          "incoming": "Et voilà Croissant avec un chapeau !",
+          "incomingPt": "E aqui está o Croissant de chapéu!",
+          "options": [
+            "Comme est drôle !",
+            "Quel drôle !",
+            "Comme c'est drôle !"
+          ],
+          "answer": 2,
+          "hint": "Depois de comme, falta uma palavrinha. Lembra da primeira carta?"
+        }
+      ],
+      "last": {
+        "incoming": "Et voici Paris, le soir !",
+        "incomingPt": "E aqui está Paris, à noite!",
+        "prompt": {
+          "id": "m4",
+          "task": "Paris toda iluminada! Diga “que lindo!”.",
+          "models": [
+            "Comme c'est beau !",
+            "Qu'est-ce que c'est beau !",
+            "Oh là là, comme c'est beau !",
+            "Que c'est beau !"
+          ],
+          "mustHave": [
+            "uma exclamação que diga que é bonito, como comme c'est beau"
+          ],
+          "help": "Comme…"
+        }
+      },
+      "done": "Comme c'est beau, o seu francês cheio de emoção!"
+    }
+  ]
+}

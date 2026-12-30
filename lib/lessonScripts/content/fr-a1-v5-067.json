@@ -1,0 +1,350 @@
+{
+  "lessonId": "fr-a1-v5-067",
+  "language": "fr",
+  "tag": "DIAL",
+  "question": "Que tempo faz aí?",
+  "goal": "Falar do tempo e das quatro estações.",
+  "startLabel": "Abrir a janela",
+  "newItems": [
+    {
+      "word": "le printemps",
+      "pt": "a primavera",
+      "kind": "word"
+    },
+    {
+      "word": "l'été",
+      "pt": "o verão",
+      "kind": "word"
+    },
+    {
+      "word": "l'automne",
+      "pt": "o outono",
+      "kind": "word"
+    },
+    {
+      "word": "l'hiver",
+      "pt": "o inverno",
+      "kind": "word"
+    },
+    {
+      "word": "il fait beau",
+      "pt": "o tempo está bom",
+      "kind": "expression"
+    },
+    {
+      "word": "il fait froid",
+      "pt": "está frio",
+      "kind": "expression"
+    },
+    {
+      "word": "il pleut",
+      "pt": "está chovendo",
+      "kind": "expression"
+    },
+    {
+      "word": "il neige",
+      "pt": "está nevando",
+      "kind": "expression"
+    },
+    {
+      "word": "le parc",
+      "pt": "o parque",
+      "kind": "word"
+    }
+  ],
+  "cast": [
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "image": "/images/lessons/rosto-lucas.webp"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "image": "/images/lessons/rosto-camille.webp"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1",
+      "who": "camille",
+      "text": "Allô, Lucas ? Il fait beau ! On mange au parc ?",
+      "pt": "Alô, Lucas? O tempo está bom! Vamos comer no parque?"
+    },
+    {
+      "id": "l2",
+      "who": "lucas",
+      "text": "Super ! J'adore Paris au printemps !",
+      "pt": "Ótimo! Eu adoro Paris na primavera!"
+    },
+    {
+      "id": "l3",
+      "who": "camille",
+      "text": "Oh non… Il pleut !",
+      "pt": "Ah, não… Está chovendo!",
+      "sceneBreak": "Uma hora depois, no parque"
+    },
+    {
+      "id": "l4",
+      "who": "lucas",
+      "text": "J'ai mon parapluie ! À Montréal, au printemps, il neige !",
+      "pt": "Eu estou com o meu guarda-chuva! Em Montreal, na primavera, neva!"
+    },
+    {
+      "id": "l5",
+      "who": "camille",
+      "text": "Au printemps ? Et en hiver ?",
+      "pt": "Na primavera? E no inverno?"
+    },
+    {
+      "id": "l6",
+      "who": "lucas",
+      "text": "En hiver, il fait moins vingt !",
+      "pt": "No inverno, faz vinte graus negativos!"
+    },
+    {
+      "id": "l7",
+      "who": "camille",
+      "text": "Oh là là ! Et tu as froid toute l'année ?",
+      "pt": "Minha nossa! E você passa frio o ano todo?"
+    },
+    {
+      "id": "l8",
+      "who": "lucas",
+      "text": "Non, en été, il fait très chaud !",
+      "pt": "Não, no verão faz muito calor!"
+    },
+    {
+      "id": "l9",
+      "who": "camille",
+      "text": "Et en automne ?",
+      "pt": "E no outono?"
+    },
+    {
+      "id": "l10",
+      "who": "lucas",
+      "text": "En automne, il fait beau. Tout est rouge et jaune !",
+      "pt": "No outono, o tempo é bom. Tudo fica vermelho e amarelo!"
+    },
+    {
+      "id": "l11",
+      "who": "camille",
+      "text": "Moi, aujourd'hui, je préfère le café… Il fait froid ici !",
+      "pt": "Eu, hoje, prefiro o café… Está frio aqui!"
+    },
+    {
+      "id": "l12",
+      "who": "lucas",
+      "text": "Un chocolat chaud ? On y va !",
+      "pt": "Um chocolate quente? Vamos lá!"
+    }
+  ],
+  "scene": null,
+  "stages": [
+    {
+      "type": "listen",
+      "label": "Ouvir",
+      "cta": "Já entendi a cena",
+      "title": "Feche os olhos e ouça",
+      "subtitle": "A Camille quer almoçar no parque. O céu de Paris tem outros planos! Só escute.",
+      "image": "/images/lessons/musica-tema-18.webp",
+      "prompt": "Quais destas palavras apareceram?",
+      "options": [
+        "parapluie",
+        "printemps",
+        "gare",
+        "hiver",
+        "fromage",
+        "chocolat"
+      ],
+      "answers": [
+        "parapluie",
+        "printemps",
+        "hiver",
+        "chocolat"
+      ]
+    },
+    {
+      "type": "guess",
+      "label": "Adivinhar",
+      "cta": "Ler o diálogo",
+      "title": "O que você entendeu?",
+      "image": "/images/lessons/musica-tema-18.webp",
+      "items": [
+        {
+          "id": "q1",
+          "question": "O que atrapalha o almoço no parque?",
+          "options": [
+            "A chuva",
+            "O vento",
+            "O frio de vinte graus negativos"
+          ],
+          "answer": 0,
+          "right": "Que ouvido! Il pleut: está chovendo.",
+          "hint": "Olhe o que o Lucas leva na mão, na imagem."
+        },
+        {
+          "id": "q2",
+          "question": "Como é o inverno em Montreal?",
+          "options": [
+            "Faz 20 graus",
+            "Faz 20 graus negativos",
+            "Chove o tempo todo"
+          ],
+          "answer": 1,
+          "right": "Brrr! Moins vingt é vinte graus negativos.",
+          "hint": "Moins é a palavrinha de huit heures moins le quart. Ela tira!"
+        },
+        {
+          "id": "q3",
+          "question": "Onde a conversa termina?",
+          "options": [
+            "No parque",
+            "Em casa",
+            "No café"
+          ],
+          "answer": 2,
+          "right": "Na mosca! Com um chocolate bem quentinho.",
+          "hint": "Que lugar tem chocolate quente e teto?"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "label": "Ler",
+      "cta": "Assumir um papel",
+      "title": "Agora leia e confira",
+      "notes": [
+        {
+          "line": "l1",
+          "phrase": "Il fait beau",
+          "pt": "“O tempo está bom”. Ao pé da letra: ele faz bonito."
+        },
+        {
+          "line": "l2",
+          "phrase": "au printemps",
+          "pt": "“Na primavera”. É a única estação com au."
+        },
+        {
+          "line": "l3",
+          "phrase": "Il pleut",
+          "pt": "“Está chovendo”. Uma palavra só para chover, e pronto."
+        },
+        {
+          "line": "l4",
+          "phrase": "il neige",
+          "pt": "“Neva” ou “está nevando”. Em Montreal, até na primavera!"
+        },
+        {
+          "line": "l6",
+          "phrase": "il fait moins vingt",
+          "pt": "“Faz vinte negativos”. Moins é menos."
+        },
+        {
+          "line": "l8",
+          "phrase": "en été",
+          "pt": "“No verão”. O calor de Montreal também surpreende!"
+        },
+        {
+          "line": "l10",
+          "phrase": "En automne",
+          "pt": "“No outono”. O m é mudo: “otón”."
+        }
+      ],
+      "tip": "Só a primavera leva au: au printemps. As outras levam en: en été, en automne, en hiver."
+    },
+    {
+      "type": "act",
+      "label": "Atuar",
+      "cta": "Concluir a lição",
+      "title": "Agora é com você",
+      "setup": "A Camille liga para saber como está o tempo no Brasil.",
+      "speaker": "camille",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "camille",
+          "cue": "Allô ! Il fait beau au Brésil ?",
+          "cuePt": "Alô! O tempo está bom no Brasil?",
+          "task": "Diga que sim, e que está calor.",
+          "model": "Oui, il fait chaud !",
+          "alsoOk": [
+            "Oui, il fait beau et il fait chaud.",
+            "Oui, il fait très chaud !"
+          ],
+          "mustHave": [
+            "oui",
+            "il fait chaud"
+          ],
+          "help": "Oui, il fait…"
+        },
+        {
+          "id": "t2",
+          "speaker": "camille",
+          "cue": "Super ! Ici, il fait froid.",
+          "cuePt": "Que bom! Aqui está frio.",
+          "task": "Pergunte se está chovendo.",
+          "model": "Il pleut ?",
+          "alsoOk": [
+            "Il pleut à Paris ?",
+            "Et il pleut ?"
+          ],
+          "mustHave": [
+            "uma pergunta com il pleut"
+          ],
+          "help": "Il…"
+        },
+        {
+          "id": "t3",
+          "speaker": "camille",
+          "cue": "Oui, beaucoup ! Et j'aime le parc…",
+          "cuePt": "Sim, muito! E eu gosto do parque…",
+          "task": "Console a sua amiga: sugira ir ao café.",
+          "model": "On va au café ?",
+          "alsoOk": [
+            "Au café !",
+            "On va au café !"
+          ],
+          "mustHave": [
+            "au café"
+          ],
+          "help": "On va…"
+        },
+        {
+          "id": "t4",
+          "speaker": "camille",
+          "cue": "Bonne idée ! Tu préfères l'été ou l'hiver ?",
+          "cuePt": "Boa ideia! Você prefere o verão ou o inverno?",
+          "task": "Responda com a sua preferência.",
+          "model": "Je préfère l'été.",
+          "alsoOk": [
+            "Je préfère l'hiver.",
+            "Moi, je préfère l'été !"
+          ],
+          "mustHave": [
+            "je préfère",
+            "l'été ou l'hiver"
+          ],
+          "help": "Je préfère…"
+        },
+        {
+          "id": "t5",
+          "speaker": "camille",
+          "cue": "Moi, j'adore le printemps !",
+          "cuePt": "Eu adoro a primavera!",
+          "task": "Diga: eu também!",
+          "model": "Moi aussi !",
+          "alsoOk": [
+            "Moi aussi, j'adore le printemps !",
+            "Moi aussi, j'aime le printemps."
+          ],
+          "mustHave": [
+            "moi aussi"
+          ],
+          "help": "Moi…"
+        }
+      ],
+      "done": "Você já sabe puxar a conversa preferida de todo elevador do mundo!"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "lessonId": "fr-a1-v5-078",
+  "language": "fr",
+  "tag": "MISS",
+  "question": "Você consegue guiar uma turista?",
+  "goal": "Explicar onde ficam três lugares e despedir-se com simpatia.",
+  "startLabel": "Abrir o mapa",
+  "newItems": [
+    {
+      "word": "Prenez la deuxième rue à droite.",
+      "pt": "Pegue a segunda rua à direita.",
+      "kind": "expression"
+    },
+    {
+      "word": "C'est tout près.",
+      "pt": "É bem pertinho.",
+      "kind": "expression"
+    }
+  ],
+  "cast": [
+    {
+      "id": "agente",
+      "name": "Agente",
+      "image": "/images/lessons/rosto-agente.webp"
+    }
+  ],
+  "dialogue": [],
+  "scene": null,
+  "stages": [
+    {
+      "type": "briefing",
+      "label": "Briefing",
+      "cta": "Aceitar a missão",
+      "title": "Hoje o guia é você!",
+      "subtitle": "A atendente do aeroporto está passeando no seu bairro e se perdeu. Ajude!",
+      "image": "/images/lessons/cidade-praca.webp",
+      "board": [],
+      "objectives": [
+        {
+          "id": "padaria",
+          "label": "Explicar onde fica a padaria"
+        },
+        {
+          "id": "museu",
+          "label": "Explicar onde fica o museu"
+        },
+        {
+          "id": "estacao",
+          "label": "Mostrar o caminho da estação"
+        }
+      ],
+      "backpack": [
+        {
+          "word": "à côté de",
+          "pt": "ao lado de"
+        },
+        {
+          "word": "en face de",
+          "pt": "em frente a"
+        },
+        {
+          "word": "la pharmacie",
+          "pt": "a farmácia"
+        },
+        {
+          "word": "cinq minutes à pied",
+          "pt": "cinco minutos a pé"
+        },
+        {
+          "word": "la deuxième rue",
+          "pt": "a segunda rua"
+        },
+        {
+          "word": "c'est tout près",
+          "pt": "é bem pertinho"
+        }
+      ]
+    },
+    {
+      "type": "mission",
+      "label": "Conversa",
+      "cta": "Ver o resultado",
+      "title": "Na rua, com a turista",
+      "speaker": "agente",
+      "turns": [
+        {
+          "id": "t1",
+          "objective": "padaria",
+          "cue": "Bonjour ! Je cherche la boulangerie.",
+          "cuePt": "Bom dia! Estou procurando a padaria.",
+          "prompt": {
+            "task": "Diga que fica ao lado da farmácia.",
+            "models": [
+              "Elle est à côté de la pharmacie.",
+              "La boulangerie est à côté de la pharmacie."
+            ],
+            "mustHave": [
+              "à côté de la pharmacie"
+            ],
+            "help": "Elle est à…"
+          }
+        },
+        {
+          "id": "t2",
+          "objective": "padaria",
+          "cue": "D'accord. C'est loin ?",
+          "cuePt": "Certo. É longe?",
+          "prompt": {
+            "task": "Diga que não, são cinco minutos a pé.",
+            "models": [
+              "Non, cinq minutes à pied.",
+              "Non, c'est à cinq minutes à pied.",
+              "Non, c'est tout près, cinq minutes à pied."
+            ],
+            "mustHave": [
+              "non",
+              "cinq minutes, em palavras ou em algarismos"
+            ],
+            "help": "Non, cinq…"
+          }
+        },
+        {
+          "id": "t3",
+          "objective": "museu",
+          "cue": "Super ! Et le musée, il est où ?",
+          "cuePt": "Ótimo! E o museu, onde fica?",
+          "prompt": {
+            "task": "No mapa, o museu fica em frente à padaria. Explique!",
+            "models": [
+              "Il est en face de la boulangerie.",
+              "Le musée est en face de la boulangerie.",
+              "En face de la boulangerie !"
+            ],
+            "mustHave": [
+              "en face de la boulangerie (à côté de la mairie também vale)"
+            ],
+            "help": "Il est en…"
+          }
+        },
+        {
+          "id": "t4",
+          "objective": "estacao",
+          "cue": "Et pour aller à la gare ?",
+          "cuePt": "E para ir à estação?",
+          "prompt": {
+            "task": "Mande pegar a segunda rua à direita.",
+            "models": [
+              "Prenez la deuxième rue à droite.",
+              "Tournez dans la deuxième rue à droite.",
+              "C'est la deuxième rue à droite."
+            ],
+            "mustHave": [
+              "la deuxième rue (la 2e rue também vale)",
+              "à droite"
+            ],
+            "help": "Prenez la…"
+          }
+        },
+        {
+          "id": "t5",
+          "objective": "estacao",
+          "cue": "Merci beaucoup, c'est très gentil !",
+          "cuePt": "Muito obrigada, é muita gentileza!",
+          "prompt": {
+            "task": "Responda ao obrigado e deseje um bom dia.",
+            "models": [
+              "Je vous en prie. Bonne journée !",
+              "De rien, bonne journée !"
+            ],
+            "mustHave": [
+              "je vous en prie ou de rien",
+              "bonne journée"
+            ],
+            "help": "Je vous…"
+          }
+        }
+      ],
+      "done": "Ela comprou pão, viu quadros e não perdeu o trem. Tudo graças a você!"
+    },
+    {
+      "type": "outcome",
+      "label": "Resultado",
+      "cta": "Concluir a lição",
+      "title": "Missão cumprida",
+      "subtitle": "Três lugares explicados e uma turista feliz. O bairro inteiro já conhece você!",
+      "tip": "Para guiar alguém, comece por um lugar fácil de ver: en face du musée, à côté de la mairie."
+    }
+  ]
+}

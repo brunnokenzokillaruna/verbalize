@@ -81,6 +81,33 @@ import heureuxHeureuse from './content/fr-a1-v6-027.json';
 import blancBlanche from './content/fr-a1-v6-028.json';
 import unBelHomme from './content/fr-a1-v6-029.json';
 import quemEQuemNaFoto from './content/fr-a1-v6-030.json';
+import cEstTropCher from './content/fr-a1-v6-031.json';
+import tresOuBeaucoup from './content/fr-a1-v6-032.json';
+import tropDe from './content/fr-a1-v6-033.json';
+import payerEssayer from './content/fr-a1-v6-034.json';
+import commeCEstBeau from './content/fr-a1-v6-035.json';
+import marcarUmEncontro from './content/fr-a1-v5-061.json';
+import osMeses from './content/fr-a1-v5-062.json';
+import quatorzeJuillet from './content/fr-a1-v5-063.json';
+import quelJour from './content/fr-a1-v5-064.json';
+import hierAujourdhuiDemain from './content/fr-a1-v5-065.json';
+import minhaAgenda from './content/fr-a1-v5-066.json';
+import queTempoFaz from './content/fr-a1-v5-067.json';
+import faire from './content/fr-a1-v5-068.json';
+import ilFaitBeau from './content/fr-a1-v5-069.json';
+import estCeQue from './content/fr-a1-v5-070.json';
+import oRFrances from './content/fr-a1-v5-071.json';
+import pedindoDirecoes from './content/fr-a1-v5-073.json';
+import lugaresDaCidade from './content/fr-a1-v5-074.json';
+import tournezAGauche from './content/fr-a1-v5-075.json';
+import aCoteDe from './content/fr-a1-v5-076.json';
+import laDeuxiemeRue from './content/fr-a1-v5-077.json';
+import guiarUmTurista from './content/fr-a1-v5-078.json';
+import oQueVoceFaz from './content/fr-a1-v5-079.json';
+import profissoes from './content/fr-a1-v5-080.json';
+import quiQuestCeQue from './content/fr-a1-v5-081.json';
+import quandComment from './content/fr-a1-v5-082.json';
+import jeViensDuBresil from './content/fr-a1-v5-083.json';
 import escola from './content/fr-b1-v5-299.json';
 import { parseLessonScript } from './check';
 import { hasLessonScript } from './ids';
@@ -172,6 +199,33 @@ const SEEDS: Record<string, unknown> = Object.fromEntries(
     blancBlanche,
     unBelHomme,
     quemEQuemNaFoto,
+    cEstTropCher,
+    tresOuBeaucoup,
+    tropDe,
+    payerEssayer,
+    commeCEstBeau,
+    marcarUmEncontro,
+    osMeses,
+    quatorzeJuillet,
+    quelJour,
+    hierAujourdhuiDemain,
+    minhaAgenda,
+    queTempoFaz,
+    faire,
+    ilFaitBeau,
+    estCeQue,
+    oRFrances,
+    pedindoDirecoes,
+    lugaresDaCidade,
+    tournezAGauche,
+    aCoteDe,
+    laDeuxiemeRue,
+    guiarUmTurista,
+    oQueVoceFaz,
+    profissoes,
+    quiQuestCeQue,
+    quandComment,
+    jeViensDuBresil,
     escola,
   ].map((s) => [s.lessonId, s]),
 );
