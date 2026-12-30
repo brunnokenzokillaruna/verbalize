@@ -43,6 +43,8 @@ assert.deepEqual(
   topicsOfLesson(gender.lessonId).map((t) => t.id),
   ['genero'],
 );
+for (const topic of GRAMMAR_TOPICS.filter((t) => t.extra))
+  assert.ok(!topicsOfLesson(topic.lessonId).includes(topic), `${topic.id}: its lesson does not teach it`);
 assert.deepEqual(topicsOfLesson(future.lessonId), [], 'a lesson never points at an unwritten page');
 
 // ── Marks ────────────────────────────────────────────────────────────────────
@@ -68,6 +70,7 @@ for (const page of pages) {
   assert.ok(getGrammarTopic(page.id), `${page.id} is in the map`);
   const ids = page.sections.map((s) => s.id);
   assert.equal(new Set(ids).size, ids.length, `${page.id}: section ids are unique`);
+  assert.ok(ids.includes('excecoes'), `${page.id}: warns about the exceptions`);
   assert.ok(!ids.includes('treino'), `${page.id}: "treino" is the practice`);
 
   for (const item of page.practice) {

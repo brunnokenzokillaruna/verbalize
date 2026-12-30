@@ -9,6 +9,7 @@ const byLesson = [...GRAMMAR_TOPICS].sort((a, b) => openingLessonNumber(a) - ope
 export function renderGrammarMap(): string {
   const written = GRAMMAR_TOPICS.filter((t) => WRITTEN_TOPIC_IDS.has(t.id)).length;
   const pairs = GRAMMAR_TOPICS.filter((t) => t.kind === 'par').length;
+  const extras = GRAMMAR_TOPICS.filter((t) => t.extra).length;
   const next = byLesson.find((t) => !WRITTEN_TOPIC_IDS.has(t.id));
   return [
     '# Mapa da gramática',
@@ -19,7 +20,8 @@ export function renderGrammarMap(): string {
       `${written} prontos, ${GRAMMAR_TOPICS.length - written} faltando.` +
       (next ? ` Próximo: ${next.title} (\`${next.id}\`).` : ''),
     '',
-    'Um assunto abre quando o aluno chega à lição indicada.',
+    `Um assunto abre quando o aluno chega à lição indicada. Os ${extras} marcados com ➕ vão além das lições: ` +
+      'preparam para viver fora e abrem quando o aluno já tem vocabulário para eles.',
     ...Object.entries(GRAMMAR_CHAPTERS).flatMap(([chapter, name]) => [
       '',
       `## ${name}`,
@@ -32,7 +34,7 @@ export function renderGrammarMap(): string {
           const lesson = getLessonById(t.lessonId);
           return (
             `| ${WRITTEN_TOPIC_IDS.has(t.id) ? '✅ Pronto' : '⬜ Falta'} | ${t.kind === 'par' ? 'Par' : 'Guia'} ` +
-            `| ${t.title} | ${t.covers} | ${openingLessonNumber(t)} | ${lesson?.theme} (${lesson?.level}) |`
+            `| ${t.title}${t.extra ? ' ➕' : ''} | ${t.covers} | ${openingLessonNumber(t)} | ${lesson?.theme} (${lesson?.level}) |`
           );
         }),
     ]),

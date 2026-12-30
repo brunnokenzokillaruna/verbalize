@@ -15,7 +15,7 @@ export async function loadGrammarPage(id: string): Promise<GrammarPage | null> {
   return load ? ((await load()).default as GrammarPage) : null;
 }
 
-/** Written pages that a lesson opens: the "Aprofundar" of its last screen. */
+/** Written pages about what a lesson teaches: the "Aprofundar" of its last screen. */
 export function topicsOfLesson(lessonId: string): GrammarTopic[] {
-  return GRAMMAR_TOPICS.filter((t) => t.lessonId === lessonId && WRITTEN_TOPIC_IDS.has(t.id));
+  return GRAMMAR_TOPICS.filter((t) => t.lessonId === lessonId && !t.extra && WRITTEN_TOPIC_IDS.has(t.id));
 }

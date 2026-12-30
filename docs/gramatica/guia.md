@@ -9,7 +9,9 @@ A lição mostra a regra em poucos minutos. A página de gramática explica com 
 3. **Um assunto abre quando o aluno chega à lição dele** (`lessonId` em `lib/grammarGuide/map.ts`). Um par abre na última lição de que depende.
 4. **Só usa o que já foi ensinado** até essa lição. Palavra ou estrutura nova vem com tradução, e nunca é cobrada no treino sem ter aparecido.
 5. **Não contradiz a lição.** Leia o roteiro dela antes, e use a mesma regra e as mesmas traduções.
-6. O português segue o [guia das lições](../licoes/guia.md): falado, do Brasil, sem termo técnico. As falas do Tuca também.
+6. **Toda página avisa as exceções**, numa seção de id `excecoes`: não todas, só as que o aluno vai encontrar, com tradução. `{la mer}` é feminina e não termina em “e”.
+7. **A lista não se limita às lições.** O objetivo é preparar para um intercâmbio. Um assunto sem lição entra no mapa com `extra(…)`, ligado à lição em que o aluno já tem vocabulário para ele. Não aparece em “Aprofundar”, porque a lição não o ensina.
+8. O português segue o [guia das lições](../licoes/guia.md): falado, do Brasil, sem termo técnico. As falas do Tuca também.
 
 ## O que tem uma página
 

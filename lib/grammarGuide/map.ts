@@ -5,7 +5,7 @@ import type { LessonDefinition, UserDocument } from '@/types';
 /**
  * Every subject of the grammar guide, written or not, in the order each chapter teaches it.
  * A subject opens when the learner reaches its lesson, so that the guide never runs ahead of
- * the course. docs/gramatica/mapa.md is generated from this list.
+ * the course. Subjects marked `extra` have no lesson of their own. docs/gramatica/mapa.md is generated from this list.
  */
 export const GRAMMAR_CHAPTERS = {
   nomes: 'Nomes e artigos',
@@ -17,6 +17,7 @@ export const GRAMMAR_CHAPTERS = {
   frase: 'Negação e perguntas',
   ligar: 'Ligar as ideias',
   expressoes: 'Expressões e tom',
+  escrita: 'Escrita e som',
 } as const;
 
 export type GrammarChapter = keyof typeof GRAMMAR_CHAPTERS;
@@ -32,6 +33,8 @@ export type GrammarTopic = {
   covers: string;
   /** Lesson that opens it: the last one it depends on. */
   lessonId: string;
+  /** No lesson teaches it: it is here to prepare the learner for life abroad. */
+  extra?: true;
 };
 
 const topic = (
@@ -42,6 +45,9 @@ const topic = (
   covers: string,
   lessonId: string,
 ): GrammarTopic => ({ id, kind, chapter, title, covers, lessonId });
+
+/** A subject that goes beyond the lessons. It opens when the learner has the words for it. */
+const extra = (...args: Parameters<typeof topic>): GrammarTopic => ({ ...topic(...args), extra: true });
 
 export const GRAMMAR_TOPICS: readonly GrammarTopic[] = [
   // nomes
@@ -156,7 +162,7 @@ export const GRAMMAR_TOPICS: readonly GrammarTopic[] = [
   topic('tempos', 'guia', 'subjonctif-formacao', 'O subjonctif: como se forma', 'Verbos regulares e irregulares', 'fr-b1-v5-273'),
   topic('tempos', 'guia', 'subjonctif-usos', 'O subjonctif: quando se usa', 'Vontade, emoção, necessidade e conjunções', 'fr-b1-v5-297'),
   topic('tempos', 'par', 'indicatif-ou-subjonctif', 'Indicatif ou subjonctif?', 'Je pense que × je ne pense pas que, e espérer', 'fr-b2-v5-315'),
-  topic('tempos', 'par', 'que-ou-infinitivo', 'Je veux partir ou je veux que tu partes?', 'Uma pessoa × duas pessoas', 'fr-b1-v6-062'),
+  topic('tempos', 'par', 'que-ou-infinitivo', 'Je veux partir ou je veux que tu partes?', 'O mesmo sujeito × sujeitos diferentes', 'fr-b1-v6-062'),
   topic('tempos', 'guia', 'subjonctif-passe', 'O subjonctif passé', 'Formação e a diferença para o présent', 'fr-c1-v5-387'),
   topic('tempos', 'guia', 'gerondif', 'O gérondif', 'En regardant: ao mesmo tempo e de que jeito', 'fr-b1-v5-278'),
   topic('tempos', 'par', 'gerondif-ou-participe', 'En partant ou partant?', 'Gérondif × participe présent, e ayant fini', 'fr-b2-v5-358'),
@@ -237,7 +243,117 @@ export const GRAMMAR_TOPICS: readonly GrammarTopic[] = [
   topic('expressoes', 'guia', 'expressoes-animais', 'Poser un lapin', 'Expressões idiomáticas com animais', 'fr-b2-v5-374'),
   topic('expressoes', 'guia', 'expressoes-comida', 'Les carottes sont cuites', 'Expressões idiomáticas com comida', 'fr-b2-v5-375'),
   topic('expressoes', 'par', 'registros', 'Familier, courant ou soutenu?', 'A mesma ideia em três tons', 'fr-c1-v5-398'),
-  topic('expressoes', 'guia', 'formulas-formais', 'Veuillez agréer', 'Cartas e e-mails formais', 'fr-c1-v5-400'),];
+  topic('expressoes', 'guia', 'formulas-formais', 'Veuillez agréer', 'Cartas e e-mails formais', 'fr-c1-v5-400'),
+
+  // ── Beyond the lessons ──
+  // nomes
+  extra('nomes', 'guia', 'h-aspirado', "L'hôtel, mas le héros", 'O h que deixa juntar e o h que não deixa, com as palavras mais comuns', 'fr-a1-v5-029'),
+  extra('nomes', 'par', 'dois-generos', 'Le tour ou la tour?', 'Palavras que mudam de sentido com o gênero: le livre, la livre, le poste, la poste', 'fr-a1-v5-074'),
+  extra('nomes', 'guia', 'sem-artigo', 'Je suis médecin: quando não há artigo', 'Profissões, depois de sans e en, e outras expressões sem artigo', 'fr-a1-v5-080'),
+  extra('nomes', 'par', 'corpo-artigo', "J'ai mal à la tête", 'O corpo com le, la e les, onde o português também evita o possessivo', 'fr-a1-v5-105'),
+  extra('nomes', 'par', 'des-ou-de-adjetivo', 'Des bons amis ou de bons amis?', 'Des e de antes de um adjetivo, na escrita e na fala', 'fr-a1-v6-033'),
+  extra('nomes', 'guia', 'partes-e-fracoes', 'La moitié, un tiers, un quart', 'Metade, terço, quarto e a maioria, com o verbo certo', 'fr-a2-v5-161'),
+  // adjetivos
+  extra('adjetivos', 'guia', 'cores', 'As cores e as que não mudam', 'Vert e verte, mas marron, orange e bleu clair sem mudança', 'fr-a1-v5-058'),
+  extra('adjetivos', 'par', 'seul-seulement-juste', 'Seul, seulement ou juste?', 'Sozinho, só e apenas, e o ne… que', 'fr-a2-v5-185'),
+  extra('adjetivos', 'guia', 'meme', 'Le même, même, moi-même', 'Mesmo, até e eu mesmo com uma palavra só', 'fr-a2-v6-057'),
+  extra('adjetivos', 'par', 'tel-ou-pareil', 'Tel, tel que ou pareil?', 'Tal, tal como e parecido', 'fr-b2-v5-365'),
+  extra('adjetivos', 'guia', 'cada-vez-mais', 'De plus en plus, plus… plus', 'Cada vez mais, cada vez menos e quanto mais… mais', 'fr-a2-v5-226'),
+  extra('adjetivos', 'par', 'vite-ou-rapide', 'Vite ou rapide?', 'Rápido para o verbo × rápido para o nome', 'fr-a2-v5-206'),
+  extra('adjetivos', 'guia', 'parler-fort', 'Parler fort, sentir bon', 'Adjetivos que funcionam como advérbio e não mudam', 'fr-a2-v5-206'),
+  extra('adjetivos', 'par', 'autre-ou-encore', 'Un autre ou encore un?', 'Outro diferente × mais um igual', 'fr-a2-v5-226'),
+  // pronomes
+  extra('pronomes', 'guia', 'nimporte-qui', "N'importe qui, n'importe quoi", 'Qualquer um, qualquer coisa, em qualquer lugar', 'fr-b1-v6-071'),
+  extra('pronomes', 'guia', 'quelque-chose-de', 'Quelque chose de bon', "O de que aparece depois de quelque chose, rien, quelqu'un e personne", 'fr-a2-v5-191'),
+  extra('pronomes', 'par', 'soi-ou-lui', 'Soi ou lui-même?', 'Si mesmo em geral × ele mesmo', 'fr-b2-v5-364'),
+  // preposicoes
+  extra('preposicoes', 'par', 'sur-ou-dessus', 'Sur ou dessus? Dans ou dedans?', 'Antes do nome × no lugar do nome, com sous e dessous', 'fr-a1-v5-027'),
+  extra('preposicoes', 'par', 'avec-ou-sans', 'Avec du sucre, sans sucre', 'O artigo depois de avec e a falta dele depois de sans', 'fr-a1-v6-015'),
+  extra('preposicoes', 'par', 'vers-ou-envers', 'Vers ou envers?', 'Em direção a × em relação a uma pessoa', 'fr-a2-v5-197'),
+  extra('preposicoes', 'par', 'en-ou-de-materia', 'En bois ou de bois?', 'De que uma coisa é feita', 'fr-a2-v6-052'),
+  extra('preposicoes', 'par', 'environ-ou-vers', 'Vers, environ ou à peu près?', 'Por volta de com horas e com quantidades', 'fr-a1-v5-065'),
+  extra('preposicoes', 'guia', 'nomes-com-preposicao', 'Besoin de, intérêt pour', 'Nomes e adjetivos com a preposição certa: prêt à, content de, fier de', 'fr-b1-v5-296'),
+  // tempos
+  extra('tempos', 'par', 'avant-de-ou-avant-que', 'Avant de ou avant que?', 'O mesmo sujeito × sujeitos diferentes, com o subjonctif depois de avant que', 'fr-b1-v5-297'),
+  extra('tempos', 'par', 'pour-ou-pour-que', 'Pour ou pour que?', 'Para fazer × para que alguém faça', 'fr-b1-v5-297'),
+  extra('tempos', 'par', 'sans-ou-sans-que', 'Sans ou sans que?', 'Sem fazer × sem que alguém faça', 'fr-b1-v5-297'),
+  // verbos
+  extra('verbos', 'par', 'habiter-ou-vivre', 'Habiter ou vivre?', 'Morar × viver', 'fr-a1-v5-033'),
+  extra('verbos', 'par', 'porter-ou-mettre', 'Porter ou mettre?', 'Estar usando uma roupa × vestir a roupa', 'fr-a1-v5-058'),
+  extra('verbos', 'par', 'prendre-ou-manger', 'Prendre, manger ou déjeuner?', 'Tomar, comer e as refeições na França e no Québec', 'fr-a1-v6-017'),
+  extra('verbos', 'par', 'essayer-ou-gouter', 'Essayer ou goûter?', 'Provar uma roupa × provar uma comida', 'fr-a1-v6-034'),
+  extra('verbos', 'par', 'aimer-ou-aimer-bien', 'Aimer, aimer bien ou adorer?', 'Amar, gostar e a surpresa: aimer bien é mais fraco', 'fr-a1-v5-089'),
+  extra('verbos', 'par', 'appeler-ou-allumer', 'Appeler ou allumer?', 'Os dois “ligar”: para alguém × um aparelho', 'fr-a1-v5-101'),
+  extra('verbos', 'par', 'pouvoir-ou-savoir', 'Pouvoir ou savoir?', 'Poder × saber fazer: je sais nager', 'fr-a1-v5-107'),
+  extra('verbos', 'par', 'sentir-ou-se-sentir', 'Sentir, se sentir ou ressentir?', 'Cheirar, sentir-se e sentir uma emoção', 'fr-a1-v5-089'),
+  extra('verbos', 'par', 'dormir-ou-sendormir', "Dormir, s'endormir ou se coucher?", 'Estar dormindo × pegar no sono × ir para a cama', 'fr-a1-v5-089'),
+  extra('verbos', 'par', 'marcher-ou-aller-a-pied', 'Marcher ou aller à pied?', 'Andar, ir a pé e funcionar: ça marche', 'fr-a1-v5-080'),
+  extra('verbos', 'par', 'chercher-ou-trouver', 'Chercher, trouver ou aller chercher?', 'Procurar, encontrar e buscar', 'fr-a1-v5-074'),
+  extra('verbos', 'par', 'oublier-laisser-perdre', 'Oublier, laisser ou perdre?', 'Esquecer, deixar e perder, e o que dizer quando a coisa ficou no trem', 'fr-a2-v6-050'),
+  extra('verbos', 'par', 'devenir-rester', 'Rester, devenir ou être?', 'Os muitos “ficar” do português', 'fr-a2-v6-056'),
+  extra('verbos', 'par', 'arriver-se-passer', 'Arriver, se passer ou avoir lieu?', 'Chegar e os vários “acontecer”', 'fr-a2-v5-134'),
+  extra('verbos', 'par', 'garder-ou-ranger', 'Garder ou ranger?', 'Ficar com algo × guardar no lugar', 'fr-a2-v5-161'),
+  extra('verbos', 'par', 'enlever-retirer-prendre', 'Enlever, retirer ou prendre?', 'Os muitos “tirar”: roupa, dinheiro, foto', 'fr-a2-v5-176'),
+  extra('verbos', 'par', 'tomber-ou-faire-tomber', 'Tomber, faire tomber ou renverser?', 'Cair, deixar cair e derramar', 'fr-a2-v6-050'),
+  extra('verbos', 'par', 'rendre-ramener-rapporter', 'Rendre, ramener ou rapporter?', 'Devolver e trazer de volta', 'fr-a2-v5-186'),
+  extra('verbos', 'par', 'payer-ou-depenser', 'Payer, dépenser, coûter ou valoir?', 'Pagar, gastar, custar e valer', 'fr-a2-v5-184'),
+  extra('verbos', 'par', 'connaitre-ou-rencontrer', 'Connaître, rencontrer ou retrouver?', 'Conhecer, conhecer pela primeira vez e se encontrar com alguém', 'fr-a2-v5-207'),
+  extra('verbos', 'par', 'emprunter-ou-preter', 'Emprunter, prêter ou louer?', 'Pegar emprestado × emprestar × alugar', 'fr-a2-v5-221'),
+  extra('verbos', 'par', 'passer-ou-reussir', 'Passer ou réussir un examen?', 'Fazer a prova × passar na prova', 'fr-a2-v5-221'),
+  extra('verbos', 'par', 'assister-ou-aider', 'Assister à, aider ou regarder?', 'Estar presente × ajudar × ver', 'fr-a2-v5-221'),
+  extra('verbos', 'par', 'commencer-par-ou-a', 'Commencer à ou commencer par? Finir de ou finir par?', 'Começar a × começar por, terminar de × acabar fazendo', 'fr-a2-v5-221'),
+  extra('verbos', 'par', 'utiliser-ou-servir', 'Utiliser, se servir de ou servir à?', 'Usar × servir para', 'fr-a2-v5-221'),
+  extra('verbos', 'par', 'entendre-dire-ou-parler', 'Entendre dire ou entendre parler?', 'Ouvir dizer que × ouvir falar de', 'fr-a2-v5-221'),
+  extra('verbos', 'par', 'suivre-ou-prendre-un-cours', 'Suivre un cours, obtenir un diplôme', 'Os verbos da vida de estudante, da matrícula ao diploma', 'fr-b1-v5-296'),
+  // frase
+  extra('frase', 'guia', 'ne-pas-infinitivo', 'Ne pas fumer', 'A negação antes do infinitivo: proibições, conselhos e avisos', 'fr-a2-v5-209'),
+  extra('frase', 'guia', 'ne-que', "Je n'ai que dix dollars", 'Ne… que quer dizer só, e não nega', 'fr-a2-v5-185'),
+  extra('frase', 'guia', 'combien', 'Combien, combien de', 'Perguntar preço e quantidade', 'fr-a1-v5-051'),
+  extra('frase', 'guia', 'depuis-quand', 'Depuis quand? Ça fait combien de temps?', 'Perguntar desde quando e há quanto tempo, e responder', 'fr-a2-v5-195'),
+  // ligar
+  extra('ligar', 'par', 'parce-que-ou-a-cause-de', 'Parce que ou à cause de?', 'Antes de uma frase × antes de um nome', 'fr-b1-v5-261'),
+  extra('ligar', 'par', 'enfin-ou-finalement', 'Enfin, finalement ou à la fin?', 'Até que enfim × no fim das contas × no final', 'fr-a2-v5-136'),
+  extra('ligar', 'par', 'des-que-ou-depuis-que', 'Dès que, depuis que ou tant que?', 'Assim que × desde que × enquanto', 'fr-b1-v5-243'),
+  extra('ligar', 'par', 'plutot-ou-plus-tot', 'Plutôt ou plus tôt?', 'De preferência × mais cedo', 'fr-a2-v5-206'),
+  extra('ligar', 'par', 'sinon-ou-sauf', 'Sinon, sauf ou à moins que?', 'Senão, exceto e a não ser que', 'fr-b1-v6-071'),
+  // expressoes
+  extra('expressoes', 'par', 'numero-ou-nombre', 'Nombre, numéro ou chiffre?', 'Quantidade × número de telefone ou de quarto × algarismo', 'fr-a1-v6-003'),
+  extra('expressoes', 'par', 'ami-ou-copain', 'Ami, copain ou petit ami?', 'Amigo, amigo de turma e namorado, e o que mon copain dá a entender', 'fr-a1-v5-032'),
+  extra('expressoes', 'par', 'tot-ou-en-avance', 'Tôt ou en avance? Tard ou en retard?', 'Cedo e tarde no dia × antes e depois da hora marcada', 'fr-a1-v5-039'),
+  extra('expressoes', 'par', 'fois-ou-temps', 'Fois, temps ou heure?', 'Vez, tempo e hora', 'fr-a1-v5-065'),
+  extra('expressoes', 'par', 'ce-soir-ou-cette-nuit', 'Soir, soirée ou nuit?', 'A noite de sair e jantar × a noite de dormir', 'fr-a1-v5-065'),
+  extra('expressoes', 'par', 'place-ou-endroit', 'Place, endroit ou lieu?', 'Praça, lugar para sentar e lugar em geral', 'fr-a1-v5-074'),
+  extra('expressoes', 'par', 'ici-ou-la', 'Ici, là ou là-bas?', 'Aqui, aí e lá, e por que je suis là quer dizer estou aqui', 'fr-a1-v5-027'),
+  extra('expressoes', 'par', 'travail-ou-emploi', 'Travail, emploi, métier ou boulot?', 'Trabalho, emprego, profissão e a palavra da conversa', 'fr-a1-v5-080'),
+  extra('expressoes', 'par', 'classe-ou-cours', 'Classe, cours ou leçon?', 'Turma, aula e lição', 'fr-a1-v6-040'),
+  extra('expressoes', 'par', 'gens-ou-personnes', 'Gens, personnes, monde ou peuple?', 'As pessoas em geral × pessoas que se contam × gente × povo', 'fr-a1-v6-043'),
+  extra('expressoes', 'par', 'argent-ou-monnaie', 'Argent, monnaie ou liquide?', 'Dinheiro × troco × dinheiro vivo', 'fr-a2-v5-184'),
+  extra('expressoes', 'par', 'franca-ou-quebec', 'França ou Québec?', 'Déjeuner, blonde, magasiner e outras palavras que mudam de um lugar para o outro', 'fr-a1-v5-119'),
+  extra('expressoes', 'guia', 'bonjour-e-despedidas', 'Bonjour, salut, bonne soirée', 'A hora certa de cada saudação e de cada despedida', 'fr-a1-v6-023'),
+  extra('expressoes', 'guia', 'palavrinhas-da-conversa', 'Bon, ben, du coup, voilà', 'As palavrinhas que ligam a conversa e o que cada uma faz', 'fr-a2-v5-149'),
+  extra('expressoes', 'guia', 'ca-va-ca-marche', 'Ça va, ça marche, ça dépend', 'As respostas prontas com ça', 'fr-a2-v5-149'),
+  extra('expressoes', 'guia', 'emails', 'Bonjour Madame: e-mails do dia a dia', 'Abrir e fechar um e-mail para a escola, o proprietário ou o chefe', 'fr-a2-v5-218'),
+  extra('expressoes', 'guia', 'abreviacoes', 'La fac, le resto, à plus', 'Palavras encurtadas e mensagens de celular', 'fr-a2-v5-206'),
+  extra('expressoes', 'par', 'falsos-amigos-estudos', 'Falsos amigos da faculdade e do trabalho', 'Collège, baccalauréat, stage, formation e outras armadilhas de intercâmbio', 'fr-b1-v5-296'),
+  // escrita
+  extra('escrita', 'par', 'a-ou-a-com-acento', 'A ou à? Ou ou où? Et ou est?', 'Palavras pequenas que se confundem na escrita, e um teste para cada uma', 'fr-a1-v5-017'),
+  extra('escrita', 'par', 'son-ou-sont', 'Son ou sont? On ou ont?', 'O possessivo, o pronome e os verbos être e avoir', 'fr-a1-v5-035'),
+  extra('escrita', 'par', 'mais-mes-met', 'Mais, mes, met ou mets?', 'Mas, meus e o verbo mettre', 'fr-a1-v6-023'),
+  extra('escrita', 'par', 'peu-peut-peux', 'Peu, peut ou peux?', 'Pouco × pode × posso', 'fr-a1-v5-089'),
+  extra('escrita', 'par', 'er-ou-e', 'Parler, parlé ou parlez?', 'O mesmo som em três formas, e um teste para escolher', 'fr-a2-v5-124'),
+  extra('escrita', 'par', 'ces-ses-cest', "Ces, ses, c'est ou s'est?", 'Estes, os dele, é e o passado dos verbos com se', 'fr-a2-v5-135'),
+  extra('escrita', 'par', 'la-la-la', "La, là ou l'a?", 'O artigo, o lugar e o pronome com avoir', 'fr-a2-v5-165'),
+  extra('escrita', 'par', 'leur-ou-leurs', 'Leur ou leurs?', 'Lhes nunca leva -s × deles pode levar', 'fr-a2-v5-170'),
+  extra('escrita', 'par', 'quel-ou-quelle', "Quel, quelle ou qu'elle?", 'Qual × que ela', 'fr-b1-v5-255'),
+  extra('escrita', 'par', 'quand-ou-quant', "Quand, quant ou qu'en?", 'Quando × quanto a × que com en', 'fr-b2-v5-364'),
+  extra('escrita', 'guia', 'acentos', 'Os acentos e o trema: é, è, ê, ë', 'O som do é e do è, o que o trema separa e quando o acento muda a palavra', 'fr-a1-v5-041'),
+  extra('escrita', 'guia', 'elisao', "J'ai, l'hôtel, d'eau", "Quem perde a vogal, quem não perde, e s'il", 'fr-a1-v5-023'),
+  extra('escrita', 'guia', 'liaison', 'Les amis: a ligação dos sons', 'A ligação obrigatória, a proibida e a opcional', 'fr-a1-v5-029'),
+  extra('escrita', 'guia', 'cedilha-e-g', 'Ça, nous mangeons', 'Ç e ge para manter o som', 'fr-a1-v6-017'),
+  extra('escrita', 'guia', 'maiusculas', 'Un Français parle français', 'Maiúscula para o povo e minúscula para a língua, os dias e os meses', 'fr-a1-v5-117'),
+  extra('escrita', 'guia', 'letras-mudas', 'As letras que não se ouvem', 'As consoantes do fim, o e mudo e as que quase sempre soam', 'fr-a1-v5-027'),
+  extra('escrita', 'guia', 'vogais-nasais', 'Un, on, an, in', 'Os sons nasais que mudam a palavra: vent, vin, vont', 'fr-a1-v5-020'),
+];
 
 export function getGrammarTopic(id: string): GrammarTopic | null {
   return GRAMMAR_TOPICS.find((t) => t.id === id) ?? null;

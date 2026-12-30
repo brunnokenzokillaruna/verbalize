@@ -47,7 +47,7 @@
               "cells": [
                 "Dono",
                 "depois de {être}",
-                "entre duas coisas"
+                "entre a coisa e o dono"
               ]
             },
             {
@@ -156,7 +156,7 @@
           "type": "versus",
           "sides": [
             {
-              "head": "Entre duas coisas: de",
+              "head": "Entre a coisa e o dono: de",
               "fr": "C'est le sac [de] Lucas.",
               "pt": "É a mochila do Lucas.",
               "why": "{De} liga o objeto ao dono."
@@ -324,6 +324,86 @@
       ]
     },
     {
+      "id": "excecoes",
+      "label": "Exceções",
+      "title": "Quatro casos que fogem",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**1. Cidades que já têm artigo no nome.** São poucas. O {Le} se junta, como sempre. O {La} fica inteiro:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Cidade",
+            "À",
+            "De"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{Le Havre}",
+                "{[au] Havre}",
+                "{[du] Havre}"
+              ],
+              "say": "au Havre, du Havre"
+            },
+            {
+              "cells": [
+                "{Le Mans}",
+                "{[au] Mans}",
+                "{[du] Mans}"
+              ],
+              "say": "au Mans, du Mans"
+            },
+            {
+              "cells": [
+                "{La Rochelle}",
+                "{[à] La Rochelle}",
+                "{[de] La Rochelle}"
+              ],
+              "say": "à La Rochelle, de La Rochelle"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**2. Gente pede outra palavra.** Para ir à casa ou ao consultório de alguém, o francês não usa {à}. Usa {chez}:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Je vais [chez] Camille.",
+              "pt": "Eu vou à casa da Camille."
+            },
+            {
+              "fr": "Je vais [chez] le médecin.",
+              "pt": "Eu vou ao médico.",
+              "note": "Na conversa, há quem diga {au médecin}. Prefira {chez}."
+            },
+            {
+              "fr": "Je vais [à la] pharmacie.",
+              "pt": "Eu vou à farmácia.",
+              "note": "Farmácia é um lugar, então volta o {à}."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**3. Alguns “h” funcionam como consoante.** O “h” nunca faz som, mas antes destas palavras não se usa {l'} nem {d'}. Compare {l'hôtel} e {le hall} (saguão): {[de l']hôtel}, mas {[du] hall}. O dicionário avisa quais são."
+        },
+        {
+          "type": "text",
+          "text": "**4. Sobrenome não se mistura.** Quando o {Le} faz parte do sobrenome, ele fica inteiro: {un livre [de] Le Clézio} (um livro do escritor Le Clézio)."
+        },
+        {
+          "type": "tip",
+          "text": "Guarde só o primeiro e o segundo por enquanto. São os que você mais vai usar viajando!"
+        }
+      ]
+    },
+    {
       "id": "erros",
       "label": "Erros comuns",
       "title": "As armadilhas do brasileiro",
@@ -470,6 +550,19 @@
       "answer": "à",
       "hint": "A xícara está vazia. O que importa é para que ela serve.",
       "right": "Você pegou a ideia! Vazia ou cheia, {une tasse à café} é o tipo de xícara."
+    },
+    {
+      "id": "p9",
+      "sentence": "Le train va ___ Havre.",
+      "pt": "O trem vai para Le Havre.",
+      "options": [
+        "à",
+        "au",
+        "à le"
+      ],
+      "answer": "au",
+      "hint": "Esta cidade tem {Le} no nome, e {à} se junta com {le}.",
+      "right": "Exato! {À} e {Le Havre} viram {au Havre}."
     }
   ],
   "sources": [
@@ -497,6 +590,26 @@
       "name": "Lawless French, Contractions",
       "url": "https://www.lawlessfrench.com/grammar/contractions/",
       "checks": "Au, aux, du, des e o que não se junta"
+    },
+    {
+      "name": "Académie française, nomes de cidades com artigo",
+      "url": "https://dictionnaire-academie.fr/article/QDL058",
+      "checks": "Du Havre, au Touquet"
+    },
+    {
+      "name": "Lawless French, Contractions with Proper Nouns",
+      "url": "https://www.lawlessfrench.com/pronunciation/contractions-with-proper-nouns/",
+      "checks": "Cidades juntam, sobrenomes não"
+    },
+    {
+      "name": "Office québécois de la langue française, h aspiré",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22203/la-prononciation/prononciation-de-certaines-lettres/la-prononciation-du-h-aspire",
+      "checks": "Hall tem h aspirado"
+    },
+    {
+      "name": "Office québécois de la langue française, aller à e aller chez",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22018/la-syntaxe/les-prepositions/preposition-apres-un-verbe/prepositions-a-employer-apres-le-verbe-aller",
+      "checks": "Chez para pessoas, à para lugares, au médecin familiar"
     }
   ],
   "checkedAt": "2026-12-30"
