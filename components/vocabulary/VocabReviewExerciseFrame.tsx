@@ -46,7 +46,7 @@ export function VocabReviewExerciseFrame({
             <p className="text-text-secondary truncate text-[15px]">{hidden ? 'Qual é a palavra?' : translation}</p>
           )}
         </div>
-        {!hidden && <AudioPlayerButton text={word} language={language} size="md" />}
+        {!hidden && <AudioPlayerButton text={word} language={language} size="md" savedWord />}
       </div>
 
       <h2 className="rv-title mt-1">{typeMeta.hint}</h2>

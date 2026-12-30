@@ -158,7 +158,7 @@ export function VisualReviewSession({
             <p className="rv-label">Qual imagem mostra</p>
             <h2 className="rv-title break-words">{exercise.data.targetWord}</h2>
           </div>
-          <AudioPlayerButton text={exercise.data.targetWord} language={language} size="lg" />
+          <AudioPlayerButton text={exercise.data.targetWord} language={language} size="lg" savedWord />
         </div>
 
         <ImageMatchExercise

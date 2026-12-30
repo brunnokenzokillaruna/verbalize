@@ -6,7 +6,7 @@ import { Check, RotateCw, X } from 'lucide-react';
 import { AudioPlayerButton } from '@/components/lesson/AudioPlayerButton';
 import { useAudio } from '@/hooks/useAudio';
 import { useReviewSoundFeedback } from '@/hooks/useReviewSoundFeedback';
-import { getStudioVoiceName } from '@/lib/voiceConfig';
+import { getWordVoice } from '@/lib/voiceConfig';
 import { ReviewReady } from './ReviewReady';
 import { ReviewSessionShell } from './ReviewSessionShell';
 import { ReviewResultsScreen } from './ReviewResultsScreen';
@@ -61,7 +61,7 @@ export function FlashcardReviewSession({
   const [streak, setStreak] = useState(0);
   const touchStartX = useRef<number | null>(null);
   const exitTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const { speak, stop: stopAudio } = useAudio(getStudioVoiceName(language));
+  const { speak, stop: stopAudio } = useAudio(getWordVoice(language));
   const { playAnswer, playCombo, playTap } = useReviewSoundFeedback();
   const total = items.length;
   const currentItem = state === 'running' ? items[currentIdx] : null;
@@ -268,7 +268,7 @@ export function FlashcardReviewSession({
                 </p>
                 {direction === 'fr-to-pt' && (
                   <span onClick={(e) => e.stopPropagation()}>
-                    <AudioPlayerButton text={currentItem.word} language={language} size="lg" />
+                    <AudioPlayerButton text={currentItem.word} language={language} size="lg" savedWord />
                   </span>
                 )}
               </div>
@@ -297,7 +297,7 @@ export function FlashcardReviewSession({
                   {currentItem.translation}
                 </p>
                 <div className="mt-3">
-                  <AudioPlayerButton text={currentItem.word} language={language} size="lg" />
+                  <AudioPlayerButton text={currentItem.word} language={language} size="lg" savedWord />
                 </div>
               </div>
             </div>

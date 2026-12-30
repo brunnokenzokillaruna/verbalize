@@ -108,7 +108,7 @@ export function VerbPages({ verb, language, imageUrl, selectedTense, onSelectTen
               {usesEtre && <span className="vb-badge">usa être no passado</span>}
             </p>
           </div>
-          <AudioPlayerButton text={verb.infinitive} language={language} size="md" />
+          <AudioPlayerButton text={verb.infinitive} language={language} size="md" savedWord />
         </div>
         <div ref={tensesRef} className="vb-tenses relative" role="group" aria-label="Escolha o tempo">
           {groups.map((group) => (

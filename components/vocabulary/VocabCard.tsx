@@ -30,7 +30,7 @@ export function VocabCard({ item, language, onEnrich, enriching = false }: Vocab
           <img src="/vocabulary/etiqueta.webp" alt="" className="vb-photo-tag" draggable={false} />
         )}
         <span className="vb-photo-audio">
-          <AudioPlayerButton text={item.word} language={language} size="sm" />
+          <AudioPlayerButton text={item.word} language={language} size="sm" savedWord />
         </span>
       </div>
       <div className="vb-card-text">

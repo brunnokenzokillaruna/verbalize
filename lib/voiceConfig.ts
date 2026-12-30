@@ -1,3 +1,4 @@
+import { getCharacterVoice, type CharacterVoice } from '@/lib/characterVoices';
 import type { SupportedLanguage } from '@/types';
 
 /**
@@ -27,4 +28,20 @@ export function getFixedVoiceName(language: SupportedLanguage): string {
 /** Stable Studio voice for word/conjugation playback buttons. */
 export function getStudioVoiceName(language: SupportedLanguage): string {
   return STUDIO_VOICES[language];
+}
+
+/** Plays a recording when there is one, and a Google voice otherwise. Never pays for new audio. */
+export interface RecordedVoice {
+  recorded: CharacterVoice | null;
+  google: string;
+}
+
+const WORD_VOICES: Record<SupportedLanguage, RecordedVoice> = {
+  fr: { recorded: getCharacterVoice('fr', 'Camille'), google: STUDIO_VOICES.fr },
+  en: { recorded: null, google: STUDIO_VOICES.en },
+};
+
+/** Voice of the learner's saved words: Camille, as in the lessons they came from. */
+export function getWordVoice(language: SupportedLanguage): RecordedVoice {
+  return WORD_VOICES[language];
 }
