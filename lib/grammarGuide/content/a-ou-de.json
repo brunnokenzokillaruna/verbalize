@@ -269,7 +269,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Antes de {le} e {les}, as duas palavras se juntam. É obrigatório, como “de” e “o” viram “do”."
+          "text": "Quando vem um nome com {le} ou {les}, as duas palavras se juntam. É obrigatório, como “de” e “o” viram “do”."
         },
         {
           "type": "table",
@@ -353,7 +353,7 @@
               "pt": "a saída do metrô",
               "wrong": "la sortie de le métro",
               "right": "la sortie du métro",
-              "why": "{De} e {le} viram sempre {du}."
+              "why": "Antes de um nome, {de} e {le} viram {du}."
             },
             {
               "pt": "Um copo d'água, por favor.",
