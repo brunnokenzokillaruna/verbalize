@@ -158,19 +158,16 @@ A lesson is one page of the same passport (`LessonDesk`, also used by the music 
 - Each scene is a painted object (`public/roleplay/<id>.webp`) on a cream card, in the dark theme too. A new preset needs an object and a place.
 - `PaintedDesk` is the blue tabletop, `paintedThemeCss` gives the painted colour tokens to a page, and `LevelMenu` is the wax-seal level button.
 
-### The vocabulary page
+### The Palavras page (words, verbs and expressions)
 
-- One spread of the passport (`.vb-*` in `components/ui/passportBookCss.ts`) with the height of the window. Left page: the library painting, Tuca and today's review. Right page: the words, and only their list scrolls. Phones show one page at a time, behind two tabs.
-- A word is a card with its photo. Words with no photo show the painted luggage tag (`public/vocabulary/etiqueta.webp`), which always sits on cream.
-- Reviews open in `ReviewDesk`: one page on the painted table, with the leather strip on top (close, progress, count) and one ochre button at the bottom. Answers never sit on top of the card.
+- One spread of the passport (`.vb-*` in `components/ui/passportBookCss.ts`) with the height of the window, at `/vocabulary`. Left page, "Praticar": the library painting, Tuca, today's review of the whole collection and the one-minute verb drill. With nothing to review, the drill is the ochre button. Right page, "Minha coleção": Palavras, Verbos or Expressões (`LibraryHead`), and only the list scrolls. Phones show one page at a time, behind two tabs.
+- One search serves the three lists. While searching, the count of each list shows where the matches are, and an empty list points to the one that has them.
+- Links: `?ver=verbos` (or `palavras`, `expressoes`) opens a list, `?verbo=aller` opens one verb. `/verbs` redirects here.
+- A word is a card with its photo. Words with no photo show the painted luggage tag (`public/vocabulary/etiqueta.webp`), which always sits on cream. Verbs without one show the boot.
+- An open verb (`.is-verb`) keeps the spread: photo, meaning and tenses on the left; forms and examples on the right, with the next tense pinned at the bottom. Phones stack them, and only the forms scroll. How and when to use each tense in depth belongs to the grammar page.
+- Photos come from Pexels. Only fixed pieces are painted.
+- Reviews and the drill open in `ReviewDesk`: one page on the painted table, with the leather strip on top and one ochre button at the bottom. Answers never sit on top of the card. The drill shows the time as the bar on the strap, and its options never move when the answer appears.
 - In "Em frases", the word is hidden until the learner answers when the word itself is the answer.
-
-### The verbs page
-
-- Same spread as the vocabulary (`PassportBook`). Left page: the workshop painting, Tuca and the one-minute drill. Right page: one field that filters the learner's verbs and conjugates any other, then the verbs.
-- An open verb (`.is-verb`) keeps the spread: photo, meaning and tenses on the left; forms and examples on the right, with the next tense pinned at the bottom. Phones stack them, and only the forms scroll.
-- Photos of verbs come from Pexels. Only fixed pieces are painted: the boot on a card without a photo, the workshop on an open verb without one.
-- The drill runs in `ReviewDesk`, with the time as the bar on the strap. Options never move when the answer appears.
 
 ### The profile page
 

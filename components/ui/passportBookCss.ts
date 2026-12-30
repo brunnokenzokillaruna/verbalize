@@ -1,7 +1,7 @@
 import { paintedThemeCss } from '@/components/ui/paintedTheme';
 
 /**
- * Vocabulary and verbs as one spread of the passport, with the height of the window.
+ * The Palavras page as one spread of the passport, with the height of the window.
  * Only the list on the right page scrolls. Phones show one page at a time, behind two tabs.
  * Same breakpoint as the dashboard (container queries at 760px).
  */
@@ -60,6 +60,9 @@ ${paintedThemeCss('.vb-desk')}
 .vb-object { display: grid; place-items: center; width: 48px; height: 48px; flex-shrink: 0; border-radius: 11px; background: var(--color-creme-100); color: var(--color-tinta-900); }
 .vb-object img { width: 84%; height: 84%; object-fit: contain; }
 .vb-mode-title { display: block; font-size: 15px; font-weight: 700; line-height: 1.2; }
+/* The verb drill: a row of its own, with the record */
+.vb-mode.is-drill { grid-column: 1 / -1; }
+.vb-mode.is-drill .vb-mode-note { display: block; }
 .vb-mode-note { display: none; margin-top: 2px; font-size: 13.5px; line-height: 1.28; color: var(--pp-ink-soft); }
 .vb-mistakes { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 40px; margin-top: 8px; padding: 0 4px; border-radius: 10px; cursor: pointer; text-align: left; font-size: 14px; font-weight: 700; }
 .vb-mistakes span span { font-weight: 500; color: var(--pp-ink-soft); }
@@ -68,12 +71,14 @@ ${paintedThemeCss('.vb-desk')}
 /* The words */
 .vb-right { padding: 72px 0 0; }
 .vb-words-head, .vb-tools, .vb-filters { padding: 0 12px; }
-.vb-words-title, .vb-verbs-count { display: none; }
+.vb-words-title { display: none; }
 .vb-seg { display: flex; padding: 3px; border-radius: 13px; background: var(--color-surface-raised); }
 .vb-seg button { display: inline-flex; flex: 1; align-items: center; justify-content: center; gap: 6px; min-width: 38px; min-height: 38px; padding: 0 8px; border-radius: 10px; cursor: pointer; font-size: 14.5px; font-weight: 700; color: var(--pp-ink-soft); transition: background-color 150ms ease, color 150ms ease; }
 .vb-seg button[aria-pressed='true'] { background: var(--color-surface); color: var(--pp-ink); box-shadow: 0 1px 3px color-mix(in srgb, var(--color-shadow) 22%, transparent); }
+.vb-words-head .vb-seg button { flex: 1 1 auto; }
 .vb-seg-count { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; opacity: 0.85; }
 .vb-tools { display: flex; gap: 7px; margin-top: 8px; }
+.vb-tools.is-last { padding-bottom: 12px; }
 .vb-search { position: relative; flex: 1; min-width: 0; }
 .vb-search > svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--pp-ink-soft); pointer-events: none; }
 .vb-search input { width: 100%; height: 44px; padding: 0 36px 0 37px; border-radius: 13px; background: var(--color-surface); box-shadow: inset 0 0 0 1.5px var(--color-border-strong); font-size: 16px; color: var(--pp-ink); outline: none; }
@@ -153,7 +158,10 @@ ${paintedThemeCss('.vb-desk')}
     .vb-scene .pp-bubble { display: none; }
     .vb-round { margin-top: 8px; }
     .vb-cta { margin-top: 10px; min-height: 46px; }
-    .vb-modes { margin-top: 11px; }
+    .vb-modes { gap: 8px; margin-top: 11px; }
+    .vb-modes .vb-object { width: 38px; height: 38px; }
+    .vb-mode.is-drill .vb-mode-note, .vb-mistakes span span { display: none; }
+    .vb-mistakes { margin-top: 4px; }
     .vb-today { padding-bottom: 9px; }
   }
 }
@@ -183,8 +191,7 @@ ${paintedThemeCss('.vb-desk')}
   /* The fold between the pages */
   .vb-right { padding: 20px 0 0; border-left: 2px dashed var(--pp-line); border-radius: 0 15px 15px 0; background: linear-gradient(90deg, color-mix(in srgb, var(--color-shadow) 20%, transparent), transparent 34px); }
   .vb-words-head { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
-  .vb-words-head .vb-seg button { padding: 0 13px; }
-  .vb-verbs-count { display: block; font-size: 14.5px; color: var(--pp-ink-soft); }
+  .vb-words-head .vb-seg button { padding: 0 12px; }
   .vb-words-title { display: block; font-size: clamp(21px, 2.3cqi, 27px); }
   .vb-words-head, .vb-tools, .vb-filters { padding-inline: 24px; }
   .vb-tools { margin-top: 13px; }
@@ -211,7 +218,10 @@ ${paintedThemeCss('.vb-desk')}
 }
 @container (min-width: 760px) and (max-width: 939px) {
   .vb-modes { grid-template-columns: 1fr; gap: 8px; }
-  .vb-mode-note { display: none; }
+  /* The verb drill: a row of its own, with the record */
+.vb-mode.is-drill { grid-column: 1 / -1; }
+.vb-mode.is-drill .vb-mode-note { display: block; }
+.vb-mode-note { display: none; }
 }
 @media (hover: hover) and (pointer: fine) {
   .vb-mode:hover:not(:disabled), .vb-shuffle:hover:not(:disabled), .vb-mistakes:hover { background: var(--pp-tint); }

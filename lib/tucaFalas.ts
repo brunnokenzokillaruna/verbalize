@@ -161,11 +161,6 @@ export const VERB_LINES: readonly TucaLine[] = [
   { text: 'Tropeçou na conjugação? Respire e tente outra vez. Ela pega!', expression: 'feliz' },
 ];
 
-export const VERB_EMPTY_LINES: readonly TucaLine[] = [
-  { text: 'Já pode pesquisar qualquer verbo. Eu conjugo para você!', expression: 'animado' },
-  { text: 'A oficina está quietinha… Faça uma lição e ela enche de verbos!', expression: 'piscadinha' },
-];
-
 // ── Conversa ─────────────────────────────────────────────────────────────────
 
 export const ROLEPLAY_LINES: readonly TucaLine[] = [
