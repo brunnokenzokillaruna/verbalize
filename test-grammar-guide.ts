@@ -17,6 +17,7 @@ import { topicsOfLesson, WRITTEN_TOPIC_IDS } from './lib/grammarGuide/pages';
 import { frenchPieces, listGrammarLines, spokenFrench, textPieces } from './lib/grammarGuide/text';
 import { findGenderProblems } from './scripts/grammar/genders';
 import { MAP_FILE, renderGrammarMap } from './scripts/grammar/mapReport';
+import { PROGRESS_FILE, renderGrammarProgress } from './scripts/grammar/progressReport';
 import { listGrammarPages } from './scripts/grammar/pages';
 import { missingMedia } from './scripts/mediaFiles';
 
@@ -108,11 +109,11 @@ for (const page of pages) {
   for (const line of listGrammarLines(page)) recordings.set(recordedLinePath(voice, line), `${page.id}: ${line}`);
 }
 
-assert.equal(
-  readFileSync(MAP_FILE, 'utf8'),
-  renderGrammarMap(),
-  `${MAP_FILE} is out of date: run npx tsx scripts/grammar/map.ts`,
-);
+for (const [file, text] of [
+  [MAP_FILE, renderGrammarMap()],
+  [PROGRESS_FILE, renderGrammarProgress()],
+] as const)
+  assert.equal(readFileSync(file, 'utf8'), text, `${file} is out of date: run npx tsx scripts/grammar/map.ts`);
 
 missingMedia(recordings.keys()).then((missing) => {
   const lines = missing.map((path) => recordings.get(path));

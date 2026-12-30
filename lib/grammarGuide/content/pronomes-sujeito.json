@@ -26,7 +26,7 @@
         },
         {
           "type": "text",
-          "text": "O motivo está no som: {tu arrives}, {il arrive} e {ils arrivent} têm o **verbo** com o mesmo som. É a palavrinha da frente que diz quem é."
+          "text": "O motivo está no som: {j'arrive}, {tu arrives}, {il arrive} e {ils arrivent} têm o **verbo** com o mesmo som. É a palavrinha da frente que diz quem é."
         },
         {
           "type": "text",
@@ -439,5 +439,6 @@
       "checks": "Il pleut, il est dix heures"
     }
   ],
-  "checkedAt": "2026-12-30"
+  "checkedAt": "2026-12-30",
+  "secondReadingAt": "2026-12-30"
 }

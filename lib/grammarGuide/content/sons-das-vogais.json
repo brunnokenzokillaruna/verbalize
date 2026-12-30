@@ -227,11 +227,12 @@
             {
               "fr": "Bonsoir, monsieur !",
               "pt": "Boa noite, senhor!",
-              "note": "{Oi} em {bonsoir} e {eu} no fim de {monsieur}."
+              "note": "{Oi} em {bonsoir}."
             },
             {
               "fr": "Un peu, merci.",
-              "pt": "Um pouco, obrigado."
+              "pt": "Um pouco, obrigado.",
+              "note": "{Eu} em {peu}."
             }
           ]
         }
@@ -297,16 +298,16 @@
             {
               "cells": [
                 "{c'est chaud} (está quente)",
-                "“xaud”",
-                "“xô”"
+                "“sé xaud”",
+                "“sé xô”"
               ],
               "say": "C'est chaud."
             },
             {
               "cells": [
                 "{mais oui} (claro!)",
-                "“mais”",
-                "“mé”"
+                "“mais uí”",
+                "“mé uí”"
               ],
               "say": "Mais oui !"
             },
@@ -329,8 +330,8 @@
             {
               "cells": [
                 "{c'est beau} (é bonito)",
-                "“bêau”",
-                "“bô”"
+                "“sé bêau”",
+                "“sé bô”"
               ],
               "say": "C'est beau."
             }
@@ -473,5 +474,6 @@
       "checks": "Août soa “u” ou “ut”"
     }
   ],
-  "checkedAt": "2026-12-30"
+  "checkedAt": "2026-12-30",
+  "secondReadingAt": "2026-12-30"
 }

@@ -253,7 +253,7 @@
         },
         {
           "type": "text",
-          "text": "{Monsieur} e {madame} deixam o cumprimento mais educado, e vão sem o nome: {Bonjour, monsieur !}"
+          "text": "{Monsieur} e {madame} deixam o cumprimento mais educado. Vão sozinhos ({Bonjour, monsieur !}) ou com o sobrenome ({Bonjour, monsieur Martin !}), e não com o primeiro nome."
         }
       ]
     },
@@ -276,7 +276,7 @@
         },
         {
           "type": "text",
-          "text": "**4. Monsieur não se lê como se escreve.** O {on} do meio não tem som de {on}, e o {r} do fim é mudo. Ouça e repita:"
+          "text": "**4. Monsieur não se lê como se escreve.** O {on} do começo não tem som de {on}, e o {r} do fim é mudo. Ouça e repita:"
         },
         {
           "type": "examples",
@@ -456,5 +456,6 @@
       "checks": "Pronúncia de monsieur"
     }
   ],
-  "checkedAt": "2026-12-30"
+  "checkedAt": "2026-12-30",
+  "secondReadingAt": "2026-12-30"
 }

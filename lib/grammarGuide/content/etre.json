@@ -77,7 +77,7 @@
             {
               "cells": [
                 "{vous [êtes]}",
-                "vocês são, vocês estão"
+                "vocês são ou estão, o senhor é ou está"
               ],
               "say": "vous êtes"
             },
@@ -199,7 +199,7 @@
         },
         {
           "type": "text",
-          "text": "Na conversa rápida, {je suis} encolhe e {tu es} vira {t'es}. Entenda quando ouvir, mas escreva sempre a forma completa."
+          "text": "Na conversa rápida, {je suis} costuma soar como “chui”, e {tu es} vira {t'es}. Entenda quando ouvir, mas escreva sempre a forma completa."
         }
       ]
     },
@@ -406,7 +406,7 @@
       ],
       "answer": "J'ai",
       "hint": "Em francês, fome não se “está”: se “tem”.",
-      "right": "Escapou! {J'ai faim}."
+      "right": "Escapou da armadilha! {J'ai faim}."
     }
   ],
   "sources": [
@@ -421,10 +421,16 @@
       "checks": "Usos, profissão sem artigo, avoir e faire no lugar de être"
     },
     {
+      "name": "Lawless French, Informal Pronouns",
+      "url": "https://www.lawlessfrench.com/grammar/informal-pronouns/",
+      "checks": "Je suis e tu es na conversa rápida"
+    },
+    {
       "name": "LibreTexts, Expressions avec avoir",
       "url": "https://human.libretexts.org/Bookshelves/Languages/French/French_OER_1_(Carrasco_Zahedi_and_Parrish)/03%3A_Unite_3_-_La_famille/3.16%3A_Structure_-_Expressions_avec_avoir",
       "checks": "Avoir faim, soif, froid, chaud, sommeil"
     }
   ],
-  "checkedAt": "2026-12-30"
+  "checkedAt": "2026-12-30",
+  "secondReadingAt": "2026-12-30"
 }

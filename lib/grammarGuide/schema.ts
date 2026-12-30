@@ -63,6 +63,8 @@ export const grammarPageSchema = z.object({
   /** References the rules were checked against. */
   sources: z.array(z.object({ name: text, url: z.url(), checks: text })).min(2),
   checkedAt: z.iso.date(),
+  /** Day of the second reading (scripts/grammar/check.ts), after its findings were dealt with. */
+  secondReadingAt: z.iso.date().optional(),
 });
 
 export type GrammarPage = z.infer<typeof grammarPageSchema>;

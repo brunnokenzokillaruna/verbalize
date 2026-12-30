@@ -1,6 +1,6 @@
 # Guia da página de gramática
 
-A lição mostra a regra em poucos minutos. A página de gramática explica com calma. O que existe e o que falta: [mapa](mapa.md).
+A lição mostra a regra em poucos minutos. A página de gramática explica com calma. O que está pronto e o que falta: [progresso](progresso.md). O que cada assunto ensina: [mapa](mapa.md).
 
 ## Regras fixas
 
@@ -32,7 +32,7 @@ A lição mostra a regra em poucos minutos. A página de gramática explica com 
    `npx tsx scripts/grammar/check.ts facts <id>` e `npx tsx scripts/grammar/check.ts blind <id>`.
    Ela também erra: confirme cada apontamento numa referência antes de mudar o texto.
 5. **Só com o texto fechado**, grave e envie: `npx tsx scripts/generate-lesson-audio.ts --write`, `npx tsx scripts/grammar/check.ts audio <id>` e `npx tsx scripts/upload-media.ts --write`.
-6. Atualize o mapa: `npx tsx scripts/grammar/map.ts`.
+6. Anote o dia da segunda leitura em `secondReadingAt` e atualize o mapa e o progresso: `npx tsx scripts/grammar/map.ts`.
 7. Rode `npx tsx test-grammar-guide.ts`. Ele também compara cada artigo com o gênero do nome num léxico de 41 mil palavras.
 8. Olhe todas as partes num celular pequeno (360×640) e no computador.
 
