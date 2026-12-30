@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { ChevronRight, LogOut } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
 import { useSignOut } from '@/hooks/useSignOut';
+import { useGrammarPreview } from '@/components/grammar/useGrammarPreview';
 import { ADMIN_EMAIL } from '@/components/profile/constants';
 import { Logo } from '@/components/ui/Logo';
 import { NavIcon } from '@/components/ui/NavIcon';
@@ -22,12 +23,15 @@ const LANGUAGE_NAMES = { fr: 'francês', en: 'inglês' } as const;
 export function SidebarNav() {
   const pathname = usePathname();
   const { user, profile } = useAuthStore();
+  const grammarPreview = useGrammarPreview();
   const { signOut, signingOut } = useSignOut();
   const isAdmin = user?.email === ADMIN_EMAIL;
 
   if (HIDDEN_ON.some((p) => pathname.startsWith(p))) return null;
 
-  const visibleItems = NAV_ITEMS.filter((item) => item.href !== PROFILE_HREF && (!item.adminOnly || isAdmin));
+  const visibleItems = NAV_ITEMS.filter(
+    (item) => item.href !== PROFILE_HREF && (!item.adminOnly || isAdmin || (item.href === '/grammar' && grammarPreview)),
+  );
   const activeIndex = visibleItems.findIndex((item) => isNavItemActive(pathname, item.href));
   const language = profile?.currentTargetLanguage ?? 'fr';
   const firstName = profile?.name?.trim().split(/\s+/)[0] || 'Viajante';
