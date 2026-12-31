@@ -61,7 +61,10 @@ export function FlashcardReviewSession({
   const [streak, setStreak] = useState(0);
   const touchStartX = useRef<number | null>(null);
   const exitTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const { speak, stop: stopAudio } = useAudio(getWordVoice(language));
+  const audio = useAudio(getWordVoice(language));
+  const { speak, stop: stopAudio } = audio;
+  /** The word was already played on this card's front, so turning it stays silent. */
+  const heardRef = useRef(false);
   const { playAnswer, playCombo, playTap } = useReviewSoundFeedback();
   const total = items.length;
   const currentItem = state === 'running' ? items[currentIdx] : null;
@@ -72,6 +75,7 @@ export function FlashcardReviewSession({
     setIsFlipped(false);
     setIsAnimating(false);
     setCardExit('none');
+    heardRef.current = false;
     stopAudio();
   }, [currentIdx, state, stopAudio]);
 
@@ -169,7 +173,7 @@ export function FlashcardReviewSession({
     if (isFlipped || isAnimating || cardExit !== 'none' || !currentItem) return;
     playTap();
     setIsFlipped(true);
-    speak(currentItem.word, language).catch(() => {});
+    if (!heardRef.current) speak(currentItem.word, language).catch(() => {});
   }
 
   const canAnswer = isFlipped && !isAnimating && cardExit === 'none';
@@ -267,8 +271,13 @@ export function FlashcardReviewSession({
                   {frontText}
                 </p>
                 {direction === 'fr-to-pt' && (
-                  <span onClick={(e) => e.stopPropagation()}>
-                    <AudioPlayerButton text={currentItem.word} language={language} size="lg" savedWord />
+                  <span
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      heardRef.current = true;
+                    }}
+                  >
+                    <AudioPlayerButton text={currentItem.word} language={language} size="lg" savedWord audio={audio} />
                   </span>
                 )}
               </div>
@@ -297,7 +306,7 @@ export function FlashcardReviewSession({
                   {currentItem.translation}
                 </p>
                 <div className="mt-3">
-                  <AudioPlayerButton text={currentItem.word} language={language} size="lg" savedWord />
+                  <AudioPlayerButton text={currentItem.word} language={language} size="lg" savedWord audio={audio} />
                 </div>
               </div>
             </div>

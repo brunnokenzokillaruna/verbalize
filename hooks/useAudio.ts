@@ -10,8 +10,14 @@ import { playTrimmedMp3Base64, type TtsPlaybackHandle } from '@/utils/ttsPlaybac
 import { trackVoiceElement } from '@/hooks/useSoundEffects';
 import type { SupportedLanguage } from '@/types';
 
+/** Stops whichever useAudio() is speaking or loading, so two voices never overlap. */
+let stopActiveVoice: (() => void) | null = null;
+
+export type AudioControls = ReturnType<typeof useAudio>;
+
 /**
- * Plays TTS audio for arbitrary text.
+ * Plays TTS audio for arbitrary text. Only one voice speaks at a time across
+ * the app: a new `speak` silences the previous one, even if still loading.
  *
  * @param fixedVoice  If provided, every call to `speak` will use this exact
  *                    Google TTS voice name instead of picking a random one.
@@ -25,6 +31,8 @@ export function useAudio(fixedVoice?: string | CharacterVoice | RecordedVoice) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playbackRef = useRef<TtsPlaybackHandle | null>(null);
   const audioContextRef = useRef<AudioContext | null>(null);
+  /** Grows on every speak and stop, so an older request knows it was replaced. */
+  const requestRef = useRef(0);
   const cacheRef = useRef<Map<string, string>>(new Map());
 
   const character = typeof fixedVoice === 'object' && 'id' in fixedVoice ? fixedVoice : null;
@@ -33,16 +41,23 @@ export function useAudio(fixedVoice?: string | CharacterVoice | RecordedVoice) {
   const googleVoice = typeof fixedVoice === 'object' ? fixedVoice.google : fixedVoice;
 
   const stop = useCallback(() => {
+    requestRef.current += 1;
+    if (stopActiveVoice === stop) stopActiveVoice = null;
     playbackRef.current?.stop();
     playbackRef.current = null;
     audioRef.current?.pause();
     audioRef.current = null;
     setIsPlaying(false);
+    setIsLoading(false);
   }, []);
 
   /** `rate` below 1 slows the voice down without changing its pitch. */
   const speak = useCallback(async (text: string, lang: SupportedLanguage, rate = 1) => {
+    stopActiveVoice?.();
     stop();
+    stopActiveVoice = stop;
+    const request = requestRef.current;
+    const isCancelled = () => requestRef.current !== request;
     const key = `${lang}:${recorded?.id ?? googleVoice ?? 'auto'}:${text}:v2`;
     let base64 = cacheRef.current.get(key) ?? null;
 
@@ -58,13 +73,14 @@ export function useAudio(fixedVoice?: string | CharacterVoice | RecordedVoice) {
       } catch {
         // silently fail — button resets to idle
       } finally {
-        setIsLoading(false);
+        if (!isCancelled()) setIsLoading(false);
       }
     }
 
-    if (!base64) return;
+    if (!base64 || isCancelled()) return;
 
     const onEnded = () => {
+      if (isCancelled()) return;
       setIsPlaying(false);
       playbackRef.current = null;
       audioRef.current = null;
@@ -79,7 +95,9 @@ export function useAudio(fixedVoice?: string | CharacterVoice | RecordedVoice) {
           base64,
           audioContextRef.current,
           onEnded,
+          isCancelled,
         );
+        if (!handle) return;
         playbackRef.current = handle;
         setIsPlaying(true);
         return;
@@ -87,6 +105,7 @@ export function useAudio(fixedVoice?: string | CharacterVoice | RecordedVoice) {
     } catch {
       // Fall back to HTMLAudioElement below
     }
+    if (isCancelled()) return;
 
     const audio = new Audio(`data:audio/mp3;base64,${base64}`);
     audio.playbackRate = rate;
