@@ -84,7 +84,7 @@ export function ReviewResultsScreen({
         </div>
       }
     >
-      {pct >= 80 && <Confetti count={pct === 100 ? 56 : 26} delay={600} />}
+      {pct >= 80 && <Confetti count={pct === 100 ? 80 : 44} delay={600} grand={pct === 100} />}
       <div className="flex shrink-0 items-center gap-4 px-6 pt-5 pb-4 sm:px-9">
         <Tuca
           size={116}

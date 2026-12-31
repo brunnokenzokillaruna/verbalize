@@ -1,12 +1,12 @@
 'use client';
 
-import React from 'react';
+import { useRef } from 'react';
 import { ChevronRight } from 'lucide-react';
 import { Tuca } from '@/components/mascot/Tuca';
 import { ProductionWeekStat } from '@/components/lesson/ProductionWeekStat';
 import type { WeeklyProductionBreakdown } from '@/lib/productionStatsHelpers';
 import { LESSON_CTA_PAINT, LESSON_PRIMARY_BUTTON } from '@/components/lesson/LessonBottomBar';
-import { POSTAGE_STAMP_CSS, PostageStamp } from '@/components/dashboard/PostageStamp';
+import { POSTAGE_STAMP_CSS, PostageStamp, STAMP_PAINT } from '@/components/dashboard/PostageStamp';
 import type { GrammarTopic } from '@/lib/grammarGuide/map';
 import { Confetti } from '@/components/ui/Confetti';
 import { useCountUp } from '@/hooks/useCountUp';
@@ -45,13 +45,23 @@ export function LessonCompleteScreen({
 }: LessonCompleteScreenProps) {
   const pct = totalExercises > 0 ? Math.min(Math.round((correctExercises / totalExercises) * 100), 100) : 100;
   const isPerfect = pct === 100;
+  const stampRef = useRef<HTMLDivElement>(null);
   // The score counts up and the bar fills with it, after Tuca lands.
   const shownPct = useCountUp(pct, { duration: 1100, delay: 350 });
 
   return (
     <div className="relative flex min-h-dvh flex-col items-center justify-center gap-6 overflow-hidden px-5 py-10">
       <style dangerouslySetInnerHTML={{ __html: POSTAGE_STAMP_CSS }} />
-      {pct >= 80 && <Confetti count={isPerfect ? 64 : 28} delay={isPerfect ? 1300 : 1400} />}
+      {/* Thrown by the postmark, at the moment it hits the stamp */}
+      {pct >= 80 && (
+        <Confetti
+          count={isPerfect ? 110 : 56}
+          delay={840}
+          from={lessonTag ? stampRef : undefined}
+          accent={lessonTag && STAMP_PAINT[lessonTag]}
+          grand={isPerfect}
+        />
+      )}
 
       {/* Tuca comemora ao lado do selo da lição, que recebe o carimbo */}
       <div className="flex items-end gap-3">
@@ -64,7 +74,7 @@ export function LessonCompleteScreen({
           />
         </div>
         {lessonTag && (
-          <div className="animate-rise mb-5 [--stamp-w:112px]" aria-hidden="true">
+          <div ref={stampRef} className="animate-rise mb-5 [--stamp-w:112px]" aria-hidden="true">
             <PostageStamp tag={lessonTag} status="completed" lessonNumber={lessonNumber} seed={lessonId ?? lessonTag} justStamped />
           </div>
         )}

@@ -305,7 +305,7 @@ export function VerbDrillSession({
           </div>
         }
       >
-        {isNewRecord && <Confetti count={48} delay={500} />}
+        {isNewRecord && <Confetti count={70} delay={500} grand />}
         <div className="min-h-0 flex-1 overflow-y-auto px-5 pb-5 sm:px-8">
           <div className="flex items-center gap-4 pt-5 pb-4">
             <Tuca

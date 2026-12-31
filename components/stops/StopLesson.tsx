@@ -1,14 +1,15 @@
 'use client';
 
-import { useState, type ReactNode } from 'react';
+import { useRef, useState, type ReactNode } from 'react';
 import { X } from 'lucide-react';
-import { POSTAGE_STAMP_CSS, PostageStamp } from '@/components/dashboard/PostageStamp';
+import { POSTAGE_STAMP_CSS, PostageStamp, STAMP_PAINT } from '@/components/dashboard/PostageStamp';
 import type { StopKind } from '@/components/dashboard/lessonStampConfig';
 import { LessonProgressHeader } from '@/components/lesson/LessonProgressHeader';
 import { LessonStepBoundary } from '@/components/lesson/LessonStepBoundary';
 import { LessonFrame } from '@/components/lesson/scripted/LessonFrame';
 import { FOCUS_RING, NextBar } from '@/components/lesson/scripted/ui';
 import { Tuca } from '@/components/mascot/Tuca';
+import { Confetti } from '@/components/ui/Confetti';
 import { MUSIC_COVER } from '@/components/music/theme';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import type { PassportScene } from '@/lib/passportScenes';
@@ -60,6 +61,7 @@ export function StopLesson(props: StopLessonProps) {
   const [detail, setDetail] = useState<string | undefined>();
   const [saveFailed, setSaveFailed] = useState(false);
   const [saving, setSaving] = useState(false);
+  const stampRef = useRef<HTMLDivElement>(null);
   const { play } = useSoundEffects();
 
   async function save() {
@@ -92,9 +94,10 @@ export function StopLesson(props: StopLessonProps) {
       <LessonFrame key="done">
         <div className="short:gap-3 mx-auto flex min-h-full max-w-lg flex-col items-center justify-center gap-5 text-center">
           <style dangerouslySetInnerHTML={{ __html: POSTAGE_STAMP_CSS }} />
+          <Confetti count={64} delay={840} from={stampRef} accent={STAMP_PAINT[kind]} />
           <div className="flex items-end gap-3">
             <Tuca expression="animado" motion="comemorar" size={150} />
-            <div className="animate-rise mb-5 [--stamp-w:112px]" aria-hidden="true">
+            <div ref={stampRef} className="animate-rise mb-5 [--stamp-w:112px]" aria-hidden="true">
               <PostageStamp tag={kind} status="completed" seed={id} justStamped />
             </div>
           </div>
