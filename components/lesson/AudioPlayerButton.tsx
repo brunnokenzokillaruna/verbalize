@@ -1,7 +1,8 @@
 'use client';
 
+import { useEffect } from 'react';
 import { Volume2, Square, Loader2 } from 'lucide-react';
-import { useAudio } from '@/hooks/useAudio';
+import { useAudio, type AudioControls } from '@/hooks/useAudio';
 import { getStudioVoiceName, getWordVoice } from '@/lib/voiceConfig';
 import type { SupportedLanguage } from '@/types';
 
@@ -11,6 +12,8 @@ interface AudioPlayerButtonProps {
   size?: 'sm' | 'md' | 'lg';
   /** A word of the learner's bank: plays the recording from its lesson when there is one. */
   savedWord?: boolean;
+  /** Shares the player of a screen that also speaks on its own, so the button shows and stops that sound. */
+  audio?: AudioControls;
 }
 
 const SIZE = {
@@ -24,12 +27,18 @@ export function AudioPlayerButton({
   language,
   size = 'md',
   savedWord = false,
+  audio,
 }: AudioPlayerButtonProps) {
-  const { toggle, isPlaying, isLoading } = useAudio(
+  const own = useAudio(
     savedWord ? getWordVoice(language) : getStudioVoiceName(language),
   );
+  const { toggle, isPlaying, isLoading } = audio ?? own;
+  const { stop: stopOwn } = own;
   const s = SIZE[size];
   const busy = isPlaying || isLoading;
+
+  // A word still loading must not start after its button is gone.
+  useEffect(() => stopOwn, [stopOwn]);
 
   return (
     <button

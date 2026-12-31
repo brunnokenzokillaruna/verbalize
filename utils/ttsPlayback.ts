@@ -189,12 +189,15 @@ export type TtsPlaybackHandle = {
 
 /**
  * Decodes MP3, trims trailing artifacts, plays via Web Audio API.
+ * `isCancelled` is read right before the sound starts: when it is true by
+ * then, nothing plays and the result is null.
  */
 export async function playTrimmedMp3Base64(
   base64: string,
   audioContext: AudioContext,
   onEnded: () => void,
-): Promise<TtsPlaybackHandle> {
+  isCancelled: () => boolean = () => false,
+): Promise<TtsPlaybackHandle | null> {
   const arrayBuffer = base64ToArrayBuffer(base64);
   const decoded = await audioContext.decodeAudioData(arrayBuffer.slice(0));
   const trimmed = trimTrailingTtsArtifact(decoded);
@@ -212,6 +215,7 @@ export async function playTrimmedMp3Base64(
   if (audioContext.state === 'suspended') {
     await audioContext.resume();
   }
+  if (isCancelled()) return null;
 
   source.start(0);
   releaseVoice = beginVoicePlayback();
