@@ -350,7 +350,7 @@
               "pt": "Tenha um bom dia! (saindo da loja)",
               "wrong": "Bonjour !",
               "right": "Bonne journée !",
-              "why": "Para desejar o resto do dia, é {bonne journée}."
+              "why": "Para desejar um bom resto de dia, diga {bonne journée}."
             },
             {
               "pt": "Oi, senhora! (para uma desconhecida)",
@@ -492,5 +492,5 @@
     }
   ],
   "checkedAt": "2026-12-30",
-  "secondReadingAt": "2026-12-30"
+  "secondReadingAt": "2026-12-31"
 }

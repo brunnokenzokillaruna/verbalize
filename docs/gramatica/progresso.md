@@ -26,17 +26,17 @@ Arquivo gerado por `npx tsx scripts/grammar/map.ts`. Não edite à mão. O que c
 
 | Lição | Assunto | Regras conferidas | Segunda leitura | Áudios | Treino |
 |---|---|---|---|---|---|
-| 1 | Bonjour, salut, bonne soirée | 30/12/2026 | 30/12/2026 | 29 | 7 frases |
-| 2 | Je, tu, il, elle… | 30/12/2026 | 30/12/2026 | 26 | 8 frases |
-| 4 | O verbo être | 30/12/2026 | 30/12/2026 | 33 | 8 frases |
-| 5 | Ou, u, ai, au, eau | 30/12/2026 | 30/12/2026 | 38 | 8 frases |
-| 7 | Brésilien, brésilienne | 30/12/2026 | 30/12/2026 | 28 | 7 frases |
-| 8 | O verbo avoir | 30/12/2026 | 30/12/2026 | 30 | 8 frases |
-| 9 | Os números de 0 a 20 | 30/12/2026 | 30/12/2026 | 31 | 7 frases |
-| 10 | Ne… pas | 30/12/2026 | 30/12/2026 | 28 | 7 frases |
-| 11 | Soletrar o seu nome | 30/12/2026 | 30/12/2026 | 34 | 6 frases |
-| 17 | À ou de? | 30/12/2026 | 30/12/2026 | 46 | 9 frases |
-| 34 | Masculino ou feminino | 30/12/2026 | 30/12/2026 | 69 | 10 frases |
+| 1 | Bonjour, salut, bonne soirée | 30/12/2026 | 31/12/2026 | 29 | 7 frases |
+| 2 | Je, tu, il, elle… | 30/12/2026 | 31/12/2026 | 26 | 8 frases |
+| 4 | O verbo être | 30/12/2026 | 31/12/2026 | 33 | 8 frases |
+| 5 | Ou, u, ai, au, eau | 30/12/2026 | 31/12/2026 | 38 | 8 frases |
+| 7 | Brésilien, brésilienne | 30/12/2026 | 31/12/2026 | 29 | 7 frases |
+| 8 | O verbo avoir | 30/12/2026 | 31/12/2026 | 30 | 8 frases |
+| 9 | Os números de 0 a 20 | 30/12/2026 | 31/12/2026 | 31 | 7 frases |
+| 10 | Ne… pas | 30/12/2026 | 31/12/2026 | 29 | 7 frases |
+| 11 | Soletrar o seu nome | 30/12/2026 | 31/12/2026 | 34 | 6 frases |
+| 17 | À ou de? | 30/12/2026 | 31/12/2026 | 46 | 9 frases |
+| 34 | Masculino ou feminino | 30/12/2026 | 31/12/2026 | 70 | 10 frases |
 
 ## Tema por tema
 

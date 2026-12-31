@@ -11,13 +11,12 @@
 import { getCharacterVoice, recordedLinePath, spokenText } from '../../lib/characterVoices';
 import type { GrammarPage } from '../../lib/grammarGuide/schema';
 import { listGrammarLines } from '../../lib/grammarGuide/text';
-import { askGemini, checkRecordings, REVIEW_MODEL } from '../gemini';
+import { askGemini, checkRecordings, REVIEW_FALLBACK, REVIEW_MODEL } from '../gemini';
 import { listGrammarPages } from './pages';
 
 async function facts(page: GrammarPage) {
-  const { problems } = await askGemini<{
-    problems: { severity: string; where: string; why: string; fix: string }[];
-  }>([
+  type Findings = { problems: { severity: string; where: string; why: string; fix: string }[] };
+  const parts = [
     {
       text:
         'Você é linguista e professor nativo de francês, especialista em alunos brasileiros. ' +
@@ -31,7 +30,11 @@ async function facts(page: GrammarPage) {
         'JSON: {"problems":[{"severity":"alta|media|baixa","where":"trecho exato","why":"","fix":""}]}\n' +
         JSON.stringify(page, (key, value) => (key === 'sources' ? undefined : value)),
     },
-  ], REVIEW_MODEL);
+  ];
+  const { problems } = await askGemini<Findings>(parts, REVIEW_MODEL).catch(() => {
+    console.log(`${page.id}: ${REVIEW_MODEL} did not answer, asking ${REVIEW_FALLBACK}`);
+    return askGemini<Findings>(parts, REVIEW_FALLBACK);
+  });
   for (const p of problems) console.log(`- [${p.severity}] ${p.where}\n    ${p.why}\n    => ${p.fix}`);
   console.log(`${page.id}: ${problems.length} findings`);
 }

@@ -98,7 +98,7 @@
             {
               "cells": [
                 "{vous}",
-                "vocês, o senhor, a senhora",
+                "vocês, o senhor, a senhora, você (com respeito)",
                 "{[Vous] arrivez.}"
               ],
               "say": "Vous arrivez."
@@ -293,7 +293,7 @@
         },
         {
           "type": "text",
-          "text": "Neles, a palavrinha some: {Entrez !} (entre!). Por isso {Arrive !}, sozinho, vira uma ordem, e não “estou chegando”."
+          "text": "Neles, a palavrinha some: {Entrez !} (entre!). Por isso {Parle !}, sozinho, é “fale!”, e não “eu falo”."
         }
       ]
     },
@@ -443,7 +443,7 @@
       ],
       "answer": "Il",
       "hint": "Ninguém faz a chuva, mas o lugar não fica vazio.",
-      "right": "Perfeito! Para o tempo, é sempre {il}."
+      "right": "Perfeito! Para falar do clima, use {il}."
     }
   ],
   "sources": [
@@ -464,5 +464,5 @@
     }
   ],
   "checkedAt": "2026-12-30",
-  "secondReadingAt": "2026-12-30"
+  "secondReadingAt": "2026-12-31"
 }

@@ -50,10 +50,14 @@ O teste recusa as falhas das regras 1, 3, 4 e 5. Para as outras, leia em voz alt
 3. Escreva o JSON e registre-o em `lib/grammarGuide/pages.ts`.
 4. Confira o texto, gastando o mínimo do Gemini:
    - O Claude lê a página como um iniciante e resolve o treino sem olhar as respostas.
-   - O Gemini relê as regras uma vez por assunto, com o texto pronto: `npx tsx scripts/grammar/check.ts facts <id>`. Depois de corrigir, não repita a página inteira.
+   - O Gemini 4 Carbon relê as regras uma vez por assunto, com o texto pronto: `npx tsx scripts/grammar/check.ts facts <id>`. Depois de corrigir, não repita a página inteira.
    - Ele também erra: confirme cada apontamento numa referência antes de mudar o texto.
    - `clear <id>` e `blind <id>` fazem as outras leituras com o Gemini. Use só se o dono pedir.
-5. **Só com o texto fechado**, grave e envie: `npx tsx scripts/generate-lesson-audio.ts --write`, `npx tsx scripts/grammar/check.ts audio <id>` e `npx tsx scripts/upload-media.ts --write`.
+5. **O áudio é a última etapa.** O dono lê e aprova o texto antes de qualquer gravação.
+   - Prefira uma frase que já foi gravada, nesta página ou numa lição. Numa revisão, mude o texto sem mudar o que a voz diz.
+   - Rode `npx tsx scripts/generate-lesson-audio.ts` sem `--write` para ver quantos créditos vai gastar.
+   - Grave uma vez com `--write` e envie com `npx tsx scripts/upload-media.ts --write`. Só regrave o que estiver mesmo errado.
+   - Confira só os áudios novos, uma vez.
 6. Anote o dia da segunda leitura em `secondReadingAt` e atualize o mapa e o progresso: `npx tsx scripts/grammar/map.ts`.
 7. Rode `npx tsx test-grammar-guide.ts`. Ele também compara cada artigo com o gênero do nome num léxico de 41 mil palavras.
 8. Olhe todas as partes num celular pequeno (360×640) e no computador.

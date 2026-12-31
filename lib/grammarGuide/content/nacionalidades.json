@@ -144,16 +144,16 @@
           "type": "versus",
           "sides": [
             {
-              "head": "Sem un nem une: minúscula",
+              "head": "Diz como a pessoa é: minúscula",
               "fr": "Camille est française.",
               "pt": "A Camille é francesa.",
-              "why": "Diz como a pessoa é."
+              "why": "É como “francesa” em “a Camille é francesa”."
             },
             {
-              "head": "Com un ou une: maiúscula",
+              "head": "É o nome da pessoa: maiúscula",
               "fr": "un Français",
               "pt": "um francês",
-              "why": "Aqui, a palavra é o nome da pessoa: “um francês”."
+              "why": "Também vale para o grupo: {les Français} (os franceses)."
             }
           ]
         },
@@ -166,7 +166,7 @@
     {
       "id": "excecoes",
       "label": "Exceções",
-      "title": "As que fogem da regra",
+      "title": "Casos para guardar",
       "blocks": [
         {
           "type": "heading",
@@ -236,6 +236,14 @@
             },
             {
               "cells": [
+                "{turc} (turco)",
+                "{tur[que]} (turca)",
+                "o final; o som é igual"
+              ],
+              "say": "turc, turque"
+            },
+            {
+              "cells": [
                 "{coréen} (coreano)",
                 "{corée[nne]} (coreana)",
                 "dobra o “n”"
@@ -294,7 +302,7 @@
       ],
       "answer": "française",
       "hint": "Camille é uma mulher.",
-      "right": "Isso! Com {-e}, o {s} aparece e soa como “z”."
+      "right": "Isso! Com {-e}, o {s} deixa de ser mudo e soa como “z”."
     },
     {
       "id": "p2",
@@ -343,7 +351,7 @@
         "belgien"
       ],
       "answer": "belge",
-      "hint": "É uma das que não mudam nunca.",
+      "hint": "É uma das que servem para homem e mulher.",
       "right": "Na mosca! {Belge} serve para homem e mulher."
     },
     {
@@ -390,5 +398,5 @@
     }
   ],
   "checkedAt": "2026-12-30",
-  "secondReadingAt": "2026-12-30"
+  "secondReadingAt": "2026-12-31"
 }

@@ -335,7 +335,7 @@
             {
               "cells": [
                 "{le centre} (o centro)",
-                "{[au] centre} (ao centro)",
+                "{[au] centre} (no centro, ao centro)",
                 "{[du] centre} (do centro)"
               ],
               "say": "au centre, du centre"
@@ -343,7 +343,7 @@
             {
               "cells": [
                 "{la gare} (a estação)",
-                "{[à la] gare} (à estação)",
+                "{[à la] gare} (na estação, à estação)",
                 "{[de la] gare} (da estação)"
               ],
               "say": "à la gare, de la gare"
@@ -351,7 +351,7 @@
             {
               "cells": [
                 "{l'hôtel} (o hotel)",
-                "{[à l']hôtel} (ao hotel)",
+                "{[à l']hôtel} (no hotel, ao hotel)",
                 "{[de l']hôtel} (do hotel)"
               ],
               "say": "à l'hôtel, de l'hôtel"
@@ -359,7 +359,7 @@
             {
               "cells": [
                 "{les toilettes} (o banheiro)",
-                "{[aux] toilettes} (ao banheiro)",
+                "{[aux] toilettes} (no banheiro, ao banheiro)",
                 "{[des] toilettes} (do banheiro)"
               ],
               "say": "aux toilettes, des toilettes"
@@ -430,7 +430,7 @@
         },
         {
           "type": "text",
-          "text": "Para ir à casa ou ao consultório de uma pessoa, use {chez}, e não {à}:"
+          "text": "Para a casa ou o consultório de uma pessoa, use {chez}, e não {à}. Serve para ir e para estar:"
         },
         {
           "type": "examples",
@@ -713,5 +713,5 @@
     }
   ],
   "checkedAt": "2026-12-30",
-  "secondReadingAt": "2026-12-30"
+  "secondReadingAt": "2026-12-31"
 }

@@ -4,6 +4,8 @@ import { readMedia } from './mediaFiles';
 const MODEL = 'gemini-3.8-flash';
 /** Google's strongest reasoning model, for the one reading that looks for wrong rules. */
 export const REVIEW_MODEL = 'gemini-4-carbon';
+/** Answers when the strongest one takes too long. */
+export const REVIEW_FALLBACK = 'gemini-4-hydrogen';
 const PARALLEL = 8;
 
 type Part = { text: string } | { inlineData: { mimeType: string; data: string } };
@@ -13,6 +15,7 @@ export async function askGemini<T>(parts: Part[], model = MODEL, attempt = 1): P
     `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
     {
       method: 'POST',
+      signal: AbortSignal.timeout(120_000),
       headers: {
         'x-goog-api-key': process.env.GEMINI_API_KEY ?? '',
         'Content-Type': 'application/json',
