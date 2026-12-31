@@ -552,11 +552,6 @@ body {
   0%   { opacity: 0.55; transform: scale(0.6); }
   100% { opacity: 0; transform: scale(1.9); }
 }
-@keyframes vz-confetti-fall {
-  0%   { transform: translate3d(0, -12vh, 0) rotate(0); opacity: 1; }
-  85%  { opacity: 1; }
-  100% { transform: translate3d(var(--drift, 0), 105vh, 0) rotate(var(--spin, 540deg)); opacity: 0; }
-}
 @keyframes vz-nav-hop {
   0%   { transform: translateY(0) scale(1); }
   35%  { transform: translateY(-5px) scale(1.14); }
@@ -607,15 +602,6 @@ body {
 .animate-stamp-slam   { animation: vz-stamp-slam 620ms cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
 .animate-rise         { animation: vz-rise 420ms cubic-bezier(0.22, 1, 0.36, 1) both; }
 .animate-glow-pulse   { animation: vz-glow-pulse 900ms ease-out 2; }
-
-/* Confetti pieces (components/ui/Confetti.tsx) */
-.vz-confetti-piece {
-  position: absolute; top: 0;
-  animation-name: vz-confetti-fall;
-  animation-timing-function: cubic-bezier(0.25, 0.6, 0.45, 1);
-  animation-fill-mode: both;
-  will-change: transform;
-}
 
 /* One shine sweep across a filled bar or button (add as a child span) */
 .vz-shine { position: relative; overflow: hidden; }
@@ -929,7 +915,6 @@ body {
     animation: none !important;
   }
 
-  .vz-confetti { display: none !important; }
   .vz-tactile button:not(:disabled):active { transform: none; }
 }
 

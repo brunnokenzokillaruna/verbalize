@@ -5,6 +5,7 @@ import { AudioPlayerButton } from '@/components/lesson/AudioPlayerButton';
 import { MissionStepGuide } from '@/components/lesson/mission-roleplay/MissionStepGuide';
 import { LESSON_CTA_PAINT, LESSON_PRIMARY_BUTTON } from '@/components/lesson/LessonBottomBar';
 import { ProductionWeekStat } from '@/components/lesson/ProductionWeekStat';
+import { Confetti } from '@/components/ui/Confetti';
 import type { MissionBriefingResult, SupportedLanguage } from '@/types';
 import type { WeeklyProductionBreakdown } from '@/lib/productionStatsHelpers';
 
@@ -72,6 +73,9 @@ export function LessonMissionDebrief({
     <div
       className="relative min-h-dvh overflow-hidden px-4 sm:px-5 py-8 sm:py-10"
     >
+      {pct >= 80 && allGoalsComplete && (
+        <Confetti count={isPerfect ? 90 : 56} delay={450} accent="var(--paint-magenta)" grand={isPerfect} />
+      )}
       <div className="relative mx-auto flex max-w-lg flex-col gap-5 sm:gap-6">
         <div className="flex flex-col items-center gap-3 pt-2 animate-scale-in">
           <div className="relative flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-br from-success to-success shadow-lg shadow-success/30">

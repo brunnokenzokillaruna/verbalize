@@ -150,6 +150,7 @@ A lesson is one page of the same passport (`LessonDesk`, also used by the music 
 - **Header:** a leather strip in the cover colour. Finished steps are gold, the current one is cream.
 - **Main button:** ochre (`LESSON_CTA_PAINT`), as on the dashboard. After an answer it takes the colour of the result.
 - **Opening:** the painting of the theme, Tuca, and the stamp the lesson earns. The same stamp gets its postmark on the final screen. Songs and episodes open and end the same way.
+- **Confetti:** `components/ui/Confetti.tsx` throws painted paper, feathers, tiny stamps and ribbons in the passport paints. On the final screen it bursts from the stamp when the postmark hits it, with the lesson type's paint in the mix. A perfect score (`grand`) adds golden stars and a second handful from the sides.
 
 ### The conversation page (roleplay)
 
