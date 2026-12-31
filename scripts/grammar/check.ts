@@ -11,7 +11,7 @@
 import { getCharacterVoice, recordedLinePath, spokenText } from '../../lib/characterVoices';
 import type { GrammarPage } from '../../lib/grammarGuide/schema';
 import { listGrammarLines } from '../../lib/grammarGuide/text';
-import { askGemini, checkRecordings } from '../gemini';
+import { askGemini, checkRecordings, REVIEW_MODEL } from '../gemini';
 import { listGrammarPages } from './pages';
 
 async function facts(page: GrammarPage) {
@@ -31,7 +31,7 @@ async function facts(page: GrammarPage) {
         'JSON: {"problems":[{"severity":"alta|media|baixa","where":"trecho exato","why":"","fix":""}]}\n' +
         JSON.stringify(page, (key, value) => (key === 'sources' ? undefined : value)),
     },
-  ]);
+  ], REVIEW_MODEL);
   for (const p of problems) console.log(`- [${p.severity}] ${p.where}\n    ${p.why}\n    => ${p.fix}`);
   console.log(`${page.id}: ${problems.length} findings`);
 }
