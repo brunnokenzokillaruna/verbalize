@@ -22,24 +22,24 @@
             {
               "cells": [
                 "com todos, de dia",
-                "{Bonjour !}",
-                "{Au revoir !}"
+                "{Bonjour !} (Bom dia!)",
+                "{Au revoir !} (Até logo!)"
               ],
               "say": "Bonjour ! Au revoir !"
             },
             {
               "cells": [
                 "com todos, à noite",
-                "{Bonsoir !}",
-                "{Au revoir !}"
+                "{Bonsoir !} (Boa noite!)",
+                "{Au revoir !} (Até logo!)"
               ],
               "say": "Bonsoir ! Au revoir !"
             },
             {
               "cells": [
                 "com amigos",
-                "{Salut !}",
-                "{Salut !}"
+                "{Salut !} (Oi!)",
+                "{Salut !} (Tchau!)"
               ],
               "say": "Salut !"
             }
@@ -47,7 +47,7 @@
         },
         {
           "type": "text",
-          "text": "{Bonjour} vale para “bom dia”, “boa tarde” e “olá”. O francês não tem um “boa tarde” separado para chegar."
+          "text": "{Bonjour} serve para “bom dia”, “boa tarde” e “olá”. Para chegar, não existe um “boa tarde” separado."
         },
         {
           "type": "tip",
@@ -62,7 +62,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Não há hora oficial. Muita gente troca para {bonsoir} por volta das 18 horas, quando o dia de trabalho termina. No inverno escurece cedo, e a troca pode vir antes."
+          "text": "Não há hora oficial. Muita gente troca {bonjour} por {bonsoir} por volta das 18 horas. No inverno escurece cedo, e a troca pode vir antes."
         },
         {
           "type": "versus",
@@ -83,7 +83,7 @@
         },
         {
           "type": "text",
-          "text": "Em português, “boa noite” faz os dois papéis. Em francês, dizer {bonne nuit} ao garçom na chegada soa como se você já fosse dormir."
+          "text": "Em português, “boa noite” serve para os dois casos. Em francês, não: se você disser {bonne nuit} ao garçom, parece que já vai para a cama."
         }
       ]
     },
@@ -107,7 +107,7 @@
             {
               "cells": [
                 "{Bonne journée !}",
-                "Bom dia! Tenha um bom dia!",
+                "Tenha um bom dia!",
                 "de dia, ao sair"
               ],
               "say": "Bonne journée !"
@@ -115,7 +115,7 @@
             {
               "cells": [
                 "{Bonne soirée !}",
-                "Boa noite! Tenha uma boa noite!",
+                "Tenha uma boa noite!",
                 "à noite, ao sair"
               ],
               "say": "Bonne soirée !"
@@ -140,7 +140,14 @@
         },
         {
           "type": "text",
-          "text": "Repare no par: {bonjour} chega, {bonne journée} sai. {Bonsoir} chega, {bonne soirée} sai."
+          "text": "Não misture a chegada com a saída:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "De dia: {bonjour} para chegar, {bonne journée} para sair.",
+            "À noite: {bonsoir} para chegar, {bonne soirée} para sair."
+          ]
         },
         {
           "type": "examples",
@@ -177,24 +184,24 @@
             {
               "cells": [
                 "pergunta",
-                "{Ça va ?}",
-                "{Comment allez-vous ?}"
+                "{Ça va ?} (Tudo bem?)",
+                "{Comment allez-vous ?} (Como vai?)"
               ],
               "say": "Ça va ? Comment allez-vous ?"
             },
             {
               "cells": [
                 "resposta",
-                "{Ça va, merci.}",
-                "{Très bien, merci.}"
+                "{Ça va, merci.} (Tudo bem, obrigado.)",
+                "{Très bien, merci.} (Muito bem, obrigado.)"
               ],
               "say": "Ça va, merci. Très bien, merci."
             },
             {
               "cells": [
                 "e você?",
-                "{Et toi ?}",
-                "{Et vous ?}"
+                "{Et toi ?} (E você?)",
+                "{Et vous ?} (E o senhor? E a senhora?)"
               ],
               "say": "Et toi ? Et vous ?"
             }
@@ -202,7 +209,11 @@
         },
         {
           "type": "text",
-          "text": "{Ça va} é pergunta e resposta: só o tom muda. Ele também aparece entre colegas que se tratam por {vous}: {Ça va ? Et vous ?}"
+          "text": "{Ça va} é pergunta e resposta. Só o tom da voz muda."
+        },
+        {
+          "type": "text",
+          "text": "Entre colegas que se chamam de {vous}, também se usa: {Ça va ? Et vous ?}"
         },
         {
           "type": "examples",
@@ -252,8 +263,16 @@
           ]
         },
         {
+          "type": "heading",
+          "text": "Monsieur e madame"
+        },
+        {
           "type": "text",
-          "text": "{Monsieur} e {madame} deixam o cumprimento mais educado. Vão sozinhos ({Bonjour, monsieur !}) ou com o sobrenome ({Bonjour, monsieur Martin !}), e não com o primeiro nome."
+          "text": "Eles deixam o cumprimento mais educado. Podem vir sozinhos: {Bonjour, monsieur !}"
+        },
+        {
+          "type": "text",
+          "text": "Também podem vir com o sobrenome, mas não com o primeiro nome: {Bonjour, monsieur Martin !}"
         }
       ]
     },
@@ -263,20 +282,36 @@
       "title": "O que muda conforme o lugar e a hora",
       "blocks": [
         {
-          "type": "text",
-          "text": "**1. Bonsoir também pode ser saída.** À noite, há quem diga {bonsoir} ao ir embora. Já {bonne soirée} nunca serve para chegar."
+          "type": "heading",
+          "text": "Bonsoir também na saída"
         },
         {
           "type": "text",
-          "text": "**2. No Québec, bonjour também se despede.** Durante o dia, você vai ouvir {bonjour} na chegada e na saída. Na França, use só na chegada."
+          "text": "À noite, há quem diga {bonsoir} ao ir embora. Já {bonne soirée} é só para a saída."
+        },
+        {
+          "type": "heading",
+          "text": "No Québec, bonjour também é tchau"
         },
         {
           "type": "text",
-          "text": "**3. Bon matin existe no Québec.** É uma cópia do inglês “good morning”, só para conversa informal. Na França não se usa. Prefira {bonjour} nos dois lugares."
+          "text": "Durante o dia, você vai ouvir {bonjour} na chegada e na saída. Na França, use só na chegada."
+        },
+        {
+          "type": "heading",
+          "text": "Bon matin, só no Québec"
         },
         {
           "type": "text",
-          "text": "**4. Monsieur não se lê como se escreve.** O {on} do começo não tem som de {on}, e o {r} do fim é mudo. Ouça e repita:"
+          "text": "{Bon matin} é uma cópia do inglês “good morning” e aparece em conversas informais. Prefira {bonjour}, que serve nos dois lugares."
+        },
+        {
+          "type": "heading",
+          "text": "A leitura de monsieur"
+        },
+        {
+          "type": "text",
+          "text": "Soa quase como “me-siê”, com bico no fim. O “r” é mudo. Ouça e repita:"
         },
         {
           "type": "examples",
@@ -318,7 +353,7 @@
               "why": "Para desejar o resto do dia, é {bonne journée}."
             },
             {
-              "pt": "Oi, senhora! (com quem você não conhece)",
+              "pt": "Oi, senhora! (para uma desconhecida)",
               "wrong": "Salut, madame !",
               "right": "Bonjour, madame !",
               "why": "{Salut} é íntimo. Com desconhecidos, use {bonjour}."

@@ -26,11 +26,11 @@
         },
         {
           "type": "text",
-          "text": "O motivo está no som: {j'arrive}, {tu arrives}, {il arrive} e {ils arrivent} têm o **verbo** com o mesmo som. É a palavrinha da frente que diz quem é."
+          "text": "O motivo está no som. O **verbo** soa igual em {j'arrive}, {tu arrives} e {il arrive}. Só a palavrinha da frente diz quem é."
         },
         {
           "type": "text",
-          "text": "Se o nome da pessoa já está na frase, ele basta: {Lucas arrive}. Não precisa de {il}."
+          "text": "Se o nome já está na frase, ele basta: {Lucas arrive} (o Lucas está chegando)."
         }
       ]
     },
@@ -123,7 +123,11 @@
         },
         {
           "type": "text",
-          "text": "Antes de vogal, o {n} de {on} e o {s} de {nous}, {vous}, {ils} e {elles} se ligam ao verbo. Esse {s} soa como “z”."
+          "text": "Antes de vogal, o “s” do fim se liga ao verbo e soa como “z”: {nous arrivons}, {ils arrivent}."
+        },
+        {
+          "type": "text",
+          "text": "O “n” de {on} também se liga: {on arrive}."
         }
       ]
     },
@@ -166,7 +170,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Em português, a gente pergunta “cadê a mala?” e responde “está ali”. Em francês, a mala também precisa da sua palavrinha. Ela segue o gênero do nome:"
+          "text": "Em português, dá para responder só “está ali”. Em francês, use {il} para coisa masculina e {elle} para coisa feminina:"
         },
         {
           "type": "table",
@@ -178,21 +182,21 @@
             {
               "cells": [
                 "{la sortie} (a saída)",
-                "{[Elle] est là.}"
+                "{[Elle] est là.} (Está ali.)"
               ],
               "say": "Elle est là."
             },
             {
               "cells": [
                 "{le café} (o café)",
-                "{[Il] est là.}"
+                "{[Il] est là.} (Está ali.)"
               ],
               "say": "Il est là."
             },
             {
               "cells": [
                 "{les bagages} (as malas)",
-                "{[Ils] sont là.}"
+                "{[Ils] sont là.} (Estão ali.)"
               ],
               "say": "Ils sont là."
             }
@@ -215,7 +219,7 @@
         },
         {
           "type": "text",
-          "text": "O verbo de {on} é igual ao de {il}: {on arrive}, {on est là}. Também é assim em português: “a gente chega”."
+          "text": "O verbo é o mesmo de {il}: {il arrive}, {on arrive}. É como em português: “a gente chega”."
         },
         {
           "type": "examples",
@@ -243,16 +247,32 @@
       "title": "Quando a regra escapa",
       "blocks": [
         {
-          "type": "text",
-          "text": "**1. Je encolhe.** Antes de vogal e de quase todo “h”, vira {j'}: {[j']arrive}, {[j']habite} (eu moro). {Tu} e {elle} não encolhem na escrita."
+          "type": "heading",
+          "text": "Je encolhe e vira j'"
         },
         {
           "type": "text",
-          "text": "**2. Um homem já muda o grupo.** {Elles} é só para grupos todos femininos. Com pelo menos um homem ou uma coisa masculina, é {ils}."
+          "text": "Isso acontece antes de vogal e de quase todo “h”: {j'arrive} (estou chegando), {j'habite} (eu moro)."
         },
         {
           "type": "text",
-          "text": "**3. Às vezes, il não é ninguém.** Com o tempo e as horas, ele só ocupa o lugar vazio:"
+          "text": "Na escrita, {tu} e {elle} nunca encolhem."
+        },
+        {
+          "type": "heading",
+          "text": "Um homem já muda o grupo"
+        },
+        {
+          "type": "text",
+          "text": "{Elles} é só para grupos todos femininos. Com um homem ou uma coisa masculina no grupo, use {ils}."
+        },
+        {
+          "type": "heading",
+          "text": "Il para o tempo e as horas"
+        },
+        {
+          "type": "text",
+          "text": "Aqui, {il} não é ninguém. Ele só ocupa o lugar vazio:"
         },
         {
           "type": "examples",
@@ -268,8 +288,12 @@
           ]
         },
         {
+          "type": "heading",
+          "text": "Ordens e convites"
+        },
+        {
           "type": "text",
-          "text": "**4. Nas ordens e nos convites, a palavrinha some.** {Entrez !} quer dizer “entre!”. Por isso {Arrive !}, sozinho, não é “estou chegando”."
+          "text": "Neles, a palavrinha some: {Entrez !} (entre!). Por isso {Arrive !}, sozinho, vira uma ordem, e não “estou chegando”."
         }
       ]
     },
@@ -306,7 +330,7 @@
               "why": "Até a chuva precisa de {il}."
             },
             {
-              "pt": "Onde estão as malas? Estão ali.",
+              "pt": "Onde estão as malas (les bagages)? Estão ali.",
               "wrong": "Elles sont là.",
               "right": "Ils sont là.",
               "why": "{Les bagages} é masculino em francês."

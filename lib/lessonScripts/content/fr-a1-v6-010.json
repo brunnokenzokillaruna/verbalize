@@ -187,7 +187,7 @@
         }
       ],
       "note": "Com un e une é igual: un message, une question.",
-      "tip": "Uma fujona: une image, uma imagem. Termina em -age e é feminina!"
+      "tip": "Uma exceção: une image, uma imagem. Termina em -age e é feminina!"
     },
     {
       "type": "trap",
@@ -226,7 +226,7 @@
             "Un image"
           ],
           "answer": 0,
-          "right": "Que memória! Une image é a fujona do grupo.",
+          "right": "Que memória! Une image é a exceção do grupo.",
           "hint": "Pegadinha! Eu contei sobre esta palavra na tela da regra. Ela era diferente…"
         }
       ]

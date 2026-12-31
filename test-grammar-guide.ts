@@ -66,6 +66,7 @@ const pages = listGrammarPages();
 assert.deepEqual(pages.map((p) => p.id).sort(), [...WRITTEN_TOPIC_IDS].sort(), 'pages.ts lists every page');
 const recordings = new Map<string, string>();
 const voice = getCharacterVoice('fr', 'Camille')!;
+const plainLength = (text: string) => text.replace(/[{}[\]*]/g, '').length;
 
 for (const page of pages) {
   assert.ok(getGrammarTopic(page.id), `${page.id} is in the map`);
@@ -82,9 +83,24 @@ for (const page of pages) {
   }
   for (const section of page.sections) {
     for (const block of section.blocks) {
+      const where = `${page.id} ${section.id}`;
+      // Clear texts (docs/gramatica/guia.md): one idea per paragraph, examples in tables.
+      if (block.type === 'text') {
+        const french = textPieces(block.text).filter((piece) => piece.kind === 'french');
+        assert.ok(plainLength(block.text) <= 170, `${where}: split this paragraph: "${block.text}"`);
+        assert.ok(french.length <= 5, `${where}: too much French, use a table: "${block.text}"`);
+        assert.ok((block.text.match(/\} \(/g) ?? []).length <= 2, `${where}: move the examples to a table: "${block.text}"`);
+        assert.ok(!/^\*\*\d/.test(block.text), `${where}: a numbered case needs a heading: "${block.text}"`);
+      }
       if (block.type !== 'table') continue;
-      for (const row of block.rows)
-        assert.equal(row.cells.length, block.columns.length, `${page.id} ${section.id}: ${row.cells[0]}`);
+      const translated = block.forms || block.columns.some((column) => /portugu/i.test(column));
+      for (const row of block.rows) {
+        assert.equal(row.cells.length, block.columns.length, `${where}: ${row.cells[0]}`);
+        if (translated) continue;
+        for (const cell of row.cells.filter((c) => c.startsWith('{')))
+          for (const line of cell.split(/,\s+(?=\{)/))
+            assert.match(line, /\} \([^)]+\)$/, `${where}: "${line}" needs its translation, as in "{le lit} (a cama)"`);
+      }
     }
   }
 

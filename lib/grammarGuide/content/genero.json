@@ -9,7 +9,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Isso vale para pessoas, coisas e ideias, e não existe um terceiro grupo. Quem mostra o gênero é a palavrinha que vem antes:"
+          "text": "Pessoas, coisas e ideias têm gênero. Quem mostra é a palavrinha antes do nome:"
         },
         {
           "type": "table",
@@ -22,32 +22,32 @@
             {
               "cells": [
                 "um, uma",
-                "{[un] message}",
-                "{[une] question}"
+                "{[un] message} (uma mensagem)",
+                "{[une] question} (uma pergunta)"
               ],
               "say": "un message, une question"
             },
             {
               "cells": [
                 "o, a",
-                "{[le] voyage}",
-                "{[la] question}"
+                "{[le] voyage} (a viagem)",
+                "{[la] question} (a pergunta)"
               ],
               "say": "le voyage, la question"
             },
             {
               "cells": [
-                "antes de vogal e de quase todo “h”",
-                "{[l']hôtel}",
-                "{[l']idée}"
+                "o, a (antes de vogal e de quase todo “h”)",
+                "{[l']hôtel} (o hotel)",
+                "{[l']idée} (a ideia)"
               ],
               "say": "l'hôtel, l'idée"
             },
             {
               "cells": [
                 "os, as",
-                "{[les] voyages}",
-                "{[les] questions}"
+                "{[les] voyages} (as viagens)",
+                "{[les] questions} (as perguntas)"
               ],
               "say": "les voyages, les questions"
             }
@@ -55,68 +55,68 @@
         },
         {
           "type": "text",
-          "text": "Repare nas duas últimas linhas: {l'} e {les} são iguais para os dois grupos. Eles **escondem** o gênero. {Un} e {une} sempre mostram."
+          "text": "{Un} e {une} sempre mostram o gênero. Já {l'} e {les} são iguais para masculino e feminino."
         },
         {
           "type": "tip",
-          "text": "Guarde a palavra já com un ou une: “un appartement”, “une idée”. Assim o gênero vem junto, sem esforço."
+          "text": "Guarde a palavra já com un ou une: “un appartement”, “une idée”. Assim o gênero vem junto!"
         }
       ]
     },
     {
       "id": "masculinos",
-      "label": "Finais de le",
-      "title": "Finais que pedem le e un",
+      "label": "Finais masculinos",
+      "title": "Finais quase sempre masculinos",
       "blocks": [
         {
           "type": "text",
-          "text": "Olhe o fim da palavra. Quando ela termina assim, é quase sempre masculina:"
+          "text": "Se a palavra termina assim, use {le} ou {un}. As exceções têm o mesmo final, mas são femininas."
         },
         {
           "type": "table",
           "columns": [
             "Final",
-            "Exemplos",
-            "Fujonas"
+            "Masculinas",
+            "Exceções"
           ],
           "rows": [
             {
               "cells": [
                 "**-age**",
-                "{le voyage}, {le message}, {le garage}",
-                "{une image}, {une page}, {une plage}"
+                "{le voyage} (a viagem), {le message} (a mensagem), {le garage} (a garagem)",
+                "{une image} (uma imagem), {une page} (uma página), {une plage} (uma praia)"
               ],
               "say": "le voyage, le message, le garage"
             },
             {
               "cells": [
                 "**-ment**",
-                "{le document}, {le moment}",
-                "{une jument} (égua)"
+                "{le document} (o documento), {le moment} (o momento)",
+                "{une jument} (uma égua)"
               ],
               "say": "le document, le moment"
             },
             {
               "cells": [
                 "**-eau**",
-                "{le manteau}, {le cadeau}, {le bureau}",
-                "{l'eau} (água), {la peau} (pele)"
+                "{le manteau} (o casaco), {le cadeau} (o presente), {le bureau} (o escritório)",
+                "{l'eau} (a água), {la peau} (a pele)"
               ],
               "say": "le manteau, le cadeau, le bureau"
             },
             {
               "cells": [
                 "**-et**",
-                "{le billet}, {le ticket}",
-                "nenhuma comum"
+                "{le billet} (o bilhete), {le ticket} (o tíquete)",
+                "nenhuma no dia a dia"
               ],
               "say": "le billet, le ticket"
             },
             {
               "cells": [
                 "**-isme**",
-                "{le tourisme}, {le cyclisme}",
-                "nenhuma comum"
+                "{le tourisme} (o turismo), {le cyclisme} (o ciclismo)",
+                "nenhuma no dia a dia"
               ],
               "say": "le tourisme, le cyclisme"
             }
@@ -124,80 +124,80 @@
         },
         {
           "type": "text",
-          "text": "“Fujona” é a palavra que tem o final, mas fica no outro grupo. As de {-age} são poucas e aparecem muito. Vale decorar: {une image}, {une page}, {une plage}, {une cage}."
+          "text": "Comece pelas três exceções de {-age}. Elas aparecem muito, e em português também são femininas."
         }
       ]
     },
     {
       "id": "femininos",
-      "label": "Finais de la",
-      "title": "Finais que pedem la e une",
+      "label": "Finais femininos",
+      "title": "Finais quase sempre femininos",
       "blocks": [
         {
           "type": "text",
-          "text": "Estes finais são quase sempre femininos:"
+          "text": "Se a palavra termina assim, use {la} ou {une}. As exceções têm o mesmo final, mas são masculinas."
         },
         {
           "type": "table",
           "columns": [
             "Final",
-            "Exemplos",
-            "Fujonas"
+            "Femininas",
+            "Exceções"
           ],
           "rows": [
             {
               "cells": [
                 "**-tion**, **-sion**",
-                "{la question}, {la télévision}",
-                "nenhuma comum"
+                "{la question} (a pergunta), {la télévision} (a televisão)",
+                "nenhuma no dia a dia"
               ],
               "say": "la question, la télévision"
             },
             {
               "cells": [
                 "**-ence**, **-ance**",
-                "{la différence}, {la chance}",
-                "{le silence}"
+                "{la différence} (a diferença), {la chance} (a sorte)",
+                "{le silence} (o silêncio)"
               ],
               "say": "la différence, la chance"
             },
             {
               "cells": [
                 "**-ie**",
-                "{la boulangerie}, {la vie}",
-                "{le parapluie}, {un incendie}"
+                "{la boulangerie} (a padaria), {la vie} (a vida)",
+                "{le parapluie} (o guarda-chuva), {un incendie} (um incêndio)"
               ],
               "say": "la boulangerie, la vie"
             },
             {
               "cells": [
                 "**-ette**",
-                "{la serviette}, {la baguette}",
-                "{le squelette}"
+                "{la serviette} (a toalha), {la baguette} (a baguete)",
+                "{le squelette} (o esqueleto)"
               ],
               "say": "la serviette, la baguette"
             },
             {
               "cells": [
                 "**-ée**",
-                "{l'idée}, {l'arrivée}",
-                "{le musée}, {le lycée}"
+                "{l'idée} (a ideia), {l'arrivée} (a chegada)",
+                "{le musée} (o museu), {le lycée} (a escola de ensino médio)"
               ],
               "say": "l'idée, l'arrivée"
             },
             {
               "cells": [
                 "**-té**",
-                "{la liberté}, {la spécialité}",
-                "{l'été} (verão), {le côté}, {le comité}"
+                "{la liberté} (a liberdade), {la spécialité} (a especialidade)",
+                "{l'été} (o verão), {le côté} (o lado), {le comité} (o comitê)"
               ],
               "say": "la liberté, la spécialité"
             },
             {
               "cells": [
                 "**-ure**",
-                "{la voiture}, {la couverture}",
-                "{le murmure}"
+                "{la voiture} (o carro), {la couverture} (o cobertor)",
+                "{le murmure} (o murmúrio)"
               ],
               "say": "la voiture, la couverture"
             }
@@ -205,31 +205,94 @@
         },
         {
           "type": "text",
-          "text": "O final {-té} é o que tem mais fujonas da vida real. Em {-ure}, as fujonas são quase todas nomes de química e de dinossauros: {le dinosaure}."
+          "text": "As exceções mais úteis são {l'été}, {le côté} e {le musée}. Comece por elas."
         },
         {
           "type": "tip",
-          "text": "Conhece “solução” e “televisão”? Em português também é “a”. Com -tion e -sion, siga o seu instinto!"
+          "text": "“Solução” e “televisão” são femininas em português. Com {-tion} e {-sion}, em francês também!"
         }
       ]
     },
     {
       "id": "excecoes",
       "label": "Exceções",
-      "title": "O “e” no fim ajuda, mas engana",
+      "title": "O “e” no fim não decide sozinho",
       "blocks": [
         {
-          "type": "text",
-          "text": "Existe um atalho famoso: “terminou em {-e}, é feminina”. Ele falha muito: de cada dez palavras com {-e}, umas quatro são masculinas."
+          "type": "heading",
+          "text": "Termina em “e”: pode ser masculina"
         },
         {
           "type": "text",
-          "text": "Ao contrário, funciona melhor. Fora os finais da parte anterior, a palavra que **não** termina em {-e} quase sempre é masculina. As exceções são poucas, mas aparecem todo dia:"
+          "text": "Muita gente aprende que palavra com “e” no fim é feminina. Não confie nisso. Estas são masculinas:"
         },
         {
           "type": "table",
           "columns": [
-            "Feminina sem “e” no fim",
+            "Masculinas",
+            "Português"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{[le] problème}",
+                "o problema"
+              ],
+              "say": "le problème"
+            },
+            {
+              "cells": [
+                "{[le] téléphone}",
+                "o telefone"
+              ],
+              "say": "le téléphone"
+            },
+            {
+              "cells": [
+                "{[le] verre}",
+                "o copo"
+              ],
+              "say": "le verre"
+            },
+            {
+              "cells": [
+                "{[le] groupe}",
+                "o grupo"
+              ],
+              "say": "le groupe"
+            },
+            {
+              "cells": [
+                "{[le] sucre}",
+                "o açúcar"
+              ],
+              "say": "le sucre"
+            },
+            {
+              "cells": [
+                "{[un] arbre}",
+                "uma árvore"
+              ],
+              "say": "un arbre"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Não termina em “e”: quase sempre masculina"
+        },
+        {
+          "type": "text",
+          "text": "Na dúvida, aposte em {le}. Só não vale para os finais femininos que você já viu, como {-tion} e {-té}."
+        },
+        {
+          "type": "text",
+          "text": "Estas também são exceções. Não têm “e” no fim, mas são femininas:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Femininas",
             "Português"
           ],
           "rows": [
@@ -299,63 +362,89 @@
           ]
         },
         {
+          "type": "heading",
+          "text": "Termina em {-eur}: depende do sentido"
+        },
+        {
           "type": "table",
           "columns": [
-            "Masculina com “e” no fim",
-            "Português"
+            "Sentido",
+            "Exemplos"
           ],
           "rows": [
             {
               "cells": [
-                "{[le] problème}",
-                "o problema"
+                "sensação ou qualidade: **feminino**",
+                "{la couleur} (a cor), {la chaleur} (o calor), {la peur} (o medo)"
               ],
-              "say": "le problème"
+              "say": "la couleur, la chaleur, la peur"
             },
             {
               "cells": [
-                "{[le] téléphone}",
-                "o telefone"
+                "pessoa ou máquina: **masculino**",
+                "{le vendeur} (o vendedor), {l'ordinateur} (o computador)"
               ],
-              "say": "le téléphone"
-            },
-            {
-              "cells": [
-                "{[le] verre}",
-                "o copo"
-              ],
-              "say": "le verre"
-            },
-            {
-              "cells": [
-                "{[le] groupe}",
-                "o grupo"
-              ],
-              "say": "le groupe"
-            },
-            {
-              "cells": [
-                "{[le] sucre}",
-                "o açúcar"
-              ],
-              "say": "le sucre"
-            },
-            {
-              "cells": [
-                "{[un] arbre}",
-                "uma árvore"
-              ],
-              "say": "un arbre"
+              "say": "le vendeur, l'ordinateur"
             }
           ]
         },
         {
           "type": "text",
-          "text": "O final {-eur} se divide. Sensações e qualidades são femininas: {la couleur} (cor), {la chaleur} (calor), {la peur} (medo). Guarde também {la fleur} (flor) e {l'erreur} (erro). Homens e máquinas são masculinos: {le vendeur} (vendedor), {l'ordinateur} (computador). Entre as que fogem estão {le bonheur} (felicidade), {le malheur} (infelicidade) e {l'honneur} (honra)."
+          "text": "Algumas não seguem essa divisão. Aprenda cada uma com o seu gênero:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Gênero",
+            "Exceções"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "feminino",
+                "{la fleur} (a flor), {l'erreur} (o erro)"
+              ],
+              "say": "la fleur, l'erreur"
+            },
+            {
+              "cells": [
+                "masculino",
+                "{le bonheur} (a felicidade), {le malheur} (a infelicidade), {l'honneur} (a honra)"
+              ],
+              "say": "le bonheur, le malheur, l'honneur"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Palavras encurtadas"
         },
         {
           "type": "text",
-          "text": "Palavra encurtada guarda o gênero da palavra inteira. {La photo} vem de {la photographie}, e {la moto} vem de {la motocyclette}. Por isso são femininas, mesmo com “o” no fim."
+          "text": "A palavra curta guarda o gênero da palavra inteira. Por isso estas são femininas, mesmo com “o” no fim:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Curta",
+            "Inteira"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{la photo} (a foto)",
+                "{la photographie} (a fotografia)"
+              ],
+              "say": "la photo, la photographie"
+            },
+            {
+              "cells": [
+                "{la moto} (a moto)",
+                "{la motocyclette} (a motocicleta)"
+              ],
+              "say": "la moto, la motocyclette"
+            }
+          ]
         },
         {
           "type": "tip",
@@ -365,18 +454,22 @@
     },
     {
       "id": "portugues",
-      "label": "Muda de lado",
-      "title": "O que muda do português",
+      "label": "Trocam de gênero",
+      "title": "Palavras que trocam de gênero",
       "blocks": [
         {
           "type": "text",
-          "text": "Muitas palavras têm o mesmo gênero nas duas línguas. O perigo está nas que trocam de lado, porque o português puxa para o erro."
+          "text": "Muitas palavras têm o mesmo gênero nas duas línguas. Estas trocam, e é aí que o brasileiro erra."
+        },
+        {
+          "type": "heading",
+          "text": "Feminino em português, masculino em francês"
         },
         {
           "type": "table",
           "columns": [
-            "Em português é “a”",
-            "Em francês é masculino"
+            "Português",
+            "Francês"
           ],
           "rows": [
             {
@@ -431,10 +524,14 @@
           ]
         },
         {
+          "type": "heading",
+          "text": "Masculino em português, feminino em francês"
+        },
+        {
           "type": "table",
           "columns": [
-            "Em português é “o”",
-            "Em francês é feminino"
+            "Português",
+            "Francês"
           ],
           "rows": [
             {
@@ -497,12 +594,12 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Com pessoas, o gênero costuma acompanhar quem é a pessoa. Há três casos:"
+          "text": "Com pessoas, o gênero costuma ser o da própria pessoa. Há três jeitos de mudar:"
         },
         {
           "type": "table",
           "columns": [
-            "Caso",
+            "O que muda",
             "Homem",
             "Mulher"
           ],
@@ -510,24 +607,24 @@
             {
               "cells": [
                 "Ganha um **-e**",
-                "{un ami}, {un voisin}",
-                "{une amie}, {une voisine}"
+                "{un ami} (um amigo), {un voisin} (um vizinho)",
+                "{une amie} (uma amiga), {une voisine} (uma vizinha)"
               ],
               "say": "un ami, une amie, un voisin, une voisine"
             },
             {
               "cells": [
                 "Só muda **un** e **une**",
-                "{un touriste}, {un collègue}",
-                "{une touriste}, {une collègue}"
+                "{un touriste} (um turista), {un collègue} (um colega)",
+                "{une touriste} (uma turista), {une collègue} (uma colega)"
               ],
               "say": "un touriste, une touriste, un collègue, une collègue"
             },
             {
               "cells": [
                 "Muda a palavra",
-                "{un homme}, {un frère}",
-                "{une femme}, {une sœur}"
+                "{un homme} (um homem), {un frère} (um irmão)",
+                "{une femme} (uma mulher), {une sœur} (uma irmã)"
               ],
               "say": "un homme, une femme, un frère, une sœur"
             }
@@ -535,7 +632,7 @@
         },
         {
           "type": "text",
-          "text": "Algumas palavras não mudam nunca. {Une personne} é feminina até para falar de um homem, como “uma pessoa” em português."
+          "text": "{Une personne} é sempre feminina, até para falar de um homem. É como “uma pessoa” em português."
         }
       ]
     },
@@ -557,25 +654,25 @@
               "pt": "uma imagem",
               "wrong": "un image",
               "right": "une image",
-              "why": "É uma das fujonas de {-age}. Aqui, o português ajuda."
+              "why": "O final {-age} costuma ser masculino, mas {image} é uma exceção."
             },
             {
               "pt": "o problema",
               "wrong": "la problème",
               "right": "le problème",
-              "why": "Terminar em {-e} não faz a palavra ser feminina. {Le téléphone} e {le centre} também são masculinos."
+              "why": "Palavra com “e” no fim também pode ser masculina, como {le téléphone}."
             },
             {
               "pt": "um apartamento",
               "wrong": "une appartement",
               "right": "un appartement",
-              "why": "Em {l'appartement}, o {l'} esconde o gênero. O final {-ment} entrega: é masculino."
+              "why": "O final {-ment} é masculino. Em {l'appartement}, o {l'} não mostra o gênero."
             },
             {
               "pt": "uma pergunta",
               "wrong": "un question",
               "right": "une question",
-              "why": "Os nomes em {-tion} são femininos. Só palavras bem raras fogem."
+              "why": "O final {-tion} é quase sempre feminino."
             }
           ]
         }
@@ -653,8 +750,8 @@
         "une"
       ],
       "answer": "une",
-      "hint": "Cuidado com esta: ela tem o final -age, mas está entre as fujonas.",
-      "right": "Escapou! {Une image} é uma fujona de {-age}."
+      "hint": "O final é -age, mas esta palavra está na coluna das exceções.",
+      "right": "Escapou! {Une image} é uma exceção de {-age}."
     },
     {
       "id": "p4",
@@ -665,7 +762,7 @@
         "la"
       ],
       "answer": "le",
-      "hint": "É uma das palavras que mudam de lado do português para o francês.",
+      "hint": "Esta palavra troca de gênero do português para o francês.",
       "right": "Na mosca! “A cama” é {le lit}."
     },
     {
@@ -701,8 +798,8 @@
         "la"
       ],
       "answer": "le",
-      "hint": "Final -ée costuma ser feminino, mas esta palavra é fujona.",
-      "right": "Escapou de mais uma! {Le musée} é uma fujona de {-ée}."
+      "hint": "O final -ée costuma ser feminino, mas esta palavra é uma exceção.",
+      "right": "Escapou de mais uma! {Le musée} é uma exceção de {-ée}."
     },
     {
       "id": "p8",

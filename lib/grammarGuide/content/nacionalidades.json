@@ -1,6 +1,6 @@
 {
   "id": "nacionalidades",
-  "summary": "Quase toda nacionalidade ganha um {-e} no feminino, e aí a consoante do fim aparece na fala: {français}, {française}. As que terminam em {-ien} dobram o “n”: {brésilien}, {brésilienne}.",
+  "summary": "No feminino, quase toda nacionalidade ganha um {-e}: {français}, {française}. As que terminam em {-ien} também dobram o “n”: {brésilien}, {brésilienne}.",
   "sections": [
     {
       "id": "ideia",
@@ -20,7 +20,7 @@
               "head": "Uma mulher",
               "fr": "Elle est brésilienne.",
               "pt": "Ela é brasileira.",
-              "why": "O fim soa como “éne”."
+              "why": "O fim soa como “iéne”."
             }
           ]
         },
@@ -33,12 +33,12 @@
     {
       "id": "formar",
       "label": "Como formar",
-      "title": "Três caminhos",
+      "title": "Olhe o final da palavra",
       "blocks": [
         {
           "type": "table",
           "columns": [
-            "Fim",
+            "Final",
             "Homem",
             "Mulher"
           ],
@@ -46,48 +46,48 @@
             {
               "cells": [
                 "**-ien**",
-                "{canad[ien]}",
-                "{canad[ienne]}"
+                "{canad[ien]} (canadense)",
+                "{canad[ienne]} (canadense)"
               ],
               "say": "canadien, canadienne"
             },
             {
               "cells": [
                 "**-ien**",
-                "{ital[ien]}",
-                "{ital[ienne]}"
+                "{ital[ien]} (italiano)",
+                "{ital[ienne]} (italiana)"
               ],
               "say": "italien, italienne"
             },
             {
               "cells": [
                 "**-ais**",
-                "{franç[ais]}",
-                "{franç[aise]}"
+                "{franç[ais]} (francês)",
+                "{franç[aise]} (francesa)"
               ],
               "say": "français, française"
             },
             {
               "cells": [
                 "**-ais**",
-                "{portug[ais]}",
-                "{portug[aise]}"
+                "{portug[ais]} (português)",
+                "{portug[aise]} (portuguesa)"
               ],
               "say": "portugais, portugaise"
             },
             {
               "cells": [
                 "**-ain**",
-                "{améric[ain]}",
-                "{améric[aine]}"
+                "{améric[ain]} (americano)",
+                "{améric[aine]} (americana)"
               ],
               "say": "américain, américaine"
             },
             {
               "cells": [
                 "**outras**",
-                "{alleman[d]}",
-                "{alleman[de]}"
+                "{alleman[d]} (alemão)",
+                "{alleman[de]} (alemã)"
               ],
               "say": "allemand, allemande"
             }
@@ -95,7 +95,7 @@
         },
         {
           "type": "text",
-          "text": "{Allemand} é “alemão”. No masculino, a última consoante é muda: o {s} de {français}, o {d} de {allemand}. O {-e} do feminino faz a consoante soar."
+          "text": "Em {français} e {allemand}, a última consoante é muda. No feminino, o {-e} faz essa consoante soar."
         },
         {
           "type": "tip",
@@ -110,7 +110,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "No plural entra um {-s}, que não se ouve: {brésiliens}, {brésiliennes}. Se há um homem no grupo, vale o masculino."
+          "text": "Para várias pessoas, a palavra ganha um {-s}, que não se ouve. Se há um homem no grupo, vale o masculino."
         },
         {
           "type": "examples",
@@ -131,7 +131,7 @@
         },
         {
           "type": "text",
-          "text": "Quem já termina em {-s} não ganha outro: {il est français}, {ils sont français}. No feminino, o {-s} entra: {elles sont françaises}."
+          "text": "Quem já termina em {-s} não ganha outro: {il est français}, {ils sont français}. Só o feminino ganha: {elles sont françaises}."
         }
       ]
     },
@@ -144,16 +144,16 @@
           "type": "versus",
           "sides": [
             {
-              "head": "Descreve: minúscula",
+              "head": "Sem un nem une: minúscula",
               "fr": "Camille est française.",
               "pt": "A Camille é francesa.",
               "why": "Diz como a pessoa é."
             },
             {
-              "head": "É a pessoa: maiúscula",
+              "head": "Com un ou une: maiúscula",
               "fr": "un Français",
               "pt": "um francês",
-              "why": "Tem {un} ou {une} antes: fala da pessoa em si."
+              "why": "Aqui, a palavra é o nome da pessoa: “um francês”."
             }
           ]
         },
@@ -166,11 +166,15 @@
     {
       "id": "excecoes",
       "label": "Exceções",
-      "title": "As que fogem",
+      "title": "As que fogem da regra",
       "blocks": [
         {
+          "type": "heading",
+          "text": "As que não mudam"
+        },
+        {
           "type": "text",
-          "text": "**1. Algumas não mudam nada.** Já terminam em {-e} no masculino e servem para os dois:"
+          "text": "Já terminam em {-e} no masculino e servem para homem e mulher:"
         },
         {
           "type": "table",
@@ -203,16 +207,42 @@
           ]
         },
         {
-          "type": "text",
-          "text": "**2. Espagnol (espanhol) muda só na escrita.** No feminino, {espagnole} tem exatamente o mesmo som."
+          "type": "heading",
+          "text": "As que mudam de outro jeito"
         },
         {
-          "type": "text",
-          "text": "**3. Grec (grego) troca o fim.** O feminino é {grecque}. O som é igual."
-        },
-        {
-          "type": "text",
-          "text": "**4. Coréen (coreano) dobra o “n”**, mesmo sem ser {-ien}: {coréenne}."
+          "type": "table",
+          "columns": [
+            "Homem",
+            "Mulher",
+            "O que muda"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{espagnol} (espanhol)",
+                "{espagnol[e]} (espanhola)",
+                "só a escrita; o som é igual"
+              ],
+              "say": "espagnol, espagnole"
+            },
+            {
+              "cells": [
+                "{grec} (grego)",
+                "{gre[cque]} (grega)",
+                "o final; o som é igual"
+              ],
+              "say": "grec, grecque"
+            },
+            {
+              "cells": [
+                "{coréen} (coreano)",
+                "{corée[nne]} (coreana)",
+                "dobra o “n”"
+              ],
+              "say": "coréen, coréenne"
+            }
+          ]
         }
       ]
     },
@@ -246,7 +276,7 @@
               "pt": "Lucas é canadense.",
               "wrong": "Lucas est Canadien.",
               "right": "Lucas est canadien.",
-              "why": "Depois de {être}, para descrever, use letra pequena."
+              "why": "Para descrever, depois de {est} (é), use letra pequena."
             }
           ]
         }

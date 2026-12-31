@@ -26,11 +26,18 @@
         },
         {
           "type": "text",
-          "text": "O francês não separa os dois. Quem decide se {je suis} é “sou” ou “estou” é o resto da frase."
+          "text": "O francês não separa “ser” de “estar”. O resto da frase mostra qual dos dois é."
         },
         {
           "type": "text",
-          "text": "Cuidado com {de} e {à}: {Je suis de Paris} é “eu sou de Paris”, e {Je suis à Paris} é “eu estou em Paris”."
+          "text": "Com cidades, olhe a palavrinha antes do nome:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "{Je suis de Paris}: eu **sou** de Paris.",
+            "{Je suis à Paris}: eu **estou** em Paris."
+          ]
         }
       ]
     },
@@ -177,7 +184,11 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Em {vous êtes}, o {s} de {vous} soa como “z” e gruda no verbo. É obrigatório. Em {ils sont}, nada se liga: o verbo já começa com som de “s”."
+          "text": "Em {vous êtes}, o “s” soa como “z” e gruda no verbo. Essa ligação é obrigatória."
+        },
+        {
+          "type": "text",
+          "text": "Em {ils sont}, nada se liga, porque o verbo já começa com som de “s”."
         },
         {
           "type": "examples",
@@ -199,18 +210,22 @@
         },
         {
           "type": "text",
-          "text": "Na conversa rápida, {je suis} costuma soar como “chui”, e {tu es} vira {t'es}. Entenda quando ouvir, mas escreva sempre a forma completa."
+          "text": "Na conversa rápida, {je suis} costuma soar “chui”, e {tu es} vira {t'es}. Ao escrever, use sempre a forma completa."
         }
       ]
     },
     {
       "id": "excecoes",
       "label": "Exceções",
-      "title": "Quando “ser” e “estar” não são être",
+      "title": "Quatro casos para ter cuidado",
       "blocks": [
         {
+          "type": "heading",
+          "text": "Fome, sede e frio: o verbo é avoir"
+        },
+        {
           "type": "text",
-          "text": "**1. Algumas sensações usam “ter”.** Fome, sede, frio, calor e sono pedem {avoir}, o verbo “ter”:"
+          "text": "Algumas sensações usam {avoir}, o verbo “ter”. Também é assim com calor e sono:"
         },
         {
           "type": "table",
@@ -243,20 +258,59 @@
           ]
         },
         {
-          "type": "text",
-          "text": "**2. O clima usa faire, o verbo “fazer”.** “Está frio” é {il fait froid}. “Está calor” é {il fait chaud}."
+          "type": "heading",
+          "text": "O clima: o verbo é faire"
         },
         {
           "type": "text",
-          "text": "**3. A profissão vai sem “um” e “uma”.** É como em português: {Je suis médecin} é “eu sou médico”. Mas depois de {c'est} o {un} volta: {C'est un médecin} (é um médico)."
+          "text": "Para falar do clima, o francês usa {faire}, o verbo “fazer”:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Português",
+            "Francês"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "está frio",
+                "{Il fait froid.}"
+              ],
+              "say": "Il fait froid."
+            },
+            {
+              "cells": [
+                "está calor",
+                "{Il fait chaud.}"
+              ],
+              "say": "Il fait chaud."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Profissão: sem “um” e “uma”"
         },
         {
           "type": "text",
-          "text": "**4. “Estar fazendo” não precisa de être.** “Estou chegando” é só {j'arrive}."
+          "text": "Depois de {être}, é como em português: {je suis médecin} (eu sou médico)."
+        },
+        {
+          "type": "text",
+          "text": "Com {c'est}, usado para apresentar alguém, o {un} volta: {c'est un médecin} (é um médico)."
+        },
+        {
+          "type": "heading",
+          "text": "“Estar fazendo”: sem être"
+        },
+        {
+          "type": "text",
+          "text": "“Estou chegando” é só {j'arrive}. Uma palavra a menos!"
         },
         {
           "type": "tip",
-          "text": "Por enquanto, guarde os três da tabela como frases prontas. O verbo avoir chega logo!"
+          "text": "Guarde “j'ai faim”, “j'ai froid” e “j'ai soif” como frases prontas. O avoir chega logo!"
         }
       ]
     },

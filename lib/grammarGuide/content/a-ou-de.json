@@ -1,6 +1,6 @@
 {
   "id": "a-ou-de",
-  "summary": "{À} aponta para onde alguém está ou vai. {De} mostra de onde vem ou a quem se liga. No português, o {à} faz o papel de “em”, “para” e “a”.",
+  "summary": "{À} mostra onde alguém está ou para onde vai. {De} mostra de onde vem ou de quem é.",
   "sections": [
     {
       "id": "ideia",
@@ -26,7 +26,7 @@
         },
         {
           "type": "text",
-          "text": "Pense em duas setas. {À} **aponta para** alguma coisa: um lugar, uma hora, um uso. {De} **sai de** alguma coisa ou **liga** duas coisas: origem, dono, conteúdo."
+          "text": "Pense em duas setas. {À} **aponta para** alguma coisa. {De} **sai** dela. Os dois aparecem em quatro situações:"
         },
         {
           "type": "table",
@@ -39,36 +39,40 @@
             {
               "cells": [
                 "Lugar",
-                "onde está, para onde vai",
-                "de onde vem"
-              ]
+                "{[à] Paris} (em Paris, para Paris)",
+                "{[de] Paris} (de Paris)"
+              ],
+              "say": "à Paris, de Paris"
             },
             {
               "cells": [
                 "Dono",
-                "depois de {être}",
-                "entre a coisa e o dono"
-              ]
+                "{Il est [à] Lucas.} (É do Lucas.)",
+                "{le sac [de] Lucas} (a mochila do Lucas)"
+              ],
+              "say": "Il est à Lucas. Le sac de Lucas."
             },
             {
               "cells": [
-                "Tempo",
-                "a hora marcada",
-                "o começo"
-              ]
+                "Hora",
+                "{[à] dix heures} (às dez horas)",
+                "{[de] dix heures à midi} (das dez ao meio-dia)"
+              ],
+              "say": "à dix heures, de dix heures à midi"
             },
             {
               "cells": [
                 "Copo, xícara",
-                "para que serve",
-                "o que tem dentro"
-              ]
+                "{un verre [à] vin} (uma taça para vinho)",
+                "{un verre [de] vin} (uma taça com vinho)"
+              ],
+              "say": "un verre à vin, un verre de vin"
             }
           ]
         },
         {
           "type": "tip",
-          "text": "De é quase sempre o nosso “de”. Quem dá trabalho é o à, porque ele vale por “em”, “para” e “a”."
+          "text": "De é quase sempre o nosso “de”. O à dá mais trabalho: ele vale por “em”, “para” e “a”."
         }
       ]
     },
@@ -121,11 +125,11 @@
         },
         {
           "type": "text",
-          "text": "Para estar, ir e chegar, o francês usa o mesmo {à}. Não procure uma palavra para “em” e outra para “para”: com cidades, é tudo {à}."
+          "text": "Para estar, ir ou chegar a uma cidade, use sempre {à}. O francês não separa “em” de “para”."
         },
         {
-          "type": "text",
-          "text": "Os dois juntos marcam o caminho ou a distância:"
+          "type": "heading",
+          "text": "De… à: caminho e distância"
         },
         {
           "type": "examples",
@@ -143,7 +147,7 @@
         },
         {
           "type": "text",
-          "text": "Isto vale para cidades. Países seguem outra regra ({en France}, {au Brésil}), que tem uma página só dela."
+          "text": "Com países, a regra é outra: {en France} (na França), {au Brésil} (no Brasil). Ela terá uma página própria."
         }
       ]
     },
@@ -171,7 +175,14 @@
         },
         {
           "type": "text",
-          "text": "Em português, as duas frases usam “do”. Em francês, veja o que vem antes. Se é o objeto, use {de}. Se é o verbo {être}, use {à}."
+          "text": "Em português, as duas frases usam “do”. Em francês, olhe o que vem antes:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Depois de um objeto, use {de}: {le sac de Lucas}.",
+            "Depois de {est} e das outras formas de “ser”, use {à}: {le sac est à Lucas}."
+          ]
         },
         {
           "type": "examples",
@@ -192,7 +203,7 @@
         },
         {
           "type": "text",
-          "text": "Você pode ouvir {le sac à Lucas} em conversas bem informais. Para falar e escrever certo, diga {le sac de Lucas}."
+          "text": "Em conversas bem informais, você pode ouvir {le sac à Lucas}. Para falar e escrever certo, use {de}."
         }
       ]
     },
@@ -221,7 +232,7 @@
         {
           "type": "table",
           "columns": [
-            "Vazio ou cheio?",
+            "",
             "À: o objeto",
             "De: o conteúdo"
           ],
@@ -229,36 +240,78 @@
             {
               "cells": [
                 "café",
-                "{une tasse [à] café}",
-                "{une tasse [de] café}"
+                "{une tasse [à] café} (xícara para café)",
+                "{une tasse [de] café} (xícara com café)"
               ],
               "say": "une tasse à café, une tasse de café"
             },
             {
               "cells": [
                 "chá",
-                "{une tasse [à] thé}",
-                "{une tasse [de] thé}"
+                "{une tasse [à] thé} (xícara para chá)",
+                "{une tasse [de] thé} (xícara com chá)"
               ],
               "say": "une tasse à thé, une tasse de thé"
             },
             {
               "cells": [
                 "água",
-                "{un verre [à] eau}",
-                "{un verre [d']eau}"
+                "{un verre [à] eau} (copo para água)",
+                "{un verre [d']eau} (copo com água)"
               ],
               "say": "un verre à eau, un verre d'eau"
             }
           ]
         },
         {
-          "type": "text",
-          "text": "Com comida, {à} também mostra o ingrediente que dá o sabor: {un gâteau au chocolat}, {une glace à la vanille}. Já o suco é feito só da fruta, então é {de}: {un jus d'orange}."
-        },
-        {
           "type": "tip",
           "text": "No café, peça sempre com de: “un verre de vin”. Com à, você pede a taça e fica com sede!"
+        },
+        {
+          "type": "heading",
+          "text": "Com comida"
+        },
+        {
+          "type": "text",
+          "text": "{À} mostra o sabor ou o ingrediente. {De} mostra a fruta de que o suco é feito."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "",
+            "Francês",
+            "Português"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "sabor",
+                "{un gâteau [au] chocolat}",
+                "um bolo de chocolate"
+              ],
+              "say": "un gâteau au chocolat"
+            },
+            {
+              "cells": [
+                "sabor",
+                "{une glace [à la] vanille}",
+                "um sorvete de baunilha"
+              ],
+              "say": "une glace à la vanille"
+            },
+            {
+              "cells": [
+                "suco",
+                "{un jus [d']orange}",
+                "um suco de laranja"
+              ],
+              "say": "un jus d'orange"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Este {au} é {à} com {le}. A próxima parte explica."
         }
       ]
     },
@@ -269,45 +322,45 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Quando vem um nome com {le} ou {les}, as duas palavras se juntam. É obrigatório, como “de” e “o” viram “do”."
+          "text": "Antes de {le} e {les}, {à} e {de} se juntam. É obrigatório, como “de” + “o”, que vira “do”:"
         },
         {
           "type": "table",
           "columns": [
-            "Antes de",
+            "Palavra",
             "À",
             "De"
           ],
           "rows": [
             {
               "cells": [
-                "{le} centre",
-                "{[au] centre}",
-                "{[du] centre}"
+                "{le centre} (o centro)",
+                "{[au] centre} (ao centro)",
+                "{[du] centre} (do centro)"
               ],
               "say": "au centre, du centre"
             },
             {
               "cells": [
-                "{la} gare",
-                "{[à la] gare}",
-                "{[de la] gare}"
+                "{la gare} (a estação)",
+                "{[à la] gare} (à estação)",
+                "{[de la] gare} (da estação)"
               ],
               "say": "à la gare, de la gare"
             },
             {
               "cells": [
-                "{l'}hôtel",
-                "{[à l']hôtel}",
-                "{[de l']hôtel}"
+                "{l'hôtel} (o hotel)",
+                "{[à l']hôtel} (ao hotel)",
+                "{[de l']hôtel} (do hotel)"
               ],
               "say": "à l'hôtel, de l'hôtel"
             },
             {
               "cells": [
-                "{les} toilettes",
-                "{[aux] toilettes}",
-                "{[des] toilettes}"
+                "{les toilettes} (o banheiro)",
+                "{[aux] toilettes} (ao banheiro)",
+                "{[des] toilettes} (do banheiro)"
               ],
               "say": "aux toilettes, des toilettes"
             }
@@ -315,11 +368,11 @@
         },
         {
           "type": "text",
-          "text": "Nome de pessoa não leva {le} nem {la}, e quase nenhuma cidade leva. Então nada se junta: {à Paris}, {de Lucas}."
+          "text": "Nome de pessoa não tem {le} nem {la}, e quase nenhuma cidade tem. Então nada se junta: {à Paris}, {de Lucas}."
         },
         {
           "type": "text",
-          "text": "Antes de vogal, {de} perde o “e”: {le sac [d']Anna}. O {à} nunca muda: {à Orléans}."
+          "text": "Antes de vogal, {de} vira {d'}: {le sac d'Anna} (a mochila da Anna). Já {à} nunca muda."
         }
       ]
     },
@@ -329,8 +382,12 @@
       "title": "Quatro casos que fogem",
       "blocks": [
         {
+          "type": "heading",
+          "text": "Cidades com Le ou La no nome"
+        },
+        {
           "type": "text",
-          "text": "**1. Cidades que já têm artigo no nome.** São poucas. O {Le} se junta, como sempre. O {La} fica inteiro:"
+          "text": "Poucas cidades têm {Le} ou {La} no nome. O {Le} se junta. O {La} não muda:"
         },
         {
           "type": "table",
@@ -364,11 +421,16 @@
               ],
               "say": "à La Rochelle, de La Rochelle"
             }
-          ]
+          ],
+          "forms": true
+        },
+        {
+          "type": "heading",
+          "text": "Casa ou consultório de alguém"
         },
         {
           "type": "text",
-          "text": "**2. Gente pede outra palavra.** Para ir à casa ou ao consultório de alguém, o francês não usa {à}. Usa {chez}:"
+          "text": "Para ir à casa ou ao consultório de uma pessoa, use {chez}, e não {à}:"
         },
         {
           "type": "examples",
@@ -390,16 +452,54 @@
           ]
         },
         {
-          "type": "text",
-          "text": "**3. Alguns “h” funcionam como consoante.** O “h” nunca faz som, mas antes destas palavras não se usa {l'} nem {d'}. Compare {l'hôtel} e {le hall} (saguão): {[de l']hôtel}, mas {[du] hall}. O dicionário avisa quais são."
+          "type": "heading",
+          "text": "Alguns “h” que não deixam encolher"
         },
         {
           "type": "text",
-          "text": "**4. Sobrenome não se mistura.** Quando o {Le} faz parte do sobrenome, ele fica inteiro: {un livre [de] Le Clézio} (um livro do escritor Le Clézio)."
+          "text": "O “h” nunca faz som. Mesmo assim, antes de algumas palavras com “h”, {le} não vira {l'}. Por isso, com {de}, ele vira {du}:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "",
+            "O, a",
+            "Com de"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "encolhe",
+                "{[l']hôtel} (o hotel)",
+                "{[de l']hôtel} (do hotel)"
+              ],
+              "say": "l'hôtel, de l'hôtel"
+            },
+            {
+              "cells": [
+                "não encolhe",
+                "{[le] hall} (o saguão)",
+                "{[du] hall} (do saguão)"
+              ],
+              "say": "le hall, du hall"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "O dicionário mostra quais palavras são assim."
+        },
+        {
+          "type": "heading",
+          "text": "Sobrenome com Le"
+        },
+        {
+          "type": "text",
+          "text": "Quando {Le} faz parte do sobrenome, nada se junta: {un livre de Le Clézio} (um livro de Le Clézio)."
         },
         {
           "type": "tip",
-          "text": "Guarde só o primeiro e o segundo por enquanto. São os que você mais vai usar viajando!"
+          "text": "Comece pelas cidades e pelo chez. São os casos que você mais vai usar viajando!"
         }
       ]
     },
@@ -433,7 +533,7 @@
               "pt": "a saída do metrô",
               "wrong": "la sortie de le métro",
               "right": "la sortie du métro",
-              "why": "Antes de um nome, {de} e {le} viram {du}."
+              "why": "{Métro} é uma palavra masculina com {le}, então {de} e {le} viram {du}."
             },
             {
               "pt": "Um copo d'água, por favor.",

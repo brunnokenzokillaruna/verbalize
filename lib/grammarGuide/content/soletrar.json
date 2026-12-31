@@ -1,6 +1,6 @@
 {
   "id": "soletrar",
-  "summary": "Para soletrar, diga as letras e, no fim, avise o que elas têm de especial: {accent aigu}, {deux L}, {trait d'union}. As que mais enganam são {J}, {H} e {E}.",
+  "summary": "Diga as letras na ordem. Quando uma tem acento ou se repete, avise na hora: {accent aigu}, {deux L}. As que mais enganam são {J}, {H} e {E}.",
   "sections": [
     {
       "id": "ideia",
@@ -78,84 +78,97 @@
               ],
               "say": "W, Y, Z"
             }
-          ]
+          ],
+          "forms": true
         },
         {
           "type": "text",
-          "text": "O H se diz “ax”. O W é “duble vê” ({double vé}), o Y é “i grec” ({i grec}) e o Z é “zéd”."
+          "text": "O Z se diz “zéd”, e o O se diz “ô”. O U é um “i” com bico, como em {tu}."
         },
         {
           "type": "text",
-          "text": "Quatro têm som próprio: o O é “ô”, o E é “ê” com bico, e o U e o Q usam o som de {tu}."
+          "text": "H, E, Q, W e Y são os que mais enganam. Compare cada um na parte “Erros comuns”."
         }
       ]
     },
     {
       "id": "sinais",
       "label": "Acentos e sinais",
-      "title": "O que dizer depois da letra",
+      "title": "Como dizer acentos e sinais",
       "blocks": [
         {
           "type": "table",
           "columns": [
             "Sinal",
-            "Francês"
+            "Francês",
+            "Português"
           ],
           "rows": [
             {
               "cells": [
                 "é",
-                "{E accent aigu}"
+                "{E accent aigu}",
+                "E com acento agudo"
               ],
               "say": "E accent aigu"
             },
             {
               "cells": [
                 "è",
-                "{E accent grave}"
+                "{E accent grave}",
+                "E com acento grave"
               ],
               "say": "E accent grave"
             },
             {
               "cells": [
                 "ê",
-                "{E accent circonflexe}"
+                "{E accent circonflexe}",
+                "E com circunflexo"
               ],
               "say": "E accent circonflexe"
             },
             {
               "cells": [
                 "ë",
-                "{E tréma}"
+                "{E tréma}",
+                "E com trema"
               ],
               "say": "E tréma"
             },
             {
               "cells": [
                 "ç",
-                "{C cédille}"
+                "{C cédille}",
+                "C com cedilha"
               ],
               "say": "C cédille"
             },
             {
               "cells": [
                 "-",
-                "{trait d'union}"
+                "{trait d'union}",
+                "tracinho"
               ],
               "say": "trait d'union"
             },
             {
               "cells": [
                 "'",
-                "{apostrophe}"
+                "{apostrophe}",
+                "apóstrofo"
               ],
               "say": "apostrophe"
             }
           ]
         },
         {
+          "type": "heading",
+          "text": "Letra dobrada"
+        },
+        {
           "type": "text",
-          "text": "Letra dobrada se diz com {deux}: em {Camille}, {deux L}. Também se ouve {double L}. O til não existe em francês. Para “João”, soletre e avise: {A tilde}."
+          "text": "Diga {deux} antes da letra: em {Camille}, {deux L}. Também se ouve {double L}."
         },
         {
           "type": "examples",
@@ -169,6 +182,14 @@
               "pt": "Camille: C, A, M, I, dois L, E."
             }
           ]
+        },
+        {
+          "type": "heading",
+          "text": "O til"
+        },
+        {
+          "type": "text",
+          "text": "Ele não existe em francês. Para soletrar “João”, diga {A tilde} no lugar do “ã”."
         }
       ]
     },
@@ -181,34 +202,39 @@
           "type": "table",
           "columns": [
             "Sinal",
-            "Na fala"
+            "Na fala",
+            "Português"
           ],
           "rows": [
             {
               "cells": [
                 "@",
-                "{arobase}"
+                "{arobase}",
+                "arroba"
               ],
               "say": "arobase"
             },
             {
               "cells": [
                 ".",
-                "{point}"
+                "{point}",
+                "ponto"
               ],
               "say": "point"
             },
             {
               "cells": [
                 "-",
-                "{trait d'union}, {tiret}"
+                "{trait d'union}, {tiret}",
+                "tracinho"
               ],
               "say": "trait d'union, tiret"
             },
             {
               "cells": [
                 "_",
-                "{underscore}"
+                "{underscore}",
+                "underline"
               ],
               "say": "underscore"
             }
@@ -239,16 +265,46 @@
       "title": "O que varia",
       "blocks": [
         {
-          "type": "text",
-          "text": "**1. No Québec, o @ tem outros nomes.** Você também vai ouvir {a commercial}."
+          "type": "heading",
+          "text": "O @ no Québec"
         },
         {
           "type": "text",
-          "text": "**2. O _ não tem um nome só.** Na França é comum {underscore}, e há quem diga {tiret du huit}. No Québec, o recomendado é {trait de soulignement}."
+          "text": "Além de {arobase}, você vai ouvir {a commercial}."
+        },
+        {
+          "type": "heading",
+          "text": "O _ tem mais de um nome"
+        },
+        {
+          "type": "table",
+          "forms": true,
+          "columns": [
+            "Onde",
+            "Nome"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "França",
+                "{underscore}, {tiret du huit}"
+              ]
+            },
+            {
+              "cells": [
+                "Québec (recomendado)",
+                "{trait de soulignement}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "O E sem acento"
         },
         {
           "type": "text",
-          "text": "**3. O E sem acento é o mais traiçoeiro.** Se a pessoa escrever outra letra, diga {E comme Eugène}: “E de Eugène”."
+          "text": "É o que mais confunde. Se a pessoa anotar outra letra, diga {E comme Eugène} (E de Eugène)."
         }
       ]
     },
@@ -305,7 +361,7 @@
               "cells": [
                 "**Q**",
                 "“quê”",
-                "“k” com o {u} de {tu}"
+                "“k” e “i” com bico"
               ],
               "say": "Q"
             },

@@ -26,7 +26,7 @@
         },
         {
           "type": "text",
-          "text": "Guarde a regra: “ter” e “estar com” viram {avoir}."
+          "text": "Na maioria das vezes, “ter” e “estar com” viram {avoir}."
         }
       ]
     },
@@ -88,7 +88,11 @@
         },
         {
           "type": "text",
-          "text": "Todas começam com vogal. Por isso {je} vira {j'}, e o {s} de {nous}, {vous}, {ils} e {elles} se liga ao verbo com som de “z”."
+          "text": "Todas começam com vogal. Por isso {je} vira {j'}."
+        },
+        {
+          "type": "text",
+          "text": "O “s” de {nous}, {vous}, {ils} e {elles} se liga ao verbo e soa como “z”. É esse som que separa “eles têm” de “eles estão”:"
         },
         {
           "type": "versus",
@@ -103,7 +107,7 @@
               "head": "Estão",
               "fr": "Ils sont à Paris.",
               "pt": "Eles estão em Paris.",
-              "why": "Som de “s”: é {être}."
+              "why": "Som de “s”: aqui é “estar”."
             }
           ]
         }
@@ -194,7 +198,7 @@
             },
             {
               "cells": [
-                "estou certo",
+                "estou com a razão",
                 "{j'ai raison}"
               ],
               "say": "J'ai raison."
@@ -203,15 +207,22 @@
         },
         {
           "type": "text",
-          "text": "Repare: não há {un}, {le} nem {de} antes dessas palavras. É {avoir} e pronto."
+          "text": "Não ponha {un}, {le} nem {de} antes dessas palavras."
+        },
+        {
+          "type": "heading",
+          "text": "Com objetos"
+        },
+        {
+          "type": "text",
+          "text": "{Avoir} também vale para o que você leva com você:"
         },
         {
           "type": "examples",
           "items": [
             {
               "fr": "J'ai mon passeport.",
-              "pt": "Eu estou com o meu passaporte.",
-              "note": "Também serve para o que você leva com você."
+              "pt": "Eu estou com o meu passaporte."
             },
             {
               "fr": "Vous avez votre passeport ?",
@@ -224,36 +235,65 @@
     {
       "id": "excecoes",
       "label": "Exceções",
-      "title": "Quando a regra falha",
+      "title": "Quando não é avoir",
       "blocks": [
         {
           "type": "text",
-          "text": "**1. Nem todo “estar com” é avoir.** Estar com uma pessoa é {être avec}: {Je suis avec Camille} (eu estou com a Camille). Estar com pressa é {être pressé}."
+          "text": "Estas frases parecem pedir {avoir}, mas usam outra palavra:"
         },
         {
-          "type": "text",
-          "text": "**2. “Tem”, no sentido de “existe”, é il y a.** “Tem um problema” é {il y a un problème}. Dizer só {a un problème} não funciona."
-        },
-        {
-          "type": "examples",
-          "items": [
+          "type": "table",
+          "columns": [
+            "Português",
+            "Francês"
+          ],
+          "rows": [
             {
-              "fr": "Il y a un problème.",
-              "pt": "Tem um problema."
+              "cells": [
+                "estou com a Camille",
+                "{Je [suis avec] Camille.}"
+              ],
+              "say": "Je suis avec Camille."
             },
             {
-              "fr": "Je suis avec Camille.",
-              "pt": "Eu estou com a Camille."
+              "cells": [
+                "estou com pressa",
+                "{Je [suis pressé].}"
+              ],
+              "say": "Je suis pressé."
+            },
+            {
+              "cells": [
+                "tem um problema",
+                "{[Il y a] un problème.}"
+              ],
+              "say": "Il y a un problème."
             }
           ]
         },
         {
           "type": "text",
-          "text": "**3. Pessoa e coisa são diferentes.** {J'ai chaud} é a pessoa com calor. Para uma coisa quente, use {être}: {le café est chaud}."
+          "text": "Com pessoas, “estar com” é {être avec}. E “tem”, quando quer dizer “existe”, é {il y a}."
         },
         {
           "type": "text",
-          "text": "**4. “Ter que” não é avoir que.** “Eu tenho que” usa outro verbo, {devoir}, que tem a sua própria lição mais à frente."
+          "text": "Uma mulher escreve {je suis pressée}, com mais um {-e}. O som é o mesmo."
+        },
+        {
+          "type": "heading",
+          "text": "Pessoa com calor, coisa quente"
+        },
+        {
+          "type": "text",
+          "text": "{J'ai chaud} é uma pessoa com calor. Uma coisa quente usa {être}: {le café est chaud} (o café está quente)."
+        },
+        {
+          "type": "heading",
+          "text": "“Ter que”"
+        },
+        {
+          "type": "text",
+          "text": "“Eu tenho que” usa outro verbo, {devoir}. Ele tem uma lição própria mais à frente."
         }
       ]
     },

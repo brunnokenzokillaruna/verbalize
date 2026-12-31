@@ -6,7 +6,18 @@ import { FrenchText, GrammarText } from './GrammarText';
 import { SpeakButton } from './SpeakButton';
 
 /** "{le lit}, {le sac}" in a cell: one word per line. */
-const LIST_COMMA = /,\s+(?=[{*])/;
+const LIST_COMMA = /,\s+(?=[{*]|\d+ \{)/;
+
+/** One line of a cell. "{le lit} (a cama)" shows its translation smaller, under the French. */
+function CellLine({ children }: { children: string }) {
+  const [, french, translation] = /^([^(]*\}[^(]*?)\s\(([^)]+)\)$/.exec(children) ?? [];
+  return (
+    <div className="gr-cell">
+      <GrammarText>{french ?? children}</GrammarText>
+      {translation && <span className="gr-gloss">{translation}</span>}
+    </div>
+  );
+}
 
 type BlockProps = {
   block: GrammarBlock;
@@ -21,6 +32,12 @@ export function GrammarBlockView({ block, onSpeak }: BlockProps) {
         <p className="gr-text">
           <GrammarText>{block.text}</GrammarText>
         </p>
+      );
+    case 'heading':
+      return (
+        <h4 className="gr-case">
+          <GrammarText>{block.text}</GrammarText>
+        </h4>
       );
     case 'list':
       return (
@@ -86,9 +103,7 @@ export function GrammarBlockView({ block, onSpeak }: BlockProps) {
                   {row.cells.map((cell, i) => (
                     <td key={i}>
                       {cell.split(LIST_COMMA).map((line) => (
-                        <div key={line}>
-                          <GrammarText>{line}</GrammarText>
-                        </div>
+                        <CellLine key={line}>{line}</CellLine>
                       ))}
                     </td>
                   ))}
