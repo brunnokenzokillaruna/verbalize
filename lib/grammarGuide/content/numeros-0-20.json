@@ -257,7 +257,7 @@
         },
         {
           "type": "text",
-          "text": "Em {les onze}, o “s” não se liga: ele é mudo."
+          "text": "Em {les onze} e {les huit}, o “s” não se liga: ele é mudo."
         },
         {
           "type": "heading",
@@ -265,7 +265,11 @@
         },
         {
           "type": "text",
-          "text": "Nas datas, o fim do número costuma soar. Em {le cinq mai} (5 de maio), o “q” se ouve."
+          "text": "Em datas, o “q” de {cinq} costuma soar: {le cinq mai} (5 de maio)."
+        },
+        {
+          "type": "text",
+          "text": "O dia 1º não usa {un}. Diga {le premier mai} (1º de maio)."
         },
         {
           "type": "heading",
@@ -443,5 +447,5 @@
     }
   ],
   "checkedAt": "2026-12-30",
-  "secondReadingAt": "2026-12-30"
+  "secondReadingAt": "2026-12-31"
 }

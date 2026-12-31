@@ -47,7 +47,7 @@
               "cells": [
                 "**au**, **eau**",
                 "“ô”, como em avô",
-                "{c'est ch[au]d} (está quente), {[eau]} (água)"
+                "{c'est ch[au]d} (isto está quente), {[eau]} (água)"
               ],
               "say": "C'est chaud."
             },
@@ -365,8 +365,8 @@
           "rows": [
             {
               "cells": [
-                "{m[on]sieur}",
-                "soa quase “me-siê”",
+                "{monsieur}",
+                "soa quase “me-siê”, com bico no fim",
                 "senhor"
               ],
               "say": "monsieur"
@@ -374,7 +374,7 @@
             {
               "cells": [
                 "{[a]oût}",
-                "o “a” é mudo",
+                "o “a” é mudo: “u” ou “ut”",
                 "agosto"
               ],
               "say": "août"
@@ -406,7 +406,7 @@
           "rows": [
             {
               "cells": [
-                "{c'est chaud} (está quente)",
+                "{c'est chaud} (isto está quente)",
                 "“sé xaud”",
                 "“sé xô”"
               ],
@@ -494,7 +494,7 @@
     {
       "id": "p4",
       "sentence": "C'est ch___d !",
-      "pt": "Está quente!",
+      "pt": "Isto está quente!",
       "options": [
         "au",
         "ou",
@@ -584,5 +584,5 @@
     }
   ],
   "checkedAt": "2026-12-30",
-  "secondReadingAt": "2026-12-30"
+  "secondReadingAt": "2026-12-31"
 }

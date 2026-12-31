@@ -283,7 +283,7 @@
         },
         {
           "type": "text",
-          "text": "Na dúvida, aposte em {le}. Só não vale para os finais femininos que você já viu, como {-tion} e {-té}."
+          "text": "Na dúvida, aposte em {le}. Só não vale para finais femininos como {-tion} e {-té}. O final {-eur} vem logo abaixo."
         },
         {
           "type": "text",
@@ -594,7 +594,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Com pessoas, o gênero costuma ser o da própria pessoa. Há três jeitos de mudar:"
+          "text": "Com pessoas, o gênero costuma ser o da própria pessoa. Estes são os jeitos mais comuns de mudar:"
         },
         {
           "type": "table",
@@ -611,6 +611,14 @@
                 "{une amie} (uma amiga), {une voisine} (uma vizinha)"
               ],
               "say": "un ami, une amie, un voisin, une voisine"
+            },
+            {
+              "cells": [
+                "Troca o final",
+                "{un vendeur} (um vendedor), {un boulanger} (um padeiro)",
+                "{une vendeuse} (uma vendedora), {une boulangère} (uma padeira)"
+              ],
+              "say": "un vendeur, une vendeuse, un boulanger, une boulangère"
             },
             {
               "cells": [
@@ -743,8 +751,8 @@
     },
     {
       "id": "p3",
-      "sentence": "J'ai ___ image de Paris.",
-      "pt": "Eu tenho uma imagem de Paris.",
+      "sentence": "Il y a ___ image dans le livre.",
+      "pt": "Tem uma imagem no livro.",
       "options": [
         "un",
         "une"
@@ -876,5 +884,5 @@
     }
   ],
   "checkedAt": "2026-12-30",
-  "secondReadingAt": "2026-12-30"
+  "secondReadingAt": "2026-12-31"
 }

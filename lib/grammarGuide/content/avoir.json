@@ -120,7 +120,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "A idade funciona como em português: a gente “tem” anos. Mas a palavra {ans} não pode faltar."
+          "text": "A idade funciona como em português: a gente “tem” anos. Mas a palavra {ans} não pode faltar. Com 1 ano, é {an}."
         },
         {
           "type": "examples",
@@ -198,7 +198,7 @@
             },
             {
               "cells": [
-                "estou com a razão",
+                "estou com razão",
                 "{j'ai raison}"
               ],
               "say": "J'ai raison."
@@ -293,7 +293,7 @@
         },
         {
           "type": "text",
-          "text": "“Eu tenho que” usa outro verbo, {devoir}. Ele tem uma lição própria mais à frente."
+          "text": "“Eu tenho que” costuma usar outro verbo, {devoir}. Ele tem uma lição própria mais à frente."
         }
       ]
     },
@@ -333,7 +333,7 @@
               "pt": "Estou com fome.",
               "wrong": "J'ai une faim.",
               "right": "J'ai faim.",
-              "why": "Nada entre {avoir} e {faim}."
+              "why": "Não ponha {une} antes de {faim}."
             }
           ]
         }
@@ -440,7 +440,7 @@
         "le froid"
       ],
       "answer": "froid",
-      "hint": "Nada entra entre {avoir} e a sensação.",
+      "hint": "A sensação vem sem “um” e sem “o”.",
       "right": "Isso! {J'ai froid}, direto."
     }
   ],
@@ -462,5 +462,5 @@
     }
   ],
   "checkedAt": "2026-12-30",
-  "secondReadingAt": "2026-12-30"
+  "secondReadingAt": "2026-12-31"
 }

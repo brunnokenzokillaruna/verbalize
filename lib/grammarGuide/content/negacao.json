@@ -96,7 +96,7 @@
         },
         {
           "type": "text",
-          "text": "Olhe a letra depois de {ne}. Se for vogal, {ne} vira {n'}: {il n'est pas}."
+          "text": "Olhe a letra depois de {ne}. Se for vogal ou quase todo “h”, {ne} vira {n'}: {il n'est pas}, {je n'habite pas} (eu não moro)."
         },
         {
           "type": "text",
@@ -219,7 +219,7 @@
         },
         {
           "type": "heading",
-          "text": "Un e une viram de"
+          "text": "Un, une e des viram de"
         },
         {
           "type": "text",
@@ -242,9 +242,16 @@
             {
               "cells": [
                 "{J'ai [une] idée.} (Eu tenho uma ideia.)",
-                "{Je n'ai pas [d']idée.} (Eu não tenho ideia.)"
+                "{Je n'ai pas [d']idée.} (Eu não tenho nenhuma ideia.)"
               ],
               "say": "J'ai une idée. Je n'ai pas d'idée."
+            },
+            {
+              "cells": [
+                "{J'ai [des] questions.} (Eu tenho perguntas.)",
+                "{Je n'ai pas [de] questions.} (Eu não tenho perguntas.)"
+              ],
+              "say": "J'ai des questions. Je n'ai pas de questions."
             }
           ]
         },
@@ -375,7 +382,7 @@
         "Non"
       ],
       "answer": "Non",
-      "hint": "É uma resposta, sem verbo.",
+      "hint": "Você está recusando algo, como em “não, obrigado”.",
       "right": "Isso! Para responder, {non}."
     },
     {
@@ -422,5 +429,5 @@
     }
   ],
   "checkedAt": "2026-12-30",
-  "secondReadingAt": "2026-12-30"
+  "secondReadingAt": "2026-12-31"
 }

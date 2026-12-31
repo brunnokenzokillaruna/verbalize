@@ -188,7 +188,7 @@
         },
         {
           "type": "text",
-          "text": "Em {ils sont}, nada se liga, porque o verbo já começa com som de “s”."
+          "text": "Em {ils sont}, nada se liga, porque o verbo começa com consoante."
         },
         {
           "type": "examples",
@@ -217,7 +217,7 @@
     {
       "id": "excecoes",
       "label": "Exceções",
-      "title": "Quatro casos para ter cuidado",
+      "title": "Casos para ter cuidado",
       "blocks": [
         {
           "type": "heading",
@@ -256,6 +256,14 @@
               "say": "J'ai soif."
             }
           ]
+        },
+        {
+          "type": "heading",
+          "text": "“Estou bem”: o verbo é {aller}"
+        },
+        {
+          "type": "text",
+          "text": "Para dizer como você está de saúde ou de ânimo, use {je vais bien} (estou bem). É o mesmo verbo de {ça va}."
         },
         {
           "type": "heading",
@@ -350,7 +358,7 @@
               "pt": "Vocês são brasileiros?",
               "wrong": "Vous sont brésiliens ?",
               "right": "Vous êtes brésiliens ?",
-              "why": "{Sont} é só de {ils} e {elles}."
+              "why": "{Sont} é para “eles” e “elas”. Com {vous}, é {êtes}."
             }
           ]
         }
@@ -486,5 +494,5 @@
     }
   ],
   "checkedAt": "2026-12-30",
-  "secondReadingAt": "2026-12-30"
+  "secondReadingAt": "2026-12-31"
 }

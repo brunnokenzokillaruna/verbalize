@@ -148,7 +148,7 @@
               "cells": [
                 "-",
                 "{trait d'union}",
-                "tracinho"
+                "hífen"
               ],
               "say": "trait d'union"
             },
@@ -226,7 +226,7 @@
               "cells": [
                 "-",
                 "{trait d'union}, {tiret}",
-                "tracinho"
+                "hífen"
               ],
               "say": "trait d'union, tiret"
             },
@@ -287,7 +287,7 @@
             {
               "cells": [
                 "França",
-                "{underscore}, {tiret du huit}"
+                "{underscore}, {tiret bas}, {tiret du 8}"
               ]
             },
             {
@@ -345,7 +345,7 @@
               "cells": [
                 "**H**",
                 "“agá”",
-                "“ax”"
+                "“ach”, de “acho”"
               ],
               "say": "H"
             },
@@ -457,7 +457,7 @@
     {
       "id": "p6",
       "sentence": "Jean-Marc ? Avec un ___.",
-      "pt": "Jean-Marc? Com um tracinho.",
+      "pt": "Jean-Marc? Com hífen.",
       "options": [
         "trait d'union",
         "point",
@@ -496,5 +496,5 @@
     }
   ],
   "checkedAt": "2026-12-30",
-  "secondReadingAt": "2026-12-30"
+  "secondReadingAt": "2026-12-31"
 }
