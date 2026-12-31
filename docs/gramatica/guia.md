@@ -26,7 +26,7 @@ O aluno lê no celular, uma vez só, e precisa entender. Estas regras valem para
 7. **Sem estatística nem lista completa.** “Quase sempre” e as exceções que o aluno vai encontrar bastam.
 8. **Diga como é, não só como não é.** Em vez de “não soa on”, “soa quase como me-siê”.
 
-O teste recusa as falhas das regras 1, 3, 4 e 5. Para as outras, leia em voz alta e rode `npx tsx scripts/grammar/check.ts clear <id>`.
+O teste recusa as falhas das regras 1, 3, 4 e 5. Para as outras, leia em voz alta, como quem está começando.
 
 | Confuso | Claro |
 |---|---|
@@ -48,9 +48,11 @@ O teste recusa as falhas das regras 1, 3, 4 e 5. Para as outras, leia em voz alt
 1. Leia no mapa o que o assunto ensina e a lição que o abre.
 2. **Pesquise antes de escrever.** Confira cada regra e cada exceção em pelo menos duas referências: Académie française, Office québécois de la langue française (Vitrine linguistique), dicionários e, para o ensino a estrangeiros, Lawless French. Se duas discordam, ensine o que é seguro e diga onde o uso varia.
 3. Escreva o JSON e registre-o em `lib/grammarGuide/pages.ts`.
-4. Rode as checagens da IA, que lê como um professor nativo, lê como um iniciante e resolve o treino sem ver as respostas:
-   `npx tsx scripts/grammar/check.ts facts <id>`, `clear <id>` e `blind <id>`.
-   Ela também erra: confirme cada apontamento numa referência antes de mudar o texto.
+4. Confira o texto, gastando o mínimo do Gemini:
+   - O Claude lê a página como um iniciante e resolve o treino sem olhar as respostas.
+   - O Gemini relê as regras uma vez por assunto, com o texto pronto: `npx tsx scripts/grammar/check.ts facts <id>`. Depois de corrigir, não repita a página inteira.
+   - Ele também erra: confirme cada apontamento numa referência antes de mudar o texto.
+   - `clear <id>` e `blind <id>` fazem as outras leituras com o Gemini. Use só se o dono pedir.
 5. **Só com o texto fechado**, grave e envie: `npx tsx scripts/generate-lesson-audio.ts --write`, `npx tsx scripts/grammar/check.ts audio <id>` e `npx tsx scripts/upload-media.ts --write`.
 6. Anote o dia da segunda leitura em `secondReadingAt` e atualize o mapa e o progresso: `npx tsx scripts/grammar/map.ts`.
 7. Rode `npx tsx test-grammar-guide.ts`. Ele também compara cada artigo com o gênero do nome num léxico de 41 mil palavras.
