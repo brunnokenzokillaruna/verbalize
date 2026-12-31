@@ -39,13 +39,13 @@
           "type": "table",
           "columns": [
             "",
-            "Être",
-            "Avoir"
+            "Être (ser, estar)",
+            "Avoir (ter)"
           ],
           "rows": [
             {
               "cells": [
-                "{je}",
+                "{je} (eu)",
                 "{je [ne] suis [pas]}",
                 "{je [n']ai [pas]}"
               ],
@@ -53,7 +53,7 @@
             },
             {
               "cells": [
-                "{tu}",
+                "{tu} (você)",
                 "{tu [n']es [pas]}",
                 "{tu [n']as [pas]}"
               ],
@@ -61,7 +61,7 @@
             },
             {
               "cells": [
-                "{il}, {elle}",
+                "{il}, {elle} (ele, ela)",
                 "{il [n']est [pas]}",
                 "{il [n']a [pas]}"
               ],
@@ -69,7 +69,7 @@
             },
             {
               "cells": [
-                "{nous}",
+                "{nous} (nós)",
                 "{nous [ne] sommes [pas]}",
                 "{nous [n']avons [pas]}"
               ],
@@ -77,7 +77,7 @@
             },
             {
               "cells": [
-                "{vous}",
+                "{vous} (vocês, o senhor)",
                 "{vous [n']êtes [pas]}",
                 "{vous [n']avez [pas]}"
               ],
@@ -85,21 +85,26 @@
             },
             {
               "cells": [
-                "{ils}, {elles}",
+                "{ils}, {elles} (eles, elas)",
                 "{ils [ne] sont [pas]}",
                 "{ils [n']ont [pas]}"
               ],
               "say": "ils ne sont pas, ils n'ont pas"
             }
-          ]
+          ],
+          "forms": true
         },
         {
           "type": "text",
-          "text": "Olhe a letra depois de {ne}. Se é vogal, ele encolhe: {n'es}, {n'ai}. Repare que {j'ai} vira {je n'ai pas}: o {je} volta a ficar inteiro."
+          "text": "Olhe a letra depois de {ne}. Se for vogal, {ne} vira {n'}: {il n'est pas}."
         },
         {
           "type": "text",
-          "text": "Com {être} e {avoir}, os dois pedaços são sempre os mesmos. Com os outros verbos também: {je ne parle pas français} (eu não falo francês)."
+          "text": "{J'ai} vira {je n'ai pas}. O {je} volta a ficar inteiro."
+        },
+        {
+          "type": "text",
+          "text": "Com os outros verbos é igual: {je ne parle pas français} (eu não falo francês)."
         }
       ]
     },
@@ -151,7 +156,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Na fala do dia a dia, muita gente engole o {ne} e deixa só o {pas}. É o contrário do português: quem carrega o “não” é o **segundo** pedaço."
+          "text": "No dia a dia, muita gente não diz o {ne}. Fica só o {pas}, e é ele que quer dizer “não”:"
         },
         {
           "type": "table",
@@ -162,15 +167,15 @@
           "rows": [
             {
               "cells": [
-                "{je n'ai pas}",
-                "{j'ai pas}"
+                "{je n'ai pas} (eu não tenho)",
+                "{j'ai pas} (eu não tenho)"
               ],
               "say": "J'ai pas."
             },
             {
               "cells": [
-                "{ce n'est pas grave}",
-                "{c'est pas grave}"
+                "{ce n'est pas grave} (não faz mal)",
+                "{c'est pas grave} (não faz mal)"
               ],
               "say": "C'est pas grave."
             }
@@ -178,7 +183,7 @@
         },
         {
           "type": "text",
-          "text": "{Ce n'est pas grave} é “não faz mal”. Entenda a forma curta quando ouvir. Para escrever e em situações formais, use sempre os dois pedaços."
+          "text": "Entenda a forma curta quando ouvir. Para escrever e em situações formais, use os dois pedaços."
         }
       ]
     },
@@ -188,8 +193,12 @@
       "title": "Quando muda",
       "blocks": [
         {
+          "type": "heading",
+          "text": "Sem verbo: só pas"
+        },
+        {
           "type": "text",
-          "text": "**1. Sem verbo, é só pas.** Não há o que abraçar: {Pas moi !} (eu não!), {pas maintenant} (agora não)."
+          "text": "Para dizer “eu não” ou “agora não”, sem verbo, use só {pas}. Para responder “não”, continue com {non}:"
         },
         {
           "type": "examples",
@@ -199,26 +208,70 @@
               "pt": "Eu não!"
             },
             {
+              "fr": "Non, pas maintenant.",
+              "pt": "Não, agora não."
+            },
+            {
               "fr": "Pas de problème !",
               "pt": "Sem problema!"
             }
           ]
         },
         {
-          "type": "text",
-          "text": "**2. Com avoir e quase todos os verbos, un e une viram de.** {J'ai un sac} (eu tenho uma mochila) vira {je n'ai pas de sac}. Antes de vogal, é {d'}: {je n'ai pas d'idée}."
+          "type": "heading",
+          "text": "Un e une viram de"
         },
         {
           "type": "text",
-          "text": "**3. Être é diferente: un e une ficam.** {Ce n'est pas un problème} (não é um problema)."
+          "text": "Isso acontece com {avoir} e quase todos os verbos. Antes de vogal, {de} vira {d'}:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Sim",
+            "Não"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{J'ai [un] sac.} (Eu tenho uma mochila.)",
+                "{Je n'ai pas [de] sac.} (Eu não tenho mochila.)"
+              ],
+              "say": "J'ai un sac. Je n'ai pas de sac."
+            },
+            {
+              "cells": [
+                "{J'ai [une] idée.} (Eu tenho uma ideia.)",
+                "{Je n'ai pas [d']idée.} (Eu não tenho ideia.)"
+              ],
+              "say": "J'ai une idée. Je n'ai pas d'idée."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Quando não vira de"
         },
         {
           "type": "text",
-          "text": "**4. Mon, le e la também ficam.** {Je n'ai pas mon passeport} (não estou com o meu passaporte)."
+          "text": "Com o verbo {être}, {un} e {une} continuam iguais. Já {mon} (meu) e {le} (o) não mudam com nenhum verbo:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Ce n'est pas [un] problème.",
+              "pt": "Não é um problema."
+            },
+            {
+              "fr": "Je n'ai pas [mon] passeport.",
+              "pt": "Eu não estou com o meu passaporte."
+            }
+          ]
         },
         {
           "type": "tip",
-          "text": "O “de” da segunda exceção volta com calma numa lição mais à frente. Por enquanto, só reconheça!"
+          "text": "O “de” volta com calma numa lição mais à frente. Por enquanto, só reconheça!"
         }
       ]
     },
@@ -252,7 +305,7 @@
               "pt": "Nós não estamos em Paris.",
               "wrong": "Nous ne pas sommes à Paris.",
               "right": "Nous ne sommes pas à Paris.",
-              "why": "O verbo fica no meio, não na ponta."
+              "why": "O verbo fica entre {ne} e {pas}."
             }
           ]
         }

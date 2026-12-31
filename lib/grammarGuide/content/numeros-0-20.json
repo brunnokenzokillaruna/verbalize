@@ -5,7 +5,7 @@
     {
       "id": "ideia",
       "label": "A ideia",
-      "title": "Três somas, e o resto é nome",
+      "title": "Nomes até 16, somas até 19",
       "blocks": [
         {
           "type": "table",
@@ -17,39 +17,40 @@
             {
               "cells": [
                 "0 a 4",
-                "{zéro}, {un}, {deux}, {trois}, {quatre}"
+                "0 {zéro}, 1 {un}, 2 {deux}, 3 {trois}, 4 {quatre}"
               ],
               "say": "zéro, un, deux, trois, quatre"
             },
             {
               "cells": [
                 "5 a 8",
-                "{cinq}, {six}, {sept}, {huit}"
+                "5 {cinq}, 6 {six}, 7 {sept}, 8 {huit}"
               ],
               "say": "cinq, six, sept, huit"
             },
             {
               "cells": [
                 "9 a 12",
-                "{neuf}, {dix}, {onze}, {douze}"
+                "9 {neuf}, 10 {dix}, 11 {onze}, 12 {douze}"
               ],
               "say": "neuf, dix, onze, douze"
             },
             {
               "cells": [
                 "13 a 16",
-                "{treize}, {quatorze}, {quinze}, {seize}"
+                "13 {treize}, 14 {quatorze}, 15 {quinze}, 16 {seize}"
               ],
               "say": "treize, quatorze, quinze, seize"
             },
             {
               "cells": [
                 "17 a 20",
-                "{dix-sept}, {dix-huit}, {dix-neuf}, {vingt}"
+                "17 {dix-sept}, 18 {dix-huit}, 19 {dix-neuf}, 20 {vingt}"
               ],
               "say": "dix-sept, dix-huit, dix-neuf, vingt"
             }
-          ]
+          ],
+          "forms": true
         },
         {
           "type": "text",
@@ -64,12 +65,12 @@
       "blocks": [
         {
           "type": "text",
-          "text": "O {x} de {six} e {dix} muda conforme o que vem depois:"
+          "text": "O “x” de {six} e {dix} muda conforme a palavra seguinte:"
         },
         {
           "type": "table",
           "columns": [
-            "Depois vem",
+            "O que vem depois",
             "Six",
             "Dix"
           ],
@@ -84,7 +85,7 @@
             },
             {
               "cells": [
-                "vogal: {ans}",
+                "vogal, como {ans}",
                 "“siz”",
                 "“diz”"
               ],
@@ -92,17 +93,18 @@
             },
             {
               "cells": [
-                "consoante: {sacs}",
+                "consoante, como {sacs}",
                 "“si”",
                 "“di”"
               ],
               "say": "six sacs, dix sacs"
             }
-          ]
+          ],
+          "forms": true
         },
         {
           "type": "text",
-          "text": "{Deux} e {trois} têm só dois sons: o fim é mudo sozinho e antes de consoante, e soa “z” antes de vogal."
+          "text": "{Deux} e {trois} têm só dois sons. Antes de vogal, o fim soa “z”. Nos outros casos, é mudo."
         },
         {
           "type": "examples",
@@ -128,6 +130,10 @@
       "label": "Fim que se ouve",
       "title": "Cinq, sept, huit, neuf",
       "blocks": [
+        {
+          "type": "text",
+          "text": "Nestes quatro, a última consoante se ouve quando o número está sozinho. Antes de consoante, depende:"
+        },
         {
           "type": "table",
           "columns": [
@@ -168,7 +174,8 @@
               ],
               "say": "neuf, neuf sacs"
             }
-          ]
+          ],
+          "forms": true
         },
         {
           "type": "text",
@@ -183,7 +190,11 @@
       "blocks": [
         {
           "type": "text",
-          "text": "De 0 a 20, só o 1 tem masculino e feminino, como em português: {un passeport}, {une porte}. O 2 não muda: “dois” e “duas” são {deux}."
+          "text": "De 0 a 20, só o 1 tem masculino e feminino: {un passeport} (um passaporte), {une porte} (uma porta)."
+        },
+        {
+          "type": "text",
+          "text": "O 2 não muda: “dois” e “duas” são {deux}."
         },
         {
           "type": "examples",
@@ -211,8 +222,12 @@
       "title": "Quatro surpresas",
       "blocks": [
         {
+          "type": "heading",
+          "text": "Neuf com som de “v”"
+        },
+        {
           "type": "text",
-          "text": "**1. Neuf às vezes soa com “v”.** Só antes de poucas palavras, como {ans} (anos) e {heures} (horas). Nas outras, o {f} continua “f”."
+          "text": "Antes de poucas palavras, como {ans} e {heures}, o “f” soa “v”. Antes das outras, continua “f”:"
         },
         {
           "type": "examples",
@@ -233,16 +248,32 @@
           ]
         },
         {
-          "type": "text",
-          "text": "**2. Onze e huit não deixam encolher.** Diga {le onze} e {le huit}, com o {le} inteiro. Também não se liga: em {les onze}, o {s} é mudo."
+          "type": "heading",
+          "text": "Le onze e le huit"
         },
         {
           "type": "text",
-          "text": "**3. Nas datas, o fim costuma soar.** Em {le cinq mai} (5 de maio), o {q} se ouve."
+          "text": "Antes destes dois números, {le} não encolhe: {le onze} (o onze), {le huit} (o oito)."
         },
         {
           "type": "text",
-          "text": "**4. Vingt muda de lugar para lugar.** O {t} é mudo quando o número está sozinho e soa antes de vogal: {vingt ans}. Em algumas regiões, você vai ouvir o {t} sempre."
+          "text": "Em {les onze}, o “s” não se liga: ele é mudo."
+        },
+        {
+          "type": "heading",
+          "text": "Datas"
+        },
+        {
+          "type": "text",
+          "text": "Nas datas, o fim do número costuma soar. Em {le cinq mai} (5 de maio), o “q” se ouve."
+        },
+        {
+          "type": "heading",
+          "text": "O “t” de vingt"
+        },
+        {
+          "type": "text",
+          "text": "É mudo quando o número está sozinho e soa antes de vogal: {vingt ans} (vinte anos). Em algumas regiões, soa sempre."
         }
       ]
     },

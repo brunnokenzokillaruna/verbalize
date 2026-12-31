@@ -2,13 +2,16 @@ import { z } from 'zod';
 
 /**
  * One page of the grammar guide, written ahead of time (lib/grammarGuide/content/<id>.json).
- * Texts are Portuguese with two marks: {French} and **strong**. Inside French, [brackets]
+ * Texts are Portuguese with two marks: {French} and **strong**. In a table, the Portuguese in
+ * brackets after the French, as in "{le lit} (a cama)", goes under it in smaller letters. Inside French, [brackets]
  * highlight the part the page is about.
  */
 const text = z.string().trim().min(1);
 
 const block = z.discriminatedUnion('type', [
   z.object({ type: z.literal('text'), text }),
+  /** Short name of a case, such as each exception. */
+  z.object({ type: z.literal('heading'), text }),
   z.object({ type: z.literal('list'), items: z.array(text).min(2) }),
   /** Tuca says it. */
   z.object({ type: z.literal('tip'), text }),
@@ -19,6 +22,8 @@ const block = z.discriminatedUnion('type', [
   }),
   z.object({
     type: z.literal('table'),
+    /** Forms of words already translated (conjugation, letters, numbers): no translation needed. */
+    forms: z.boolean().optional(),
     /** The first one may be empty, above the names of the rows. */
     columns: z.array(z.string()).min(2).max(4),
     rows: z

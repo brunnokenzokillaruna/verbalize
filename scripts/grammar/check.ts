@@ -2,6 +2,7 @@
  * Checks pages of the grammar guide with Gemini (needs GEMINI_API_KEY).
  *
  *   npx tsx scripts/grammar/check.ts facts a-ou-de      looks for wrong rules, examples and translations
+ *   npx tsx scripts/grammar/check.ts clear a-ou-de      reads it as a beginner and points at confusing texts
  *   npx tsx scripts/grammar/check.ts blind a-ou-de      solves the practice without seeing the answers
  *   npx tsx scripts/grammar/check.ts audio a-ou-de      transcribes the recordings
  *
@@ -35,6 +36,24 @@ async function facts(page: GrammarPage) {
   console.log(`${page.id}: ${problems.length} findings`);
 }
 
+async function clear(page: GrammarPage) {
+  const { problems } = await askGemini<{ problems: { where: string; why: string; fix: string }[] }>([
+    {
+      text:
+        'Você é um brasileiro que está começando a aprender francês e não entende termos de gramática. ' +
+        'Leia a página abaixo, na ordem, como se estivesse no celular. Aponte só os trechos que você ' +
+        'precisou ler duas vezes: frase que depende de outra parte, ideias demais no mesmo parágrafo, ' +
+        'palavra estranha, exemplo sem tradução que você não entende, título que não diz o que vem. ' +
+        'Não aponte o que está claro. {chaves}, [colchetes] e ** são só marcação, e numa tabela a tradução ' +
+        'entre parênteses aparece menor, embaixo do francês. ' +
+        'JSON: {"problems":[{"where":"trecho exato","why":"","fix":"texto mais claro"}]}\n' +
+        JSON.stringify({ summary: page.summary, sections: page.sections }, (key, value) => (key === 'say' ? undefined : value)),
+    },
+  ]);
+  for (const p of problems) console.log(`- ${p.where}\n    ${p.why}\n    => ${p.fix}`);
+  console.log(`${page.id}: ${problems.length} findings`);
+}
+
 async function blind(page: GrammarPage) {
   const items = page.practice.map(({ id, sentence, pt, options }) => ({ id, sentence, pt, options }));
   const { answers } = await askGemini<{ answers: { id: string; right: string[] }[] }>([
@@ -61,12 +80,12 @@ async function audio(page: GrammarPage) {
   );
 }
 
-const CHECKS = { facts, blind, audio };
+const CHECKS = { facts, clear, blind, audio };
 
 async function main() {
   const [name, ...ids] = process.argv.slice(2);
   const check = CHECKS[name as keyof typeof CHECKS];
-  if (!check || ids.length === 0) throw new Error('Usage: check.ts facts|blind|audio <topic id>…');
+  if (!check || ids.length === 0) throw new Error('Usage: check.ts facts|clear|blind|audio <topic id>…');
   const pages = listGrammarPages();
   for (const id of ids) {
     const page = pages.find((p) => p.id === id);

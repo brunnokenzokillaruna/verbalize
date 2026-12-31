@@ -9,7 +9,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Em português, a gente lê “au” como dois sons: “a” e “u”. Em francês, o grupo inteiro vale **um som só**."
+          "text": "Em português, “au” tem dois sons: “a” e “u”. Em francês, o grupo inteiro tem **um som só**."
         },
         {
           "type": "table",
@@ -23,7 +23,7 @@
               "cells": [
                 "**u**",
                 "“i” com bico",
-                "{sal[u]t}"
+                "{sal[u]t} (oi)"
               ],
               "say": "salut"
             },
@@ -31,7 +31,7 @@
               "cells": [
                 "**ou**",
                 "o nosso “u”",
-                "{bonj[ou]r}"
+                "{bonj[ou]r} (bom dia)"
               ],
               "say": "bonjour"
             },
@@ -39,7 +39,7 @@
               "cells": [
                 "**ai**",
                 "“é”, como em pé",
-                "{franç[ai]s}"
+                "{franç[ai]s} (francês)"
               ],
               "say": "français"
             },
@@ -47,7 +47,7 @@
               "cells": [
                 "**au**, **eau**",
                 "“ô”, como em avô",
-                "{c'est ch[au]d}, {[eau]}"
+                "{c'est ch[au]d} (está quente), {[eau]} (água)"
               ],
               "say": "C'est chaud."
             },
@@ -55,7 +55,7 @@
               "cells": [
                 "**oi**",
                 "“uá”",
-                "{t[oi]}, {au rev[oi]r}"
+                "{t[oi]} (você), {au rev[oi]r} (até logo)"
               ],
               "say": "toi, au revoir"
             },
@@ -63,7 +63,7 @@
               "cells": [
                 "**eu**",
                 "“ê” com bico",
-                "{d[eu]x}"
+                "{d[eu]x} (dois)"
               ],
               "say": "deux"
             }
@@ -200,22 +200,30 @@
         },
         {
           "type": "text",
-          "text": "Repare em {mais}, sozinho: parece o nosso “mais”, mas se lê “mé” e quer dizer “mas”."
+          "text": "Cuidado com {mais}. A leitura é “mé”, e o sentido é “mas”."
         }
       ]
     },
     {
       "id": "oi-eu",
       "label": "Oi, eu",
-      "title": "Dois sons que faltavam",
+      "title": "Dois sons para treinar",
       "blocks": [
         {
-          "type": "text",
-          "text": "Você já usa estes dois sem perceber. {Oi} está em {toi}, {au revoir} e {bonsoir}. Ele soa “uá”, nunca “ói”."
+          "type": "heading",
+          "text": "{Oi} soa “uá”"
         },
         {
           "type": "text",
-          "text": "{Eu} pede bico, como o {u}. Diga “ê” e, sem mexer a língua, arredonde os lábios."
+          "text": "Você já conhece este som: está em {toi}, {au revoir} e {bonsoir}. Nunca leia “ói”."
+        },
+        {
+          "type": "heading",
+          "text": "{Eu} soa “ê” com bico"
+        },
+        {
+          "type": "text",
+          "text": "Diga “ê” e, sem mexer a língua, arredonde os lábios."
         },
         {
           "type": "examples",
@@ -244,33 +252,134 @@
       "title": "Quando o grupo se separa ou muda",
       "blocks": [
         {
-          "type": "text",
-          "text": "**1. Os dois pontinhos separam.** O {ï} e o {ë} avisam que cada vogal tem o seu som: {maïs} (milho) se lê “ma-ís”, diferente de {mais} (mas). {Noël} (Natal) se lê “no-él”."
+          "type": "heading",
+          "text": "Dois pontinhos separam os sons"
         },
         {
-          "type": "examples",
-          "items": [
+          "type": "text",
+          "text": "Com {ï} e {ë}, cada vogal tem o seu som. Compare:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Francês",
+            "Leitura",
+            "Português"
+          ],
+          "rows": [
             {
-              "fr": "le maïs",
-              "pt": "o milho"
+              "cells": [
+                "{le m[aï]s}",
+                "“ma-ís”",
+                "o milho"
+              ],
+              "say": "le maïs"
             },
             {
-              "fr": "Joyeux Noël !",
-              "pt": "Feliz Natal!"
+              "cells": [
+                "{m[ai]s oui !}",
+                "“mé uí”",
+                "claro!"
+              ],
+              "say": "Mais oui !"
+            },
+            {
+              "cells": [
+                "{Joyeux N[oë]l !}",
+                "“no-él”",
+                "Feliz Natal!"
+              ],
+              "say": "Joyeux Noël !"
             }
           ]
         },
         {
-          "type": "text",
-          "text": "**2. Depois de q, o u é quase sempre mudo.** {Qui} (quem) se lê “ki”. Depois de {g}, ele também some antes de {e} e {i}: {la guitare} (o violão). Há exceções, como {l'aiguille} (a agulha), em que o {u} se ouve."
+          "type": "heading",
+          "text": "O “u” que não se lê"
         },
         {
           "type": "text",
-          "text": "**3. Com n ou m depois, o som vai para o nariz.** {Pain} (pão) não tem som de “é”. Se vem outra vogal em seguida, volta ao normal: {la semaine} (a semana)."
+          "text": "Depois de “q”, o “u” é quase sempre mudo. Depois de “g”, ele costuma sumir antes de “e” e “i”:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Francês",
+            "O “u”",
+            "Português"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{q[u]i}",
+                "mudo: “ki”",
+                "quem"
+              ],
+              "say": "qui"
+            },
+            {
+              "cells": [
+                "{la g[u]itare}",
+                "mudo",
+                "o violão"
+              ],
+              "say": "la guitare"
+            },
+            {
+              "cells": [
+                "{l'aig[u]ille}",
+                "exceção: se ouve",
+                "a agulha"
+              ],
+              "say": "l'aiguille"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Vogais com “n” ou “m” depois"
         },
         {
           "type": "text",
-          "text": "**4. Poucas palavras não seguem nada.** Em {monsieur}, o {on} não soa como {on}. Em {août} (agosto), o {a} é mudo: a palavra soa “u” ou “ut”."
+          "text": "O som vai para o nariz. Em {pain} (pão), por exemplo, o “ai” não soa “é”."
+        },
+        {
+          "type": "text",
+          "text": "Se vem outra vogal depois do “n” ou do “m”, a leitura volta ao normal, como em {la semaine} (a semana)."
+        },
+        {
+          "type": "heading",
+          "text": "Palavras para aprender de ouvido"
+        },
+        {
+          "type": "text",
+          "text": "Estas não seguem nenhuma regra desta página:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Francês",
+            "O que muda",
+            "Português"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "{m[on]sieur}",
+                "soa quase “me-siê”",
+                "senhor"
+              ],
+              "say": "monsieur"
+            },
+            {
+              "cells": [
+                "{[a]oût}",
+                "o “a” é mudo",
+                "agosto"
+              ],
+              "say": "août"
+            }
+          ]
         },
         {
           "type": "tip",
@@ -291,8 +400,8 @@
           "type": "table",
           "columns": [
             "Palavra",
-            "Não é",
-            "É"
+            "Errado",
+            "Certo"
           ],
           "rows": [
             {

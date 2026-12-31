@@ -32,6 +32,9 @@ export const GRAMMAR_CSS = `
 .gr-text, .gr-list { max-width: 62ch; font-size: 16.5px; line-height: 1.55; text-wrap: pretty; }
 .gr-list { padding-left: 20px; list-style: disc; }
 .gr-list li + li { margin-top: 6px; }
+.gr-case { margin-top: 10px; margin-bottom: -8px; font-size: 17.5px; font-weight: 700; line-height: 1.3; text-wrap: balance; }
+.vb-title + .gr-case { margin-top: 0; }
+.gr-case + .gr-table { margin-top: 4px; }
 .gr-fr { font-weight: 700; }
 .gr-mark { padding: 1px 5px; border-radius: 6px; font-weight: 700; color: inherit; background: var(--color-highlight-bg); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .gr-sentence { min-width: 0; font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 19px; font-weight: 700; line-height: 1.35; }
@@ -54,6 +57,8 @@ export const GRAMMAR_CSS = `
 .gr-table table { width: 100%; border-collapse: collapse; font-size: 15.5px; line-height: 1.4; }
 .gr-table th { padding: 9px 8px 8px 12px; text-align: left; vertical-align: bottom; font-size: 14px; font-weight: 700; color: var(--pp-ink-soft); }
 .gr-table td { padding: 9px 8px 9px 12px; vertical-align: middle; border-top: 1px solid var(--color-border); overflow-wrap: break-word; }
+.gr-cell + .gr-cell { margin-top: 5px; }
+.gr-gloss { display: block; font-size: 13.5px; font-weight: 400; line-height: 1.3; color: var(--pp-ink-soft); }
 .gr-table .gr-table-audio { width: 40px; padding: 4px 2px 4px 0; }
 .gr-table .gr-speak { margin: 0; width: 40px; }
 @container (max-width: 759px) { .gr-table th, .gr-table td { padding-left: 9px; padding-right: 4px; } .gr-table table { font-size: 15px; } .gr-table .gr-mark { padding-inline: 3px; } }
