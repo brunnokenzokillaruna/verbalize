@@ -32,6 +32,9 @@ export interface UserDocument {
   /** Podcast episodes finished in the optional stops (lib/podcasts), one stamp each. */
   podcastsDone?: string[];
 
+  /** Shows "Gramática" in the menu before it opens to every learner (see useGrammarPreview). */
+  grammarPreview?: boolean;
+
   /** Bumped when the lesson catalog changes in a breaking way (see lessonIdMigration). */
   curriculumVersion?: number;
 
