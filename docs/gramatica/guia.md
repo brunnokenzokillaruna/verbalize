@@ -64,4 +64,4 @@ O teste recusa as falhas das regras 1, 3, 4 e 5. Para as outras, leia em voz alt
 
 ## Menu
 
-Enquanto há poucos assuntos, “Gramática” só aparece no menu para a conta de administração, e os alunos chegam à página pelo botão do fim da lição. Para vê-la no menu com outra conta, abra `/grammar?menu=sim` uma vez em cada navegador (`?menu=nao` desfaz). Quando os Temas 1 a 15 estiverem completos, tire `adminOnly` da linha dela em `components/ui/navConfig.ts`.
+Enquanto há poucos assuntos, “Gramática” só aparece no menu para a conta de administração, e os alunos chegam à página pelo botão do fim da lição. Para vê-la no menu com outra conta, abra `/grammar?menu=sim` uma vez com ela (`?menu=nao` desfaz): a escolha fica salva na conta e vale no celular e no computador. Quando os Temas 1 a 15 estiverem completos, tire `adminOnly` da linha dela em `components/ui/navConfig.ts`.

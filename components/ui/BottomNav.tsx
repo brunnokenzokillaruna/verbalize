@@ -4,7 +4,7 @@ import type { CSSProperties } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useAuthStore } from '@/store/authStore';
-import { useGrammarPreview } from '@/components/grammar/useGrammarPreview';
+import { useGrammarPreview, useGrammarPreviewSync } from '@/components/grammar/useGrammarPreview';
 import { ADMIN_EMAIL } from '@/components/profile/constants';
 import { NavIcon } from '@/components/ui/NavIcon';
 import { NAV_CSS, NAV_ITEMS, isNavItemActive, navCoverVars } from '@/components/ui/navConfig';
@@ -17,6 +17,7 @@ export function BottomNav() {
   const pathname = usePathname();
   const { user, profile } = useAuthStore();
   const grammarPreview = useGrammarPreview();
+  useGrammarPreviewSync();
 
   // Hide on lesson page (CheckButton occupies the bottom)
   if (HIDDEN_ON.some((p) => pathname.startsWith(p))) return null;
