@@ -263,9 +263,6 @@ export function RoleplayChatPage() {
           <div className={`rp-sheet ${showSetup ? (customizing ? 'is-custom' : 'is-setup') : 'is-talk'}`}>
             {/* The painting, on the left page */}
             <div className="rp-scene">
-              <div key={place.src} className="rp-scene-art">
-                <TucaScene scene={place} {...tuca} />
-              </div>
               {showSetup && (
                 <div className="pp-controls">
                   <LevelMenu
@@ -288,6 +285,9 @@ export function RoleplayChatPage() {
                   )}
                 </div>
               )}
+              <div key={place.src} className="rp-scene-art">
+                <TucaScene scene={place} {...tuca} />
+              </div>
             </div>
 
             {customizing ? (

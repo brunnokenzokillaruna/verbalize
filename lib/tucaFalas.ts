@@ -35,7 +35,8 @@ export const HELPED_LINE = 'Pedir ajuda também é aprender. A próxima é sua!'
 
 export type DashboardLinesInput = {
   firstName: string;
-  currentStreak: number;
+  /** Whole days since the last finished lesson. */
+  daysAway: number;
   totalLessonsCompleted: number;
   /** Título da próxima lição do passaporte. */
   nextLessonTitle?: string;
@@ -82,25 +83,18 @@ function hello(now: Date): string {
   return hour >= 12 && hour < 18 ? 'Boa tarde' : 'Boa noite';
 }
 
+/** A partir de quantos dias longe ele diz que sentiu saudade. */
+const DAYS_TO_MISS = 3;
+
 function greeting(p: DashboardLinesInput, now: Date): TucaLine {
   const name = p.firstName || 'viajante';
-  const streak = p.currentStreak;
   if (!p.totalLessonsCompleted) {
     return { text: `${hello(now)}, ${name}! Eu sou o Tuca, seu parceiro de viagem.`, expression: 'animado' };
   }
-  if (streak >= 30) {
-    return { text: `${streak} dias seguidos! Isso não é sorte, ${name}. É você.`, expression: 'animado' };
+  if (p.daysAway >= DAYS_TO_MISS) {
+    return { text: `Que saudade, ${name}! Sem culpa: a gente recomeça daqui.`, expression: 'feliz' };
   }
-  if (streak >= 7) {
-    return { text: `${streak} dias seguidos, ${name}! Estou batendo as asas aqui.`, expression: 'animado' };
-  }
-  if (streak >= 2) {
-    return { text: `${hello(now)}, ${name}! ${streak} dias seguidos. Você pegou o ritmo!`, expression: 'animado' };
-  }
-  if (streak === 1) {
-    return { text: `${hello(now)}, ${name}! O primeiro dia já foi. Amanhã tem mais?`, expression: 'feliz' };
-  }
-  return { text: `Que saudade, ${name}! Sem culpa: a gente recomeça daqui.`, expression: 'feliz' };
+  return { text: `${hello(now)}, ${name}! Que bom te ver. Bora para mais uma?`, expression: 'animado' };
 }
 
 function progressLine(done: number, total: number): TucaLine | null {

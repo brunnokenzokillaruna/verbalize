@@ -18,7 +18,7 @@ export const PROFILE_CSS = `
 .pf-name { display: -webkit-box; overflow: hidden; font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 27px; font-weight: 700; line-height: 1.08; letter-spacing: -0.015em; overflow-wrap: anywhere; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .pf-where { margin-top: 3px; font-size: 14.5px; line-height: 1.35; color: var(--pp-ink-soft); }
 .pf-where b { font-weight: 700; color: var(--pp-ink); }
-.pf-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 13px; padding: 9px 0; border-block: 1.5px solid var(--pp-line); }
+.pf-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 13px; padding: 9px 0; border-block: 1.5px solid var(--pp-line); }
 .pf-stats > div { display: flex; flex-direction: column-reverse; padding: 0 4px 0 12px; }
 .pf-stats > div:first-child { padding-left: 0; }
 .pf-stats > div + div { border-left: 1.5px dashed var(--pp-line); }

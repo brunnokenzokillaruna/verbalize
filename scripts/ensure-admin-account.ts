@@ -98,7 +98,6 @@ async function main() {
       interests: ['Viagens'],
       languageGoals: 'Viajar com confiança',
       currentTargetLanguage: 'fr',
-      currentStreak: 0,
       totalLessonsCompleted: 0,
       lessonProgress: INITIAL_LESSON_PROGRESS,
       curriculumVersion: CURRICULUM_VERSION,

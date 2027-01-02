@@ -44,7 +44,6 @@ import {
 import { INITIAL_LESSON_PROGRESS, resolveFrontierLessonId, sanitizeLessonProgress } from '@/lib/curriculum/lessonProgress';
 import { logCurriculum } from '@/lib/curriculumLogger';
 import type { CurriculumSyncNotice, CurriculumSyncReport } from '@/types/curriculumSync';
-import { getEffectiveStreak } from '@/lib/stats';
 import { stripUndefinedDeep } from '@/utils/stripUndefined';
 import { getWeekStartISO, computeSpontaneousSessionRate } from '@/lib/productionStatsHelpers';
 import {
@@ -885,7 +884,7 @@ export async function logLesson(data: {
 /**
  * Updates the user's lesson stats after completing a lesson:
  * - Increments totalLessonsCompleted
- * - Calculates the new streak based on lastLessonDate
+ * - Records today as the date of the last lesson
  * - Advances lessonProgress[language] to the next lesson (only when the
  *   completed lesson is the user's current frontier, not a replay)
  * - Persists all changes to Firestore and returns the updated fields.
@@ -895,30 +894,12 @@ export async function updateLessonStats(
   initialProfile: UserDocument,
   completedLessonId: string,
   language: SupportedLanguage,
-): Promise<Pick<UserDocument, 'totalLessonsCompleted' | 'currentStreak' | 'lastLessonDate' | 'lessonProgress' | 'catchUpLessons'>> {
+): Promise<Pick<UserDocument, 'totalLessonsCompleted' | 'lastLessonDate' | 'lessonProgress' | 'catchUpLessons'>> {
   // Fetch fresh profile to avoid stale progress updates
   const profile = await getUser(uid) || initialProfile;
   const now = new Date();
-  // Normalise to midnight local time so we compare calendar days, not exact times
+  // Midnight local time: only the calendar day matters
   const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-
-  const lastDate = profile.lastLessonDate?.toDate();
-  const lastDayStart = lastDate
-    ? new Date(lastDate.getFullYear(), lastDate.getMonth(), lastDate.getDate())
-    : null;
-
-  const diffDays = lastDayStart
-    ? Math.round((todayStart.getTime() - lastDayStart.getTime()) / 86_400_000)
-    : Infinity;
-
-  // Use the effective streak as the base (handles resets automatically)
-  const effectiveBase = getEffectiveStreak(profile);
-
-  // diffDays === 0 → already counted today; === 1 → consecutive; > 1 → streak broken
-  const newStreak =
-    diffDays === 0 ? effectiveBase :
-    diffDays === 1 ? effectiveBase + 1 :
-    1;
 
   // Advance lesson progress only when the user completes their current frontier lesson (or something ahead of it)
   const currentProgress = profile.lessonProgress ?? {};
@@ -964,7 +945,6 @@ export async function updateLessonStats(
 
   const updates = {
     totalLessonsCompleted: profile.totalLessonsCompleted + 1,
-    currentStreak: newStreak,
     lastLessonDate: Timestamp.fromDate(todayStart),
     lessonProgress: newLessonProgress,
     ...(profile.catchUpLessons?.includes(completedLessonId) && {

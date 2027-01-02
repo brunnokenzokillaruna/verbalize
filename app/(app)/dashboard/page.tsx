@@ -16,7 +16,7 @@ import {
   markCurriculumNoticeDismissed,
   shouldShowCurriculumNotice,
 } from '@/components/dashboard/CurriculumSyncNotice';
-import { getEffectiveStreak } from '@/lib/stats';
+import { daysSinceLastLesson } from '@/lib/stats';
 import type { SupportedLanguage } from '@/types';
 
 export default function DashboardPage() {
@@ -83,7 +83,6 @@ export default function DashboardPage() {
   if (!profile) return null;
 
   const lang = LANG_LABEL[profile.currentTargetLanguage];
-  const currentStreak = getEffectiveStreak(profile);
   const firstName = profile.name?.split(' ')[0] ?? profile.name;
   const activeLessonTitle =
     activeLessonObj?.uiTitle || activeLessonObj?.grammarFocus?.split(' — ')[0] || 'Carregando...';
@@ -112,7 +111,7 @@ export default function DashboardPage() {
           catchUp={catchUp}
           songsDone={profile.songsDone}
           podcastsDone={profile.podcastsDone}
-          currentStreak={currentStreak}
+          daysAway={daysSinceLastLesson(profile)}
           totalLessonsCompleted={profile.totalLessonsCompleted}
           onOpenSkipModal={() => setShowSkipModal(true)}
         />
