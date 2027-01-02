@@ -6,7 +6,7 @@ const { buildDashboardLines, drillResultLine, lessonResultLine, praise, reviewRe
 
 const learner = {
   firstName: 'Ana',
-  currentStreak: 3,
+  daysAway: 0,
   totalLessonsCompleted: 5,
   nextLessonTitle: 'No café',
   lessonsDone: 5,
@@ -18,13 +18,15 @@ const texts = (p: Partial<typeof learner> = {}, now = at(9)) =>
   buildDashboardLines({ ...learner, ...p }, now).map((l) => l.text);
 
 // ── Greeting ─────────────────────────────────────────────────────────────────
-assert.match(texts()[0], /^Bom dia, Ana! 3 dias/);
+assert.match(texts()[0], /^Bom dia, Ana! Que bom/);
 assert.match(texts({}, at(15))[0], /^Boa tarde/);
 assert.match(texts({}, at(23))[0], /^Boa noite/);
 assert.match(texts({}, at(2))[0], /^Boa noite/);
 assert.match(texts({ firstName: '' })[0], /viajante/);
-assert.match(texts({ totalLessonsCompleted: 0, currentStreak: 0 })[0], /Eu sou o Tuca/);
-assert.match(texts({ currentStreak: 0 })[0], /recomeça/);
+assert.match(texts({ totalLessonsCompleted: 0 })[0], /Eu sou o Tuca/);
+assert.match(texts({ daysAway: 2 })[0], /^Bom dia/);
+assert.match(texts({ daysAway: 3 })[0], /recomeça/);
+assert.ok(!texts().some((t) => /dias seguidos/.test(t)), 'no day streak');
 
 // ── The rest of the page ─────────────────────────────────────────────────────
 assert.ok(texts().includes('Próxima parada: No café. Vem comigo?'));

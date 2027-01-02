@@ -18,7 +18,7 @@ const TALK_MS = 1600;
 /** A fala do Tuca: troca sozinha a cada alguns segundos, ou quando a pessoa toca nele. */
 export function useTucaLines({
   firstName,
-  currentStreak,
+  daysAway,
   totalLessonsCompleted,
   nextLessonTitle,
   lessonsDone,
@@ -28,10 +28,10 @@ export function useTucaLines({
   const lines = useMemo(
     () =>
       buildDashboardLines(
-        { firstName, currentStreak, totalLessonsCompleted, nextLessonTitle, lessonsDone, lessonsTotal },
+        { firstName, daysAway, totalLessonsCompleted, nextLessonTitle, lessonsDone, lessonsTotal },
         new Date(),
       ),
-    [firstName, currentStreak, totalLessonsCompleted, nextLessonTitle, lessonsDone, lessonsTotal],
+    [firstName, daysAway, totalLessonsCompleted, nextLessonTitle, lessonsDone, lessonsTotal],
   );
   const [index, setIndex] = useState(0);
   const [talking, setTalking] = useState(true);

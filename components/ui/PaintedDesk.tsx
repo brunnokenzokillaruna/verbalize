@@ -17,7 +17,7 @@ export function PaintedDesk({ children, className = '' }: PaintedDeskProps) {
 
 const DESK_CSS = `
 .painted-desk {
-  display: flex; align-items: center; min-height: 100dvh; overflow: clip; padding: 8px 8px calc(88px + env(safe-area-inset-bottom, 0px));
+  display: flex; align-items: center; min-height: 100dvh; overflow: clip; padding: 8px 8px calc(92px + env(safe-area-inset-bottom, 0px));
   background: var(--color-jeans-500) url(/dashboard/mesa.webp) center / cover;
 }
 .dark .painted-desk {

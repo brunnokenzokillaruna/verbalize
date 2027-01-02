@@ -30,7 +30,7 @@ export function SidebarNav() {
   if (HIDDEN_ON.some((p) => pathname.startsWith(p))) return null;
 
   const visibleItems = NAV_ITEMS.filter(
-    (item) => item.href !== PROFILE_HREF && (!item.adminOnly || isAdmin || (item.href === '/grammar' && grammarPreview)),
+    (item) => !item.adminOnly || isAdmin || (item.href === '/grammar' && grammarPreview),
   );
   const activeIndex = visibleItems.findIndex((item) => isNavItemActive(pathname, item.href));
   const language = profile?.currentTargetLanguage ?? 'fr';

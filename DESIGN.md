@@ -155,9 +155,14 @@ A lesson is one page of the same passport (`LessonDesk`, also used by the music 
 ### The conversation page (roleplay)
 
 - One spread of the passport (`.rp-*` in `features/roleplay-chat/roleplayCss.ts`) with the height of the window. The page never scrolls: the painting gives up space first, and in a live talk only the transcript scrolls.
-- Left page: the place of the chosen scene (`sceneArt.ts`), Tuca, the mission and the ochre button. Right page: every scene of the level at once, then the two practice settings. On phones the settings sit behind one button over the painting.
+- Left page: the place of the chosen scene (`sceneArt.ts`), Tuca, the mission and the ochre button. Right page: every scene of the level at once, then the two practice settings. On phones the level and the settings sit in the strip above the painting.
 - Each scene is a painted object (`public/roleplay/<id>.webp`) on a cream card, in the dark theme too. A new preset needs an object and a place.
 - `PaintedDesk` is the blue tabletop, `paintedThemeCss` gives the painted colour tokens to a page, and `LevelMenu` is the wax-seal level button.
+
+### The phone's menu
+
+- The dock has at most four tabs, so icons and words stay big: Início, Conversar, Palavras and Gramática. The profile opens from the small photo at the top of the passport, on Início.
+- On phones nothing sits over Tuca or his speech: the level and the profile have their own strip above the painting.
 
 ### The Palavras page (words, verbs and expressions)
 
@@ -178,7 +183,7 @@ A lesson is one page of the same passport (`LessonDesk`, also used by the music 
 
 ### The profile page
 
-- Same spread (`PassportBook`, plus `components/profile/profileCss.ts`). Left page: the stamping desk, Tuca, the holder of the passport, three numbers and "Continuar o curso". Right page: Progresso, Gostos or Conta. Phones show the four as tabs.
+- Same spread (`PassportBook`, plus `components/profile/profileCss.ts`). Left page: the stamping desk, Tuca, the holder of the passport, two numbers and "Continuar o curso". Right page: Progresso, Gostos or Conta. Phones show the four as tabs.
 - Rows separated by lines, not cards inside cards. Answers are chips, ochre when chosen. Changes save on their own, and a pill at the bottom of the page says so.
 - Dialogs use `ProfileDialog`. The safe choice is the ochre button.
 

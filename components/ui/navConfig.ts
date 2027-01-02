@@ -1,17 +1,17 @@
 import type { CSSProperties } from 'react';
-import { Beaker, BookOpen, BookText, Headphones, Home, User, type LucideIcon } from 'lucide-react';
+import { Beaker, BookOpen, BookText, Headphones, Home, type LucideIcon } from 'lucide-react';
 import { PASSPORT_COVERS } from '@/components/dashboard/passportCovers';
 import type { SupportedLanguage } from '@/types';
 
-export type NavItem = { href: string; label: string; Icon: LucideIcon; /** Painted icon in public/dashboard/selos, or the mascot. */ paint?: string; adminOnly?: boolean };
+export type NavItem = { href: string; label: string; Icon: LucideIcon; /** Painted icon in public/dashboard/selos. */ paint?: string; adminOnly?: boolean };
 
+/** The profile is not here: it opens from the sidebar's card and, on phones, from the top of the passport. */
 export const NAV_ITEMS: NavItem[] = [
   { href: '/dashboard', label: 'Início', Icon: Home, paint: 'miss' },
   { href: '/roleplay', label: 'Conversar', Icon: Headphones, paint: 'dial' },
   { href: '/vocabulary', label: 'Palavras', Icon: BookOpen, paint: 'voc' },
   // Only for the admin until the guide has enough subjects.
   { href: '/grammar', label: 'Gramática', Icon: BookText, paint: 'gram', adminOnly: true },
-  { href: '/profile', label: 'Perfil', Icon: User, paint: 'tuca' },
   { href: '/test-ui', label: 'Lab UI', Icon: Beaker, adminOnly: true },
 ];
 

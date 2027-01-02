@@ -240,6 +240,7 @@ export const PASSPORT_CONTROLS_CSS = `
   .pc-btn { height: 46px; padding-right: 9px; gap: 7px; border-radius: 14px; }
   .pc-btn .pc-sub, .pc-level .pc-text { display: none; }
   .pp-controls .pc-level .pc-text { display: flex; }
+  .pp-controls .pc-level .pc-main { max-width: 168px; }
   .pc-btn .pc-seal { width: 38px; height: 38px; font-size: 14.5px; }
 }
 @media (prefers-reduced-motion: reduce) {

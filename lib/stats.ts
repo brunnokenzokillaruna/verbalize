@@ -1,26 +1,10 @@
 import type { UserDocument } from '@/types';
 
-/**
- * Calculates the 'effective' streak based on the last lesson date.
- * If the user missed yesterday, the streak is effectively 0 even if the
- * database still stores a higher number.
- */
-export function getEffectiveStreak(profile: UserDocument | null): number {
-  if (!profile || !profile.lastLessonDate) return 0;
-
-  const lastDate = profile.lastLessonDate.toDate ? profile.lastLessonDate.toDate() : new Date(profile.lastLessonDate as unknown as string);
-  const now = new Date();
-  
-  // Normalise to midnight local time for day comparison
-  const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  const lastDayStart = new Date(lastDate.getFullYear(), lastDate.getMonth(), lastDate.getDate());
-
-  const diffDays = Math.round((todayStart.getTime() - lastDayStart.getTime()) / 86400000);
-
-  // diffDays === 0: did a lesson today
-  // diffDays === 1: did a lesson yesterday (streak still active)
-  // diffDays > 1: missed at least one full day (streak broken)
-  if (diffDays > 1) return 0;
-  
-  return profile.currentStreak ?? 0;
+/** Whole calendar days since the learner last finished a lesson. 0 when it was today or never. */
+export function daysSinceLastLesson(profile: UserDocument): number {
+  const last = profile.lastLessonDate;
+  if (!last) return 0;
+  const midnight = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+  const lastDate = last.toDate ? last.toDate() : new Date(last as unknown as string);
+  return Math.max(0, Math.round((midnight(new Date()) - midnight(lastDate)) / 86_400_000));
 }

@@ -11,7 +11,7 @@ ${paintedThemeCss('.vb-desk')}
 .vb-desk .pp-shell { --color-primary: var(--pp-cover); --color-primary-dark: var(--pp-cover-deep); }
 .dark .vb-desk .pp-shell { --color-primary: var(--color-oliva-300); --color-primary-dark: color-mix(in srgb, var(--color-oliva-300) 70%, var(--color-creme-50)); }
 
-.vb-book { height: calc(100dvh - 96px - env(safe-area-inset-bottom, 0px)); }
+.vb-book { height: calc(100dvh - 100px - env(safe-area-inset-bottom, 0px)); }
 .vb-sheet {
   position: relative; display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); height: 100%; border-radius: 15px; color: var(--pp-ink);
   background: linear-gradient(180deg, var(--pp-paper), var(--pp-paper-2));

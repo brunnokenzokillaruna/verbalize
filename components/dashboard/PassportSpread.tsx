@@ -1,8 +1,9 @@
 'use client';
 
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { ChevronLeft, ChevronRight, FastForward, Flame, Lock } from 'lucide-react';
+import { ChevronLeft, ChevronRight, FastForward, Lock } from 'lucide-react';
 import { LevelPicker, PASSPORT_CONTROLS_CSS } from '@/components/dashboard/PassportControls';
 import { GuillocheRosette, PunchedNumber, passportNumber } from '@/components/dashboard/PassportPrint';
 import { POSTAGE_STAMP_CSS, PostageStamp } from '@/components/dashboard/PostageStamp';
@@ -28,9 +29,6 @@ export { PASSPORT_COVERS };
 
 const pad2 = (n: number) => String(n).padStart(2, '0');
 
-/** localStorage key: the day the streak flame last lit up. */
-const FLAME_LIT_KEY = 'verbalize_flame_lit_on';
-
 function mrzText(value: string): string {
   return value
     .normalize('NFD')
@@ -55,7 +53,8 @@ type PassportSpreadProps = {
   catchUp: ReadonlySet<string>;
   songsDone?: readonly string[];
   podcastsDone?: readonly string[];
-  currentStreak: number;
+  /** Whole days since the last finished lesson. */
+  daysAway: number;
   /** Lessons completed across all languages. */
   totalLessonsCompleted: number;
   onOpenSkipModal: () => void;
@@ -71,7 +70,7 @@ export function PassportSpread({
   catchUp,
   songsDone,
   podcastsDone,
-  currentStreak,
+  daysAway,
   totalLessonsCompleted,
   onOpenSkipModal,
 }: PassportSpreadProps) {
@@ -116,9 +115,6 @@ export function PassportSpread({
   const [opening, setOpening] = useState(false);
   /** Lesson or stop the learner just finished: its stamp slams onto the page once. */
   const [justStampedId, setJustStampedId] = useState<string | null>(null);
-  /** The streak flame lights up on the first visit of the day. */
-  const [igniteFlame, setIgniteFlame] = useState(false);
-
   useEffect(() => {
     let clearTimer = 0;
     try {
@@ -134,21 +130,6 @@ export function PassportSpread({
     }
     return () => window.clearTimeout(clearTimer);
   }, []);
-
-  useEffect(() => {
-    if (currentStreak <= 0) return;
-    const today = new Date().toLocaleDateString('en-CA');
-    try {
-      if (localStorage.getItem(FLAME_LIT_KEY) === today) return;
-      localStorage.setItem(FLAME_LIT_KEY, today);
-    } catch {
-      return;
-    }
-    setIgniteFlame(true);
-    // Once is enough: turning the page must not light it again.
-    const timer = window.setTimeout(() => setIgniteFlame(false), 1600);
-    return () => window.clearTimeout(timer);
-  }, [currentStreak]);
 
   // Follow the learner when their frontier moves (lesson finished/skipped, language switched).
   const followedRef = useRef(`${language}-${frontierPageIdx}`);
@@ -211,7 +192,7 @@ export function PassportSpread({
   const frontierLesson = allLessons[frontierIndex];
   const tuca = useTucaLines({
     firstName,
-    currentStreak,
+    daysAway,
     totalLessonsCompleted,
     nextLessonTitle: frontierLesson?.uiTitle,
     lessonsDone: frontierIndex - catchUp.size,
@@ -344,8 +325,6 @@ export function PassportSpread({
 
           {/* ── Left page: the scene, the holder's data and the lesson ─── */}
           <div className="pp-page pp-left">
-            <TucaScene {...tuca} scene={getPassportScene(language, theme.name)} />
-
             <div className="pp-controls">
               <LevelPicker
                 viewLevel={viewLevel}
@@ -356,17 +335,15 @@ export function PassportSpread({
                   goTo(pageOfTheme(first === -1 ? themes.findIndex((t) => t.levels.includes(level)) : first));
                 }}
               />
-              <p className="pp-streak">
-                <Flame
-                  size={18}
-                  aria-hidden="true"
-                  className={igniteFlame ? 'animate-flame-ignite' : ''}
-                  style={{ animationDelay: '500ms' }}
-                />
-                {currentStreak} {currentStreak === 1 ? 'dia' : 'dias'}
-                <span className="sr-only"> de sequência</span>
-              </p>
+              {/* On the desktop the profile opens from the sidebar. */}
+              <Link href="/profile" className="pp-me" aria-label="Abrir seu perfil">
+                <span className="pp-me-photo" aria-hidden="true">
+                  {(firstName || 'Viajante')[0]!.toUpperCase()}
+                </span>
+                Perfil
+              </Link>
             </div>
+            <TucaScene {...tuca} scene={getPassportScene(language, theme.name)} />
 
             <dl className="pp-data">
               <div>

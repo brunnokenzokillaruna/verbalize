@@ -1,15 +1,7 @@
 import type { NavItem } from '@/components/ui/navConfig';
-import { Tuca } from '@/components/mascot/Tuca';
 
-/** A menu entry's painted icon. The profile is the learner's travel mate, Tuca. */
+/** A menu entry's painted icon. */
 export function NavIcon({ item, size }: { item: NavItem; size: number }) {
-  if (item.paint === 'tuca') {
-    return (
-      <span className="vz-nav-icon grid shrink-0 place-items-center" style={{ width: size, height: size }}>
-        <Tuca variant="cabeca" size={size * 1.08} motion="nenhum" accessory={null} />
-      </span>
-    );
-  }
   if (item.paint) {
     return (
       // eslint-disable-next-line @next/next/no-img-element

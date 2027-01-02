@@ -7,7 +7,6 @@ import { useTucaTips } from '@/components/dashboard/useTucaTips';
 import { getLessonsForLanguage } from '@/lib/curriculum';
 import { getPassportProgress } from '@/lib/curriculum/passportThemes';
 import { SCENES } from '@/lib/passportScenes';
-import { getEffectiveStreak } from '@/lib/stats';
 import { profileLines } from '@/lib/tucaFalas';
 import type { UserDocument } from '@/types';
 
@@ -28,7 +27,6 @@ export function ProfileHolderPage({ profile }: { profile: UserDocument }) {
 
   const language = profile.currentTargetLanguage;
   const progress = getPassportProgress(language, profile.lessonProgress, profile.catchUpLessons);
-  const streak = getEffectiveStreak(profile);
   const lessons = profile.totalLessonsCompleted ?? 0;
   const tuca = useTucaTips(profileLines(lessons));
   const name = profile.name?.trim() || 'Viajante';
@@ -70,10 +68,6 @@ export function ProfileHolderPage({ profile }: { profile: UserDocument }) {
         </div>
 
         <dl className="pf-stats">
-          <div>
-            <dt>{streak === 1 ? 'dia seguido' : 'dias seguidos'}</dt>
-            <dd>{streak}</dd>
-          </div>
           <div>
             <dt>{lessons === 1 ? 'lição feita' : 'lições feitas'}</dt>
             <dd>{lessons}</dd>

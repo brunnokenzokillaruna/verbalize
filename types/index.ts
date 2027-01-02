@@ -16,7 +16,6 @@ export interface UserDocument {
   currentTargetLanguage: 'fr' | 'en';
 
   // High-level stats
-  currentStreak: number;
   totalLessonsCompleted: number;
   lastLessonDate?: Timestamp; // date-only (midnight UTC) of the last completed lesson
 

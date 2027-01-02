@@ -23,7 +23,7 @@ export function BottomNav() {
   if (HIDDEN_ON.some((p) => pathname.startsWith(p))) return null;
 
   const isAdmin = user?.email === ADMIN_EMAIL;
-  // Lab UI stays on the sidebar: a sixth tab does not fit on a phone.
+  // Lab UI stays on the sidebar: four tabs is what a phone shows at a good size.
   const items = NAV_ITEMS.filter((item) => !item.adminOnly || (item.href === '/grammar' && (isAdmin || grammarPreview)));
   const activeIndex = items.findIndex((item) => isNavItemActive(pathname, item.href));
 
@@ -55,10 +55,10 @@ export function BottomNav() {
               key={href}
               href={href}
               aria-current={isActive ? 'page' : undefined}
-              className="vz-nav-link relative flex min-w-0 flex-1 flex-col items-center justify-center gap-[5px] rounded-[16px] py-2 min-h-[52px]"
+              className="vz-nav-link relative flex min-w-0 flex-1 flex-col items-center justify-center gap-[5px] rounded-[16px] py-1.5 min-h-[57px]"
             >
-              <NavIcon item={item} size={22} />
-              <span className={`max-w-full truncate text-[11px] leading-none ${isActive ? 'font-bold' : 'font-semibold'}`}>
+              <NavIcon item={item} size={29} />
+              <span className={`max-w-full truncate text-[13px] leading-none ${isActive ? 'font-bold' : 'font-semibold'}`}>
                 {label}
               </span>
             </Link>

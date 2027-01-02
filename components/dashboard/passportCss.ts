@@ -56,17 +56,19 @@ export const PASSPORT_CSS = `
 
 /* The scene */
 .pp-scene {
-  position: relative; height: clamp(118px, 21dvh, 224px); overflow: hidden; border-radius: 15px 15px 0 0;
+  position: relative; height: clamp(104px, 15.2dvh, 200px); overflow: hidden; border-radius: 15px 15px 0 0;
   -webkit-mask: linear-gradient(var(--color-preto) 86%, transparent); mask: linear-gradient(var(--color-preto) 86%, transparent);
 }
+/* Under the strip of controls the painting has no round corners */
+.pp-controls + .pp-scene, .pp-controls + * .pp-scene { border-radius: 0; }
 .pp-scene-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .dark .pp-scene-art { filter: brightness(0.62) saturate(0.9); }
 .pp-scene-cast { position: absolute; inset: auto 12px 4px 4px; display: flex; align-items: flex-end; gap: 10px; }
 .pp-tuca { flex-shrink: 0; cursor: pointer; border-radius: 24px; transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1); }
 .pp-tuca:active { transform: scale(0.96); }
-.pp-tuca .tuca { display: block; width: auto; height: clamp(96px, 15.2dvh, 142px); }
+.pp-tuca .tuca { display: block; width: auto; height: clamp(90px, 13.4dvh, 142px); }
 .pp-bubble {
-  position: relative; max-width: 230px; margin-bottom: clamp(14px, 4dvh, 40px); padding: 9px 13px; border-radius: 16px;
+  position: relative; max-width: 230px; margin-bottom: clamp(10px, 2.6dvh, 40px); padding: 9px 13px; border-radius: 16px;
   background: var(--color-creme-50); color: var(--color-tinta-900); font-size: 14px; font-weight: 600; line-height: 1.32;
   box-shadow: 0 3px 10px color-mix(in srgb, var(--color-shadow) 20%, transparent);
   transform-origin: left 70%; animation: pp-bubble-in 240ms cubic-bezier(0.23, 1, 0.32, 1) both;
@@ -74,19 +76,26 @@ export const PASSPORT_CSS = `
 .pp-bubble::after { content: ''; position: absolute; right: 100%; bottom: 14px; border: 7px solid transparent; border-right-color: var(--color-creme-50); border-left-width: 0; }
 @keyframes pp-bubble-in { from { opacity: 0; transform: scale(0.94) translateX(-4px); } }
 
-.pp-controls { position: absolute; z-index: 6; inset: 10px 10px auto; display: flex; align-items: center; gap: 8px; }
-.pp-streak {
-  display: flex; align-items: center; gap: 5px; height: 46px; margin-left: auto; padding: 0 12px; border-radius: 14px; background: var(--pp-paper);
-  font-size: 14.5px; font-weight: 700; white-space: nowrap; box-shadow: 0 8px 18px -8px color-mix(in srgb, var(--color-shadow) 50%, transparent);
+/* A strip above the painting, so nothing covers Tuca; over the painting on the open passport */
+.pp-controls { position: relative; z-index: 6; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 6px; }
+.pp-controls .pc-btn { height: 44px; background: var(--pp-tint); box-shadow: none; }
+.pp-me { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px 0 10px; border-radius: 14px; font-size: 14.5px; font-weight: 700; transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1); }
+.pp-me:active { transform: scale(0.97); }
+.pp-me-photo {
+  display: grid; place-items: center; width: 25px; height: 31px; border-radius: 5px; transform: rotate(-3deg);
+  font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 14px; color: var(--color-creme-50);
+  background: linear-gradient(160deg, var(--pp-cover), var(--pp-cover-deep));
+  box-shadow: 0 0 0 2px var(--color-creme-50), 0 0 0 3px var(--color-creme-300);
 }
-.pp-streak svg { color: var(--paint-red); fill: var(--color-ocre-400); }
+
+@media (min-width: 768px) { .pp-me { display: none; } }
 
 /* The holder's data, as printed on the first page of a passport */
 .pp-data { display: none; }
 .pp-data dt { font-size: 12.5px; color: var(--pp-ink-soft); }
 .pp-data dd { font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-.pp-lesson { display: flex; flex-direction: column; padding: 4px 16px 14px; }
+.pp-lesson { display: flex; flex-direction: column; padding: 2px 16px 12px; }
 .pp-lesson-text { animation: pp-text-in 220ms cubic-bezier(0.23, 1, 0.32, 1) both; }
 @keyframes pp-text-in { from { opacity: 0; transform: translateY(6px); } }
 .pp-kind { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 14px; font-weight: 700; color: var(--pp-accent); }
@@ -94,7 +103,7 @@ export const PASSPORT_CSS = `
 .pp-lesson-title { margin-top: 2px; font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 24px; font-weight: 700; line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
 .pp-lesson-sub { margin-top: 5px; font-size: 14.5px; line-height: 1.38; color: var(--pp-ink-soft); text-wrap: pretty; }
 
-.pp-actions { display: flex; gap: 10px; margin-top: 12px; }
+.pp-actions { display: flex; gap: 10px; margin-top: 10px; }
 .pp-cta, .pp-ghost-btn { min-height: 50px; border-radius: 16px; cursor: pointer; font-weight: 700; transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 140ms cubic-bezier(0.23, 1, 0.32, 1), background-color 150ms ease; }
 .pp-cta { flex: 1; padding: 0 10px; font-size: 17px; background: var(--color-ocre-400); color: var(--color-tinta-900); box-shadow: 0 4px 0 var(--color-ocre-700); }
 .pp-cta:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 0 0 var(--color-ocre-700); }
@@ -115,7 +124,7 @@ export const PASSPORT_CSS = `
 .pp-nav-btn:active:not(:disabled) { transform: scale(0.93); }
 .pp-nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
 
-.pp-grid { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 4px; margin-top: 6px; --stamp-w: clamp(54px, 9.4dvh, 84px); }
+.pp-grid { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 4px; margin-top: 6px; --stamp-w: clamp(54px, 8.6dvh, 84px); }
 .pp-slot { display: flex; width: 100%; height: 100%; flex-direction: column; align-items: center; padding: 6px 2px 2px; text-align: center; cursor: pointer; border-radius: 14px; transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1); }
 .pp-slot:active { transform: scale(0.96); }
 .pp-slot-title { display: -webkit-box; margin-top: 9px; font-size: 12.5px; font-weight: 700; line-height: 1.2; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
@@ -136,7 +145,7 @@ export const PASSPORT_CSS = `
 .pp-page-no { font-size: 13px; font-weight: 700; white-space: nowrap; }
 .pp-link { padding: 4px 6px; border-radius: 8px; font-size: 14px; font-weight: 700; color: var(--pp-accent); cursor: pointer; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 3px; white-space: nowrap; }
 
-.pp-cta:focus-visible, .pp-ghost-btn:focus-visible, .pp-nav-btn:focus-visible, .pp-link:focus-visible, .pp-slot:focus-visible, .pp-tuca:focus-visible {
+.pp-cta:focus-visible, .pp-ghost-btn:focus-visible, .pp-nav-btn:focus-visible, .pp-me:focus-visible, .pp-link:focus-visible, .pp-slot:focus-visible, .pp-tuca:focus-visible {
   outline: 3px solid var(--color-ocre-400); outline-offset: 2px;
 }
 @media (hover: hover) and (pointer: fine) {
@@ -180,12 +189,13 @@ export const PASSPORT_CSS = `
     background: repeating-linear-gradient(180deg, var(--color-creme-200) 0 13px, transparent 13px 24px); opacity: 0.75;
   }
 
-  .pp-scene { flex: 1 1 0; height: auto; min-height: 170px; border-radius: 15px 0 0 0; }
+  .pp-scene { flex: 1 1 0; height: auto; min-height: 170px; }
+  .pp-scene, .pp-controls + .pp-scene, .pp-controls + * .pp-scene { border-radius: 15px 0 0 0; }
   .pp-scene-cast { inset: auto 26px 6px 18px; gap: 14px; }
   .pp-tuca .tuca { height: clamp(120px, 24dvh, 214px); }
   .pp-bubble { max-width: 240px; margin-bottom: clamp(26px, 9dvh, 96px); font-size: 15px; padding: 11px 15px; }
-  .pp-controls { inset: 14px 16px auto; }
-  .pp-streak { height: 52px; border-radius: 16px; padding: 0 14px; }
+  .pp-controls { position: absolute; inset: 14px 16px auto; padding: 0; }
+  .pp-controls .pc-btn { height: 52px; background: var(--pp-paper); box-shadow: 0 3px 0 var(--pp-edge), 0 8px 18px -8px color-mix(in srgb, var(--color-shadow) 50%, transparent); }
 
   .pp-data { display: grid; grid-template-columns: 1fr 1fr auto; gap: 16px; margin: 4px 30px 0; padding-bottom: 11px; border-bottom: 1.5px solid var(--pp-line); }
   .pp-lesson { padding: 14px 30px 0; }
@@ -299,6 +309,6 @@ export const PASSPORT_CSS = `
 @media (prefers-reduced-motion: reduce) {
   .pp-open, .pp-flip-next, .pp-flip-prev, .pp-bubble, .pp-lesson-text, .pp-open .pp-grid li { animation-name: fade-in; }
   .pp-leaf, .pp-under { display: none !important; }
-  .pp-book, .pp-slot, .pp-cta, .pp-ghost-btn, .pp-nav-btn, .pp-tuca { transition: none; }
+  .pp-book, .pp-slot, .pp-cta, .pp-ghost-btn, .pp-nav-btn, .pp-me, .pp-tuca { transition: none; }
 }
 `;
